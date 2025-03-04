@@ -600,8 +600,7 @@ cb_imperial = {
 			dip_tech = 23
 			invasion_nation = yes
 			has_age_ability = ab_splintered_lands
-			#Anbennar
-			has_country_flag = sunijalla_dominance #Sunijalla
+			has_country_flag = early_imperialism_flag #Sunijalla and Command
 		}
 		is_free_or_tributary_trigger = yes
 		is_revolutionary = no
