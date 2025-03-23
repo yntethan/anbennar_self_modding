@@ -2883,3 +2883,8 @@ heeds_deity_advice = {
 	opinion = 25
 	yearly_decay = 2.5
 }
+
+bhuvari_declined = {
+	opinion = -100
+	yearly_decay = 2
+}

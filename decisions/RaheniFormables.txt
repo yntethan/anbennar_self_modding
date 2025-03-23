@@ -48,7 +48,10 @@ country_decisions = {
 				superregion = rahen_superregion
 			}
 			if = {
-				limit = { tag = R51 }
+				limit = {
+					tag = R51
+					ai = no
+				}
 				mission_completed = R51_second_final_harimraj
 			}
 			hidden_trigger = {
