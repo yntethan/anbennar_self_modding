@@ -7990,3 +7990,111 @@ pirate_republic_estate_crownland_setup = {
 		share = 30
 	}
 }
+
+anb_gain_permanent_claims_on_continent = {
+	[[north_aelantir]
+	custom_tooltip = anb_gain_permanent_claim_on_north_aelantir_tt
+	hidden_effect = {
+		north_america = {
+			limit = {
+				NOT = {
+					is_wasteland = yes
+					is_sea = yes
+				}
+			}
+			add_permanent_claim = ROOT
+		}
+	}
+	]
+
+	[[south_aelantir]
+	custom_tooltip = anb_gain_permanent_claim_on_south_aelantir_tt
+	hidden_effect = {
+		south_america = {
+			limit = {
+				NOT = {
+					is_wasteland = yes
+					is_sea = yes
+				}
+			}
+			add_permanent_claim = ROOT
+		}
+	}
+	]
+
+	[[cannor]
+	custom_tooltip = anb_gain_permanent_claim_on_cannor_tt
+	hidden_effect = {
+		europe = {
+			limit = {
+				NOT = {
+					is_wasteland = yes
+					is_sea = yes
+				}
+			}
+			add_permanent_claim = ROOT
+		}
+	}
+	]
+
+	[[sarhal]
+	custom_tooltip = anb_gain_permanent_claim_on_sarhal_tt
+	hidden_effect = {
+		africa = {
+			limit = {
+				NOT = {
+					is_wasteland = yes
+					is_sea = yes
+				}
+			}
+			add_permanent_claim = ROOT
+		}
+	}
+	]
+
+	[[haless]
+	custom_tooltip = anb_gain_permanent_claim_on_haless_tt
+	hidden_effect = {
+		asia = {
+			limit = {
+				NOT = {
+					is_wasteland = yes
+					is_sea = yes
+				}
+			}
+			add_permanent_claim = ROOT
+		}
+	}
+	]
+
+	[[serpentspine]
+	custom_tooltip = anb_gain_permanent_claim_on_serpentspine_tt
+	hidden_effect = {
+		serpentspine = {
+			limit = {
+				NOT = {
+					is_wasteland = yes
+					is_sea = yes
+				}
+			}
+			add_permanent_claim = ROOT
+		}
+	}
+	]
+
+	[[insyaa]
+	custom_tooltip = anb_gain_permanent_claim_on_insyaa_tt
+	hidden_effect = {
+		oceania = {
+			limit = {
+				NOT = {
+					is_wasteland = yes
+					is_sea = yes
+				}
+			}
+			add_permanent_claim = ROOT
+		}
+	}
+	]
+}
+
