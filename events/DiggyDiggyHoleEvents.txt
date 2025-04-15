@@ -407,6 +407,7 @@ province_event = {
 			has_province_flag = specialized_hold 
 			has_province_modifier = incomplete_hold
 			has_province_modifier = incomplete_hold_0
+			has_province_modifier = blorc_plunder_camp
 		}
 		NOT = { trade_goods = unknown }
 		is_city = yes
@@ -654,6 +655,7 @@ province_event = {
 		NOT = {
 			has_province_modifier = incomplete_hold
 			has_province_modifier = incomplete_hold_0
+			has_province_modifier = blorc_plunder_camp
 		}
 	}
 	
@@ -3535,6 +3537,11 @@ province_event = {
 			AND = { NOT = { development = 100 } has_province_modifier = dig_7 }
 		}
 		is_capital = no
+		NOT = { 
+			has_province_modifier = incomplete_hold
+			has_province_modifier = incomplete_hold_0
+			has_province_modifier = blorc_plunder_camp
+		}
 	}
 	
 	#Profit
