@@ -226,3 +226,1315 @@ country_event = { #Promote the Long Path
 		}
 	}
 }
+
+
+######### Suhans Followers
+
+country_event = { #Followers Gather
+	id = suhans_praxis_events.8
+	title = suhans_praxis_events.8.t
+	desc = suhans_praxis_events.8.d
+	picture = PIETY_eventPicture
+	
+	is_triggered_only = yes
+	
+	immediate = {
+		hidden_effect = {
+			set_global_flag = bahra_wandering
+			
+			if = {
+				limit = {
+					NOT = { exists = R62 }
+				}
+				4485 = { # Sharaajaghal
+					province_event = {
+						id = suhans_praxis_events.17
+						days = 60
+						random = 60
+					}
+				}
+			}
+			
+			4420 = { # Sramaya
+				province_event = {
+					id = suhans_praxis_events.28
+					days = 2555
+				}
+			}
+		}
+	}
+
+	option = {
+		name = suhans_praxis_events.8.a
+
+		add_church_power = 50
+		add_piety = 0.30
+		
+		ai_chance = {
+			factor = 50
+		}
+	}
+	
+	option = {
+		name = suhans_praxis_events.8.b
+
+		add_church_power = 50
+		add_piety = -0.30
+		
+		ai_chance = {
+			factor = 50
+		}
+	}
+}
+
+######### Bahra journey - Command alive (events 9-16 reserved)
+
+
+
+######### Bahra journey - Command dead
+
+province_event = { #Journey North to Sharaajaghal
+	id = suhans_praxis_events.17
+	title = suhans_praxis_events.17.t
+	desc = suhans_praxis_events.17.d
+	picture = RELIGIOUS_CONVERSION_eventPicture
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+	
+	immediate = {
+		hidden_effect = {
+			4510 = { #Sarnavan
+				province_event = {
+					id = suhans_praxis_events.18
+					days = 70
+					random = 20
+				}
+			}
+		}
+	}
+	
+	option = {
+		name = suhans_praxis_events.17.a
+		
+		add_piety = 0.30
+		4485 = {
+			change_religion = suhans_praxis
+		}
+		
+		ai_chance = {
+			factor = 50
+		}
+	}
+	
+	option = {
+		name = suhans_praxis_events.17.b
+		
+		add_mil_power = 25
+		add_estate_loyalty = {
+			estate = estate_uppercastes
+			loyalty = 10
+		}
+		
+		ai_chance = {
+			factor = 50
+		}
+	}
+}
+
+province_event = { #Journey North to Sarnavan
+	id = suhans_praxis_events.18
+	title = suhans_praxis_events.18.t
+	desc = suhans_praxis_events.18.d
+	picture = RELIGIOUS_CONVERSION_eventPicture
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+	
+	immediate = {
+		hidden_effect = {
+			random_country = {
+				limit = {
+					any_owned_province = {
+						region = shamakhad_region
+					}
+					NOT = { has_country_modifier = monstrous_nation }
+				}
+				country_event = {
+					id = suhans_praxis_events.19
+					days = 150
+					random = 30
+				}
+			}
+		}
+	}
+	
+	option = {
+		name = suhans_praxis_events.18.a
+		
+		add_piety = 0.30
+		4510 = {
+			change_religion = suhans_praxis
+		}
+		
+		ai_chance = {
+			factor = 50
+		}
+	}
+	
+	option = {
+		name = suhans_praxis_events.18.b
+		
+		add_mil_power = 25
+		add_estate_loyalty = {
+			estate = estate_uppercastes
+			loyalty = 10
+		}
+		
+		ai_chance = {
+			factor = 50
+		}
+	}
+}
+
+country_event = { #Ruin Kingdoms Tour
+	id = suhans_praxis_events.19
+	title = suhans_praxis_events.19.t
+	desc = suhans_praxis_events.19.d
+	picture = BUDDHA_eventPicture
+	
+	immediate = {
+		if = {
+			limit = {
+				has_global_flag = bahra_wandering
+			}
+			hidden_effect = {
+				random_country = {
+					limit = {
+						any_owned_province = {
+							region = shamakhad_region
+						}
+						NOT = { has_country_modifier = monstrous_nation }
+					}
+					country_event = {
+						id = suhans_praxis_events.19
+						days = 300
+						random = 100
+					}
+				}
+			}
+		}
+	}
+	
+	option = {
+		name = suhans_praxis_events.19.a
+		trigger = {
+			any_owned_province = {
+				region = shamakhad_region
+				devastation = 0.1
+			}
+		}
+		
+		random_owned_province = {
+			limit = {
+				region = shamakhad_region
+				devastation = 0.1
+			}
+			area = {
+				type = all
+				limit = {
+					owned_by = ROOT
+				}
+				add_province_modifier = {
+					name = bahra_support
+					duration = 3650
+				}
+			}
+		}
+		
+		ai_chance = {
+			factor = 100
+		}
+	}
+	
+	option = {
+		name = suhans_praxis_events.19.b
+		
+		random_owned_province = {
+			limit = {
+				region = shamakhad_region
+			}
+			area = {
+				type = all
+				limit = {
+					owned_by = ROOT
+				}
+				add_province_modifier = {
+					name = bahra_administration
+					duration = 3650
+				}
+			}
+		}
+		
+		ai_chance = {
+			factor = 1
+		}
+	}
+}
+
+country_event = { #Final Paradigm
+	id = suhans_praxis_events.20
+	title = suhans_praxis_events.20.t
+	desc = suhans_praxis_events.20.d
+	picture = BIG_STAR_IN_SKY_eventPicture
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+	major = yes
+	
+	trigger = {
+		owns = 4630 #Sarilavhan
+		had_global_flag = {
+			flag = bahra_wandering
+			days = 3200
+		}
+	}
+	
+	immediate = {
+		hidden_effect = {
+			4485 = {
+				province_event = {
+					id = suhans_praxis_events.21
+					days = 20
+				}
+			}
+			4510 = {
+				province_event = {
+					id = suhans_praxis_events.21
+					days = 10
+				}
+			}
+			4630 = {
+				province_event = {
+					id = suhans_praxis_events.22
+					days = 720
+					random = 500
+				}
+			}
+		}
+	}
+	
+	option = {
+		name = suhans_praxis_events.20.a
+		trigger = {
+			religion_group = raheni
+		}
+		
+		if = {
+			limit = {
+				religion = suhans_praxis
+			}
+			set_religious_school = {
+				group = raheni
+				school = final_paradigm_school
+			}
+			add_piety = 0.30
+		}
+		else_if = {
+			limit = {
+				religion_group = raheni
+			}
+			change_religion = suhans_praxis
+			set_religious_school = {
+				group = raheni
+				school = final_paradigm_school
+			}
+			add_piety = 0.30
+			add_stability = -2
+		}
+		4630 = {
+			change_religion = suhans_praxis
+		}
+		
+		ai_chance = {
+			factor = 20
+			modifier = {
+				factor = 20
+				OR = {
+					religion = suhans_praxis
+					region = high_philosophy
+				}
+				NOT = { total_development = 300 }
+			}
+			modifier = {
+				factor = 5
+				has_country_flag = bahra_friendly
+			}
+			modifier = {
+				factor = 0.2
+				has_country_flag = bahra_enemy
+			}
+		}
+	}
+	
+	option = {
+		name = suhans_praxis_events.20.b
+		
+		4630 = {
+			change_religion = suhans_praxis
+			spawn_rebels = {
+				type = suhans_praxis_rebels
+				size = 3
+				religion = suhans_praxis
+				leader = "Bahra of the Clenched Claw"
+			}
+		}
+		
+		ai_chance = {
+			factor = 75
+			modifier = {
+				factor = 0
+				OR = {
+					religion = suhans_praxis
+					region = high_philosophy
+				}
+				NOT = { total_development = 300 }
+			}
+		}
+	}
+	
+	option = {
+		name = suhans_praxis_events.20.c
+		trigger = {
+			religion = godlost
+			NOT = { tag =  R62 }
+		}
+		
+		change_religion = suhans_praxis
+		set_religious_school = {
+			group = raheni
+			school = final_paradigm_school
+		}
+		add_piety = 0.30
+		
+		add_stability = -6
+		add_prestige = -100
+		add_legitimacy = -50
+		
+		4630 = {
+			change_religion = suhans_praxis
+		}
+		
+		ai_chance = {
+			factor = 5
+		}
+	}
+}
+
+province_event = { #Final Paradigm Declaration
+	id = suhans_praxis_events.21
+	title = suhans_praxis_events.21.t
+	desc = suhans_praxis_events.21.d
+	picture = REFORM_eventPicture
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = suhans_praxis_events.21.a
+		
+		if = {
+			limit = {
+				owner = {
+					religion = suhans_praxis
+				}
+			}
+			owner = {
+				set_religious_school = {
+					group = raheni
+					school = final_paradigm_school
+				}
+				add_piety = 0.30
+			}
+		}
+		else_if = {
+			limit = {
+				owner = {
+					religion_group = raheni
+				}
+			}
+			owner = {
+				change_religion = suhans_praxis
+				set_religious_school = {
+					group = raheni
+					school = final_paradigm_school
+				}
+				add_piety = 0.30
+				add_stability = -2
+			}
+		}
+		
+		change_religion = suhans_praxis
+		
+		
+		ai_chance = {
+			factor = 20
+			modifier = {
+				factor = 20
+				OR = {
+					religion = suhans_praxis
+					region = high_philosophy
+				}
+				NOT = { total_development = 300 }
+			}
+			modifier = {
+				factor = 5
+				has_country_flag = bahra_friendly
+			}
+			modifier = {
+				factor = 0.2
+				has_country_flag = bahra_enemy
+			}
+		}
+	}
+	
+	option = {
+		name = suhans_praxis_events.21.b
+		
+		change_religion = suhans_praxis
+		spawn_rebels = {
+			type = suhans_praxis_rebels
+			size = 3
+			religion = suhans_praxis
+		}
+		
+		ai_chance = {
+			factor = 75
+			modifier = {
+				factor = 0
+				OR = {
+					religion = suhans_praxis
+					region = high_philosophy
+				}
+				NOT = { total_development = 300 }
+			}
+		}
+	}
+}
+
+province_event = { #Bahra Settles Setup
+	id = suhans_praxis_events.22
+	title = suhans_praxis_events.22.t
+	desc = suhans_praxis_events.22.d
+	picture = REFORM_eventPicture
+	
+	hidden = yes
+	is_triggered_only = yes
+	fire_only_once = yes
+	
+	immediate = {
+		clr_global_flag = bahra_wandering
+		select_highest_dev_known_country_with_limit = { #bahra will join the largest SP nation in northern rahen
+			limit = "
+				religion = suhans_praxis
+				any_owned_province = {
+					OR = {
+						region = shamakhad_region
+						region = dhujat_region
+					}
+				}
+			"
+			effect = "
+				country_event = {
+					id = suhans_praxis_events.23
+					days = 1
+				}
+			"
+		}
+	}
+	
+	option = {
+		name = suhans_praxis_events.22.a
+	}
+}
+
+country_event = { #Bahra Settles
+	id = suhans_praxis_events.23
+	title = suhans_praxis_events.23.t
+	desc = suhans_praxis_events.23.d
+	picture = PIETY_eventPicture
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+	major = yes
+	
+	option = {
+		name = suhans_praxis_events.23.a
+		
+		hire_advisor = {
+			type = commandant
+			name = "Bahra of the Clenched Claw"
+			skill = 3
+			cost_multiplier = 0.25
+			culture = primal_harimari
+			religion = suhans_praxis
+		}
+		
+		ai_chance = {
+			factor = 50
+		}
+	}
+	
+	option = {
+		name = suhans_praxis_events.23.b
+		
+		hire_advisor = {
+			type = inquisitor
+			name = "Bahra of the Clenched Claw"
+			skill = 3
+			cost_multiplier = 0.25
+			culture = primal_harimari
+			religion = suhans_praxis
+		}
+		
+		ai_chance = {
+			factor = 50
+		}
+	}
+	
+	option = {
+		name = suhans_praxis_events.23.c
+		
+		add_prestige = 30
+		
+		ai_chance = {
+			factor = 0
+		}
+	}
+}
+
+######### Bahra generic events
+country_event = { #Bahra Visits Capital
+	id = suhans_praxis_events.24
+	title = suhans_praxis_events.24.t
+	desc = suhans_praxis_events.24.d
+	picture = ELEPHANT_KING_eventPicture
+	
+	is_triggered_only = yes
+	
+	trigger = {
+		capital_scope = {
+			OR = {
+				region = shamakhad_region
+				region = dhujat_region
+			}
+		}
+	}
+	
+	option = {
+		name = suhans_praxis_events.24.a
+		
+		add_dip_power = 50
+		add_estate_loyalty = {
+			estate = estate_middlecastes
+			loyalty = 10
+		}
+		
+		capital_scope = {
+			add_province_modifier = {
+				name = lively_thological_discussion
+				duration = 3650
+			}
+		}
+		
+		ai_chance = {
+			factor = 25
+		}
+	}
+	
+	option = {
+		name = suhans_praxis_events.24.b
+		if = {
+			limit = {
+				has_heir = yes
+			}
+			random_list = {
+				20 = {
+					change_heir_adm = 1
+				}
+				20 = {
+					change_heir_adm = 1
+					set_heir_religion = suhans_praxis
+				}
+				20 = {
+					change_heir_dip = 1
+				}
+				20 = {
+					change_heir_dip = 1
+					set_heir_religion = suhans_praxis
+				}
+				20 = {
+					change_heir_mil = 1
+				}
+				20 = {
+					change_heir_mil = 1
+					set_heir_religion = suhans_praxis
+				}
+			}
+		}
+		
+		add_estate_loyalty = {
+			estate = estate_uppercastes
+			loyalty = -10
+		}
+		
+		add_years_of_income = -0.25
+		
+		ai_chance = {
+			factor = 25
+		}
+	}
+	
+	option = {
+		name = suhans_praxis_events.24.c
+		
+		add_prestige = -20
+		add_piety = -0.30
+		add_adm_power = 75
+		
+		capital_scope = {
+			add_unrest = 5
+		}
+		
+		ai_chance = {
+			factor = 25
+		}
+	}
+	
+	option = {
+		name = suhans_praxis_events.24.f
+		trigger = {
+			OR = {
+				caste_fluidity_is_fluid = yes
+				ruler_has_personality = sinner_personality
+				ruler_has_personality = reformist_personality
+				ruler_has_personality = scholar_personality
+				ruler_has_personality = free_thinker_personality
+				has_country_flag = bahra_friendly
+				religious_school = {
+					group = raheni
+					school = final_paradigm_school
+				}
+			}
+		}
+		
+		change_religion = suhans_praxis
+		set_ruler_religion = suhans_praxis
+		set_heir_religion = suhans_praxis
+		set_consort_religion = suhans_praxis
+		
+		random_list = {
+			35 = {
+				change_adm = 1
+			}
+			35 = {
+				change_dip = 1
+			}
+			35 = {
+				change_mil = 1
+			}
+		}
+		if = {
+			limit = {
+				has_heir = yes
+			}
+			random_list = {
+				35 = {
+					change_heir_adm = 1
+				}
+				35 = {
+					change_heir_dip = 1
+				}
+				35 = {
+					change_heir_mil = 1
+				}
+			}
+		}
+		
+		ai_chance = {
+			factor = 2500
+		}
+	}
+}
+
+country_event = { #Bahra Visits Country
+	id = suhans_praxis_events.25
+	title = suhans_praxis_events.25.t
+	desc = suhans_praxis_events.25.d
+	picture = ELEPHANTS_AND_PEASANTS_eventPicture
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = suhans_praxis_events.25.a
+		
+		random_owned_province = {
+			limit = {
+				religion_group = raheni
+			}
+			add_local_autonomy = 10
+		}
+		random = {
+			chance = 70
+			random_owned_province = {
+				limit = {
+					religion_group = raheni
+				}
+				add_local_autonomy = 10
+			}
+		}
+		random = {
+			chance = 30
+			random_owned_province = {
+				limit = {
+					religion_group = raheni
+				}
+				add_local_autonomy = 10
+			}
+		}
+		
+		add_country_modifier = {
+			name = bahra_tolerance
+			duration = 3650
+		}
+		
+		add_estate_loyalty = {
+			estate = estate_lowercastes
+			loyalty = 10
+		}
+		add_estate_loyalty = {
+			estate = estate_middlecastes
+			loyalty = 10
+		}
+		add_estate_loyalty = {
+			estate = estate_burghers
+			loyalty = 10
+		}
+		
+		add_piety = 0.10
+		
+		hidden_effect = {
+			if = {
+				limit = {
+					has_country_flag = bahra_enemy
+				}
+				clr_country_flag = bahra_enemy
+			}
+			else = {
+				set_country_flag = bahra_friendly
+			}
+		}
+	}
+	
+	option = {
+		name = suhans_praxis_events.25.b
+		
+		random_owned_province = {
+			limit = {
+				religion_group = raheni
+			}
+			add_local_autonomy = 10
+		}
+		random = {
+			chance = 70
+			random_owned_province = {
+				limit = {
+					religion_group = raheni
+				}
+				add_local_autonomy = 10
+			}
+		}
+		random = {
+			chance = 30
+			random_owned_province = {
+				limit = {
+					religion_group = raheni
+				}
+				add_local_autonomy = 10
+			}
+		}
+		
+		add_country_modifier = {
+			name = bahra_tolerance
+			duration = 3650
+		}
+		
+		add_estate_loyalty = {
+			estate = estate_uppercastes
+			loyalty = 15
+		}
+		add_estate_loyalty = {
+			estate = estate_clergy
+			loyalty = 15
+		}
+		add_legitimacy = 10
+		add_church_power = -50
+		
+		hidden_effect = {
+			if = {
+				limit = {
+					has_country_flag = bahra_friendly
+				}
+				clr_country_flag = bahra_friendly
+			}
+			else = {
+				set_country_flag = bahra_enemy
+			}
+		}
+	}
+}
+
+country_event = { #Bahra Visits Philosopohers
+	id = suhans_praxis_events.26
+	title = suhans_praxis_events.26.t
+	desc = suhans_praxis_events.26.d
+	picture = RELIGION_eventPicture
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = suhans_praxis_events.26.a
+		
+		if = {
+			limit = {
+				NOT = {
+					any_owned_province = {
+						region = shamakhad_region
+						NOT = {
+							religion_group = raheni
+						}
+					}
+				}
+			}
+			add_church_power = 50
+			add_country_modifier = {
+				name = bahra_advisors
+				duration = 3650
+			}
+		}
+			
+		random_owned_province = {
+			limit = {
+				region = shamakhad_region
+				NOT = {
+					religion_group = raheni
+				}
+			}
+			add_province_modifier = {
+				name = bahra_conversion
+				duration = 1825
+			}
+		}
+		
+		random_owned_province = {
+			limit = {
+				NOT = { religion = suhans_praxis }
+			}
+			change_religion = suhans_praxis
+		}
+		
+		random = {
+			chance = 50
+			random_owned_province = {
+				limit = {
+					NOT = { religion = suhans_praxis }
+				}
+				change_religion = suhans_praxis
+			}
+		}
+		
+		add_estate_loyalty = {
+			estate = estate_uppercastes
+			loyalty = -20
+		}
+		add_estate_loyalty = {
+			estate = estate_clergy
+			loyalty = -20
+		}
+		
+		add_adm_power = 50
+		add_dip_power = 50
+		
+		hidden_effect = {
+			if = {
+				limit = {
+					has_country_flag = bahra_enemy
+				}
+				clr_country_flag = bahra_enemy
+			}
+			else = {
+				set_country_flag = bahra_friendly
+			}
+		}
+	}
+	
+	option = {
+		name = suhans_praxis_events.26.b
+		
+		if = {
+			limit = {
+				NOT = {
+					any_owned_province = {
+						region = shamakhad_region
+						NOT = {
+							religion_group = raheni
+						}
+					}
+				}
+			}
+			add_church_power = 50
+			add_country_modifier = {
+				name = bahra_advisors
+				duration = 3650
+			}
+		}
+			
+		random_owned_province = {
+			limit = {
+				region = shamakhad_region
+				NOT = {
+					religion_group = raheni
+				}
+			}
+			add_province_modifier = {
+				name = bahra_conversion
+				duration = 1825
+			}
+		}
+		
+		add_adm_power = -50
+		add_dip_power = -50
+		
+		add_country_modifier = {
+			name = bahra_denied
+			duration = 3650
+		}
+		
+		hidden_effect = {
+			if = {
+				limit = {
+					has_country_flag = bahra_friendly
+				}
+				clr_country_flag = bahra_friendly
+			}
+			else = {
+				set_country_flag = bahra_enemy
+			}
+		}
+	}
+}
+
+country_event = { #Bahra Visits Heroes
+	id = suhans_praxis_events.27
+	title = suhans_praxis_events.27.t
+	desc = suhans_praxis_events.27.d
+	picture = BUDDHA_eventPicture
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = suhans_praxis_events.27.a
+		
+		add_estate_influence_modifier = {
+			estate = estate_adventurers
+			desc = EST_VAL_BAHRA_HEROES
+			influence = 10
+			duration = 3650
+		}
+		add_estate_loyalty = {
+			estate = estate_adventurers
+			loyalty = 20
+		}
+		add_country_modifier = {
+			name = bahra_heroes
+			duration = 3650
+		}
+		
+		add_piety = 0.30
+		
+		hidden_effect = {
+			if = {
+				limit = {
+					has_country_flag = bahra_enemy
+				}
+				clr_country_flag = bahra_enemy
+			}
+			else = {
+				set_country_flag = bahra_friendly
+			}
+		}
+	}
+	
+	option = {
+		name = suhans_praxis_events.27.b
+		
+		add_estate_influence_modifier = {
+			estate = estate_adventurers
+			desc = EST_VAL_BAHRA_HEROES
+			influence = 10
+			duration = 3650
+		}
+		add_estate_loyalty = {
+			estate = estate_adventurers
+			loyalty = -15
+		}
+		add_country_modifier = {
+			name = bahra_no_heroes
+			duration = 3650
+		}
+		
+		add_piety = -0.30
+		
+		hidden_effect = {
+			if = {
+				limit = {
+					has_country_flag = bahra_friendly
+				}
+				clr_country_flag = bahra_friendly
+			}
+			else = {
+				set_country_flag = bahra_enemy
+			}
+		}
+	}
+	
+}
+
+######### Ajeeva journey
+
+province_event = { #From Sramaya Southwards
+	id = suhans_praxis_events.28
+	title = suhans_praxis_events.28.t
+	desc = suhans_praxis_events.28.d
+	picture = SHIP_SAILING_eventPicture
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+	
+	immediate = {
+		hidden_effect = {
+			set_global_flag = ajeeva_wandering
+			set_variable = {
+				which = ajeevaRevoltProgress
+				value = 1
+			}
+			random_province = {
+				limit = {
+					OR = {
+						region = telekenid_region
+						region = yetefesefi_region
+						region = dreksaret_region
+					}
+					OR = {
+						has_port = yes
+						development = 15
+					}
+					NOT = { has_province_flag = ajeeva_revolt }
+				}
+				province_event = {
+					id = suhans_praxis_events.29
+					days = 180
+				}
+			}	
+		}
+	}
+	
+	option = {
+		name = suhans_praxis_events.28.a
+		
+		4420 = {
+			add_unrest = 10
+			owner = {
+				add_piety = 0.30
+			}
+		}
+	}
+}
+
+province_event = { #Agitating in Sarhal
+	id = suhans_praxis_events.29
+	title = suhans_praxis_events.29.t
+	desc = suhans_praxis_events.29.d
+	picture = REVOLUTION_eventPicture
+	
+	is_triggered_only = yes
+	
+	immediate = {
+		hidden_effect = {
+			set_province_flag = ajeeva_revolt
+			change_variable = {
+				which = ajeevaRevoltProgress
+				value = 1
+			}
+			
+			random_country = {
+				limit = {
+					has_reform = raghamidesh_merchant_kingdom_reform
+					capital_scope = {
+						region = rahen_coast_region
+					}
+					religion_group = raheni
+				}
+				save_event_target_as = ajeeva_beneficient
+			}
+			
+			if = {
+				limit = {
+					NOT = {
+						check_variable = {
+							which = ajeevaRevoltProgress
+							value = 6
+						}
+					}
+				}
+				random_province = {
+					limit = {
+						OR = {
+							region = telekenid_region
+							region = yetefesefi_region
+							region = dreksaret_region
+						}
+						OR = {
+							has_port = yes
+							development = 15
+						}
+						NOT = { has_province_flag = ajeeva_revolt }
+					}
+					province_event = {
+						id = suhans_praxis_events.29
+						days = 150
+						random = 30
+					}
+				}
+			}
+			if = {
+				limit = {
+					check_variable = {
+						which = ajeevaRevoltProgress
+						value = 6
+					}
+				}
+				4420 = {
+					province_event = {
+						id = suhans_praxis_events.31
+						days = 30
+					}
+				}
+			}
+		}
+	}
+	
+	option = {
+		name = suhans_praxis_events.29.a
+		
+		spawn_rebels = {
+			type = suhans_praxis_rebels
+			size = 2
+			religion = suhans_praxis
+		}
+		
+		add_claim = ajeeva_beneficient
+		
+		hidden_effect = {
+			ajeeva_beneficient = {
+				country_event = {
+					id = suhans_praxis_events.30
+					days = 1
+				}
+			}
+		}
+	}
+}
+
+country_event = { #Claim Notification
+	id = suhans_praxis_events.30
+	title = suhans_praxis_events.30.t
+	desc = suhans_praxis_events.30.d
+	picture = ELEPHANT_KING_eventPicture
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = suhans_praxis_events.30.a
+	}
+}
+
+province_event = { #Return to Rahen
+	id = suhans_praxis_events.31
+	title = suhans_praxis_events.31.t
+	desc = suhans_praxis_events.31.d
+	picture = SHIP_SAILING_eventPicture
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+	
+	immediate = {
+		hidden_effect = {
+			4419 = {
+				province_event = {
+					id = suhans_praxis_events.32
+					days = 8000
+				}
+			}
+		}
+	}
+	
+	option = {
+		name = suhans_praxis_events.31.a
+		
+		hire_advisor = {
+			type = theologian
+			skill = 3
+			name = "Ajeeva"
+			cost_multiplier = 0.4
+			culture = sarniryabsad
+			religion = suhans_praxis
+		}
+	}
+	
+	option = {
+		name = suhans_praxis_events.31.b
+		
+		area = {
+			limit = {
+				owned_by = ROOT
+			}
+			add_prosperity = 0.25
+		}
+	}
+	
+	option = {
+		name = suhans_praxis_events.31.c
+		
+		add_stability = 1
+	}
+}
+
+province_event = { #Ajeevas Academy
+	id = suhans_praxis_events.32
+	title = suhans_praxis_events.32.t
+	desc = suhans_praxis_events.32.d
+	picture = SHWEDAGON_PAGON_eventPicture
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+	major = yes
+	
+	option = {
+		name = suhans_praxis_events.32.a
+		add_permanent_province_modifier = {
+			name =	ajeeva_academy
+			duration = -1
+		}
+	}
+}
+	

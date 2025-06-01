@@ -6783,6 +6783,7 @@ on_yearly_pulse = {
 		lupulan_events.1006 #Sri Baginda
 		lupulan_events.1008 #Lord Of The Lupulan
 		flavour_arawkelin.103 #Arawkelin Soil Erosion check
+		suhans_praxis_events.20 #final paradigm
 
 		#BINSPLOSION
 		binsplosion_events.4
@@ -8148,6 +8149,22 @@ on_bi_yearly_pulse_4 = {
 			}
 		}
 		country_event = { id = flavour_birsartanses.7 }
+	}
+	
+	if = {
+		limit = {
+			has_global_flag = bahra_wandering
+			religion_group = raheni
+			any_owned_province = {
+				region = shamakhad_region
+			}
+		}
+		random_events = {
+			100 = suhans_praxis_events.24
+			200 = suhans_praxis_events.25
+			200 = suhans_praxis_events.26
+			200 = suhans_praxis_events.27
+		}
 	}
 
 	events = {
