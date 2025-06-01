@@ -3385,6 +3385,54 @@ euphoric_enlightenment = {
 	local_missionary_strength = 0.03
 }
 
+bahra_support = {
+	local_monthly_devastation = -0.2
+	local_build_cost = -0.2
+}
+
+bahra_administration = {
+	local_unrest = -2
+	local_tax_modifier = 0.2
+}
+
+lively_thological_discussion = {
+	local_unrest = -5
+	prestige = 1
+}
+
+bahra_tolerance = {
+	tolerance_own = 1
+}
+
+bahra_conversion = {
+	local_missionary_strength = 0.02
+}
+
+bahra_advisors = {
+	advisor_pool = 1
+}
+
+bahra_denied = {
+	global_heretic_missionary_strength = 0.03
+}
+
+bahra_heroes = {
+	adventurers_loyalty_modifier = 0.1
+	mercenary_cost = -0.1
+	mercenary_manpower = 0.15
+}
+
+bahra_no_heroes = {
+	adventurers_loyalty_modifier = -0.1
+	core_creation = -0.05
+}
+
+ajeeva_academy = {
+	advisor_pool = 1
+	innovativeness_gain = 0.15
+	female_advisor_chance = 0.15
+}
+
 anb_adv_marchers_influence = {
 	adv_marchers_influence = 0.33
 }
