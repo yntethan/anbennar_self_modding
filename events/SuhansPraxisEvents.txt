@@ -1100,7 +1100,7 @@ country_event = { #Bahra Visits Philosopohers
 	picture = RELIGION_eventPicture
 	
 	is_triggered_only = yes
-	
+		
 	option = {
 		name = suhans_praxis_events.26.a
 		
@@ -1535,6 +1535,56 @@ province_event = { #Ajeevas Academy
 			name =	ajeeva_academy
 			duration = -1
 		}
+	}
+}
+
+country_event = { #event manager
+	id = suhans_praxis_events.33
+	title = suhans_praxis_events.33.t
+	desc = suhans_praxis_events.33.d
+	picture = SHWEDAGON_PAGON_eventPicture
+	
+	hidden = yes
+	is_triggered_only = yes
+	
+	trigger = {
+		has_global_flag = bahra_wandering
+		religion_group = raheni
+		any_owned_province = {
+			region = shamakhad_region
+		}
+	}
+	
+	immediate = {
+		random_list = {
+			10 = {
+				country_event = {
+					id = suhans_praxis_events.24
+				}
+			}
+			20 = {
+				country_event = {
+					id = suhans_praxis_events.25
+				}
+			}
+			20 = {
+				country_event = {
+					id = suhans_praxis_events.26
+				}
+			}
+			20 = {
+				country_event = {
+					id = suhans_praxis_events.27
+				}
+			}
+			20 = {
+				
+			}
+		}
+	}
+	
+	option = {
+		name = suhans_praxis_events.33.a
 	}
 }
 	

@@ -7275,6 +7275,7 @@ on_bi_yearly_pulse = {
 		diggy.406 #dwarovar-marrhold tunnel maintenance
 		flavour_ordstun.99 #arg-ordstun roughness manager
 		rahen.99 #Suhanic Reformation event manager
+		suhans_praxis_events.33 #suhans followers event manager
 		yanszin.0 #Yanszin pulses
 		the_hunt_events.100 #tolerance privilege
 		the_hunt_events.101 #tolerance privilege monsters
@@ -8149,22 +8150,6 @@ on_bi_yearly_pulse_4 = {
 			}
 		}
 		country_event = { id = flavour_birsartanses.7 }
-	}
-	
-	if = {
-		limit = {
-			has_global_flag = bahra_wandering
-			religion_group = raheni
-			any_owned_province = {
-				region = shamakhad_region
-			}
-		}
-		random_events = {
-			100 = suhans_praxis_events.24
-			200 = suhans_praxis_events.25
-			200 = suhans_praxis_events.26
-			200 = suhans_praxis_events.27
-		}
 	}
 
 	events = {
