@@ -237,6 +237,7 @@ country_event = { #Followers Gather
 	picture = PIETY_eventPicture
 	
 	is_triggered_only = yes
+	fire_only_once = yes
 	
 	immediate = {
 		hidden_effect = {
@@ -254,7 +255,78 @@ country_event = { #Followers Gather
 					}
 				}
 			}
-			
+			else_if = {
+				limit = {
+					rahen_superregion = { 
+						any_country = {
+							religion = high_philosophy
+							capital_scope = {
+								region = shamakhad_region
+								region = dhujat_region
+								area = ghattub_area
+								area = babhaghama_area
+								area = north_ghankeden_area
+							}
+						}
+					}
+				}
+				rahen_superregion = {
+					random_country = {
+						limit = {
+							religion = suhans_praxis
+							capital_scope = {
+								OR = {
+									region = shamakhad_region
+									region = dhujat_region
+									area = ghattub_area
+									area = babhaghama_area
+									area = north_ghankeden_area
+								}
+							}
+						}
+						country_event = { 
+							id = suhans_praxis_events.9 
+						}
+					}
+				}
+			}
+			else_if = {
+				limit = {
+					rahen_superregion = {
+						any_country = {
+								religion = high_philosophy
+								capital_scope = {
+									OR = {
+										region = shamakhad_region
+										region = dhujat_region
+										area = ghattub_area
+										area = babhaghama_area
+										area = north_ghankeden_area
+									}
+								}
+							}
+						}
+					}
+				rahen_superregion = {
+					random_country = {
+						limit = {
+							religion = high_philosophy
+							capital_scope = {
+								OR = {
+									region = shamakhad_region
+									region = dhujat_region
+									area = ghattub_area
+									area = babhaghama_area
+									area = north_ghankeden_area
+								}
+							}
+						}
+						country_event = {
+							id = suhans_praxis_events.9 
+						}
+					}
+				}
+			}
 			4420 = { # Sramaya
 				province_event = {
 					id = suhans_praxis_events.28
@@ -289,6 +361,258 @@ country_event = { #Followers Gather
 
 ######### Bahra journey - Command alive (events 9-16 reserved)
 
+country_event = { #Bahra Goes North Following Suhan's Death
+	id = suhans_praxis_events.9
+	title = suhans_praxis_events.9.t
+	desc = suhans_praxis_events.9.d
+	picture = RELIGIOUS_CONVERSION_eventPicture
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	immediate = {
+		hidden_effect = {
+			R62 = {
+				if = {
+					limit = {
+						is_at_war = yes
+						any_enemy_country = { religion = suhans_praxis }
+					}
+				random_enemy_country = {
+						limit = { religion = suhans_praxis }
+						country_event = {
+							id = suhans_praxis_events.10
+							days = 90
+						}
+					}
+				}
+				else_if = {
+					limit = {
+						any_neighbor_country = {
+							religion = suhans_praxis
+						}
+					}
+					random_neighbor_country = {
+						limit = { religion = suhans_praxis }
+						country_event = {
+							id = suhans_praxis_events.10
+							days = 90
+						}
+					}
+				}
+				else_if = {
+					limit = {
+						rahen_superregion = {
+							any_country = {
+								capital_scope = {
+									OR = {
+										region = shamakhad_region
+										region = dhujat_region
+										area = ghattub_area
+										area = babhaghama_area
+										area = north_ghankeden_area
+									}
+									religion = suhans_praxis
+								}
+							}
+						}
+					}
+					rahen_superregion = {
+						random_country = {
+							limit = {
+								capital_scope = {
+									OR = {
+										region = shamakhad_region
+										region = dhujat_region
+										area = ghattub_area
+										area = babhaghama_area
+										area = north_ghankeden_area
+									}
+									religion = suhans_praxis
+								}
+							}
+							country_event = {
+								id = suhans_praxis_events.10
+								days = 90
+							}
+						}
+					}	
+				}
+				else_if = {
+					limit = { 
+						is_at_war = yes
+						any_enemy_country = { religion = high_philosophy }
+					}
+					random_enemy_country = {
+						limit = { religion = high_philosophy }
+						country_event = {
+							id = suhans_praxis_events.10
+							days = 90
+						}
+					}
+				}
+				else_if = {
+					limit = {
+						any_neighbor_country = {
+							religion = high_philosophy
+						}
+					}
+					random_neighbor_country = {
+						limit = { religion = high_philosophy }
+						country_event = {
+							id = suhans_praxis_events.10
+							days = 90
+						}
+					}
+				}
+				else_if = {
+					limit = {
+						rahen_superregion = {
+							any_country = {
+								capital_scope = {
+									OR = {
+										region = shamakhad_region
+										region = dhujat_region
+										area = ghattub_area
+										area = babhaghama_area
+										area = north_ghankeden_area
+									}
+									religion = high_philosophy
+								}
+							}
+						}
+					}
+					rahen_superregion = {
+						random_country = {
+							limit = {
+								capital_scope = {
+									OR = {
+										region = shamakhad_region
+										region = dhujat_region
+										area = ghattub_area
+										area = babhaghama_area
+										area = north_ghankeden_area
+									}
+									religion = high_philosophy
+								}
+							}
+							country_event = {
+								id = suhans_praxis_events.10
+								days = 90
+							}
+						}
+					}
+				}
+			}
+		}
+	}
+
+	option = {
+		name = suhans_praxis_events.9.a
+
+		trigger = { religion = suhans_praxis }
+		add_church_power = 50
+		add_piety = 0.3
+	}
+
+	option = {
+		name = suhans_praxis_events.9.b
+
+		trigger = { religion = high_philosophy }
+		random_owned_province = {
+			limit = { religion = high_philosophy }
+			change_religion = suhans_praxis
+		}
+		add_piety = 0.3
+	}
+}
+
+country_event = {
+	id = suhans_praxis_events.10 #Bahra founds his merc company
+	title = suhans_praxis_events.10.t
+	desc = suhans_praxis_events.10.d
+	picture = PIETY_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = suhans_praxis_event.10.a
+		trigger = { 
+			is_at_war = yes 
+			any_enemy_country = {
+				religion = suhans_praxis
+			}
+		}
+	}
+
+	option = {
+		name = suhans_praxis_events.10.a #Suhan's Praxis: Free mercs!
+		trigger = { religion = suhans_praxis }
+		set_country_flag = bahra_employed
+		ai_chance = {
+			factor = 100
+		}
+	}
+
+	option = {
+		name = suhans_praxis_events.10.b #Player Only: refuse to convert to get mercs. Ends the events
+		trigger = { religion = high_philosophy }
+		clr_global_flag = bahra_wandering
+		ai_chance = {
+			factor = 0
+		}
+	}
+
+	option = {
+		name = suhans_praxis_events.10.c #High Philosophy: convert and get mercs
+		trigger = { religion = high_philosophy }
+		change_religion = suhans_praxis
+		add_stability = -1
+		add_prestige = -50
+		set_country_flag = bahra_employed
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+
+country_event = {
+	id = suhans_praxis_events.11 #Bahra arrives as a merc leader
+	title = suhans_praxis_events.11.t
+	desc = suhans_praxis_events.11.d
+	picture = PIETY_eventPicture
+
+	is_triggered_only = yes
+	trigger = {
+		has_global_flag = bahra_unemployed
+		religion = suhans_praxis
+		war_with = R62
+	}
+	option = {
+		name = suhans_praxis_events.11.a
+		set_country_flag = bahra_employed #doesn't go anywhere yet
+		clr_global_flag = bahra_unemployed #doesn't get set yet
+	}
+}
+
+# country_event = { #Final Paradigm Declared (Command Exists)
+# 	id = suhans_praxis_events.12
+# 	title = suhans_praxis_events.12.t
+# 	desc = suhans_praxis_events.12.d
+# 	picture = PIETY_eventPicture
+# 	is_triggered_only = yes
+# 	fire_only_once = yes
+
+# 	trigger = {
+# 			had_global_flag = {
+# 			flag = bahra_wandering
+# 			days = 3200
+
+# 		}
+		
+# 	}
+# }
+
 
 
 ######### Bahra journey - Command dead
@@ -317,7 +641,7 @@ province_event = { #Journey North to Sharaajaghal
 	option = {
 		name = suhans_praxis_events.17.a
 		
-		add_piety = 0.30
+		owner = { add_piety = 0.30 }
 		4485 = {
 			change_religion = suhans_praxis
 		}
@@ -330,10 +654,12 @@ province_event = { #Journey North to Sharaajaghal
 	option = {
 		name = suhans_praxis_events.17.b
 		
-		add_mil_power = 25
-		add_estate_loyalty = {
-			estate = estate_uppercastes
-			loyalty = 10
+		owner = {
+			add_mil_power = 25
+			add_estate_loyalty = {
+				estate = estate_uppercastes
+				loyalty = 10
+			}
 		}
 		
 		ai_chance = {
@@ -371,8 +697,7 @@ province_event = { #Journey North to Sarnavan
 	
 	option = {
 		name = suhans_praxis_events.18.a
-		
-		add_piety = 0.30
+		owner = { add_piety = 0.30 }
 		4510 = {
 			change_religion = suhans_praxis
 		}
@@ -385,10 +710,12 @@ province_event = { #Journey North to Sarnavan
 	option = {
 		name = suhans_praxis_events.18.b
 		
-		add_mil_power = 25
-		add_estate_loyalty = {
-			estate = estate_uppercastes
-			loyalty = 10
+		owner = { 
+			add_mil_power = 25
+			add_estate_loyalty = {
+				estate = estate_uppercastes
+				loyalty = 10
+			}
 		}
 		
 		ai_chance = {
@@ -441,7 +768,6 @@ country_event = { #Ruin Kingdoms Tour
 				devastation = 0.1
 			}
 			area = {
-				type = all
 				limit = {
 					owned_by = ROOT
 				}
@@ -465,7 +791,6 @@ country_event = { #Ruin Kingdoms Tour
 				region = shamakhad_region
 			}
 			area = {
-				type = all
 				limit = {
 					owned_by = ROOT
 				}
@@ -562,7 +887,7 @@ country_event = { #Final Paradigm
 				factor = 20
 				OR = {
 					religion = suhans_praxis
-					region = high_philosophy
+					religion = high_philosophy
 				}
 				NOT = { total_development = 300 }
 			}
@@ -596,7 +921,7 @@ country_event = { #Final Paradigm
 				factor = 0
 				OR = {
 					religion = suhans_praxis
-					region = high_philosophy
+					religion = high_philosophy
 				}
 				NOT = { total_development = 300 }
 			}
@@ -680,19 +1005,21 @@ province_event = { #Final Paradigm Declaration
 			factor = 20
 			modifier = {
 				factor = 20
-				OR = {
-					religion = suhans_praxis
-					region = high_philosophy
+				owner = {
+					OR = {
+						religion = suhans_praxis
+						religion = high_philosophy
+					}
+					NOT = { total_development = 300 }
 				}
-				NOT = { total_development = 300 }
 			}
 			modifier = {
 				factor = 5
-				has_country_flag = bahra_friendly
+				owner = { has_country_flag = bahra_friendly }
 			}
 			modifier = {
 				factor = 0.2
-				has_country_flag = bahra_enemy
+				owner = { has_country_flag = bahra_enemy }
 			}
 		}
 	}
@@ -711,11 +1038,13 @@ province_event = { #Final Paradigm Declaration
 			factor = 75
 			modifier = {
 				factor = 0
-				OR = {
-					religion = suhans_praxis
-					region = high_philosophy
+				owner = {
+					OR = {
+						religion = suhans_praxis
+						religion = high_philosophy
+					}
+					NOT = { total_development = 300 }
 				}
-				NOT = { total_development = 300 }
 			}
 		}
 	}
@@ -1442,10 +1771,10 @@ province_event = { #Agitating in Sarhal
 			religion = suhans_praxis
 		}
 		
-		add_claim = ajeeva_beneficient
+		add_claim = event_target:ajeeva_beneficient
 		
 		hidden_effect = {
-			ajeeva_beneficient = {
+			event_target:ajeeva_beneficient = {
 				country_event = {
 					id = suhans_praxis_events.30
 					days = 1
@@ -1491,13 +1820,15 @@ province_event = { #Return to Rahen
 	option = {
 		name = suhans_praxis_events.31.a
 		
-		hire_advisor = {
-			type = theologian
-			skill = 3
-			name = "Ajeeva"
-			cost_multiplier = 0.4
-			culture = sarniryabsad
-			religion = suhans_praxis
+		owner = {
+			hire_advisor = {
+				type = theologian
+				skill = 3
+				name = "Ajeeva"
+				cost_multiplier = 0.4
+				culture = sarniryabsad
+				religion = suhans_praxis
+			}
 		}
 	}
 	
@@ -1515,7 +1846,7 @@ province_event = { #Return to Rahen
 	option = {
 		name = suhans_praxis_events.31.c
 		
-		add_stability = 1
+		owner = { add_stability = 1 }
 	}
 }
 
