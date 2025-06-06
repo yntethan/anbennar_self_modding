@@ -6892,6 +6892,7 @@ on_yearly_pulse = {
 		lupulan_events.1006 #Sri Baginda
 		lupulan_events.1008 #Lord Of The Lupulan
 		flavour_arawkelin.103 #Arawkelin Soil Erosion check
+		suhans_praxis_events.20 #final paradigm
 
 		#BINSPLOSION
 		binsplosion_events.4
@@ -7384,6 +7385,7 @@ on_bi_yearly_pulse = {
 		diggy.406 #dwarovar-marrhold tunnel maintenance
 		flavour_ordstun.99 #arg-ordstun roughness manager
 		rahen.99 #Suhanic Reformation event manager
+		suhans_praxis_events.33 #suhans followers event manager
 		yanszin.0 #Yanszin pulses
 		the_hunt_events.100 #tolerance privilege
 		the_hunt_events.101 #tolerance privilege monsters
