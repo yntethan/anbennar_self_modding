@@ -25,6 +25,17 @@
  suhans_praxis_events.8.a:0 ""
  suhans_praxis_events.8.b:0 ""
  suhans_praxis_events.9.t:0 ""
+
+ suhans_praxis_events.16.t: "Post Final Paradigm Military Aid"
+ suhans_praxis_events.16.desc: " "
+ suhans_praxis_events.16.a: "Accept"
+ suhans_praxis_events.16.b: "Embrace"
+ suhans_praxis_events.16.b.tt: "Declaring war on §YThe Command§! will grant us access to §RBahra’s company§! and following bonus:"
+
+ suhans_praxis_events.36.t: "Bhara Join the Fight!"
+ suhans_praxis_events.36.desc: " "
+ suhans_praxis_events.36.a: "Neat"
+
  
  
  #modifiers
@@ -39,5 +50,7 @@
  debated_nature5:0 "Nature Debated"
  debated_nature6:0 "Nature Debated"
  debated_nature7:0 "Nature Debated"
+ bahra_military_aid:0 "Military Aid"
+ bahra_got_casus_vs_command:0 "Kobold clerk is looking at you"
  #war name
  VISVATMAYUDH:0 "Visvatmayudh"

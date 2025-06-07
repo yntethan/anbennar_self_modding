@@ -7459,6 +7459,9 @@ on_war_declaration_effect = {
 	country_event = {
 		id = suhans_praxis_events.11
 	}
+	country_event = {
+		id = suhans_praxis_events.36
+	}
 }
 
 remove_all_age_of_discovery_modifiers = {

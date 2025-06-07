@@ -3399,6 +3399,13 @@ lively_thological_discussion = {
 	local_unrest = -5
 	prestige = 1
 }
+bahra_got_casus_vs_command = {
+
+}
+bahra_military_aid = {
+	infantry_cost = -0.1
+	province_warscore_cost = -0.05
+}
 
 bahra_tolerance = {
 	tolerance_own = 1
