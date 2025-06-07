@@ -586,6 +586,7 @@ country_event = {
 		has_global_flag = bahra_unemployed
 		religion = suhans_praxis
 		war_with = R62
+		NOT = { has_global_flag = paradigm_happened }
 	}
 	option = {
 		name = suhans_praxis_events.11.a
@@ -620,6 +621,9 @@ country_event = { #Final Paradigm Declared (Command Exists)
 	}
 	option = {
 		name = suhans_praxis_events.12.a
+		hidden_effect = {
+			set_global_flag = paradigm_happened
+		}
 	}
 	
 }
@@ -725,10 +729,120 @@ country_event = { #All Suhan's Praxis countries offered to become Final Paradigm
 	}
 }
 
-country_event = {
+country_event = { #Post Final Paradigm Military Aid
 	id = suhans_praxis_events.16
-}
+	title = suhans_praxis_events.16.t
+	desc = suhans_praxis_events.16.desc
+	picture = PIETY_eventPicture
+	
+	is_triggered_only = yes
 
+	trigger = {
+		has_global_flag = paradigm_happened
+		has_global_flag = bahra_unemployed
+		OR = {
+			AND = {
+				religion = suhans_praxis
+				any_neighbor_country = {
+					tag = R62
+				}
+			}
+			AND = {
+				religion = high_philosophy
+				NOT = {
+					any_country = {
+						capital_scope = {
+							superregion = rahen_superregion
+						}
+						religion = high_philosophy
+						military_strength = {
+							who = ROOT
+							value = 1.0
+						}
+					}
+				}
+			}
+		}
+	}
+
+	option = { #Accept
+		name = suhans_praxis_events.16.a
+		
+		add_casus_belli = {
+			type = cb_world_crusade
+			months = 12
+			target = R62
+		}
+
+		ai_chance = {
+			factor = 40 #base 40% chance
+			modifier = {
+				factor = 0 #never for Bhuvauri
+				tag = R38
+			}
+			modifier = {
+				factor = 5
+				religion = high_philosophy
+			}
+		}
+	}
+
+	option = { #Embrace
+		name = suhans_praxis_events.16.b
+
+		if = {
+			limit = {
+				religion = high_philosophy
+			}
+			change_religion = suhans_praxis
+		}
+		set_religious_school = {
+			group = raheni
+			school = final_paradigm_school
+		}
+		
+		add_mil_power = -25
+		kill_leader = {
+			type = general
+		}
+		
+		add_casus_belli = {
+			type = cb_world_crusade
+			months = 12
+			target = R62
+		}
+		add_country_modifier = {
+			name = bahra_got_casus_vs_command
+			duration = 365
+			hidden = yes
+		}
+		custom_tooltip = suhans_praxis_events.16.b.tt
+		tooltip = {
+			add_country_modifier = {
+				name = bahra_military_aid
+				duration = 1825
+			}
+		}
+		hidden_effect = {
+			set_country_flag = bahra_employed
+			clr_global_flag = bahra_unemployed
+		}
+		ai_chance = {
+			factor = 60 #base 60% chance
+			modifier = {
+				factor = 6 
+				ruler_has_personality = conqueror_personality
+			}
+			modifier = {
+				factor = 0
+				OR = {
+					ruler_has_personality = zealot_personality
+					ruler_has_personality = craven_personality
+				}
+			}
+		}
+	}
+}
 
 
 ######### Bahra journey - Command dead
@@ -2065,3 +2179,30 @@ country_event = {
 		set_global_flag = bahra_unemployed
 	}
 }
+#On war declared with millitary aid from Bahar
+country_event = {
+	id = suhans_praxis_events.36
+	title = suhans_praxis_events.36.t
+	desc = suhans_praxis_events.36.d
+	picture = SHWEDAGON_PAGON_eventPicture
+
+	is_triggered_only = yes
+
+	trigger = {
+		has_country_flag = bahra_employed
+		has_country_modifier = bahra_got_casus_vs_command
+		is_in_war = {
+			defender_leader = R62
+		}
+	}
+
+	option = {
+		name = suhans_praxis_events.36.a
+
+		add_country_modifier = {
+			name = bahra_military_aid
+			duration = 1825
+		}
+	}
+}
+
