@@ -2056,10 +2056,6 @@ cb_world_crusade = {
 			cb_on_religious_enemies = yes
 			has_country_flag = enabled_great_holy_war_cb
 			has_country_modifier = temporary_world_crusade
-			AND = {
-				FROM = { has_country_modifier = bahra_got_casus_vs_command }
-				tag = R62
-			}
 #			AND = {
 #				FROM = { religion_group = pagan }
 #				OR = {
@@ -2070,6 +2066,13 @@ cb_world_crusade = {
 #			}
 		}
 	}
+
+	war_goal = superiority_world_crusade
+}
+cb_bhara_crusade = {
+	valid_for_subject = no
+	holy_war = yes #Anbennar
+	is_triggered_only = yes
 
 	war_goal = superiority_world_crusade
 }

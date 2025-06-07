@@ -769,7 +769,7 @@ country_event = { #Post Final Paradigm Military Aid
 		name = suhans_praxis_events.16.a
 		
 		add_casus_belli = {
-			type = cb_world_crusade
+			type = cb_bhara_crusade
 			months = 12
 			target = R62
 		}
@@ -807,7 +807,7 @@ country_event = { #Post Final Paradigm Military Aid
 		}
 		
 		add_casus_belli = {
-			type = cb_world_crusade
+			type = cb_bhara_crusade
 			months = 12
 			target = R62
 		}
