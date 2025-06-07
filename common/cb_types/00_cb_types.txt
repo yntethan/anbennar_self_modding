@@ -1938,6 +1938,7 @@ cb_world_crusade = {
 					has_global_flag = B38_elikhetist_enlightenment_flag
 				}
 			}
+			has_country_modifier = bahra_got_casus_vs_command
 			has_country_modifier = temporary_world_crusade
 		}
 		NOT = { has_ruler_flag = xhazob_patron }
@@ -1962,6 +1963,13 @@ cb_world_crusade = {
 #			}
 		}
 	}
+
+	war_goal = superiority_world_crusade
+}
+cb_bhara_crusade = {
+	valid_for_subject = no
+	holy_war = yes #Anbennar
+	is_triggered_only = yes
 
 	war_goal = superiority_world_crusade
 }

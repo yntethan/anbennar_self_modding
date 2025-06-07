@@ -3473,6 +3473,13 @@ lively_thological_discussion = {
 	local_unrest = -5
 	prestige = 1
 }
+bahra_got_casus_vs_command = {
+
+}
+bahra_military_aid = {
+	infantry_cost = -0.1
+	province_warscore_cost = -0.05
+}
 
 bahra_tolerance = {
 	tolerance_own = 1
@@ -3499,6 +3506,11 @@ bahra_heroes = {
 bahra_no_heroes = {
 	adventurers_loyalty_modifier = -0.1
 	core_creation = -0.05
+}
+
+bahra_legacy = {
+	land_morale = 0.15
+	recover_army_morale_speed = 0.20
 }
 
 ajeeva_academy = {
