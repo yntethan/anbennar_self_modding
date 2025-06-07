@@ -555,9 +555,8 @@ country_event = {
 	}
 
 	option = {
-		name = suhans_praxis_events.10.b #Player Only: refuse to convert to get mercs. Ends the events
+		name = suhans_praxis_events.10.b #Player Only: refuse to convert to get mercs.
 		trigger = { religion = high_philosophy }
-		clr_global_flag = bahra_wandering
 		ai_chance = {
 			factor = 0
 		}
@@ -590,28 +589,91 @@ country_event = {
 	}
 	option = {
 		name = suhans_praxis_events.11.a
-		set_country_flag = bahra_employed #doesn't go anywhere yet
-		clr_global_flag = bahra_unemployed #doesn't get set yet
+		set_country_flag = bahra_employed 
+		clr_global_flag = bahra_unemployed 
 	}
 }
 
-# country_event = { #Final Paradigm Declared (Command Exists)
-# 	id = suhans_praxis_events.12
-# 	title = suhans_praxis_events.12.t
-# 	desc = suhans_praxis_events.12.d
-# 	picture = PIETY_eventPicture
-# 	is_triggered_only = yes
-# 	fire_only_once = yes
+country_event = { #Final Paradigm Declared (Command Exists)
+	id = suhans_praxis_events.12
+	title = suhans_praxis_events.12.t
+	desc = suhans_praxis_events.12.d
+	picture = PIETY_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	major = yes
+	immediate = {
+		hidden_effect = {
+				every_known_country = {
+					limit = { religion = suhans_praxis }
+					country_event = { suhans_praxis_events.15 }
+				}
+			}
+		}
+	trigger = {
+		owns = 4630
+		exists = R62
+			had_global_flag = {
+			flag = bahra_wandering
+			days = 3200
+		}
+	}
+	option = {
+		name = suhans_praxis_events.12.a
+	}
+	
+}
 
-# 	trigger = {
-# 			had_global_flag = {
-# 			flag = bahra_wandering
-# 			days = 3200
+country_event = { #Bahra Dies at War
+	id = suhans_praxis_events.13
+	title = suhans_praxis_events.13.t
+	desc = suhans_praxis_events.13.d
+	picture = PIETY_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	major = yes
 
-# 		}
-		
-# 	}
-# }
+	trigger = {
+		religion = suhans_praxis
+		is_year = 1530
+		had_country_flag = {
+			flag = bahra_employed
+			days = 1000
+		}
+	}
+
+	option = {
+		name = suhans_praxis_events.13.a
+
+		clr_country_flag = bahra_employed
+		add_country_modifier = {
+			name = bahra_legacy
+			duration = 1095
+		}
+	}
+}
+
+country_event = { #Bahra Dies in Peace
+	id = suhans_praxis_events.14
+	title = suhans_praxis_events.14.t
+	desc = suhans_praxis_events.14.d
+	picture = PIETY_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	major = yes
+
+	trigger = {
+		owns = 4630
+		has_global_flag = bahra_unemployed
+		is_year = 1540
+	}
+
+	option = {
+		name = suhans_praxis_events.14.a
+
+		clr_global_flag = bahra_unemployed
+	}
+}
 
 
 
@@ -818,6 +880,7 @@ country_event = { #Final Paradigm
 	major = yes
 	
 	trigger = {
+		NOT = { exists = R62 }
 		owns = 4630 #Sarilavhan
 		had_global_flag = {
 			flag = bahra_wandering
@@ -1918,4 +1981,26 @@ country_event = { #event manager
 		name = suhans_praxis_events.33.a
 	}
 }
-	
+
+#Bahra Merc Helper Events
+
+country_event = {
+	id = suhans_praxis_events.34
+	title = suhans_praxis_events.34.t
+	desc = suhans_praxis_events.34.d
+	picture = SHWEDAGON_PAGON_eventPicture
+
+	is_triggered_only = yes
+
+	trigger = {
+		has_country_flag = bahra_employed
+		is_at_war = no
+	}
+
+	option = {
+		name = suhans_praxis_events.34.a
+
+		clr_country_flag = bahra_employed
+		set_global_flag = bahra_unemployed
+	}
+}
