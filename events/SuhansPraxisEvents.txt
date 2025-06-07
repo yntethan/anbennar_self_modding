@@ -646,6 +646,13 @@ country_event = { #Bahra Dies at War
 		name = suhans_praxis_events.13.a
 
 		clr_country_flag = bahra_employed
+		if = {
+			limit = { any_hired_mercenary_company = { template = merc_banner_right_truth } }
+			random_hired_mercenary_company = {
+				limit = { template = merc_banner_right_truth }
+				disband_mercenary_company = THIS
+			}
+		}
 		add_country_modifier = {
 			name = bahra_legacy
 			duration = 1095
@@ -675,7 +682,7 @@ country_event = { #Bahra Dies in Peace
 	}
 }
 
-country_event = {
+country_event = { #All Suhan's Praxis countries offered to become Final Paradigm
 	id = suhans_praxis_events.15
 	title = suhans_praxis_events.15.t
 	desc = suhans_praxis_events.15.d
@@ -716,6 +723,10 @@ country_event = {
 			factor = 60
 		}
 	}
+}
+
+country_event = {
+	id = suhans_praxis_events.16
 }
 
 
@@ -2044,6 +2055,13 @@ country_event = {
 		name = suhans_praxis_events.34.a
 
 		clr_country_flag = bahra_employed
+		if = {
+			limit = { any_hired_mercenary_company = { template = merc_banner_right_truth } }
+			random_hired_mercenary_company = {
+				limit = { template = merc_banner_right_truth }
+				disband_mercenary_company = THIS
+			}
+		}
 		set_global_flag = bahra_unemployed
 	}
 }
