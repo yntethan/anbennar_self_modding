@@ -606,7 +606,7 @@ country_event = { #Final Paradigm Declared (Command Exists)
 		hidden_effect = {
 				every_known_country = {
 					limit = { religion = suhans_praxis }
-					country_event = { suhans_praxis_events.15 }
+					country_event = { id = suhans_praxis_events.15 }
 				}
 			}
 		}
@@ -672,6 +672,49 @@ country_event = { #Bahra Dies in Peace
 		name = suhans_praxis_events.14.a
 
 		clr_global_flag = bahra_unemployed
+	}
+}
+
+country_event = {
+	id = suhans_praxis_events.15
+	title = suhans_praxis_events.15.t
+	desc = suhans_praxis_events.15.d
+	picture = PIETY_eventPicture
+	is_triggered_only = yes
+
+	trigger = {
+		religion = suhans_praxis
+	}
+
+	option = { #change school
+		name = suhans_praxis_events.15.a
+		add_adm_power = -50
+		set_religious_school = {
+			group = raheni
+			school = final_paradigm_school
+		}
+		ai_chance = {
+			factor = 40 #base 40% chance
+			modifier = {
+				factor = 0 #never for Bhuvauri
+				tag = R38
+			}
+			modifier = {
+				factor = 6 #80% chance if capital in dhujat
+				capital_scope = {
+					region = dhujat_region
+				}
+			}
+		}
+		
+	}
+
+	option = { #dont
+		name = suhans_praxis_events.15.b
+		add_stability = 1
+		ai_chance = {
+			factor = 60
+		}
 	}
 }
 
