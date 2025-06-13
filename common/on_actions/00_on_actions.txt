@@ -9098,10 +9098,7 @@ on_yearly_pulse = {
 		empire_333.4 #333 empire merfolk migrating to Aelentir
 		empire_333.99 #333 empire Thraxis timer
 		flavour_gor_vazumbrog.781 # GV endless ledger pulse
-		suhans_praxis_events.13 #Bahra dies at war
-		suhans_praxis_events.14 #Bahra dies in peace
-		suhans_praxis_events.20 #final paradigm
-		suhans_praxis_events.16 #Bahra Military aid
+		suhans_praxis_events.37 #Bahra event manager
 
 		#BINSPLOSION
 		binsplosion_events.4

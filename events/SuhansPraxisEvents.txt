@@ -264,8 +264,8 @@ country_event = { #Followers Gather
 								region = shamakhad_region
 								region = dhujat_region
 								area = ghattub_area
-								area = babhaghama_area
-								area = north_ghankeden_area
+								area = babhagama_area
+								area = north_ghankheden_area
 							}
 						}
 					}
@@ -279,8 +279,8 @@ country_event = { #Followers Gather
 									region = shamakhad_region
 									region = dhujat_region
 									area = ghattub_area
-									area = babhaghama_area
-									area = north_ghankeden_area
+									area = babhagama_area
+									area = north_ghankheden_area
 								}
 							}
 						}
@@ -300,8 +300,8 @@ country_event = { #Followers Gather
 										region = shamakhad_region
 										region = dhujat_region
 										area = ghattub_area
-										area = babhaghama_area
-										area = north_ghankeden_area
+										area = babhagama_area
+										area = north_ghankheden_area
 									}
 								}
 							}
@@ -316,8 +316,8 @@ country_event = { #Followers Gather
 									region = shamakhad_region
 									region = dhujat_region
 									area = ghattub_area
-									area = babhaghama_area
-									area = north_ghankeden_area
+									area = babhagama_area
+									area = north_ghankheden_area
 								}
 							}
 						}
@@ -409,8 +409,8 @@ country_event = { #Bahra Goes North Following Suhan's Death
 										region = shamakhad_region
 										region = dhujat_region
 										area = ghattub_area
-										area = babhaghama_area
-										area = north_ghankeden_area
+										area = babhagama_area
+										area = north_ghankheden_area
 									}
 									religion = suhans_praxis
 								}
@@ -425,8 +425,8 @@ country_event = { #Bahra Goes North Following Suhan's Death
 										region = shamakhad_region
 										region = dhujat_region
 										area = ghattub_area
-										area = babhaghama_area
-										area = north_ghankeden_area
+										area = babhagama_area
+										area = north_ghankheden_area
 									}
 									religion = suhans_praxis
 								}
@@ -474,8 +474,8 @@ country_event = { #Bahra Goes North Following Suhan's Death
 										region = shamakhad_region
 										region = dhujat_region
 										area = ghattub_area
-										area = babhaghama_area
-										area = north_ghankeden_area
+										area = babhagama_area
+										area = north_ghankheden_area
 									}
 									religion = high_philosophy
 								}
@@ -490,8 +490,8 @@ country_event = { #Bahra Goes North Following Suhan's Death
 										region = shamakhad_region
 										region = dhujat_region
 										area = ghattub_area
-										area = babhaghama_area
-										area = north_ghankeden_area
+										area = babhagama_area
+										area = north_ghankheden_area
 									}
 									religion = high_philosophy
 								}
@@ -959,6 +959,8 @@ country_event = { #Ruin Kingdoms Tour
 	title = suhans_praxis_events.19.t
 	desc = suhans_praxis_events.19.d
 	picture = BUDDHA_eventPicture
+	
+	is_triggered_only = yes
 	
 	immediate = {
 		if = {
@@ -2100,7 +2102,7 @@ province_event = { #Ajeevas Academy
 	}
 }
 
-country_event = { #event manager
+country_event = { #event manager bahras travel events
 	id = suhans_praxis_events.33
 	title = suhans_praxis_events.33.t
 	desc = suhans_praxis_events.33.d
@@ -2206,3 +2208,105 @@ country_event = {
 	}
 }
 
+country_event = { #event manager final paradigm etc
+	id = suhans_praxis_events.37
+	title = suhans_praxis_events.37.t
+	desc = suhans_praxis_events.37.d
+	picture = SHWEDAGON_PAGON_eventPicture
+	
+	hidden = yes
+	is_triggered_only = yes
+	
+	trigger = {
+		NOT = { is_year = 1600 }
+		religion_group = raheni
+	}
+	
+	immediate = {
+		if = {
+			limit = {
+				owns = 4630
+				exists = R62
+				had_global_flag = {
+					flag = bahra_wandering
+					days = 3200
+				}
+			}
+			country_event = {
+				id = suhans_praxis_events.12
+			}
+		}
+		if = {
+			limit = {
+				NOT = { exists = R62 }
+				owns = 4630 #Sarilavhan
+				had_global_flag = {
+					flag = bahra_wandering
+					days = 3200
+				}
+			}
+			country_event = {
+				id = suhans_praxis_events.20
+			}
+		}
+		if = {
+			limit = {
+				religion = suhans_praxis
+				is_year = 1530
+				had_country_flag = {
+					flag = bahra_employed
+					days = 1000
+				}
+			}
+			country_event = {
+				id = suhans_praxis_events.13
+			}
+		}
+		if = {
+			limit = {
+				owns = 4630
+				has_global_flag = bahra_unemployed
+				is_year = 1540
+			}
+			country_event = {
+				id = suhans_praxis_events.14
+			}
+		}
+		if = {
+			limit = {
+				has_global_flag = paradigm_happened
+				has_global_flag = bahra_unemployed
+				OR = {
+					AND = {
+						religion = suhans_praxis
+						any_neighbor_country = {
+							tag = R62
+						}
+					}
+					AND = {
+						religion = high_philosophy
+						NOT = {
+							any_country = {
+								capital_scope = {
+									superregion = rahen_superregion
+								}
+								religion = high_philosophy
+								military_strength = {
+									who = ROOT
+									value = 1.0
+								}
+							}
+						}
+					}
+				}	
+			}
+			country_event = {
+				id = suhans_praxis_events.16
+			}
+		}
+	}
+	
+	option = {
+		name = suhans_praxis_events.37.a
+	}
+}
