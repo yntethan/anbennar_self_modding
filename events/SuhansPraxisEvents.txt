@@ -257,73 +257,65 @@ country_event = { #Followers Gather
 			}
 			else_if = {
 				limit = {
-					rahen_superregion = { 
-						any_known_country = {
-							religion = high_philosophy
-							capital_scope = {
+					any_known_country = {
+						religion = high_philosophy
+						capital_scope = {
+							region = shamakhad_region
+							region = dhujat_region
+							area = ghattub_area
+							area = babhagama_area
+							area = north_ghankedhen_area
+						}
+					}
+				}
+				random_country = {
+					limit = {
+						religion = suhans_praxis
+						capital_scope = {
+							OR = {
 								region = shamakhad_region
 								region = dhujat_region
 								area = ghattub_area
 								area = babhagama_area
-								area = north_ghankheden_area
+								area = north_ghankedhen_area
 							}
 						}
 					}
-				}
-				rahen_superregion = {
-					random_country = {
-						limit = {
-							religion = suhans_praxis
-							capital_scope = {
-								OR = {
-									region = shamakhad_region
-									region = dhujat_region
-									area = ghattub_area
-									area = babhagama_area
-									area = north_ghankheden_area
-								}
-							}
-						}
-						country_event = { 
-							id = suhans_praxis_events.9 
-						}
+					country_event = { 
+						id = suhans_praxis_events.9 
 					}
 				}
 			}
 			else_if = {
 				limit = {
-					rahen_superregion = {
-						any_known_country = {
-								religion = high_philosophy
-								capital_scope = {
-									OR = {
-										region = shamakhad_region
-										region = dhujat_region
-										area = ghattub_area
-										area = babhagama_area
-										area = north_ghankheden_area
-									}
-								}
+					any_known_country = {
+						religion = high_philosophy
+						capital_scope = {
+							OR = {
+								region = shamakhad_region
+								region = dhujat_region
+								area = ghattub_area
+								area = babhagama_area
+								area = north_ghankedhen_area
 							}
 						}
 					}
-				rahen_superregion = {
-					random_country = {
-						limit = {
-							religion = high_philosophy
-							capital_scope = {
-								OR = {
-									region = shamakhad_region
-									region = dhujat_region
-									area = ghattub_area
-									area = babhagama_area
-									area = north_ghankheden_area
-								}
+				}
+				random_country = {
+					limit = {
+						religion = high_philosophy
+						capital_scope = {
+							OR = {
+								region = shamakhad_region
+								region = dhujat_region
+								area = ghattub_area
+								area = babhagama_area
+								area = north_ghankedhen_area
 							}
 						}
-						country_event = {
-							id = suhans_praxis_events.9 
-						}
+					}
+					country_event = {
+						id = suhans_praxis_events.9 
 					}
 				}
 			}
@@ -402,39 +394,35 @@ country_event = { #Bahra Goes North Following Suhan's Death
 				}
 				else_if = {
 					limit = {
-						rahen_superregion = {
-							any_known_country = {
-								capital_scope = {
-									OR = {
-										region = shamakhad_region
-										region = dhujat_region
-										area = ghattub_area
-										area = babhagama_area
-										area = north_ghankheden_area
-									}
-									religion = suhans_praxis
+						any_known_country = {
+							capital_scope = {
+								OR = {
+									region = shamakhad_region
+									region = dhujat_region
+									area = ghattub_area
+									area = babhagama_area
+									area = north_ghankedhen_area
 								}
+								religion = suhans_praxis
 							}
 						}
 					}
-					rahen_superregion = {
-						random_country = {
-							limit = {
-								capital_scope = {
-									OR = {
-										region = shamakhad_region
-										region = dhujat_region
-										area = ghattub_area
-										area = babhagama_area
-										area = north_ghankheden_area
-									}
-									religion = suhans_praxis
+					random_country = {
+						limit = {
+							capital_scope = {
+								OR = {
+									region = shamakhad_region
+									region = dhujat_region
+									area = ghattub_area
+									area = babhagama_area
+									area = north_ghankedhen_area
 								}
+								religion = suhans_praxis
 							}
-							country_event = {
-								id = suhans_praxis_events.10
-								days = 90
-							}
+						}
+						country_event = {
+							id = suhans_praxis_events.10
+							days = 90
 						}
 					}	
 				}
@@ -467,39 +455,35 @@ country_event = { #Bahra Goes North Following Suhan's Death
 				}
 				else_if = {
 					limit = {
-						rahen_superregion = {
-							any_known_country = {
-								capital_scope = {
-									OR = {
-										region = shamakhad_region
-										region = dhujat_region
-										area = ghattub_area
-										area = babhagama_area
-										area = north_ghankheden_area
-									}
-									religion = high_philosophy
+						any_known_country = {
+							capital_scope = {
+								OR = {
+									region = shamakhad_region
+									region = dhujat_region
+									area = ghattub_area
+									area = babhagama_area
+									area = north_ghankedhen_area
 								}
+								religion = high_philosophy
 							}
 						}
 					}
-					rahen_superregion = {
-						random_country = {
-							limit = {
-								capital_scope = {
-									OR = {
-										region = shamakhad_region
-										region = dhujat_region
-										area = ghattub_area
-										area = babhagama_area
-										area = north_ghankheden_area
-									}
-									religion = high_philosophy
+					random_country = {
+						limit = {
+							capital_scope = {
+								OR = {
+									region = shamakhad_region
+									region = dhujat_region
+									area = ghattub_area
+									area = babhagama_area
+									area = north_ghankedhen_area
 								}
+								religion = high_philosophy
 							}
-							country_event = {
-								id = suhans_praxis_events.10
-								days = 90
-							}
+						}
+						country_event = {
+							id = suhans_praxis_events.10
+							days = 90
 						}
 					}
 				}
