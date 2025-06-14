@@ -2227,7 +2227,7 @@ country_event = { #event manager final paradigm etc
 		if = {
 			limit = {
 				owns = 4630
-				NOT = { had_global_flag = paradigm_happened }
+				NOT = { has_global_flag = paradigm_happened }
 				exists = R62
 				had_global_flag = {
 					flag = bahra_wandering
@@ -2238,11 +2238,11 @@ country_event = { #event manager final paradigm etc
 				id = suhans_praxis_events.12
 			}
 		}
-		if_else = {
+		else_if = {
 			limit = {
 				NOT = { exists = R62 }
 				owns = 4630 #Sarilavhan
-				NOT = { had_global_flag = paradigm_happened }
+				NOT = { has_global_flag = paradigm_happened }
 				had_global_flag = {
 					flag = bahra_wandering
 					days = 3200
@@ -2252,7 +2252,7 @@ country_event = { #event manager final paradigm etc
 				id = suhans_praxis_events.20
 			}
 		}
-		if_else = {
+		else_if = {
 			limit = {
 				religion = suhans_praxis
 				is_year = 1530
@@ -2265,7 +2265,7 @@ country_event = { #event manager final paradigm etc
 				id = suhans_praxis_events.13
 			}
 		}
-		if_else = {
+		else_if = {
 			limit = {
 				owns = 4630
 				has_global_flag = bahra_unemployed
@@ -2275,7 +2275,7 @@ country_event = { #event manager final paradigm etc
 				id = suhans_praxis_events.14
 			}
 		}
-		if_else = {
+		else_if = {
 			limit = {
 				has_global_flag = paradigm_happened
 				has_global_flag = bahra_unemployed
