@@ -268,7 +268,7 @@ country_event = { #Followers Gather
 						}
 					}
 				}
-				random_country = {
+				random_known_country = {
 					limit = {
 						religion = suhans_praxis
 						capital_scope = {
@@ -301,7 +301,7 @@ country_event = { #Followers Gather
 						}
 					}
 				}
-				random_country = {
+				random_known_country = {
 					limit = {
 						religion = high_philosophy
 						capital_scope = {
@@ -407,7 +407,7 @@ country_event = { #Bahra Goes North Following Suhan's Death
 							}
 						}
 					}
-					random_country = {
+					random_known_country = {
 						limit = {
 							capital_scope = {
 								OR = {
@@ -468,7 +468,7 @@ country_event = { #Bahra Goes North Following Suhan's Death
 							}
 						}
 					}
-					random_country = {
+					random_known_country = {
 						limit = {
 							capital_scope = {
 								OR = {
