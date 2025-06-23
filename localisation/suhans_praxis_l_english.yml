@@ -24,7 +24,22 @@
  suhans_praxis_events.8.d:0 ""
  suhans_praxis_events.8.a:0 ""
  suhans_praxis_events.8.b:0 ""
- suhans_praxis_events.9.t:0 ""
+ suhans_praxis_events.9.t:0 "Bahra goes north following Suhan's death"
+
+ suhans_praxis_events.10.t:0 "Bahra founds his merc company"
+ suhans_praxis_events.10.a:0 "I'm already Suhan's Praxis. Free mercs!"
+ suhans_praxis_events.10.b:0 "Player Only: refuse to convert to get mercs."
+ suhans_praxis_events.10.c:0 "I'm High Philosophy, but willing to convert and get mercs"
+
+ suhans_praxis_events.11.t:0 "Bahra arrives as a mercenary leader"
+
+ suhans_praxis_events.12.t:0 "Final Paradigm Declared"
+
+ suhans_praxis_events.13.t:0 "Bahra dies at war"
+
+ suhans_praxis_events.14.t:0 "Bahra dies in peace"
+
+ suhans_praxis_events.15.t:0 "Convert to the Final Paradigm?"
 
  suhans_praxis_events.16.t: "Post Final Paradigm Military Aid"
  suhans_praxis_events.16.desc: " "
@@ -32,7 +47,7 @@
  suhans_praxis_events.16.b: "Embrace"
  suhans_praxis_events.16.b.tt: "Declaring war on §YThe Command§! will grant us access to §RBahra’s company§! and following bonus:"
 
- suhans_praxis_events.36.t: "Bhara Join the Fight!"
+ suhans_praxis_events.36.t: "Bahra Join the Fight!"
  suhans_praxis_events.36.desc: " "
  suhans_praxis_events.36.a: "Neat"
 
@@ -56,3 +71,5 @@
  VISVATMAYUDH:0 "Visvatmayudh"
  cb_bhara_crusade:0 "Great Holy War"
  cb_bhara_crusade_desc:0 "This world is blasphemous and corrupt; we must seek to cleanse this world of vice and sin!"
+ #tooltips
+ paradigm_conversion_tt "All Suhan's Praxis countries will get the opportunity to adopt the Final Paradigm school"
