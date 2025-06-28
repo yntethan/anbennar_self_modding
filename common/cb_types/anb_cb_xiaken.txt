@@ -121,3 +121,12 @@ cb_yuanszi_crusade = {
 
 	war_goal = yuanszi_crusade_superiority
 }
+
+#Suhans Praxis Final Paradigm
+cb_bhara_crusade = {
+	valid_for_subject = no
+	holy_war = yes #Anbennar
+	is_triggered_only = yes
+
+	war_goal = superiority_world_crusade
+}
