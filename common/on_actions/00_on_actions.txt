@@ -7187,11 +7187,10 @@ on_yearly_pulse = {
 		lupulan_events.1006 #Sri Baginda
 		lupulan_events.1008 #Lord Of The Lupulan
 		flavour_arawkelin.103 #Arawkelin Soil Erosion check
-		suhans_praxis_events.12 #final paradigm
-		suhans_praxis_events.13
+
+		suhans_praxis_events.13 #suhans followers
 		suhans_praxis_events.14
 		suhans_praxis_events.16
-		suhans_praxis_events.20 
 
 		#BINSPLOSION
 		binsplosion_events.4
