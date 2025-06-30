@@ -237,95 +237,11 @@ country_event = { #Followers Gather
 	picture = PIETY_eventPicture
 	
 	is_triggered_only = yes
-	fire_only_once = yes
 	
 	immediate = {
 		hidden_effect = {
-			set_global_flag = bahra_wandering
-			
-			if = {
-				limit = {
-					NOT = { exists = R62 }
-				}
-				4485 = { # Sharaajaghal
-					province_event = {
-						id = suhans_praxis_events.17
-						days = 60
-						random = 60
-					}
-				}
-			}
-			else_if = {
-				limit = {
-					any_known_country = {
-						religion = high_philosophy
-						capital_scope = {
-							OR = {
-								region = shamakhad_region
-								region = dhujat_region
-								area = ghattub_area
-								area = babhagama_area
-								area = north_ghankedhen_area
-							}
-						}
-					}
-				}
-				random_known_country = {
-					limit = {
-						religion = high_philosophy
-						capital_scope = {
-							OR = {
-								region = shamakhad_region
-								region = dhujat_region
-								area = ghattub_area
-								area = babhagama_area
-								area = north_ghankedhen_area
-							}
-						}
-					}
-					country_event = { 
-						id = suhans_praxis_events.9 
-					}
-				}
-			}
-			else_if = {
-				limit = {
-					any_known_country = {
-						religion = high_philosophy
-						capital_scope = {
-							OR = {
-								region = shamakhad_region
-								region = dhujat_region
-								area = ghattub_area
-								area = babhagama_area
-								area = north_ghankedhen_area
-							}
-						}
-					}
-				}
-				random_known_country = {
-					limit = {
-						religion = high_philosophy
-						capital_scope = {
-							OR = {
-								region = shamakhad_region
-								region = dhujat_region
-								area = ghattub_area
-								area = babhagama_area
-								area = north_ghankedhen_area
-							}
-						}
-					}
-					country_event = {
-						id = suhans_praxis_events.9 
-					}
-				}
-			}
-			4420 = { # Sramaya
-				province_event = {
-					id = suhans_praxis_events.28
-					days = 2555
-				}
+			country_event = {
+				id = suhans_praxis_events.37
 			}
 		}
 	}
@@ -581,8 +497,9 @@ country_event = { #Final Paradigm Declared (Command Exists)
 	major = yes
 	trigger = {
 		owns = 4630
+		NOT = { has_global_flag = paradigm_happened }
 		exists = R62
-			had_global_flag = {
+		had_global_flag = {
 			flag = bahra_wandering
 			days = 3200
 		}
@@ -839,7 +756,7 @@ province_event = { #Journey North to Sharaajaghal
 	is_triggered_only = yes
 	fire_only_once = yes
 	
-	immediate = {
+	after = {
 		hidden_effect = {
 			4510 = { #Sarnavan
 				province_event = {
@@ -949,6 +866,12 @@ country_event = { #Ruin Kingdoms Tour
 		if = {
 			limit = {
 				has_global_flag = bahra_wandering
+				NOT = {
+					had_global_flag = {
+						flag = bahra_wandering
+						days = 3500
+					}
+				}
 			}
 			hidden_effect = {
 				random_country = {
@@ -957,6 +880,20 @@ country_event = { #Ruin Kingdoms Tour
 							region = shamakhad_region
 						}
 						NOT = { has_country_modifier = monstrous_nation }
+						NOT = {
+							OR = {
+								any_owned_province = {
+									has_province_modifier = {
+										name = bahra_support
+									}
+								}
+								any_owned_province = {
+									has_province_modifier = {
+										name = bahra_administration
+									}
+								}
+							}
+						}
 					}
 					country_event = {
 						id = suhans_praxis_events.19
@@ -974,6 +911,13 @@ country_event = { #Ruin Kingdoms Tour
 			any_owned_province = {
 				region = shamakhad_region
 				devastation = 0.1
+			}
+			NOT = {
+				any_owned_province = {
+					has_province_modifier = {
+						name = bahra_support
+					}
+				}
 			}
 		}
 		
@@ -1000,6 +944,16 @@ country_event = { #Ruin Kingdoms Tour
 	
 	option = {
 		name = suhans_praxis_events.19.b
+		
+		trigger = {
+			NOT = {
+				any_owned_province = {
+					has_province_modifier = {
+						name = bahra_administration
+					}
+				}
+			}
+		}
 		
 		random_owned_province = {
 			limit = {
@@ -1035,6 +989,7 @@ country_event = { #Final Paradigm
 	trigger = {
 		NOT = { exists = R62 }
 		owns = 4630 #Sarilavhan
+		NOT = { has_global_flag = paradigm_happened }
 		had_global_flag = {
 			flag = bahra_wandering
 			days = 3200
@@ -1063,6 +1018,7 @@ country_event = { #Final Paradigm
 				}
 			}
 			set_global_flag = paradigm_happened
+			set_country_flag = final_paradigm_heard
 		}
 	}
 	
@@ -1180,6 +1136,18 @@ province_event = { #Final Paradigm Declaration
 	picture = REFORM_eventPicture
 	
 	is_triggered_only = yes
+	
+	trigger = {
+		NOT = {
+			has_country_flag = final_paradigm_heard
+		}
+	}
+	
+	immediate = {
+		hidden_effect = {
+			set_country_flag = final_paradigm_heard
+		}
+	}
 	
 	option = {
 		name = suhans_praxis_events.21.a
@@ -1367,15 +1335,6 @@ country_event = { #Bahra Visits Capital
 	
 	is_triggered_only = yes
 	
-	trigger = {
-		capital_scope = {
-			OR = {
-				region = shamakhad_region
-				region = dhujat_region
-			}
-		}
-	}
-	
 	option = {
 		name = suhans_praxis_events.24.a
 		
@@ -1404,25 +1363,21 @@ country_event = { #Bahra Visits Capital
 				has_heir = yes
 			}
 			random_list = {
-				20 = {
+				30 = {
 					change_heir_adm = 1
 				}
-				20 = {
-					change_heir_adm = 1
-					set_heir_religion = suhans_praxis
-				}
-				20 = {
+				30 = {
 					change_heir_dip = 1
 				}
-				20 = {
-					change_heir_dip = 1
-					set_heir_religion = suhans_praxis
-				}
-				20 = {
+				30 = {
 					change_heir_mil = 1
 				}
-				20 = {
-					change_heir_mil = 1
+			}
+			random_list = {
+				50 = {
+				
+				}
+				50 = {
 					set_heir_religion = suhans_praxis
 				}
 			}
@@ -1667,17 +1622,18 @@ country_event = { #Bahra Visits Philosopohers
 				duration = 3650
 			}
 		}
-			
-		random_owned_province = {
-			limit = {
-				region = shamakhad_region
-				NOT = {
-					religion_group = raheni
+		else = {	
+			random_owned_province = {
+				limit = {
+					region = shamakhad_region
+					NOT = {
+						religion_group = raheni
+					}
 				}
-			}
-			add_province_modifier = {
-				name = bahra_conversion
-				duration = 1825
+				add_province_modifier = {
+					name = bahra_conversion
+					duration = 1825
+				}
 			}
 		}
 		
@@ -1743,17 +1699,18 @@ country_event = { #Bahra Visits Philosopohers
 				duration = 3650
 			}
 		}
-			
-		random_owned_province = {
-			limit = {
-				region = shamakhad_region
-				NOT = {
-					religion_group = raheni
+		else = {	
+			random_owned_province = {
+				limit = {
+					region = shamakhad_region
+					NOT = {
+						religion_group = raheni
+					}
 				}
-			}
-			add_province_modifier = {
-				name = bahra_conversion
-				duration = 1825
+				add_province_modifier = {
+					name = bahra_conversion
+					duration = 1825
+				}
 			}
 		}
 		
@@ -1866,12 +1823,14 @@ province_event = { #From Sramaya Southwards
 	is_triggered_only = yes
 	fire_only_once = yes
 	
-	immediate = {
+	after = {
 		hidden_effect = {
 			set_global_flag = ajeeva_wandering
-			set_variable = {
-				which = ajeevaRevoltProgress
-				value = 1
+			4420 = {
+				set_variable = {
+					which = ajeevaRevoltProgress
+					value = 1
+				}
 			}
 			random_province = {
 				limit = {
@@ -1917,9 +1876,11 @@ province_event = { #Agitating in Sarhal
 	immediate = {
 		hidden_effect = {
 			set_province_flag = ajeeva_revolt
-			change_variable = {
-				which = ajeevaRevoltProgress
-				value = 1
+			4420 = {
+				change_variable = {
+					which = ajeevaRevoltProgress
+					value = 1
+				}
 			}
 			
 			random_country = {
@@ -1929,6 +1890,9 @@ province_event = { #Agitating in Sarhal
 						region = rahen_coast_region
 					}
 					religion_group = raheni
+					NOT = {
+						owns = ROOT
+					}
 				}
 				save_event_target_as = ajeeva_beneficient
 			}
@@ -1936,9 +1900,11 @@ province_event = { #Agitating in Sarhal
 			if = {
 				limit = {
 					NOT = {
-						check_variable = {
-							which = ajeevaRevoltProgress
-							value = 6
+						4420 = {
+							check_variable = {
+								which = ajeevaRevoltProgress
+								value = 6
+							}
 						}
 					}
 				}
@@ -1962,11 +1928,13 @@ province_event = { #Agitating in Sarhal
 					}
 				}
 			}
-			if = {
+			else = {
 				limit = {
-					check_variable = {
-						which = ajeevaRevoltProgress
-						value = 6
+					4420 = {
+						check_variable = {
+							which = ajeevaRevoltProgress
+							value = 6
+						}
 					}
 				}
 				4420 = {
@@ -1994,7 +1962,6 @@ province_event = { #Agitating in Sarhal
 			event_target:ajeeva_beneficient = {
 				country_event = {
 					id = suhans_praxis_events.30
-					days = 1
 				}
 			}
 		}
@@ -2106,6 +2073,14 @@ country_event = { #event manager bahras travel events
 	immediate = {
 		random_list = {
 			10 = {
+				trigger = {
+					capital_scope = {
+						OR = {
+							region = shamakhad_region
+							region = dhujat_region
+						}
+					}
+				}
 				country_event = {
 					id = suhans_praxis_events.24
 				}
@@ -2192,7 +2167,7 @@ country_event = {
 	}
 }
 
-country_event = { #event manager final paradigm etc
+country_event = { #hidden setup event
 	id = suhans_praxis_events.37
 	title = suhans_praxis_events.37.t
 	desc = suhans_praxis_events.37.d
@@ -2200,94 +2175,95 @@ country_event = { #event manager final paradigm etc
 	
 	hidden = yes
 	is_triggered_only = yes
-	
-	trigger = {
-		NOT = { is_year = 1600 }
-		religion_group = raheni
-	}
+	fire_only_once = yes
 	
 	immediate = {
-		if = {
-			limit = {
-				owns = 4630
-				NOT = { has_global_flag = paradigm_happened }
-				exists = R62
-				had_global_flag = {
-					flag = bahra_wandering
-					days = 3200
+		hidden_effect = {
+			set_global_flag = bahra_wandering
+			
+			if = {
+				limit = {
+					NOT = { exists = R62 }
 				}
-			}
-			country_event = {
-				id = suhans_praxis_events.12
-			}
-		}
-		else_if = {
-			limit = {
-				NOT = { exists = R62 }
-				owns = 4630 #Sarilavhan
-				NOT = { has_global_flag = paradigm_happened }
-				had_global_flag = {
-					flag = bahra_wandering
-					days = 3200
-				}
-			}
-			country_event = {
-				id = suhans_praxis_events.20
-			}
-		}
-		else_if = {
-			limit = {
-				religion = suhans_praxis
-				is_year = 1530
-				had_country_flag = {
-					flag = bahra_employed
-					days = 1000
-				}
-			}
-			country_event = {
-				id = suhans_praxis_events.13
-			}
-		}
-		else_if = {
-			limit = {
-				owns = 4630
-				has_global_flag = bahra_unemployed
-				is_year = 1540
-			}
-			country_event = {
-				id = suhans_praxis_events.14
-			}
-		}
-		else_if = {
-			limit = {
-				has_global_flag = paradigm_happened
-				has_global_flag = bahra_unemployed
-				OR = {
-					AND = {
-						religion = suhans_praxis
-						any_neighbor_country = {
-							tag = R62
-						}
+				4485 = { # Sharaajaghal
+					province_event = {
+						id = suhans_praxis_events.17
+						days = 60
+						random = 60
 					}
-					AND = {
+				}
+			}
+			else_if = {
+				limit = {
+					any_known_country = {
 						religion = high_philosophy
-						NOT = {
-							any_known_country = {
-								capital_scope = {
-									superregion = rahen_superregion
-								}
-								religion = high_philosophy
-								military_strength = {
-									who = ROOT
-									value = 1.0
-								}
+						capital_scope = {
+							OR = {
+								region = shamakhad_region
+								region = dhujat_region
+								area = ghattub_area
+								area = babhagama_area
+								area = north_ghankedhen_area
 							}
 						}
 					}
-				}	
+				}
+				random_known_country = {
+					limit = {
+						religion = high_philosophy
+						capital_scope = {
+							OR = {
+								region = shamakhad_region
+								region = dhujat_region
+								area = ghattub_area
+								area = babhagama_area
+								area = north_ghankedhen_area
+							}
+						}
+					}
+					country_event = { 
+						id = suhans_praxis_events.9 
+					}
+				}
 			}
-			country_event = {
-				id = suhans_praxis_events.16
+			else_if = {
+				limit = {
+					any_known_country = {
+						religion = high_philosophy
+						capital_scope = {
+							OR = {
+								region = shamakhad_region
+								region = dhujat_region
+								area = ghattub_area
+								area = babhagama_area
+								area = north_ghankedhen_area
+							}
+						}
+					}
+				}
+				random_known_country = {
+					limit = {
+						religion = high_philosophy
+						capital_scope = {
+							OR = {
+								region = shamakhad_region
+								region = dhujat_region
+								area = ghattub_area
+								area = babhagama_area
+								area = north_ghankedhen_area
+							}
+						}
+					}
+					country_event = {
+						id = suhans_praxis_events.9 
+					}
+				}
+			}
+			4420 = { # Sramaya
+				province_event = {
+					id = suhans_praxis_events.28
+					days = 2555
+				}
 			}
 		}
 	}
