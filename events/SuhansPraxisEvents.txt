@@ -996,7 +996,7 @@ country_event = { #Final Paradigm
 #		}
 #	}
 	
-	immediate = {
+	after = {
 		hidden_effect = {
 			4485 = {
 				province_event = {
@@ -1413,6 +1413,7 @@ country_event = { #Bahra Visits Capital
 	
 	option = {
 		name = suhans_praxis_events.24.f
+		highlight = yes
 		trigger = {
 			OR = {
 				caste_fluidity_is_fluid = yes
@@ -1420,7 +1421,10 @@ country_event = { #Bahra Visits Capital
 				ruler_has_personality = reformist_personality
 				ruler_has_personality = scholar_personality
 				ruler_has_personality = free_thinker_personality
-				has_country_flag = bahra_friendly
+				custom_trigger_tooltip = {
+					tooltip = bahra_friendly_tt
+					has_country_flag = bahra_friendly
+				}
 				religious_school = {
 					group = raheni
 					school = final_paradigm_school
