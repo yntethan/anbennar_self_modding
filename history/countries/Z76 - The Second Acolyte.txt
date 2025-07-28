@@ -1,7 +1,7 @@
 government = theocracy
 add_government_reform = black_acolyte_reform
 government_rank = 3
-primary_culture = black_demesner
+primary_culture = castanorian
 religion = regent_court
 technology_group = tech_cannorian
 capital = 840

@@ -7890,7 +7890,7 @@ new_acolyte_after_conquest_effect = {
 				cede_province = ROOT
 			}
 		}
-		release_with_religion_and_culture = { tag = Z75 religion = ROOT culture = black_demesner }
+		release_with_religion_and_culture = { tag = Z75 religion = ROOT culture = ROOT }
 		create_subject = {
 			subject_type = acolyte_dominion
 			subject = Z75
@@ -7927,7 +7927,7 @@ new_acolyte_after_conquest_effect = {
 				cede_province = ROOT
 			}
 		}
-		release_with_religion_and_culture = { tag = Z76 religion = ROOT culture = black_demesner }
+		release_with_religion_and_culture = { tag = Z76 religion = ROOT culture = ROOT }
 		create_subject = {
 			subject_type = acolyte_dominion
 			subject = Z76
@@ -7964,7 +7964,7 @@ new_acolyte_after_conquest_effect = {
 				cede_province = ROOT
 			}
 		}
-		release_with_religion_and_culture = { tag = Z77 religion = ROOT culture = black_demesner }
+		release_with_religion_and_culture = { tag = Z77 religion = ROOT culture = ROOT }
 		create_subject = {
 			subject_type = acolyte_dominion
 			subject = Z77
@@ -8001,7 +8001,7 @@ new_acolyte_after_conquest_effect = {
 				cede_province = ROOT
 			}
 		}
-		release_with_religion_and_culture = { tag = Z78 religion = ROOT culture = black_demesner }
+		release_with_religion_and_culture = { tag = Z78 religion = ROOT culture = ROOT }
 		create_subject = {
 			subject_type = acolyte_dominion
 			subject = Z78
@@ -8038,7 +8038,7 @@ new_acolyte_after_conquest_effect = {
 				cede_province = ROOT
 			}
 		}
-		release_with_religion_and_culture = { tag = Z79 religion = ROOT culture = black_demesner }
+		release_with_religion_and_culture = { tag = Z79 religion = ROOT culture = ROOT }
 		create_subject = {
 			subject_type = acolyte_dominion
 			subject = Z79
@@ -8075,7 +8075,7 @@ new_acolyte_after_conquest_effect = {
 				cede_province = ROOT
 			}
 		}
-		release_with_religion_and_culture = { tag = Z80 religion = ROOT culture = black_demesner }
+		release_with_religion_and_culture = { tag = Z80 religion = ROOT culture = ROOT }
 		create_subject = {
 			subject_type = acolyte_dominion
 			subject = Z80
@@ -8112,7 +8112,7 @@ new_acolyte_after_conquest_effect = {
 				cede_province = ROOT
 			}
 		}
-		release_with_religion_and_culture = { tag = Z81 religion = ROOT culture = black_demesner }
+		release_with_religion_and_culture = { tag = Z81 religion = ROOT culture = ROOT }
 		create_subject = {
 			subject_type = acolyte_dominion
 			subject = Z81
@@ -8144,7 +8144,7 @@ new_acolyte_mtth_effect = {
 			limit = { has_state_edict = acolyte_territory_edict }
 			add_core = Z75
 		}
-		release_with_religion_and_culture = { tag = Z75 religion = ROOT culture = black_demesner }
+		release_with_religion_and_culture = { tag = Z75 religion = ROOT culture = ROOT }
 		create_subject = {
 			subject_type = acolyte_dominion
 			subject = Z75
@@ -8174,7 +8174,7 @@ new_acolyte_mtth_effect = {
 			limit = { has_state_edict = acolyte_territory_edict }
 			add_core = Z76
 		}
-		release_with_religion_and_culture = { tag = Z76 religion = ROOT culture = black_demesner }
+		release_with_religion_and_culture = { tag = Z76 religion = ROOT culture = ROOT }
 		create_subject = {
 			subject_type = acolyte_dominion
 			subject = Z76
@@ -8204,7 +8204,7 @@ new_acolyte_mtth_effect = {
 			limit = { has_state_edict = acolyte_territory_edict }
 			add_core = Z77
 		}
-		release_with_religion_and_culture = { tag = Z77 religion = ROOT culture = black_demesner }
+		release_with_religion_and_culture = { tag = Z77 religion = ROOT culture = ROOT }
 		create_subject = {
 			subject_type = acolyte_dominion
 			subject = Z77
@@ -8234,7 +8234,7 @@ new_acolyte_mtth_effect = {
 			limit = { has_state_edict = acolyte_territory_edict }
 			add_core = Z78
 		}
-		release_with_religion_and_culture = { tag = Z78 religion = ROOT culture = black_demesner }
+		release_with_religion_and_culture = { tag = Z78 religion = ROOT culture = ROOT }
 		create_subject = {
 			subject_type = acolyte_dominion
 			subject = Z78
@@ -8264,7 +8264,7 @@ new_acolyte_mtth_effect = {
 			limit = { has_state_edict = acolyte_territory_edict }
 			add_core = Z79
 		}
-		release_with_religion_and_culture = { tag = Z79 religion = ROOT culture = black_demesner }
+		release_with_religion_and_culture = { tag = Z79 religion = ROOT culture = ROOT }
 		create_subject = {
 			subject_type = acolyte_dominion
 			subject = Z79
@@ -8294,7 +8294,7 @@ new_acolyte_mtth_effect = {
 			limit = { has_state_edict = acolyte_territory_edict }
 			add_core = Z80
 		}
-		release_with_religion_and_culture = { tag = Z80 religion = ROOT culture = black_demesner }
+		release_with_religion_and_culture = { tag = Z80 religion = ROOT culture = ROOT }
 		create_subject = {
 			subject_type = acolyte_dominion
 			subject = Z80
@@ -8324,7 +8324,7 @@ new_acolyte_mtth_effect = {
 			limit = { has_state_edict = acolyte_territory_edict }
 			add_core = Z81
 		}
-		release_with_religion_and_culture = { tag = Z81 religion = ROOT culture = black_demesner }
+		release_with_religion_and_culture = { tag = Z81 religion = ROOT culture = ROOT }
 		create_subject = {
 			subject_type = acolyte_dominion
 			subject = Z81
