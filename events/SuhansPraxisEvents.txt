@@ -201,8 +201,19 @@ country_event = { #All Walk The Nitikamarja
 		name = suhans_praxis_events.6.a
 
 		add_estate_loyalty = { estate = estate_burghers loyalty = 10 }
-		add_estate_loyalty = { estate = estate_middlecastes loyalty = 10 }
-		add_estate_loyalty = { estate = estate_lowercastes loyalty = 10 }		
+		if = {
+			limit = {
+				has_estate = estate_middlecastes
+			}
+			add_estate_loyalty = { estate = estate_middlecastes loyalty = 10 }
+		}
+		
+		if = {
+			limit = {
+				has_estate = estate_lowercastes
+			}
+			add_estate_loyalty = { estate = estate_lowercastes loyalty = 10 }		
+		}
 	}
 }
 
@@ -288,7 +299,7 @@ country_event = { #Bahra Goes North Following Suhan's Death
 						is_at_war = yes
 						any_war_enemy_country = { religion = suhans_praxis }
 					}
-				random_war_enemy_country = {
+					random_war_enemy_country = {
 						limit = { religion = suhans_praxis }
 						country_event = {
 							id = suhans_praxis_events.10
@@ -667,11 +678,15 @@ country_event = { #Post Final Paradigm Military Aid
 
 	option = { #Accept
 		name = suhans_praxis_events.16.a
-		
-		add_casus_belli = {
-			type = cb_bhara_crusade
-			months = 12
-			target = R62
+		if = {
+			limit = {
+				exists = R62
+			}
+			add_casus_belli = {
+				type = cb_bhara_crusade
+				months = 12
+				target = R62
+			}
 		}
 
 		ai_chance = {
@@ -786,9 +801,14 @@ province_event = { #Journey North to Sharaajaghal
 		
 		owner = {
 			add_mil_power = 25
-			add_estate_loyalty = {
-				estate = estate_uppercastes
-				loyalty = 10
+			if = {
+				limit = {
+					has_estate = estate_uppercastes
+				}
+				add_estate_loyalty = {
+					estate = estate_uppercastes
+					loyalty = 10
+				}
 			}
 		}
 		
@@ -842,9 +862,14 @@ province_event = { #Journey North to Sarnavan
 		
 		owner = { 
 			add_mil_power = 25
-			add_estate_loyalty = {
-				estate = estate_uppercastes
-				loyalty = 10
+			if = {
+				limit = {
+					has_estate = estate_uppercastes
+				}
+				add_estate_loyalty = {
+					estate = estate_uppercastes
+					loyalty = 10
+				}
 			}
 		}
 		
@@ -883,14 +908,10 @@ country_event = { #Ruin Kingdoms Tour
 						NOT = {
 							OR = {
 								any_owned_province = {
-									has_province_modifier = {
-										name = bahra_support
-									}
+									has_province_modifier = bahra_support
 								}
 								any_owned_province = {
-									has_province_modifier = {
-										name = bahra_administration
-									}
+									has_province_modifier = bahra_administration
 								}
 							}
 						}
@@ -914,9 +935,7 @@ country_event = { #Ruin Kingdoms Tour
 			}
 			NOT = {
 				any_owned_province = {
-					has_province_modifier = {
-						name = bahra_support
-					}
+					has_province_modifier = bahra_support
 				}
 			}
 		}
@@ -948,9 +967,7 @@ country_event = { #Ruin Kingdoms Tour
 		trigger = {
 			NOT = {
 				any_owned_province = {
-					has_province_modifier = {
-						name = bahra_administration
-					}
+					has_province_modifier = bahra_administration
 				}
 			}
 		}
@@ -1339,9 +1356,14 @@ country_event = { #Bahra Visits Capital
 		name = suhans_praxis_events.24.a
 		
 		add_dip_power = 50
-		add_estate_loyalty = {
-			estate = estate_middlecastes
-			loyalty = 10
+		if = {
+			limit = {
+				has_estate = estate_middlecastes
+			}
+			add_estate_loyalty = {
+				estate = estate_middlecastes
+				loyalty = 10
+			}
 		}
 		
 		capital_scope = {
@@ -1382,10 +1404,14 @@ country_event = { #Bahra Visits Capital
 				}
 			}
 		}
-		
-		add_estate_loyalty = {
-			estate = estate_uppercastes
-			loyalty = -10
+		if = {
+			limit = {
+				has_estate = estate_uppercastes
+			}
+			add_estate_loyalty = {
+				estate = estate_uppercastes
+				loyalty = -10
+			}
 		}
 		
 		add_years_of_income = -0.25
@@ -1512,14 +1538,26 @@ country_event = { #Bahra Visits Country
 			duration = 3650
 		}
 		
-		add_estate_loyalty = {
-			estate = estate_lowercastes
-			loyalty = 10
+		if = {
+			limit = {
+				has_estate = estate_lowercastes
+			}
+			add_estate_loyalty = {
+				estate = estate_lowercastes
+				loyalty = 10
+			}
 		}
-		add_estate_loyalty = {
-			estate = estate_middlecastes
-			loyalty = 10
+		
+		if = {
+			limit = {
+				has_estate = estate_middlecastes
+			}
+			add_estate_loyalty = {
+				estate = estate_middlecastes
+				loyalty = 10
+			}
 		}
+		
 		add_estate_loyalty = {
 			estate = estate_burghers
 			loyalty = 10
@@ -1573,9 +1611,14 @@ country_event = { #Bahra Visits Country
 			duration = 3650
 		}
 		
-		add_estate_loyalty = {
-			estate = estate_uppercastes
-			loyalty = 15
+		if = {
+			limit = {
+				has_estate = estate_uppercastes
+			}
+			add_estate_loyalty = {
+				estate = estate_uppercastes
+				loyalty = 15
+			}
 		}
 		add_estate_loyalty = {
 			estate = estate_church
@@ -1658,9 +1701,14 @@ country_event = { #Bahra Visits Philosopohers
 			}
 		}
 		
-		add_estate_loyalty = {
-			estate = estate_uppercastes
-			loyalty = -20
+		if = {
+			limit = {
+				has_estate = estate_uppercastes
+			}
+			add_estate_loyalty = {
+				estate = estate_uppercastes
+				loyalty = -20
+			}
 		}
 		add_estate_loyalty = {
 			estate = estate_church
@@ -1960,7 +2008,12 @@ province_event = { #Agitating in Sarhal
 			religion = suhans_praxis
 		}
 		
-		add_claim = event_target:ajeeva_beneficient
+		if = {
+			limit = {
+				has_saved_event_target = ajeeva_beneficient
+			}
+			add_claim = event_target:ajeeva_beneficient
+		}
 		
 		hidden_effect = {
 			event_target:ajeeva_beneficient = {
@@ -2238,39 +2291,6 @@ country_event = { #hidden setup event
 					}
 				}
 			}
-			else_if = {
-				limit = {
-					any_known_country = {
-						religion = high_philosophy
-						capital_scope = {
-							OR = {
-								region = shamakhad_region
-								region = dhujat_region
-								area = ghattub_area
-								area = babhagama_area
-								area = north_ghankedhen_area
-							}
-						}
-					}
-				}
-				random_known_country = {
-					limit = {
-						religion = high_philosophy
-						capital_scope = {
-							OR = {
-								region = shamakhad_region
-								region = dhujat_region
-								area = ghattub_area
-								area = babhagama_area
-								area = north_ghankedhen_area
-							}
-						}
-					}
-					country_event = {
-						id = suhans_praxis_events.9 
-					}
-				}
-			}
 			4420 = { # Sramaya
 				province_event = {
 					id = suhans_praxis_events.28
@@ -2301,8 +2321,10 @@ province_event = { #hidden setup event
 				NOT = { has_global_flag = paradigm_happened }
 				exists = R62
 			}
-			country_event = {
-				id = suhans_praxis_events.12
+			owner = {
+				country_event = {
+					id = suhans_praxis_events.12
+				}
 			}
 		}
 		else = {
@@ -2310,8 +2332,10 @@ province_event = { #hidden setup event
 				NOT = { exists = R62 }
 				NOT = { has_global_flag = paradigm_happened }
 			}
-			country_event = {
-				id = suhans_praxis_events.20
+			owner = {
+				country_event = {
+					id = suhans_praxis_events.20
+				}
 			}
 		}
 	}
