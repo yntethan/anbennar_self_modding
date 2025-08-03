@@ -4668,7 +4668,7 @@ eordan_ruinborn_elf = {
 		primary = H16	#Gemradcurt
 	}
 	fograc = { #Exile heretics
-		
+		primary = U43	#Seraeddun
 	}
 	
 	dynasty_names = { 
@@ -5575,7 +5575,7 @@ kai = {
 	sikai = {
 		primary = Z62 #Khao Elnak
 	}
-	khom = {
+	tamran = {
 		primary = Y66 #Hon Sai
 		dynasty_names = {
 			#Random Thai

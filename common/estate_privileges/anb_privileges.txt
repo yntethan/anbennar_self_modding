@@ -916,7 +916,7 @@ estate_mages_free_alchemists = {
 	can_revoke = { always = no }
 
 	benefits = {
-		tax_income = -0.05
+		global_tax_modifier = -0.05
 		all_power_cost = -0.01
 	}
 
@@ -2099,7 +2099,7 @@ estate_adventurers_heroes_in_the_army = {
 				mission_completed = legacy_of_the_wvyern
 				has_country_flag = S53_husbands_in_the_army_flag
 				has_country_flag = Z88_heros_upgrade_1_mod
-				tag = A33
+				is_or_was_tag = { tag = A33 }
 			}
 		}
 		modifier = {
@@ -2119,7 +2119,7 @@ estate_adventurers_heroes_in_the_army = {
 		trigger = {
 			OR = {
 				mission_completed = legacy_of_the_wvyern
-				tag = A33
+				is_or_was_tag = { tag = A33 }
 			}
 		}
 		modifier = {
@@ -2211,7 +2211,7 @@ estate_adventurers_pioneer_initiatives = {
 				tag = A01 #Lorent
 				tag = A02 #Deranne
 				tag = A21 #Venail
-				tag = A33 #Verne
+				is_or_was_tag = { tag = A33 } #Verne
 				tag = A11 #Pearlsedge
 				tag = A47 #Eborthil
 				tag = A29 #Busilar
@@ -3871,11 +3871,8 @@ estate_church_guaranteed_autonomy = {
 		factor = 1000
 		modifier = {
 			factor = 0
-			NOT = {
-				any_owned_province = {
-					NOT = { religion_group = ROOT }
-				}
-			}
+			religious_unity = 100
+			NOT = { has_estate_privilege = estate_church_guaranteed_autonomy }
 		}
 		modifier = { # Anbennar
 			factor = 0
@@ -3888,6 +3885,45 @@ estate_church_guaranteed_autonomy = {
 				tag = R59	# Khappur
 				tag = R60	# Sarkhani
 			}
+		}
+	}
+}
+estate_church_reverse_guaranteed_autonomy = {
+	icon = privilege_grant_autonomy
+	max_absolutism = -5
+	conditional_modifier = { trigger = { has_absolutism_reduction_for_estate_privileges = yes } modifier = { max_absolutism = 1 } }
+	influence = 0.05
+	loyalty = -0.05
+	is_valid = {
+		OR = {
+			religion = accretive_path
+			religion = transmutative_path
+		}
+		any_owned_province = { religion_group = raheni }
+	}
+	can_select = { any_owned_province = { religion_group = raheni } }
+	on_granted = {
+		custom_tooltip = estate_church_reverse_guaranteed_autonomy_effect_tooltip
+		tooltip = { add_province_modifier = { name = estate_church_guaranteed_autonomy_mod duration = -1 } } #yes this is allowed!
+	}
+	on_granted_province = {
+		if = {
+			limit = { religion_group = raheni }
+			add_province_modifier = { name = estate_church_guaranteed_autonomy_mod duration = -1 }
+		}
+		else = { remove_province_modifier = estate_church_guaranteed_autonomy_mod }
+	}
+	on_revoked = {
+		custom_tooltip = estate_church_guaranteed_autonomy_revoke_effect_tooltip
+	}
+	on_revoked_province = { remove_province_modifier = estate_church_guaranteed_autonomy_mod }
+	on_invalid_province = { remove_province_modifier = estate_church_guaranteed_autonomy_mod }
+	ai_will_do = {
+		factor = 1000
+		modifier = {
+			factor = 0
+			religious_unity = 100
+			NOT = { has_estate_privilege = estate_church_guaranteed_autonomy }
 		}
 	}
 }
@@ -13006,10 +13042,7 @@ estate_church_abundance_of_nagas_mutation = {
 		religion = anzalkatsa
 		NOT = { has_country_flag = rayaz_naga_upgraded }
 		NOT = { has_country_flag = nagas_forbidden }
-		OR = {
-			is_or_was_tag = { tag = L84 } #Shalazar
-			tag = S81 #Khatalashya
-		}
+		is_or_was_tag = { tag = L84 } #Shalazar
 	}
 	can_select = {
 		owns_core_province = 5650
@@ -14364,7 +14397,7 @@ estate_burghers_alashakan_mutation = {
 	influence = 0.05
 	is_valid = { 
 		culture_is_lizardfolk = yes
-		has_global_flag = khatalashya_zulkanez_v2
+		has_global_flag = khatalashya_zulkanez_2
 	}
 	can_select = {
 		culture_group = lizardfolk
@@ -19238,7 +19271,6 @@ estate_church_rayaz_imperial_advisors = {
 	max_absolutism = -10
 	conditional_modifier = { trigger = { has_country_flag = estate_church_no_absolutism_cost } modifier = { max_absolutism = 10 } }
 	conditional_modifier = { trigger = { has_absolutism_reduction_for_estate_privileges = yes NOT = { has_country_flag = estate_church_no_absolutism_cost } } modifier = { max_absolutism = 2 } }
-	influence = 0.01
 	conditional_modifier = { trigger = { has_absolutism_reduction_for_estate_privileges = yes } modifier = { max_absolutism = 1 } }
 	influence = 0.1
 	loyalty = 0.05
@@ -20426,7 +20458,7 @@ estate_adventurers_ride_of_the_worthy = {
 	influence = 0.20
 	land_share = 0
 	is_valid = {
-		tag = A33
+		is_or_was_tag = { tag = A33 }
 		mission_completed = A33_binding_the_beast
 	}
 	can_select = {
@@ -20472,7 +20504,7 @@ estate_nobles_noble_wyvernriders = {
 	influence = 0.20
 	land_share = 0
 	is_valid = {
-		tag = A33
+		is_or_was_tag = { tag = A33 }
 		mission_completed = A33_binding_the_beast
 	}
 	can_select = {
@@ -20518,7 +20550,7 @@ estate_adventurers_seas_of_valour = {
 	land_share = 0
 	is_valid = {
 		OR = {
-			tag = A33
+			is_or_was_tag = { tag = A33 }
 			tag = H36
 		}
 		A33 = { mission_completed = A33_born_of_valour }
@@ -20532,7 +20564,7 @@ estate_adventurers_seas_of_valour = {
 	}
 	on_granted = {
 		if = {
-			limit = { tag = A33 }
+			limit = { is_or_was_tag = { tag = A33 } }
 			custom_tooltip = verne_seas_of_valour_A33
 		}
 		else = {
@@ -20549,7 +20581,7 @@ estate_adventurers_seas_of_valour = {
 	}
 	conditional_modifier = {
 		trigger = {
-			tag = A33
+			is_or_was_tag = { tag = A33 }
 			OR = {
 				alliance_with = H36
 				overlord_of = H36
@@ -20601,7 +20633,7 @@ estate_adventurers_alvari_accord = {
 	influence = 0.10
 	land_share = 0
 	is_valid = {
-		tag = A33
+		is_or_was_tag = { tag = A33 }
 		mission_completed = A33_valour_on_the_seas
 	}
 	can_select = {
@@ -21081,7 +21113,13 @@ z22_giesadh_alliances = {	#this will be a bit ugly sorry x
 	icon = estate_burghers_fund_karimi
 
 	is_valid = {
-		is_or_was_tag = { tag = Z22 }
+		OR = {
+			tag = Z22
+			AND = {
+				tag = B98
+				was_tag = Z22
+			}
+		}
 		has_global_flag = z22_can_have_giesadh
 	}
 
@@ -21443,7 +21481,13 @@ z22_giesadh_alliances = {	#this will be a bit ugly sorry x
 z22_league_dividends = {
 	icon = privilege_gold_mint
 	is_valid = {
-		is_or_was_tag = { tag = Z22 }
+		OR = {
+			tag = Z22
+			AND = {
+				tag = B98
+				was_tag = Z22
+			}
+		}
 		mission_completed = z22_emancipate_aelantir
 	}
 

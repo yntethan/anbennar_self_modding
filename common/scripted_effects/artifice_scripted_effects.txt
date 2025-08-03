@@ -598,6 +598,7 @@ update_artifice_points = {
 					}
 				}
 				add_country_modifier = { name =  artificers_over_artifice_capacity duration = -1 }
+				country_event = { id = artifice_inventions.1234 }
 			}
 			else = {
 				remove_country_modifier = artificers_over_artifice_capacity
@@ -1931,7 +1932,7 @@ artifice_research_select_innovation_options_effect = {
 					}
 					culture_group = dwarven
 				}
-				set_country_flag = research_artifice_superfast_elevators
+				set_country_flag = research_artifice_invention_superfast_elevators
 				subtract_variable = {
 					which = artificeResearchOptionsTier1
 					value = 1
