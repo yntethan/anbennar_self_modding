@@ -3378,7 +3378,7 @@ country_event = {
 	option = {
         name = flavor_konolkhatep.114.a
 		if = {
-			trigger = {
+			limit = {
 				ruler_has_personality = mage_personality
 			}
 			custom_tooltip = make_ruler_general_tooltip
