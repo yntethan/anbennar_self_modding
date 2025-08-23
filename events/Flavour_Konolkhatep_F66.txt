@@ -3439,6 +3439,14 @@ country_event = {
 			limit = { has_heir = yes }
 			kill_heir = { allow_new_heir = no }
 		}
+		hidden_effect = {
+			clr_country_flag = lich_ruler
+			clr_country_flag = lich_ruler_has_phylactery
+			clr_country_flag = lich_ruler_female
+			clr_country_flag = lich_ruler_male
+			clr_country_flag = exposed_lich_ruler
+			ruler_clear_saved_spell_schools = yes
+		}
 		define_ruler = {
 			name = Neverkaar
 			dynasty = "the Weak"
