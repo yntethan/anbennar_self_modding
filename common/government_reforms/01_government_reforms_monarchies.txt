@@ -7010,8 +7010,8 @@ konolkhatep_gnolls_sorrow_reform_horutep = {
 	potential = {
 		tag = F66
 		OR = {
-			has_reform = konolkhatep_gnolls_sorrow_reform
-			have_had_reform = konolkhatep_gnolls_sorrow_reform
+			has_reform = konolkhatep_gnolls_sorrow_reform_horutep
+			have_had_reform = konolkhatep_gnolls_sorrow_reform_horutep
 		}
 	}
 	trigger = {
