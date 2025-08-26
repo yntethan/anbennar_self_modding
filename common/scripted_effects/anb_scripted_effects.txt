@@ -9491,3 +9491,18 @@ change_propagate_religion_trade_power_to = {
 	custom_tooltip = change_propagate_religion_trade_power_to_$amount$_tt
 	set_country_flag = $amount$_trade_power_for_propogate_religion
 }
+	
+add_2_stability_or_adm_power = {
+	if = {
+		limit = { stability = 3}
+		add_adm_power = 100
+	}
+	else_if = {
+		limit = { stability = 2}
+		add_stability = 1
+		add_adm_power = 50
+	}
+	else = {
+		add_stability = 2
+	}
+}
