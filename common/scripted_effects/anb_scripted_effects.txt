@@ -8917,7 +8917,19 @@ anb_lizardfolk_clash_change_variable_plus = {
 						school = fate_sculptors_school_ascended
 					}
 				}
-				else = {
+				if = {
+					limit = {
+						OR = {
+							religious_school = {
+								group = lizardfolk_religion
+								school = being_sculptors_school
+							}
+							religious_school = {
+								group = lizardfolk_religion
+								school = being_sculptors_school_ascended
+							}
+						}
+					}
 					set_religious_school = {
 						group = lizardfolk_religion
 						school = being_sculptors_school_humiliated
@@ -8925,7 +8937,7 @@ anb_lizardfolk_clash_change_variable_plus = {
 				}
 			}
 		}
-		else_if = {
+		if = {
 			limit = {
 				6150 = { is_variable_equal = { which = lizSchoolFightVar value = -1 } }
 			}
@@ -8951,7 +8963,19 @@ anb_lizardfolk_clash_change_variable_plus = {
 						school = fate_sculptors_school
 					}
 				}
-				else = {
+				if = {
+					limit = {
+						OR = {
+							religious_school = {
+								group = lizardfolk_religion
+								school = being_sculptors_school_humiliated
+							}
+							religious_school = {
+								group = lizardfolk_religion
+								school = being_sculptors_school_ascended
+							}
+						}
+					}
 					set_religious_school = {
 						group = lizardfolk_religion
 						school = being_sculptors_school
@@ -9004,7 +9028,19 @@ anb_lizardfolk_clash_change_variable_minus = {
 						school = fate_sculptors_school_humiliated
 					}
 				}
-				else = {
+				if = {
+					limit = {
+						OR = {
+							religious_school = {
+								group = lizardfolk_religion
+								school = being_sculptors_school
+							}
+							religious_school = {
+								group = lizardfolk_religion
+								school = being_sculptors_school_humiliated
+							}
+						}
+					}
 					set_religious_school = {
 						group = lizardfolk_religion
 						school = being_sculptors_school_ascended
@@ -9013,7 +9049,7 @@ anb_lizardfolk_clash_change_variable_minus = {
 				
 			}
 		}
-		else_if = {
+		if = {
 			limit = {
 				6150 = { is_variable_equal = { which = lizSchoolFightVar value = 1 } }
 			}
@@ -9039,7 +9075,19 @@ anb_lizardfolk_clash_change_variable_minus = {
 						school = fate_sculptors_school
 					}
 				}
-				else = {
+				if = {
+					limit = {
+						OR = {
+							religious_school = {
+								group = lizardfolk_religion
+								school = being_sculptors_school_ascended
+							}
+							religious_school = {
+								group = lizardfolk_religion
+								school = being_sculptors_school_humiliated
+							}
+						}
+					}
 					set_religious_school = {
 						group = lizardfolk_religion
 						school = being_sculptors_school
