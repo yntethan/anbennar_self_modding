@@ -2076,11 +2076,13 @@ province_event = { #Return to Rahen
 	option = {
 		name = suhans_praxis_events.31.b
 		
-		area = {
-			limit = {
-				owned_by = ROOT
+		owner = {
+			area = {
+				limit = {
+					owned_by = ROOT
+				}
+				add_prosperity = 0.25
 			}
-			add_prosperity = 0.25
 		}
 	}
 	
