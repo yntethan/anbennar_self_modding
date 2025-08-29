@@ -131,15 +131,15 @@ country_decisions = {
 				}
 				set_government_rank = 2
 			}
-			if = { #Anbenncost Expedition
-				limit = { was_tag = B16 }
-				capital_scope = { 
-					add_elven_minority_size_effect = yes 
-					add_half_elven_minority_size_effect = yes
-					add_halfling_minority_size_effect = yes
-					add_dwarven_minority_size_effect = yes
-				}
-			}
+			# if = { #Anbenncost Expedition
+			# 	limit = { was_tag = B16 }
+			# 	capital_scope = {
+			# 		add_elven_minority_size_effect = yes
+			# 		add_half_elven_minority_size_effect = yes
+			# 		add_halfling_minority_size_effect = yes
+			# 		add_dwarven_minority_size_effect = yes
+			# 	}
+			# }
 			else_if = { #New Wanderers
 				limit = {
 					was_tag = B15
@@ -546,15 +546,15 @@ country_decisions = {
 				}
 				set_government_rank = 2
 			}
-			if = { #Anbenncost Expedition
-				limit = { was_tag = B16 }
-				capital_scope = { 
-					add_elven_minority_size_effect = yes 
-					add_half_elven_minority_size_effect = yes
-					add_halfling_minority_size_effect = yes
-					add_dwarven_minority_size_effect = yes
-				}
-			}
+			# if = { #Anbenncost Expedition
+			# 	limit = { was_tag = B16 }
+			# 	capital_scope = {
+			# 		add_elven_minority_size_effect = yes
+			# 		add_half_elven_minority_size_effect = yes
+			# 		add_halfling_minority_size_effect = yes
+			# 		add_dwarven_minority_size_effect = yes
+			# 	}
+			# }
 			else_if = { #New Wanderers
 				limit = {
 					was_tag = B15
@@ -763,16 +763,16 @@ country_decisions = {
 				}
 				set_government_rank = 2
 			}
-			if = { #Anbenncost Expedition
-				limit = { was_tag = B16 }
-				capital_scope = { 
-					add_elven_minority_size_effect = yes 
-					add_half_elven_minority_size_effect = yes
-					add_halfling_minority_size_effect = yes
-					add_dwarven_minority_size_effect = yes
-				}
-			}
-			
+			# if = { #Anbenncost Expedition
+			# 	limit = { was_tag = B16 }
+			# 	capital_scope = {
+			# 		add_elven_minority_size_effect = yes
+			# 		add_half_elven_minority_size_effect = yes
+			# 		add_halfling_minority_size_effect = yes
+			# 		add_dwarven_minority_size_effect = yes
+			# 	}
+			# }
+
 			#Claims
 			rohibon_area = {
 				limit = {
@@ -1007,15 +1007,15 @@ country_decisions = {
 				}
 				set_government_rank = 2
 			}
-			if = { #Anbenncost Expedition
-				limit = { was_tag = B16 }
-				capital_scope = { 
-					add_elven_minority_size_effect = yes 
-					add_half_elven_minority_size_effect = yes
-					add_halfling_minority_size_effect = yes
-					add_dwarven_minority_size_effect = yes
-				}
-			}
+			# if = { #Anbenncost Expedition
+			# 	limit = { was_tag = B16 }
+			# 	capital_scope = {
+			# 		add_elven_minority_size_effect = yes
+			# 		add_half_elven_minority_size_effect = yes
+			# 		add_halfling_minority_size_effect = yes
+			# 		add_dwarven_minority_size_effect = yes
+			# 	}
+			# }
 			else_if = { #New Wanderers
 				limit = {
 					was_tag = B15

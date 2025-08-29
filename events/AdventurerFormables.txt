@@ -213,6 +213,7 @@ country_event = {
 				remove_country_modifier = heir_mage_personality_mod
 				clr_heir_flag = heir_consort_mage_personality
 			}
+			lose_reforms = 10 # Reset reform progress
 		}
 		if = {
 			limit = { NOT = { government = republic } }
