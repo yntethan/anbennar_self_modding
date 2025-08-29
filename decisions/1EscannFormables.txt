@@ -140,7 +140,7 @@ country_decisions = {
 			# 		add_dwarven_minority_size_effect = yes
 			# 	}
 			# }
-			else_if = { #New Wanderers
+			if = { #New Wanderers
 				limit = {
 					was_tag = B15
 					religion = elikhetist
@@ -555,7 +555,7 @@ country_decisions = {
 			# 		add_dwarven_minority_size_effect = yes
 			# 	}
 			# }
-			else_if = { #New Wanderers
+			if = { #New Wanderers
 				limit = {
 					was_tag = B15
 					religion = elikhetist
@@ -1016,7 +1016,7 @@ country_decisions = {
 			# 		add_dwarven_minority_size_effect = yes
 			# 	}
 			# }
-			else_if = { #New Wanderers
+			if = { #New Wanderers
 				limit = {
 					was_tag = B15
 					religion = elikhetist
