@@ -22325,10 +22325,6 @@ on_barrage = { #ROOT - barraging country, FROM - barraged province
 		}
 	}
 	if = {
-		limit = { has_naval_doctrine = bulwar_kamelyan_tactics }
-		FROM = { change_siege = 3 }
-	}
-	if = {
 		limit = {
 			ROOT = {
 				tag = S81 #Khatalashya
@@ -22344,7 +22340,11 @@ on_barrage = { #ROOT - barraging country, FROM - barraged province
 	}
 }
 
-on_naval_barrage = { #ROOT - barraging country, FROM - barraged province 
+on_naval_barrage = { #ROOT - barraging country, FROM - barraged province 	
+	if = {
+		limit = { has_naval_doctrine = bulwar_kamelyan_tactics }
+		FROM = { change_siege = 3 }
+	}
 }
 
 on_scorch_earth = { #ROOT - scorching country, FROM - scorched province
