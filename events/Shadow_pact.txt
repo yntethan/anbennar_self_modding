@@ -1008,6 +1008,11 @@ country_event = {
 
 	option = {
 		name = shadow_pact.16.e
+		custom_tooltip = shadow_pact_potion_tt
+	}
+
+	option = {
+		name = shadow_pact.16.f
 		trigger = {
 			ruler_has_personality = greedy_personality
 		}
