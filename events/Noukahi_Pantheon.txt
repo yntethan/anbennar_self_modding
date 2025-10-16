@@ -5,12 +5,9 @@ namespace = noukahi_pantheon
 # variable for journey progress
 # variable for success chance
 # each destination is saved as a flag
-# don't forget to clean up the varibles displaying in the event text
-# the handler event needs to be setup for each flag reward...
-
+# the handler event needs to be setup for each flag reward
 
 # handler event for journeys - all new journey events need adding to the random list.
-# random list events need to be marked NOT = has_country_flag = nkp_capital if they are incongruent.
 
 country_event = {
 	id = noukahi_pantheon.0
