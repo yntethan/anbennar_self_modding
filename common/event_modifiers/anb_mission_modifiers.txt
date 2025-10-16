@@ -37689,3 +37689,7 @@ recently_was_force_converted = {
 
 }
 #
+
+vampire_ladies_bird_cooldown = {
+
+}
