@@ -3122,13 +3122,15 @@ A33_fourth_slot = {
 					alliance_with = A47
 				}
 				custom_tooltip = verne_D4_effect_tt2yes
-				businor_region = {
-					limit = { NOT = { has_terrain = highlands } } 
-					add_permanent_claim = A47
-				}
-				businor_region = {
-					limit = { has_terrain = highlands } 
-					add_permanent_claim = A33
+				hidden_effect = { # moved into custom tt, terrain and region don't play nice for tooltip here
+					businor_region = {
+						limit = { NOT = { has_terrain = highlands } } 
+						add_permanent_claim = A47
+					}
+					businor_region = {
+						limit = { has_terrain = highlands } 
+						add_permanent_claim = ROOT
+					}
 				}
 				add_trust = {
 					who = A47
@@ -3149,7 +3151,7 @@ A33_fourth_slot = {
 					}
 					businor_region = {
 						limit = { has_terrain = highlands } 
-						add_permanent_claim = A33
+						add_permanent_claim = ROOT
 					}
 					add_trust = {
 						who = A47
