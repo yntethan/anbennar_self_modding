@@ -159,6 +159,7 @@ on_startup = {
 		flavour_mulen.0 #Mulen compensation for magic rework
 		salla_drennen.1 #salla drennen opening event
 		flavor_venomtooth.1 #Venomtooth Starting Event
+		flavour_maranakavi.1 #Maranakavi Starting Event
 
 		#Silver Families
 		silver_families.1		#Silmuna
