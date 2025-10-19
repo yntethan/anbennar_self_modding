@@ -21340,3 +21340,17 @@ estate_burghers_marketplace_of_ideas = {
 		factor = 1
 	}
 }
+
+estate_burghers_ananena_calling = {
+	icon = privilege_ananena_calling
+	loyalty = 0.1
+	is_valid = { has_estate_privilege = estate_burghers_ananena_calling }
+	can_revoke = { always = no }
+	benefits = {
+		trade_company_investment_cost = -0.1
+		burghers_privilege_slots = 1
+	}
+	on_granted = { custom_tooltip = L40_ananena_calling_tt }
+
+	ai_will_do = { factor = 10 }
+}

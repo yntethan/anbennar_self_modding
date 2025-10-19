@@ -6,3 +6,19 @@
  flavour_maranakavi.1.t:0 "Dawn Chorus"
  flavour_maranakavi.1.d:0 "The heat of the morning was heavy and dry. Fandrasena trudged through the underbrush back home, soaking wet and scowling, letting the remnants of her bath evaporate from her skin. It had been her first real moment of peace since her father's election a day ago, rudely interrupted by the rising volume of the jungle around her: the woop-woops and wao-oo-oos of the lemurs, the yaarhs and yowks and chaak-chaaks of the fossas, and her most hated of all - the dreaded sreee-sreee-sreees of the cicadas, reverberating through the trees like a thousand tiny wheels.\n\n"Shut up!" She yelled, finally losing her temper and throwing her comb into a nearby bush.\n\n"Fandra?! Whatever's the matter?" Andrianjaka's voice came from the end of the path, as he left the house for his own daily rituals. Fandrasena sighed mournfully, kneeling to retrieve her discarded brush.\n\n"It's all this damn noise," she muttered crossly. "At least they'll all die soon." Her father dropped down beside her and yanked her comb away, just before she could reach it. "Hey!"\n\n"Ah ah ah!" Andrianjaka held his hand out of his daughter's reach. "Apologise to the cicadas this instant!" Fandrasena puffed out her cheeks, clearly debating whether to argue, before turning to the forest and yelling that she was sorry.\n\nSmirking, Andrianjaka wrapped his arm around his daughter's shoulders, looking out into the jungle with her. "Do you know how long cicadas live?" She shrugged beneath his grip. "Twenty years, some of them."\n\nFandrasena gasped, whipping her head up to catch her father's eye. "Twenty?!"\n\nAndrianjaka nodded. "But they spend most of those years underground, till the last month of their life, when they emerge and see the world for the first time. What would you do, if you only had a few weeks left?" Fandrasena turned thoughtful, casting her gaze downwards.\n\n"Well," her father continued, "a cicada screams. They shout at the top of their lungs, trying to find each other, telling the world: I exist! And after three, four weeks, they fall and they die." He squeezed her shoulder's a little tighter. "So, just maybe, you should let them have their thirty-odd days, hm?"\n\nFandrasena nodded. "Okay." Andrianjaka smiled, releasing her."
  flavour_maranakavi.1.a:0 ""Good. Now come along! We've got a busy day ahead of us!""
+
+ #Modifiers
+ L40_four_weeks_to_live:0 "Four Weeks To Live"
+ desc_L40_four_weeks_to_live:0 "Four Weeks To Live"
+
+ #Government and Estates
+ mechanic_heads_the_nakavi:0 "Heads the Nakavi"
+ mechanic_part_of_the_nakavi:0 "Part of the Nakavi"
+ mechanic_heads_the_nakavi_yes:0 "Heads the Nakavi"
+ mechanic_part_of_the_nakavi_yes:0 "Part of the Nakavi"
+ estate_burghers_ananena_calling:0 "Anãnena Calling"
+ estate_burghers_ananena_calling_desc:0 "Anãnena Calling"
+ anarchic_democracy:0 "Anarchic Democracy"
+ anarchic_democracy_desc:0 "Anarchic Democracy"
+
+ #Misc

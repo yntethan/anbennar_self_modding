@@ -662,6 +662,8 @@ estate_burghers = {
 		estate_burghers_khair_families_human_ships_halfling_sailors
 		
 		estate_burghers_marketplace_of_ideas #Spiked Log
+
+		estate_burghers_ananena_calling #Maranakavi
 	}
 
 	agendas = {

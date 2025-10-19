@@ -13840,6 +13840,20 @@ on_province_owner_change_effect = {
 
 	#Bibyobi
 	S98_change_province_effect = yes
+
+	#Maranakavi
+	if = {
+		limit = { 
+			owner = { has_estate_privilege = estate_burghers_ananena_calling }
+			NOT = { has_province_flag = ananena_calling_exempt_flag }
+			NOT = { has_province_modifier = L40_so_much_alike }
+			is_owned_by_trade_company = no
+		}
+		add_province_modifier = {
+			name = L40_ananena_howls
+			duration = -1
+		}
+	}
 }
 
 on_primary_culture_changed_effect = {
