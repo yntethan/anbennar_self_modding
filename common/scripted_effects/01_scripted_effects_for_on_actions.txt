@@ -13845,7 +13845,8 @@ on_province_owner_change_effect = {
 	if = {
 		limit = { 
 			owner = { has_estate_privilege = estate_burghers_ananena_calling }
-			NOT = { has_province_flag = ananena_calling_exempt_flag }
+			trade_node = { trade_node_sea_of_lel = no }
+			trade_node = { trade_node_clovesight = no }
 			NOT = { has_province_modifier = L40_so_much_alike }
 			is_owned_by_trade_company = no
 		}

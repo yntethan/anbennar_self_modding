@@ -1,0 +1,8 @@
+# Awoooooooo!
+trade_node_sea_of_lel = {
+	province_id = 3084 
+}
+
+trade_node_clovesight = {
+	province_id = 3082
+}

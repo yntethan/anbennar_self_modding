@@ -21,24 +21,6 @@ country_event = {
 				name = L40_four_weeks_to_live
 				duration = -1
 			}
-			every_province = {
-				limit = {
-					region = fahvanosy_region
-					area = zuvavim_area
-					area = porhonozy_area
-					province_id = 5841
-					province_id = 5844
-					province_id = 5845
-					province_id = 5847
-					province_id = 5851
-					province_id = 5853
-					province_id = 5859
-					province_id = 5858
-					province_id = 5891
-					province_id = 5892
-				}
-				set_province_flag = ananena_calling_exempt_flag
-			}
 		}
 	}
 

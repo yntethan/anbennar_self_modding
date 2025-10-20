@@ -2989,6 +2989,13 @@ on_added_to_trade_company = {
 			duration = -1
 		}
 	}
+	if = {
+		limit = {
+			owner = { has_estate_privilege = estate_burghers_ananena_calling }
+			has_province_modifier = L40_ananena_howls
+		}
+		remove_province_modifier = L40_ananena_howls
+	}
 }
 
 # province
@@ -2998,12 +3005,28 @@ on_removed_from_company = {
 		limit = { 
 			owner = { has_country_flag = adding_provinces_to_trade_c_merc_prod_flag } 
 		}
-		owner = { add_mercantilism = -1 } 
+		owner = { add_mercantilism = -1 }
 		add_base_production = -1 
 	}
 	if = {
 		limit = { has_province_modifier = verne_trade_company_conversion_modifier}
 		remove_province_modifier = verne_trade_company_conversion_modifier
+	}
+	if = {
+		limit = {
+			owner = {
+				has_estate_privilege = estate_burghers_ananena_calling 
+			}
+			trade_node = { trade_node_sea_of_lel = no }
+			trade_node = { trade_node_clovesight = no }
+			NOT = { 
+				has_province_modifier = L40_so_much_alike 
+			}
+		}
+		add_province_modifier = {
+			name = L40_ananena_howls
+			duration = -1
+		}
 	}
 }
 

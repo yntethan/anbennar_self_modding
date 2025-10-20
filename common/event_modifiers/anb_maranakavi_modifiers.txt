@@ -3,3 +3,10 @@ L40_four_weeks_to_live = {
 	divination_experience_mod = 0.75
 	mages_estate_experience_mod = -0.5
 }
+L40_ananena_howls = {
+	min_local_autonomy = 90
+	local_unrest = 5
+}
+L40_so_much_alike = {
+	trade_value = 1
+}

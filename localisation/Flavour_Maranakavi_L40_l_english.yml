@@ -10,6 +10,10 @@
  #Modifiers
  L40_four_weeks_to_live:0 "Four Weeks To Live"
  desc_L40_four_weeks_to_live:0 "Four Weeks To Live"
+ L40_ananena_howls:0 "Anãnena Howls!"
+ desc_L40_ananena_howls:0 "Anãnena Howls!"
+ L40_so_much_alike:0 "So Much Alike"
+ desc_L40_so_much_alike:0 "So Much Alike"
 
  #Government and Estates
  mechanic_heads_the_nakavi:0 "Heads the Nakavi"
@@ -18,6 +22,7 @@
  mechanic_part_of_the_nakavi_yes:0 "Part of the Nakavi"
  estate_burghers_ananena_calling:0 "Anãnena Calling"
  estate_burghers_ananena_calling_desc:0 "Anãnena Calling"
+ L40_ananena_calling_tt:0 "All provinces §Ynot added to trade companies§! will get §R+90.0%§! Minimum Autonomy and §R+5§! Local Unrest.\n\nProvinces in the §YSea of Lel§! and §YClovesight trade nodes§! and provinces with the '§YAnãnena Howls!§!' modifier are §Gexcluded§! from this effect.\n\nThe §YConquest§! casus belli is §Rdisabled§!.\n"
  anarchic_democracy:0 "Anarchic Democracy"
  anarchic_democracy_desc:0 "Anarchic Democracy"
 
