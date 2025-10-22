@@ -2681,6 +2681,11 @@ country_event = {
 			factor = 0.25
 			capital_scope = { continent = serpentspine }
 		}
+		modifier = {
+			factor = 1.1
+			tag = L40
+			has_country_flag = L40_lets_go_gambling_flag
+		}
 	}
 
 	option = {
@@ -2703,6 +2708,13 @@ country_event = {
 			}
 			add_stability_or_adm_power = yes
 		}
+	}
+
+	option = {
+		name = EVTOPTGACHA5060
+		highlight = yes
+		trigger = { has_country_flag = L40_lets_go_gambling_flag }
+		#Get 10 Free Spins!
 	}
 
 	option = {

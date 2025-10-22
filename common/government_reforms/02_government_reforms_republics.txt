@@ -10418,26 +10418,41 @@ anarchic_democracy = {
 
 	modifiers = {
 		governing_capacity_modifier = -0.99
-		republican_tradition = -5
 		national_focus_years = -10
-		global_institution_spread = 0.33
 		max_absolutism = -120
+		global_institution_spread = 0.33
+		republican_tradition = -5
 	}
 
 	fixed_rank = 1
 	duration = 2
+	rulers_can_be_generals = no
+
+	custom_attributes = {
+		heads_the_nakavi = yes
+	}
 	
 	custom_attributes = {
-		locked_T1_reform = yes
 		has_limited_terms = yes
+	}
+
+	custom_attributes = {
+		cannot_ally_non_republics_or_non_rev = yes
+		disabled_purging = yes
+	}
+
+	custom_attributes = {
 		enables_plutocratic_idea_group = no
 		enables_natives_idea_group = yes
-		disabled_expelling = yes
-		disabled_purging = yes
+	}
+	
+	custom_attributes = {
+		cannot_become_dictatorship = yes
 		is_peasants_republic = yes
 		disables_estate_nobles = yes
-		cannot_become_dictatorship = yes
-		cannot_ally_non_republics_or_non_rev = yes
-		heads_the_nakavi = yes
+	}
+
+	custom_attributes = {
+		locked_T1_reform = yes
 	}
 }

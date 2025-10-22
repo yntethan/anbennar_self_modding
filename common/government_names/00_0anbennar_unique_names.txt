@@ -5013,3 +5013,49 @@ rakulacan_empire = { #Parahechend
 		has_country_flag = J81_tyrant_emperor_flag
 	}
 }
+
+maranakavi_democracy_defensive = { #Maranakavi
+	rank = {
+		1 = NASCENT_DEMOCRACY
+		2 = QUIXOTIC_DEMOCRACY
+		3 = RESPLENDENT_DEMOCRACY
+	}
+	ruler_male = {
+		1 = VANGUARD
+		2 = VANGUARD
+		3 = VANGUARD
+	}
+	ruler_female = {
+		1 = VANGUARD
+		2 = VANGUARD
+		3 = VANGUARD
+	}
+
+	trigger = {
+		tag = L40
+		is_in_war = { defender_leader = L40 }
+	}
+}
+
+maranakavi_democracy = { 
+	rank = {
+		1 = NASCENT_DEMOCRACY
+		2 = QUIXOTIC_DEMOCRACY
+		3 = RESPLENDENT_DEMOCRACY
+	}
+	ruler_male = {
+		1 = CITIZEN
+		2 = TRIBUNE
+		3 = LUMINARY
+	}
+	ruler_female = {
+		1 = CITIZEN
+		2 = TRIBUNE
+		3 = LUMINARY
+	}
+
+	trigger = {
+		tag = L40
+	}
+}
+

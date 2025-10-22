@@ -13855,6 +13855,18 @@ on_province_owner_change_effect = {
 			duration = -1
 		}
 	}
+	if = {
+		limit = {
+			trade_goods = slaves
+			owner = {
+				OR = {
+					has_government_attribute = heads_the_nakavi
+					has_government_attribute = part_of_the_nakavi
+				}
+			}
+			change_trade_goods = unknown
+		}
+	}
 }
 
 on_primary_culture_changed_effect = {

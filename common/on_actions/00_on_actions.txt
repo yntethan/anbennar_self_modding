@@ -7812,6 +7812,8 @@ on_yearly_pulse = {
 		golden_tremor_events.22 #Golden Tremor Rebels Dead Fallback Event
 		golden_tremor_events.2 #Golden Tremor dudes leave event
 		caergaraen.11 #Sword Judges You Guilty Event
+
+		flavour_maranakavi.3
 	}
 	if = {
 		limit = { tag = R62 }
