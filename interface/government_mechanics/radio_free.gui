@@ -1,0 +1,44 @@
+guiTypes = {
+	windowType = {
+		name = "radio_free_button_1"
+		size = { x = 35 y = 35 }
+		moveable = 0
+
+		# Interaction button, graphics replaced from the interaction icon specification
+		guiButtonType = {
+			name = "government_interaction_button"
+			quadTextureSprite = "GFX_russian_ability_ADM"
+			position = { x = 20 y = 300 }
+			buttonFont = "vic_18"
+			clicksound = back_click
+		}
+	}
+	windowType = {
+		name = "radio_free_button_2"
+		size = { x = 100 y = 100 }
+		moveable = 0
+
+		# Interaction button, graphics replaced from the interaction icon specification
+		guiButtonType = {
+			name = "government_interaction_button"
+			quadTextureSprite = "GFX_russian_ability_ADM"
+			position = { x = 50 y = 300 }
+			buttonFont = "vic_18"
+			clicksound = back_click
+		}
+	}
+	windowType = {
+		name = "radio_free_button_3"
+		size = { x = 35 y = 35 }
+		moveable = 0
+
+		# Interaction button, graphics replaced from the interaction icon specification
+		guiButtonType = {
+			name = "government_interaction_button"
+			quadTextureSprite = "GFX_russian_ability_ADM"
+			position = { x = 100 y = 300 }
+			buttonFont = "vic_18"
+			clicksound = back_click
+		}
+	}
+}

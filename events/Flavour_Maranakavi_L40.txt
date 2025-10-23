@@ -225,3 +225,17 @@ country_event = {
 		}
 	}
 }
+
+country_event = {
+	id = flavour_maranakavi.19
+	title = flavour_maranakavi.19.t
+	desc = flavour_maranakavi.19.d
+	picture = CROSSROAD_eventPicture
+	
+	is_triggered_only = yes
+
+	option = {
+		name = flavour_maranakavi.19.a
+		hidden_effect = { gacha_setup_reward_table = yes }
+	}
+}

@@ -1639,6 +1639,30 @@ guiTypes = {
 		#	clicksound = back_click
 		#}
 
+		guiButtonType = {
+			name = "radio_free_info_button_1"
+			position = { x= 77 y = 272 }
+			quadTextureSprite = "GFX_radio_free_info_1" 
+			scripted = yes
+			clicksound = back_click
+		}
+		
+		guiButtonType = {
+			name = "radio_free_wheel"
+			position = { x= 137 y = 240 }
+			quadTextureSprite = "GFX_radio_free_wheel" 
+			scripted = yes
+			clicksound = back_click
+		}
+		
+		guiButtonType = {
+			name = "radio_free_info_button_2"
+			position = { x= 262 y = 272 }
+			quadTextureSprite = "GFX_radio_free_info_2" 
+			scripted = yes
+			clicksound = back_click
+		}
+
 		### MODIFIER VIEW (for when you click on the modifier list button in the top right)
 		windowType = {
 			name = "modifier_view"

@@ -10461,6 +10461,7 @@ anarchic_democracy = {
 	custom_attributes = {
 		anb_special_elections = yes
 		locked_T1_reform = yes
+		locked_government_type = yes
 	}
 }
 
@@ -10505,6 +10506,7 @@ fledgling_democracy = {
 	custom_attributes = {
 		anb_special_elections = yes
 		locked_T1_reform = yes
+		locked_government_type = yes
 	}
 }
 
@@ -10548,6 +10550,7 @@ raynakavi = {
 	custom_attributes = {
 		anb_special_elections = yes
 		locked_T1_reform = yes
+		locked_government_type = yes
 	}
 }
 
@@ -10591,6 +10594,7 @@ kizynakavi_reform = {
 	custom_attributes = {
 		anb_special_elections = yes
 		locked_T1_reform = yes
+		locked_government_type = yes
 	}
 }
 
@@ -10607,4 +10611,21 @@ democratic_fidelity = {
 	custom_attributes = {
 		unlock_special_state_edicts = yes
 	}
+}
+
+feeling_lucky = {
+	icon = "fist_in_air"
+	potential = {
+		has_reform = feeling_lucky
+	}
+
+	modifiers = {
+		candidate_random_bonus = 1
+	}
+
+	government_abilities = { 
+		radio_free
+	}
+
+	lock_level_when_selected = yes
 }
