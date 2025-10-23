@@ -12,7 +12,7 @@
  flavour_maranakavi.3.t:0 "Land Of The Free"
  flavour_maranakavi.3.d:0 "Land Of The Free"
  flavour_maranakavi.3.a:0 "Land Of The Free"
- L40_land_of_the_free_done_tt:0 "Every valid province owned by §YMihitarab or their subjects§! has been affected by §YLand Of The Free§!."
+ L40_land_of_the_free_done_tt:0 "Every possible province owned by §YMihitarab or their subjects§! has been affected by §YLand Of The Free§!."
 
  #Modifiers
  L40_four_weeks_to_live:0 "Four Weeks To Live"
@@ -39,6 +39,16 @@
  L40_ananena_calling_tt:0 "All provinces §Ynot added to trade companies§! will get §R+90.0%§! Minimum Autonomy and §R+5§! Local Unrest.\n\nProvinces in the §YSea of Lel§! and §YClovesight trade nodes§! and provinces with the '§YAnãnena Howls!§!' modifier are §Gexcluded§! from this effect.\n\nThe §YConquest§! casus belli is §Rdisabled§!.\n"
  anarchic_democracy:0 "Anarchic Democracy"
  anarchic_democracy_desc:0 "Anarchic Democracy"
+ fledgling_democracy:0 "Fledgling Democracy"
+ fledgling_democracy_desc:0 "Fledgling Democracy"
+ raynakavi:0 "Raynakavi"
+ raynakavi_desc:0 "Raynakavi"
+ kizynakavi_reform:0 "Kizynakavi"
+ kizynakavi_reform:0 "Kizynakavi"
+ feeling_lucky:0 "I'm Feeling Lucky!"
+ feeling_lucky_desc:0 "I'm Feeling Lucky!"
+ democratic_fidelity:0 "Democratic Fidelity"
+ democratic_fidelity:0 "Democratic Fidelity"
 
  #Misc
  emigrant_enmity:0 "Emigrant Enmity"

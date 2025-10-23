@@ -6,3 +6,10 @@ trade_node_sea_of_lel = {
 trade_node_clovesight = {
 	province_id = 3082
 }
+
+in_nakavi = {
+	OR = {
+		has_government_attribute = heads_the_nakavi
+		has_government_attribute = part_of_the_nakavi
+	}
+}

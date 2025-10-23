@@ -3806,6 +3806,7 @@ republican_authoritarianism_reform = {
 			is_revolutionary = no
 			NOT = { has_dlc = "Emperor" }
 		}
+		in_nakavi = no
 	}
 	trigger = {
 		if = { #Anbennar, so Besolaki doesn't lose their factions from getting a gov reform before getting their special reform
@@ -3986,6 +3987,7 @@ aristocratic_values_reform = {
 			NOT = { has_dlc = "Emperor" }
 		}
 		NOT = { has_reform = northern_league_magnates } # Anbennar
+		in_nakavi = no
 	}
 	trigger = {
 		if = { #Anbennar, so Besolaki doesn't lose their factions from getting a gov reform before getting their special reform
@@ -4446,6 +4448,7 @@ frequent_elections_reform = {
 			has_country_flag = mykx_disable_t3
 			culture_group = dwarven
 		}
+		in_nakavi = no
 	}
 	trigger = {
 		OR = {
@@ -4480,6 +4483,7 @@ consolidation_of_power_reform = {
 			has_country_flag = mykx_disable_t3
 			culture_group = dwarven
 		}
+		in_nakavi = no
 	}
 	modifiers = {
 		max_absolutism = 10
@@ -4615,6 +4619,7 @@ devotee_to_the_people_reform = {
 			has_reform = military_rulership_reform
 			# has_reform = prussian_republic
 			# has_reform = prussian_republic_reform
+			has_government_attribute = part_of_the_nakavi
 		}
 	}
 	trigger = {
@@ -4628,6 +4633,7 @@ devotee_to_the_people_reform = {
 			has_reform = military_rulership_reform
 			# has_reform = prussian_republic
 			# has_reform = prussian_republic_reform
+			has_government_attribute = part_of_the_nakavi
 		}
 	}
 	modifiers = {
@@ -6589,6 +6595,9 @@ bureaucratic_aparatus_reform = {
 universal_suffrage_reform = {
 	icon = "paper_with_seal"
 	allow_normal_conversion = yes
+	potential = {
+		in_nakavi = no
+	}
 	modifiers = {
 		free_dip_policy = 1
 	}
@@ -9137,6 +9146,7 @@ elemental_right_to_rule = {
 		capital_scope = { 
 			continent = africa 
 		}
+		in_nakavi = no
 	}
 	trigger = {
 		NOT = { has_estate_privilege = estate_adventurers_suhuskar_palace }
@@ -10405,6 +10415,7 @@ kheionai_gelmonian_rule = {
 	}
 }
 
+#Maranakavi
 anarchic_democracy = {
 	icon = "fist_in_air"
 	potential = {
@@ -10419,40 +10430,181 @@ anarchic_democracy = {
 	modifiers = {
 		governing_capacity_modifier = -0.99
 		national_focus_years = -10
-		max_absolutism = -120
 		global_institution_spread = 0.33
 		republican_tradition = -5
+		max_absolutism = -120
 	}
 
 	fixed_rank = 1
 	duration = 2
 	rulers_can_be_generals = no
-
+	#Done in blocks to try and preserve some kind of order
 	custom_attributes = {
 		heads_the_nakavi = yes
 	}
-	
 	custom_attributes = {
 		has_limited_terms = yes
 	}
-
 	custom_attributes = {
 		cannot_ally_non_republics_or_non_rev = yes
 		disabled_purging = yes
 	}
-
 	custom_attributes = {
 		enables_plutocratic_idea_group = no
 		enables_natives_idea_group = yes
 	}
-	
 	custom_attributes = {
 		cannot_become_dictatorship = yes
 		is_peasants_republic = yes
 		disables_estate_nobles = yes
 	}
+	custom_attributes = {
+		anb_special_elections = yes
+		locked_T1_reform = yes
+	}
+}
+
+fledgling_democracy = {
+	icon = "fist_in_air"
+	potential = {
+		has_reform = fledgling_democracy
+	}
+
+	disallowed_trade_goods = { slaves }
+
+	valid_for_nation_designer = yes
+	lock_level_when_selected = yes
+
+	modifiers = {
+		governing_capacity_modifier = -0.25
+		national_focus_years = -10
+		global_institution_spread = 0.33
+		republican_tradition = -1
+		max_absolutism = -120
+	}
+
+	fixed_rank = 1
+	duration = 2
+	rulers_can_be_generals = no
+	#Done in blocks to try and preserve some kind of order
+	custom_attributes = {
+		heads_the_nakavi = yes
+	}
+	custom_attributes = {
+		has_limited_terms = yes
+	}
+	custom_attributes = {
+		cannot_ally_non_republics_or_non_rev = yes
+		disabled_purging = yes
+	}
+	custom_attributes = {
+		cannot_become_dictatorship = yes
+		is_peasants_republic = yes
+		disables_estate_nobles = yes
+	}
+	custom_attributes = {
+		anb_special_elections = yes
+		locked_T1_reform = yes
+	}
+}
+
+raynakavi = {
+	icon = "fist_in_air"
+	potential = {
+		has_reform = raynakavi
+	}
+
+	disallowed_trade_goods = { slaves }
+
+	valid_for_nation_designer = yes
+	lock_level_when_selected = yes
+
+	modifiers = {
+		national_focus_years = -10
+		global_institution_spread = 0.33
+		diplomatic_reputation = 1
+		candidate_random_bonus = 1
+		max_absolutism = -120
+	}
+
+	duration = 2
+	rulers_can_be_generals = no
+	#Done in blocks to try and preserve some kind of order
+	custom_attributes = {
+		heads_the_nakavi = yes
+	}
+	custom_attributes = {
+		has_limited_terms = yes
+	}
+	custom_attributes = {
+		cannot_ally_non_republics_or_non_rev = yes
+		disabled_purging = yes
+	}
+	custom_attributes = {
+		cannot_become_dictatorship = yes
+		is_peasants_republic = yes
+		disables_estate_nobles = yes
+	}
+	custom_attributes = {
+		anb_special_elections = yes
+		locked_T1_reform = yes
+	}
+}
+
+kizynakavi_reform = {
+	icon = "fist_in_air"
+	potential = {
+		has_reform = kizynakavi_reform
+		is_subject_of = L40
+	}
+
+	disallowed_trade_goods = { slaves }
+
+	valid_for_nation_designer = yes
+	lock_level_when_selected = yes
+
+	modifiers = {
+		global_institution_spread = 0.33
+		liberty_desire = -10
+		republican_tradition = 0.5
+		max_absolutism = -120
+	}
+
+	duration = 2
+	rulers_can_be_generals = no
+	#Done in blocks to try and preserve some kind of order
+	custom_attributes = {
+		part_of_the_nakavi = yes
+	}
+	custom_attributes = {
+		has_limited_terms = yes
+	}
+	custom_attributes = {
+		cannot_ally_non_republics_or_non_rev = yes
+		disabled_purging = yes
+	}
+	custom_attributes = {
+		cannot_become_dictatorship = yes
+		is_peasants_republic = yes
+		disables_estate_nobles = yes
+	}
+	custom_attributes = {
+		anb_special_elections = yes
+		locked_T1_reform = yes
+	}
+}
+
+democratic_fidelity = {
+	icon = "fist_in_air"
+	potential = {
+		has_government_attribute = heads_the_nakavi
+	}
+
+	modifiers = {
+		mages_estate_experience_mod = 0.1
+	}
 
 	custom_attributes = {
-		locked_T1_reform = yes
+		unlock_special_state_edicts = yes
 	}
 }
