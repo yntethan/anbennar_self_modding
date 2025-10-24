@@ -13882,6 +13882,17 @@ on_province_owner_change_effect = {
 
 on_primary_culture_changed_effect = {
 
+	if = {
+		limit = {
+			OR = {
+				has_reform = black_demesne_reform
+				has_reform = black_acolyte_reform
+			}
+			NOT = { primary_culture = black_demesner }
+		}
+		change_primary_culture = black_demesner
+	}
+
 	#Khet mandate opinion modifier for enforcing culture
 	if = {
 		limit = { 

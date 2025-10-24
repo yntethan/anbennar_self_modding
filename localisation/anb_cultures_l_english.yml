@@ -84,6 +84,7 @@
  corintari:0 "Corintari"
  white_reachman:0 "White Reachman"
  moredhalic:0 "Moredhalic"
+ black_demesner:0 "Black Demesner"
  lencori:0 "Lencori"
  high_lorentish:0 "High Lorentish"
  low_lorentish:0 "Low Lorentish"
@@ -660,5 +661,3 @@
  orderwrought_mechanim:0 "Orderwrought Mechanim"
  soullistener_mechanim:0 "Soullistener Mechanim"
  nuzenapu_harpy:0 "Nuzenapu Harpy"
- black_demesner_group:0 "Black Demesner"
- black_demesner:0 "Black Demesner"

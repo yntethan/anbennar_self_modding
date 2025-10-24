@@ -7837,6 +7837,12 @@ anb_changed_ways_effect = {
 		}
 		else_if = {
 			limit = {
+				dominant_culture = black_demesner
+			}
+			change_primary_culture = black_demesner
+		}
+		else_if = {
+			limit = {
 				dominant_culture = moredhalic
 			}
 			change_primary_culture = moredhalic
