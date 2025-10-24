@@ -25,6 +25,10 @@ country_event = {
 				id = flavour_maranakavi.2
 				days = 90
 			}
+			set_variable = {
+				which = CurrentPity
+				value = 0
+			}
 		}
 	}
 
@@ -234,8 +238,62 @@ country_event = {
 	
 	is_triggered_only = yes
 
+	immediate = {
+		country_event = { id = flavour_maranakavi.70 }
+	}
+
 	option = {
 		name = flavour_maranakavi.19.a
-		hidden_effect = { gacha_setup_reward_table = yes }
+		hidden_effect = { set_country_flag = LegendYtrai }
+	}
+}
+
+country_event = {
+	id = flavour_maranakavi.69
+	title = flavour_maranakavi.69.t
+	desc = flavour_maranakavi.69.d
+	picture = CROSSROAD_eventPicture
+	
+	is_triggered_only = yes
+	hidden = yes
+
+	option = {
+		name = flavour_maranakavi.69.a
+		clr_country_flag = gacha_cooldown
+		gacha_setup_reward_table = yes
+	}
+}
+
+country_event = {
+	id = flavour_maranakavi.70
+	title = flavour_maranakavi.70.t
+	desc = flavour_maranakavi.70.d
+	picture = CROSSROAD_eventPicture
+	
+	is_triggered_only = yes
+
+	option = {
+		name = flavour_maranakavi.70.a
+		set_country_flag = gacha_cooldown
+		set_variable = {
+			which = CurrentGachaPulls
+			value = 0
+		}
+		country_event = { id = flavour_maranakavi.71 days = 364 }
+	}
+}
+
+country_event = {
+	id = flavour_maranakavi.71
+	title = flavour_maranakavi.71.t
+	desc = flavour_maranakavi.71.d
+	picture = CROSSROAD_eventPicture
+	
+	is_triggered_only = yes
+	hidden = yes
+
+	option = {
+		name = flavour_maranakavi.71.a
+		capital_scope = { add_province_triggered_modifier = gacha_randomiser }
 	}
 }

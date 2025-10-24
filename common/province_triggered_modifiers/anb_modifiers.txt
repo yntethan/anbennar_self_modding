@@ -7072,3 +7072,23 @@ bibyobi_asanbosam_rebels_ptm = {
 	}
 	hidden = yes
 }
+
+gacha_randomiser = {
+	hidden = yes
+
+	potential = {
+		always = yes
+	}
+
+	trigger = {
+		always = yes
+	}
+
+	on_activation = {
+		owner = { country_event = { id = flavour_maranakavi.69 } }
+		remove_province_triggered_modifier = gacha_randomiser
+	}
+
+	on_deactivation = {
+	}
+}

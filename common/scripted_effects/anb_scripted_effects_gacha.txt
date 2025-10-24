@@ -1,5 +1,6 @@
 gacha_setup_reward_table = {
 	clr_country_flag = gacha_limit_set
+	clear_all_prepped_gacha_flags = yes
 	set_variable = {
 		which = NaturalGachaPulls
 		value = 1
@@ -72,9 +73,10 @@ gacha_setup_reward_table = {
 			}
 		}
 	}
+	gacha_setup_main_reward_table = yes
 }
 
-gacha_setup_main_reward_table = {
+gacha_setup_main_reward_table = { #sigh
 	set_variable = {
 		which = BackendGachaTracker
 		value = 1
@@ -89,20 +91,937 @@ gacha_setup_main_reward_table = {
 			}
 		}
 		if = {
+			limit = { is_variable_equal = { which = BackendGachaTracker value = 89 } }
+			gacha_prepare_reward_table = { pullval = 89 }
+		}
+		else_if = {
+			limit = { is_variable_equal = { which = BackendGachaTracker value = 88 } }
+			gacha_prepare_reward_table = { pullval = 88 }
+		}
+		else_if = {
+			limit = { is_variable_equal = { which = BackendGachaTracker value = 87 } }
+			gacha_prepare_reward_table = { pullval = 87 }
+		}
+		else_if = {
+			limit = { is_variable_equal = { which = BackendGachaTracker value = 86 } }
+			gacha_prepare_reward_table = { pullval = 86 }
+		}
+		else_if = {
+			limit = { is_variable_equal = { which = BackendGachaTracker value = 85 } }
+			gacha_prepare_reward_table = { pullval = 85 }
+		}
+		else_if = {
+			limit = { is_variable_equal = { which = BackendGachaTracker value = 84 } }
+			gacha_prepare_reward_table = { pullval = 84 }
+		}
+		else_if = {
+			limit = { is_variable_equal = { which = BackendGachaTracker value = 83 } }
+			gacha_prepare_reward_table = { pullval = 83 }
+		}
+		else_if = {
+			limit = { is_variable_equal = { which = BackendGachaTracker value = 82 } }
+			gacha_prepare_reward_table = { pullval = 82 }
+		}
+		else_if = {
+			limit = { is_variable_equal = { which = BackendGachaTracker value = 81 } }
+			gacha_prepare_reward_table = { pullval = 81 }
+		}
+		else_if = {
+			limit = { is_variable_equal = { which = BackendGachaTracker value = 80 } }
+			gacha_prepare_reward_table = { pullval = 80 }
+		}
+		else_if = {
+			limit = { is_variable_equal = { which = BackendGachaTracker value = 79 } }
+			gacha_prepare_reward_table = { pullval = 79 }
+		}
+		else_if = {
+			limit = { is_variable_equal = { which = BackendGachaTracker value = 78 } }
+			gacha_prepare_reward_table = { pullval = 78 }
+		}
+		else_if = {
+			limit = { is_variable_equal = { which = BackendGachaTracker value = 77 } }
+			gacha_prepare_reward_table = { pullval = 77 }
+		}
+		else_if = {
+			limit = { is_variable_equal = { which = BackendGachaTracker value = 76 } }
+			gacha_prepare_reward_table = { pullval = 76 }
+		}
+		else_if = {
+			limit = { is_variable_equal = { which = BackendGachaTracker value = 75 } }
+			gacha_prepare_reward_table = { pullval = 75 }
+		}
+		else_if = {
+			limit = { is_variable_equal = { which = BackendGachaTracker value = 74 } }
+			gacha_prepare_reward_table = { pullval = 74 }
+		}
+		else_if = {
+			limit = { is_variable_equal = { which = BackendGachaTracker value = 73 } }
+			gacha_prepare_reward_table = { pullval = 73 }
+		}
+		else_if = {
+			limit = { is_variable_equal = { which = BackendGachaTracker value = 72 } }
+			gacha_prepare_reward_table = { pullval = 72 }
+		}
+		else_if = {
+			limit = { is_variable_equal = { which = BackendGachaTracker value = 71 } }
+			gacha_prepare_reward_table = { pullval = 71 }
+		}
+		else_if = {
+			limit = { is_variable_equal = { which = BackendGachaTracker value = 70 } }
+			gacha_prepare_reward_table = { pullval = 70 }
+		}
+		else_if = {
+			limit = { is_variable_equal = { which = BackendGachaTracker value = 69 } }
+			gacha_prepare_reward_table = { pullval = 69 }
+		}
+		else_if = {
+			limit = { is_variable_equal = { which = BackendGachaTracker value = 68 } }
+			gacha_prepare_reward_table = { pullval = 68 }
+		}
+		else_if = {
+			limit = { is_variable_equal = { which = BackendGachaTracker value = 67 } }
+			gacha_prepare_reward_table = { pullval = 67 }
+		}
+		else_if = {
+			limit = { is_variable_equal = { which = BackendGachaTracker value = 66 } }
+			gacha_prepare_reward_table = { pullval = 66 }
+		}
+		else_if = {
+			limit = { is_variable_equal = { which = BackendGachaTracker value = 65 } }
+			gacha_prepare_reward_table = { pullval = 65 }
+		}
+		else_if = {
+			limit = { is_variable_equal = { which = BackendGachaTracker value = 64 } }
+			gacha_prepare_reward_table = { pullval = 64 }
+		}
+		else_if = {
+			limit = { is_variable_equal = { which = BackendGachaTracker value = 63 } }
+			gacha_prepare_reward_table = { pullval = 63 }
+		}
+		else_if = {
+			limit = { is_variable_equal = { which = BackendGachaTracker value = 62 } }
+			gacha_prepare_reward_table = { pullval = 62 }
+		}
+		else_if = {
+			limit = { is_variable_equal = { which = BackendGachaTracker value = 61 } }
+			gacha_prepare_reward_table = { pullval = 61 }
+		}
+		else_if = {
+			limit = { is_variable_equal = { which = BackendGachaTracker value = 60 } }
+			gacha_prepare_reward_table = { pullval = 60 }
+		}
+		else_if = {
+			limit = { is_variable_equal = { which = BackendGachaTracker value = 59 } }
+			gacha_prepare_reward_table = { pullval = 59 }
+		}
+		else_if = {
+			limit = { is_variable_equal = { which = BackendGachaTracker value = 58 } }
+			gacha_prepare_reward_table = { pullval = 58 }
+		}
+		else_if = {
+			limit = { is_variable_equal = { which = BackendGachaTracker value = 57 } }
+			gacha_prepare_reward_table = { pullval = 57 }
+		}
+		else_if = {
+			limit = { is_variable_equal = { which = BackendGachaTracker value = 56 } }
+			gacha_prepare_reward_table = { pullval = 56 }
+		}
+		else_if = {
+			limit = { is_variable_equal = { which = BackendGachaTracker value = 55 } }
+			gacha_prepare_reward_table = { pullval = 55 }
+		}
+		else_if = {
+			limit = { is_variable_equal = { which = BackendGachaTracker value = 54 } }
+			gacha_prepare_reward_table = { pullval = 54 }
+		}
+		else_if = {
+			limit = { is_variable_equal = { which = BackendGachaTracker value = 53 } }
+			gacha_prepare_reward_table = { pullval = 53 }
+		}
+		else_if = {
+			limit = { is_variable_equal = { which = BackendGachaTracker value = 52 } }
+			gacha_prepare_reward_table = { pullval = 52 }
+		}
+		else_if = {
+			limit = { is_variable_equal = { which = BackendGachaTracker value = 51 } }
+			gacha_prepare_reward_table = { pullval = 51 }
+		}
+		else_if = {
+			limit = { is_variable_equal = { which = BackendGachaTracker value = 50 } }
+			gacha_prepare_reward_table = { pullval = 50 }
+		}
+		else_if = {
+			limit = { is_variable_equal = { which = BackendGachaTracker value = 49 } }
+			gacha_prepare_reward_table = { pullval = 49 }
+		}
+		else_if = {
+			limit = { is_variable_equal = { which = BackendGachaTracker value = 48 } }
+			gacha_prepare_reward_table = { pullval = 48 }
+		}
+		else_if = {
+			limit = { is_variable_equal = { which = BackendGachaTracker value = 47 } }
+			gacha_prepare_reward_table = { pullval = 47 }
+		}
+		else_if = {
+			limit = { is_variable_equal = { which = BackendGachaTracker value = 46 } }
+			gacha_prepare_reward_table = { pullval = 46 }
+		}
+		else_if = {
+			limit = { is_variable_equal = { which = BackendGachaTracker value = 45 } }
+			gacha_prepare_reward_table = { pullval = 45 }
+		}
+		else_if = {
+			limit = { is_variable_equal = { which = BackendGachaTracker value = 44 } }
+			gacha_prepare_reward_table = { pullval = 44 }
+		}
+		else_if = {
+			limit = { is_variable_equal = { which = BackendGachaTracker value = 43 } }
+			gacha_prepare_reward_table = { pullval = 43 }
+		}
+		else_if = {
+			limit = { is_variable_equal = { which = BackendGachaTracker value = 42 } }
+			gacha_prepare_reward_table = { pullval = 42 }
+		}
+		else_if = {
+			limit = { is_variable_equal = { which = BackendGachaTracker value = 41 } }
+			gacha_prepare_reward_table = { pullval = 41 }
+		}
+		else_if = {
+			limit = { is_variable_equal = { which = BackendGachaTracker value = 40 } }
+			gacha_prepare_reward_table = { pullval = 40 }
+		}
+		else_if = {
+			limit = { is_variable_equal = { which = BackendGachaTracker value = 39 } }
+			gacha_prepare_reward_table = { pullval = 39 }
+		}
+		else_if = {
+			limit = { is_variable_equal = { which = BackendGachaTracker value = 38 } }
+			gacha_prepare_reward_table = { pullval = 38 }
+		}
+		else_if = {
+			limit = { is_variable_equal = { which = BackendGachaTracker value = 37 } }
+			gacha_prepare_reward_table = { pullval = 37 }
+		}
+		else_if = {
+			limit = { is_variable_equal = { which = BackendGachaTracker value = 36 } }
+			gacha_prepare_reward_table = { pullval = 36 }
+		}
+		else_if = {
+			limit = { is_variable_equal = { which = BackendGachaTracker value = 35 } }
+			gacha_prepare_reward_table = { pullval = 35 }
+		}
+		else_if = {
+			limit = { is_variable_equal = { which = BackendGachaTracker value = 34 } }
+			gacha_prepare_reward_table = { pullval = 34 }
+		}
+		else_if = {
+			limit = { is_variable_equal = { which = BackendGachaTracker value = 33 } }
+			gacha_prepare_reward_table = { pullval = 33 }
+		}
+		else_if = {
+			limit = { is_variable_equal = { which = BackendGachaTracker value = 32 } }
+			gacha_prepare_reward_table = { pullval = 32 }
+		}
+		else_if = {
+			limit = { is_variable_equal = { which = BackendGachaTracker value = 31 } }
+			gacha_prepare_reward_table = { pullval = 31 }
+		}
+		else_if = {
+			limit = { is_variable_equal = { which = BackendGachaTracker value = 30 } }
+			gacha_prepare_reward_table = { pullval = 30 }
+		}
+		else_if = {
+			limit = { is_variable_equal = { which = BackendGachaTracker value = 29 } }
+			gacha_prepare_reward_table = { pullval = 29 }
+		}
+		else_if = {
+			limit = { is_variable_equal = { which = BackendGachaTracker value = 28 } }
+			gacha_prepare_reward_table = { pullval = 28 }
+		}
+		else_if = {
+			limit = { is_variable_equal = { which = BackendGachaTracker value = 27 } }
+			gacha_prepare_reward_table = { pullval = 27 }
+		}
+		else_if = {
+			limit = { is_variable_equal = { which = BackendGachaTracker value = 26 } }
+			gacha_prepare_reward_table = { pullval = 26 }
+		}
+		else_if = {
+			limit = { is_variable_equal = { which = BackendGachaTracker value = 25 } }
+			gacha_prepare_reward_table = { pullval = 25 }
+		}
+		else_if = {
+			limit = { is_variable_equal = { which = BackendGachaTracker value = 24 } }
+			gacha_prepare_reward_table = { pullval = 24 }
+		}
+		else_if = {
+			limit = { is_variable_equal = { which = BackendGachaTracker value = 23 } }
+			gacha_prepare_reward_table = { pullval = 23 }
+		}
+		else_if = {
+			limit = { is_variable_equal = { which = BackendGachaTracker value = 22 } }
+			gacha_prepare_reward_table = { pullval = 22 }
+		}
+		else_if = {
+			limit = { is_variable_equal = { which = BackendGachaTracker value = 21 } }
+			gacha_prepare_reward_table = { pullval = 21 }
+		}
+		else_if = {
+			limit = { is_variable_equal = { which = BackendGachaTracker value = 20 } }
+			gacha_prepare_reward_table = { pullval = 20 }
+		}
+		else_if = {
+			limit = { is_variable_equal = { which = BackendGachaTracker value = 19 } }
+			gacha_prepare_reward_table = { pullval = 19 }
+		}
+		else_if = {
+			limit = { is_variable_equal = { which = BackendGachaTracker value = 18 } }
+			gacha_prepare_reward_table = { pullval = 18 }
+		}
+		else_if = {
+			limit = { is_variable_equal = { which = BackendGachaTracker value = 17 } }
+			gacha_prepare_reward_table = { pullval = 17 }
+		}
+		else_if = {
+			limit = { is_variable_equal = { which = BackendGachaTracker value = 16 } }
+			gacha_prepare_reward_table = { pullval = 16 }
+		}
+		else_if = {
+			limit = { is_variable_equal = { which = BackendGachaTracker value = 15 } }
+			gacha_prepare_reward_table = { pullval = 15 }
+		}
+		else_if = {
+			limit = { is_variable_equal = { which = BackendGachaTracker value = 14 } }
+			gacha_prepare_reward_table = { pullval = 14 }
+		}
+		else_if = {
+			limit = { is_variable_equal = { which = BackendGachaTracker value = 13 } }
+			gacha_prepare_reward_table = { pullval = 13 }
+		}
+		else_if = {
+			limit = { is_variable_equal = { which = BackendGachaTracker value = 12 } }
+			gacha_prepare_reward_table = { pullval = 12 }
+		}
+		else_if = {
+			limit = { is_variable_equal = { which = BackendGachaTracker value = 11 } }
+			gacha_prepare_reward_table = { pullval = 11 }
+		}
+		else_if = {
+			limit = { is_variable_equal = { which = BackendGachaTracker value = 10 } }
+			gacha_prepare_reward_table = { pullval = 10 }
+		}
+		else_if = {
+			limit = { is_variable_equal = { which = BackendGachaTracker value = 9 } }
+			gacha_prepare_reward_table = { pullval = 9 }
+		}
+		else_if = {
+			limit = { is_variable_equal = { which = BackendGachaTracker value = 8 } }
+			gacha_prepare_reward_table = { pullval = 8 }
+		}
+		else_if = {
+			limit = { is_variable_equal = { which = BackendGachaTracker value = 7 } }
+			gacha_prepare_reward_table = { pullval = 7 }
+		}
+		else_if = {
+			limit = { is_variable_equal = { which = BackendGachaTracker value = 6 } }
+			gacha_prepare_reward_table = { pullval = 6 }
+		}
+		else_if = {
+			limit = { is_variable_equal = { which = BackendGachaTracker value = 5 } }
+			gacha_prepare_reward_table = { pullval = 5 }
+		}
+		else_if = {
+			limit = { is_variable_equal = { which = BackendGachaTracker value = 4 } }
+			gacha_prepare_reward_table = { pullval = 4 }
+		}
+		else_if = {
+			limit = { is_variable_equal = { which = BackendGachaTracker value = 3 } }
+			gacha_prepare_reward_table = { pullval = 3 }
+		}
+		else_if = {
+			limit = { is_variable_equal = { which = BackendGachaTracker value = 2 } }
+			gacha_prepare_reward_table = { pullval = 2 }
+		}
+		else_if = {
 			limit = { is_variable_equal = { which = BackendGachaTracker value = 1 } }
-			change_variable = { which = BackendGachaTracker value = 1 }
-			random_list = {
-				1 = {
-					grant_sr_reward = { gachanum = 1 }
-					set_variable = { which = GachaSRPity value = 0 }
-					modifier = { factor = 100 check_variable = { which = GachaSRPity value = 10 } }
+			gacha_prepare_reward_table = { pullval = 1 }
+		}
+	}
+}
+
+gacha_prepare_reward_table = {
+	change_variable = { which = BackendGachaTracker value = 1 }
+	random_list = {
+		1 = {
+			set_country_flag = $pullval$_is_sr
+			set_variable = { which = BackendGachaSRPity value = 0 }
+		}
+		9 = {
+			change_variable = { which = BackendGachaSRPity value = 1 }
+			trigger = { NOT = { check_variable = { which = BackendGachaSRPity value = 10 } } }
+		}
+	}
+}
+
+grant_gacha_reward = { #sigh
+	if = {
+		limit = { is_variable_equal = { which = CurrentGachaPulls value = 1 } }
+		grant_gacha_reward_steptwo = { gachanum = 1 }
+	}
+	if = {
+		limit = { is_variable_equal = { which = CurrentGachaPulls value = 2 } }
+		grant_gacha_reward_steptwo = { gachanum = 2 }
+	}
+	if = {
+		limit = { is_variable_equal = { which = CurrentGachaPulls value = 3 } }
+		grant_gacha_reward_steptwo = { gachanum = 3 }
+	}
+	if = {
+		limit = { is_variable_equal = { which = CurrentGachaPulls value = 4 } }
+		grant_gacha_reward_steptwo = { gachanum = 4 }
+	}
+	if = {
+		limit = { is_variable_equal = { which = CurrentGachaPulls value = 5 } }
+		grant_gacha_reward_steptwo = { gachanum = 5 }
+	}
+	if = {
+		limit = { is_variable_equal = { which = CurrentGachaPulls value = 6 } }
+		grant_gacha_reward_steptwo = { gachanum = 6 }
+	}
+	if = {
+		limit = { is_variable_equal = { which = CurrentGachaPulls value = 7 } }
+		grant_gacha_reward_steptwo = { gachanum = 7 }
+	}
+	if = {
+		limit = { is_variable_equal = { which = CurrentGachaPulls value = 8 } }
+		grant_gacha_reward_steptwo = { gachanum = 8 }
+	}
+	if = {
+		limit = { is_variable_equal = { which = CurrentGachaPulls value = 9 } }
+		grant_gacha_reward_steptwo = { gachanum = 9 }
+	}
+	if = {
+		limit = { is_variable_equal = { which = CurrentGachaPulls value = 10 } }
+		grant_gacha_reward_steptwo = { gachanum = 10 }
+	}
+	if = {
+		limit = { is_variable_equal = { which = CurrentGachaPulls value = 11 } }
+		grant_gacha_reward_steptwo = { gachanum = 11 }
+	}
+	if = {
+		limit = { is_variable_equal = { which = CurrentGachaPulls value = 12 } }
+		grant_gacha_reward_steptwo = { gachanum = 12 }
+	}
+	if = {
+		limit = { is_variable_equal = { which = CurrentGachaPulls value = 13 } }
+		grant_gacha_reward_steptwo = { gachanum = 13 }
+	}
+	if = {
+		limit = { is_variable_equal = { which = CurrentGachaPulls value = 14 } }
+		grant_gacha_reward_steptwo = { gachanum = 14 }
+	}
+	if = {
+		limit = { is_variable_equal = { which = CurrentGachaPulls value = 15 } }
+		grant_gacha_reward_steptwo = { gachanum = 15 }
+	}
+	if = {
+		limit = { is_variable_equal = { which = CurrentGachaPulls value = 16 } }
+		grant_gacha_reward_steptwo = { gachanum = 16 }
+	}
+	if = {
+		limit = { is_variable_equal = { which = CurrentGachaPulls value = 17 } }
+		grant_gacha_reward_steptwo = { gachanum = 17 }
+	}
+	if = {
+		limit = { is_variable_equal = { which = CurrentGachaPulls value = 18 } }
+		grant_gacha_reward_steptwo = { gachanum = 18 }
+	}
+	if = {
+		limit = { is_variable_equal = { which = CurrentGachaPulls value = 19 } }
+		grant_gacha_reward_steptwo = { gachanum = 19 }
+	}
+	if = {
+		limit = { is_variable_equal = { which = CurrentGachaPulls value = 20 } }
+		grant_gacha_reward_steptwo = { gachanum = 20 }
+	}
+	if = {
+		limit = { is_variable_equal = { which = CurrentGachaPulls value = 21 } }
+		grant_gacha_reward_steptwo = { gachanum = 21 }
+	}
+	if = {
+		limit = { is_variable_equal = { which = CurrentGachaPulls value = 22 } }
+		grant_gacha_reward_steptwo = { gachanum = 22 }
+	}
+	if = {
+		limit = { is_variable_equal = { which = CurrentGachaPulls value = 23 } }
+		grant_gacha_reward_steptwo = { gachanum = 23 }
+	}
+	if = {
+		limit = { is_variable_equal = { which = CurrentGachaPulls value = 24 } }
+		grant_gacha_reward_steptwo = { gachanum = 24 }
+	}
+	if = {
+		limit = { is_variable_equal = { which = CurrentGachaPulls value = 25 } }
+		grant_gacha_reward_steptwo = { gachanum = 25 }
+	}
+	if = {
+		limit = { is_variable_equal = { which = CurrentGachaPulls value = 26 } }
+		grant_gacha_reward_steptwo = { gachanum = 26 }
+	}
+	if = {
+		limit = { is_variable_equal = { which = CurrentGachaPulls value = 27 } }
+		grant_gacha_reward_steptwo = { gachanum = 27 }
+	}
+	if = {
+		limit = { is_variable_equal = { which = CurrentGachaPulls value = 28 } }
+		grant_gacha_reward_steptwo = { gachanum = 28 }
+	}
+	if = {
+		limit = { is_variable_equal = { which = CurrentGachaPulls value = 29 } }
+		grant_gacha_reward_steptwo = { gachanum = 29 }
+	}
+	if = {
+		limit = { is_variable_equal = { which = CurrentGachaPulls value = 30 } }
+		grant_gacha_reward_steptwo = { gachanum = 30 }
+	}
+	if = {
+		limit = { is_variable_equal = { which = CurrentGachaPulls value = 31 } }
+		grant_gacha_reward_steptwo = { gachanum = 31 }
+	}
+	if = {
+		limit = { is_variable_equal = { which = CurrentGachaPulls value = 32 } }
+		grant_gacha_reward_steptwo = { gachanum = 32 }
+	}
+	if = {
+		limit = { is_variable_equal = { which = CurrentGachaPulls value = 33 } }
+		grant_gacha_reward_steptwo = { gachanum = 33 }
+	}
+	if = {
+		limit = { is_variable_equal = { which = CurrentGachaPulls value = 34 } }
+		grant_gacha_reward_steptwo = { gachanum = 34 }
+	}
+	if = {
+		limit = { is_variable_equal = { which = CurrentGachaPulls value = 35 } }
+		grant_gacha_reward_steptwo = { gachanum = 35 }
+	}
+	if = {
+		limit = { is_variable_equal = { which = CurrentGachaPulls value = 36 } }
+		grant_gacha_reward_steptwo = { gachanum = 36 }
+	}
+	if = {
+		limit = { is_variable_equal = { which = CurrentGachaPulls value = 37 } }
+		grant_gacha_reward_steptwo = { gachanum = 37 }
+	}
+	if = {
+		limit = { is_variable_equal = { which = CurrentGachaPulls value = 38 } }
+		grant_gacha_reward_steptwo = { gachanum = 38 }
+	}
+	if = {
+		limit = { is_variable_equal = { which = CurrentGachaPulls value = 39 } }
+		grant_gacha_reward_steptwo = { gachanum = 39 }
+	}
+	if = {
+		limit = { is_variable_equal = { which = CurrentGachaPulls value = 40 } }
+		grant_gacha_reward_steptwo = { gachanum = 40 }
+	}
+	if = {
+		limit = { is_variable_equal = { which = CurrentGachaPulls value = 41 } }
+		grant_gacha_reward_steptwo = { gachanum = 41 }
+	}
+	if = {
+		limit = { is_variable_equal = { which = CurrentGachaPulls value = 42 } }
+		grant_gacha_reward_steptwo = { gachanum = 42 }
+	}
+	if = {
+		limit = { is_variable_equal = { which = CurrentGachaPulls value = 43 } }
+		grant_gacha_reward_steptwo = { gachanum = 43 }
+	}
+	if = {
+		limit = { is_variable_equal = { which = CurrentGachaPulls value = 44 } }
+		grant_gacha_reward_steptwo = { gachanum = 44 }
+	}
+	if = {
+		limit = { is_variable_equal = { which = CurrentGachaPulls value = 45 } }
+		grant_gacha_reward_steptwo = { gachanum = 45 }
+	}
+	if = {
+		limit = { is_variable_equal = { which = CurrentGachaPulls value = 46 } }
+		grant_gacha_reward_steptwo = { gachanum = 46 }
+	}
+	if = {
+		limit = { is_variable_equal = { which = CurrentGachaPulls value = 47 } }
+		grant_gacha_reward_steptwo = { gachanum = 47 }
+	}
+	if = {
+		limit = { is_variable_equal = { which = CurrentGachaPulls value = 48 } }
+		grant_gacha_reward_steptwo = { gachanum = 48 }
+	}
+	if = {
+		limit = { is_variable_equal = { which = CurrentGachaPulls value = 49 } }
+		grant_gacha_reward_steptwo = { gachanum = 49 }
+	}
+	if = {
+		limit = { is_variable_equal = { which = CurrentGachaPulls value = 50 } }
+		grant_gacha_reward_steptwo = { gachanum = 50 }
+	}
+	if = {
+		limit = { is_variable_equal = { which = CurrentGachaPulls value = 51 } }
+		grant_gacha_reward_steptwo = { gachanum = 51 }
+	}
+	if = {
+		limit = { is_variable_equal = { which = CurrentGachaPulls value = 52 } }
+		grant_gacha_reward_steptwo = { gachanum = 52 }
+	}
+	if = {
+		limit = { is_variable_equal = { which = CurrentGachaPulls value = 53 } }
+		grant_gacha_reward_steptwo = { gachanum = 53 }
+	}
+	if = {
+		limit = { is_variable_equal = { which = CurrentGachaPulls value = 54 } }
+		grant_gacha_reward_steptwo = { gachanum = 54 }
+	}
+	if = {
+		limit = { is_variable_equal = { which = CurrentGachaPulls value = 55 } }
+		grant_gacha_reward_steptwo = { gachanum = 55 }
+	}
+	if = {
+		limit = { is_variable_equal = { which = CurrentGachaPulls value = 56 } }
+		grant_gacha_reward_steptwo = { gachanum = 56 }
+	}
+	if = {
+		limit = { is_variable_equal = { which = CurrentGachaPulls value = 57 } }
+		grant_gacha_reward_steptwo = { gachanum = 57 }
+	}
+	if = {
+		limit = { is_variable_equal = { which = CurrentGachaPulls value = 58 } }
+		grant_gacha_reward_steptwo = { gachanum = 58 }
+	}
+	if = {
+		limit = { is_variable_equal = { which = CurrentGachaPulls value = 59 } }
+		grant_gacha_reward_steptwo = { gachanum = 59 }
+	}
+	if = {
+		limit = { is_variable_equal = { which = CurrentGachaPulls value = 60 } }
+		grant_gacha_reward_steptwo = { gachanum = 60 }
+	}
+	if = {
+		limit = { is_variable_equal = { which = CurrentGachaPulls value = 61 } }
+		grant_gacha_reward_steptwo = { gachanum = 61 }
+	}
+	if = {
+		limit = { is_variable_equal = { which = CurrentGachaPulls value = 62 } }
+		grant_gacha_reward_steptwo = { gachanum = 62 }
+	}
+	if = {
+		limit = { is_variable_equal = { which = CurrentGachaPulls value = 63 } }
+		grant_gacha_reward_steptwo = { gachanum = 63 }
+	}
+	if = {
+		limit = { is_variable_equal = { which = CurrentGachaPulls value = 64 } }
+		grant_gacha_reward_steptwo = { gachanum = 64 }
+	}
+	if = {
+		limit = { is_variable_equal = { which = CurrentGachaPulls value = 65 } }
+		grant_gacha_reward_steptwo = { gachanum = 65 }
+	}
+	if = {
+		limit = { is_variable_equal = { which = CurrentGachaPulls value = 66 } }
+		grant_gacha_reward_steptwo = { gachanum = 66 }
+	}
+	if = {
+		limit = { is_variable_equal = { which = CurrentGachaPulls value = 67 } }
+		grant_gacha_reward_steptwo = { gachanum = 67 }
+	}
+	if = {
+		limit = { is_variable_equal = { which = CurrentGachaPulls value = 68 } }
+		grant_gacha_reward_steptwo = { gachanum = 68 }
+	}
+	if = {
+		limit = { is_variable_equal = { which = CurrentGachaPulls value = 69 } }
+		grant_gacha_reward_steptwo = { gachanum = 69 }
+	}
+	if = {
+		limit = { is_variable_equal = { which = CurrentGachaPulls value = 70 } }
+		grant_gacha_reward_steptwo = { gachanum = 70 }
+	}
+	if = {
+		limit = { is_variable_equal = { which = CurrentGachaPulls value = 71 } }
+		grant_gacha_reward_steptwo = { gachanum = 71 }
+	}
+	if = {
+		limit = { is_variable_equal = { which = CurrentGachaPulls value = 72 } }
+		grant_gacha_reward_steptwo = { gachanum = 72 }
+	}
+	if = {
+		limit = { is_variable_equal = { which = CurrentGachaPulls value = 73 } }
+		grant_gacha_reward_steptwo = { gachanum = 73 }
+	}
+	if = {
+		limit = { is_variable_equal = { which = CurrentGachaPulls value = 74 } }
+		grant_gacha_reward_steptwo = { gachanum = 74 }
+	}
+	if = {
+		limit = { is_variable_equal = { which = CurrentGachaPulls value = 75 } }
+		grant_gacha_reward_steptwo = { gachanum = 75 }
+	}
+	if = {
+		limit = { is_variable_equal = { which = CurrentGachaPulls value = 76 } }
+		grant_gacha_reward_steptwo = { gachanum = 76 }
+	}
+	if = {
+		limit = { is_variable_equal = { which = CurrentGachaPulls value = 77 } }
+		grant_gacha_reward_steptwo = { gachanum = 77 }
+	}
+	if = {
+		limit = { is_variable_equal = { which = CurrentGachaPulls value = 78 } }
+		grant_gacha_reward_steptwo = { gachanum = 78 }
+	}
+	if = {
+		limit = { is_variable_equal = { which = CurrentGachaPulls value = 79 } }
+		grant_gacha_reward_steptwo = { gachanum = 79 }
+	}
+	if = {
+		limit = { is_variable_equal = { which = CurrentGachaPulls value = 80 } }
+		grant_gacha_reward_steptwo = { gachanum = 80 }
+	}
+	if = {
+		limit = { is_variable_equal = { which = CurrentGachaPulls value = 81 } }
+		grant_gacha_reward_steptwo = { gachanum = 81 }
+	}
+	if = {
+		limit = { is_variable_equal = { which = CurrentGachaPulls value = 82 } }
+		grant_gacha_reward_steptwo = { gachanum = 82 }
+	}
+	if = {
+		limit = { is_variable_equal = { which = CurrentGachaPulls value = 83 } }
+		grant_gacha_reward_steptwo = { gachanum = 83 }
+	}
+	if = {
+		limit = { is_variable_equal = { which = CurrentGachaPulls value = 84 } }
+		grant_gacha_reward_steptwo = { gachanum = 84 }
+	}
+	if = {
+		limit = { is_variable_equal = { which = CurrentGachaPulls value = 85 } }
+		grant_gacha_reward_steptwo = { gachanum = 85 }
+	}
+	if = {
+		limit = { is_variable_equal = { which = CurrentGachaPulls value = 86 } }
+		grant_gacha_reward_steptwo = { gachanum = 86 }
+	}
+	if = {
+		limit = { is_variable_equal = { which = CurrentGachaPulls value = 87 } }
+		grant_gacha_reward_steptwo = { gachanum = 87 }
+	}
+	if = {
+		limit = { is_variable_equal = { which = CurrentGachaPulls value = 88 } }
+		grant_gacha_reward_steptwo = { gachanum = 88 }
+	}
+	if = {
+		limit = { is_variable_equal = { which = CurrentGachaPulls value = 89 } }
+		grant_gacha_reward_steptwo = { gachanum = 89 }
+	}
+}
+
+grant_gacha_reward_steptwo = {
+	if = {
+		limit = { has_country_flag = LegendYtrai }
+		if = {
+			limit = { has_country_flag = $gachanum$_is_sr }
+			randnum_effect = {
+				max = 10
+				case10 = " add_treasury = 80 "
+				case9 = " if = {
+					limit = { NOT = { mercantilism = 100 } }
+					add_mercantilism = 2
 				}
-				9 = {
-					grant_r_reward = { gachanum = 1 }
-					change_variable = { which = GachaSRPity value = 1 }
-					modifier = { factor = 0 check_variable = { which = GachaSRPity value = 10 } }
+				else = { add_adm_power = 20 } "
+				case8 = " if = {
+					limit = { NOT = { check_variable = { which = currentMana which = mages_mana_capacity_val } } }
+					change_mana = { amount = 20 }
 				}
+				else = { add_treasury = 80 } "
+				case7 = " if = {
+					limit = { NOT = { army_professionalism = 1 } }
+					add_army_professionalism = 0.02
+				}
+				else = { add_dip_power = 20 } "
+				case6 = " if = {
+					limit = { NOT = { army_tradition = 100 } }
+					add_army_tradition = 2
+					}
+				else = { add_mil_power = 20 } "
+				case5 = " define_random_advisor_effect = { skill = 2 cost_multiplier = 0.5 } "
+				case4 = " add_mil_power = 10 add_dip_power = 10 add_adm_power = 10 "
+				case3 = " add_mil_power = 20 "
+				case2 = " add_dip_power = 20 "
+				case1 = " add_adm_power = 20 "
 			}
 		}
+		else = {
+			randnum_effect = {
+				max = 6
+				case6 = " add_treasury = 6 "
+				case5 = " add_adm_power = 2 "
+				case4 = " add_dip_power = 2 "
+				case3 = " add_mil_power = 2 "
+				case2 = " add_manpower = 0.1 "
+				case1 = " if = {
+					limit = { NOT = { check_variable = { which = currentMana which = mages_mana_capacity_val } } }
+					change_mana = { amount = 1.5 }
+				}
+				else = { add_treasury = 6 } "
+			}
+		}
+	}
+	else = {
+		if = {
+			limit = { has_country_flag = $gachanum$_is_sr }
+			randnum_effect = {
+				max = 10
+				case10 = " add_treasury = 40 "
+				case9 = " if = {
+					limit = { NOT = { mercantilism = 100 } }
+					add_mercantilism = 1
+				}
+				else = { add_adm_power = 10 } "
+				case8 = " if = {
+					limit = { NOT = { check_variable = { which = currentMana which = mages_mana_capacity_val } } }
+					change_mana = { amount = 10 }
+				}
+				else = { add_treasury = 40 } "
+				case7 = " if = {
+					limit = { NOT = { army_professionalism = 1 } }
+					add_army_professionalism = 0.01
+				}
+				else = { add_dip_power = 10 } "
+				case6 = " if = {
+					limit = { NOT = { army_tradition = 100 } }
+					add_army_tradition = 1
+					}
+				else = { add_mil_power = 10 } "
+				case5 = " define_random_advisor_effect = { skill = 1 cost_multiplier = 0.75 } "
+				case4 = " add_mil_power = 5 add_dip_power = 5 add_adm_power = 5 "
+				case3 = " add_mil_power = 10 "
+				case2 = " add_dip_power = 10 "
+				case1 = " add_adm_power = 10 "
+			}
+		}
+		else = {
+			randnum_effect = {
+				max = 6
+				case6 = " add_treasury = 3 "
+				case5 = " add_adm_power = 1 "
+				case4 = " add_dip_power = 1 "
+				case3 = " add_mil_power = 1 "
+				case2 = " add_manpower = 0.05 "
+				case1 = " if = {
+					limit = { NOT = { check_variable = { which = currentMana which = mages_mana_capacity_val } } }
+					change_mana = { amount = 0.75 }
+				}
+				else = { add_treasury = 3 } "
+			}
+		}
+	}
+}
+
+clear_all_prepped_gacha_flags = { #have to do it this way, can't just include it on grant_gacha_reward_steptwo, sorry!
+	clr_country_flag = 1_is_sr
+	clr_country_flag = 2_is_sr
+	clr_country_flag = 3_is_sr
+	clr_country_flag = 4_is_sr
+	clr_country_flag = 5_is_sr
+	clr_country_flag = 6_is_sr
+	clr_country_flag = 7_is_sr
+	clr_country_flag = 8_is_sr
+	clr_country_flag = 9_is_sr
+	clr_country_flag = 10_is_sr
+	clr_country_flag = 11_is_sr
+	clr_country_flag = 12_is_sr
+	clr_country_flag = 13_is_sr
+	clr_country_flag = 14_is_sr
+	clr_country_flag = 15_is_sr
+	clr_country_flag = 16_is_sr
+	clr_country_flag = 17_is_sr
+	clr_country_flag = 18_is_sr
+	clr_country_flag = 19_is_sr
+	clr_country_flag = 20_is_sr
+	clr_country_flag = 21_is_sr
+	clr_country_flag = 22_is_sr
+	clr_country_flag = 23_is_sr
+	clr_country_flag = 24_is_sr
+	clr_country_flag = 25_is_sr
+	clr_country_flag = 26_is_sr
+	clr_country_flag = 27_is_sr
+	clr_country_flag = 28_is_sr
+	clr_country_flag = 29_is_sr
+	clr_country_flag = 30_is_sr
+	clr_country_flag = 31_is_sr
+	clr_country_flag = 32_is_sr
+	clr_country_flag = 33_is_sr
+	clr_country_flag = 34_is_sr
+	clr_country_flag = 35_is_sr
+	clr_country_flag = 36_is_sr
+	clr_country_flag = 37_is_sr
+	clr_country_flag = 38_is_sr
+	clr_country_flag = 39_is_sr
+	clr_country_flag = 40_is_sr
+	clr_country_flag = 41_is_sr
+	clr_country_flag = 42_is_sr
+	clr_country_flag = 43_is_sr
+	clr_country_flag = 44_is_sr
+	clr_country_flag = 45_is_sr
+	clr_country_flag = 46_is_sr
+	clr_country_flag = 47_is_sr
+	clr_country_flag = 48_is_sr
+	clr_country_flag = 49_is_sr
+	clr_country_flag = 50_is_sr
+	clr_country_flag = 51_is_sr
+	clr_country_flag = 52_is_sr
+	clr_country_flag = 53_is_sr
+	clr_country_flag = 54_is_sr
+	clr_country_flag = 55_is_sr
+	clr_country_flag = 56_is_sr
+	clr_country_flag = 57_is_sr
+	clr_country_flag = 58_is_sr
+	clr_country_flag = 59_is_sr
+	clr_country_flag = 60_is_sr
+	clr_country_flag = 61_is_sr
+	clr_country_flag = 62_is_sr
+	clr_country_flag = 63_is_sr
+	clr_country_flag = 64_is_sr
+	clr_country_flag = 65_is_sr
+	clr_country_flag = 66_is_sr
+	clr_country_flag = 67_is_sr
+	clr_country_flag = 68_is_sr
+	clr_country_flag = 69_is_sr
+	clr_country_flag = 70_is_sr
+	clr_country_flag = 71_is_sr
+	clr_country_flag = 72_is_sr
+	clr_country_flag = 73_is_sr
+	clr_country_flag = 74_is_sr
+	clr_country_flag = 75_is_sr
+	clr_country_flag = 76_is_sr
+	clr_country_flag = 77_is_sr
+	clr_country_flag = 78_is_sr
+	clr_country_flag = 79_is_sr
+	clr_country_flag = 80_is_sr
+	clr_country_flag = 81_is_sr
+	clr_country_flag = 82_is_sr
+	clr_country_flag = 83_is_sr
+	clr_country_flag = 84_is_sr
+	clr_country_flag = 85_is_sr
+	clr_country_flag = 86_is_sr
+	clr_country_flag = 87_is_sr
+	clr_country_flag = 88_is_sr
+	clr_country_flag = 89_is_sr
+}
+
+grant_legend = {
+	set_variable = {
+		which = CurrentPity
+		value = 0
+	}
+	country_event = {
+		id = flavour_maranakavi.19
 	}
 }
