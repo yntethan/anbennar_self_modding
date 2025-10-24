@@ -74,28 +74,33 @@ gacha_setup_reward_table = {
 	}
 }
 
-gacha_setup_sr_reward_table = {
+gacha_setup_main_reward_table = {
 	set_variable = {
-		which = SRGachaPulls
-		which = NaturalGachaPulls
-	}
-	subtract_variable = {
-		which = SRGachaPulls
+		which = BackendGachaTracker
 		value = 1
 	}
 	while = {
 		limit = {
 			NOT = {
 				check_variable = {
-					which = SRGachaPulls
-					value = 0
+					which = BackendGachaTracker
+					which = NaturalGachaPulls
 				}
 			}
 		}
 		if = {
-			limit = {
-				check_variable = {
-
+			limit = { is_variable_equal = { which = BackendGachaTracker value = 1 } }
+			change_variable = { which = BackendGachaTracker value = 1 }
+			random_list = {
+				1 = {
+					grant_sr_reward = { gachanum = 1 }
+					set_variable = { which = GachaSRPity value = 0 }
+					modifier = { factor = 100 check_variable = { which = GachaSRPity value = 10 } }
+				}
+				9 = {
+					grant_r_reward = { gachanum = 1 }
+					change_variable = { which = GachaSRPity value = 1 }
+					modifier = { factor = 0 check_variable = { which = GachaSRPity value = 10 } }
 				}
 			}
 		}
