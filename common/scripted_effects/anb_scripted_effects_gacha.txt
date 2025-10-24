@@ -1,0 +1,103 @@
+gacha_setup_reward_table = {
+	clr_country_flag = gacha_limit_set
+	set_variable = {
+		which = NaturalGachaPulls
+		value = 1
+	}
+	while = {
+		limit = { NOT = { has_country_flag = gacha_limit_set } }
+		if = {
+			limit = { 
+				check_variable = { 
+					which = NaturalGachaPulls 
+					value = 90 
+				} 
+			}
+			set_country_flag = gacha_limit_set
+		}
+		if = {
+			limit = { NOT = { has_country_flag = gacha_limit_set } }
+			random_list = {
+				1 = {
+					set_country_flag = gacha_limit_set
+					modifier = {
+						factor = 2
+						check_variable = {
+							which = NaturalGachaPulls
+							value = 75
+						}
+					}
+					modifier = {
+						factor = 2
+						check_variable = {
+							which = NaturalGachaPulls
+							value = 78
+						}
+					}
+					modifier = {
+						factor = 2
+						check_variable = {
+							which = NaturalGachaPulls
+							value = 81
+						}
+					}
+					modifier = {
+						factor = 2
+						check_variable = {
+							which = NaturalGachaPulls
+							value = 84
+						}
+					}
+					modifier = {
+						factor = 2
+						check_variable = {
+							which = NaturalGachaPulls
+							value = 86
+						}
+					}
+					modifier = {
+						factor = 2
+						check_variable = {
+							which = NaturalGachaPulls
+							value = 88
+						}
+					}
+				}
+				100 = {
+					change_variable = {
+						which = NaturalGachaPulls
+						value = 1
+					}
+				}
+			}
+		}
+	}
+}
+
+gacha_setup_sr_reward_table = {
+	set_variable = {
+		which = SRGachaPulls
+		which = NaturalGachaPulls
+	}
+	subtract_variable = {
+		which = SRGachaPulls
+		value = 1
+	}
+	while = {
+		limit = {
+			NOT = {
+				check_variable = {
+					which = SRGachaPulls
+					value = 0
+				}
+			}
+		}
+		if = {
+			limit = {
+				check_variable = {
+
+				}
+			}
+		}
+	}
+}
