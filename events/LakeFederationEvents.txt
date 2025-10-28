@@ -3600,6 +3600,7 @@ country_event = { #Ask Beik to become vassal
 				add_casus_belli = {
 					type = cb_vassalize_mission
 					target = Y15
+					months = 240
 				}
 			}
 		}
@@ -3657,6 +3658,7 @@ country_event = { #Beik declines
 		add_casus_belli = {
 			type = cb_vassalize_mission
 			target = Y15
+			months = 240
 		}
 	}
 }

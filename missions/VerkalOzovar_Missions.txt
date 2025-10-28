@@ -692,6 +692,7 @@ Y63_missions_2 = {
 						reverse_add_casus_belli = {
 							target = ROOT
 							type = cb_vassalize_mission
+							months = 240
 						}
 					}
 				}
@@ -1905,6 +1906,7 @@ Y63_missions_3 = {
 					reverse_add_casus_belli = {
 						target = ROOT
 						type = cb_viridescent_onslaught
+						months = 1200
 					}
 				}
 			}
