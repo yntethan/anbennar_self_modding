@@ -457,7 +457,7 @@ country_event = { #Fortress Exaltation
 				}
 			}
 			set_country_flag = lapnam_amrik_quest_finished
-			set_country_flag = awakened_lapnam
+			# set_country_flag = awakened_lapnam
 			if = { 
 				limit = {
 					ai = no
