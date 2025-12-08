@@ -32,11 +32,16 @@ radio_free = {
 			icon = GFX_radio_free_wheel
 
 			trigger = {
-				treasury = 1
+				treasury = 10
+				has_mana = { amount = 3 }
+				custom_trigger_tooltip = {
+					tooltip = has_active_legend_tt
+					NOT = { has_country_flag = gacha_cooldown }
+				}
 			}
 
 			effect = {
-				
+				#see zz_mission_content
 			}
 
 			ai_chance = {

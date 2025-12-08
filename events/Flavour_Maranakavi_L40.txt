@@ -231,24 +231,6 @@ country_event = {
 }
 
 country_event = {
-	id = flavour_maranakavi.19
-	title = flavour_maranakavi.19.t
-	desc = flavour_maranakavi.19.d
-	picture = CROSSROAD_eventPicture
-	
-	is_triggered_only = yes
-
-	immediate = {
-		country_event = { id = flavour_maranakavi.70 }
-	}
-
-	option = {
-		name = flavour_maranakavi.19.a
-		hidden_effect = { set_country_flag = LegendYtrai }
-	}
-}
-
-country_event = {
 	id = flavour_maranakavi.69
 	title = flavour_maranakavi.69.t
 	desc = flavour_maranakavi.69.d
@@ -271,6 +253,7 @@ country_event = {
 	picture = CROSSROAD_eventPicture
 	
 	is_triggered_only = yes
+	hidden = yes
 
 	option = {
 		name = flavour_maranakavi.70.a

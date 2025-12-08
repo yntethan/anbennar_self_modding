@@ -52,18 +52,17 @@
 
  #Radio Free
  ability_radio_free:0 "Radio Free"
- radio_free_info_button_1:0 "INFORMATION" #Invisible
- radio_free_info_button_1_desc:0 "Stuff" #Invisible
  radio_free_info_1_tt:0 "INFO GOES HERE"
- radio_free_info_button_2:0 "INFORMATION" #Invisible
- radio_free_info_button_2_desc:0 "Stuff" #Invisible
  radio_free_info_2_tt:0 "INFO GOES HERE"
  radio_free_wheel:0 "Spin The Wheel!"
- radio_free_wheel_desc:0 "Come one, come all! It's the opportunity of a lifetime!" #Invisible
  radio_free_spin_wheel_tt:0 "Come one, come all! It's the opportunity of a lifetime!\n\n[Root.NaturalGachaPulls.GetValue] Natural Pulls\n\n[Root.CurrentGachaPulls.GetValue] Current Banner Pulls\n\n[Root.CurrentPity.GetValue] Current Pity"
  NaturalGachaPulls:0 "Natural Gacha Pulls"
  CurrentGachaPulls:0 "Current Gacha Pulls"
  CurrentPity:0 "Current Pity"
+ FreeSpins:0 "Free Spins"
+ FangaulaSpinTracker:0 "Spins until next Free Spin"
+ has_active_legend_tt:0 "The §YWheel§! is ready to be spun."
+ 
 
  #Misc
  emigrant_enmity:0 "Emigrant Enmity"

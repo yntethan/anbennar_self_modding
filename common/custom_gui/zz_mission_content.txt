@@ -1706,37 +1706,111 @@ custom_button = {
     	has_government_mechanic = radio_free
     }
 	trigger = {
-		treasury = 1
-		NOT = { has_country_flag = gacha_cooldown }
+		if = {
+			limit = { has_country_flag = L40_money_spinner_flag }
+			OR = {
+				AND = {
+					treasury = 5
+					has_mana = { amount = 1.5 }
+				}
+				check_variable = {
+					which = FreeSpins
+					value = 1
+				}
+			}
+		}
+		else = {
+			OR = {
+				AND = {
+					treasury = 10
+					has_mana = { amount = 3 }
+				}
+				check_variable = {
+					which = FreeSpins
+					value = 1
+				}
+			}
+		}
+		custom_trigger_tooltip = {
+			tooltip = has_active_legend_tt
+			NOT = { has_country_flag = gacha_cooldown }
+		}
 	}
 	effect = {
-		add_treasury = -1
-		change_variable = {
-			which = CurrentGachaPulls
-			value = 1
-		}
 		if = {
 			limit = {
-				NOT = {
-					check_variable = {
-						which = CurrentGachaPulls
-						which = NaturalGachaPulls
-					}
+				check_variable = {
+					which = FreeSpins
+					value = 1
 				}
-				NOT = {
-					check_variable = {
-						which = CurrentPity
-						value = 90
-					}
-				}
+			}
+			subtract_variable = {
+				which = FreeSpins
+				value = 1
+			}
+		}
+		else_if = {
+			limit = { has_country_flag = L40_money_spinner_flag }
+			add_treasury = -5
+			change_mana = { amount = -1.5 }
+		}
+		else = {
+			add_treasury = -10
+			change_mana = { amount = -3 }
+		}
+		hidden_effect = {
+			change_variable = {
+				which = CurrentGachaPulls
+				value = 1
 			}
 			change_variable = {
 				which = CurrentPity
 				value = 1
 			}
-			grant_gacha_reward = yes
+			if = {
+				limit = {
+					NOT = {
+						check_variable = {
+							which = CurrentGachaPulls
+							which = NaturalGachaPulls
+						}
+					}
+					NOT = {
+						check_variable = {
+							which = CurrentPity
+							value = 90
+						}
+					}
+				}
+				grant_gacha_reward = yes
+			}
+			else = { grant_legend = yes }
+			if = {
+				limit = { has_country_flag = radio_free_fangaula_flag }
+				subtract_variable = {
+					which = FangaulaSpinTracker
+					value = 1
+				}
+				if = {
+					limit = {
+						NOT = {
+							check_variable = {
+								which = FangaulaSpinTracker
+								value = 1
+							}
+						}
+					}
+					set_variable = {
+						which = FangaulaSpinTracker
+						value = 9
+					}
+					change_variable = {
+						which = FreeSpins
+						value = 1
+					}
+				}
+			}
 		}
-		else = { grant_legend = yes }
 	}
 }
 
