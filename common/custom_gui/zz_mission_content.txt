@@ -1685,6 +1685,13 @@ custom_icon = {
     }
 }
 
+custom_icon = {
+	name = abdicate_ruler_forbidden
+	potential = {
+		has_ruler_flag = disable_abdication
+	}
+	tooltip = disable_abdication_tt
+}
 custom_button = {
     name = radio_free_info_button_1
 	tooltip = radio_free_info_1_tt

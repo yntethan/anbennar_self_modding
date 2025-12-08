@@ -2253,7 +2253,7 @@ semayebaka_chapter_houses = {
 # 	allow_normal_conversion = yes
 # 	potential = {
 # 		NOT = { has_adventurer_reform = yes }
-# 		NOT = { has_reform = wood_elf_salla }
+# 		NOT = { OR = { has_reform = wood_elf_salla has_reform = wood_elf_salla_non_rangers } }
 # 		NOT = { 
 # 			AND = {
 # 				eligible_for_gov_tribal_reform_monster_non_horde = yes
@@ -2302,7 +2302,7 @@ anbennar_T5_generic_bottomless_bags = {
 	allow_normal_conversion = yes
 	potential = {
 		NOT = { has_adventurer_reform = yes }
-		NOT = { has_reform = wood_elf_salla }
+		NOT = { OR = { has_reform = wood_elf_salla has_reform = wood_elf_salla_non_rangers } }
 		NOT = { 
 			AND = {
 				eligible_for_gov_tribal_reform_monster_non_horde = yes
@@ -2338,7 +2338,7 @@ anbennar_T5_generic_protection_charms = {
 	allow_normal_conversion = yes
 	potential = {
 		NOT = { has_adventurer_reform = yes }
-		NOT = { has_reform = wood_elf_salla }
+		NOT = { OR = { has_reform = wood_elf_salla has_reform = wood_elf_salla_non_rangers } }
 		NOT = { 
 			AND = {
 				eligible_for_gov_tribal_reform_monster_non_horde = yes
@@ -2377,7 +2377,7 @@ anbennar_T5_generic_windshapers = {
 	allow_normal_conversion = yes
 	potential = {
 		NOT = { has_adventurer_reform = yes }
-		NOT = { has_reform = wood_elf_salla }
+		NOT = { OR = { has_reform = wood_elf_salla has_reform = wood_elf_salla_non_rangers } }
 		NOT = { 
 			AND = {
 				eligible_for_gov_tribal_reform_monster_non_horde = yes
@@ -2415,7 +2415,7 @@ anbennar_T5_generic_war_games = {
 	allow_normal_conversion = yes
 	potential = {
 		NOT = { has_adventurer_reform = yes }
-		NOT = { has_reform = wood_elf_salla }
+		NOT = { OR = { has_reform = wood_elf_salla has_reform = wood_elf_salla_non_rangers } }
 		NOT = { 
 			AND = {
 				eligible_for_gov_tribal_reform_monster_non_horde = yes
@@ -2451,7 +2451,7 @@ anbennar_T5_generic_adventurer_contracts = {
 	allow_normal_conversion = yes
 	potential = {
 		NOT = { has_adventurer_reform = yes }
-		NOT = { has_reform = wood_elf_salla }
+		NOT = { OR = { has_reform = wood_elf_salla has_reform = wood_elf_salla_non_rangers } }
 		NOT = { 
 			AND = {
 				eligible_for_gov_tribal_reform_monster_non_horde = yes
@@ -2491,7 +2491,7 @@ anbennar_T5_generic_specialized_troops = {
 	allow_normal_conversion = yes
 	potential = {
 		NOT = { has_adventurer_reform = yes }
-		NOT = { has_reform = wood_elf_salla }
+		NOT = { OR = { has_reform = wood_elf_salla has_reform = wood_elf_salla_non_rangers } }
 		NOT = { 
 			AND = {
 				eligible_for_gov_tribal_reform_monster_non_horde = yes
@@ -2525,7 +2525,7 @@ anbennar_T5_generic_fodder = {
 	allow_normal_conversion = yes
 	potential = {
 		NOT = { has_adventurer_reform = yes }
-		NOT = { has_reform = wood_elf_salla }
+		NOT = { OR = { has_reform = wood_elf_salla has_reform = wood_elf_salla_non_rangers } }
 		NOT = { 
 			AND = {
 				eligible_for_gov_tribal_reform_monster_non_horde = yes
@@ -2560,7 +2560,7 @@ anbennar_T5_generic_mage_shields = {
 	allow_normal_conversion = yes
 	potential = {
 		NOT = { has_adventurer_reform = yes }
-		NOT = { has_reform = wood_elf_salla }
+		NOT = { OR = { has_reform = wood_elf_salla has_reform = wood_elf_salla_non_rangers } }
 		NOT = { 
 			AND = {
 				eligible_for_gov_tribal_reform_monster_non_horde = yes
@@ -3563,7 +3563,7 @@ anbennar_T5_ruinborn_cannor = {
 # 	allow_normal_conversion = yes
 # 	potential = {
 # 		NOT = { has_adventurer_reform = yes }
-# 		NOT = { has_reform = wood_elf_salla }
+# 		NOT = { OR = { has_reform = wood_elf_salla has_reform = wood_elf_salla_non_rangers } }
 # 		NOT = { 
 # 			AND = {
 # 				eligible_for_gov_tribal_reform_monster_non_horde = yes
@@ -3603,7 +3603,7 @@ anbennar_T5_ruinborn_cannor = {
 # 	allow_normal_conversion = yes
 # 	potential = {
 # 		NOT = { has_adventurer_reform = yes }
-# 		NOT = { has_reform = wood_elf_salla }
+# 		NOT = { OR = { has_reform = wood_elf_salla has_reform = wood_elf_salla_non_rangers } }
 # 		NOT = { 
 # 			AND = {
 # 				eligible_for_gov_tribal_reform_monster_non_horde = yes
@@ -3646,7 +3646,7 @@ anbennar_T5_ruinborn_cannor = {
 # 	allow_normal_conversion = yes
 # 	potential = {
 # 		NOT = { has_adventurer_reform = yes }
-# 		NOT = { has_reform = wood_elf_salla }
+# 		NOT = { OR = { has_reform = wood_elf_salla has_reform = wood_elf_salla_non_rangers } }
 # 		NOT = { 
 # 			AND = {
 # 				eligible_for_gov_tribal_reform_monster_non_horde = yes
@@ -3688,7 +3688,7 @@ anbennar_T5_ruinborn_cannor = {
 # 	potential = {
 # 		#Anbennar
 # 		NOT = { has_adventurer_reform = yes }
-# 		NOT = { has_reform = wood_elf_salla }
+# 		NOT = { OR = { has_reform = wood_elf_salla has_reform = wood_elf_salla_non_rangers } }
 # 		NOT = { 
 # 			AND = {
 # 				eligible_for_gov_tribal_reform_monster_non_horde = yes
@@ -3734,7 +3734,7 @@ anbennar_T5_ruinborn_cannor = {
 # 	potential = {
 # 		#Anbennar
 # 		NOT = { has_adventurer_reform = yes }
-# 		NOT = { has_reform = wood_elf_salla }
+# 		NOT = { OR = { has_reform = wood_elf_salla has_reform = wood_elf_salla_non_rangers } }
 # 		NOT = { 
 # 			AND = {
 # 				eligible_for_gov_tribal_reform_monster_non_horde = yes
@@ -3809,7 +3809,7 @@ anbennar_T5_ruinborn_cannor = {
 # 	allow_normal_conversion = yes
 # 	potential = {
 # 		NOT = { has_adventurer_reform = yes }
-# 		NOT = { has_reform = wood_elf_salla }
+# 		NOT = { OR = { has_reform = wood_elf_salla has_reform = wood_elf_salla_non_rangers } }
 # 		NOT = { 
 # 			AND = {
 # 				eligible_for_gov_tribal_reform_monster_non_horde = yes
@@ -3906,7 +3906,7 @@ anbennar_T5_ruinborn_cannor = {
 # 		}
 # 		#Anbennar
 # 		NOT = { has_adventurer_reform = yes }
-# 		NOT = { has_reform = wood_elf_salla }
+# 		NOT = { OR = { has_reform = wood_elf_salla has_reform = wood_elf_salla_non_rangers } }
 # 		NOT = { 
 # 			AND = {
 # 				eligible_for_gov_tribal_reform_monster_non_horde = yes
@@ -7460,7 +7460,7 @@ patronise_the_corinite_orders_reform = {
 #yassa
 council_of_fools = {
 	icon = "dutch_republic"
-
+	lock_level_when_selected = yes
 	potential = {
 		OR = {
 			has_reform = council_of_fools
@@ -7723,6 +7723,43 @@ warehouse_of_gerudia_doctrine = {
 				key = warehouse_of_gerudia_trade_node_mod
 			}
 		}
+		every_owned_province = {
+			if = {
+				limit = { num_of_times_expanded_infrastructure = 5 }
+				add_province_modifier = {
+					name = warehouse_of_gerudia_mod_5
+					duration = -1
+				}
+			}
+			else_if = {
+				limit = { num_of_times_expanded_infrastructure = 4 }
+				add_province_modifier = {
+					name = warehouse_of_gerudia_mod_4
+					duration = -1
+				}
+			}
+			else_if = {
+				limit = { num_of_times_expanded_infrastructure = 3 }
+				add_province_modifier = {
+					name = warehouse_of_gerudia_mod_3
+					duration = -1
+				}
+			}
+			else_if = {
+				limit = { num_of_times_expanded_infrastructure = 2 }
+				add_province_modifier = {
+					name = warehouse_of_gerudia_mod_2
+					duration = -1
+				}
+			}
+			else_if = {
+				limit = { num_of_times_expanded_infrastructure = 1 }
+				add_province_modifier = {
+					name = warehouse_of_gerudia_mod_1
+					duration = -1
+				}
+			}
+		}
 	}
 	removed_effect = {
 		1576 = {
@@ -7742,6 +7779,13 @@ warehouse_of_gerudia_doctrine = {
 				who = ROOT
 				key = warehouse_of_gerudia_trade_node_mod
 			}
+		}
+		every_owned_province = {
+			remove_province_modifier = warehouse_of_gerudia_mod_1
+			remove_province_modifier = warehouse_of_gerudia_mod_2
+			remove_province_modifier = warehouse_of_gerudia_mod_3
+			remove_province_modifier = warehouse_of_gerudia_mod_4
+			remove_province_modifier = warehouse_of_gerudia_mod_5
 		}
 	}
 }

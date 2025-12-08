@@ -1687,6 +1687,11 @@ spriteTypes = {
 	}
 
 	spriteType = {
+		name = "artifice_invention_reaver_axe_rifle"
+		texturefile = "gfx/interface/privileges/artifice_invention_reaver_axe_rifle.dds"
+	}
+
+	spriteType = {
 		name = "privilege_ananena_calling"
 		texturefile = "gfx/interface/privileges/privilege_ananena_calling.dds"
 	}
