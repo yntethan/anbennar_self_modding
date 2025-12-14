@@ -4913,3 +4913,10 @@ kobold_traps_individual_trigger = {
 		has_siege = no
 	}
 }
+
+tolerance_of_true_faith = {
+	custom_trigger_tooltip = {
+		tooltip = has_$amount$_tolerance
+		has_global_modifier_value = { which = tolerance_own value = $amount$ }
+	}
+}
