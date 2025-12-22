@@ -10608,7 +10608,7 @@ feeling_lucky = {
 	}
 
 	government_abilities = { 
-		radio_free
+		the_wheel
 	}
 
 	lock_level_when_selected = yes

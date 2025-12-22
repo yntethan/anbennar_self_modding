@@ -50,12 +50,12 @@
  democratic_fidelity:0 "Democratic Fidelity"
  democratic_fidelity_desc:0 "Democratic Fidelity"
 
- #Radio Free
- ability_radio_free:0 "Radio Free"
- radio_free_info_1_tt:0 "INFO GOES HERE"
- radio_free_info_2_tt:0 "INFO GOES HERE"
- radio_free_wheel:0 "Spin The Wheel!"
- radio_free_spin_wheel_tt:0 "Come one, come all! It's the opportunity of a lifetime!\n\n[Root.NaturalGachaPulls.GetValue] Natural Pulls\n\n[Root.CurrentGachaPulls.GetValue] Current Banner Pulls\n\n[Root.CurrentPity.GetValue] Current Pity"
+ #The Wheel
+ ability_the_wheel:0 "The Wheel"
+ the_wheel_info_1_tt:0 "INFO GOES HERE"
+ the_wheel_info_2_tt:0 "INFO GOES HERE"
+ the_wheel_wheel:0 "Spin The Wheel!"
+ the_wheel_spin_wheel_tt:0 "Come one, come all! It's the opportunity of a lifetime!\n\n[Root.NaturalGachaPulls.GetValue] Natural Pulls\n\n[Root.CurrentGachaPulls.GetValue] Current Banner Pulls\n\n[Root.CurrentPity.GetValue] Current Pity"
  NaturalGachaPulls:0 "Natural Gacha Pulls"
  CurrentGachaPulls:0 "Current Gacha Pulls"
  CurrentPity:0 "Current Pity"

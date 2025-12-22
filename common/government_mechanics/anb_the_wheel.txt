@@ -1,4 +1,4 @@
-radio_free = {
+the_wheel = {
 	alert_icon_gfx = GFX_alerticons
 	alert_icon_index = 82
 	available = {
@@ -10,9 +10,9 @@ radio_free = {
 	}
 	
 	interactions = {
-		radio_free_info_button_1 = {
-			gui = radio_free_button_1
-			icon = GFX_radio_free_info_1
+		the_wheel_info_button_1 = {
+			gui = the_wheel_button_1
+			icon = GFX_the_wheel_info_1
 
 			trigger = {
 				hidden_trigger = { always = no }
@@ -27,9 +27,9 @@ radio_free = {
 			}
 		}
 		
-		radio_free_wheel = {
-			gui = radio_free_button_2
-			icon = GFX_radio_free_wheel
+		the_wheel_wheel = {
+			gui = the_wheel_button_2
+			icon = GFX_the_wheel_wheel
 
 			trigger = {
 				treasury = 10
@@ -49,9 +49,9 @@ radio_free = {
 			}
 		}
 		
-		radio_free_info_button_2 = {
-			gui = radio_free_button_3
-			icon = GFX_radio_free_info_2
+		the_wheel_info_button_2 = {
+			gui = the_wheel_button_3
+			icon = GFX_the_wheel_info_2
 
 			trigger = {
 				hidden_trigger = { always = no }

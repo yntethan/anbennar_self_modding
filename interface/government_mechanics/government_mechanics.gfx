@@ -920,24 +920,24 @@ spriteTypes = {
 		transparencecheck = yes
 	}
 
-	#Radio Free
+	#The Wheel
 	spriteType = {
-		name = "GFX_radio_free_info_1"
-		texturefile = "gfx//interface//government_mechanics/radio_free/radio_free_info_1.dds"
+		name = "GFX_the_wheel_info_1"
+		texturefile = "gfx//interface//government_mechanics/the_wheel/the_wheel_info_1.dds"
 		loadType = "INGAME"
 		transparencecheck = yes
 	}
 
 	spriteType = {
-		name = "GFX_radio_free_wheel"
-		texturefile = "gfx//interface//government_mechanics/radio_free/radio_free_wheel.dds"
+		name = "GFX_the_wheel_wheel"
+		texturefile = "gfx//interface//government_mechanics/the_wheel/the_wheel_wheel.dds"
 		loadType = "INGAME"
 		transparencecheck = yes
 	}
 
 	spriteType = {
-		name = "GFX_radio_free_info_2"
-		texturefile = "gfx//interface//government_mechanics/radio_free/radio_free_info_2.dds"
+		name = "GFX_the_wheel_info_2"
+		texturefile = "gfx//interface//government_mechanics/the_wheel/the_wheel_info_2.dds"
 		loadType = "INGAME"
 		transparencecheck = yes
 	}
