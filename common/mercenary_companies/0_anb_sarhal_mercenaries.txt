@@ -191,6 +191,7 @@ merc_wardens_of_the_weak = {
 			}
 		}
 		NOT = { absolutism = 50 }
+		NOT = { L40 = { mission_completed = L40_maranakavi_bear_trap } }
 	}
 	cost_modifier = 1.4
 	modifier = {

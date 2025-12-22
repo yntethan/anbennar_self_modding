@@ -829,47 +829,67 @@ grant_gacha_reward_steptwo = {
 			limit = { has_country_flag = $gachanum$_is_sr }
 			randnum_effect = {
 				max = 10
-				case10 = " add_treasury = 80 "
+				case10 = " add_treasury = 80 
+				change_variable = { which = WheelTotalCash value = 80 } "
 				case9 = " if = {
 					limit = { NOT = { mercantilism = 100 } }
 					add_mercantilism = 2
+					change_variable = { which = WheelTotalMerc value = 2 }
 				}
-				else = { add_adm_power = 20 } "
+				else = { add_adm_power = 20 change_variable = { which = WheelTotalAdmin value = 20 } } "
 				case8 = " if = {
 					limit = { NOT = { check_variable = { which = currentMana which = mages_mana_capacity_val } } }
 					change_mana = { amount = 20 }
+					change_variable = { which = WheelTotalMana value = 20 }
 				}
-				else = { add_treasury = 80 } "
+				else = { add_treasury = 80 change_variable = { which = WheelTotalCash value = 80 } } "
 				case7 = " if = {
 					limit = { NOT = { army_professionalism = 1 } }
 					add_army_professionalism = 0.02
+					change_variable = { which = WheelTotalProf value = 2 }
 				}
-				else = { add_dip_power = 20 } "
+				else = { add_dip_power = 20 change_variable = { which = WheelTotalDiplo value = 20 } } "
 				case6 = " if = {
 					limit = { NOT = { army_tradition = 100 } }
 					add_army_tradition = 2
-					}
-				else = { add_mil_power = 20 } "
-				case5 = " define_random_advisor_effect = { skill = 2 cost_multiplier = 0.5 } "
-				case4 = " add_mil_power = 10 add_dip_power = 10 add_adm_power = 10 "
-				case3 = " add_mil_power = 20 "
-				case2 = " add_dip_power = 20 "
-				case1 = " add_adm_power = 20 "
+					change_variable = { which = WheelTotalTrad value = 2 }
+				}
+				else = { add_mil_power = 20 change_variable = { which = WheelTotalMil value = 20 } } "
+				case5 = " define_random_advisor_effect = { skill = 2 cost_multiplier = 0.25 } 
+				change_variable = { which = WheelTotalAdv value = 1 } "
+				case4 = " add_mil_power = 10
+				add_dip_power = 10
+				add_adm_power = 10 
+				change_variable = { which = WheelTotalAdmin value = 10 }
+				change_variable = { which = WheelTotalDiplo value = 10 }
+				change_variable = { which = WheelTotalMil value = 10 } "
+				case3 = " add_mil_power = 20 
+				change_variable = { which = WheelTotalMil value = 20 } "
+				case2 = " add_dip_power = 20
+				change_variable = { which = WheelTotalDiplo value = 20 } "
+				case1 = " add_adm_power = 20 
+				change_variable = { which = WheelTotalAdmin value = 20 } "
 			}
 		}
 		else = {
 			randnum_effect = {
 				max = 6
-				case6 = " add_treasury = 6 "
-				case5 = " add_adm_power = 2 "
-				case4 = " add_dip_power = 2 "
-				case3 = " add_mil_power = 2 "
-				case2 = " add_manpower = 0.1 "
+				case6 = " add_treasury = 6 
+				change_variable = { which = WheelTotalCash value = 6 } "
+				case5 = " add_adm_power = 2 
+				change_variable = { which = WheelTotalAdmin value = 2 } "
+				case4 = " add_dip_power = 2 
+				change_variable = { which = WheelTotalDiplo value = 2 } "
+				case3 = " add_mil_power = 2
+				change_variable = { which = WheelTotalMil value = 2 } "
+				case2 = " add_manpower = 0.1 
+				change_variable = { which = WheelTotalMen value = 100 } "
 				case1 = " if = {
 					limit = { NOT = { check_variable = { which = currentMana which = mages_mana_capacity_val } } }
 					change_mana = { amount = 1.5 }
+					change_variable = { which = WheelTotalMana value = 1.5 }
 				}
-				else = { add_treasury = 6 } "
+				else = { add_treasury = 6 change_variable = { which = WheelTotalCash value = 6 } } "
 			}
 		}
 	}
@@ -878,47 +898,67 @@ grant_gacha_reward_steptwo = {
 			limit = { has_country_flag = $gachanum$_is_sr }
 			randnum_effect = {
 				max = 10
-				case10 = " add_treasury = 40 "
+				case10 = " add_treasury = 40 
+				change_variable = { which = WheelTotalCash value = 40 } "
 				case9 = " if = {
 					limit = { NOT = { mercantilism = 100 } }
 					add_mercantilism = 1
+					change_variable = { which = WheelTotalMerc value = 1 }
 				}
-				else = { add_adm_power = 10 } "
+				else = { add_adm_power = 10 change_variable = { which = WheelTotalAdmin value = 10 } } "
 				case8 = " if = {
 					limit = { NOT = { check_variable = { which = currentMana which = mages_mana_capacity_val } } }
 					change_mana = { amount = 10 }
+					change_variable = { which = WheelTotalMana value = 10 }
 				}
-				else = { add_treasury = 40 } "
+				else = { add_treasury = 40 change_variable = { which = WheelTotalCash value = 40 } } "
 				case7 = " if = {
 					limit = { NOT = { army_professionalism = 1 } }
 					add_army_professionalism = 0.01
+					change_variable = { which = WheelTotalProf value = 1 }
 				}
-				else = { add_dip_power = 10 } "
+				else = { add_dip_power = 10 change_variable = { which = WheelTotalDiplo value = 10 } } "
 				case6 = " if = {
 					limit = { NOT = { army_tradition = 100 } }
 					add_army_tradition = 1
-					}
-				else = { add_mil_power = 10 } "
-				case5 = " define_random_advisor_effect = { skill = 1 cost_multiplier = 0.75 } "
-				case4 = " add_mil_power = 5 add_dip_power = 5 add_adm_power = 5 "
-				case3 = " add_mil_power = 10 "
-				case2 = " add_dip_power = 10 "
-				case1 = " add_adm_power = 10 "
+					change_variable = { which = WheelTotalTrad value = 1 }
+				}
+				else = { add_mil_power = 10 change_variable = { which = WheelTotalMil value = 10 } } "
+				case5 = " define_random_advisor_effect = { skill = 2 cost_multiplier = 0.5 } 
+				change_variable = { which = WheelTotalAdv value = 1 } "
+				case4 = " add_mil_power = 5
+				add_dip_power = 5
+				add_adm_power = 5 
+				change_variable = { which = WheelTotalAdmin value = 5 }
+				change_variable = { which = WheelTotalDiplo value = 5 }
+				change_variable = { which = WheelTotalMil value = 5 } "
+				case3 = " add_mil_power = 10 
+				change_variable = { which = WheelTotalMil value = 10 } "
+				case2 = " add_dip_power = 10
+				change_variable = { which = WheelTotalDiplo value = 10 } "
+				case1 = " add_adm_power = 10 
+				change_variable = { which = WheelTotalAdmin value = 10 } "
 			}
 		}
 		else = {
 			randnum_effect = {
 				max = 6
-				case6 = " add_treasury = 3 "
-				case5 = " add_adm_power = 1 "
-				case4 = " add_dip_power = 1 "
-				case3 = " add_mil_power = 1 "
-				case2 = " add_manpower = 0.05 "
+				case6 = " add_treasury = 3 
+				change_variable = { which = WheelTotalCash value = 3 } "
+				case5 = " add_adm_power = 1
+				change_variable = { which = WheelTotalAdmin value = 1 } "
+				case4 = " add_dip_power = 1 
+				change_variable = { which = WheelTotalDiplo value = 1 } "
+				case3 = " add_mil_power = 1
+				change_variable = { which = WheelTotalMil value = 1 } "
+				case2 = " add_manpower = 0.05 
+				change_variable = { which = WheelTotalMen value = 50 } "
 				case1 = " if = {
 					limit = { NOT = { check_variable = { which = currentMana which = mages_mana_capacity_val } } }
 					change_mana = { amount = 0.75 }
+					change_variable = { which = WheelTotalMana value = 0.75 }
 				}
-				else = { add_treasury = 3 } "
+				else = { add_treasury = 3 change_variable = { which = WheelTotalCash value = 3 } } "
 			}
 		}
 	}

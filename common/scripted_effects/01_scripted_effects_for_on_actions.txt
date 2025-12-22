@@ -14534,11 +14534,11 @@ on_province_owner_change_effect = {
 			owner = { has_estate_privilege = estate_burghers_ananena_calling }
 			trade_node = { trade_node_sea_of_lel = no }
 			trade_node = { trade_node_clovesight = no }
-			NOT = { has_province_modifier = L40_so_much_alike }
+			NOT = { has_province_modifier = L40_ananena_howls }
 			is_owned_by_trade_company = no
 		}
 		add_province_modifier = {
-			name = L40_ananena_howls
+			name = L40_ananena_absent
 			duration = -1
 		}
 	}

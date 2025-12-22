@@ -1,0 +1,348 @@
+#AWOOOOOOOOOOOOOOOOOOOOOOOOOOOOO! By JellyCow!!
+maranakavi_missions_1 = {
+	slot = 1
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = {
+		tag = L40
+	}
+
+	L40_maranakavi_the_flop = {
+		icon = mission_underground_cave
+		required_missions = {
+
+		}
+		position = 2
+
+		provinces_to_highlight = {
+			
+		}
+
+		trigger = {
+			OR = {
+				government_reform_progress = 100
+				reform_level = 2
+			}
+			OR = {
+				employed_advisor = { skill = 2 }
+				AND = {
+					employed_advisor = { category = ADM }
+					employed_advisor = { category = DIP }
+					employed_advisor = { category = MIL }
+				}
+			}
+			has_institution = feudalism
+		}
+
+		effect = {
+			add_government_reform = fledgling_democracy
+		}
+	}
+
+}
+
+maranakavi_missions_2 = {
+	slot = 2
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = {
+		tag = L40
+	}
+
+	L40_maranakavi_bull_run = {
+		icon = mission_underground_cave
+		required_missions = {
+
+		}
+		position = 1
+
+		provinces_to_highlight = {
+			OR = {
+				AND = {
+					province_id = 6615
+					NOT = { development = 10 }
+				}
+				AND = {
+					is_capital_of = L37
+					OR = {
+						NOT = {
+							owner = {
+								has_opinion_modifier = {
+									who = ROOT
+									modifier = scornfully_insulted
+								}
+							}
+						}
+						NOT = {
+							owner = {
+								has_spy_network_from = {
+									who = ROOT
+									value = 20
+								}
+							}
+						}
+					}
+				}
+				AND = {
+					is_capital = yes
+					owner = { is_neighbor_of = ROOT }
+					NOT = { owner = { government = republic } }
+					owner = { has_been_insulted_by_root = no }
+				}
+			}
+		}
+
+		trigger = {
+			6615 = { development = 10 }
+			L37 = {
+				has_opinion_modifier = {
+					who = ROOT
+					modifier = scornfully_insulted
+				}
+				has_spy_network_from = {
+					who = ROOT
+					value = 20
+				}
+			}
+			all_neighbor_country = {
+				OR = {
+					government = republic
+					has_been_insulted_by_root = yes
+				}
+			}
+		}
+
+		effect = {
+			6615 = { 
+				change_province_name = "Anãnena"
+				add_province_modifier = {
+					name = L40_it_takes_a_village
+					duration = -1
+				}
+			}
+			if = {
+				limit = { adm_tech = 4 }
+				add_adm_power = 50
+			}
+			else = {
+				add_country_modifier = {
+					name = L40_echo_adm
+					duration = -1
+				}
+			}
+		}
+	}
+}
+
+maranakavi_missions_3 = {
+	slot = 3
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = {
+		tag = L40
+	}
+
+	L40_maranakavi_dead_fossa_bounce = {
+		icon = mission_underground_cave
+		required_missions = {
+
+		}
+		position = 1
+
+		provinces_to_highlight = {
+			OR = {
+				AND = {
+					is_capital_of = L33
+					OR = {
+						NOT = { alliance_with = ROOT }
+						NOT = { 
+							has_opinion = { 
+								who = ROOT 
+								value = 125
+							} 
+						}
+					}
+				}
+				AND = {
+					OR = {
+						NOT = { exists = L33 }
+						NOT = { L33 = { government = republic } }
+						L33 = { is_subject = yes }
+					}
+					province_id = 6601
+					OR = {
+						NOT = {
+							owner = {
+								has_opinion_modifier = {
+									who = ROOT
+									modifier = scornfully_insulted
+								}
+							}
+						}
+						NOT = {
+							owner = {
+								has_spy_network_from = {
+									who = ROOT
+									value = 20
+								}
+							}
+						}
+					}
+				}
+				AND = {
+					province_id = 6615
+					OR = {
+						AND = {
+							has_dlc = "Leviathan"
+							NOT = { num_of_times_expanded_infrastructure = 1 }
+						}
+						AND = {
+							NOT = { has_dlc = "Leviathan" }
+							NOT = { development = 17 }
+						}
+					}
+				}
+			}
+		}
+
+		trigger = {
+			if = {
+				limit = {
+					exists = L33
+					L33 = { is_subject = no }
+					L33 = { government = republic }
+				}
+				alliance_with = L33
+				L33 = {
+					has_opinion = {
+						who = ROOT
+						value = 125
+					}
+				}
+			}
+			else = {
+				6601 = {
+					owner = {
+						has_opinion_modifier = {
+							who = ROOT
+							modifier = scornfully_insulted
+						}
+						has_spy_network_from = {
+							who = ROOT
+							value = 20
+						}
+					}
+				}
+			}
+			if = {
+				limit = { has_dlc = "Leviathan" }
+				6615 = { num_of_times_expanded_infrastructure = 1 }
+			}
+			else = {
+				6615 = { development = 17 }
+			}
+		}
+
+		effect = {
+			6615 = {
+				change_trade_goods = glass
+				add_institution_embracement = {
+					which = feudalism
+					value = 50
+				}
+				add_province_modifier = {
+					name = L40_the_ceiling
+					duration = -1
+				}
+			}
+			if = {
+				limit = {
+					NOT = { 6601 = { owned_by = L33 } }
+					6601 = { change_trade_goods = fish }
+				}
+			}
+			if = {
+				limit = { dip_tech = 4 }
+				add_dip_power = 50
+			}
+			else = {
+				add_country_modifier = {
+					name = L40_echo_dip
+					duration = -1
+				}
+			}
+		}
+	}
+}
+
+maranakavi_missions_4 = {
+	slot = 4
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = {
+		tag = L40
+	}
+
+	L40_maranakavi_bear_trap = {
+		icon = mission_underground_cave
+		required_missions = {
+
+		}
+		position = 1
+
+		provinces_to_highlight = {
+			province_id = 6615
+			AND = {
+				has_fort_building_trigger = no
+				NOT = { owner = { treasury = 100 } }
+			}
+		}
+
+		trigger = {
+			OR = {
+				6615 = { has_fort_building_trigger = yes }
+				treasury = 100
+			}
+			num_of_generals = 1
+		}
+
+		effect = {
+			unlock_merc_company = { merc_company = merc_wardens_of_the_weak_mt }
+			if = {
+				limit = { 6615 = { has_fort_building_trigger = no } }
+				add_treasury = -100
+				6615 = {
+					add_building_construction = {
+						building = fort_15th
+						speed = 1
+						cost = 0
+					}
+				}
+			}
+			if = {
+				limit = { mil_tech = 4 }
+				add_mil_power = 50
+			}
+			else = {
+				add_country_modifier = {
+					name = L40_echo_mil
+					duration = -1
+				}
+			}
+		}
+	}
+}
+
+maranakavi_missions_5 = {
+	slot = 5
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = {
+		tag = L40
+	}
+}

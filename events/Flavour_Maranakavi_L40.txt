@@ -29,6 +29,46 @@ country_event = {
 				which = CurrentPity
 				value = 0
 			}
+			set_variable = {
+				which = WheelTotalAdmin
+				value = 0
+			}
+			set_variable = {
+				which = WheelTotalDiplo
+				value = 0
+			}
+			set_variable = {
+				which = WheelTotalMil
+				value = 0
+			}
+			set_variable = {
+				which = WheelTotalCash
+				value = 0
+			}
+			set_variable = {
+				which = WheelTotalMana
+				value = 0
+			}
+			set_variable = {
+				which = WheelTotalMerc
+				value = 0
+			}
+			set_variable = {
+				which = WheelTotalTrad
+				value = 0
+			}
+			set_variable = {
+				which = WheelTotalProf
+				value = 0
+			}
+			set_variable = {
+				which = WheelTotalAdv
+				value = 0
+			}
+			set_variable = {
+				which = WheelTotalMen
+				value = 0
+			}
 		}
 	}
 

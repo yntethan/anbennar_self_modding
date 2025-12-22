@@ -3205,9 +3205,9 @@ on_added_to_trade_company = {
 	if = {
 		limit = {
 			owner = { has_estate_privilege = estate_burghers_ananena_calling }
-			has_province_modifier = L40_ananena_howls
+			has_province_modifier = L40_ananena_absent
 		}
-		remove_province_modifier = L40_ananena_howls
+		remove_province_modifier = L40_ananena_absent
 	}
 }
 
@@ -3233,11 +3233,11 @@ on_removed_from_company = {
 			trade_node = { trade_node_sea_of_lel = no }
 			trade_node = { trade_node_clovesight = no }
 			NOT = { 
-				has_province_modifier = L40_so_much_alike 
+				has_province_modifier = L40_ananena_howls
 			}
 		}
 		add_province_modifier = {
-			name = L40_ananena_howls
+			name = L40_ananena_absent
 			duration = -1
 		}
 	}
@@ -25187,6 +25187,12 @@ on_adm_tech_taken = { #ROOT - Country, executed after on_tech_taken!
 			country_event = { id = bulwar_flavour.63 }	
 		}
 	}
+
+	#Maranakavi
+	if = {
+		limit = { has_country_modifier = L40_echo_adm }
+		remove_country_modifier = L40_echo_adm
+	}
 }
 
 on_dip_tech_taken = { #ROOT - Country, executed after on_tech_taken!
@@ -25204,6 +25210,12 @@ on_dip_tech_taken = { #ROOT - Country, executed after on_tech_taken!
 			change_culture = raghamidesh
 			change_religion = ROOT
 		}
+	}
+
+	#Maranakavi
+	if = {
+		limit = { has_country_modifier = L40_echo_dip }
+		remove_country_modifier = L40_echo_dip
 	}
 }
 
@@ -25225,6 +25237,12 @@ on_mil_tech_taken = { #ROOT - Country, executed after on_tech_taken!
 			mil_tech = 6 
 		}
 		remove_country_modifier = shifter_make_state_button_work_without_cav
+	}
+
+	#Maranakavi
+	if = {
+		limit = { has_country_modifier = L40_echo_mil }
+		remove_country_modifier = L40_echo_mil
 	}
 }
 
