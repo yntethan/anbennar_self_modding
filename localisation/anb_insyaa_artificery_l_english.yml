@@ -1,0 +1,10 @@
+﻿l_english:
+
+ ###########################
+ ### Mechanim Automatory ###
+ ###########################
+ 
+ building_automatory: "Mechanim Automatory"
+ building_automatory_desc: "Mechanim will spread, favouring high development provinces first\nIt will spread pops of Mechanim across provinces you own on a 10 year pulse (Industrialised Automatories lowers this to 5 years)\nThe amount of pops you gain increases based on the development in your provinces with Automatories (one additional pop every 15 development, to a max of 15 pops)\nThis will also lower the development in all Automatory provinces by 1\nFor Mechanim primary nations, having this building will also grant you access to a colonist\nEach successive Mechanim Automatory will grant you +15 Settler Growth, up to a cap of +150\n\n"
+
+ 

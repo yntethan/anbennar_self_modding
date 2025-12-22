@@ -4080,6 +4080,7 @@ remove_all_buildings = {
 	remove_building = impressment_offices
 	remove_building = state_house
 	remove_building = mage_tower
+	remove_building = automatory
 }
 
 raise_stability_to_neutral = {
@@ -8307,6 +8308,10 @@ remove_random_building = {
 		1 = {
 			trigger = { has_building = mage_tower }
 			remove_building = mage_tower
+		}
+		1 = {
+			trigger = { has_building = automatory }
+			remove_building = automatory
 		}
 	}
 }
