@@ -1,7 +1,7 @@
 #Maranakavi! Awoooooooooooo! - Jelly
 L40_four_weeks_to_live = {
-	divination_experience_mod = 0.75
-	mages_estate_experience_mod = -0.5
+	divination_experience_mod = 2.25
+	mages_estate_experience_mod = -2
 }
 L40_ananena_absent = {
 	min_local_autonomy = 90
@@ -9,6 +9,10 @@ L40_ananena_absent = {
 }
 L40_ananena_howls = {
 	trade_value = 1
+}
+L40_ananena_grows = {
+	local_governing_cost = -0.1
+	local_governing_cost_increase = -15
 }
 L40_it_takes_a_village = {
 	local_development_cost = -0.35

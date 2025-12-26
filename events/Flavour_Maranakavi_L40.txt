@@ -270,6 +270,25 @@ country_event = {
 	}
 }
 
+#Mouthersbane Must Die!
+country_event = {
+	id = flavour_maranakavi.4
+	title = flavour_maranakavi.4.t
+	desc = flavour_maranakavi.4.d
+	picture = CROSSROAD_eventPicture
+	
+	is_triggered_only = yes
+	immediate = {
+		hidden_effect = { clr_country_flag = L40_land_of_the_free_active }
+	}
+
+	option = {
+		name = flavour_maranakavi.4.a
+		
+	}
+}
+
+
 country_event = {
 	id = flavour_maranakavi.69
 	title = flavour_maranakavi.69.t

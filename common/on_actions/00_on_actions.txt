@@ -23948,6 +23948,19 @@ on_expanded_infrastructure = {
 			}
 		}
 	}
+
+	#Maranakavi
+	if = {
+		limit = { 
+			owner = { has_estate_privilege = estate_burghers_ananena_calling }
+			is_capital = yes
+		}
+		add_province_modifier = {
+			name = L40_ananena_grows
+			duration = -1
+			hidden = yes
+		}
+	}
 }
 
 on_expanded_infrastructure_removed = {

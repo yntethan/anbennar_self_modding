@@ -9,6 +9,8 @@
  L40_maranakavi_bear_trap_desc:0 "Bear Trap"
  L40_maranakavi_the_flop_title:0 "The Flop"
  L40_maranakavi_the_flop_desc:0 "The Flop"
+ L40_maranakavi_all_or_nothing_title:0 "All Or Nothing"
+ L40_maranakavi_all_or_nothing_desc:0 "All Or Nothing"
  
  #Events and Insights
  flavour_maranakavi.1.t:0 "Dawn Chorus"
@@ -21,6 +23,9 @@
  flavour_maranakavi.3.d:0 "Land Of The Free"
  flavour_maranakavi.3.a:0 "Land Of The Free"
  L40_land_of_the_free_done_tt:0 "Every possible province owned by §YMihitarab or their subjects§! has been affected by §YLand Of The Free§!."
+ flavour_maranakavi.4.t:0 "Mouthersbane Must Die!"
+ flavour_maranakavi.4.d:0 "Mouthersbane Must Die!"
+ flavour_maranakavi.4.a:0 "Mouthersbane Must Die!"
 
  #Modifiers
  L40_four_weeks_to_live:0 "Four Weeks To Live"
@@ -29,6 +34,8 @@
  desc_L40_ananena_howls:0 "Anãnena Howls!"
  L40_ananena_absent:0 "Anãnena's Absence"
  desc_L40_ananena_absent:0 "Anãnena's Absence"
+ L40_ananena_grows:0 "Anãnena Grows" #hidden
+ desc_L40_ananena_grows:0 "Anãnena Grows" #hidden
  L40_it_takes_a_village:0 "It Takes A Village"
  desc_L40_it_takes_a_village:0 "It Takes A Village"
  L40_echo_adm:0 "Echo Of The Paean"
@@ -53,8 +60,8 @@
  mechanic_heads_the_nakavi_yes:0 "Heads the §YNakavi§!"
  mechanic_part_of_the_nakavi_yes:0 "Part of the §YNakavi§!"
  estate_burghers_ananena_calling:0 "Anãnena Calling"
- estate_burghers_ananena_calling_desc:0 "Anãnena Calling"
- L40_ananena_calling_tt:0 "All provinces §Ynot added to trade companies§! will get §R+90.0%§! Minimum Autonomy and §R+5§! Local Unrest.\n\nProvinces in the §YSea of Lel§! and §YClovesight trade nodes§! and provinces with the '§YAnãnena Howls!§!' modifier are §Gexcluded§! from this effect.\n\nThe §YConquest§! casus belli is §Rdisabled§!.\n"
+ estate_burghers_ananena_calling_desc:0 "Anãnena Calling\n\n§YExpanding Infrastructure§!§g for the §!§Yfirst time only§!§g in §!§Y[Root.Capital.GetName]§!§g will not increase its local governing cost.\n\nAll provinces §!§Ynot added to trade companies§!§g will get §!§R+90.0%§!§g Minimum Autonomy and §!§R+5§!§g Local Unrest.\n\nProvinces in the §!§YSea of Lel§!§g and §!§YClovesight trade nodes§!§g and provinces with the '§!§YAnãnena Howls!§!§g' modifier are §!§Gexcluded§!§g from this effect.\n\nThe §!§YConquest§!§g casus belli is §!§Rdisabled§!§g.§!\n"
+ L40_ananena_calling_tt:0 "§YExpanding Infrastructure§! for the §!§Yfirst time only§! in §Y[Root.Capital.GetName]§! will not increase its local governing cost.\n\nAll provinces §Ynot added to trade companies§! will get §R+90.0%§! Minimum Autonomy and §R+5§! Local Unrest.\n\nProvinces in the §YSea of Lel§! and §YClovesight trade nodes§! and provinces with the '§YAnãnena Howls!§!' modifier are §Gexcluded§! from this effect.\n\nThe §YConquest§! casus belli is §Rdisabled§!.\n"
  anarchic_democracy:0 "Anarchic Democracy"
  anarchic_democracy_desc:0 "Anarchic Democracy"
  fledgling_democracy:0 "Fledgling Democracy"
@@ -87,3 +94,4 @@
  EVTOPTGACHA5060:0 "Shut your eyes and make a wish!"
  merc_wardens_of_the_weak_mt:0 "Wardens of the Weak"
  unlock_merc_wardens_of_the_weak_mt_tt:0 "The §YWardens of the Weak§! mercenary company will be cheaper to hire and will not count towards force limit."
+ NO_CAPITAL_MOVE_MARANAKAVI:0 "As Boldheart proclaimed after casting Fenosoa into the sea: Anãnena shall always serve as our nation's heart!"

@@ -326,6 +326,15 @@ can_move_capital = {
 			always = no
 		}
 	}
+	condition = {
+		tooltip = "NO_CAPITAL_MOVE_MARANAKAVI" #wow i really don't like my tags moving their capitals huh
+		potential = {
+			FROM = { tag = L37 }
+		}
+		allow = {
+			always = no
+		}
+	}
 }
 
 can_move_trade_port = {
