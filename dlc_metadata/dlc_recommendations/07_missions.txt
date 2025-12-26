@@ -1869,6 +1869,15 @@ missions_L37 = {
     }
 }
 
+missions_L40 = {
+    reason = {
+        tooltip_desc = "missions_L40_desc"
+        tooltip_reason = ""
+        weight = 100
+        trigger = { tag = L40 } #Maranakavi
+    }
+}
+
 missions_L55 = {
     reason = {
         tooltip_desc = "missions_L55_desc"

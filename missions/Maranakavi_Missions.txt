@@ -9,7 +9,7 @@ maranakavi_missions_1 = {
 	}
 
 	L40_maranakavi_the_flop = {
-		icon = mission_underground_cave
+		icon = mission_heliophage
 		required_missions = {
 
 		}
@@ -52,7 +52,7 @@ maranakavi_missions_2 = {
 	}
 
 	L40_maranakavi_bull_run = {
-		icon = mission_underground_cave
+		icon = mission_heliophage
 		required_missions = {
 
 		}
@@ -146,7 +146,7 @@ maranakavi_missions_3 = {
 	}
 
 	L40_maranakavi_dead_fossa_bounce = {
-		icon = mission_underground_cave
+		icon = mission_heliophage
 		required_missions = {
 
 		}
@@ -288,7 +288,7 @@ maranakavi_missions_4 = {
 	}
 
 	L40_maranakavi_bear_trap = {
-		icon = mission_underground_cave
+		icon = mission_heliophage
 		required_missions = {
 
 		}
