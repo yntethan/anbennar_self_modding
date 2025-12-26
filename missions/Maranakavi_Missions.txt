@@ -25,7 +25,11 @@ maranakavi_missions_1 = {
 				reform_level = 2
 			}
 			OR = {
-				employed_advisor = { skill = 2 } #CTT
+				OR = {
+					has_adm_advisor_2 = yes
+					has_dip_advisor_2 = yes
+					has_mil_advisor_2 = yes
+				}
 				AND = {
 					employed_advisor = { category = ADM }
 					employed_advisor = { category = DIP }
@@ -308,6 +312,9 @@ maranakavi_missions_3 = {
 				who = L37
 				casus_belli = cb_annex
 			}
+			country_event = { id = flavour_maranakavi.4 }
+			custom_tooltip = all_or_nothing_i_tt
+			hidden_effect = { clr_country_flag = L40_land_of_the_free_active }
 		}
 	}
 }

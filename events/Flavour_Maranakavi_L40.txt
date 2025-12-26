@@ -69,6 +69,10 @@ country_event = {
 				which = WheelTotalMen
 				value = 0
 			}
+			set_variable = {
+				which = LandOfTheFreeCount
+				value = 0
+			}
 		}
 	}
 
@@ -147,6 +151,12 @@ country_event = {
 		add_prestige = 3
 		change_government_reform_progress = 10
 		add_treasury = 20
+		hidden_effect = {
+			change_variable = {
+				which = LandOfTheFreeCount
+				value = 1
+			}
+		}
 		if = {
 			limit = {
 				6615 = { NOT = { feudalism = 100 } }
@@ -237,6 +247,12 @@ country_event = {
 		add_prestige = 3
 		change_government_reform_progress = 10
 		add_treasury = 20
+		hidden_effect = {
+			change_variable = {
+				which = LandOfTheFreeCount
+				value = 1
+			}
+		}
 		if = {
 			limit = {
 				6615 = { NOT = { feudalism = 100 } }
@@ -284,10 +300,208 @@ country_event = {
 
 	option = {
 		name = flavour_maranakavi.4.a
-		
+		random_list = {
+			1 = {
+				modifier = {
+					factor = 1.1
+					check_variable = {
+						which = LandOfTheFreeCount
+						value = 1
+					}
+				}
+				modifier = {
+					factor = 1.1
+					check_variable = {
+						which = LandOfTheFreeCount
+						value = 2
+					}
+				}
+				modifier = {
+					factor = 1.1
+					check_variable = {
+						which = LandOfTheFreeCount
+						value = 3
+					}
+				}
+				modifier = {
+					factor = 1.1
+					check_variable = {
+						which = LandOfTheFreeCount
+						value = 4
+					}
+				}
+				modifier = {
+					factor = 1.1
+					check_variable = {
+						which = LandOfTheFreeCount
+						value = 5
+					}
+				}
+				modifier = {
+					factor = 1.1
+					check_variable = {
+						which = LandOfTheFreeCount
+						value = 6
+					}
+				}
+				modifier = {
+					factor = 1.1
+					check_variable = {
+						which = LandOfTheFreeCount
+						value = 7
+					}
+				}
+				modifier = {
+					factor = 1.1
+					check_variable = {
+						which = LandOfTheFreeCount
+						value = 8
+					}
+				}
+				country_event = {
+					id = flavour_maranakavi.5
+					days = 15
+				}
+			}
+			9 = {
+				modifier = {
+					factor = 0
+					OR = {
+						check_variable = {
+							which = LandOfTheFreeCount
+							value = 9
+						}
+						is_overall_divination_level_1_minimum = yes
+					}
+				}
+				country_event = {
+					id = flavour_maranakavi.6
+					days = 15
+				}
+			}
+		}
 	}
 }
 
+#The YEAR Incident
+country_event = {
+	id = flavour_maranakavi.5
+	title = flavour_maranakavi.5.t
+	desc = flavour_maranakavi.5.d
+	picture = CROSSROAD_eventPicture
+	
+	is_triggered_only = yes
+
+	option = {
+		name = flavour_maranakavi.5.a
+		if = {
+			limit = { L37 = { dynasty = "Mouthersbane" } }
+			if = {
+				limit = {
+					L37 = { has_heir = "Haingo" }
+					heir_has_ruler_dynasty = yes
+				}
+				custom_tooltip = haingo_captive_tt
+				hidden_effect = { L37 = { kill_heir = yes } }
+			}
+			else_if = {
+				limit = { L37 = { has_ruler = "Haingo" } }
+				custom_tooltip = haingo_captive_tt
+				hidden_effect = { L37 = { kill_ruler = yes } }
+			}
+		}
+		L37 = {
+			every_ally = {
+				remove_alliance = L37
+				white_peace = L40
+			}
+			add_country_modifier = {
+				name = L40_yikes
+				duration = 3650
+			}
+			every_owned_province = {
+				limit = { has_province_flag = land_of_the_free_picked is_capital = no }
+				random = {
+					chance = 50
+					change_controller = L40
+				}
+			}
+			every_subject_country = {
+				every_owned_province = {
+					limit = { has_province_flag = land_of_the_free_picked is_capital = no }
+					random = {
+						chance = 50
+						change_controller = L40
+					}
+				}
+			}
+		}
+		add_country_modifier = {
+			name = L40_go_for_the_throat
+			duration = 1825
+		}
+	}
+}
+
+#The YEAR Plot
+country_event = {
+	id = flavour_maranakavi.6
+	title = flavour_maranakavi.6.t
+	desc = flavour_maranakavi.6.d
+	picture = CROSSROAD_eventPicture
+	
+	is_triggered_only = yes
+
+	option = {
+		name = flavour_maranakavi.5.a
+		if = {
+			limit = { L37 = { dynasty = "Mouthersbane" } }
+			if = {
+				limit = {
+					L37 = { has_heir = "Haingo" }
+					heir_has_ruler_dynasty = yes
+				}
+				custom_tooltip = haingo_captive_tt
+				hidden_effect = { L37 = { kill_heir = yes } }
+			}
+			else_if = {
+				limit = { L37 = { has_ruler = "Haingo" } }
+				custom_tooltip = haingo_captive_tt
+				hidden_effect = { L37 = { kill_ruler = yes } }
+			}
+		}
+		L37 = {
+			every_ally = {
+				remove_alliance = L37
+				white_peace = L40
+			}
+			add_country_modifier = {
+				name = L40_super_yikes
+				duration = 3650
+			}
+			every_owned_province = {
+				limit = { has_province_flag = land_of_the_free_picked is_capital = no }
+				random = {
+					chance = 50
+					change_controller = L40
+				}
+			}
+			every_subject_country = {
+				every_owned_province = {
+					limit = { has_province_flag = land_of_the_free_picked is_capital = no }
+					random = {
+						chance = 50
+						change_controller = L40
+					}
+				}
+			}
+		}
+		add_country_modifier = {
+			name = L40_super_go_for_the_throat
+			duration = 1825
+		}
+	}
+}
 
 country_event = {
 	id = flavour_maranakavi.69

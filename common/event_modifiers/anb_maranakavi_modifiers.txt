@@ -31,3 +31,19 @@ L40_echo_dip = {
 L40_echo_mil = {
 	mil_tech_cost_modifier = -0.25
 }
+L40_yikes = {
+	reduced_liberty_desire = -20
+}
+L40_super_yikes = {
+	reduced_liberty_desire = -30
+}
+L40_go_for_the_throat = {
+	core_creation = -0.1
+	province_warscore_cost = -0.1
+	ae_impact = -0.25
+}
+L40_super_go_for_the_throat = {
+	core_creation = -0.2
+	province_warscore_cost = -0.2
+	ae_impact = -0.5
+}
