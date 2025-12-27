@@ -1,6 +1,7 @@
 ﻿l_english:
  #Awooooooooooooooooooo!! - Jelly
  #Missions
+ maranakavi_spoiler:0 "§gLightning always strikes twice - first the flash, then the thunder. This is like lightning. Your task is clear, but the story comes later...§!"
  L40_maranakavi_bull_run_title:0 "Bull Run"
  L40_maranakavi_bull_run_desc:0 "Bull Run"
  L40_maranakavi_dead_fossa_bounce_title:0 "Dead Fossa Bounce"
@@ -10,7 +11,8 @@
  L40_maranakavi_the_flop_title:0 "The Flop"
  L40_maranakavi_the_flop_desc:0 "The Flop"
  L40_maranakavi_all_or_nothing_title:0 "All Or Nothing"
- L40_maranakavi_all_or_nothing_desc:0 "All Or Nothing"
+ L40_maranakavi_all_or_nothing_desc:0 "[Root.GetAllOrNothingDesc]"
+ all_or_nothing_desc:0 "All Or Nothing"
  all_or_nothing_i_tt:0 "\n§GEvent Insight§!\nThe world opens itself before those with noble hearts.\n\n§gThis event has two potential outcomes - one §!§Ygood§!§g, and one §!§Ggreat§!§g. The latter has a §!§Y10.0%§!§g chance to occur, increasing by §!§Yan additional 10.0%§!§g for every province that has been affected by the §!§YHigh Card§!§g and §!§YLand Of The Free§!§g events (currently §!§Y[Root.LandOfTheFreeCount.GetValue]§!§g). This outcome will always occur if §!§YMaranakavi's Mihipha§!§g have a level in §!§YDivination§!§g.§!"
  
  #Events and Insights

@@ -453,7 +453,7 @@ country_event = {
 	is_triggered_only = yes
 
 	option = {
-		name = flavour_maranakavi.5.a
+		name = flavour_maranakavi.6.a
 		if = {
 			limit = { L37 = { dynasty = "Mouthersbane" } }
 			if = {
