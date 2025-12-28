@@ -1061,7 +1061,4 @@ grant_legend = {
 		which = CurrentPity
 		value = 0
 	}
-	country_event = {
-		id = flavour_maranakavi.19
-	}
 }

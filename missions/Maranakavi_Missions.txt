@@ -263,10 +263,8 @@ maranakavi_missions_3 = {
 				}
 			}
 			if = {
-				limit = {
-					NOT = { 6601 = { owned_by = L33 } }
-					6601 = { change_trade_goods = fish }
-				}
+				limit = { NOT = { 6601 = { owned_by = L33 } } }
+				6601 = { change_trade_goods = fish }
 			}
 			if = {
 				limit = { dip_tech = 4 }

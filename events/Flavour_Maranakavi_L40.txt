@@ -303,56 +303,56 @@ country_event = {
 		random_list = {
 			1 = {
 				modifier = {
-					factor = 1.1
+					factor = 2
 					check_variable = {
 						which = LandOfTheFreeCount
 						value = 1
 					}
 				}
 				modifier = {
-					factor = 1.1
+					factor = 1.5
 					check_variable = {
 						which = LandOfTheFreeCount
 						value = 2
 					}
 				}
 				modifier = {
-					factor = 1.1
+					factor = 1.33
 					check_variable = {
 						which = LandOfTheFreeCount
 						value = 3
 					}
 				}
 				modifier = {
-					factor = 1.1
+					factor = 1.25
 					check_variable = {
 						which = LandOfTheFreeCount
 						value = 4
 					}
 				}
 				modifier = {
-					factor = 1.1
+					factor = 1.2
 					check_variable = {
 						which = LandOfTheFreeCount
 						value = 5
 					}
 				}
 				modifier = {
-					factor = 1.1
+					factor = 1.16
 					check_variable = {
 						which = LandOfTheFreeCount
 						value = 6
 					}
 				}
 				modifier = {
-					factor = 1.1
+					factor = 1.14
 					check_variable = {
 						which = LandOfTheFreeCount
 						value = 7
 					}
 				}
 				modifier = {
-					factor = 1.1
+					factor = 1.12
 					check_variable = {
 						which = LandOfTheFreeCount
 						value = 8
@@ -402,9 +402,9 @@ country_event = {
 					heir_has_ruler_dynasty = yes
 				}
 				custom_tooltip = haingo_captive_tt
-				hidden_effect = { L37 = { kill_heir = yes } }
+				hidden_effect = { L37 = { kill_heir = { allow_new_heir = no } } }
 			}
-			else_if = {
+			if = {
 				limit = { L37 = { has_ruler = "Haingo" } }
 				custom_tooltip = haingo_captive_tt
 				hidden_effect = { L37 = { kill_ruler = yes } }
@@ -412,7 +412,7 @@ country_event = {
 		}
 		L37 = {
 			every_ally = {
-				remove_alliance = L37
+				break_alliance = L37
 				white_peace = L40
 			}
 			add_country_modifier = {
@@ -462,9 +462,9 @@ country_event = {
 					heir_has_ruler_dynasty = yes
 				}
 				custom_tooltip = haingo_captive_tt
-				hidden_effect = { L37 = { kill_heir = yes } }
+				hidden_effect = { L37 = { kill_heir = { allow_new_heir = no } } }
 			}
-			else_if = {
+			if = {
 				limit = { L37 = { has_ruler = "Haingo" } }
 				custom_tooltip = haingo_captive_tt
 				hidden_effect = { L37 = { kill_ruler = yes } }
@@ -472,7 +472,7 @@ country_event = {
 		}
 		L37 = {
 			every_ally = {
-				remove_alliance = L37
+				break_alliance = L37
 				white_peace = L40
 			}
 			add_country_modifier = {
