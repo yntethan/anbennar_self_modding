@@ -19,10 +19,3 @@ trade_goods = wool
 capital = ""
 
 is_city = yes
-
-
-
-
-
-
-
