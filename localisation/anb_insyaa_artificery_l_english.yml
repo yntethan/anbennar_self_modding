@@ -5,7 +5,10 @@
  ###########################
  
  building_automatory: "Mechanim Automatory"
- building_automatory_desc: "Mechanim will spread, favouring high development provinces first\nIt will spread pops of Mechanim across provinces you own on a 10 year pulse (Industrialised Automatories lowers this to 5 years)\nThe amount of pops you gain increases based on the development in your provinces with Automatories (one additional pop every 15 development, to a max of 15 pops)\nThis will also lower the development in all Automatory provinces by 1\nFor Mechanim primary nations, having this building will also grant you access to a colonist\nEach successive Mechanim Automatory will grant you +15 Settler Growth, up to a cap of +150\n\n"
+ building_automatory_desc: "§TThis building will spread §YMechanim§! from this province and other provinces with §YMechanim§! present§!.[artifice_automatory_mechanim]"
+ artifice_automatory_mechanim.a: "\n§TOwning at least §Y1§! Mechanim Automatory will give us a §YColonist§!.\nEach successive Mechanim Automatory will grant you §G+15§! Global Settler Growth, up to a cap of §G+150§!.§!\n"
+ artifice_automatory_mechanim.b: ""
+ automatory_trigger_tt: "Has unlocked Mechanim Automatory building"
 
  #Inventions
  #Tier 4
@@ -16,14 +19,15 @@
  artifice_invention_bio_amalgamat: "Warrior Mechanim Frame Bio-Amalgamations "
  #Mechanim
  artifice_invention_reverse_mechanim: "Reverse-Engineered Mechanim"
- artifice_invention_reverse_mechanim.tt: "Gain ability to build Automatory TODO SOME SHORT EXPLANATION OF BUILDING"
+ artifice_invention_reverse_mechanim.tt: "Gain the ability to build the Manufactory §YMechanim Automatory§!.\nAutomatories will spread §YMechanim Minorities§! in provinces you own every §Y10§! years, §Rdepleting the development§! of the province the building is based in. The amount of mechanim spread will increase every §Y15§! development, to a maximum of §Y15§! mechanim spreads per Mechanim Automatory."
  artifice_invention_industrial_automatories: "Industrialised Automatories"
- artifice_invention_industrial_automatories.tt: "Gain ability to build Automatory TODO SOME SHORT EXPLANATION OF BUILDING but this time faster"
+ artifice_invention_industrial_automatories.tt: "Gain the ability to build the Manufactory §YMechanim Automatory§!.\nAutomatories will spread §YMechanim Minorities§! in provinces you own every §Y5§! years, §Rdepleting the development§! of the province the building is based in. The amount of mechanim spread will increase every §Y15§! development, to a maximum of §Y15§! mechanim spreads per Mechanim Automatory."
  artifice_invention_memory_module: "Cultural Memory Module"
  artifice_invention_fireproof_plating: "Fireproof Plating Artificer Auxiliaries"
  artifice_invention_okalu_scanners: "Okalu Scanners"
  artifice_invention_pillar_scouts: "Gene-Pillar Scouts"
  artifice_invention_behavioral_chip: "Mechanim Behavioral Chip"
+ artifice_invention_behavioral_chip.tt: "Do not use Artificer invention slot"
  artifice_invention_construction_bots: "Construction Bots"
  artifice_invention_mechanim_regiments: "Mechanim-Augmented Artificer Regiments"
  artifice_invention_auto_scribes: "Auto-Scribes"

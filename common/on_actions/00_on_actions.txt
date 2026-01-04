@@ -8809,6 +8809,30 @@ on_yearly_pulse_4 = {
 	events = {
 		monstrous.0 #monstrous event handler
 	}
+	if = {
+		limit = {
+			OR = { 
+				has_estate_privilege = artifice_invention_reverse_mechanim
+				has_estate_privilege = artifice_invention_industrial_automatories
+				AND = {
+					has_country_modifier = mechanim_administration
+					custom_trigger_tooltip = {
+						tooltip = automatory_trigger_tt
+						has_country_flag = mechanim_automatory_building_allowed
+					}
+				}
+			}
+		}
+		if = {
+			limit = {
+				ai = yes
+			}
+			mechanim_automatory_effect_for_ai = yes
+		}
+		else = {
+			mechanim_automatory_effect = yes
+		}
+	}
 }
 on_yearly_pulse_5 = {
 	events = {
