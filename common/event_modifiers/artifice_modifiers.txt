@@ -312,6 +312,9 @@ artifice_bio_amalgamat_modifier = {
 artifice_research_temporarily_disabled = {
 	picture = "artificer_blocked"
 }
+artifice_inventions_temporarily_disabled = {
+	picture = "artificer_blocked"
+}
 artificers_busy_10 = {
 	artificers_capacity = -10
 }
