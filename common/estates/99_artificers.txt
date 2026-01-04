@@ -657,6 +657,48 @@ estate_artificers = {
 		#Precursor Tech
 		artifice_invention_sonic_amplifiers #mixed
 		artifice_invention_sonic_weaponary #full
+		artifice_invention_flak_cannons
+		artifice_invention_terrain_shaper
+		artifice_invention_steel_tracking
+		artifice_invention_memory_storage
+		artifice_invention_mechanim_deconstructor
+		### Mechanim ###
+		#Cultural
+		artifice_invention_mech_steel_detector
+		artifice_invention_mech_reawakening_prosedure
+		#Religious
+		artifice_invention_mech_building_plates
+		artifice_invention_mech_terrain_specialization
+		#Military
+		artifice_invention_mech_lava_cell
+		artifice_invention_mech_fireproof_plating
+		artifice_invention_mech_pillar_scouts
+		#Head
+		artifice_invention_head_long_range
+		artifice_invention_head_war_craved
+		artifice_invention_head_human_like
+		artifice_invention_head_adm_oversight
+		#Torso
+		artifice_invention_torso_self_repair
+		artifice_invention_torso_war_craved
+		artifice_invention_torso_container_part
+		artifice_invention_torso_war_machine
+		#Chassis
+		artifice_invention_chassis_heavy
+		artifice_invention_chassis_light
+		artifice_invention_chassis_waterproof
+		artifice_invention_chassis_soarer_struts
+		#Arms
+		artifice_invention_arms_dual_pair
+		artifice_invention_arms_stabilizer
+		artifice_invention_arms_construction
+		artifice_invention_arms_sonic_firearm
+		#Legs
+		artifice_invention_legs_quadripedal
+		artifice_invention_legs_bipedal
+		artifice_invention_legs_octipedal
+		artifice_invention_legs_trailblazer
+
 		
 
 

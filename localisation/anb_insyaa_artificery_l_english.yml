@@ -7,4 +7,83 @@
  building_automatory: "Mechanim Automatory"
  building_automatory_desc: "Mechanim will spread, favouring high development provinces first\nIt will spread pops of Mechanim across provinces you own on a 10 year pulse (Industrialised Automatories lowers this to 5 years)\nThe amount of pops you gain increases based on the development in your provinces with Automatories (one additional pop every 15 development, to a max of 15 pops)\nThis will also lower the development in all Automatory provinces by 1\nFor Mechanim primary nations, having this building will also grant you access to a colonist\nEach successive Mechanim Automatory will grant you +15 Settler Growth, up to a cap of +150\n\n"
 
- 
+ #Inventions
+ #Tier 4
+ artifice_invention_kraken_galleons: "Entombed Kraken Galleons"
+ artifice_invention_kraken_galleons.tt: "Enables §Y'Entombed Kraken Galleons'§! flagship module, which has the following modifiers:\nFleet blockade impact on siege: §G+2§!\nFlagship Durability: §G+100%§!"
+ entombed_kraken_galleons: "Entombed Kraken Galleons" #Flagship modifier
+ artifice_invention_spirit_munition: "Cannon-Bound Spirit Artillery Munitions"
+ artifice_invention_bio_amalgamat: "Warrior Mechanim Frame Bio-Amalgamations "
+ #Mechanim
+ artifice_invention_reverse_mechanim: "Reverse-Engineered Mechanim"
+ artifice_invention_reverse_mechanim.tt: "Gain ability to build Automatory TODO SOME SHORT EXPLANATION OF BUILDING"
+ artifice_invention_industrial_automatories: "Industrialised Automatories"
+ artifice_invention_industrial_automatories.tt: "Gain ability to build Automatory TODO SOME SHORT EXPLANATION OF BUILDING but this time faster"
+ artifice_invention_memory_module: "Cultural Memory Module"
+ artifice_invention_fireproof_plating: "Fireproof Plating Artificer Auxiliaries"
+ artifice_invention_okalu_scanners: "Okalu Scanners"
+ artifice_invention_pillar_scouts: "Gene-Pillar Scouts"
+ artifice_invention_behavioral_chip: "Mechanim Behavioral Chip"
+ artifice_invention_construction_bots: "Construction Bots"
+ artifice_invention_mechanim_regiments: "Mechanim-Augmented Artificer Regiments"
+ artifice_invention_auto_scribes: "Auto-Scribes"
+ #Gene Magic
+ artifice_invention_crop_enlarge: "Gene Magic Crop Enlargement"
+ artifice_invention_assisted_growth: "Artificer-Assisted Plant Growth"
+ artifice_invention_animal_gene: "Animal Gene Sequencer"
+ artifice_invention_titano_thorns: "Hinui-Thornvines"
+ artifice_invention_titano_weed: "Coastal Hinui-Tangleweed"
+ artifice_invention_seed_siege: "Hinuiflora Seed Siege Weaponry"
+ artifice_invention_tgs_farmland: "Titanoflora Gene Sequenced Farmland"
+ artifice_invention_tgs_livestock: "Titanoflora Gene Sequenced Livestock"
+ artifice_invention_titano_artif: "Titano-Growth Artificer Unit Augmentation"
+ artifice_invention_titano_cav: "Titano-Growth Cavalry Augmentation"
+ #Precursor
+ artifice_invention_sonic_amplifiers: "Sonic Amplifers"
+ artifice_invention_sonic_weaponary: "Sonic Weaponry"
+ artifice_invention_flak_cannons: "Precursor Flak Cannons"
+ artifice_invention_terrain_shaper: "Terrain Shapers"
+ artifice_invention_steel_tracking: "Precursor Steel Tracking Modules"
+ artifice_invention_memory_storage: "Mechanim Memory Storage Salvage Protocols"
+ artifice_invention_mechanim_deconstructor: "Mechanim Tech Deconstructor"
+ #Mechanim Head
+ artifice_invention_head_long_range: "Long Range Sighting Attachements"
+ artifice_invention_head_war_craved: "War-Carved Head Frame"
+ artifice_invention_head_human_like: "Humanoid Frame Head Construction"
+ artifice_invention_head_adm_oversight: "Administrative Oversight Module"
+ #Mechanim Torso
+ artifice_invention_torso_self_repair: "Inbuilt Self-Repair Kit Storage"
+ artifice_invention_torso_war_craved: "Horror Carved War Plating"
+ artifice_invention_torso_container_part: "Container Compartmentalized Torso"
+ artifice_invention_torso_war_machine: "War Mechanim Mod Kits"
+ #Mechanim Chassis
+ artifice_invention_chassis_heavy: "Heavy Plated Chassis"
+ artifice_invention_chassis_light: "Light Frame Chassis"
+ artifice_invention_chassis_waterproof: "Waterproof Frame Installations"
+ artifice_invention_chassis_soarer_struts: "Soarer Mechanim Attachement Struts"
+ #Mechanim Arms
+ artifice_invention_arms_dual_pair: "Dual-Pair Arm Installations"
+ artifice_invention_arms_stabilizer: "Stabilizers and Recoil Absorbers"
+ artifice_invention_arms_construction: "Arm Construction Attachements"
+ artifice_invention_arms_sonic_firearm: "Sonic Firearm Implants"
+ #Mechanim Legs
+ artifice_invention_legs_quadripedal: "Quadripedal Leg Configuration"
+ artifice_invention_legs_bipedal: "Bipedal Leg Configuration"
+ artifice_invention_legs_octipedal: "Octipedal Leg Configuration"
+ artifice_invention_legs_trailblazer: "Trailblazer Augmentations"
+ #Mechanim special
+ artifice_invention_mech_steel_detector: "Precursor Steel Detector"
+ artifice_invention_mech_reawakening_prosedure: "Effective Reawakening Prosedure"
+ artifice_invention_mech_building_plates: "Precursor Building Plates"
+ artifice_invention_mech_terrain_specialization: "Hinui Terrain Specialized Equipment"
+ artifice_invention_mech_lava_cell: "Lava Containment Cell"
+ artifice_invention_mech_fireproof_plating: "Fireproof Plating"
+ artifice_invention_mech_pillar_scouts: "Gene-Pillar Scouts"
+
+ #Tooltips
+ artifice_has_any_other_mechanim_invention.tt: "Has any other Mechanim invention active"
+ artifice_has_any_other_gene_magic_invention.tt: "Has any other Gene Magic invention active"
+ artifice_has_any_other_precursor_tech_invention.tt: "Has any other Precursor Tech invention active"
+ artifice_has_any_other_mech_cultural_invention.tt: "Has any other Cultural invention active"
+ artifice_has_any_other_mech_religious_invention.tt: "Has any other Religious invention active"
+ artifice_has_any_other_mech_military_invention.tt: "Has any other Military invention active"

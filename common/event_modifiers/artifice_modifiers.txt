@@ -302,6 +302,13 @@ artifice_wyvern_incendiary_nebulizers = {
 	morale_damage = 0.10
 }
 
+artifice_bio_amalgamat_modifier = {
+	is_rajput_modifier = yes
+	fire_damage_received = -0.2
+	shock_damage = -0.25
+	regiment_manpower_usage = -0.25
+}
+
 artifice_research_temporarily_disabled = {
 	picture = "artificer_blocked"
 }

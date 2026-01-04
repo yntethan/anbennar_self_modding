@@ -359,7 +359,14 @@ custom_button = {
 		
 	}
 	effect = {
-		
+		hidden_effect = {
+			random = {
+				chance = 0.01
+				random_owned_province = {
+					add_kobold_minority_size_effect = yes
+				}
+			}
+		}
 	}
 }
 

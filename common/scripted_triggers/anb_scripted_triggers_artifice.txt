@@ -1519,3 +1519,79 @@ artifice_invention_is_not_blocked = {
 		NOT = { has_country_flag = blocked_$invention$ }
 	}
 }
+artifice_has_any_other_mechanim_invention = {
+	custom_trigger_tooltip = {
+		tooltip = artifice_has_any_other_mechanim_invention.tt
+		OR = {
+			has_estate_privilege = artifice_invention_reverse_mechanim
+			has_estate_privilege = artifice_invention_industrial_automatories
+			has_estate_privilege = artifice_invention_memory_module
+			has_estate_privilege = artifice_invention_fireproof_plating
+			has_estate_privilege = artifice_invention_okalu_scanners
+			has_estate_privilege = artifice_invention_pillar_scouts
+			has_estate_privilege = artifice_invention_behavioral_chip
+			has_estate_privilege = artifice_invention_construction_bots
+			has_estate_privilege = artifice_invention_mechanim_regiments
+			has_estate_privilege = artifice_invention_auto_scribes
+		}
+	}
+}
+artifice_has_any_other_gene_magic_invention = {
+	custom_trigger_tooltip = {
+		tooltip = artifice_has_any_other_gene_magic_invention.tt
+		OR = {
+			has_estate_privilege = artifice_invention_crop_enlarge #full
+			has_estate_privilege = artifice_invention_assisted_growth #mixed
+			has_estate_privilege = artifice_invention_animal_gene
+			has_estate_privilege = artifice_invention_titano_thorns
+			has_estate_privilege = artifice_invention_titano_weed
+			has_estate_privilege = artifice_invention_seed_siege
+			has_estate_privilege = artifice_invention_tgs_farmland #Titanoflora Gene Sequenced
+			has_estate_privilege = artifice_invention_tgs_livestock
+			has_estate_privilege = artifice_invention_titano_artif
+			has_estate_privilege = artifice_invention_titano_cav
+		}
+	}
+}
+artifice_has_any_other_precursor_tech_invention = {
+	custom_trigger_tooltip = {
+		tooltip = artifice_has_any_other_precursor_tech_invention.tt
+		OR = {
+			has_estate_privilege = artifice_invention_sonic_amplifiers #mixed
+			has_estate_privilege = artifice_invention_sonic_weaponary #full
+			has_estate_privilege = artifice_invention_flak_cannons
+			has_estate_privilege = artifice_invention_terrain_shaper
+			has_estate_privilege = artifice_invention_steel_tracking
+			has_estate_privilege = artifice_invention_memory_storage
+			has_estate_privilege = artifice_invention_mechanim_deconstructor
+		}
+	}
+}
+artifice_has_any_other_mech_cultural_invention = { #For Mechanims
+	custom_trigger_tooltip = {
+		tooltip = artifice_has_any_other_mech_cultural_invention.tt
+		OR = {
+			has_estate_privilege = artifice_invention_mech_steel_detector
+			has_estate_privilege = artifice_invention_mech_reawakening_prosedure
+		}
+	}
+}
+artifice_has_any_other_mech_religious_invention = { #For Mechanims
+	custom_trigger_tooltip = {
+		tooltip = artifice_has_any_other_mech_religious_invention.tt
+		OR = {
+			has_estate_privilege = artifice_invention_mech_building_plates
+			has_estate_privilege = artifice_invention_mech_terrain_specialization
+		}
+	}
+}
+artifice_has_any_other_mech_military_invention = { #For Mechanims
+	custom_trigger_tooltip = {
+		tooltip = artifice_has_any_other_mech_military_invention.tt
+		OR = {
+			has_estate_privilege = artifice_invention_mech_lava_cell
+			has_estate_privilege = artifice_invention_mech_fireproof_plating
+			has_estate_privilege = artifice_invention_mech_pillar_scouts
+		}
+	}
+}

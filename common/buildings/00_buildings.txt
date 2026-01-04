@@ -4799,7 +4799,7 @@ automatory = {
 	}
 	build_trigger = {
 		AND = {
-			FROM = { has_country_flag = unlocked_automatory_building }
+			FROM = { OR = { has_estate_privilege = artifice_invention_reverse_mechanim has_estate_privilege = artifice_invention_industrial_automatories } }
 			FROM = { has_banned_magic_artificery = yes }
 		}
 	}

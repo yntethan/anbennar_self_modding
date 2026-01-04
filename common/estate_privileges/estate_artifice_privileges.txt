@@ -15245,3 +15245,2123 @@ artifice_invention_reaver_axe_rifle = {
 		}
 	}
 }
+#### Insyya ####
+#Tier 4 Gene Pillars
+artifice_invention_kraken_galleons = {
+	icon = Artf_Uniq2
+	max_absolutism = 0
+	loyalty = 0.00
+	influence = 0
+
+	is_valid = {
+		has_country_flag = unlocked_artifice_invention_kraken_galleons
+	}
+
+	can_select = {
+		hidden_trigger = { ai = yes }
+	}
+
+	can_revoke = {
+		always = no
+	}
+
+	on_granted = {
+		custom_tooltip = artifice_invention_kraken_galleons.tt
+	}
+
+	on_revoked = {
+		
+	}
+
+	on_invalid = {
+		
+	}
+
+	penalties = { }
+	
+	benefits = {
+		artificers_privilege_slots = 1
+		max_flagships = 1
+	}
+
+	ai_will_do = {
+		factor = 5
+	}
+}
+artifice_invention_spirit_munition = {
+	icon = Artf_Uniq2
+	max_absolutism = 0
+	loyalty = 0.00
+	influence = 0
+
+	is_valid = {
+		has_country_flag = unlocked_artifice_invention_spirit_munition
+	}
+
+	can_select = {
+		hidden_trigger = { ai = yes }
+	}
+
+	can_revoke = {
+		always = no
+	}
+
+	on_granted = {
+		
+	}
+
+	on_revoked = {
+		
+	}
+
+	on_invalid = {
+		
+	}
+
+	penalties = { }
+	
+	benefits = {
+		artificers_privilege_slots = 1
+		artillery_shock = 2
+		backrow_artillery_damage = 0.15
+		morale_damage = 0.1
+	}
+
+	ai_will_do = {
+		factor = 5
+	}
+}
+artifice_invention_bio_amalgamat = {
+	icon = Artf_Uniq2
+	max_absolutism = 0
+	loyalty = 0.00
+	influence = 0 #artificer privileges must never affect influence due to the fact influence affects points
+
+	is_valid = {
+		has_country_flag = unlocked_artifice_invention_bio_amalgamat
+	}
+
+	can_select = {
+		hidden_trigger = { ai = yes }
+	}
+
+	can_revoke = {
+		always = no
+	}
+
+	on_granted = {
+		add_country_modifier = {
+			name = artifice_bio_amalgamat_modifier
+			duration = -1
+		}
+	}
+
+	on_revoked = {
+		remove_country_modifier = artifice_bio_amalgamat_modifier
+	}
+
+	on_invalid = {
+		remove_country_modifier = artifice_bio_amalgamat_modifier
+	}
+
+	penalties = { }
+	
+	benefits = {
+		artificers_privilege_slots = 1
+	}
+
+	ai_will_do = {
+		factor = 5
+	}
+}
+#Mechanim
+artifice_invention_reverse_mechanim = {
+	icon = Artf_Uniq2
+	max_absolutism = 0
+	loyalty = 0.00
+	influence = 0 #artificer privileges must never affect influence due to the fact influence affects points
+
+	is_valid = {
+		has_country_flag = unlocked_artifice_artifice_invention_reverse_mechanim
+		NOT = {
+			has_country_modifier = mechanim_administration
+		}
+	}
+
+	can_select = {
+		hidden_trigger = { ai = yes }
+	}
+
+	can_revoke = {
+		always = no
+	}
+
+	on_granted = {
+		custom_tooltip = artifice_invention_reverse_mechanim.tt
+	}
+
+	on_revoked = {
+		
+	}
+
+	on_invalid = {
+		
+	}
+
+	penalties = { }
+	
+	benefits = {
+		artificers_privilege_slots = 1
+	}
+
+	ai_will_do = {
+		factor = 5
+	}
+}
+artifice_invention_industrial_automatories = {
+	icon = Artf_Uniq2
+	max_absolutism = 0
+	loyalty = 0.00
+	influence = 0 #artificer privileges must never affect influence due to the fact influence affects points
+
+	is_valid = {
+		has_country_flag = unlocked_artifice_invention_industrial_automatories 
+		NOT = {
+			has_country_modifier = mechanim_administration
+		}
+	}
+
+	can_select = {
+		hidden_trigger = { ai = yes }
+	}
+
+	can_revoke = {
+		always = no
+	}
+
+	on_granted = {
+		custom_tooltip = artifice_invention_industrial_automatories.tt
+	}
+
+	on_revoked = {
+		
+	}
+
+	on_invalid = {
+		
+	}
+
+	penalties = { }
+	
+	benefits = {
+		artificers_privilege_slots = 1
+	}
+
+	ai_will_do = {
+		factor = 5
+	}
+}
+artifice_invention_memory_module = {
+	icon = Artf_Uniq2
+	max_absolutism = 0
+	loyalty = 0.00
+	influence = 0 #artificer privileges must never affect influence due to the fact influence affects points
+
+	is_valid = {
+		has_country_flag = unlocked_artifice_artifice_invention_memory_module
+		NOT = {
+			has_country_modifier = mechanim_administration
+		}
+	}
+
+	can_select = {
+		hidden_trigger = { ai = yes }
+	}
+
+	can_revoke = {
+		always = no
+	}
+
+	on_granted = {
+		
+	}
+
+	on_revoked = {
+		
+	}
+
+	on_invalid = {
+		
+	}
+
+	penalties = { }
+	
+	benefits = {
+		artificers_privilege_slots = 1
+	}
+
+	ai_will_do = {
+		factor = 5
+	}
+}
+artifice_invention_fireproof_plating = {
+	icon = Artf_Uniq2
+	max_absolutism = 0
+	loyalty = 0.00
+	influence = 0 #artificer privileges must never affect influence due to the fact influence affects points
+
+	is_valid = {
+		has_country_flag = unlocked_artifice_artifice_invention_fireproof_plating
+		NOT = {
+			has_country_modifier = mechanim_administration
+		}
+	}
+
+	can_select = {
+		hidden_trigger = { ai = yes }
+	}
+
+	can_revoke = {
+		always = no
+	}
+
+	on_granted = {
+		
+	}
+
+	on_revoked = {
+		
+	}
+
+	on_invalid = {
+		
+	}
+
+	penalties = { }
+	
+	benefits = {
+		artificers_privilege_slots = 1
+	}
+
+	ai_will_do = {
+		factor = 5
+	}
+}
+artifice_invention_okalu_scanners = {
+	icon = Artf_Uniq2
+	max_absolutism = 0
+	loyalty = 0.00
+	influence = 0 #artificer privileges must never affect influence due to the fact influence affects points
+
+	is_valid = {
+		has_country_flag = unlocked_artifice_artifice_invention_okalu_scanners
+		NOT = {
+			has_country_modifier = mechanim_administration
+		}
+	}
+
+	can_select = {
+		hidden_trigger = { ai = yes }
+	}
+
+	can_revoke = {
+		always = no
+	}
+
+	on_granted = {
+		
+	}
+
+	on_revoked = {
+		
+	}
+
+	on_invalid = {
+		
+	}
+
+	penalties = { }
+	
+	benefits = {
+		artificers_privilege_slots = 1
+	}
+
+	ai_will_do = {
+		factor = 5
+	}
+}
+artifice_invention_pillar_scouts = {
+	icon = Artf_Uniq2
+	max_absolutism = 0
+	loyalty = 0.00
+	influence = 0 #artificer privileges must never affect influence due to the fact influence affects points
+
+	is_valid = {
+		has_country_flag = unlocked_artifice_artifice_invention_pillar_scouts
+		NOT = {
+			has_country_modifier = mechanim_administration
+		}
+	}
+
+	can_select = {
+		hidden_trigger = { ai = yes }
+	}
+
+	can_revoke = {
+		always = no
+	}
+
+	on_granted = {
+		
+	}
+
+	on_revoked = {
+		
+	}
+
+	on_invalid = {
+		
+	}
+
+	penalties = { }
+	
+	benefits = {
+		artificers_privilege_slots = 1
+	}
+
+	ai_will_do = {
+		factor = 5
+	}
+}
+artifice_invention_behavioral_chip = {
+	icon = Artf_Uniq2
+	max_absolutism = 0
+	loyalty = 0.00
+	influence = 0 #artificer privileges must never affect influence due to the fact influence affects points
+
+	is_valid = {
+		has_country_flag = unlocked_artifice_artifice_invention_behavioral_chip
+		NOT = {
+			has_country_modifier = mechanim_administration
+		}
+	}
+
+	can_select = {
+		hidden_trigger = { ai = yes }
+	}
+
+	can_revoke = {
+		always = no
+	}
+
+	on_granted = {
+		
+	}
+
+	on_revoked = {
+		
+	}
+
+	on_invalid = {
+		
+	}
+
+	penalties = { }
+	
+	benefits = {
+		artificers_privilege_slots = 1
+	}
+
+	ai_will_do = {
+		factor = 5
+	}
+}
+artifice_invention_construction_bots = {
+	icon = Artf_Uniq2
+	max_absolutism = 0
+	loyalty = 0.00
+	influence = 0 #artificer privileges must never affect influence due to the fact influence affects points
+
+	is_valid = {
+		has_country_flag = unlocked_artifice_artifice_invention_construction_bots
+		NOT = {
+			has_country_modifier = mechanim_administration
+		}
+	}
+
+	can_select = {
+		hidden_trigger = { ai = yes }
+	}
+
+	can_revoke = {
+		always = no
+	}
+
+	on_granted = {
+		
+	}
+
+	on_revoked = {
+		
+	}
+
+	on_invalid = {
+		
+	}
+
+	penalties = { }
+	
+	benefits = {
+		artificers_privilege_slots = 1
+	}
+
+	ai_will_do = {
+		factor = 5
+	}
+}
+artifice_invention_mechanim_regiments = {
+	icon = Artf_Uniq2
+	max_absolutism = 0
+	loyalty = 0.00
+	influence = 0 #artificer privileges must never affect influence due to the fact influence affects points
+
+	is_valid = {
+		has_country_flag = unlocked_artifice_artifice_invention_mechanim_regiments
+		NOT = {
+			has_country_modifier = mechanim_administration
+		}
+	}
+
+	can_select = {
+		hidden_trigger = { ai = yes }
+	}
+
+	can_revoke = {
+		always = no
+	}
+
+	on_granted = {
+		
+	}
+
+	on_revoked = {
+		
+	}
+
+	on_invalid = {
+		
+	}
+
+	penalties = { }
+	
+	benefits = {
+		artificers_privilege_slots = 1
+	}
+
+	ai_will_do = {
+		factor = 5
+	}
+}
+artifice_invention_auto_scribes = {
+	icon = Artf_Uniq2
+	max_absolutism = 0
+	loyalty = 0.00
+	influence = 0 #artificer privileges must never affect influence due to the fact influence affects points
+
+	is_valid = {
+		has_country_flag = unlocked_artifice_artifice_invention_auto_scribes
+		NOT = {
+			has_country_modifier = mechanim_administration
+		}
+	}
+
+	can_select = {
+		hidden_trigger = { ai = yes }
+	}
+
+	can_revoke = {
+		always = no
+	}
+
+	on_granted = {
+		
+	}
+
+	on_revoked = {
+		
+	}
+
+	on_invalid = {
+		
+	}
+
+	penalties = { }
+	
+	benefits = {
+		artificers_privilege_slots = 1
+	}
+
+	ai_will_do = {
+		factor = 5
+	}
+}
+#Gene Magic
+artifice_invention_crop_enlarge = {
+	icon = Artf_Uniq2
+	max_absolutism = 0
+	loyalty = 0.00
+	influence = 0 #artificer privileges must never affect influence due to the fact influence affects points
+
+	is_valid = {
+		has_country_flag = unlocked_artifice_artifice_invention_crop_enlarge
+		NOT = {
+			has_country_modifier = mechanim_administration
+		}
+	}
+
+	can_select = {
+		hidden_trigger = { ai = yes }
+	}
+
+	can_revoke = {
+		always = no
+	}
+
+	on_granted = {
+		
+	}
+
+	on_revoked = {
+		
+	}
+
+	on_invalid = {
+		
+	}
+
+	penalties = { }
+	
+	benefits = {
+		artificers_privilege_slots = 1
+	}
+
+	ai_will_do = {
+		factor = 5
+	}
+}
+artifice_invention_assisted_growth = {
+	icon = Artf_Uniq2
+	max_absolutism = 0
+	loyalty = 0.00
+	influence = 0 #artificer privileges must never affect influence due to the fact influence affects points
+
+	is_valid = {
+		has_country_flag = unlocked_artifice_artifice_invention_assisted_growth
+		NOT = {
+			has_country_modifier = mechanim_administration
+		}
+	}
+
+	can_select = {
+		hidden_trigger = { ai = yes }
+	}
+
+	can_revoke = {
+		always = no
+	}
+
+	on_granted = {
+		
+	}
+
+	on_revoked = {
+		
+	}
+
+	on_invalid = {
+		
+	}
+
+	penalties = { }
+	
+	benefits = {
+		artificers_privilege_slots = 1
+	}
+
+	ai_will_do = {
+		factor = 5
+	}
+}
+artifice_invention_animal_gene = {
+	icon = Artf_Uniq2
+	max_absolutism = 0
+	loyalty = 0.00
+	influence = 0 #artificer privileges must never affect influence due to the fact influence affects points
+
+	is_valid = {
+		has_country_flag = unlocked_artifice_artifice_invention_animal_gene
+		NOT = {
+			has_country_modifier = mechanim_administration
+		}
+	}
+
+	can_select = {
+		hidden_trigger = { ai = yes }
+	}
+
+	can_revoke = {
+		always = no
+	}
+
+	on_granted = {
+		
+	}
+
+	on_revoked = {
+		
+	}
+
+	on_invalid = {
+		
+	}
+
+	penalties = { }
+	
+	benefits = {
+		artificers_privilege_slots = 1
+	}
+
+	ai_will_do = {
+		factor = 5
+	}
+}
+artifice_invention_titano_thorns = {
+	icon = Artf_Uniq2
+	max_absolutism = 0
+	loyalty = 0.00
+	influence = 0 #artificer privileges must never affect influence due to the fact influence affects points
+
+	is_valid = {
+		has_country_flag = unlocked_artifice_artifice_invention_titano_thorns
+		NOT = {
+			has_country_modifier = mechanim_administration
+		}
+	}
+
+	can_select = {
+		hidden_trigger = { ai = yes }
+	}
+
+	can_revoke = {
+		always = no
+	}
+
+	on_granted = {
+		
+	}
+
+	on_revoked = {
+		
+	}
+
+	on_invalid = {
+		
+	}
+
+	penalties = { }
+	
+	benefits = {
+		artificers_privilege_slots = 1
+	}
+
+	ai_will_do = {
+		factor = 5
+	}
+}
+artifice_invention_titano_weed = {
+	icon = Artf_Uniq2
+	max_absolutism = 0
+	loyalty = 0.00
+	influence = 0 #artificer privileges must never affect influence due to the fact influence affects points
+
+	is_valid = {
+		has_country_flag = unlocked_artifice_artifice_invention_titano_weed
+		NOT = {
+			has_country_modifier = mechanim_administration
+		}
+	}
+
+	can_select = {
+		hidden_trigger = { ai = yes }
+	}
+
+	can_revoke = {
+		always = no
+	}
+
+	on_granted = {
+		
+	}
+
+	on_revoked = {
+		
+	}
+
+	on_invalid = {
+		
+	}
+
+	penalties = { }
+	
+	benefits = {
+		artificers_privilege_slots = 1
+	}
+
+	ai_will_do = {
+		factor = 5
+	}
+}
+artifice_invention_seed_siege = {
+	icon = Artf_Uniq2
+	max_absolutism = 0
+	loyalty = 0.00
+	influence = 0 #artificer privileges must never affect influence due to the fact influence affects points
+
+	is_valid = {
+		has_country_flag = unlocked_artifice_artifice_invention_seed_siege 
+		NOT = {
+			has_country_modifier = mechanim_administration
+		}
+	}
+
+	can_select = {
+		hidden_trigger = { ai = yes }
+	}
+
+	can_revoke = {
+		always = no
+	}
+
+	on_granted = {
+		
+	}
+
+	on_revoked = {
+		
+	}
+
+	on_invalid = {
+		
+	}
+
+	penalties = { }
+	
+	benefits = {
+		artificers_privilege_slots = 1
+	}
+
+	ai_will_do = {
+		factor = 5
+	}
+}
+artifice_invention_tgs_farmland = {
+	icon = Artf_Uniq2
+	max_absolutism = 0
+	loyalty = 0.00
+	influence = 0 #artificer privileges must never affect influence due to the fact influence affects points
+
+	is_valid = {
+		has_country_flag = unlocked_artifice_artifice_invention_tgs_farmland
+		NOT = {
+			has_country_modifier = mechanim_administration
+		}
+	}
+
+	can_select = {
+		hidden_trigger = { ai = yes }
+	}
+
+	can_revoke = {
+		always = no
+	}
+
+	on_granted = {
+		
+	}
+
+	on_revoked = {
+		
+	}
+
+	on_invalid = {
+		
+	}
+
+	penalties = { }
+	
+	benefits = {
+		artificers_privilege_slots = 1
+	}
+
+	ai_will_do = {
+		factor = 5
+	}
+}
+artifice_invention_tgs_livestock = {
+	icon = Artf_Uniq2
+	max_absolutism = 0
+	loyalty = 0.00
+	influence = 0 #artificer privileges must never affect influence due to the fact influence affects points
+
+	is_valid = {
+		has_country_flag = unlocked_artifice_artifice_invention_tgs_livestock
+		NOT = {
+			has_country_modifier = mechanim_administration
+		}
+	}
+
+	can_select = {
+		hidden_trigger = { ai = yes }
+	}
+
+	can_revoke = {
+		always = no
+	}
+
+	on_granted = {
+		
+	}
+
+	on_revoked = {
+		
+	}
+
+	on_invalid = {
+		
+	}
+
+	penalties = { }
+	
+	benefits = {
+		artificers_privilege_slots = 1
+	}
+
+	ai_will_do = {
+		factor = 5
+	}
+}
+artifice_invention_titano_artif = {
+	icon = Artf_Uniq2
+	max_absolutism = 0
+	loyalty = 0.00
+	influence = 0 #artificer privileges must never affect influence due to the fact influence affects points
+
+	is_valid = {
+		has_country_flag = unlocked_artifice_artifice_invention_titano_artif
+		NOT = {
+			has_country_modifier = mechanim_administration
+		}
+	}
+
+	can_select = {
+		hidden_trigger = { ai = yes }
+	}
+
+	can_revoke = {
+		always = no
+	}
+
+	on_granted = {
+		
+	}
+
+	on_revoked = {
+		
+	}
+
+	on_invalid = {
+		
+	}
+
+	penalties = { }
+	
+	benefits = {
+		artificers_privilege_slots = 1
+	}
+
+	ai_will_do = {
+		factor = 5
+	}
+}
+artifice_invention_titano_cav = {
+	icon = Artf_Uniq2
+	max_absolutism = 0
+	loyalty = 0.00
+	influence = 0 #artificer privileges must never affect influence due to the fact influence affects points
+
+	is_valid = {
+		has_country_flag = unlocked_artifice_artifice_invention_titano_cav
+		NOT = {
+			has_country_modifier = mechanim_administration
+		}
+	}
+
+	can_select = {
+		hidden_trigger = { ai = yes }
+	}
+
+	can_revoke = {
+		always = no
+	}
+
+	on_granted = {
+		
+	}
+
+	on_revoked = {
+		
+	}
+
+	on_invalid = {
+		
+	}
+
+	penalties = { }
+	
+	benefits = {
+		artificers_privilege_slots = 1
+	}
+
+	ai_will_do = {
+		factor = 5
+	}
+}
+#Precursor Tech
+artifice_invention_sonic_amplifiers = {
+	icon = Artf_Uniq2
+	max_absolutism = 0
+	loyalty = 0.00
+	influence = 0 #artificer privileges must never affect influence due to the fact influence affects points
+
+	is_valid = {
+		has_country_flag = unlocked_artifice_artifice_invention_sonic_amplifiers
+		NOT = {
+			has_country_modifier = mechanim_administration
+		}
+	}
+
+	can_select = {
+		hidden_trigger = { ai = yes }
+	}
+
+	can_revoke = {
+		always = no
+	}
+
+	on_granted = {
+		
+	}
+
+	on_revoked = {
+		
+	}
+
+	on_invalid = {
+		
+	}
+
+	penalties = { }
+	
+	benefits = {
+		artificers_privilege_slots = 1
+	}
+
+	ai_will_do = {
+		factor = 5
+	}
+}
+artifice_invention_sonic_weaponary = {
+	icon = Artf_Uniq2
+	max_absolutism = 0
+	loyalty = 0.00
+	influence = 0 #artificer privileges must never affect influence due to the fact influence affects points
+
+	is_valid = {
+		has_country_flag = unlocked_artifice_artifice_invention_sonic_weaponary
+		NOT = {
+			has_country_modifier = mechanim_administration
+		}
+	}
+
+	can_select = {
+		hidden_trigger = { ai = yes }
+	}
+
+	can_revoke = {
+		always = no
+	}
+
+	on_granted = {
+		
+	}
+
+	on_revoked = {
+		
+	}
+
+	on_invalid = {
+		
+	}
+
+	penalties = { }
+	
+	benefits = {
+		artificers_privilege_slots = 1
+	}
+
+	ai_will_do = {
+		factor = 5
+	}
+}
+artifice_invention_flak_cannons = {
+	icon = Artf_Uniq2
+	max_absolutism = 0
+	loyalty = 0.00
+	influence = 0 #artificer privileges must never affect influence due to the fact influence affects points
+
+	is_valid = {
+		has_country_flag = unlocked_artifice_artifice_invention_flak_cannons
+		NOT = {
+			has_country_modifier = mechanim_administration
+		}
+	}
+
+	can_select = {
+		hidden_trigger = { ai = yes }
+	}
+
+	can_revoke = {
+		always = no
+	}
+
+	on_granted = {
+		
+	}
+
+	on_revoked = {
+		
+	}
+
+	on_invalid = {
+		
+	}
+
+	penalties = { }
+	
+	benefits = {
+		artificers_privilege_slots = 1
+	}
+
+	ai_will_do = {
+		factor = 5
+	}
+}
+artifice_invention_terrain_shaper = {
+	icon = Artf_Uniq2
+	max_absolutism = 0
+	loyalty = 0.00
+	influence = 0 #artificer privileges must never affect influence due to the fact influence affects points
+
+	is_valid = {
+		has_country_flag = unlocked_artifice_artifice_invention_terrain_shaper
+		NOT = {
+			has_country_modifier = mechanim_administration
+		}
+	}
+
+	can_select = {
+		hidden_trigger = { ai = yes }
+	}
+
+	can_revoke = {
+		always = no
+	}
+
+	on_granted = {
+		
+	}
+
+	on_revoked = {
+		
+	}
+
+	on_invalid = {
+		
+	}
+
+	penalties = { }
+	
+	benefits = {
+		artificers_privilege_slots = 1
+	}
+
+	ai_will_do = {
+		factor = 5
+	}
+}
+artifice_invention_steel_tracking = {
+	icon = Artf_Uniq2
+	max_absolutism = 0
+	loyalty = 0.00
+	influence = 0 #artificer privileges must never affect influence due to the fact influence affects points
+
+	is_valid = {
+		has_country_flag = unlocked_artifice_artifice_invention_steel_tracking
+		NOT = {
+			has_country_modifier = mechanim_administration
+		}
+	}
+
+	can_select = {
+		hidden_trigger = { ai = yes }
+	}
+
+	can_revoke = {
+		always = no
+	}
+
+	on_granted = {
+		
+	}
+
+	on_revoked = {
+		
+	}
+
+	on_invalid = {
+		
+	}
+
+	penalties = { }
+	
+	benefits = {
+		artificers_privilege_slots = 1
+	}
+
+	ai_will_do = {
+		factor = 5
+	}
+}
+artifice_invention_memory_storage = {
+	icon = Artf_Uniq2
+	max_absolutism = 0
+	loyalty = 0.00
+	influence = 0 #artificer privileges must never affect influence due to the fact influence affects points
+
+	is_valid = {
+		has_country_flag = unlocked_artifice_artifice_invention_memory_storage
+		NOT = {
+			has_country_modifier = mechanim_administration
+		}
+	}
+
+	can_select = {
+		hidden_trigger = { ai = yes }
+	}
+
+	can_revoke = {
+		always = no
+	}
+
+	on_granted = {
+		
+	}
+
+	on_revoked = {
+		
+	}
+
+	on_invalid = {
+		
+	}
+
+	penalties = { }
+	
+	benefits = {
+		artificers_privilege_slots = 1
+	}
+
+	ai_will_do = {
+		factor = 5
+	}
+}
+artifice_invention_mechanim_deconstructor = {
+	icon = Artf_Uniq2
+	max_absolutism = 0
+	loyalty = 0.00
+	influence = 0 #artificer privileges must never affect influence due to the fact influence affects points
+
+	is_valid = {
+		has_country_flag = unlocked_artifice_artifice_invention_mechanim_deconstructor
+		NOT = {
+			has_country_modifier = mechanim_administration
+		}
+	}
+
+	can_select = {
+		hidden_trigger = { ai = yes }
+	}
+
+	can_revoke = {
+		always = no
+	}
+
+	on_granted = {
+		
+	}
+
+	on_revoked = {
+		
+	}
+
+	on_invalid = {
+		
+	}
+
+	penalties = { }
+	
+	benefits = {
+		artificers_privilege_slots = 1
+	}
+
+	ai_will_do = {
+		factor = 5
+	}
+}
+### Mechanim ###
+#Head
+artifice_invention_head_long_range = {
+	icon = Artf_Uniq2
+	max_absolutism = 0
+	loyalty = 0.00
+	influence = 0 #artificer privileges must never affect influence due to the fact influence affects points
+
+	is_valid = {
+		has_country_flag = unlocked_artifice_artifice_invention_head_long_range
+		has_country_modifier = mechanim_administration
+	}
+
+	can_select = {
+		hidden_trigger = { ai = yes }
+	}
+
+	can_revoke = {
+		always = no
+	}
+
+	on_granted = {
+		
+	}
+
+	on_revoked = {
+		
+	}
+
+	on_invalid = {
+		
+	}
+
+	penalties = { }
+	
+	benefits = {
+		artificers_privilege_slots = 1
+	}
+
+	ai_will_do = {
+		factor = 5
+	}
+}
+artifice_invention_head_war_craved = {
+	icon = Artf_Uniq2
+	max_absolutism = 0
+	loyalty = 0.00
+	influence = 0 #artificer privileges must never affect influence due to the fact influence affects points
+
+	is_valid = {
+		has_country_flag = unlocked_artifice_artifice_invention_head_war_craved
+		has_country_modifier = mechanim_administration
+	}
+
+	can_select = {
+		hidden_trigger = { ai = yes }
+	}
+
+	can_revoke = {
+		always = no
+	}
+
+	on_granted = {
+		
+	}
+
+	on_revoked = {
+		
+	}
+
+	on_invalid = {
+		
+	}
+
+	penalties = { }
+	
+	benefits = {
+		artificers_privilege_slots = 1
+	}
+
+	ai_will_do = {
+		factor = 5
+	}
+}
+artifice_invention_head_human_like = {
+	icon = Artf_Uniq2
+	max_absolutism = 0
+	loyalty = 0.00
+	influence = 0 #artificer privileges must never affect influence due to the fact influence affects points
+
+	is_valid = {
+		has_country_flag = unlocked_artifice_artifice_invention_head_human_like
+		has_country_modifier = mechanim_administration
+	}
+
+	can_select = {
+		hidden_trigger = { ai = yes }
+	}
+
+	can_revoke = {
+		always = no
+	}
+
+	on_granted = {
+		
+	}
+
+	on_revoked = {
+		
+	}
+
+	on_invalid = {
+		
+	}
+
+	penalties = { }
+	
+	benefits = {
+		artificers_privilege_slots = 1
+	}
+
+	ai_will_do = {
+		factor = 5
+	}
+}
+artifice_invention_head_adm_oversight = {
+	icon = Artf_Uniq2
+	max_absolutism = 0
+	loyalty = 0.00
+	influence = 0 #artificer privileges must never affect influence due to the fact influence affects points
+
+	is_valid = {
+		has_country_flag = unlocked_artifice_artifice_invention_head_adm_oversight
+		has_country_modifier = mechanim_administration
+	}
+
+	can_select = {
+		hidden_trigger = { ai = yes }
+	}
+
+	can_revoke = {
+		always = no
+	}
+
+	on_granted = {
+		
+	}
+
+	on_revoked = {
+		
+	}
+
+	on_invalid = {
+		
+	}
+
+	penalties = { }
+	
+	benefits = {
+		artificers_privilege_slots = 1
+	}
+
+	ai_will_do = {
+		factor = 5
+	}
+}
+#Torso
+artifice_invention_torso_self_repair = {
+	icon = Artf_Uniq2
+	max_absolutism = 0
+	loyalty = 0.00
+	influence = 0 #artificer privileges must never affect influence due to the fact influence affects points
+
+	is_valid = {
+		has_country_flag = unlocked_artifice_artifice_invention_torso_self_repair
+		has_country_modifier = mechanim_administration
+	}
+
+	can_select = {
+		hidden_trigger = { ai = yes }
+	}
+
+	can_revoke = {
+		always = no
+	}
+
+	on_granted = {
+		
+	}
+
+	on_revoked = {
+		
+	}
+
+	on_invalid = {
+		
+	}
+
+	penalties = { }
+	
+	benefits = {
+		artificers_privilege_slots = 1
+	}
+
+	ai_will_do = {
+		factor = 5
+	}
+}
+artifice_invention_torso_war_craved = {
+	icon = Artf_Uniq2
+	max_absolutism = 0
+	loyalty = 0.00
+	influence = 0 #artificer privileges must never affect influence due to the fact influence affects points
+
+	is_valid = {
+		has_country_flag = unlocked_artifice_artifice_invention_torso_war_craved
+		has_country_modifier = mechanim_administration
+	}
+
+	can_select = {
+		hidden_trigger = { ai = yes }
+	}
+
+	can_revoke = {
+		always = no
+	}
+
+	on_granted = {
+		
+	}
+
+	on_revoked = {
+		
+	}
+
+	on_invalid = {
+		
+	}
+
+	penalties = { }
+	
+	benefits = {
+		artificers_privilege_slots = 1
+	}
+
+	ai_will_do = {
+		factor = 5
+	}
+}
+artifice_invention_torso_container_part = {
+	icon = Artf_Uniq2
+	max_absolutism = 0
+	loyalty = 0.00
+	influence = 0 #artificer privileges must never affect influence due to the fact influence affects points
+
+	is_valid = {
+		has_country_flag = unlocked_artifice_artifice_invention_torso_container_part
+		has_country_modifier = mechanim_administration
+	}
+
+	can_select = {
+		hidden_trigger = { ai = yes }
+	}
+
+	can_revoke = {
+		always = no
+	}
+
+	on_granted = {
+		
+	}
+
+	on_revoked = {
+		
+	}
+
+	on_invalid = {
+		
+	}
+
+	penalties = { }
+	
+	benefits = {
+		artificers_privilege_slots = 1
+	}
+
+	ai_will_do = {
+		factor = 5
+	}
+}
+artifice_invention_torso_war_machine = {
+	icon = Artf_Uniq2
+	max_absolutism = 0
+	loyalty = 0.00
+	influence = 0 #artificer privileges must never affect influence due to the fact influence affects points
+
+	is_valid = {
+		has_country_flag = unlocked_artifice_artifice_invention_torso_war_machine
+		has_country_modifier = mechanim_administration
+	}
+
+	can_select = {
+		hidden_trigger = { ai = yes }
+	}
+
+	can_revoke = {
+		always = no
+	}
+
+	on_granted = {
+		
+	}
+
+	on_revoked = {
+		
+	}
+
+	on_invalid = {
+		
+	}
+
+	penalties = { }
+	
+	benefits = {
+		artificers_privilege_slots = 1
+	}
+
+	ai_will_do = {
+		factor = 5
+	}
+}
+#Chassis
+artifice_invention_chassis_heavy = {
+	icon = Artf_Uniq2
+	max_absolutism = 0
+	loyalty = 0.00
+	influence = 0 #artificer privileges must never affect influence due to the fact influence affects points
+
+	is_valid = {
+		has_country_flag = unlocked_artifice_artifice_invention_chassis_heavy
+		has_country_modifier = mechanim_administration
+	}
+
+	can_select = {
+		hidden_trigger = { ai = yes }
+	}
+
+	can_revoke = {
+		always = no
+	}
+
+	on_granted = {
+		
+	}
+
+	on_revoked = {
+		
+	}
+
+	on_invalid = {
+		
+	}
+
+	penalties = { }
+	
+	benefits = {
+		artificers_privilege_slots = 1
+	}
+
+	ai_will_do = {
+		factor = 5
+	}
+}
+artifice_invention_chassis_light = {
+	icon = Artf_Uniq2
+	max_absolutism = 0
+	loyalty = 0.00
+	influence = 0 #artificer privileges must never affect influence due to the fact influence affects points
+
+	is_valid = {
+		has_country_flag = unlocked_artifice_artifice_invention_chassis_light
+		has_country_modifier = mechanim_administration
+	}
+
+	can_select = {
+		hidden_trigger = { ai = yes }
+	}
+
+	can_revoke = {
+		always = no
+	}
+
+	on_granted = {
+		
+	}
+
+	on_revoked = {
+		
+	}
+
+	on_invalid = {
+		
+	}
+
+	penalties = { }
+	
+	benefits = {
+		artificers_privilege_slots = 1
+	}
+
+	ai_will_do = {
+		factor = 5
+	}
+}
+artifice_invention_chassis_waterproof = {
+	icon = Artf_Uniq2
+	max_absolutism = 0
+	loyalty = 0.00
+	influence = 0 #artificer privileges must never affect influence due to the fact influence affects points
+
+	is_valid = {
+		has_country_flag = unlocked_artifice_artifice_invention_chassis_waterproof
+		has_country_modifier = mechanim_administration
+	}
+
+	can_select = {
+		hidden_trigger = { ai = yes }
+	}
+
+	can_revoke = {
+		always = no
+	}
+
+	on_granted = {
+		
+	}
+
+	on_revoked = {
+		
+	}
+
+	on_invalid = {
+		
+	}
+
+	penalties = { }
+	
+	benefits = {
+		artificers_privilege_slots = 1
+	}
+
+	ai_will_do = {
+		factor = 5
+	}
+}
+artifice_invention_chassis_soarer_struts = {
+	icon = Artf_Uniq2
+	max_absolutism = 0
+	loyalty = 0.00
+	influence = 0 #artificer privileges must never affect influence due to the fact influence affects points
+
+	is_valid = {
+		has_country_flag = unlocked_artifice_artifice_invention_soarer_struts
+		has_country_modifier = mechanim_administration
+	}
+
+	can_select = {
+		hidden_trigger = { ai = yes }
+	}
+
+	can_revoke = {
+		always = no
+	}
+
+	on_granted = {
+		
+	}
+
+	on_revoked = {
+		
+	}
+
+	on_invalid = {
+		
+	}
+
+	penalties = { }
+	
+	benefits = {
+		artificers_privilege_slots = 1
+	}
+
+	ai_will_do = {
+		factor = 5
+	}
+}
+#Arms
+artifice_invention_arms_dual_pair = {
+	icon = Artf_Uniq2
+	max_absolutism = 0
+	loyalty = 0.00
+	influence = 0 #artificer privileges must never affect influence due to the fact influence affects points
+
+	is_valid = {
+		has_country_flag = unlocked_artifice_artifice_invention_arms_dual_pair
+		has_country_modifier = mechanim_administration
+	}
+
+	can_select = {
+		hidden_trigger = { ai = yes }
+	}
+
+	can_revoke = {
+		always = no
+	}
+
+	on_granted = {
+		
+	}
+
+	on_revoked = {
+		
+	}
+
+	on_invalid = {
+		
+	}
+
+	penalties = { }
+	
+	benefits = {
+		artificers_privilege_slots = 1
+	}
+
+	ai_will_do = {
+		factor = 5
+	}
+}
+artifice_invention_arms_stabilizer = {
+	icon = Artf_Uniq2
+	max_absolutism = 0
+	loyalty = 0.00
+	influence = 0 #artificer privileges must never affect influence due to the fact influence affects points
+
+	is_valid = {
+		has_country_flag = unlocked_artifice_artifice_invention_arms_stabilizer
+		has_country_modifier = mechanim_administration
+	}
+
+	can_select = {
+		hidden_trigger = { ai = yes }
+	}
+
+	can_revoke = {
+		always = no
+	}
+
+	on_granted = {
+		
+	}
+
+	on_revoked = {
+		
+	}
+
+	on_invalid = {
+		
+	}
+
+	penalties = { }
+	
+	benefits = {
+		artificers_privilege_slots = 1
+	}
+
+	ai_will_do = {
+		factor = 5
+	}
+}
+artifice_invention_arms_construction = {
+	icon = Artf_Uniq2
+	max_absolutism = 0
+	loyalty = 0.00
+	influence = 0 #artificer privileges must never affect influence due to the fact influence affects points
+
+	is_valid = {
+		has_country_flag = unlocked_artifice_artifice_invention_arms_construction
+		has_country_modifier = mechanim_administration
+	}
+
+	can_select = {
+		hidden_trigger = { ai = yes }
+	}
+
+	can_revoke = {
+		always = no
+	}
+
+	on_granted = {
+		
+	}
+
+	on_revoked = {
+		
+	}
+
+	on_invalid = {
+		
+	}
+
+	penalties = { }
+	
+	benefits = {
+		artificers_privilege_slots = 1
+	}
+
+	ai_will_do = {
+		factor = 5
+	}
+}
+artifice_invention_arms_sonic_firearm = {
+	icon = Artf_Uniq2
+	max_absolutism = 0
+	loyalty = 0.00
+	influence = 0 #artificer privileges must never affect influence due to the fact influence affects points
+
+	is_valid = {
+		has_country_flag = unlocked_artifice_artifice_invention_sonic_firearm
+		has_country_modifier = mechanim_administration
+	}
+
+	can_select = {
+		hidden_trigger = { ai = yes }
+	}
+
+	can_revoke = {
+		always = no
+	}
+
+	on_granted = {
+		
+	}
+
+	on_revoked = {
+		
+	}
+
+	on_invalid = {
+		
+	}
+
+	penalties = { }
+	
+	benefits = {
+		artificers_privilege_slots = 1
+	}
+
+	ai_will_do = {
+		factor = 5
+	}
+}
+#Legs
+artifice_invention_legs_quadripedal = {
+	icon = Artf_Uniq2
+	max_absolutism = 0
+	loyalty = 0.00
+	influence = 0 #artificer privileges must never affect influence due to the fact influence affects points
+
+	is_valid = {
+		has_country_flag = unlocked_artifice_artifice_invention_legs_quadripedal
+		has_country_modifier = mechanim_administration
+	}
+
+	can_select = {
+		hidden_trigger = { ai = yes }
+	}
+
+	can_revoke = {
+		always = no
+	}
+
+	on_granted = {
+		
+	}
+
+	on_revoked = {
+		
+	}
+
+	on_invalid = {
+		
+	}
+
+	penalties = { }
+	
+	benefits = {
+		artificers_privilege_slots = 1
+	}
+
+	ai_will_do = {
+		factor = 5
+	}
+}
+artifice_invention_legs_bipedal = {
+	icon = Artf_Uniq2
+	max_absolutism = 0
+	loyalty = 0.00
+	influence = 0 #artificer privileges must never affect influence due to the fact influence affects points
+
+	is_valid = {
+		has_country_flag = unlocked_artifice_artifice_invention_legs_bipedal
+		has_country_modifier = mechanim_administration
+	}
+
+	can_select = {
+		hidden_trigger = { ai = yes }
+	}
+
+	can_revoke = {
+		always = no
+	}
+
+	on_granted = {
+		
+	}
+
+	on_revoked = {
+		
+	}
+
+	on_invalid = {
+		
+	}
+
+	penalties = { }
+	
+	benefits = {
+		artificers_privilege_slots = 1
+	}
+
+	ai_will_do = {
+		factor = 5
+	}
+}
+artifice_invention_legs_octipedal = {
+	icon = Artf_Uniq2
+	max_absolutism = 0
+	loyalty = 0.00
+	influence = 0 #artificer privileges must never affect influence due to the fact influence affects points
+
+	is_valid = {
+		has_country_flag = unlocked_artifice_artifice_invention_legs_octipedal
+		has_country_modifier = mechanim_administration
+	}
+
+	can_select = {
+		hidden_trigger = { ai = yes }
+	}
+
+	can_revoke = {
+		always = no
+	}
+
+	on_granted = {
+		
+	}
+
+	on_revoked = {
+		
+	}
+
+	on_invalid = {
+		
+	}
+
+	penalties = { }
+	
+	benefits = {
+		artificers_privilege_slots = 1
+	}
+
+	ai_will_do = {
+		factor = 5
+	}
+}
+artifice_invention_legs_trailblazer = {
+	icon = Artf_Uniq2
+	max_absolutism = 0
+	loyalty = 0.00
+	influence = 0 #artificer privileges must never affect influence due to the fact influence affects points
+
+	is_valid = {
+		has_country_flag = unlocked_artifice_artifice_invention_legs_trailblazer
+		has_country_modifier = mechanim_administration
+	}
+
+	can_select = {
+		hidden_trigger = { ai = yes }
+	}
+
+	can_revoke = {
+		always = no
+	}
+
+	on_granted = {
+		
+	}
+
+	on_revoked = {
+		
+	}
+
+	on_invalid = {
+		
+	}
+
+	penalties = { }
+	
+	benefits = {
+		artificers_privilege_slots = 1
+	}
+
+	ai_will_do = {
+		factor = 5
+	}
+}
+################
