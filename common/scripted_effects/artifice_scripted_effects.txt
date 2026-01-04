@@ -40,7 +40,6 @@ update_artifice_points = {
 				which = ArtificePointsDamestear
 				value = 0
 			}
-
 			if = {
 				limit = { NOT = { has_reform = bazuneizar_clockwork_republic } }
 				6168 = {
@@ -51,7 +50,6 @@ update_artifice_points = {
 						}
 					}
 				}
-
 				change_variable = {
 					which = MaxArtificePoints
 					which = GlobalArtificeLimit
@@ -757,7 +755,7 @@ set_up_artifice_system = {
 		}
 		country_event = {
 			id = magic_artificery_setup.1
-		}
+		}	
 		set_country_flag = artificery_choice
 	}
 	else_if = {
@@ -5508,4 +5506,44 @@ unlock_artificery = {
             set_country_flag = artificery_choice
         }
 	}
+}
+mechanim_automatory_cooldown_count = {
+	every_owned_province = {
+		limit = {
+			has_building = automatory
+			had_province_flag = {
+				flag = automatory_cooldown
+				days = $cooldown$
+			}
+		}
+		owner = {
+			change_variable = {
+				which = mechanim_spread_count
+				value = 1
+			}
+		}
+	}
+}
+mechanim_automatory_effect_for_ai = {
+	
+	if = {
+		limit = {
+			any_owned_province = {
+				NOT = { fast_has_pop_of_race = { race = mechanim } }
+			}
+		}
+		random_owned_province = {
+			limit = {
+				NOT = { fast_has_pop_of_race = { race = mechanim } }
+			}
+			add_mechanim_minority_size_effect = yes
+			generic_add_race_minority_size_effect = { race = mechanim }
+		}
+	}
+	else = {
+		
+	}
+}
+mechanim_automatory_effect = {
+	IF
 }

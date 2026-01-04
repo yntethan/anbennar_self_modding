@@ -8929,7 +8929,6 @@ on_yearly_pulse_4 = {
 		limit = {
 			OR = { 
 				has_estate_privilege = artifice_invention_reverse_mechanim
-				has_estate_privilege = artifice_invention_industrial_automatories
 				AND = {
 					has_country_modifier = mechanim_administration
 					custom_trigger_tooltip = {
@@ -8943,10 +8942,24 @@ on_yearly_pulse_4 = {
 			limit = {
 				ai = yes
 			}
-			mechanim_automatory_effect_for_ai = yes
+			mechanim_automatory_effect_for_ai = { cooldown = 3650 }
 		}
 		else = {
-			mechanim_automatory_effect = yes
+			mechanim_automatory_effect = { cooldown = 3650 }
+		}
+	}
+	else_if = {
+		limit = {
+			has_estate_privilege = artifice_invention_industrial_automatories
+		}
+		if = {
+			limit = {
+				ai = yes
+			}
+			mechanim_automatory_effect_for_ai = { cooldown = 1825 }
+		}
+		else = {
+			mechanim_automatory_effect = { cooldown = 1825 }
 		}
 	}
 }
