@@ -5564,10 +5564,17 @@ mechanim_automatory_cooldown_count = {
 				days = $cooldown$
 			}
 		}
+		clr_province_flag = automatory_cooldown
+		set_province_flag = automatory_cooldown
+		remove_random_development = yes
 		owner = {
 			change_variable = {
 				which = mechanim_spread_count
 				value = 1
+			}
+			if = {
+				limit = { has_estate_privilege = artifice_invention_behavioral_chip }
+				medium_decrease_of_mechanim_tolerance_effect = yes
 			}
 		}
 	}
@@ -5592,20 +5599,14 @@ mechanim_automatory_spread_for_ai = {
 		limit = {
 			any_owned_province = {
 				NOT = {
-					culture_group = mechanim
-					has_province_modifier = hobgoblin_minority_oppressed_large
-					has_province_modifier = hobgoblin_minority_coexisting_large
-					has_province_modifier = hobgoblin_minority_integrated_large
+					has_mechanim_majority_trigger = yes
 				}
 			}
 		}
 		random_owned_province = {
 			limit = {
 				NOT = {
-					culture_group = mechanim
-					has_province_modifier = hobgoblin_minority_oppressed_large
-					has_province_modifier = hobgoblin_minority_coexisting_large
-					has_province_modifier = hobgoblin_minority_integrated_large
+					has_mechanim_majority_trigger = yes
 				}
 			}
 			if = {
@@ -5620,7 +5621,7 @@ mechanim_automatory_spread_for_ai = {
 	else = {
 		random_owned_province = {
 			if = {
-				limit = { AND = { NOT = { development = 6 } fast_has_pop_of_race = { race = mechanim } } }
+				limit = { NOT = { development = 6 culture_group = mechanim } }
 				change_culture = awoken_mechanim
 			}
 			else = {
@@ -5630,5 +5631,50 @@ mechanim_automatory_spread_for_ai = {
 	}
 }
 mechanim_automatory_spread_for_player = {
-
+	if = {
+		limit = {
+			any_owned_province = {
+				NOT = {
+					has_mechanim_majority_trigger = yes
+				}
+			}
+		}
+		random_owned_province = {
+			limit = {
+				has_mechanim_majority_trigger = yes
+				any_neighbor_province = { #<--- this hurts if you have many mechanim, hopefully you don't
+					owned_by = ROOT
+					NOT = {
+						has_mechanim_majority_trigger = yes
+					}
+				}
+			}
+			random_neighbor_province = {
+				limit = {
+					owned_by = ROOT
+					NOT = {
+						has_mechanim_majority_trigger = yes
+					}
+				}
+				if = {
+					limit = { AND = { NOT = { development = 6 } fast_has_pop_of_race = { race = mechanim } } }
+					change_culture = awoken_mechanim
+				}
+				else = {
+					generic_add_race_minority_size_effect = { race = mechanim }
+				}
+			}
+		}
+	}
+	else = {
+		random_owned_province = {
+			if = {
+				limit = { NOT = { development = 6 culture_group = mechanim } }
+				change_culture = awoken_mechanim
+			}
+			else = {
+				add_base_manpower = 1
+			}
+		}
+	}
 }

@@ -247,7 +247,12 @@ country_event = { #Automatory event
 	option = {
 		name = insyaa_flavour.100.a
 		goto = event_province
-		add_mechanim_minority_size_effect = yes
+		event_target:event_province = {
+			generic_add_race_minority_size_effect = { race = mechanim }
+			hidden_effect = {
+				generic_add_race_minority_size_effect = { race = mechanim }
+			}
+		}
 		ai_chance = { factor = 1 }
 	}
 }

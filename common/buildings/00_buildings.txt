@@ -4800,30 +4800,34 @@ automatory = {
 		factor = 1
 	}
 	on_built = {
-		set_province_flag = automatory_cooldown
-		owner = {
-			if = {
-				limit = { NOT = { has_country_flag = third_automatory_build } }
+		generic_add_race_minority_size_effect = { race = mechanim }
+		hidden_effect = {
+			generic_add_race_minority_size_effect = { race = mechanim }
+			set_province_flag = automatory_cooldown
+			owner = {
 				if = {
-					limit = { NOT = { has_country_flag = first_automatory_build } }
-					set_country_flag = first_automatory_build
-					country_event = {
-						id = insyaa_flavour.100
+					limit = { NOT = { has_country_flag = third_automatory_build } }
+					if = {
+						limit = { NOT = { has_country_flag = first_automatory_build } }
+						set_country_flag = first_automatory_build
+						country_event = {
+							id = insyaa_flavour.100
+						}
 					}
-				}
-				else_if = {
-					limit = {
-						NOT = { has_country_flag = second_automatory_build }
+					else_if = {
+						limit = {
+							NOT = { has_country_flag = second_automatory_build }
+						}
+						set_country_flag = second_automatory_build
+						country_event = {
+							id = insyaa_flavour.100
+						}
 					}
-					set_country_flag = second_automatory_build
-					country_event = {
-						id = insyaa_flavour.100
-					}
-				}
-				else = {
-					set_country_flag = third_automatory_build
-					country_event = {
-						id = insyaa_flavour.100
+					else = {
+						set_country_flag = third_automatory_build
+						country_event = {
+							id = insyaa_flavour.100
+						}
 					}
 				}
 			}
@@ -4831,7 +4835,10 @@ automatory = {
 		if = {
 			limit = {
 				NOT = {
-					FROM = { has_not_banned_magic_artificery = yes }
+					owner = {
+						has_country_flag = magic_artificery_mixed
+						has_country_flag = magic_artificery_artificery_only
+					}
 				}
 			}
 			remove_building = automatory
