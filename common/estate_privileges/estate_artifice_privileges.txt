@@ -15494,6 +15494,10 @@ artifice_invention_reverse_mechanim = {
 	on_granted = {
 		custom_tooltip = artifice_invention_reverse_mechanim.tt
 		hidden_effect = {
+			set_variable = {
+				which = mechanim_spread_count
+				value = 0
+			}
 			artifice_inventions_currently_used_increase = yes
 		}
 		artifice_granted_10 = yes
@@ -15553,6 +15557,10 @@ artifice_invention_industrial_automatories = {
 		custom_tooltip = artifice_invention_industrial_automatories.tt
 		hidden_effect = {
 			artifice_inventions_currently_used_increase = yes
+			set_variable = {
+				which = mechanim_spread_count
+				value = 0
+			}
 		}
 		artifice_granted_10 = yes
 	}

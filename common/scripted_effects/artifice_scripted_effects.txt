@@ -5507,6 +5507,54 @@ unlock_artificery = {
         }
 	}
 }
+unlock_insyaa_invention = {
+	set_country_flag = unlocked_$invention$
+	if = {
+		limit = {
+			capital_scope = {
+				NOT = { continent = oceania }
+			}
+		}
+		6234 = {
+			set_province_flag = unlocked_$invention$_global
+		}
+	}	
+}
+mechanim_automatory_start_effect = {
+	if = {
+		limit = { NOT = { has_country_modifier = racial_pop_mechanim_expulsion has_country_modifier = racial_pop_mechanim_purge } }
+		if = {
+			limit = {
+				OR = { 
+					has_estate_privilege = artifice_invention_reverse_mechanim
+					AND = {
+						has_country_modifier = mechanim_administration
+						custom_trigger_tooltip = {
+							tooltip = automatory_trigger_tt
+							has_country_flag = mechanim_automatory_building_allowed
+						}
+					}
+				}
+			}
+			mechanim_automatory_cooldown_count = { cooldown = 3650 }
+		}
+		else_if = {
+			limit = {
+				has_estate_privilege = artifice_invention_industrial_automatories
+			}
+			mechanim_automatory_cooldown_count = { cooldown = 1825 }
+		}
+		if = {
+			limit = {
+				ai = yes
+			}
+			mechanim_automatory_spread = { who = ai }
+		}
+		else = {
+			mechanim_automatory_spread = { who = player }
+		}
+	}
+}
 mechanim_automatory_cooldown_count = {
 	every_owned_province = {
 		limit = {
@@ -5524,8 +5572,22 @@ mechanim_automatory_cooldown_count = {
 		}
 	}
 }
-mechanim_automatory_effect_for_ai = {
-	
+mechanim_automatory_spread = {
+	while = {
+		limit =  {
+			check_variable = {
+				which = mechanim_spread_count
+				value = 1
+			}
+		}
+		subtract_variable = {
+			which = mechanim_spread_count
+			value = 1
+		}
+		mechanim_automatory_spread_for_$who$ = yes
+	}
+}
+mechanim_automatory_spread_for_ai = {
 	if = {
 		limit = {
 			any_owned_province = {
@@ -5544,6 +5606,6 @@ mechanim_automatory_effect_for_ai = {
 		
 	}
 }
-mechanim_automatory_effect = {
+mechanim_automatory_spread_for_player = {
 	IF
 }
