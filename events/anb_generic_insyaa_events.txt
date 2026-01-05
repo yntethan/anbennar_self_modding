@@ -192,3 +192,62 @@ country_event = { #Life in the Mound
 		}
     }
 }
+country_event = { #Automatory event
+	id = insyaa_flavour.100
+	title = insyaa_flavour.100.t
+	desc = insyaa_flavour.100.d
+	picture = KOBOLD_HOARD_eventPicture
+	
+	is_triggered_only = yes
+	trigger = {
+		any_owned_province = {
+			NOT = {
+				fast_has_pop_of_race = { race = mechanim }
+			}
+		}
+	}
+
+	immediate = {
+		random_owned_province = {
+			limit = {
+				development = 25
+				NOT = { fast_has_pop_of_race = { race = mechanim } }
+			}
+			save_event_target_as = event_province
+		}
+		if = {
+			limit = {
+				NOT = {
+					has_saved_event_target = event_province
+				}
+			}
+			random_owned_province = {
+				limit = {
+					development = 15
+					NOT = { fast_has_pop_of_race = { race = mechanim } }
+				}
+				save_event_target_as = event_province
+			}
+			if = {
+				limit = {
+					NOT = {
+						has_saved_event_target = event_province
+					}
+				}
+				random_owned_province = {
+					limit = {
+						NOT = { fast_has_pop_of_race = { race = mechanim } }
+					}
+					save_event_target_as = event_province
+				}
+			}
+		}
+	}
+	
+	option = {
+		name = insyaa_flavour.100.a
+		goto = event_province
+		add_mechanim_minority_size_effect = yes
+		ai_chance = { factor = 1 }
+	}
+}

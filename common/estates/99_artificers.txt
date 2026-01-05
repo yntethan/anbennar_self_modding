@@ -666,7 +666,7 @@ estate_artificers = {
 		### Mechanim ###
 		#Cultural
 		artifice_invention_mech_steel_detector
-		artifice_invention_mech_reawakening_prosedure
+		artifice_invention_mech_reawakening_procedure
 		#Religious
 		artifice_invention_mech_building_plates
 		artifice_invention_mech_terrain_specialization

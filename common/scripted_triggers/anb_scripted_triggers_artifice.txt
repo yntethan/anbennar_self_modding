@@ -1590,7 +1590,7 @@ artifice_has_any_other_mech_cultural_invention = { #For Mechanims
 		tooltip = artifice_has_any_other_mech_cultural_invention.tt
 		OR = {
 			has_estate_privilege = artifice_invention_mech_steel_detector
-			has_estate_privilege = artifice_invention_mech_reawakening_prosedure
+			has_estate_privilege = artifice_invention_mech_reawakening_procedure
 		}
 	}
 }

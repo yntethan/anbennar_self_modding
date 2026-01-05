@@ -5591,21 +5591,44 @@ mechanim_automatory_spread_for_ai = {
 	if = {
 		limit = {
 			any_owned_province = {
-				NOT = { fast_has_pop_of_race = { race = mechanim } }
+				NOT = {
+					culture_group = mechanim
+					has_province_modifier = hobgoblin_minority_oppressed_large
+					has_province_modifier = hobgoblin_minority_coexisting_large
+					has_province_modifier = hobgoblin_minority_integrated_large
+				}
 			}
 		}
 		random_owned_province = {
 			limit = {
-				NOT = { fast_has_pop_of_race = { race = mechanim } }
+				NOT = {
+					culture_group = mechanim
+					has_province_modifier = hobgoblin_minority_oppressed_large
+					has_province_modifier = hobgoblin_minority_coexisting_large
+					has_province_modifier = hobgoblin_minority_integrated_large
+				}
 			}
-			add_mechanim_minority_size_effect = yes
-			generic_add_race_minority_size_effect = { race = mechanim }
+			if = {
+				limit = { AND = { NOT = { development = 6 } fast_has_pop_of_race = { race = mechanim } } }
+				change_culture = awoken_mechanim
+			}
+			else = {
+				generic_add_race_minority_size_effect = { race = mechanim }
+			}
 		}
 	}
 	else = {
-		
+		random_owned_province = {
+			if = {
+				limit = { AND = { NOT = { development = 6 } fast_has_pop_of_race = { race = mechanim } } }
+				change_culture = awoken_mechanim
+			}
+			else = {
+				add_base_manpower = 1
+			}
+		}
 	}
 }
 mechanim_automatory_spread_for_player = {
-	IF
+
 }
