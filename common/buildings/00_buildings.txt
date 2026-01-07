@@ -4834,8 +4834,8 @@ automatory = {
 		}
 		if = {
 			limit = {
-				NOT = {
-					owner = {
+				owner = {
+					NOT = {
 						has_country_flag = magic_artificery_mixed
 						has_country_flag = magic_artificery_artificery_only
 					}

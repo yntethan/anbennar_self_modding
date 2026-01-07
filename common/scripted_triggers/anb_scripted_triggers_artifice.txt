@@ -677,6 +677,8 @@ artifice_invention_has_any_menu_open = {
 		has_country_flag = artifice_invention_menu_open_cultural
 		has_country_flag = artifice_invention_menu_open_unique_large
 		has_country_flag = artifice_invention_menu_open_unique_small
+		has_country_flag = artifice_invention_menu_open_insyaa_mechanim
+		has_country_flag = artifice_invention_menu_open_insyaa_biological
 	}
 }
 #Inventions are sorted and in order of artifice_research_select_innovation_options_effect please keep it that way

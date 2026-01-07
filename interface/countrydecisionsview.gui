@@ -767,6 +767,59 @@ guiTypes = {
 			format = center
 		}
 		
+		#Mechanim - Title(In Menu)
+		instantTextBoxType= {
+			position = { x=108 y =225}
+			name = "mechanim_title_menu"
+			font = "vic_22"
+			borderSize = {x = 0 y = 0}	
+			maxWidth = 340
+			maxHeight = 20
+			text = ""	
+			orientation = "UPPER_LEFT"
+			scripted = yes
+			format = center
+		}
+		#Gene Magic - Title(In Menu)
+		instantTextBoxType= {
+			if_resolution = {
+				max_height = 1047
+				position = { x=108 y =370}
+			}
+			if_resolution = {
+				min_height = 1048
+				position = { x=108 y =432}
+			}
+			name = "gene_title_menu"
+			font = "vic_22"
+			borderSize = {x = 0 y = 0}	
+			maxWidth = 340
+			maxHeight = 20
+			text = ""	
+			orientation = "UPPER_LEFT"
+			scripted = yes
+			format = center
+		}
+		#Precursor Tech - Title(In Menu)
+		instantTextBoxType= {
+			if_resolution = {
+				max_height = 1047
+				position = { x=108 y =514}
+			}
+			if_resolution = {
+				min_height = 1048
+				position = { x=108 y =640}
+			}
+			name = "precursor_title_menu"
+			font = "vic_22"
+			borderSize = {x = 0 y = 0}	
+			maxWidth = 340
+			maxHeight = 20
+			text = ""	
+			orientation = "UPPER_LEFT"
+			scripted = yes
+			format = center
+		}
 
 		guiButtonType = {
 			name = "artifice_research_inventions"
@@ -2680,6 +2733,1021 @@ guiTypes = {
 		# 	clicksound = back_click
 		# }
 
+		#### Insyaa ###
+
+		#Mechanim Invention Tab
+		guiButtonType = {
+			name = "insyaa_invention_mechanim_tier4"
+			if_resolution = {
+				max_height = 1047
+				position = { x = 332 y = 317 }
+				quadTextureSprite = "GFX_artificery_innovation_mechanim_small"
+			}
+			if_resolution = {
+				min_height = 1048
+				position = { x = 57 y = 300 }
+				quadTextureSprite ="GFX_artificery_innovation_mechanim"
+			}
+			Orientation = "UPPER_LEFT"
+			scripted = yes
+			clicksound = back_click
+		}
+
+		guiButtonType = {
+			name = "insyaa_invention_mechanim_1_1"
+			if_resolution = {
+				max_height = 1047
+				position = { x = 147 y = 259 }
+				quadTextureSprite = "GFX_artificery_innovation_mechanim_small"
+			}
+			if_resolution = {
+				min_height = 1048
+				position = { x = 200 y = 261 }
+				quadTextureSprite ="GFX_artificery_innovation_mechanim"
+			}
+			Orientation = "UPPER_LEFT"
+			scripted = yes
+			clicksound = back_click
+		}
+
+		guiButtonType = {
+			name = "insyaa_invention_mechanim_2_1"
+			if_resolution = {
+				max_height = 1047
+				position = { x = 147 y = 317 }
+				quadTextureSprite = "GFX_artificery_innovation_mechanim_small"
+			}
+			if_resolution = {
+				min_height = 1048
+				position = { x = 200 y = 340 }
+				quadTextureSprite ="GFX_artificery_innovation_mechanim"
+			}
+			Orientation = "UPPER_LEFT"
+			scripted = yes
+			clicksound = back_click
+		}
+
+		guiButtonType = {
+			name = "insyaa_invention_mechanim_1_2"
+			if_resolution = {
+				max_height = 1047
+				position = { x = 218 y = 317 }
+				quadTextureSprite = "GFX_artificery_innovation_mechanim_small"
+			}
+			if_resolution = {
+				min_height = 1048
+				position = { x = 276 y = 261 }
+				quadTextureSprite ="GFX_artificery_innovation_mechanim"
+			}
+			Orientation = "UPPER_LEFT"
+			scripted = yes
+			clicksound = back_click
+		}
+
+		guiButtonType = {
+			name = "insyaa_invention_mechanim_2_2"
+			if_resolution = {
+				max_height = 1047
+				position = { x = 218 y = 317 }
+				quadTextureSprite = "GFX_artificery_innovation_mechanim_small"
+			}
+			if_resolution = {
+				min_height = 1048
+				position = { x = 276 y = 340 } 
+				quadTextureSprite ="GFX_artificery_innovation_mechanim"
+			}
+			Orientation = "UPPER_LEFT"
+			scripted = yes
+			clicksound = back_click
+		}
+
+		guiButtonType = {
+			name = "insyaa_invention_mechanim_1_3"
+			if_resolution = {
+				max_height = 1047
+				position = { x = 276 y = 317 }
+				quadTextureSprite = "GFX_artificery_innovation_mechanim_small"
+			}
+			if_resolution = {
+				min_height = 1048
+				position = { x = 354 y = 261 } 
+				quadTextureSprite ="GFX_artificery_innovation_mechanim"
+			}
+			Orientation = "UPPER_LEFT"
+			scripted = yes
+			clicksound = back_click
+		}
+
+		guiButtonType = {
+			name = "insyaa_invention_mechanim_2_3"
+			if_resolution = {
+				max_height = 1047
+				position = { x = 276 y = 317 }
+				quadTextureSprite = "GFX_artificery_innovation_mechanim_small"
+			}
+			if_resolution = {
+				min_height = 1048
+				position = { x = 354 y = 340 }
+				quadTextureSprite ="GFX_artificery_innovation_mechanim"
+			}
+			Orientation = "UPPER_LEFT"
+			scripted = yes
+			clicksound = back_click
+		}
+		guiButtonType = {
+			name = "insyaa_invention_mechanim_1_4"
+			if_resolution = {
+				max_height = 1047
+				position = { x = 276 y = 317 }
+				quadTextureSprite = "GFX_artificery_innovation_mechanim_small"
+			}
+			if_resolution = {
+				min_height = 1048
+				position = { x = 428 y = 261 } 
+				quadTextureSprite ="GFX_artificery_innovation_mechanim"
+			}
+			Orientation = "UPPER_LEFT"
+			scripted = yes
+			clicksound = back_click
+		}
+
+		guiButtonType = {
+			name = "insyaa_invention_mechanim_2_4"
+			if_resolution = {
+				max_height = 1047
+				position = { x = 276 y = 317 }
+				quadTextureSprite = "GFX_artificery_innovation_mechanim_small"
+			}
+			if_resolution = {
+				min_height = 1048
+				position = { x = 428 y = 340 }
+				quadTextureSprite ="GFX_artificery_innovation_mechanim"
+			}
+			Orientation = "UPPER_LEFT"
+			scripted = yes
+			clicksound = back_click
+		}
+
+		#Gene Magic Invention Tab
+		guiButtonType = {
+			name = "insyaa_invention_gene_tier4"
+			if_resolution = {
+				max_height = 1047
+				position = { x = 332 y = 317 }
+				quadTextureSprite = "GFX_artificery_innovation_gene_small"
+			}
+			if_resolution = {
+				min_height = 1048
+				position = { x = 57 y = 507 }
+				quadTextureSprite ="GFX_artificery_innovation_gene"
+			}
+			Orientation = "UPPER_LEFT"
+			scripted = yes
+			clicksound = back_click
+		}
+
+		guiButtonType = {
+			name = "insyaa_invention_gene_1_1"
+			if_resolution = {
+				max_height = 1047
+				position = { x = 332 y = 259 }
+				quadTextureSprite = "GFX_artificery_innovation_gene_small"
+			}
+			if_resolution = {
+				min_height = 1048
+				position = { x = 200 y = 468 } 
+				quadTextureSprite ="GFX_artificery_innovation_gene"
+			}
+			Orientation = "UPPER_LEFT"
+			scripted = yes
+			clicksound = back_click
+		}
+		guiButtonType = {
+			name = "insyaa_invention_gene_2_1"
+			if_resolution = {
+				max_height = 1047
+				position = { x = 332 y = 259 }
+				quadTextureSprite = "GFX_artificery_innovation_gene_small"
+			}
+			if_resolution = {
+				min_height = 1048
+				position = { x = 200 y = 547 } 
+				quadTextureSprite ="GFX_artificery_innovation_gene"
+			}
+			Orientation = "UPPER_LEFT"
+			scripted = yes
+			clicksound = back_click
+		}
+		guiButtonType = {
+			name = "insyaa_invention_gene_1_2"
+			if_resolution = {
+				max_height = 1047
+				position = { x = 332 y = 259 }
+				quadTextureSprite = "GFX_artificery_innovation_gene_small"
+			}
+			if_resolution = {
+				min_height = 1048
+				position = { x = 276 y = 468 }
+				quadTextureSprite ="GFX_artificery_innovation_gene"
+			}
+			Orientation = "UPPER_LEFT"
+			scripted = yes
+			clicksound = back_click
+		}
+		guiButtonType = {
+			name = "insyaa_invention_gene_2_2"
+			if_resolution = {
+				max_height = 1047
+				position = { x = 332 y = 259 }
+				quadTextureSprite = "GFX_artificery_innovation_gene_small"
+			}
+			if_resolution = {
+				min_height = 1048
+				position = { x = 276 y = 547 } 
+				quadTextureSprite ="GFX_artificery_innovation_gene"
+			}
+			Orientation = "UPPER_LEFT"
+			scripted = yes
+			clicksound = back_click
+		}
+		guiButtonType = {
+			name = "insyaa_invention_gene_1_3"
+			if_resolution = {
+				max_height = 1047
+				position = { x = 332 y = 259 }
+				quadTextureSprite = "GFX_artificery_innovation_gene_small"
+			}
+			if_resolution = {
+				min_height = 1048
+				position = { x = 354 y = 468 } 
+				quadTextureSprite ="GFX_artificery_innovation_gene"
+			}
+			Orientation = "UPPER_LEFT"
+			scripted = yes
+			clicksound = back_click
+		}
+		guiButtonType = {
+			name = "insyaa_invention_gene_2_3"
+			if_resolution = {
+				max_height = 1047
+				position = { x = 332 y = 259 }
+				quadTextureSprite = "GFX_artificery_innovation_gene_small"
+			}
+			if_resolution = {
+				min_height = 1048
+				position = { x = 354 y = 547 }
+				quadTextureSprite ="GFX_artificery_innovation_gene"
+			}
+			Orientation = "UPPER_LEFT"
+			scripted = yes
+			clicksound = back_click
+		}
+		guiButtonType = {
+			name = "insyaa_invention_gene_1_4"
+			if_resolution = {
+				max_height = 1047
+				position = { x = 332 y = 259 }
+				quadTextureSprite = "GFX_artificery_innovation_gene_small"
+			}
+			if_resolution = {
+				min_height = 1048
+				position = { x = 428 y = 468 }
+				quadTextureSprite ="GFX_artificery_innovation_gene"
+			}
+			Orientation = "UPPER_LEFT"
+			scripted = yes
+			clicksound = back_click
+		}
+		guiButtonType = {
+			name = "insyaa_invention_gene_2_4"
+			if_resolution = {
+				max_height = 1047
+				position = { x = 332 y = 259 }
+				quadTextureSprite = "GFX_artificery_innovation_gene_small"
+			}
+			if_resolution = {
+				min_height = 1048
+				position = { x = 428 y = 547 }
+				quadTextureSprite ="GFX_artificery_innovation_gene"
+			}
+			Orientation = "UPPER_LEFT"
+			scripted = yes
+			clicksound = back_click
+		}
+
+		#Precursor Tech Invention Tab
+		guiButtonType = {
+			name = "insyaa_invention_precursor_tier4"
+			if_resolution = {
+				max_height = 1047
+				position = { x = 332 y = 317 }
+				quadTextureSprite = "GFX_artificery_innovation_precursor_small"
+			}
+			if_resolution = {
+				min_height = 1048
+				position = { x = 57 y = 714 }
+				quadTextureSprite ="GFX_artificery_innovation_precursor"
+			}
+			Orientation = "UPPER_LEFT"
+			scripted = yes
+			clicksound = back_click
+		}
+
+		guiButtonType = {
+			name = "insyaa_invention_precursor_1_1"
+			if_resolution = {
+				max_height = 1047
+				position = { x = 332 y = 259 } 
+				quadTextureSprite = "GFX_artificery_innovation_precursor_small"
+			}
+			if_resolution = {
+				min_height = 1048
+				position = { x = 200 y = 675 }
+				quadTextureSprite ="GFX_artificery_innovation_precursor"
+			}
+			Orientation = "UPPER_LEFT"
+			scripted = yes
+			clicksound = back_click
+		}
+		guiButtonType = {
+			name = "insyaa_invention_precursor_2_1"
+			if_resolution = {
+				max_height = 1047
+				position = { x = 332 y = 259 }
+				quadTextureSprite = "GFX_artificery_innovation_precursor_small"
+			}
+			if_resolution = {
+				min_height = 1048
+				position = { x = 200 y = 754 }
+				quadTextureSprite ="GFX_artificery_innovation_precursor"
+			}
+			Orientation = "UPPER_LEFT"
+			scripted = yes
+			clicksound = back_click
+		}
+		guiButtonType = {
+			name = "insyaa_invention_precursor_1_2"
+			if_resolution = {
+				max_height = 1047
+				position = { x = 332 y = 259 }
+				quadTextureSprite = "GFX_artificery_innovation_precursor_small"
+			}
+			if_resolution = {
+				min_height = 1048
+				position = { x = 276 y = 675 } 
+				quadTextureSprite ="GFX_artificery_innovation_precursor"
+			}
+			Orientation = "UPPER_LEFT"
+			scripted = yes
+			clicksound = back_click
+		}
+		guiButtonType = {
+			name = "insyaa_invention_precursor_2_2"
+			if_resolution = {
+				max_height = 1047
+				position = { x = 332 y = 259 }
+				quadTextureSprite = "GFX_artificery_innovation_precursor_small"
+			}
+			if_resolution = {
+				min_height = 1048
+				position = { x = 276 y = 754 }
+				quadTextureSprite ="GFX_artificery_innovation_precursor"
+			}
+			Orientation = "UPPER_LEFT"
+			scripted = yes
+			clicksound = back_click
+		}
+		guiButtonType = {
+			name = "insyaa_invention_precursor_1_3"
+			if_resolution = {
+				max_height = 1047
+				position = { x = 332 y = 259 } 
+				quadTextureSprite = "GFX_artificery_innovation_precursor_small"
+			}
+			if_resolution = {
+				min_height = 1048
+				position = { x = 354 y = 675 }
+				quadTextureSprite ="GFX_artificery_innovation_precursor"
+			}
+			Orientation = "UPPER_LEFT"
+			scripted = yes
+			clicksound = back_click
+		}
+		guiButtonType = {
+			name = "insyaa_invention_precursor_2_3"
+			if_resolution = {
+				max_height = 1047
+				position = { x = 332 y = 259 }
+				quadTextureSprite = "GFX_artificery_innovation_precursor_small"
+			}
+			if_resolution = {
+				min_height = 1048
+				position = { x = 354 y = 754 }
+				quadTextureSprite ="GFX_artificery_innovation_precursor"
+			}
+			Orientation = "UPPER_LEFT"
+			scripted = yes
+			clicksound = back_click
+		}
+		guiButtonType = {
+			name = "insyaa_invention_precursor_1_4"
+			if_resolution = {
+				max_height = 1047
+				position = { x = 332 y = 259 }
+				quadTextureSprite = "GFX_artificery_innovation_precursor_small"
+			}
+			if_resolution = {
+				min_height = 1048
+				position = { x = 428 y = 675 }
+				quadTextureSprite ="GFX_artificery_innovation_precursor"
+			}
+			Orientation = "UPPER_LEFT"
+			scripted = yes
+			clicksound = back_click
+		}
+		guiButtonType = {
+			name = "insyaa_invention_precursor_2_4"
+			if_resolution = {
+				max_height = 1047
+				position = { x = 332 y = 259 }
+				quadTextureSprite = "GFX_artificery_innovation_precursor_small"
+			}
+			if_resolution = {
+				min_height = 1048
+				position = { x = 428 y = 754 }
+				quadTextureSprite ="GFX_artificery_innovation_precursor"
+			}
+			Orientation = "UPPER_LEFT"
+			scripted = yes
+			clicksound = back_click
+		}
+
+		#WORKSHOP Mechanims
+		#Head
+		guiButtonType = {
+			name = "insyaa_invention_head_menu"
+			if_resolution = {
+				max_height = 1047
+				position = { x = 332 y = 259 }
+				quadTextureSprite = "GFX_artificery_innovation_precursor_small"
+			}
+			if_resolution = {
+				min_height = 1048
+				position = { x = 428 y = 754 }
+				quadTextureSprite ="GFX_artificery_innovation_precursor"
+			}
+			Orientation = "UPPER_LEFT"
+			scripted = yes
+			clicksound = back_click
+		}
+		guiButtonType = {
+			name = "insyaa_invention_head_1_1"
+			if_resolution = {
+				max_height = 1047
+				position = { x = 332 y = 259 }
+				quadTextureSprite = "GFX_artificery_innovation_precursor_small"
+			}
+			if_resolution = {
+				min_height = 1048
+				position = { x = 428 y = 754 }
+				quadTextureSprite ="GFX_artificery_innovation_precursor"
+			}
+			Orientation = "UPPER_LEFT"
+			scripted = yes
+			clicksound = back_click
+		}
+		guiButtonType = {
+			name = "insyaa_invention_head_1_2"
+			if_resolution = {
+				max_height = 1047
+				position = { x = 332 y = 259 }
+				quadTextureSprite = "GFX_artificery_innovation_precursor_small"
+			}
+			if_resolution = {
+				min_height = 1048
+				position = { x = 428 y = 754 }
+				quadTextureSprite ="GFX_artificery_innovation_precursor"
+			}
+			Orientation = "UPPER_LEFT"
+			scripted = yes
+			clicksound = back_click
+		}
+		guiButtonType = {
+			name = "insyaa_invention_head_1_3"
+			if_resolution = {
+				max_height = 1047
+				position = { x = 332 y = 259 }
+				quadTextureSprite = "GFX_artificery_innovation_precursor_small"
+			}
+			if_resolution = {
+				min_height = 1048
+				position = { x = 428 y = 754 }
+				quadTextureSprite ="GFX_artificery_innovation_precursor"
+			}
+			Orientation = "UPPER_LEFT"
+			scripted = yes
+			clicksound = back_click
+		}
+		guiButtonType = {
+			name = "insyaa_invention_head_2_1"
+			if_resolution = {
+				max_height = 1047
+				position = { x = 332 y = 259 }
+				quadTextureSprite = "GFX_artificery_innovation_precursor_small"
+			}
+			if_resolution = {
+				min_height = 1048
+				position = { x = 428 y = 754 }
+				quadTextureSprite ="GFX_artificery_innovation_precursor"
+			}
+			Orientation = "UPPER_LEFT"
+			scripted = yes
+			clicksound = back_click
+		}
+		guiButtonType = {
+			name = "insyaa_invention_head_2_2"
+			if_resolution = {
+				max_height = 1047
+				position = { x = 332 y = 259 }
+				quadTextureSprite = "GFX_artificery_innovation_precursor_small"
+			}
+			if_resolution = {
+				min_height = 1048
+				position = { x = 428 y = 754 }
+				quadTextureSprite ="GFX_artificery_innovation_precursor"
+			}
+			Orientation = "UPPER_LEFT"
+			scripted = yes
+			clicksound = back_click
+		}
+		guiButtonType = {
+			name = "insyaa_invention_head_2_3"
+			if_resolution = {
+				max_height = 1047
+				position = { x = 332 y = 259 }
+				quadTextureSprite = "GFX_artificery_innovation_precursor_small"
+			}
+			if_resolution = {
+				min_height = 1048
+				position = { x = 428 y = 754 }
+				quadTextureSprite ="GFX_artificery_innovation_precursor"
+			}
+			Orientation = "UPPER_LEFT"
+			scripted = yes
+			clicksound = back_click
+		}
+		#Torso
+		guiButtonType = {
+			name = "insyaa_invention_torso_menu"
+			if_resolution = {
+				max_height = 1047
+				position = { x = 332 y = 259 }
+				quadTextureSprite = "GFX_artificery_innovation_precursor_small"
+			}
+			if_resolution = {
+				min_height = 1048
+				position = { x = 428 y = 754 }
+				quadTextureSprite ="GFX_artificery_innovation_precursor"
+			}
+			Orientation = "UPPER_LEFT"
+			scripted = yes
+			clicksound = back_click
+		}
+		guiButtonType = {
+			name = "insyaa_invention_torso_1_1"
+			if_resolution = {
+				max_height = 1047
+				position = { x = 332 y = 259 }
+				quadTextureSprite = "GFX_artificery_innovation_precursor_small"
+			}
+			if_resolution = {
+				min_height = 1048
+				position = { x = 428 y = 754 }
+				quadTextureSprite ="GFX_artificery_innovation_precursor"
+			}
+			Orientation = "UPPER_LEFT"
+			scripted = yes
+			clicksound = back_click
+		}
+		guiButtonType = {
+			name = "insyaa_invention_torso_1_2"
+			if_resolution = {
+				max_height = 1047
+				position = { x = 332 y = 259 }
+				quadTextureSprite = "GFX_artificery_innovation_precursor_small"
+			}
+			if_resolution = {
+				min_height = 1048
+				position = { x = 428 y = 754 }
+				quadTextureSprite ="GFX_artificery_innovation_precursor"
+			}
+			Orientation = "UPPER_LEFT"
+			scripted = yes
+			clicksound = back_click
+		}
+		guiButtonType = {
+			name = "insyaa_invention_torso_1_3"
+			if_resolution = {
+				max_height = 1047
+				position = { x = 332 y = 259 }
+				quadTextureSprite = "GFX_artificery_innovation_precursor_small"
+			}
+			if_resolution = {
+				min_height = 1048
+				position = { x = 428 y = 754 }
+				quadTextureSprite ="GFX_artificery_innovation_precursor"
+			}
+			Orientation = "UPPER_LEFT"
+			scripted = yes
+			clicksound = back_click
+		}
+		guiButtonType = {
+			name = "insyaa_invention_torso_2_1"
+			if_resolution = {
+				max_height = 1047
+				position = { x = 332 y = 259 }
+				quadTextureSprite = "GFX_artificery_innovation_precursor_small"
+			}
+			if_resolution = {
+				min_height = 1048
+				position = { x = 428 y = 754 }
+				quadTextureSprite ="GFX_artificery_innovation_precursor"
+			}
+			Orientation = "UPPER_LEFT"
+			scripted = yes
+			clicksound = back_click
+		}
+		guiButtonType = {
+			name = "insyaa_invention_torso_2_2"
+			if_resolution = {
+				max_height = 1047
+				position = { x = 332 y = 259 }
+				quadTextureSprite = "GFX_artificery_innovation_precursor_small"
+			}
+			if_resolution = {
+				min_height = 1048
+				position = { x = 428 y = 754 }
+				quadTextureSprite ="GFX_artificery_innovation_precursor"
+			}
+			Orientation = "UPPER_LEFT"
+			scripted = yes
+			clicksound = back_click
+		}
+		guiButtonType = {
+			name = "insyaa_invention_torso_2_3"
+			if_resolution = {
+				max_height = 1047
+				position = { x = 332 y = 259 }
+				quadTextureSprite = "GFX_artificery_innovation_precursor_small"
+			}
+			if_resolution = {
+				min_height = 1048
+				position = { x = 428 y = 754 }
+				quadTextureSprite ="GFX_artificery_innovation_precursor"
+			}
+			Orientation = "UPPER_LEFT"
+			scripted = yes
+			clicksound = back_click
+		}
+		#Chassis
+		guiButtonType = {
+			name = "insyaa_invention_chassis_menu"
+			if_resolution = {
+				max_height = 1047
+				position = { x = 332 y = 259 }
+				quadTextureSprite = "GFX_artificery_innovation_precursor_small"
+			}
+			if_resolution = {
+				min_height = 1048
+				position = { x = 428 y = 754 }
+				quadTextureSprite ="GFX_artificery_innovation_precursor"
+			}
+			Orientation = "UPPER_LEFT"
+			scripted = yes
+			clicksound = back_click
+		}
+		guiButtonType = {
+			name = "insyaa_invention_chassis_1_1"
+			if_resolution = {
+				max_height = 1047
+				position = { x = 332 y = 259 }
+				quadTextureSprite = "GFX_artificery_innovation_precursor_small"
+			}
+			if_resolution = {
+				min_height = 1048
+				position = { x = 428 y = 754 }
+				quadTextureSprite ="GFX_artificery_innovation_precursor"
+			}
+			Orientation = "UPPER_LEFT"
+			scripted = yes
+			clicksound = back_click
+		}
+		guiButtonType = {
+			name = "insyaa_invention_chassis_1_2"
+			if_resolution = {
+				max_height = 1047
+				position = { x = 332 y = 259 }
+				quadTextureSprite = "GFX_artificery_innovation_precursor_small"
+			}
+			if_resolution = {
+				min_height = 1048
+				position = { x = 428 y = 754 }
+				quadTextureSprite ="GFX_artificery_innovation_precursor"
+			}
+			Orientation = "UPPER_LEFT"
+			scripted = yes
+			clicksound = back_click
+		}
+		guiButtonType = {
+			name = "insyaa_invention_chassis_1_3"
+			if_resolution = {
+				max_height = 1047
+				position = { x = 332 y = 259 }
+				quadTextureSprite = "GFX_artificery_innovation_precursor_small"
+			}
+			if_resolution = {
+				min_height = 1048
+				position = { x = 428 y = 754 }
+				quadTextureSprite ="GFX_artificery_innovation_precursor"
+			}
+			Orientation = "UPPER_LEFT"
+			scripted = yes
+			clicksound = back_click
+		}
+		guiButtonType = {
+			name = "insyaa_invention_chassis_2_1"
+			if_resolution = {
+				max_height = 1047
+				position = { x = 332 y = 259 }
+				quadTextureSprite = "GFX_artificery_innovation_precursor_small"
+			}
+			if_resolution = {
+				min_height = 1048
+				position = { x = 428 y = 754 }
+				quadTextureSprite ="GFX_artificery_innovation_precursor"
+			}
+			Orientation = "UPPER_LEFT"
+			scripted = yes
+			clicksound = back_click
+		}
+		guiButtonType = {
+			name = "insyaa_invention_chassis_2_2"
+			if_resolution = {
+				max_height = 1047
+				position = { x = 332 y = 259 }
+				quadTextureSprite = "GFX_artificery_innovation_precursor_small"
+			}
+			if_resolution = {
+				min_height = 1048
+				position = { x = 428 y = 754 }
+				quadTextureSprite ="GFX_artificery_innovation_precursor"
+			}
+			Orientation = "UPPER_LEFT"
+			scripted = yes
+			clicksound = back_click
+		}
+		guiButtonType = {
+			name = "insyaa_invention_chassis_2_3"
+			if_resolution = {
+				max_height = 1047
+				position = { x = 332 y = 259 }
+				quadTextureSprite = "GFX_artificery_innovation_precursor_small"
+			}
+			if_resolution = {
+				min_height = 1048
+				position = { x = 428 y = 754 }
+				quadTextureSprite ="GFX_artificery_innovation_precursor"
+			}
+			Orientation = "UPPER_LEFT"
+			scripted = yes
+			clicksound = back_click
+		}
+		#Arms
+		guiButtonType = {
+			name = "insyaa_invention_arms_menu"
+			if_resolution = {
+				max_height = 1047
+				position = { x = 332 y = 259 }
+				quadTextureSprite = "GFX_artificery_innovation_precursor_small"
+			}
+			if_resolution = {
+				min_height = 1048
+				position = { x = 428 y = 754 }
+				quadTextureSprite ="GFX_artificery_innovation_precursor"
+			}
+			Orientation = "UPPER_LEFT"
+			scripted = yes
+			clicksound = back_click
+		}
+		guiButtonType = {
+			name = "insyaa_invention_arms_1_1"
+			if_resolution = {
+				max_height = 1047
+				position = { x = 332 y = 259 }
+				quadTextureSprite = "GFX_artificery_innovation_precursor_small"
+			}
+			if_resolution = {
+				min_height = 1048
+				position = { x = 428 y = 754 }
+				quadTextureSprite ="GFX_artificery_innovation_precursor"
+			}
+			Orientation = "UPPER_LEFT"
+			scripted = yes
+			clicksound = back_click
+		}
+		guiButtonType = {
+			name = "insyaa_invention_arms_1_2"
+			if_resolution = {
+				max_height = 1047
+				position = { x = 332 y = 259 }
+				quadTextureSprite = "GFX_artificery_innovation_precursor_small"
+			}
+			if_resolution = {
+				min_height = 1048
+				position = { x = 428 y = 754 }
+				quadTextureSprite ="GFX_artificery_innovation_precursor"
+			}
+			Orientation = "UPPER_LEFT"
+			scripted = yes
+			clicksound = back_click
+		}
+		guiButtonType = {
+			name = "insyaa_invention_arms_2_1"
+			if_resolution = {
+				max_height = 1047
+				position = { x = 332 y = 259 }
+				quadTextureSprite = "GFX_artificery_innovation_precursor_small"
+			}
+			if_resolution = {
+				min_height = 1048
+				position = { x = 428 y = 754 }
+				quadTextureSprite ="GFX_artificery_innovation_precursor"
+			}
+			Orientation = "UPPER_LEFT"
+			scripted = yes
+			clicksound = back_click
+		}
+		guiButtonType = {
+			name = "insyaa_invention_arms_2_2"
+			if_resolution = {
+				max_height = 1047
+				position = { x = 332 y = 259 }
+				quadTextureSprite = "GFX_artificery_innovation_precursor_small"
+			}
+			if_resolution = {
+				min_height = 1048
+				position = { x = 428 y = 754 }
+				quadTextureSprite ="GFX_artificery_innovation_precursor"
+			}
+			Orientation = "UPPER_LEFT"
+			scripted = yes
+			clicksound = back_click
+		}
+		guiButtonType = {
+			name = "insyaa_invention_arms_3_1"
+			if_resolution = {
+				max_height = 1047
+				position = { x = 332 y = 259 }
+				quadTextureSprite = "GFX_artificery_innovation_precursor_small"
+			}
+			if_resolution = {
+				min_height = 1048
+				position = { x = 428 y = 754 }
+				quadTextureSprite ="GFX_artificery_innovation_precursor"
+			}
+			Orientation = "UPPER_LEFT"
+			scripted = yes
+			clicksound = back_click
+		}
+		guiButtonType = {
+			name = "insyaa_invention_arms_3_2"
+			if_resolution = {
+				max_height = 1047
+				position = { x = 332 y = 259 }
+				quadTextureSprite = "GFX_artificery_innovation_precursor_small"
+			}
+			if_resolution = {
+				min_height = 1048
+				position = { x = 428 y = 754 }
+				quadTextureSprite ="GFX_artificery_innovation_precursor"
+			}
+			Orientation = "UPPER_LEFT"
+			scripted = yes
+			clicksound = back_click
+		}
+		#Legs
+		guiButtonType = {
+			name = "insyaa_invention_legs_menu"
+			if_resolution = {
+				max_height = 1047
+				position = { x = 332 y = 259 }
+				quadTextureSprite = "GFX_artificery_innovation_precursor_small"
+			}
+			if_resolution = {
+				min_height = 1048
+				position = { x = 428 y = 754 }
+				quadTextureSprite ="GFX_artificery_innovation_precursor"
+			}
+			Orientation = "UPPER_LEFT"
+			scripted = yes
+			clicksound = back_click
+		}
+		guiButtonType = {
+			name = "insyaa_invention_legs_1_1"
+			if_resolution = {
+				max_height = 1047
+				position = { x = 332 y = 259 }
+				quadTextureSprite = "GFX_artificery_innovation_precursor_small"
+			}
+			if_resolution = {
+				min_height = 1048
+				position = { x = 428 y = 754 }
+				quadTextureSprite ="GFX_artificery_innovation_precursor"
+			}
+			Orientation = "UPPER_LEFT"
+			scripted = yes
+			clicksound = back_click
+		}
+		guiButtonType = {
+			name = "insyaa_invention_legs_1_2"
+			if_resolution = {
+				max_height = 1047
+				position = { x = 332 y = 259 }
+				quadTextureSprite = "GFX_artificery_innovation_precursor_small"
+			}
+			if_resolution = {
+				min_height = 1048
+				position = { x = 428 y = 754 }
+				quadTextureSprite ="GFX_artificery_innovation_precursor"
+			}
+			Orientation = "UPPER_LEFT"
+			scripted = yes
+			clicksound = back_click
+		}
+		guiButtonType = {
+			name = "insyaa_invention_legs_2_1"
+			if_resolution = {
+				max_height = 1047
+				position = { x = 332 y = 259 }
+				quadTextureSprite = "GFX_artificery_innovation_precursor_small"
+			}
+			if_resolution = {
+				min_height = 1048
+				position = { x = 428 y = 754 }
+				quadTextureSprite ="GFX_artificery_innovation_precursor"
+			}
+			Orientation = "UPPER_LEFT"
+			scripted = yes
+			clicksound = back_click
+		}
+		guiButtonType = {
+			name = "insyaa_invention_legs_2_2"
+			if_resolution = {
+				max_height = 1047
+				position = { x = 332 y = 259 }
+				quadTextureSprite = "GFX_artificery_innovation_precursor_small"
+			}
+			if_resolution = {
+				min_height = 1048
+				position = { x = 428 y = 754 }
+				quadTextureSprite ="GFX_artificery_innovation_precursor"
+			}
+			Orientation = "UPPER_LEFT"
+			scripted = yes
+			clicksound = back_click
+		}
+		guiButtonType = {
+			name = "insyaa_invention_legs_3_1"
+			if_resolution = {
+				max_height = 1047
+				position = { x = 332 y = 259 }
+				quadTextureSprite = "GFX_artificery_innovation_precursor_small"
+			}
+			if_resolution = {
+				min_height = 1048
+				position = { x = 428 y = 754 }
+				quadTextureSprite ="GFX_artificery_innovation_precursor"
+			}
+			Orientation = "UPPER_LEFT"
+			scripted = yes
+			clicksound = back_click
+		}
+		guiButtonType = {
+			name = "insyaa_invention_legs_3_2"
+			if_resolution = {
+				max_height = 1047
+				position = { x = 332 y = 259 }
+				quadTextureSprite = "GFX_artificery_innovation_precursor_small"
+			}
+			if_resolution = {
+				min_height = 1048
+				position = { x = 428 y = 754 }
+				quadTextureSprite ="GFX_artificery_innovation_precursor"
+			}
+			Orientation = "UPPER_LEFT"
+			scripted = yes
+			clicksound = back_click
+		}
 
 		#Artificery Invention Tab Selectors
 		guiButtonType = {
@@ -2692,7 +3760,7 @@ guiTypes = {
 		}
 		guiButtonType = {
 			name = "artificery_generic_tab_tier_2"
-			position = { x = 115 y = 163 }
+			position = { x = 97 y = 163 }
 			quadTextureSprite ="GFX_artifice_tab_icon"
 			Orientation = "UPPER_LEFT"
 			scripted = yes
@@ -2700,7 +3768,7 @@ guiTypes = {
 		}
 		guiButtonType = {
 			name = "artificery_generic_tab_tier_3"
-			position = { x = 222 y = 163 }
+			position = { x = 186 y = 163 }
 			quadTextureSprite ="GFX_artifice_tab_icon"
 			Orientation = "UPPER_LEFT"
 			scripted = yes
@@ -2708,7 +3776,7 @@ guiTypes = {
 		}
 		guiButtonType = {
 			name = "artificery_culture_tab"
-			position = { x = 329 y = 163 }
+			position = { x = 275 y = 163 }
 			quadTextureSprite ="GFX_artifice_tab_icon"
 			Orientation = "UPPER_LEFT"
 			scripted = yes
@@ -2716,7 +3784,15 @@ guiTypes = {
 		}
 		guiButtonType = {
 			name = "artificery_unique_tab"
-			position = { x = 436 y = 163 }
+			position = { x = 364 y = 163 }
+			quadTextureSprite ="GFX_artifice_tab_icon"
+			Orientation = "UPPER_LEFT"
+			scripted = yes
+			clicksound = back_click
+		}
+		guiButtonType = {
+			name = "artificery_insyaa_tab"
+			position = { x = 453 y = 163 }
 			quadTextureSprite ="GFX_artifice_tab_icon"
 			Orientation = "UPPER_LEFT"
 			scripted = yes
@@ -2725,7 +3801,7 @@ guiTypes = {
 
 		#Tier 1 - Tab(In Menu)
 		instantTextBoxType= {
-			position = { x=-109 y =185}
+			position = { x=-115 y =185}
 			name = "tier1_tab_menu"
 			font = "vic_22"
 			borderSize = {x = 0 y = 0}	
@@ -2738,7 +3814,7 @@ guiTypes = {
 		}
 		#Tier 2 - Tab(In Menu)
 		instantTextBoxType= {
-			position = { x=2 y =185}
+			position = { x=-26 y =185}
 			name = "tier2_tab_menu"
 			font = "vic_22"
 			borderSize = {x = 0 y = 0}	
@@ -2751,7 +3827,7 @@ guiTypes = {
 		}
 		#Tier 3 - Tab(In Menu)
 		instantTextBoxType= {
-			position = { x=108 y =185}
+			position = { x=63 y =185}
 			name = "tier3_tab_menu"
 			font = "vic_22"
 			borderSize = {x = 0 y = 0}	
@@ -2764,7 +3840,7 @@ guiTypes = {
 		}
 		#Cultural - Tab(In Menu)
 		instantTextBoxType= {
-			position = { x=214 y =185}
+			position = { x=150 y =185}
 			name = "cultural_tab_menu"
 			font = "vic_22"
 			borderSize = {x = 0 y = 0}	
@@ -2777,8 +3853,34 @@ guiTypes = {
 		}
 		#Unique - Tab(In Menu)
 		instantTextBoxType= {
-			position = { x=321 y =185}
+			position = { x=240 y =185}
 			name = "unique_tab_menu"
+			font = "vic_22"
+			borderSize = {x = 0 y = 0}	
+			maxWidth = 340
+			maxHeight = 20
+			text = ""	
+			orientation = "UPPER_LEFT"
+			scripted = yes
+			format = center
+		}
+		#Insyya - Tab(In Menu)
+		instantTextBoxType= {
+			position = { x=329 y =185}
+			name = "insyaa_tab_menu"
+			font = "vic_22"
+			borderSize = {x = 0 y = 0}	
+			maxWidth = 340
+			maxHeight = 20
+			text = ""	
+			orientation = "UPPER_LEFT"
+			scripted = yes
+			format = center
+		}
+		#Mechanim building - Tab(In Menu)
+		instantTextBoxType= {
+			position = { x=329 y =185}
+			name = "workshop_tab_menu"
 			font = "vic_22"
 			borderSize = {x = 0 y = 0}	
 			maxWidth = 340

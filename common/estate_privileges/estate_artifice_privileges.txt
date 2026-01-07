@@ -15476,7 +15476,7 @@ artifice_invention_reverse_mechanim = {
 	influence = 0 #artificer privileges must never affect influence due to the fact influence affects points
 
 	is_valid = {
-		has_country_flag = unlocked_artifice_artifice_invention_reverse_mechanim
+		has_country_flag = unlocked_artifice_invention_reverse_mechanim
 		NOT = {
 			has_country_modifier = mechanim_administration
 		}
@@ -17921,4 +17921,13 @@ artifice_invention_legs_trailblazer = {
 		}
 	}
 }
+	artifice_invention_mech_steel_detector
+	artifice_invention_mech_reawakening_procedure
+
+	artifice_invention_mech_building_plates
+	artifice_invention_mech_terrain_specialization
+
+	artifice_invention_mech_lava_cell
+	artifice_invention_mech_fireproof_plating
+	artifice_invention_mech_pillar_scouts
 ################

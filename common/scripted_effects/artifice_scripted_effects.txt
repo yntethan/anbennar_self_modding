@@ -3934,6 +3934,8 @@ artifice_gui_tab_flag_clearing = {
 	clr_country_flag = artifice_invention_menu_open_cultural
 	clr_country_flag = artifice_invention_menu_open_unique_large
 	clr_country_flag = artifice_invention_menu_open_unique_small
+	clr_country_flag = artifice_invention_menu_open_insyaa_mechanim
+	clr_country_flag = artifice_invention_menu_open_insyaa_biological
 }
 
 artifice_inventions_currently_used_increase = {
@@ -5599,14 +5601,16 @@ mechanim_automatory_spread_for_ai = {
 		limit = {
 			any_owned_province = {
 				NOT = {
-					has_mechanim_majority_trigger = yes
+					culture_group = mechanim
+					has_large_mechanim_minority_trigger = yes
 				}
 			}
 		}
 		random_owned_province = {
 			limit = {
 				NOT = {
-					has_mechanim_majority_trigger = yes
+					culture_group = mechanim
+					has_large_mechanim_minority_trigger = yes
 				}
 			}
 			if = {
@@ -5635,17 +5639,22 @@ mechanim_automatory_spread_for_player = {
 		limit = {
 			any_owned_province = {
 				NOT = {
-					has_mechanim_majority_trigger = yes
+					culture_group = mechanim
+					has_large_mechanim_minority_trigger = yes
 				}
 			}
 		}
 		random_owned_province = {
 			limit = {
-				has_mechanim_majority_trigger = yes
+				OR = {
+					culture_group = mechanim
+					has_large_mechanim_minority_trigger = yes
+				}
 				any_neighbor_province = { #<--- this hurts if you have many mechanim, hopefully you don't
 					owned_by = ROOT
 					NOT = {
-						has_mechanim_majority_trigger = yes
+						culture_group = mechanim
+						has_large_mechanim_minority_trigger = yes
 					}
 				}
 			}
@@ -5653,7 +5662,8 @@ mechanim_automatory_spread_for_player = {
 				limit = {
 					owned_by = ROOT
 					NOT = {
-						has_mechanim_majority_trigger = yes
+						culture_group = mechanim
+						has_large_mechanim_minority_trigger = yes
 					}
 				}
 				if = {

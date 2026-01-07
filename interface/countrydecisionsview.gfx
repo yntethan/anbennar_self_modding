@@ -104,7 +104,7 @@ spriteTypes = {
 	spriteType = {
 		name = "inventions_menu_background_strip"
 		texturefile = "gfx//interface//custom_gui//artificery//inventions_menu_background_strip.dds"
-		noOfFrames = 4
+		noOfFrames = 6
 	}
 	spriteType = {
 		name = "GFX_magic_artificery_information"
@@ -151,6 +151,25 @@ spriteTypes = {
 		noOfFrames = 3
 	}
 
+	#Mechanim
+	spriteType = {
+		name = "GFX_artificery_innovation_mechanim"
+		texturefile = "gfx//interface//custom_gui//artificery//artificery_innovation_mechanim.dds"
+		noOfFrames = 3
+	}
+	#Gene Magic
+	spriteType = {
+		name = "GFX_artificery_innovation_gene"
+		texturefile = "gfx//interface//custom_gui//artificery//artificery_innovation_gene.dds"
+		noOfFrames = 3
+	}
+	#Precursor Tech
+	spriteType = {
+		name = "GFX_artificery_innovation_precursor"
+		texturefile = "gfx//interface//custom_gui//artificery//artificery_innovation_precursor.dds"
+		noOfFrames = 3
+	}
+
 	#Artifice Tier Emblems Strip
 	spriteType = {
 		name = "GFX_artifice_tier_emblems"
@@ -188,6 +207,21 @@ spriteTypes = {
 	spriteType = {
 		name = "GFX_artificery_innovation_unique_small"
 		texturefile = "gfx//interface//custom_gui//artificery//artificery_innovation_unique_small.dds"
+		noOfFrames = 3
+	}
+	spriteType = {
+		name = "GFX_artificery_innovation_mechanim_small"
+		texturefile = "gfx//interface//custom_gui//artificery//artificery_innovation_mechanim_small.dds"
+		noOfFrames = 3
+	}
+	spriteType = {
+		name = "GFX_artificery_innovation_gene_small"
+		texturefile = "gfx//interface//custom_gui//artificery//artificery_innovation_gene_small.dds"
+		noOfFrames = 3
+	}
+	spriteType = {
+		name = "GFX_artificery_innovation_precursor_small"
+		texturefile = "gfx//interface//custom_gui//artificery//artificery_innovation_precursor_small.dds"
 		noOfFrames = 3
 	}
 
