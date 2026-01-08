@@ -2737,7 +2737,7 @@ guiTypes = {
 
 		#Mechanim Invention Tab
 		guiButtonType = {
-			name = "insyaa_invention_mechanim_tier4"
+			name = "insyaa_invention_mechanim_tier4_bio"
 			if_resolution = {
 				max_height = 1047
 				position = { x = 332 y = 317 }
@@ -2746,6 +2746,22 @@ guiTypes = {
 			if_resolution = {
 				min_height = 1048
 				position = { x = 57 y = 300 }
+				quadTextureSprite ="GFX_artificery_innovation_mechanim"
+			}
+			Orientation = "UPPER_LEFT"
+			scripted = yes
+			clicksound = back_click
+		}
+		guiButtonType = {
+			name = "insyaa_invention_mechanim_tier4_mech"
+			if_resolution = {
+				max_height = 1047
+				position = { x = 332 y = 317 }
+				quadTextureSprite = "GFX_artificery_innovation_mechanim_small"
+			}
+			if_resolution = {
+				min_height = 1048
+				position = { x = 237 y = 220 }
 				quadTextureSprite ="GFX_artificery_innovation_mechanim"
 			}
 			Orientation = "UPPER_LEFT"
@@ -2890,7 +2906,7 @@ guiTypes = {
 
 		#Gene Magic Invention Tab
 		guiButtonType = {
-			name = "insyaa_invention_gene_tier4"
+			name = "insyaa_invention_gene_tier4_bio"
 			if_resolution = {
 				max_height = 1047
 				position = { x = 332 y = 317 }
@@ -2899,6 +2915,22 @@ guiTypes = {
 			if_resolution = {
 				min_height = 1048
 				position = { x = 57 y = 507 }
+				quadTextureSprite ="GFX_artificery_innovation_gene"
+			}
+			Orientation = "UPPER_LEFT"
+			scripted = yes
+			clicksound = back_click
+		}
+		guiButtonType = {
+			name = "insyaa_invention_gene_tier4_mech"
+			if_resolution = {
+				max_height = 1047
+				position = { x = 332 y = 317 }
+				quadTextureSprite = "GFX_artificery_innovation_gene_small"
+			}
+			if_resolution = {
+				min_height = 1048
+				position = { x = 57 y = 220 }
 				quadTextureSprite ="GFX_artificery_innovation_gene"
 			}
 			Orientation = "UPPER_LEFT"
@@ -3037,7 +3069,7 @@ guiTypes = {
 
 		#Precursor Tech Invention Tab
 		guiButtonType = {
-			name = "insyaa_invention_precursor_tier4"
+			name = "insyaa_invention_precursor_tier4_bio"
 			if_resolution = {
 				max_height = 1047
 				position = { x = 332 y = 317 }
@@ -3046,6 +3078,22 @@ guiTypes = {
 			if_resolution = {
 				min_height = 1048
 				position = { x = 57 y = 714 }
+				quadTextureSprite ="GFX_artificery_innovation_precursor"
+			}
+			Orientation = "UPPER_LEFT"
+			scripted = yes
+			clicksound = back_click
+		}
+		guiButtonType = {
+			name = "insyaa_invention_precursor_tier4_mech"
+			if_resolution = {
+				max_height = 1047
+				position = { x = 332 y = 317 }
+				quadTextureSprite = "GFX_artificery_innovation_precursor_small"
+			}
+			if_resolution = {
+				min_height = 1048
+				position = { x = 417 y = 220 }
 				quadTextureSprite ="GFX_artificery_innovation_precursor"
 			}
 			Orientation = "UPPER_LEFT"
@@ -3193,7 +3241,7 @@ guiTypes = {
 			}
 			if_resolution = {
 				min_height = 1048
-				position = { x = 428 y = 754 }
+				position = { x = 332 y = 299 }
 				quadTextureSprite ="GFX_artificery_innovation_precursor"
 			}
 			Orientation = "UPPER_LEFT"
@@ -3209,7 +3257,7 @@ guiTypes = {
 			}
 			if_resolution = {
 				min_height = 1048
-				position = { x = 428 y = 754 }
+				position = { x = 412 y = 299 }
 				quadTextureSprite ="GFX_artificery_innovation_precursor"
 			}
 			Orientation = "UPPER_LEFT"
@@ -3225,7 +3273,7 @@ guiTypes = {
 			}
 			if_resolution = {
 				min_height = 1048
-				position = { x = 428 y = 754 }
+				position = { x = 486 y = 299 }
 				quadTextureSprite ="GFX_artificery_innovation_precursor"
 			}
 			Orientation = "UPPER_LEFT"
@@ -3241,7 +3289,7 @@ guiTypes = {
 			}
 			if_resolution = {
 				min_height = 1048
-				position = { x = 428 y = 754 }
+				position = { x = 560 y = 299 }
 				quadTextureSprite ="GFX_artificery_innovation_precursor"
 			}
 			Orientation = "UPPER_LEFT"
@@ -3257,7 +3305,7 @@ guiTypes = {
 			}
 			if_resolution = {
 				min_height = 1048
-				position = { x = 428 y = 754 }
+				position = { x = 412 y = 373 }
 				quadTextureSprite ="GFX_artificery_innovation_precursor"
 			}
 			Orientation = "UPPER_LEFT"
@@ -3273,7 +3321,7 @@ guiTypes = {
 			}
 			if_resolution = {
 				min_height = 1048
-				position = { x = 428 y = 754 }
+				position = { x = 486 y = 373 }
 				quadTextureSprite ="GFX_artificery_innovation_precursor"
 			}
 			Orientation = "UPPER_LEFT"
@@ -3289,7 +3337,7 @@ guiTypes = {
 			}
 			if_resolution = {
 				min_height = 1048
-				position = { x = 428 y = 754 }
+				position = { x = 560 y = 373 }
 				quadTextureSprite ="GFX_artificery_innovation_precursor"
 			}
 			Orientation = "UPPER_LEFT"
@@ -3306,7 +3354,7 @@ guiTypes = {
 			}
 			if_resolution = {
 				min_height = 1048
-				position = { x = 428 y = 754 }
+				position = { x = 332 y = 521 }
 				quadTextureSprite ="GFX_artificery_innovation_precursor"
 			}
 			Orientation = "UPPER_LEFT"
@@ -3322,7 +3370,7 @@ guiTypes = {
 			}
 			if_resolution = {
 				min_height = 1048
-				position = { x = 428 y = 754 }
+				position = { x = 412 y = 521 }
 				quadTextureSprite ="GFX_artificery_innovation_precursor"
 			}
 			Orientation = "UPPER_LEFT"
@@ -3338,7 +3386,7 @@ guiTypes = {
 			}
 			if_resolution = {
 				min_height = 1048
-				position = { x = 428 y = 754 }
+				position = { x = 486 y = 521 }
 				quadTextureSprite ="GFX_artificery_innovation_precursor"
 			}
 			Orientation = "UPPER_LEFT"
@@ -3354,7 +3402,7 @@ guiTypes = {
 			}
 			if_resolution = {
 				min_height = 1048
-				position = { x = 428 y = 754 }
+				position = { x = 560 y = 521 }
 				quadTextureSprite ="GFX_artificery_innovation_precursor"
 			}
 			Orientation = "UPPER_LEFT"
@@ -3370,7 +3418,7 @@ guiTypes = {
 			}
 			if_resolution = {
 				min_height = 1048
-				position = { x = 428 y = 754 }
+				position = { x = 412 y = 447 }
 				quadTextureSprite ="GFX_artificery_innovation_precursor"
 			}
 			Orientation = "UPPER_LEFT"
@@ -3386,7 +3434,7 @@ guiTypes = {
 			}
 			if_resolution = {
 				min_height = 1048
-				position = { x = 428 y = 754 }
+				position = { x = 486 y = 447 }
 				quadTextureSprite ="GFX_artificery_innovation_precursor"
 			}
 			Orientation = "UPPER_LEFT"
@@ -3402,7 +3450,7 @@ guiTypes = {
 			}
 			if_resolution = {
 				min_height = 1048
-				position = { x = 428 y = 754 }
+				position = { x = 560 y = 447 }
 				quadTextureSprite ="GFX_artificery_innovation_precursor"
 			}
 			Orientation = "UPPER_LEFT"
@@ -3419,7 +3467,7 @@ guiTypes = {
 			}
 			if_resolution = {
 				min_height = 1048
-				position = { x = 428 y = 754 }
+				position = { x = 332 y = 600 }
 				quadTextureSprite ="GFX_artificery_innovation_precursor"
 			}
 			Orientation = "UPPER_LEFT"
@@ -3435,7 +3483,7 @@ guiTypes = {
 			}
 			if_resolution = {
 				min_height = 1048
-				position = { x = 428 y = 754 }
+				position = { x = 412 y = 600 }
 				quadTextureSprite ="GFX_artificery_innovation_precursor"
 			}
 			Orientation = "UPPER_LEFT"
@@ -3451,7 +3499,7 @@ guiTypes = {
 			}
 			if_resolution = {
 				min_height = 1048
-				position = { x = 428 y = 754 }
+				position = { x = 486 y = 600 }
 				quadTextureSprite ="GFX_artificery_innovation_precursor"
 			}
 			Orientation = "UPPER_LEFT"
@@ -3467,7 +3515,7 @@ guiTypes = {
 			}
 			if_resolution = {
 				min_height = 1048
-				position = { x = 428 y = 754 }
+				position = { x = 560 y = 600 }
 				quadTextureSprite ="GFX_artificery_innovation_precursor"
 			}
 			Orientation = "UPPER_LEFT"
@@ -3483,7 +3531,7 @@ guiTypes = {
 			}
 			if_resolution = {
 				min_height = 1048
-				position = { x = 428 y = 754 }
+				position = { x = 412 y = 674 }
 				quadTextureSprite ="GFX_artificery_innovation_precursor"
 			}
 			Orientation = "UPPER_LEFT"
@@ -3499,7 +3547,7 @@ guiTypes = {
 			}
 			if_resolution = {
 				min_height = 1048
-				position = { x = 428 y = 754 }
+				position = { x = 486 y = 674 }
 				quadTextureSprite ="GFX_artificery_innovation_precursor"
 			}
 			Orientation = "UPPER_LEFT"
@@ -3515,7 +3563,7 @@ guiTypes = {
 			}
 			if_resolution = {
 				min_height = 1048
-				position = { x = 428 y = 754 }
+				position = { x = 560 y = 674 }
 				quadTextureSprite ="GFX_artificery_innovation_precursor"
 			}
 			Orientation = "UPPER_LEFT"
@@ -3532,7 +3580,7 @@ guiTypes = {
 			}
 			if_resolution = {
 				min_height = 1048
-				position = { x = 428 y = 754 }
+				position = { x = 110 y = 521 }
 				quadTextureSprite ="GFX_artificery_innovation_precursor"
 			}
 			Orientation = "UPPER_LEFT"
@@ -3548,7 +3596,7 @@ guiTypes = {
 			}
 			if_resolution = {
 				min_height = 1048
-				position = { x = 428 y = 754 }
+				position = { x = 36 y = 440 }
 				quadTextureSprite ="GFX_artificery_innovation_precursor"
 			}
 			Orientation = "UPPER_LEFT"
@@ -3564,7 +3612,7 @@ guiTypes = {
 			}
 			if_resolution = {
 				min_height = 1048
-				position = { x = 428 y = 754 }
+				position = { x = 110 y = 440 }
 				quadTextureSprite ="GFX_artificery_innovation_precursor"
 			}
 			Orientation = "UPPER_LEFT"
@@ -3580,7 +3628,7 @@ guiTypes = {
 			}
 			if_resolution = {
 				min_height = 1048
-				position = { x = 428 y = 754 }
+				position = { x = 36 y = 366 }
 				quadTextureSprite ="GFX_artificery_innovation_precursor"
 			}
 			Orientation = "UPPER_LEFT"
@@ -3596,7 +3644,7 @@ guiTypes = {
 			}
 			if_resolution = {
 				min_height = 1048
-				position = { x = 428 y = 754 }
+				position = { x = 110 y = 366 }
 				quadTextureSprite ="GFX_artificery_innovation_precursor"
 			}
 			Orientation = "UPPER_LEFT"
@@ -3612,7 +3660,7 @@ guiTypes = {
 			}
 			if_resolution = {
 				min_height = 1048
-				position = { x = 428 y = 754 }
+				position = { x = 36 y = 292 }
 				quadTextureSprite ="GFX_artificery_innovation_precursor"
 			}
 			Orientation = "UPPER_LEFT"
@@ -3628,7 +3676,7 @@ guiTypes = {
 			}
 			if_resolution = {
 				min_height = 1048
-				position = { x = 428 y = 754 }
+				position = { x = 110 y = 292 }
 				quadTextureSprite ="GFX_artificery_innovation_precursor"
 			}
 			Orientation = "UPPER_LEFT"
@@ -3645,7 +3693,7 @@ guiTypes = {
 			}
 			if_resolution = {
 				min_height = 1048
-				position = { x = 428 y = 754 }
+				position = { x = 110 y = 600 }
 				quadTextureSprite ="GFX_artificery_innovation_precursor"
 			}
 			Orientation = "UPPER_LEFT"
@@ -3661,7 +3709,7 @@ guiTypes = {
 			}
 			if_resolution = {
 				min_height = 1048
-				position = { x = 428 y = 754 }
+				position = { x = 36 y = 680 }
 				quadTextureSprite ="GFX_artificery_innovation_precursor"
 			}
 			Orientation = "UPPER_LEFT"
@@ -3677,7 +3725,7 @@ guiTypes = {
 			}
 			if_resolution = {
 				min_height = 1048
-				position = { x = 428 y = 754 }
+				position = { x = 110 y = 680 }
 				quadTextureSprite ="GFX_artificery_innovation_precursor"
 			}
 			Orientation = "UPPER_LEFT"
@@ -3693,7 +3741,7 @@ guiTypes = {
 			}
 			if_resolution = {
 				min_height = 1048
-				position = { x = 428 y = 754 }
+				position = { x = 184 y = 680 }
 				quadTextureSprite ="GFX_artificery_innovation_precursor"
 			}
 			Orientation = "UPPER_LEFT"
@@ -3709,7 +3757,7 @@ guiTypes = {
 			}
 			if_resolution = {
 				min_height = 1048
-				position = { x = 428 y = 754 }
+				position = { x = 36 y = 754 }
 				quadTextureSprite ="GFX_artificery_innovation_precursor"
 			}
 			Orientation = "UPPER_LEFT"
@@ -3725,7 +3773,7 @@ guiTypes = {
 			}
 			if_resolution = {
 				min_height = 1048
-				position = { x = 428 y = 754 }
+				position = { x = 110 y = 754 }
 				quadTextureSprite ="GFX_artificery_innovation_precursor"
 			}
 			Orientation = "UPPER_LEFT"
@@ -3741,7 +3789,7 @@ guiTypes = {
 			}
 			if_resolution = {
 				min_height = 1048
-				position = { x = 428 y = 754 }
+				position = { x = 184 y = 754 }
 				quadTextureSprite ="GFX_artificery_innovation_precursor"
 			}
 			Orientation = "UPPER_LEFT"

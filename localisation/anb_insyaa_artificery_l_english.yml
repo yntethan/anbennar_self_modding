@@ -16,7 +16,8 @@
  artifice_invention_kraken_galleons.tt: "Enables §Y'Entombed Kraken Galleons'§! flagship module, which has the following modifiers:\nFleet blockade impact on siege: §G+2§!\nFlagship Durability: §G+100%§!"
  entombed_kraken_galleons: "Entombed Kraken Galleons" #Flagship modifier
  artifice_invention_spirit_munition: "Cannon-Bound Spirit Artillery Munitions"
- artifice_invention_bio_amalgamat: "Warrior Mechanim Frame Bio-Amalgamations "
+ artifice_invention_bio_amalgamat: "Warrior Mechanim Frame Bio-Amalgamations"
+ artifice_bio_amalgamat_modifier: "Warrior Mechanim Frame Bio-Amalgamations" #Artificers modifier
  #Mechanim
  artifice_invention_reverse_mechanim: "Reverse-Engineered Mechanim"
  artifice_invention_reverse_mechanim.tt: "Gain the ability to build the Manufactory §YMechanim Automatory§!.\nAutomatories will spread §YMechanim Minorities§! in provinces you own every §Y10§! years, §Rdepleting the development§! of the province the building is based in. The amount of mechanim spread will increase every §Y15§! development, to a maximum of §Y15§! mechanim spreads per Mechanim Automatory."
@@ -64,6 +65,7 @@
  artifice_invention_chassis_heavy: "Heavy Plated Chassis"
  artifice_invention_chassis_light: "Light Frame Chassis"
  artifice_invention_chassis_waterproof: "Waterproof Frame Installations"
+ mechanim_chassis_waterproof_modifier: "Waterproof Frame Installations" #Marine modifier
  artifice_invention_chassis_soarer_struts: "Soarer Mechanim Attachement Struts"
  #Mechanim Arms
  artifice_invention_arms_dual_pair: "Dual-Pair Arm Installations"

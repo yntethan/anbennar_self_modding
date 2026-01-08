@@ -309,6 +309,11 @@ artifice_bio_amalgamat_modifier = {
 	regiment_manpower_usage = -0.25
 }
 
+mechanim_chassis_waterproof_modifier = {
+	infantry_fire = 2
+	is_marine_modifier = yes
+}
+
 artifice_research_temporarily_disabled = {
 	picture = "artificer_blocked"
 }
