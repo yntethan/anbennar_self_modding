@@ -519,6 +519,12 @@ magic_advancement_abort_all_effect = { #Indiscriminate. Assumes nothing about yo
 			clr_country_flag = umbral_project_loveme_project
 			clr_country_flag = umbral_project_ashen_project
 		}
+
+		# Esthil Necronomics
+		if = { limit = { is_or_was_tag = B54 }
+			# ESTHIL TODO put in modifiers/flags set in magical project
+			clr_country_flag = esthil_necronomics_project
+		}
 	}
 }
 magic_advancement_clr_type_flags = {

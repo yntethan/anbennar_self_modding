@@ -8386,3 +8386,151 @@ country_event = { # Event 105
 	}
 }
 
+### ESTHIL MAGIC PROJECT
+namespace = magic_project_esthil_necronomics
+
+# Handler event
+country_event = { #Esthil necronomics event handler
+	id = magic_project_esthil_necronomics.0
+	title = magic_project_esthil_necronomics.0.t
+	desc = magic_project_esthil_necronomics.0.d
+	picture = END_OF_TIME_eventPicture
+
+	is_triggered_only = yes
+	hidden = yes
+
+	option = { #It has to be this complex on account of people stopping and starting research
+		name = magic_project_esthil_necronomics.0.a
+		ai_chance = { factor = 1 }
+
+
+		if = { limit = { has_country_flag = B54_flag_esthil_necronomics_2 }
+			if = {
+				limit = { at_least_magic_project_level = { project = esthil_necronomics level = 3 } }
+				country_event = { id = magic_project_esthil_necronomics.10 }
+			}
+			else_if = {
+				limit = {
+					check_variable = { current_experience_percent = 33 }
+					NOT = { has_ruler_modifier = studying_lichdom_prep has_ruler_modifier = studying_lichdom_circle }
+				}
+				country_event = { id = magic_project_esthil_necronomics.8 }
+			}
+			else_if = {
+				limit = {
+					check_variable = { current_experience_percent = 67 }
+					NOT = { has_ruler_modifier = studying_lichdom_cleansing has_ruler_modifier = studying_lichdom_cleansinger }
+				}
+				country_event = { id = magic_project_esthil_necronomics.9 }
+			}
+		}
+		else_if = { limit = { has_country_flag = B54_flag_esthil_necronomics_1 }
+			if = {
+				limit = { at_least_magic_project_level = { project = esthil_necronomics level = 2 } }
+				country_event = { id = magic_project_esthil_necronomics.7 }
+			}
+			else_if = {
+				limit = {
+					check_variable = { current_experience_percent = 33 }
+					NOT = { has_ruler_modifier = studying_lichdom_roots has_ruler_modifier = studying_lichdom_bowls has_ruler_modifier = studying_lichdom_blooms }
+				}
+				country_event = { id = magic_project_esthil_necronomics.5 }
+			}
+			else_if = {
+				limit = {
+					check_variable = { current_experience_percent = 67 }
+					NOT = { has_ruler_modifier = studying_lichdom_korashi has_ruler_modifier = studying_lichdom_venom has_ruler_modifier = studying_lichdom_wyvern }
+				}
+				country_event = { id = magic_project_esthil_necronomics.6 }
+			}
+		}
+		else = {
+			if = {
+				limit = { at_least_magic_project_level = { project = esthil_necronomics level = 1 } }
+				country_event = { id = magic_project_esthil_necronomics.4 }
+			}
+			else_if = {
+				limit = {
+					check_variable = { current_experience_percent = 33 }
+					NOT = { has_ruler_modifier = studying_lichdom_amulet has_ruler_modifier = studying_lichdom_box }
+				}
+				country_event = { id = magic_project_esthil_necronomics.2 }
+			}
+			else_if = {
+				limit = {
+					check_variable = { current_experience_percent = 67 }
+					NOT = { has_ruler_modifier = studying_lichdom_parchment has_ruler_modifier = studying_lichdom_runes has_ruler_modifier = studying_lichdom_blood }
+				}
+				country_event = { id = magic_project_esthil_necronomics.3 }
+			}
+		}
+	}
+}
+
+# Initial event
+country_event = {
+	id = esthil_necronomics_project.1
+	title = esthil_necronomics_project.1.t
+	desc = esthil_necronomics_project.1.d
+	picture = DEATH_OF_HEIR_eventPicture
+
+	is_triggered_only = yes
+	immediate = { set_country_flag = in_magic_progress_event }
+	after = { clr_country_flag = in_magic_progress_event }
+	
+	option = {
+		name = esthil_necronomics_project.1.a
+		ai_chance = { factor = 50 }
+	}
+}
+
+## Stage 1: Ghoulstock
+
+# Initial event
+country_event = {
+	id = esthil_necronomics_project.2
+	title = esthil_necronomics_project.2.t
+	desc = esthil_necronomics_project.2.d
+	picture = DEATH_OF_HEIR_eventPicture
+
+	is_triggered_only = yes
+	immediate = { set_country_flag = in_magic_progress_event }
+	after = { clr_country_flag = in_magic_progress_event }
+	
+	option = {
+		name = esthil_necronomics_project.2.a
+		ai_chance = { factor = 50 }
+	}
+}
+
+# Initial event
+country_event = {
+	id = esthil_necronomics_project.3
+	title = esthil_necronomics_project.3.t
+	desc = esthil_necronomics_project.3.d
+	picture = DEATH_OF_HEIR_eventPicture
+
+	is_triggered_only = yes
+	immediate = { set_country_flag = in_magic_progress_event }
+	after = { clr_country_flag = in_magic_progress_event }
+	
+	option = {
+		name = esthil_necronomics_project.3.a
+		ai_chance = { factor = 50 }
+	}
+}
+
+# Initial event
+country_event = {
+	id = esthil_necronomics_project.4
+	title = esthil_necronomics_project.4.t
+	desc = esthil_necronomics_project.4.d
+	picture = DEATH_OF_HEIR_eventPicture
+
+	is_triggered_only = yes
+	
+	option = {
+		name = esthil_necronomics_project.4.a
+		ai_chance = { factor = 50 }
+	}
+}
