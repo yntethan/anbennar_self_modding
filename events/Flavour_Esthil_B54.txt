@@ -1,77 +1,4 @@
 namespace = flavor_esthil
-#Dynasty Naming
-country_event = {
-	id = flavor_esthil.1
-	title = dynasty_setup.1.t
-	desc = dynasty_setup.1.d
-	picture = {
-		trigger = {
-			NOT = {
-				has_dlc = "Rights of Man"
-			}
-		}
-		picture = COURT_eventPicture
-	}
-	picture = {
-		trigger = {
-			has_dlc = "Rights of Man"
-		}
-		picture = ROYAL_COUPLE_FUTURE_eventPicture
-	}
-	fire_only_once = yes
-	is_triggered_only = yes
-	trigger = {
-		tag = B54
-	}
-	#Option A
-	option = {
-		name = "flavor_esthil.1.a"
-		ai_chance = {
-			factor = 40
-		}
-		define_heir = {
-			dynasty = "silna Esthil"
-			age = 16
-			male = yes
-			change_adm = 1
-			change_dip = 1
-			change_mil = 1
-			hide_skills = yes
-		}
-	}
-	#Option B
-	option = {
-		name = "flavor_esthil.1.b"
-		ai_chance = {
-			factor = 40
-		}
-		define_heir = {
-			dynasty = "Silurion"
-			age = 24
-			male = yes
-			change_adm = 1
-			change_dip = 1
-			change_mil = 1
-			hide_skills = yes
-		}
-	}
-	#Keep their name
-	option = {
-		name = "flavor_esthil.1.c"
-		ai_chance = {
-			factor = 20
-		}
-		define_heir = {
-			dynasty = ROOT
-			age = 16
-			male = yes
-			adm = 1
-			dip = 1
-			mil = 1
-			hide_skills = yes
-		}
-	}
-}
 
 #Intro Event for Canrec's Texts
 country_event = {
@@ -435,12 +362,7 @@ country_event = {
 				days = 7
 			}
 		}
-		set_country_flag = canrecs_research
-		magic_school_level_up = { type = ruler school = necromancy }
-		add_country_modifier = {
-			name = exceptional_willpower_100
-			duration = -1
-		}
+		add_country_modifier = { name = B54_canrecs_texts duration = -1 }
 	}
 	
 	#We have it but bad
@@ -452,11 +374,6 @@ country_event = {
 					esthil_guile = 5
 				}
 			}
-		}
-		set_country_flag = canrecs_research
-		add_country_modifier = {
-			name = exceptional_willpower_100
-			duration = -1
 		}
 		A77 = {
 			country_event = {
@@ -479,7 +396,7 @@ country_event = {
 				modifier = esthil_fear_of_second_pestilence
 			}
 		}
-		magic_school_level_up = { type = ruler school = necromancy }
+		add_country_modifier = { name = B54_canrecs_texts duration = -1 }
 	}
 }
 
@@ -534,25 +451,17 @@ country_event = {
 		ai_chance = {
 			factor = 50
 		}
-		define_ruler = {
+		define_heir = { # Using heir instead of ruler because ruler does not support birth_date
 			name = "Varina"
 			dynasty = "Escer"
 			adm = 5
 			dip = 3
 			mil = 5
-			age = 29
+			birth_date = 1457.1.1
 			claim = 95
 			female = yes
 			culture = ROOT
 			religion = ROOT
-		}
-		hidden_effect = {
-			define_powerful_mage = {
-				type = ruler
-				necromancy = 2
-				enchantment = 1
-			}
-			set_ruler_flag = esthil_varina
 		}
 		country_event = {
 			id = flavor_esthil.9
@@ -561,6 +470,7 @@ country_event = {
 	}
 }
 
+# A New Dawn
 country_event = {
 	id = flavor_esthil.9
 	title = flavor_esthil.9.t
@@ -576,570 +486,198 @@ country_event = {
 		ai_chance = {
 			factor = 100
 		}
-		set_country_flag = esthil_varina_speech_done
+
+		exile_ruler_as = { name = not_gonna_be_used }
+		add_country_modifier = {
+			name = exceptional_willpower_100
+			duration = -1
+		}
+		hidden_effect = {
+			define_powerful_mage = {
+				type = ruler
+				necromancy = 2
+				enchantment = 1
+			}
+			set_ruler_flag = esthil_varina
+		}
+
 		add_stability_or_adm_power = yes
 	}
 }
 
-# ids 10-11 unused.
+# Reactions abroad
+country_event = {
+	id = flavor_esthil.10
+	title = flavor_esthil.10.t
+	desc = flavor_esthil.10.d
+	picture = BIG_BOOK_eventPicture
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+	
+	option = {
+		name = "flavor_esthil.10.a"
+		ai_chance = {
+			factor = 100
+		}
+		# Esthil TODO
+	}
+}
 
+# Fleeing Peasants, Rising Prices
+country_event = {
+	id = flavor_esthil.11
+	title = flavor_esthil.11.t
+	desc = flavor_esthil.11.d
+	picture = BIG_BOOK_eventPicture
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+	
+	option = {
+		name = "flavor_esthil.11.a"
+		ai_chance = {
+			factor = 100
+		}
+		# Esthil TODO
+	}
+}
+
+# Noble Demands
 country_event = {
 	id = flavor_esthil.12
 	title = flavor_esthil.12.t
 	desc = flavor_esthil.12.d
-	picture = CITY_VIEW_eventPicture
+	picture = BIG_BOOK_eventPicture
 	
 	is_triggered_only = yes
+	fire_only_once = yes
 	
-	immediate = {
-		random_owned_province = {
-			# find province in current Morgurax area
-			limit = {
-				has_province_flag = current_morgurax_location
-			}
-			save_event_target_as = target_current_morgurax_location			# Save current location in case we stay.
-			area = {
-				# For all provinces in Morgurax's area,
-				every_neighbor_province = {
-					# we check all neighbors of each province,
-					limit = {
-						# but exclude if they are part of the current location.
-						owned_by = ROOT
-						NOT = {
-							has_province_flag = current_morgurax_location
-						}
-						NOT = {
-							has_province_flag = potential_morgurax_location
-						}						# If the area is already a potential, skip. 
-					}
-					area = {
-						limit = {
-							owned_by = ROOT
-						}
-						set_province_flag = potential_morgurax_location						# mark as potential
-					}
-					if = {
-						# save potential province as target, so we can find it (and its area) later.
-						limit = {
-							NOT = {
-								has_saved_event_target = migration_candidate_1
-							}
-						}
-						save_event_target_as = migration_candidate_1
-					}
-					else_if = {
-						limit = {
-							NOT = {
-								has_saved_event_target = migration_candidate_2
-							}
-						}
-						save_event_target_as = migration_candidate_2
-					}
-					else_if = {
-						limit = {
-							NOT = {
-								has_saved_event_target = migration_candidate_3
-							}
-						}
-						save_event_target_as = migration_candidate_3
-					}
-					else_if = {
-						limit = {
-							NOT = {
-								has_saved_event_target = migration_candidate_4
-							}
-						}
-						save_event_target_as = migration_candidate_4
-					}
-					else_if = {
-						limit = {
-							NOT = {
-								has_saved_event_target = migration_candidate_5
-							}
-						}
-						save_event_target_as = migration_candidate_5
-					}
-					else_if = {
-						limit = {
-							NOT = {
-								has_saved_event_target = migration_candidate_6
-							}
-						}
-						save_event_target_as = migration_candidate_6
-					}
-					else_if = {
-						limit = {
-							NOT = {
-								has_saved_event_target = migration_candidate_7
-							}
-						}
-						save_event_target_as = migration_candidate_7
-					}
-					else_if = {
-						# Assumption: there are never more than 8 neighbor areas
-						limit = {
-							NOT = {
-								has_saved_event_target = migration_candidate_8
-							}
-						}
-						save_event_target_as = migration_candidate_8
-					}
-				}
-			}
-		}
-		#Clean up current and potential location flags:
-		every_owned_province = {
-			limit = {
-				OR = {
-					has_province_flag = current_morgurax_location
-					has_province_flag = potential_morgurax_location
-				}
-			}
-			clr_province_flag = current_morgurax_location
-			clr_province_flag = potential_morgurax_location
-		}
-	}
-	### Option 1 = stay, Options 2-9 = move to neighbor area.
 	option = {
-		# No, Morgurax stays!
-		name = flavor_esthil.12.a
-		trigger = {
-			has_saved_event_target = target_current_morgurax_location
+		name = "flavor_esthil.12.a"
+		ai_chance = {
+			factor = 100
 		}
-		goto = target_current_morgurax_location
-		hidden_effect = {
-			remove_country_modifier = morgurax_recentely_moved
-		}
-		event_target:target_current_morgurax_location = {
-			area = {
-				# Add Morgurax modifier to each province in area.
-				limit = {
-					owned_by = ROOT
-				}
-				add_province_modifier = {
-					name = esthil_morgurax
-					duration = -1
-				}
-				set_province_flag = current_morgurax_location
-			}
-		}
-	}
-	option = {
-		# Move to $AREA|Y$. 
-		name = flavor_esthil.12.b
-		trigger = {
-			has_saved_event_target = migration_candidate_1
-		}
-		goto = migration_candidate_1
-		every_owned_province = {
-			limit = {
-				has_province_modifier = esthil_morgurax
-			}
-			remove_province_modifier = esthil_morgurax
-		}
-		event_target:migration_candidate_1 = {
-			area = {
-				limit = {
-					owned_by = ROOT
-				}
-				add_province_modifier = {
-					name = esthil_morgurax
-					duration = -1
-				}
-				set_province_flag = current_morgurax_location
-			}
-		}
-	}
-	option = {
-		# Move to $AREA|Y$. 
-		name = flavor_esthil.12.c
-		trigger = {
-			has_saved_event_target = migration_candidate_2
-		}
-		goto = migration_candidate_2
-		every_owned_province = {
-			limit = {
-				has_province_modifier = esthil_morgurax
-			}
-			remove_province_modifier = esthil_morgurax
-		}
-		event_target:migration_candidate_2 = {
-			area = {
-				limit = {
-					owned_by = ROOT
-				}
-				add_province_modifier = {
-					name = esthil_morgurax
-					duration = -1
-				}
-				set_province_flag = current_morgurax_location
-			}
-		}
-	}
-	option = {
-		# Move to $AREA|Y$. 
-		name = flavor_esthil.12.e
-		trigger = {
-			has_saved_event_target = migration_candidate_3
-		}
-		goto = migration_candidate_3
-		every_owned_province = {
-			limit = {
-				has_province_modifier = esthil_morgurax
-			}
-			remove_province_modifier = esthil_morgurax
-		}
-		event_target:migration_candidate_3 = {
-			area = {
-				limit = {
-					owned_by = ROOT
-				}
-				add_province_modifier = {
-					name = esthil_morgurax
-					duration = -1
-				}
-				set_province_flag = current_morgurax_location
-			}
-		}
-	}
-	option = {
-		name = flavor_esthil.12.f
-		trigger = {
-			has_saved_event_target = migration_candidate_4
-		}
-		goto = migration_candidate_4
-		every_owned_province = {
-			limit = {
-				has_province_modifier = esthil_morgurax
-			}
-			remove_province_modifier = esthil_morgurax
-		}
-		event_target:migration_candidate_4 = {
-			area = {
-				limit = {
-					owned_by = ROOT
-				}
-				add_province_modifier = {
-					name = esthil_morgurax
-					duration = -1
-				}
-				set_province_flag = current_morgurax_location
-			}
-		}
-	}
-	option = {
-		name = flavor_esthil.12.g
-		trigger = {
-			has_saved_event_target = migration_candidate_5
-		}
-		goto = migration_candidate_5
-		every_owned_province = {
-			limit = {
-				has_province_modifier = esthil_morgurax
-			}
-			remove_province_modifier = esthil_morgurax
-		}
-		event_target:migration_candidate_5 = {
-			area = {
-				limit = {
-					owned_by = ROOT
-				}
-				add_province_modifier = {
-					name = esthil_morgurax
-					duration = -1
-				}
-				set_province_flag = current_morgurax_location
-			}
-		}
-	}
-	option = {
-		name = flavor_esthil.12.h
-		trigger = {
-			has_saved_event_target = migration_candidate_6
-		}
-		goto = migration_candidate_6
-		every_owned_province = {
-			limit = {
-				has_province_modifier = esthil_morgurax
-			}
-			remove_province_modifier = esthil_morgurax
-		}
-		event_target:migration_candidate_6 = {
-			area = {
-				limit = {
-					owned_by = ROOT
-				}
-				add_province_modifier = {
-					name = esthil_morgurax
-					duration = -1
-				}
-				set_province_flag = current_morgurax_location
-			}
-		}
-	}
-	option = {
-		name = flavor_esthil.12.i
-		trigger = {
-			has_saved_event_target = migration_candidate_7
-		}
-		goto = migration_candidate_7
-		every_owned_province = {
-			limit = {
-				has_province_modifier = esthil_morgurax
-			}
-			remove_province_modifier = esthil_morgurax
-		}
-		event_target:migration_candidate_7 = {
-			area = {
-				limit = {
-					owned_by = ROOT
-				}
-				add_province_modifier = {
-					name = esthil_morgurax
-					duration = -1
-				}
-				set_province_flag = current_morgurax_location
-			}
-		}
-	}
-	option = {
-		name = flavor_esthil.12.j
-		trigger = {
-			has_saved_event_target = migration_candidate_8
-		}
-		goto = migration_candidate_8
-		every_owned_province = {
-			limit = {
-				has_province_modifier = esthil_morgurax
-			}
-			remove_province_modifier = esthil_morgurax
-		}
-		event_target:migration_candidate_8 = {
-			area = {
-				limit = {
-					owned_by = ROOT
-				}
-				add_province_modifier = {
-					name = esthil_morgurax
-					duration = -1
-				}
-				set_province_flag = current_morgurax_location
-			}
-		}
+		# Esthil TODO
 	}
 }
 
-#Visit from Above Marrhold
+# Where Few Dare Thread
 country_event = {
 	id = flavor_esthil.13
 	title = flavor_esthil.13.t
 	desc = flavor_esthil.13.d
-	picture = REFORM_eventPicture
+	picture = BIG_BOOK_eventPicture
 	
-	trigger = {
-		ai = no
-		tag = B54
-		has_country_flag = esthil_morgurax_visits
-		4097 = {
-			owned_by = ROOT
-			has_province_modifier = esthil_morgurax
-			NOT = {
-				has_province_modifier = esthil_morgurax_marrhold
-			}
-		}
-	}
-	
-	mean_time_to_happen = {
-		days = 7
-	}
+	is_triggered_only = yes
+	fire_only_once = yes
 	
 	option = {
 		name = "flavor_esthil.13.a"
-		4097 = {
-			add_province_modifier = {
-				name = esthil_morgurax_marrhold
-				duration = 18250
-			}
+		ai_chance = {
+			factor = 100
 		}
+		# Esthil TODO
 	}
 }
 
-#Visit from Above Bladeskeep
+# The Restoration
 country_event = {
 	id = flavor_esthil.14
 	title = flavor_esthil.14.t
 	desc = flavor_esthil.14.d
-	picture = REFORM_eventPicture
+	picture = BIG_BOOK_eventPicture
 	
-	trigger = {
-		ai = no
-		tag = B54
-		has_country_flag = esthil_morgurax_visits
-		817 = {
-			owned_by = ROOT
-			has_province_modifier = esthil_morgurax
-			NOT = {
-				has_province_modifier = esthil_morgurax_bladeskeep
-			}
-		}
-	}
-	
-	mean_time_to_happen = {
-		days = 7
-	}
+	is_triggered_only = yes
+	fire_only_once = yes
 	
 	option = {
 		name = "flavor_esthil.14.a"
-		817 = {
-			add_province_modifier = {
-				name = esthil_morgurax_bladeskeep
-				duration = 18250
-			}
+		ai_chance = {
+			factor = 100
 		}
+		# Esthil TODO
 	}
 }
 
-#Visit from Above Khugsroad
+# Craven Merchants
 country_event = {
 	id = flavor_esthil.15
 	title = flavor_esthil.15.t
 	desc = flavor_esthil.15.d
-	picture = REFORM_eventPicture
+	picture = BIG_BOOK_eventPicture
 	
-	trigger = {
-		ai = no
-		tag = B54
-		has_country_flag = esthil_morgurax_visits
-		849 = {
-			owned_by = ROOT
-			has_province_modifier = esthil_morgurax
-			NOT = {
-				has_province_modifier = esthil_morgurax_khugsroad
-			}
-		}
-	}
-	
-	mean_time_to_happen = {
-		days = 7
-	}
+	is_triggered_only = yes
+	fire_only_once = yes
 	
 	option = {
 		name = "flavor_esthil.15.a"
-		849 = {
-			add_province_modifier = {
-				name = esthil_morgurax_khugsroad
-				duration = 18250
-			}
+		ai_chance = {
+			factor = 100
 		}
+		# Esthil TODO
 	}
 }
 
-#Visit from Above Taranton
+# Death Tax
 country_event = {
 	id = flavor_esthil.16
 	title = flavor_esthil.16.t
 	desc = flavor_esthil.16.d
-	picture = REFORM_eventPicture
+	picture = BIG_BOOK_eventPicture
 	
-	trigger = {
-		ai = no
-		tag = B54
-		has_country_flag = esthil_morgurax_visits
-		774 = {
-			owned_by = ROOT
-			has_province_modifier = esthil_morgurax
-			NOT = {
-				has_province_modifier = esthil_morgurax_taranton
-			}
-		}
-	}
-	
-	mean_time_to_happen = {
-		days = 7
-	}
+	is_triggered_only = yes
+	fire_only_once = yes
 	
 	option = {
 		name = "flavor_esthil.16.a"
-		774 = {
-			add_province_modifier = {
-				name = esthil_morgurax_taranton
-				duration = 18250
-			}
+		ai_chance = {
+			factor = 100
 		}
+		# Esthil TODO
 	}
 }
 
-#Visit from Above Vernham
+# Death Tax Revolt
 country_event = {
 	id = flavor_esthil.17
 	title = flavor_esthil.17.t
 	desc = flavor_esthil.17.d
-	picture = REFORM_eventPicture
+	picture = BIG_BOOK_eventPicture
 	
-	trigger = {
-		ai = no
-		tag = B54
-		has_country_flag = esthil_morgurax_visits
-		808 = {
-			owned_by = ROOT
-			has_province_modifier = esthil_morgurax
-			NOT = {
-				has_province_modifier = esthil_morgurax_vernham
-			}
-		}
-	}
-	
-	mean_time_to_happen = {
-		days = 7
-	}
+	is_triggered_only = yes
+	fire_only_once = yes
 	
 	option = {
 		name = "flavor_esthil.17.a"
-		808 = {
-			add_province_modifier = {
-				name = esthil_morgurax_vernham
-				duration = 18250
-			}
+		ai_chance = {
+			factor = 100
 		}
+		# Esthil TODO
 	}
 }
 
-#Visit from Above Silvervord
+# The Floodborn
 country_event = {
 	id = flavor_esthil.18
 	title = flavor_esthil.18.t
 	desc = flavor_esthil.18.d
-	picture = REFORM_eventPicture
+	picture = BIG_BOOK_eventPicture
 	
-	trigger = {
-		ai = no
-		tag = B54
-		has_country_flag = esthil_morgurax_visits
-		756 = {
-			owned_by = ROOT
-			has_province_modifier = esthil_morgurax
-			NOT = {
-				has_province_modifier = esthil_morgurax_silvervord
-			}
-		}
-	}
-	
-	mean_time_to_happen = {
-		days = 7
-	}
+	is_triggered_only = yes
+	fire_only_once = yes
 	
 	option = {
 		name = "flavor_esthil.18.a"
-		756 = {
-			add_province_modifier = {
-				name = esthil_morgurax_silvervord
-				duration = 18250
-			}
+		ai_chance = {
+			factor = 100
 		}
+		# Esthil TODO
 	}
 }
 
-#The Theft
+
+# The Theft
 country_event = {
 	id = flavor_esthil.19
 	title = flavor_esthil.19.t
@@ -1156,5 +694,348 @@ country_event = {
 		}
 		add_prestige = -10
 		add_historical_rival = B54
+	}
+}
+
+# Skull Keep
+country_event = {
+	id = flavor_esthil.20
+	title = flavor_esthil.20.t
+	desc = flavor_esthil.20.d
+	picture = BIG_BOOK_eventPicture
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+	
+	option = {
+		name = "flavor_esthil.20.a"
+		ai_chance = {
+			factor = 100
+		}
+		# Esthil TODO
+	}
+}
+
+# Zaamalot Rising
+country_event = {
+	id = flavor_esthil.21
+	title = flavor_esthil.21.t
+	desc = flavor_esthil.21.d
+	picture = BIG_BOOK_eventPicture
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+	
+	option = {
+		name = "flavor_esthil.21.a"
+		ai_chance = {
+			factor = 100
+		}
+		# Esthil TODO
+	}
+}
+
+# The Lich-Queen of Escann
+country_event = {
+	id = flavor_esthil.22
+	title = flavor_esthil.22.t
+	desc = flavor_esthil.22.d
+	picture = BIG_BOOK_eventPicture
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+	
+	option = {
+		name = "flavor_esthil.22.a"
+		ai_chance = {
+			factor = 100
+		}
+		# Esthil TODO
+	}
+}
+
+## War of the Black Tower lead-up
+# The Fruits of Undead Labor
+country_event = {
+	id = flavor_esthil.30
+	title = flavor_esthil.30.t
+	desc = flavor_esthil.30.d
+	picture = BIG_BOOK_eventPicture
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+	
+	option = {
+		name = "flavor_esthil.30.a"
+		ai_chance = {
+			factor = 100
+		}
+		# Esthil TODO
+	}
+}
+
+# Milling Around
+country_event = {
+	id = flavor_esthil.31
+	title = flavor_esthil.31.t
+	desc = flavor_esthil.31.d
+	picture = BIG_BOOK_eventPicture
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+	
+	option = {
+		name = "flavor_esthil.31.a"
+		ai_chance = {
+			factor = 100
+		}
+		# Esthil TODO
+	}
+}
+
+# The Death Tax
+country_event = {
+	id = flavor_esthil.32
+	title = flavor_esthil.32.t
+	desc = flavor_esthil.32.d
+	picture = BIG_BOOK_eventPicture
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+	
+	option = {
+		name = "flavor_esthil.32.a"
+		ai_chance = {
+			factor = 100
+		}
+		# Esthil TODO
+	}
+}
+
+# The Preacher
+country_event = {
+	id = flavor_esthil.33
+	title = flavor_esthil.33.t
+	desc = flavor_esthil.33.d
+	picture = BIG_BOOK_eventPicture
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+	
+	option = {
+		name = "flavor_esthil.33.a"
+		ai_chance = {
+			factor = 100
+		}
+		# Esthil TODO
+	}
+}
+
+# Silmuna Solidarity
+country_event = {
+	id = flavor_esthil.34
+	title = flavor_esthil.34.t
+	desc = flavor_esthil.34.d
+	picture = BIG_BOOK_eventPicture
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+	
+	option = {
+		name = "flavor_esthil.34.a"
+		ai_chance = {
+			factor = 100
+		}
+		# Esthil TODO
+	}
+}
+
+# Chivalric Resistance
+country_event = {
+	id = flavor_esthil.35
+	title = flavor_esthil.35.t
+	desc = flavor_esthil.35.d
+	picture = BIG_BOOK_eventPicture
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+	
+	option = {
+		name = "flavor_esthil.35.a"
+		ai_chance = {
+			factor = 100
+		}
+		# Esthil TODO
+	}
+}
+
+# The Breach of Skull Keep
+country_event = {
+	id = flavor_esthil.36
+	title = flavor_esthil.36.t
+	desc = flavor_esthil.36.d
+	picture = BIG_BOOK_eventPicture
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+	
+	option = {
+		name = "flavor_esthil.36.a"
+		ai_chance = {
+			factor = 100
+		}
+		# Esthil TODO
+	}
+}
+
+# The War of the Black Tower, start
+country_event = {
+	id = flavor_esthil.37
+	title = flavor_esthil.37.t
+	desc = flavor_esthil.37.d
+	picture = BIG_BOOK_eventPicture
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+	
+	option = {
+		name = "flavor_esthil.37.a"
+		ai_chance = {
+			factor = 100
+		}
+		# Esthil TODO
+	}
+}
+
+# The Magisterium Intervenes
+country_event = {
+	id = flavor_esthil.38
+	title = flavor_esthil.38.t
+	desc = flavor_esthil.38.d
+	picture = BIG_BOOK_eventPicture
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+	
+	option = {
+		name = "flavor_esthil.38.a"
+		ai_chance = {
+			factor = 100
+		}
+		# Esthil TODO
+	}
+}
+
+# Magister-Militant Mobilization
+country_event = {
+	id = flavor_esthil.39
+	title = flavor_esthil.39.t
+	desc = flavor_esthil.39.d
+	picture = BIG_BOOK_eventPicture
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+	
+	option = {
+		name = "flavor_esthil.39.a"
+		ai_chance = {
+			factor = 100
+		}
+		# Esthil TODO
+	}
+}
+
+# Floodborn Betrayal, Varina victory
+country_event = {
+	id = flavor_esthil.40
+	title = flavor_esthil.40.t
+	desc = flavor_esthil.40.d
+	picture = BIG_BOOK_eventPicture
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+	
+	option = {
+		name = "flavor_esthil.40.a"
+		ai_chance = {
+			factor = 100
+		}
+		# Esthil TODO
+	}
+}
+
+# The Vault
+country_event = {
+	id = flavor_esthil.41
+	title = flavor_esthil.41.t
+	desc = flavor_esthil.41.d
+	picture = BIG_BOOK_eventPicture
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+	
+	option = {
+		name = "flavor_esthil.41.a"
+		ai_chance = {
+			factor = 100
+		}
+		# Esthil TODO
+	}
+}
+
+# Floodborn Betrayal, Varina defeat
+country_event = {
+	id = flavor_esthil.42
+	title = flavor_esthil.42.t
+	desc = flavor_esthil.42.d
+	picture = BIG_BOOK_eventPicture
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+	
+	option = {
+		name = "flavor_esthil.42.a"
+		ai_chance = {
+			factor = 100
+		}
+		# Esthil TODO
+	}
+}
+
+# The Flight
+country_event = {
+	id = flavor_esthil.43
+	title = flavor_esthil.43.t
+	desc = flavor_esthil.43.d
+	picture = BIG_BOOK_eventPicture
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+	
+	option = {
+		name = "flavor_esthil.43.a"
+		ai_chance = {
+			factor = 100
+		}
+		# Esthil TODO
+	}
+}
+
+# Let There be Light
+country_event = {
+	id = flavor_esthil.44
+	title = flavor_esthil.44.t
+	desc = flavor_esthil.44.d
+	picture = BIG_BOOK_eventPicture
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+	
+	option = {
+		name = "flavor_esthil.44.a"
+		ai_chance = {
+			factor = 100
+		}
+		# Esthil TODO
 	}
 }

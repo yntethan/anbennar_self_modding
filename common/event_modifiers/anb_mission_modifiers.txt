@@ -40496,3 +40496,43 @@ divination_1_deposit_divination_local_mod_S61_upgrade = {
 	local_manpower_modifier = 0.2
 	picture = "divination_mod_icon_spell_modifier"
 }
+
+# Esthil
+B54_canrecs_texts = { necromancy_experience_mod = 0.5 }
+
+B54_deadmines_active_1 = { 
+	trade_goods_size = 0.1
+	trade_goods_size_modifier = 0.2
+	monthly_esthil_necronomics_power_1 = -5
+	monthly_esthil_necronomics_power_2 = -5
+}
+B54_deadmines_active_2 = { 
+	trade_goods_size = 0.3
+	trade_goods_size_modifier = 0.6
+	monthly_esthil_necronomics_power_1 = -15
+	monthly_esthil_necronomics_power_2 = -15
+}
+B54_deadmines_active_3 = { 
+	trade_goods_size = 0.5
+	trade_goods_size_modifier = 1.0
+	monthly_esthil_necronomics_power_1 = -25
+	monthly_esthil_necronomics_power_2 = -25
+}
+B54_reapfields_active_1 = { 
+	trade_goods_size = 0.1
+	trade_goods_size_modifier = 0.2
+	monthly_esthil_necronomics_power_1 = -5
+	monthly_esthil_necronomics_power_2 = -5
+}
+B54_reapfields_active_2 = { 
+	trade_goods_size = 0.3
+	trade_goods_size_modifier = 0.6
+	monthly_esthil_necronomics_power_1 = -15
+	monthly_esthil_necronomics_power_2 = -15
+}
+B54_reapfields_active_3 = { 
+	trade_goods_size = 0.5
+	trade_goods_size_modifier = 1.0
+	monthly_esthil_necronomics_power_1 = -25
+	monthly_esthil_necronomics_power_2 = -25
+}
