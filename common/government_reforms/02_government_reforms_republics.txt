@@ -5775,6 +5775,7 @@ consolidate_power_into_different_candidates_reform = {
 	potential = {
 		NOT = { has_government_attribute = is_pirate_republic_reform }
 		NOT = { has_reform = pentapandemonium_reform  }
+		in_nakavi = no
 	}
 	trigger = {
 		custom_trigger_tooltip = {
@@ -5869,6 +5870,7 @@ absolute_president_reform = {
 	potential = {
 		is_revolutionary = yes
 		has_dlc = "Emperor"
+		in_nakavi = no
 	}
 	modifiers = {
 		all_power_cost = -0.05
@@ -5885,6 +5887,7 @@ revolutionary_council_reform = {
 	potential = {
 		has_dlc = "Emperor"
 		is_revolutionary = yes
+		in_nakavi = no
 	}
 	modifiers = {
 		max_revolutionary_zeal = 10

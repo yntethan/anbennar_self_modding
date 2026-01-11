@@ -4011,6 +4011,40 @@ on_siege_won_country = {
 			change_variable = { accretive_path_mil_chi = 5 }
 		}
 	}
+	if = {
+		limit = {
+			tag = L40
+			has_country_flag = L40_in_mouthersbane_war
+			L37 = { all_owned_province = { controlled_by = L40 } }
+		}
+		set_variable = { which = totalLoserDev value = 0 }
+		L37 = {
+			every_subject_country = { L40 = { vassalize = PREV } }
+			L40 = {
+				export_to_variable = { which = tempVassalDev value = total_development who = PREV }
+				change_variable = { which = totalLoserDev which = tempVassalDev }
+				set_variable = { which = tempVassalDev value = 0 }
+			}
+		}
+		multiply_variable = { which = totalLoserDev value = 5 }
+		while = { 
+			limit = { check_variable = { which = totalLoserDev value = 2 } }
+			add_treasury = 1
+			change_variable = { which = totalLoserDev value = -2 }
+		}
+		L37 = { every_owned_province = { cede_province = L40 } }
+		every_known_country = {
+			limit = {
+				capital_scope = { region = fahvanosy_region }
+			}
+			add_aggressive_expansion = {
+				who = L40
+				value = 20
+				apply_calc = yes
+			}
+		}
+		clr_country_flag = L40_in_mouthersbane_war
+	}
 }
 
 # country

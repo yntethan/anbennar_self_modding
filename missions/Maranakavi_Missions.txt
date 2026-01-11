@@ -25,10 +25,13 @@ maranakavi_missions_1 = {
 				reform_level = 2
 			}
 			OR = {
-				OR = {
-					has_adm_advisor_2 = yes
-					has_dip_advisor_2 = yes
-					has_mil_advisor_2 = yes
+				custom_trigger_tooltip = {
+					tooltip = L40_flop_tt
+					OR = {
+						has_adm_advisor_2 = yes
+						has_dip_advisor_2 = yes
+						has_mil_advisor_2 = yes
+					}
 				}
 				AND = {
 					employed_advisor = { category = ADM }
@@ -357,7 +360,7 @@ maranakavi_missions_4 = {
 				6615 = {
 					add_building_construction = {
 						building = fort_15th
-						speed = 1
+						speed = 0.5
 						cost = 0
 					}
 				}

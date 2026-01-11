@@ -4238,6 +4238,17 @@ requestpeace = {
 			always = no
         }
 	}
+	condition = {
+		tooltip = mouthersbane_war_end_tt
+		potential = {
+			ROOT = { 
+				has_country_flag = L40_in_mouthersbane_war 
+			}
+		}
+		allow = {
+			always = no
+		}
+	}
 	
 	condition = { #Rinta seekers Alefisol disaster war after Magicks incident
 		tooltip = ALEFISOL_INVASION_WAR_NAME_tt

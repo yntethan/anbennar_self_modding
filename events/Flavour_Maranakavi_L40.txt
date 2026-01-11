@@ -359,7 +359,7 @@ country_event = {
 					}
 				}
 				country_event = {
-					id = flavour_maranakavi.5
+					id = flavour_maranakavi.6
 					days = 15
 				}
 			}
@@ -375,7 +375,7 @@ country_event = {
 					}
 				}
 				country_event = {
-					id = flavour_maranakavi.6
+					id = flavour_maranakavi.5
 					days = 15
 				}
 			}
@@ -436,6 +436,8 @@ country_event = {
 				}
 			}
 		}
+		custom_tooltip = mouthersbane_war_end_tt
+		set_country_flag = L40_in_mouthersbane_war
 		add_country_modifier = {
 			name = L40_go_for_the_throat
 			duration = 1825
@@ -496,6 +498,8 @@ country_event = {
 				}
 			}
 		}
+		custom_tooltip = mouthersbane_war_end_tt
+		set_country_flag = L40_in_mouthersbane_war
 		add_country_modifier = {
 			name = L40_super_go_for_the_throat
 			duration = 1825
