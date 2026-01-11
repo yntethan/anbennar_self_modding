@@ -10,6 +10,9 @@ L40_ananena_absent = {
 L40_ananena_howls = {
 	trade_value = 1
 }
+L40_ananenas_orbit = {
+	local_unrest = 1
+}
 L40_ananena_grows = {
 	local_governing_cost = -0.1
 	local_governing_cost_increase = -15

@@ -25,7 +25,7 @@ country_event = {
 				id = flavour_maranakavi.2
 				days = 90
 			}
-			set_variable = {
+			set_variable = { #All of these are set IMMEDIATELY in order to make sure tooltips display "0" instead of a blank space
 				which = CurrentPity
 				value = 0
 			}
@@ -97,53 +97,70 @@ country_event = {
 	
 	is_triggered_only = yes
 
+	immediate = {
+		hidden_effect = {
+			L37 = {
+				random_owned_or_subject_province = {
+					limit = {
+						NOT = { has_province_flag = land_of_the_free_picked }
+						development = 3
+						OR = {
+							culture = mboala
+							culture = fomarati
+						}
+					}
+					set_province_flag = selected_for_high_card_flag #This is done this way to make the tooltip cleaner RE getting Fomarati as a free culture
+				}
+			}
+		}
+	}
+	
+	after = {
+		hidden_effect = {
+			L37 = {
+				random_owned_or_subject_province = {
+					limit = { has_province_flag = selected_for_high_card_flag }
+					clr_province_flag = selected_for_high_card_flag
+				}
+			}
+		}
+	}
+
 	option = {
 		name = flavour_maranakavi.2.a
 		set_country_flag = L40_land_of_the_free_active
 		L37 = {
 			random_owned_or_subject_province = {
-				limit = {
-					NOT = { has_province_flag = land_of_the_free_picked }
-					development = 3
-					OR = {
-						culture = mboala
-						culture = fomarati
+				limit = { has_province_flag = selected_for_high_card_flag }
+				custom_tooltip = L40_high_card_tt
+				hidden_effect = {
+					random_list = {
+						1 = {
+							trigger = { base_tax = 2 }
+							add_base_tax = -1
+							6615 = { add_base_tax = 1 }
+						}
+						1 = {
+							trigger = { base_production = 2 }
+							add_base_production = -1
+							6615 = { add_base_production = 1 }
+						}
+						1 = {
+							trigger = { base_manpower = 2 }
+							add_base_manpower = -1
+							6615 = { add_base_manpower = 1 }
+						}
+					}
+					owner = {
+						add_opinion = {
+							who = L40
+							modifier = emigrant_enmity
+						}
 					}
 				}
-				random_list = {
-					1 = {
-						trigger = { base_tax = 2 }
-						add_base_tax = -1
-						6615 = { add_base_tax = 1 }
-					}
-					1 = {
-						trigger = { base_production = 2 }
-						add_base_production = -1
-						6615 = { add_base_production = 1 }
-					}
-					1 = {
-						trigger = { base_manpower = 2 }
-						add_base_manpower = -1
-						6615 = { add_base_manpower = 1 }
-					}
-				}
-				owner = {
-					add_opinion = {
-						who = L40
-						modifier = emigrant_enmity
-					}
-				}
-				if = {
-					limit = { 
-						culture = fomarati 
-						L40 = { 
-							NOT = { has_country_flag = L40_fomarati_free } 
-						} 
-					}
-					L40 = { 
-						anb_add_accepted_culture_or_dip_power = { culture = fomarati free = yes }
-						set_country_flag = L40_fomarati_free
-					}
+				add_province_modifier = {
+					name = L40_ananenas_orbit
+					duration = -1
 				}
 				set_province_flag = land_of_the_free_picked
 			}
@@ -167,6 +184,19 @@ country_event = {
 					value = 10
 				}
 			}
+		}
+		if = {
+			limit = { 
+				L37 = {
+					any_owned_or_subject_province = {
+						has_province_flag = selected_for_high_card_flag
+						culture = fomarati
+					}
+				}
+				NOT = { has_country_flag = L40_fomarati_free } 
+			}
+			anb_add_accepted_culture_or_dip_power = { culture = fomarati free = yes }
+			set_country_flag = L40_fomarati_free
 		}
 		6615 = { add_core = L37 }
 	}
@@ -194,52 +224,69 @@ country_event = {
 		}
 	}
 
+	immediate = {
+		hidden_effect = {
+			L37 = {
+				random_owned_or_subject_province = {
+					limit = {
+						NOT = { has_province_flag = land_of_the_free_picked }
+						development = 3
+						OR = {
+							culture = mboala
+							culture = fomarati
+						}
+					}
+					set_province_flag = selected_for_high_card_flag #This is done this way to make the tooltip cleaner RE getting Fomarati as a free culture
+				}
+			}
+		}
+	}
+	
+	after = {
+		hidden_effect = {
+			L37 = {
+				random_owned_or_subject_province = {
+					limit = { has_province_flag = selected_for_high_card_flag }
+					clr_province_flag = selected_for_high_card_flag
+				}
+			}
+		}
+	}
+
 	option = {
 		name = flavour_maranakavi.3.a
 		L37 = {
 			random_owned_or_subject_province = {
-				limit = {
-					NOT = { has_province_flag = land_of_the_free_picked }
-					development = 3
-					OR = {
-						culture = mboala
-						culture = fomarati
+				limit = { has_province_flag = selected_for_high_card_flag }
+				custom_tooltip = L40_high_card_tt
+				hidden_effect = {
+					random_list = {
+						1 = {
+							trigger = { base_tax = 2 }
+							add_base_tax = -1
+							6615 = { add_base_tax = 1 }
+						}
+						1 = {
+							trigger = { base_production = 2 }
+							add_base_production = -1
+							6615 = { add_base_production = 1 }
+						}
+						1 = {
+							trigger = { base_manpower = 2 }
+							add_base_manpower = -1
+							6615 = { add_base_manpower = 1 }
+						}
+					}
+					owner = {
+						add_opinion = {
+							who = L40
+							modifier = emigrant_enmity
+						}
 					}
 				}
-				random_list = {
-					1 = {
-						trigger = { base_tax = 2 }
-						add_base_tax = -1
-						6615 = { add_base_tax = 1 }
-					}
-					1 = {
-						trigger = { base_production = 2 }
-						add_base_production = -1
-						6615 = { add_base_production = 1 }
-					}
-					1 = {
-						trigger = { base_manpower = 2 }
-						add_base_manpower = -1
-						6615 = { add_base_manpower = 1 }
-					}
-				}
-				owner = {
-					add_opinion = {
-						who = L40
-						modifier = emigrant_enmity
-					}
-				}
-				if = {
-					limit = { 
-						culture = fomarati 
-						L40 = { 
-							NOT = { has_country_flag = L40_fomarati_free } 
-						} 
-					}
-					L40 = { 
-						anb_add_accepted_culture_or_dip_power = { culture = fomarati free = yes }
-						set_country_flag = L40_fomarati_free
-					}
+				add_province_modifier = {
+					name = L40_ananenas_orbit
+					duration = -1
 				}
 				set_province_flag = land_of_the_free_picked
 			}
@@ -263,6 +310,19 @@ country_event = {
 					value = 10
 				}
 			}
+		}
+		if = {
+			limit = { 
+				L37 = {
+					any_owned_or_subject_province = {
+						has_province_flag = selected_for_high_card_flag
+						culture = fomarati
+					}
+				}
+				NOT = { has_country_flag = L40_fomarati_free } 
+			}
+			anb_add_accepted_culture_or_dip_power = { culture = fomarati free = yes }
+			set_country_flag = L40_fomarati_free
 		}
 		if = {
 			limit = {
@@ -395,45 +455,46 @@ country_event = {
 	option = {
 		name = flavour_maranakavi.5.a
 		if = {
-			limit = { L37 = { dynasty = "Mouthersbane" } }
+			limit = { 
+				L37 = {
+					OR = {
+						has_heir_flag = mihitarab_haingo_rules_flag
+						has_ruler_flag = mihitarab_haingo_rules_flag
+					}
+				} 
+			}
 			if = {
-				limit = {
-					L37 = { has_heir = "Haingo" }
-					heir_has_ruler_dynasty = yes
-				}
+				limit = { L37 = { has_heir_flag = mihitarab_haingo_rules_flag } }
 				custom_tooltip = haingo_captive_tt
 				hidden_effect = { L37 = { kill_heir = { allow_new_heir = no } } }
 			}
 			if = {
-				limit = { L37 = { has_ruler = "Haingo" } }
+				limit = { L37 = { has_ruler_flag = mihitarab_haingo_rules_flag } }
 				custom_tooltip = haingo_captive_tt
 				hidden_effect = { L37 = { kill_ruler = yes } }
 			}
 		}
+		custom_tooltip = mouthersbane_war_random_tt
 		L37 = {
-			every_ally = {
-				break_alliance = L37
-				white_peace = L40
+			hidden_effect = {
+				every_ally = {
+					break_alliance = L37
+					white_peace = L40
+				}
+				every_owned_province = {
+					limit = { has_province_flag = land_of_the_free_picked is_capital = no }
+					add_province_triggered_modifier = L40_mouthersbane_war_randomiser
+				}
+				every_subject_country = {
+					every_owned_province = {
+						limit = { has_province_flag = land_of_the_free_picked is_capital = no }
+						add_province_triggered_modifier = L40_mouthersbane_war_randomiser
+					}
+				}
 			}
 			add_country_modifier = {
 				name = L40_yikes
 				duration = 3650
-			}
-			every_owned_province = {
-				limit = { has_province_flag = land_of_the_free_picked is_capital = no }
-				random = {
-					chance = 50
-					change_controller = L40
-				}
-			}
-			every_subject_country = {
-				every_owned_province = {
-					limit = { has_province_flag = land_of_the_free_picked is_capital = no }
-					random = {
-						chance = 50
-						change_controller = L40
-					}
-				}
 			}
 		}
 		custom_tooltip = mouthersbane_war_end_tt
@@ -457,45 +518,46 @@ country_event = {
 	option = {
 		name = flavour_maranakavi.6.a
 		if = {
-			limit = { L37 = { dynasty = "Mouthersbane" } }
+			limit = { 
+				L37 = {
+					OR = {
+						has_heir_flag = mihitarab_haingo_rules_flag
+						has_ruler_flag = mihitarab_haingo_rules_flag
+					}
+				} 
+			}
 			if = {
-				limit = {
-					L37 = { has_heir = "Haingo" }
-					heir_has_ruler_dynasty = yes
-				}
+				limit = { L37 = { has_heir_flag = mihitarab_haingo_rules_flag } }
 				custom_tooltip = haingo_captive_tt
 				hidden_effect = { L37 = { kill_heir = { allow_new_heir = no } } }
 			}
 			if = {
-				limit = { L37 = { has_ruler = "Haingo" } }
+				limit = { L37 = { has_ruler_flag = mihitarab_haingo_rules_flag } }
 				custom_tooltip = haingo_captive_tt
 				hidden_effect = { L37 = { kill_ruler = yes } }
 			}
 		}
+		custom_tooltip = mouthersbane_war_random_tt
 		L37 = {
-			every_ally = {
-				break_alliance = L37
-				white_peace = L40
+			hidden_effect = {
+				every_ally = {
+					break_alliance = L37
+					white_peace = L40
+				}
+				every_owned_province = {
+					limit = { has_province_flag = land_of_the_free_picked is_capital = no }
+					add_province_triggered_modifier = L40_mouthersbane_war_randomiser
+				}
+				every_subject_country = {
+					every_owned_province = {
+						limit = { has_province_flag = land_of_the_free_picked is_capital = no }
+						add_province_triggered_modifier = L40_mouthersbane_war_randomiser
+					}
+				}
 			}
 			add_country_modifier = {
 				name = L40_super_yikes
 				duration = 3650
-			}
-			every_owned_province = {
-				limit = { has_province_flag = land_of_the_free_picked is_capital = no }
-				random = {
-					chance = 50
-					change_controller = L40
-				}
-			}
-			every_subject_country = {
-				every_owned_province = {
-					limit = { has_province_flag = land_of_the_free_picked is_capital = no }
-					random = {
-						chance = 50
-						change_controller = L40
-					}
-				}
 			}
 		}
 		custom_tooltip = mouthersbane_war_end_tt

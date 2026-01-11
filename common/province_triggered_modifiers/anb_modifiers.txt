@@ -7326,7 +7326,6 @@ gor_vazumbrog_algorithm_of_eternity_randomizer_ptm = {
 	}
 }
 
-
 gacha_randomiser = {
 	hidden = yes
 
@@ -7340,6 +7339,29 @@ gacha_randomiser = {
 
 	on_activation = {
 		owner = { country_event = { id = flavour_maranakavi.69 } }
+		remove_province_triggered_modifier = gacha_randomiser
+	}
+
+	on_deactivation = {
+	}
+}
+
+L40_mouthersbane_war_randomiser = {
+	hidden = yes
+
+	potential = {
+		always = yes
+	}
+
+	trigger = {
+		always = yes
+	}
+
+	on_activation = {
+		random = {
+			chance = 50
+			change_controller = L40
+		}
 		remove_province_triggered_modifier = gacha_randomiser
 	}
 

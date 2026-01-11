@@ -23,6 +23,7 @@
  flavour_maranakavi.2.t:0 "High Card"
  flavour_maranakavi.2.d:0 "High Card"
  flavour_maranakavi.2.a:0 "High Card"
+ L40_high_card_tt:0 "This province §Rloses 1§! random development, which is §Ggained§! by the province of §Y[Root.Capital.GetName]§!. The owner of this province gets §R-25§! opinion of §YMaranakavi§! for §Y25§! years."
  flavour_maranakavi.3.t:0 "Land Of The Free"
  flavour_maranakavi.3.d:0 "Land Of The Free"
  flavour_maranakavi.3.a:0 "Land Of The Free"
@@ -30,8 +31,9 @@
  flavour_maranakavi.4.t:0 "Mouthersbane Must Die!"
  flavour_maranakavi.4.d:0 "Mouthersbane Must Die!"
  flavour_maranakavi.4.a:0 "Mouthersbane Must Die!"
- haingo_captive_tt:0 "§YHaingo Mouthersbane§! has been successfully taken captive!"
+ haingo_captive_tt:0 "§YHaingo Mouthersbane§! has been taken captive!"
  mouthersbane_war_end_tt:0 "This war will end when §YMaranakavi§! has §Yoccupied all provinces§! owned by §YMihitarab§!."
+ mouthersbane_war_random_tt:0 "§YMihitarab's§! allies desert them!\nAll provinces owned by §YMihitarab§! and §Ytheir subjects§! with the '§YAnãnena's Orbit§!' modifier, excluding capital provinces, have a §G50.0%§! chance to be §Goccupied§! by §YMaranakavi§!!"
  flavour_maranakavi.5.t:0 "The [GetYear] Incident"
  flavour_maranakavi.5.d:0 "The [GetYear] Incident"
  flavour_maranakavi.5.a:0 "The [GetYear] Incident"
@@ -46,6 +48,8 @@
  desc_L40_ananena_howls:0 "Anãnena Howls!"
  L40_ananena_absent:0 "Anãnena's Absence"
  desc_L40_ananena_absent:0 "Anãnena's Absence"
+ L40_ananenas_orbit:0 "Anãnena's Orbit"
+ desc_L40_ananenas_orbit:0 "Some former residents of this province have been convinced to move to Anãnena. Those that remain can't deny their curiosity..."
  L40_ananena_grows:0 "Anãnena Grows" #hidden
  desc_L40_ananena_grows:0 "Anãnena Grows" #hidden
  L40_it_takes_a_village:0 "It Takes A Village"
