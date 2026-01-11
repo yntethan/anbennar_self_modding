@@ -2882,3 +2882,19 @@ B54_st_has_or_is_adjacent_to_mage_tower = {
 		}
 	}
 }
+B54_st_has_gov_power = {
+	if = { limit = { has_government_mechanic = esthil_necronomics_mechanic_2 }
+		has_government_power = {
+			mechanic_type = esthil_necronomics_mechanic_2
+			power_type = esthil_necronomics_power_2
+			value = $needed_gov_power$
+		}
+	}
+	else = {
+		has_government_power = {
+			mechanic_type = esthil_necronomics_mechanic_1
+			power_type = esthil_necronomics_power_1
+			value = $needed_gov_power$
+		}
+	}
+}

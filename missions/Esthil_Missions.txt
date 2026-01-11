@@ -213,21 +213,13 @@ esthil_missions_b1 = {
 				}
 				amount = 2
 			}
-			has_government_power = {
-				mechanic_type = esthil_necronomics_mechanic_1
-				power_type = esthil_necronomics_power_1
-				value = 1000
-			}
+			B54_st_has_gov_power = { needed_gov_power = 1000 }
 		}
 		
 		effect = {
 			# ESTHIL TODO
 			# Custom tooltip, unlocks project
-			add_government_power = {
-				mechanic_type = esthil_necronomics_mechanic_1
-				power_type = esthil_necronomics_power_1
-				value = -1000
-			}
+			B54_se_add_gov_power = { added_gov_power = -1000 }
 			865 = { add_province_modifier = { name = B54_pmod_the_black_sepulcher duration = -1 } }
 		}
 	}
@@ -482,19 +474,11 @@ esthil_missions_c1 = {
 				num_of_buildings_in_province = 4
 				has_manufactory_trigger = yes
 			}
-			has_government_power = {
-				mechanic_type = esthil_necronomics_mechanic_1
-				power_type = esthil_necronomics_power_1
-				value = 5000
-			}
+			B54_st_has_gov_power = { needed_gov_power = 5000 }
 		}
 		
 		effect = {
-			add_government_power = {
-				mechanic_type = esthil_necronomics_mechanic_1
-				power_type = esthil_necronomics_power_1
-				value = -5000
-			}
+			B54_se_add_gov_power = { added_gov_power = -5000 }
 			country_event = { id = flavor_esthil.14 }
 			hidden_effect = { country_event = { id = flavor_esthil.15 days = 90 } }
 		}
@@ -1165,19 +1149,11 @@ esthil_missions_b2 = {
 		provinces_to_highlight = { }
 		
 		trigger = {
-			has_government_power = {
-				mechanic_type = esthil_necronomics_mechanic_2	
-				power_type = esthil_necronomics_power_2
-				value = 25000
-			}
+			B54_st_has_gov_power = { needed_gov_power = 25000 }
 		}
 		
 		effect = {
-			add_government_power = {
-				mechanic_type = esthil_necronomics_mechanic_2	
-				power_type = esthil_necronomics_power_2
-				value = -25000
-			}
+			B54_se_add_gov_power = { added_gov_power = -25000 }
 			country_event = { id = flavor_esthil.21 days = 90 }
 		}
 	}

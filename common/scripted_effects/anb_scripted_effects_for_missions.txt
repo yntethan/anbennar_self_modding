@@ -21415,3 +21415,21 @@ B54_se_apply_current_deadmines = {
 		add_province_modifier = { name = B54_mod_active_deadmines_1 duration = -1 }
 	}
 }
+
+# Country scope
+B54_se_add_gov_power = {
+	if = { limit = { has_government_mechanic = esthil_necronomics_mechanic_2 }
+		add_government_power = {
+			mechanic_type = esthil_necronomics_mechanic_2
+			power_type = esthil_necronomics_power_2
+			value = $added_gov_power$
+		}
+	}
+	else = {
+		add_government_power = {
+			mechanic_type = esthil_necronomics_mechanic_1
+			power_type = esthil_necronomics_power_1
+			value = $added_gov_power$
+		}
+	}
+}
