@@ -2279,6 +2279,8 @@ country_event = {
 		}
 	}
 	# We can use them in our court
+	# If you modify this, please also mirror the changes in esthil missions.
+	# You can find the relevant part by searching for castonath_patricians_events.200.
 	option = {
 		name = castonath_patricians_events.200.c
 		ai_chance = { factor = 5 }

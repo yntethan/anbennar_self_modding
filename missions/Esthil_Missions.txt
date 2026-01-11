@@ -64,7 +64,13 @@ esthil_missions_a1 = {
 		}
 		
 		effect = {
-			# ESTHIL TODO
+			give_magical_infrastructure_perm_bypass = yes
+			# ESTHIL TODO, estate privilege
+			change_estate_land_share = { estate = estate_church share = -2.5 }	
+			change_estate_land_share = { estate = estate_nobles share = -2.5 }	
+			change_estate_land_share = { estate = estate_burghers share = -2.5 }	
+			change_estate_land_share = { estate = estate_adventurers share = -2.5 }	
+			change_estate_land_share = { estate = estate_mages share = 10 }	
 		}
 	}
 
@@ -82,7 +88,7 @@ esthil_missions_a1 = {
 		}
 		
 		effect = {
-			# ESTHIL TODO
+			country_event = { id = flavor_esthil.13 }
 		}
 	}
 
@@ -111,7 +117,7 @@ esthil_missions_a1 = {
 		}
 		
 		effect = {
-			# ESTHIL TODO
+			add_country_modifier = { name = B54_cmod_want_not duration = -1 }
 		}
 	}
 }
@@ -176,6 +182,7 @@ esthil_missions_b1 = {
 		
 		effect = {
 			# ESTHIL TODO
+			hidden_effect = { country_event = { id = flavor_esthil.11 days = 90 } }
 		}
 	}
 
@@ -214,8 +221,14 @@ esthil_missions_b1 = {
 		}
 		
 		effect = {
-			# Custom tooltip, unlocks project
 			# ESTHIL TODO
+			# Custom tooltip, unlocks project
+			add_government_power = {
+				mechanic_type = esthil_necronomics_mechanic_1
+				power_type = esthil_necronomics_power_1
+				value = -1000
+			}
+			865 = { add_province_modifier = { name = B54_pmod_the_black_sepulcher duration = -1 } }
 		}
 	}
 
@@ -237,6 +250,7 @@ esthil_missions_b1 = {
 		
 		effect = {
 			# ESTHIL TODO
+			# Needs to make custom TT explainign privileges being disabled and new ones being made.
 		}
 	}
 
@@ -333,7 +347,19 @@ esthil_missions_b1 = {
 		}
 		
 		effect = {
-			# ESTHIL TODO
+			# Esthil TODO
+			# Tooltip explaining farm estate allowing extra manufactory.
+			# Tooltip saying that gold will not be flipped?
+			lower_nath_area = { 
+				change_trade_goods = wine
+				add_province_modifier = { name = B54_mod_active_reapfields_level_1 duration = -1}
+			}
+			nortmere_area = { 
+				change_trade_goods = grain
+				add_province_modifier = { name = B54_mod_active_reapfields_level_1 duration = -1}
+			}
+			B54_se_decrease_food_scarcity = yes
+			hidden_effect = { set_country_flag = B54_flag_reapfields_level_1 }
 		}
 	}
 }
@@ -378,7 +404,17 @@ esthil_missions_c1 = {
 		}
 		
 		effect = {
-			# ESTHIL TODO
+			if = { limit = { 840 = { NOT = { has_building = mage_tower } } }
+				add_treasury = -250
+				840 = { 
+					add_building_construction = { building = mage_tower speed = 0.5 cost = 0 } 
+					add_province_modifier = { name = B54_mod_esthil duration = -1 }
+				}
+			}
+			else = {
+				840 = { add_province_modifier = { name = B54_mod_esthil duration = -1 } }
+			}
+			# ESTHIL TODO custom tooltip augmenting reduced research regulations
 		}
 	}
 
@@ -401,7 +437,7 @@ esthil_missions_c1 = {
 		}
 		
 		effect = {
-			# ESTHIL TODO
+			832 = { add_province_modifier = { B54_pmod_esthil_academy_of_magic duration = -1 } }
 		}
 	}
 
@@ -425,7 +461,7 @@ esthil_missions_c1 = {
 		}
 		
 		effect = {
-			# ESTHIL TODO
+			832 = { add_province_modifier = { name = B54_pmod_castonath_academy duration = -1 } }
 		}
 	}
 
@@ -454,7 +490,13 @@ esthil_missions_c1 = {
 		}
 		
 		effect = {
-			# ESTHIL TODO
+			add_government_power = {
+				mechanic_type = esthil_necronomics_mechanic_1
+				power_type = esthil_necronomics_power_1
+				value = -5000
+			}
+			country_event = { id = flavor_esthil.14 }
+			hidden_effect = { country_event = { id = flavor_esthil.15 days = 90 } }
 		}
 	}
 
@@ -489,7 +531,7 @@ esthil_missions_c1 = {
 		}
 		
 		effect = {
-			# ESTHIL TODO
+			country_event = { id = flavor_esthil.16 }
 		}
 	}
 
@@ -557,7 +599,7 @@ esthil_missions_c1 = {
 		}
 		
 		effect = {
-			# ESTHIL TODO
+			country_event = { id = flavor_esthil.30 }
 		}
 	}
 
@@ -617,6 +659,39 @@ esthil_missions_d1 = {
 		
 		effect = {
 			# ESTHIL TODO
+			# Custom tooltip explaining trade good flip plus Deadmines modifier and application of Deposit Divination.
+			hidden_effect = {
+				coalwoud_area = { 
+					if = { limit = { NOT = { province_with_mineable_goods = yes } }
+						random_list = {
+							1 = { change_trade_goods = iron }
+							1 = { change_trade_goods = copper }
+						}
+						add_province_modifier = { name = divination_1_deposit_divination_local_mod duration = 1825 }
+					}
+					add_province_modifier = { name = B54_mod_active_deadmines_level_1 duration = -1 }
+				}
+				serpentsmarck_area = { 
+					if = { limit = { NOT = { province_with_mineable_goods = yes } }
+						random_list = {
+							1 = { change_trade_goods = iron }
+							1 = { change_trade_goods = copper }
+						}
+						add_province_modifier = { name = divination_1_deposit_divination_local_mod duration = 1825 }
+					}
+					add_province_modifier = { name = B54_mod_active_deadmines_level_1 duration = -1 }
+				}
+				860 = { 
+					if = { limit = { NOT = { province_with_mineable_goods = yes } }
+						random_list = {
+							1 = { change_trade_goods = iron }
+							1 = { change_trade_goods = copper }
+						}
+						add_province_modifier = { name = divination_1_deposit_divination_local_mod duration = 1825 }
+					}
+					add_province_modifier = { name = B54_mod_active_deadmines_level_1 duration = -1 }
+				}
+			}
 		}
 	}
 }
@@ -647,7 +722,7 @@ esthil_missions_d1_hidden = {
 		}
 		
 		effect = {
-			# ESTHIL TODO
+			country_event = { id = flavor_esthil.20 }
 		}
 	}
 
@@ -683,7 +758,60 @@ esthil_missions_e1 = {
 		}
 		
 		effect = {
-			# ESTHIL TODO
+			if = { limit = { NOT = { has_estate = estate_castonath_patricians } }
+				add_dip_power = -200
+				# Just copy-pasted this part from castonath_patricians_events.200.
+				set_country_flag = castonath_patricians_reinstated
+				custom_tooltip = reinstated_patricians_tt
+				custom_tooltip = remove_burghers_for_patricians_tt
+				833 = {
+					if = {
+						limit = { owned_by = ROOT }
+						remove_province_modifier = castonath_patrician_influence_full
+						remove_province_modifier = castonath_patrician_influence_significant
+						remove_province_modifier = castonath_patrician_influence_considerable
+						remove_province_modifier = castonath_patrician_influence_some
+					}
+				}
+				832 = {
+					if = {
+						limit = { owned_by = ROOT }
+						remove_province_modifier = castonath_patrician_influence_full
+						remove_province_modifier = castonath_patrician_influence_significant
+						remove_province_modifier = castonath_patrician_influence_considerable
+						remove_province_modifier = castonath_patrician_influence_some
+						add_center_of_trade_level = 2
+					}
+				}
+				831 = {
+					if = {
+						limit = { owned_by = ROOT }
+						remove_province_modifier = castonath_patrician_influence_full
+						remove_province_modifier = castonath_patrician_influence_significant
+						remove_province_modifier = castonath_patrician_influence_considerable
+						remove_province_modifier = castonath_patrician_influence_some
+					}
+				}
+			}
+			set_capital = 832
+			# Esthil TODO custom tooltip
+			hidden_effect = {
+				inner_castanor_region = {
+					limit = {
+						NOT = {
+							OR = {
+								area = clouded_wood_area
+								area = esshyl_area
+								area = nortessord_area
+								area = sarwood_area
+								province_id = 743
+								province_id = 861
+							}
+						}
+					}
+					add_permanent_claim = ROOT
+				}
+			}
 		}
 	}
 
@@ -758,7 +886,25 @@ esthil_missions_e1 = {
 		}
 		
 		effect = {
-			# ESTHIL TODO
+			# ESTHIL TODO custom tooltip
+			hidden_effect = {
+				inner_castanor_region = {
+					limit = {
+						NOT = {
+							OR = {
+								area = clouded_wood_area
+								area = esshyl_area
+								area = nortessord_area
+								area = sarwood_area
+								province_id = 743
+								province_id = 861
+							}
+						}
+					}
+					add_province_modifier = { name = B54_pmod_within_white_walls duration = -1 }
+				}
+			}
+			hidden_effect = { country_event = { id = flavor_esthil.12 days = 30 } }
 		}
 	}
 
@@ -769,7 +915,9 @@ esthil_missions_e1 = {
 			B54_mission_within_white_walls
 		}
 		
-		provinces_to_highlight = { }
+		provinces_to_highlight = { 
+			province_id = 834
+		}
 		
 		trigger = {
 			834 = {
@@ -791,7 +939,7 @@ esthil_missions_e1 = {
 		}
 		
 		effect = {
-			# ESTHIL TODO
+			834 = { add_province_modifier = { name = B54_pmod_sapphire_eye_hq duration = -1 } }
 		}
 	}
 
@@ -820,7 +968,17 @@ esthil_missions_e1 = {
 		}
 		
 		effect = {
-			# ESTHIL TODO
+			# ESTHIL TODO, for min autonomy
+			burnoll_area = { add_permanent_claim = ROOT }
+			escerfork_area = { add_permanent_claim = ROOT }
+			humacvord_area = { add_permanent_claim = ROOT }
+			medirleigh_area = { add_permanent_claim = ROOT }
+			themin_area = { add_permanent_claim = ROOT }
+			esshyl_area = { add_permanent_claim = ROOT }
+			sarwood_area = { add_permanent_claim = ROOT }
+			clouded_wood_area = { add_permanent_claim = ROOT }
+			nortessord_area = { add_permanent_claim = ROOT }
+			861 = { add_permanent_claim = ROOT }
 		}
 	}
 
@@ -882,7 +1040,50 @@ esthil_missions_e1 = {
 		}
 		
 		effect = {
-			# ESTHIL TODO
+			# ESTHIL TODO, custom tooltip for Deadmines flip. Can just reuse from main Deadmines mission.
+			B54_se_decrease_food_scarcity = yes
+			hidden_effect = {
+				861 = {
+					if = { limit = { NOT = { province_with_mineable_goods = yes } }
+						random_list = {
+							1 = { change_trade_goods = iron }
+							1 = { change_trade_goods = copper }
+						}
+						add_province_modifier = { name = divination_1_deposit_divination_local_mod duration = 1825 }
+					}
+					B54_se_apply_current_deadmines = yes
+				}
+				coalwoud_area = { 
+					if = { limit = { NOT = { province_with_mineable_goods = yes } }
+						random_list = {
+							1 = { change_trade_goods = iron }
+							1 = { change_trade_goods = copper }
+						}
+						add_province_modifier = { name = divination_1_deposit_divination_local_mod duration = 1825 }
+					}
+					B54_se_apply_current_deadmines = yes
+				}
+				nortessord_area = { 
+					if = { limit = { NOT = { province_with_mineable_goods = yes } }
+						random_list = {
+							1 = { change_trade_goods = iron }
+							1 = { change_trade_goods = copper }
+						}
+						add_province_modifier = { name = divination_1_deposit_divination_local_mod duration = 1825 }
+					}
+					B54_se_apply_current_deadmines = yes
+				}
+				esshyl_area = { limit = { NOT = { province_id = 880 } }
+					if = { limit = { NOT = { province_with_mineable_goods = yes } }
+						random_list = {
+							1 = { change_trade_goods = iron }
+							1 = { change_trade_goods = copper }
+						}
+						add_province_modifier = { name = divination_1_deposit_divination_local_mod duration = 1825 }
+					}
+					B54_se_apply_current_deadmines = yes
+				}
+			}
 		}
 	}
 }
@@ -913,7 +1114,7 @@ esthil_missions_a2 = {
 		}
 		
 		effect = {
-			# ESTHIL TODO
+			# ESTHIL TODO, shaded keep transformation
 		}
 	}
 }
@@ -947,7 +1148,9 @@ esthil_missions_b2 = {
 		}
 		
 		effect = {
-			# ESTHIL TODO
+			if = { limit = { exists = B02 }
+				inherit = B02
+			}
 		}
 	}
 
@@ -965,12 +1168,17 @@ esthil_missions_b2 = {
 			has_government_power = {
 				mechanic_type = esthil_necronomics_mechanic_2	
 				power_type = esthil_necronomics_power_2
-				value = 1000
+				value = 25000
 			}
 		}
 		
 		effect = {
-			# ESTHIL TODO
+			add_government_power = {
+				mechanic_type = esthil_necronomics_mechanic_2	
+				power_type = esthil_necronomics_power_2
+				value = -25000
+			}
+			country_event = { id = flavor_esthil.21 days = 90 }
 		}
 	}
 
@@ -993,7 +1201,11 @@ esthil_missions_b2 = {
 		}
 		
 		effect = {
-			# ESTHIL TODO
+			inner_castanor_region = { add_permanent_claim = ROOT }
+			south_castanor_region = { add_permanent_claim = ROOT }
+			west_castanor_region = { add_permanent_claim = ROOT }
+			whistlevale_area = { add_permanent_claim = ROOT }
+			cursewood_area = { add_permanent_claim = ROOT }
 		}
 	}
 
@@ -1026,7 +1238,7 @@ esthil_missions_c2 = {
 		}
 		
 		effect = {
-			# ESTHIL TODO
+			country_event = { id = flavor_esthil.23 }
 		}
 	}
 
@@ -1048,7 +1260,7 @@ esthil_missions_c2 = {
 		}
 		
 		effect = {
-			# ESTHIL TODO
+			# ESTHIL TODO, north citadel transformation
 		}
 	}
 
@@ -1082,7 +1294,7 @@ esthil_missions_c2 = {
 		}
 		
 		effect = {
-			# ESTHIL TODO
+			country_event = { id = flavor_esthil.22 }
 		}
 	}
 }
@@ -1120,7 +1332,7 @@ esthil_missions_d2 = {
 		}
 		
 		effect = {
-			# ESTHIL TODO
+			add_province_modifier = { name = B54_cmod_well_of_souls duration = -1 }
 		}
 	}
 
@@ -1146,6 +1358,12 @@ esthil_missions_d2 = {
 		
 		effect = {
 			# ESTHIL TODO
+			# Custom tooltip (+ implementation) for Acolyte stuff, boost to necromantic administration
+			add_adm_power = -100
+			add_dip_power = -100
+			add_mil_power = -100
+			add_treasury = -10000
+			add_country_modifier = { name = B54_cmod_everliving_lieutenants duration = -1 }
 		}
 	}
 }

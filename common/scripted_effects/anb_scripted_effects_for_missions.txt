@@ -21360,3 +21360,58 @@ S61_upgrade_ways_of_war = {
         }
     }
 }
+
+# Esthil
+B54_se_increase_food_scarcity = {
+	if = { limit = { has_country_modifier = B54_cmod_food_scarcity_2 }
+		remove_country_modifier = B54_cmod_food_scarcity_2
+		add_country_modifier = { name = B54_cmod_food_scarcity_3 duration = -1 }
+	}
+	else_if = { limit = { has_country_modifier = B54_cmod_food_scarcity_1 }
+		remove_country_modifier = B54_cmod_food_scarcity_1
+		add_country_modifier = { name = B54_cmod_food_scarcity_2 duration = -1 }
+	}
+	else = {
+		add_country_modifier = { name = B54_cmod_food_scarcity_1 duration = -1 }
+	}
+}
+
+B54_se_decrease_food_scarcity = {
+	if = { limit = { has_country_modifier = B54_cmod_food_scarcity_3 }
+		remove_country_modifier = B54_cmod_food_scarcity_3
+		add_country_modifier = { name = B54_cmod_food_scarcity_2 duration = -1 }
+	}
+	else_if = { limit = { has_country_modifier = B54_cmod_food_scarcity_2 }
+		remove_country_modifier = B54_cmod_food_scarcity_2
+		add_country_modifier = { name = B54_cmod_food_scarcity_1 duration = -1 }
+	}
+	else_if = { limit = { has_country_modifier = B54_cmod_food_scarcity_1 }
+		remove_country_modifier = B54_cmod_food_scarcity_1
+	}
+}
+
+# Province scope
+B54_se_apply_current_reapfields = {
+	if = { limit = { has_country_flag = B54_flag_reapfields_level_3 }
+		add_province_modifier = { name = B54_mod_active_reapfields_3 duration = -1 }
+	}
+	else_if = { limit = { has_country_flag = B54_flag_reapfields_level_2 }
+		add_province_modifier = { name = B54_mod_active_reapfields_2 duration = -1 }
+	}
+	else_if = { limit = { has_country_flag = B54_flag_reapfields_level_1 }
+		add_province_modifier = { name = B54_mod_active_reapfields_1 duration = -1 }
+	}
+}
+
+# Province scope
+B54_se_apply_current_deadmines = {
+	if = { limit = { has_country_flag = B54_flag_deadmines_level_3 }
+		add_province_modifier = { name = B54_mod_active_deadmines_3 duration = -1 }
+	}
+	else_if = { limit = { has_country_flag = B54_flag_deadmines_level_2 }
+		add_province_modifier = { name = B54_mod_active_deadmines_2 duration = -1 }
+	}
+	else_if = { limit = { has_country_flag = B54_flag_deadmines_level_1 }
+		add_province_modifier = { name = B54_mod_active_deadmines_1 duration = -1 }
+	}
+}

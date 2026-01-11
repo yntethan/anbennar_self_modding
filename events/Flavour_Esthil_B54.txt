@@ -362,7 +362,7 @@ country_event = {
 				days = 7
 			}
 		}
-		add_country_modifier = { name = B54_canrecs_texts duration = -1 }
+		add_country_modifier = { name = B54_cmod_canrecs_texts duration = -1 }
 	}
 	
 	#We have it but bad
@@ -396,7 +396,7 @@ country_event = {
 				modifier = esthil_fear_of_second_pestilence
 			}
 		}
-		add_country_modifier = { name = B54_canrecs_texts duration = -1 }
+		add_country_modifier = { name = B54_cmod_canrecs_texts duration = -1 }
 	}
 }
 
@@ -619,7 +619,7 @@ country_event = {
 	}
 }
 
-# Death Tax
+# The Theory of Necronomics
 country_event = {
 	id = flavor_esthil.16
 	title = flavor_esthil.16.t
@@ -638,7 +638,7 @@ country_event = {
 	}
 }
 
-# Death Tax Revolt
+# Death Tax
 country_event = {
 	id = flavor_esthil.17
 	title = flavor_esthil.17.t
@@ -657,7 +657,7 @@ country_event = {
 	}
 }
 
-# The Floodborn
+# Death Tax Revolt
 country_event = {
 	id = flavor_esthil.18
 	title = flavor_esthil.18.t
@@ -675,7 +675,6 @@ country_event = {
 		# Esthil TODO
 	}
 }
-
 
 # The Theft
 country_event = {
@@ -731,7 +730,9 @@ country_event = {
 		ai_chance = {
 			factor = 100
 		}
-		# Esthil TODO
+		castonath_area = {
+			add_devastation = 50
+		}
 	}
 }
 
@@ -753,6 +754,45 @@ country_event = {
 		# Esthil TODO
 	}
 }
+
+# The Traitors Due event
+country_event = {
+	id = flavor_esthil.23
+	title = flavor_esthil.23.t
+	desc = flavor_esthil.23.d
+	picture = BIG_BOOK_eventPicture
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+	
+	option = {
+		name = "flavor_esthil.23.a"
+		ai_chance = {
+			factor = 100
+		}
+		# Esthil TODO
+	}
+}
+
+# Zaamalot reveal
+country_event = {
+	id = flavor_esthil.24
+	title = flavor_esthil.24.t
+	desc = flavor_esthil.24.d
+	picture = BIG_BOOK_eventPicture
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+	
+	option = {
+		name = "flavor_esthil.24.a"
+		ai_chance = {
+			factor = 100
+		}
+		# Esthil TODO
+	}
+}
+
 
 ## War of the Black Tower lead-up
 # The Fruits of Undead Labor
@@ -1033,6 +1073,26 @@ country_event = {
 	
 	option = {
 		name = "flavor_esthil.44.a"
+		ai_chance = {
+			factor = 100
+		}
+		# Esthil TODO
+	}
+}
+
+# Triggered outside of Esthil MT
+# The Floodborn
+country_event = {
+	id = flavor_esthil.50
+	title = flavor_esthil.50.t
+	desc = flavor_esthil.50.d
+	picture = BIG_BOOK_eventPicture
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+	
+	option = {
+		name = "flavor_esthil.50.a"
 		ai_chance = {
 			factor = 100
 		}

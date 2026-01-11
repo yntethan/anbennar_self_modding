@@ -520,8 +520,15 @@ estate_mages_magocratic_administration = {
 	max_absolutism = -5
 	conditional_modifier = { trigger = { has_absolutism_reduction_for_estate_privileges = yes } modifier = { max_absolutism = 1 } }
 	land_share = 5
+	# Checking religion and tag is presumably faster than iterating through country flags, so while there are two cases using that,
+	# it's probably faster to do it this way rather than using country flags. However, if much more gets added in the future, it
+	# might be better to use a flag-based approach. 
 	is_valid = {
 		NOT = { religion = gods_of_the_taychend religion = oren_nayiru }
+		AND = {
+			NOT = { tag = B54 }
+			mission_completed = B54_mission_breaking_new_ground
+		}
 	}
 	benefits = { governing_capacity = 100 }
 	penalties = { nobles_loyalty_modifier = -0.05 uppercastes_loyalty_modifier = -0.05 }
@@ -613,6 +620,10 @@ estate_mages_reduced_research_regulations = {
 			reduced_liberty_desire = 25
 		}
 	}
+	conditional_modifier = {
+		trigger = { is_or_was_tag = B54 mission_completed = B54_mission_the_eastern_tower }
+		modifier = { mages_estate_experience_mod = 0.1 }
+	}
 	benefits = {
 	}
 	ai_will_do = {
@@ -670,7 +681,15 @@ estate_mages_development_of_mage_towers = {
 	influence = 0.05
 	max_absolutism = -5
 	conditional_modifier = { trigger = { has_absolutism_reduction_for_estate_privileges = yes } modifier = { max_absolutism = 1 } }
-	is_valid = { NOT = { tag = I02 } }
+	# When it's only disabled for 2 nations, it's probably faster to check for specific tags rather than a country flag. If more nations
+	# disable the privilege future, then it might be better to check for a country flag rather than tags. 
+	is_valid = { 
+		NOT = { tag = I02 } 
+		AND = {
+			NOT = { is_or_was_tag = B54 }
+			mission_completed = B54_mission_breaking_new_ground
+		}
+	}
 
 	on_granted = {
 		custom_tooltip = estate_mages_development_of_mage_towers_gt
@@ -1703,3 +1722,5 @@ estate_mages_train_rhaidd = {
 		factor = 0
 	}
 }
+
+# ESTHIL TODO, Mistress of the Lodge + Necrocratic Administration
