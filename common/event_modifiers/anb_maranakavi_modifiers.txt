@@ -50,3 +50,6 @@ L40_super_go_for_the_throat = {
 	province_warscore_cost = -0.2
 	ae_impact = -0.5
 }
+L40_trailblaze = {
+	institution_growth = 36
+}

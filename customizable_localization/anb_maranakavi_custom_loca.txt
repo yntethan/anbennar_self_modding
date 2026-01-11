@@ -2,11 +2,143 @@ defined_text = {
 	name = GetAllOrNothingDesc
 	random = no
 	text = {
-		localisation_key = all_or_nothing_desc
+		localisation_key = L40_all_or_nothing_desc
 		trigger = {
 			mission_completed = L40_maranakavi_bull_run
 			mission_completed = L40_maranakavi_dead_fossa_bounce
 			mission_completed = L40_maranakavi_bear_trap
+		}
+	}
+	text = {
+		localisation_key = maranakavi_spoiler
+	}
+}
+
+defined_text = {
+	name = GetGrowthStocksDesc
+	random = no
+	text = {
+		localisation_key = L40_growth_stocks_desc
+		trigger = {
+			mission_completed = L40_maranakavi_the_flop
+		}
+	}
+	text = {
+		localisation_key = maranakavi_spoiler
+	}
+}
+
+defined_text = {
+	name = GetStackingTheOddsDesc
+	random = no
+	text = {
+		localisation_key = L40_stacking_the_odds_desc
+		trigger = {
+			mission_completed = L40_maranakavi_the_flop
+			mission_completed = L40_maranakavi_all_or_nothing
+		}
+	}
+	text = {
+		localisation_key = maranakavi_spoiler
+	}
+}
+
+defined_text = {
+	name = GetHotStreakDesc
+	random = no
+	text = {
+		localisation_key = L40_hot_streak_desc
+		trigger = {
+			mission_completed = L40_maranakavi_all_or_nothing
+		}
+	}
+	text = {
+		localisation_key = maranakavi_spoiler
+	}
+}
+
+defined_text = {
+	name = GetInTheRedDesc
+	random = no
+	text = {
+		localisation_key = L40_in_the_red_desc
+		trigger = {
+			mission_completed = L40_maranakavi_growth_stocks
+			mission_completed = L40_maranakavi_stacking_the_odds
+		}
+	}
+	text = {
+		localisation_key = maranakavi_spoiler
+	}
+}
+
+defined_text = {
+	name = GetTheRiverDesc
+	random = no
+	text = {
+		localisation_key = L40_the_river_desc
+		trigger = {
+			mission_completed = L40_maranakavi_stacking_the_odds
+		}
+	}
+	text = {
+		localisation_key = maranakavi_spoiler
+	}
+}
+
+defined_text = {
+	name = GetFearOfMissingOutDesc
+	random = no
+	text = {
+		localisation_key = L40_fear_of_missing_out_desc
+		trigger = {
+			mission_completed = L40_maranakavi_stacking_the_odds
+			mission_completed = L40_maranakavi_hot_streak
+		}
+	}
+	text = {
+		localisation_key = maranakavi_spoiler
+	}
+}
+
+defined_text = {
+	name = GetTakeTheGambleDesc
+	random = no
+	text = {
+		localisation_key = L40_take_the_gamble_desc
+		trigger = {
+			mission_completed = L40_maranakavi_in_the_red
+			mission_completed = L40_maranakavi_the_river
+			mission_completed = L40_maranakavi_fear_of_missing_out
+		}
+	}
+	text = {
+		localisation_key = maranakavi_spoiler
+	}
+}
+
+defined_text = {
+	name = GetUppingTheAnteDesc
+	random = no
+	text = {
+		localisation_key = L40_upping_the_ante_desc
+		trigger = {
+			mission_completed = L40_maranakavi_fear_of_missing_out
+		}
+	}
+	text = {
+		localisation_key = maranakavi_spoiler
+	}
+}
+
+defined_text = {
+	name = GetPlaceYourBetsDesc
+	random = no
+	text = {
+		localisation_key = L40_place_your_bets_desc
+		trigger = {
+			mission_completed = L40_maranakavi_take_the_gamble
+			mission_completed = L40_maranakavi_upping_the_ante
 		}
 	}
 	text = {

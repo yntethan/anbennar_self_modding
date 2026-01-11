@@ -5866,3 +5866,133 @@ aelantir_private_state = {
 		}
 	}
 }
+
+kizynakavi_subject = {
+	copy_from = default
+
+	# Triggers:
+	is_potential_overlord = {
+		has_government_attribute = heads_the_nakavi
+	}
+	
+	#Graphics
+	sprite = GFX_icon_democraticsphere
+	diplomacy_overlord_sprite = GFX_diplomacy_leaddemocraticsphere
+	diplomacy_subject_sprite = GFX_diplomacy_weakdemocraticsphere
+
+	# Properties:
+	has_overlords_ruler = no
+	can_fight_independence_war = yes
+	is_voluntary = no
+	transfer_trade_power = yes
+	joins_overlords_wars = no
+	can_be_co_belligerented = yes    #1.35 Enemies can force this subject to join its overlord into the defense war. Only used when the subject has the "joins_overlords_wars = no". By default it's "no".
+	must_accept_cta_from_overlord = yes    #1.35 Overlord can ask subject to join wars like it could ask allies to join. You would require favors  to call them to wars. Only used when the subject has the "joins_overlords_wars = no". By default it's "no"
+	favors_cost_to_join_offensive_wars = 10   #1.35 Defines how much favors the overlord need to invest to call the subject into an offensive war
+	favors_cost_to_join_defensive_wars = 0   #1.35 Defines how much favors the overlord need to invest to call the subject into a defensive war
+	opinion_cost_to_join_offensive_wars = 10   #1.35 Defines how much opinion the subject loses of the overlord to call the subject into an offensive war. Applied if you do not have Leviathan
+	opinion_cost_to_join_defensive_wars = 0   #1.35 Defines how much opinion the subject loses of the overlord to call the subject into a defensive war. Applied if you do not have Leviathan
+	opinion_cost_instead_of_favors_cost = no   #1.35 Determines if the subject requires favors or opinion to join a the war. If set "yes" then it requires the aforementioned opinion costs - regardless if Leviathan is active or not. "No" is the default setting
+	joins_colonial_wars = yes
+	can_be_integrated = no
+	can_release_and_play = no
+	uses_tariffs = no
+	dynamically_created_during_history = no			
+	overlord_can_attack = no
+	overlord_can_be_subject = no
+	can_have_subjects_of_other_types = yes 
+	can_be_annexed = no
+	takes_diplo_slot = no
+	can_release_in_peace = no
+	counts_for_borders = yes
+	can_use_claims = no
+	gets_help_with_rebels = yes
+	share_rebel_popup = no
+	separatists_become_subjects = yes
+	allows_taking_land_without_independence = yes
+	can_transfer_in_peace = no
+	can_set_mil_focus = yes
+	can_send_missionary_to_subject = yes
+	can_union_break = no
+	overlord_can_fabricate_for = no
+	overlord_protects_external = yes
+	overlord_enforce_peace_attacking = yes
+	extend_trading_range = yes
+	can_gain_favors = yes
+
+	max_government_rank = 0 
+	trust_on_start = 100							
+	should_quit_wars_on_activation = yes
+	base_liberty_desire = -10
+	liberty_desire_negative_prestige = 0.05
+	liberty_desire_development_ratio = 0.1
+	pays_overlord = 0					
+	forcelimit_to_overlord = 0.1
+	naval_forcelimit_to_overlord = 0.1
+	sailors_to_overlord = 0
+	military_focus = 1
+	liberty_desire_revolution = 0.0
+	relative_power_class = 1 
+	diplomacy_view_class = 1
+
+	overlord_opinion_modifier = is_kizynakavi_overlord
+    subject_opinion_modifier = is_kizynakavi_subject
+
+	can_fight = {
+		independent_nations = yes
+		same_overlord = kizynakavi_subject
+	}
+
+	can_rival = {
+		independent_nations = yes
+		same_overlord = kizynakavi_subject
+	}
+
+	can_ally = {
+		independent_nations = yes
+		same_overlord = kizynakavi_subject
+	}
+
+	# Subject Interactions
+	enforce_religion = yes
+	bestow_gifts = no
+	send_additional_troops = no
+	demand_artifacts = no
+	demand_additional_tribute = no
+	placate_rulers = yes
+	knowledge_sharing = yes
+	embargo_rivals = yes
+	support_loyalists = yes
+	subsidize_armies = no
+	scutage = no
+	send_officers = no
+	divert_trade = yes
+	place_relative_on_throne = no
+	customize_subject = no
+	replace_governor = no
+	grant_province = yes
+	enforce_culture = no
+	siphon_income = no
+	fortify_march = no
+	seize_territory = no
+	start_colonial_war = no
+	grant_core_claim = no
+	sacrifice_ruler = no
+	increase_tariffs = no
+	decrease_tariffs = no
+	takeondebt = yes
+	press_sailors = yes
+	contribute_to_capital = no
+	force_isolation = no
+	return_land = yes
+	conscript_general = no
+	block_settlement_growth = yes
+	allow_settlement_growth = yes
+	change_colonial_type = no
+	upgrade_subject_type = no
+
+
+	# Modifiers:
+	modifier_subject = clear 
+
+}

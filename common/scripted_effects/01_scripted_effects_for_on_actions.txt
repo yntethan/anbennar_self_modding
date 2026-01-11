@@ -14680,6 +14680,18 @@ on_province_owner_change_effect = {
 		}
 		change_trade_goods = unknown
 	}
+	if = {
+		limit = {
+			province_id = 6615
+			owner = { NOT = { tag = L40 } }
+		}
+		L37 = {
+			every_owned_or_subject_province = {
+				limit = { has_province_modifier = L40_ananenas_orbit }
+				remove_province_modifier = L40_ananenas_orbit
+			}
+		}
+	}
 }
 
 on_primary_culture_changed_effect = {

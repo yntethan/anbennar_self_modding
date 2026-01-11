@@ -47,6 +47,93 @@ maranakavi_missions_1 = {
 		}
 	}
 
+	L40_maranakavi_growth_stocks = {
+		icon = mission_heliophage
+		required_missions = {
+			L40_maranakavi_the_flop
+		}
+		position = 3
+
+		provinces_to_highlight = {
+			OR = {
+				AND = {
+					province_id = 6615
+					has_trade_building_trigger = no
+				}
+				AND = {
+					owned_by = ROOT
+					NOT = { province_id = 6615 }
+					NOT = { development = 12 }
+					NOT = { feudalism = 100 }
+				}
+			}
+		}
+
+		trigger = {
+			is_institution_enabled = renaissance
+			6615 = { has_trade_building_trigger = yes }
+			num_of_owned_provinces_with = {
+				value = 3
+				NOT = { province_id = 6615 }
+				development = 12
+				feudalism = 100
+			}
+		}
+
+		effect = {
+			6615 = {
+				add_institution_embracement = {
+					which = renaissance
+					value = 70
+				}
+			}
+			hidden_effect = {
+				every_owned_province = {
+					limit = {
+						OR = {
+							province_id = 6615
+							AND = {
+								development = 12
+								feudalism = 100
+							}
+						}
+					}
+					add_province_modifier = {
+						name = L40_trailblaze
+						duration = 3650
+					}
+				}
+			}
+			custom_tooltip = L40_trailblaze_tt
+			tooltip = {
+				add_province_modifier = {
+					name = L40_trailblaze
+					duration = 3650
+				}
+			}
+		}
+	}
+
+	L40_maranakavi_in_the_red = {
+		icon = mission_heliophage
+		required_missions = {
+			L40_maranakavi_growth_stocks
+			L40_maranakavi_stacking_the_odds
+		}
+		position = 4
+
+		provinces_to_highlight = {
+			
+		}
+
+		trigger = {
+			
+		}
+
+		effect = {
+			
+		}
+	}
 }
 
 maranakavi_missions_2 = {
@@ -58,7 +145,7 @@ maranakavi_missions_2 = {
 		tag = L40
 	}
 
-	L40_maranakavi_bull_run = {
+	L40_maranakavi_dodo_run = {
 		icon = mission_heliophage
 		required_missions = {
 
@@ -139,6 +226,69 @@ maranakavi_missions_2 = {
 					duration = -1
 				}
 			}
+		}
+	}
+
+	L40_maranakavi_stacking_the_odds = {
+		icon = mission_heliophage
+		required_missions = {
+			L40_maranakavi_the_flop
+			L40_maranakavi_all_or_nothing
+		}
+		position = 3
+
+		provinces_to_highlight = {
+			
+		}
+
+		trigger = {
+			
+		}
+
+		effect = {
+			
+		}
+	}
+
+	L40_maranakavi_the_river = {
+		icon = mission_heliophage
+		required_missions = {
+			L40_maranakavi_stacking_the_odds
+		}
+		position = 4
+
+		provinces_to_highlight = {
+			
+		}
+
+		trigger = {
+			
+		}
+
+		effect = {
+			
+		}
+	}
+
+	L40_maranakavi_take_the_gamble = {
+		icon = mission_heliophage
+		required_missions = {
+			L40_maranakavi_in_the_red
+			L40_maranakavi_the_river
+			L40_maranakavi_fear_of_missing_out
+		}
+		position = 5
+
+		provinces_to_highlight = {
+			
+		}
+
+		trigger = {
+			
+		}
+
+		effect = {
+			
 		}
 	}
 }
@@ -285,9 +435,9 @@ maranakavi_missions_3 = {
 	L40_maranakavi_all_or_nothing = {
 		icon = mission_heliophage
 		required_missions = {
-			L40_maranakavi_bull_run
+			L40_maranakavi_dodo_run
 			L40_maranakavi_dead_fossa_bounce
-			L40_maranakavi_bear_trap
+			L40_maranakavi_bird_trap
 		}
 		position = 2
 
@@ -318,6 +468,68 @@ maranakavi_missions_3 = {
 			hidden_effect = { clr_country_flag = L40_land_of_the_free_active }
 		}
 	}
+
+	L40_maranakavi_hot_streak = {
+		icon = mission_heliophage
+		required_missions = {
+			L40_maranakavi_all_or_nothing
+		}
+		position = 3
+
+		provinces_to_highlight = {
+			
+		}
+
+		trigger = {
+			
+		}
+
+		effect = {
+			
+		}
+	}
+
+	L40_maranakavi_fear_of_missing_out = {
+		icon = mission_heliophage
+		required_missions = {
+			L40_maranakavi_stacking_the_odds
+			L40_maranakavi_hot_streak
+		}
+		position = 4
+
+		provinces_to_highlight = {
+			
+		}
+
+		trigger = {
+			
+		}
+
+		effect = {
+			
+		}
+	}
+
+	L40_maranakavi_place_your_bets = {
+		icon = mission_heliophage
+		required_missions = {
+			L40_maranakavi_take_the_gamble
+			L40_maranakavi_upping_the_ante
+		}
+		position = 6
+
+		provinces_to_highlight = {
+			
+		}
+
+		trigger = {
+			
+		}
+
+		effect = {
+			
+		}
+	}
 }
 
 maranakavi_missions_4 = {
@@ -329,7 +541,7 @@ maranakavi_missions_4 = {
 		tag = L40
 	}
 
-	L40_maranakavi_bear_trap = {
+	L40_maranakavi_bird_trap = {
 		icon = mission_heliophage
 		required_missions = {
 
@@ -375,6 +587,26 @@ maranakavi_missions_4 = {
 					duration = -1
 				}
 			}
+		}
+	}
+
+	L40_maranakavi_upping_the_ante = {
+		icon = mission_heliophage
+		required_missions = {
+			L40_maranakavi_fear_of_missing_out
+		}
+		position = 5
+
+		provinces_to_highlight = {
+			
+		}
+
+		trigger = {
+			
+		}
+
+		effect = {
+			
 		}
 	}
 }

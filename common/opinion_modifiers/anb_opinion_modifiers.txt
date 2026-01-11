@@ -3715,3 +3715,9 @@ emigrant_enmity = {
 	opinion = -25
 	years = 25
 }
+is_kizynakavi_overlord = {
+	opinion = 15
+}
+is_kizynakavi_subject = {
+	opinion = 15
+}
