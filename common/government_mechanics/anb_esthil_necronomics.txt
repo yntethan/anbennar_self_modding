@@ -1,6 +1,9 @@
 esthil_necronomics_mechanic_1 = {
 	alert_icon_gfx = GFX_alerticons_government_mechanics
 	alert_icon_index = 1
+	available = {
+		NOT = { has_country_flag = B54_flag_esthil_necronomics_death_tax_upgrade }
+	}
 
 	powers = {
 		esthil_necronomics_power_1 = {
@@ -18,6 +21,9 @@ esthil_necronomics_mechanic_1 = {
 esthil_necronomics_mechanic_2 = {
 	alert_icon_gfx = GFX_alerticons_government_mechanics
 	alert_icon_index = 1
+	available = {
+		has_country_flag = B54_flag_esthil_necronomics_death_tax_upgrade
+	}
 
 	powers = {
 		esthil_necronomics_power_2 = {

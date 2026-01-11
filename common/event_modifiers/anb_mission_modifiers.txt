@@ -40560,7 +40560,6 @@ B54_pmod_sapphire_eye_hq = {
 	min_local_autonomy = 0.5
 }
 
-
 # Deadmines and Reapfields mods
 B54_pmod_deadmines_active_1 = { 
 	trade_goods_size = 0.1
