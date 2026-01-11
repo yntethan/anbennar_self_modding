@@ -34,10 +34,7 @@ esthil_missions_a1 = {
 						value = 50
 					}
 					spymaster = 2
-					custom_trigger_tooltip = {
-						tooltip = anb_dip_advisor_of_level_3
-						has_dip_advisor_of_level = { level = 3 }
-					}
+					has_dip_advisor_3 = yes
 				}
 			}
 		}
@@ -486,19 +483,9 @@ esthil_missions_c1 = {
 			else = {
 				adm_power = 400
 			}
-			custom_trigger_tooltip = {
-				tooltip = anb_adm_advisor_of_level_3
-				has_adm_advisor_of_level = { level = 3 }
-			}
-			custom_trigger_tooltip = {
-				tooltip = anb_dip_advisor_of_level_3
-				has_dip_advisor_of_level = { level = 3 }
-			}
-			custom_trigger_tooltip = {
-				tooltip = anb_mil_advisor_of_level_3
-				has_mil_advisor_of_level = { level = 3 }
-			}
-
+			has_adm_advisor_3 = yes
+			has_dip_advisor_3 = yes
+			has_mil_advisor_3 = yes
 		}
 		
 		effect = {
@@ -799,10 +786,7 @@ esthil_missions_e1 = {
 			OR = {
 				diplomat = 2
 				statesman = 2
-				custom_trigger_tooltip = {
-					tooltip = anb_dip_advisor_of_level_3
-					has_dip_advisor_of_level = { level = 3 }
-				}				
+				has_dip_advisor_3 = yes
 			}
 		}
 		
@@ -826,10 +810,7 @@ esthil_missions_e1 = {
 			OR = {
 				diplomat = 2
 				statesman = 2
-				custom_trigger_tooltip = {
-					tooltip = anb_dip_advisor_of_level_3
-					has_dip_advisor_of_level = { level = 3 }
-				}				
+				has_dip_advisor_3 = yes
 			}
 			estate_loyalty = {
 				estate = estate_castonath_patricians
