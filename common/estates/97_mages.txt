@@ -611,6 +611,10 @@ estate_mages = {
 		estate_mages_moment_of_congruence
 		estate_mages_moment_of_edification
 
+		# Esthil
+		estate_mages_mistress_of_the_lodge
+		estate_mages_necrocratic_administration
+
 		### MT privileges for countries with only one non-organization privilege
 
 		estate_mages_maidens_of_mists #Yinquan

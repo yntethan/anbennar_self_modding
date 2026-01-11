@@ -40532,6 +40532,16 @@ B54_pmod_gulenhyl_mint = {
 	interest = -1
 }
 
+# Province mods related to privileges
+B54_pmod_necrocratic_administration = {
+	local_governing_cost_increase = -15
+}
+
+# Bonus manufactory from mage towers, farm estates, or weapons manufactories
+B54_pmod_esthil_manufactory_bonus = {
+	allowed_num_of_manufactories = 1
+}
+
 # Province mods that get removed before the end of the MT
 B54_pmod_noble_autonomy_1 = {
 	min_local_autonomy = 0.1
