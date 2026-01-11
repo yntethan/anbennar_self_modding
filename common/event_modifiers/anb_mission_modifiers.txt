@@ -40508,6 +40508,10 @@ B54_cmod_food_scarcity_3 = {
 	development_cost = 0.2
 }
 
+# Country mods that get removed before the end of the MT
+B54_cmod_nobles_angry = { nobles_loyalty_modifier = -0.1 }
+B54_cmod_nobles_happy = { nobles_loyalty_modifier = 0.1 }
+
 ## Province modifiers
 # Permanent province rewards
 B54_pmod_esthil = { advisor_cost = -0.1 }

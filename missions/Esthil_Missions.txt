@@ -686,7 +686,7 @@ esthil_missions_d1_hidden = {
 	has_country_shield = yes
 	potential = {
 		tag = B54
-		# has_country_flag = foo
+		# has_country_flag = B54_flag_unlock_mission_dealing_with_saboteurs
 	}
 
 	B54_mission_dealing_with_saboteurs = {

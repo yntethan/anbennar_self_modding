@@ -520,7 +520,9 @@ country_event = {
 		ai_chance = {
 			factor = 100
 		}
-		# Esthil TODO
+		add_historical_rival = B02
+		# ESTHIL TODO determine which Escanni states to count as evil. Luciande and Wyvernheart, for example, has nothing to complain about.
+		random_owned_province = { spawn_rebels = { type = particularist_rebels size = 2 } }
 	}
 }
 
@@ -534,12 +536,99 @@ country_event = {
 	is_triggered_only = yes
 	fire_only_once = yes
 	
+	immediate = {
+		hidden_effect = {
+			random_owned_province = { limit = { OR = { trade_goods = grain trade_goods = livestock } }
+				set_province_flag = B54_pflag_fleeing_peasants
+				save_event_target_as = B54_fleeing_peasant_province_1
+			}
+			random_owned_province = { limit = { OR = { trade_goods = grain trade_goods = livestock } NOT = { has_province_flag = B54_pflag_fleeing_peasants } }
+				set_province_flag = B54_pflag_fleeing_peasants
+				save_event_target_as = B54_fleeing_peasant_province_2
+			}
+			random_owned_province = { limit = { OR = { trade_goods = grain trade_goods = livestock } NOT = { has_province_flag = B54_pflag_fleeing_peasants } }
+				set_province_flag = B54_pflag_fleeing_peasants
+				save_event_target_as = B54_fleeing_peasant_province_3
+			}
+
+			if = { limit = { NOT = { has_saved_event_target = B54_fleeing_peasant_province_1 } }
+				random_owned_province = { limit = { OR = { has_terrain = farmlands has_terrain = grasslands } }
+					set_province_flag = B54_pflag_fleeing_peasants
+					save_event_target_as = B54_fleeing_peasant_province_1
+				}
+			}
+			if = { limit = { NOT = { has_saved_event_target = B54_fleeing_peasant_province_2 } }
+				random_owned_province = { limit = { OR = { has_terrain = farmlands has_terrain = grasslands } NOT = { has_province_flag = B54_pflag_fleeing_peasants } }
+					set_province_flag = B54_pflag_fleeing_peasants
+					save_event_target_as = B54_fleeing_peasant_province_2
+				}
+			}
+			if = { limit = { NOT = { has_saved_event_target = B54_fleeing_peasant_province_3 } }
+				random_owned_province = { limit = { OR = { has_terrain = farmlands has_terrain = grasslands } NOT = { has_province_flag = B54_pflag_fleeing_peasants } }
+					set_province_flag = B54_pflag_fleeing_peasants
+					save_event_target_as = B54_fleeing_peasant_province_3
+				}
+			}
+
+			if = { limit = { has_saved_event_target = B54_fleeing_peasant_province_1 }
+				random_owned_province = { limit = { NOT = { has_province_flag = B54_pflag_fleeing_peasants } }
+					set_province_flag = B54_pflag_fleeing_peasants
+					save_event_target_as = B54_fleeing_peasant_province_1
+				}
+			}
+			if = { limit = { has_saved_event_target = B54_fleeing_peasant_province_2 }
+				random_owned_province = { limit = { NOT = { has_province_flag = B54_pflag_fleeing_peasants } }
+					set_province_flag = B54_pflag_fleeing_peasants
+					save_event_target_as = B54_fleeing_peasant_province_2
+				}
+			}
+			if = { limit = { has_saved_event_target = B54_fleeing_peasant_province_3 }
+				random_owned_province = { limit = { NOT = { has_province_flag = B54_pflag_fleeing_peasants } }
+					set_province_flag = B54_pflag_fleeing_peasants
+					save_event_target_as = B54_fleeing_peasant_province_3
+				}
+			}
+		}
+	}
+
+	after = {
+		hidden_effect = {
+			event_target:B54_fleeing_peasant_province_1 = { clr_province_flag = B54_pflag_fleeing_peasants }
+			event_target:B54_fleeing_peasant_province_2 = { clr_province_flag = B54_pflag_fleeing_peasants }
+			event_target:B54_fleeing_peasant_province_3 = { clr_province_flag = B54_pflag_fleeing_peasants }
+		}
+	}
+
 	option = {
 		name = "flavor_esthil.11.a"
 		ai_chance = {
 			factor = 100
 		}
-		# Esthil TODO
+		B54_se_increase_food_scarcity = yes
+		event_target:B54_fleeing_peasant_province_1 = {
+			if = { limit = { base_tax = 2 } add_base_tax = -1 }
+			if = { limit = { base_production = 2 } add_base_production = -1 }
+			if = { limit = { base_manpower = 2 } add_base_manpower = -1 }
+		}
+		event_target:B54_fleeing_peasant_province_2 = {
+			if = { limit = { base_tax = 2 } add_base_tax = -1 }
+			if = { limit = { base_production = 2 } add_base_production = -1 }
+			if = { limit = { base_manpower = 2 } add_base_manpower = -1 }
+		}
+		event_target:B54_fleeing_peasant_province_3 = {
+			if = { limit = { base_tax = 2 } add_base_tax = -1 }
+			if = { limit = { base_production = 2 } add_base_production = -1 }
+			if = { limit = { base_manpower = 2 } add_base_manpower = -1 }
+		}
+		random_known_country = { limit = { has_country_modifier = human_administration capital_scope = { province_group = escann_proper } } 
+			random_owned_province = { add_base_tax = 1 add_base_production = 1 add_base_manpower = 1 }
+		}
+		random_known_country = { limit = { has_country_modifier = human_administration capital_scope = { province_group = escann_proper } } 
+			random_owned_province = { add_base_tax = 1 add_base_production = 1 add_base_manpower = 1 }
+		}
+		random_known_country = { limit = { has_country_modifier = human_administration capital_scope = { province_group = escann_proper } } 
+			random_owned_province = { add_base_tax = 1 add_base_production = 1 add_base_manpower = 1 }
+		}
 	}
 }
 
@@ -558,7 +647,69 @@ country_event = {
 		ai_chance = {
 			factor = 100
 		}
-		# Esthil TODO
+		add_estate_loyalty = { estate = estate_nobles loyalty = -25 }
+		add_country_modifier = { name = B54_cmod_nobles_angry duration = -1 }
+	}
+
+	option = {
+		name = "flavor_esthil.12.b"
+		ai_chance = {
+			factor = 100
+		}
+		define_advisor = {
+			type = recruitmaster
+			skill = 2
+			discount = yes
+		}
+		# ESTHIL TODO custom tooltip
+		hidden_effect = {
+			inner_castanor_region = {
+				limit = {
+					NOT = {
+						OR = {
+							area = castonath_area
+							area = clouded_wood_area
+							area = esshyl_area
+							area = nortessord_area
+							area = sarwood_area
+							province_id = 743
+							province_id = 861
+						}
+					}
+				}
+				add_province_modifier = { name = B54_pmod_noble_autonomy_1 duration = -1 }
+			}
+			756 = { add_province_modifier = { name = B54_pmod_noble_autonomy_1 duration = -1 } }
+		}
+	}
+
+	option = {
+		name = "flavor_esthil.12.c"
+		ai_chance = {
+			factor = 100
+		}
+		# ESTHIL TODO custom tooltip
+		hidden_effect = {
+			inner_castanor_region = {
+				limit = {
+					NOT = {
+						OR = {
+							area = castonath_area
+							area = clouded_wood_area
+							area = esshyl_area
+							area = nortessord_area
+							area = sarwood_area
+							province_id = 743
+							province_id = 861
+						}
+					}
+				}
+				add_province_modifier = { name = B54_pmod_noble_autonomy_2 duration = -1 }
+			}
+			756 = { add_province_modifier = { name = B54_pmod_noble_autonomy_2 duration = -1 } }
+		}
+		add_estate_loyalty = { estate = estate_nobles loyalty = 25 }
+		add_country_modifier = { name = B54_cmod_nobles_happy duration = -1 }
 	}
 }
 
@@ -577,7 +728,7 @@ country_event = {
 		ai_chance = {
 			factor = 100
 		}
-		# Esthil TODO
+		# Esthil TODO, exceptional willpower effect. Recursive event? Or just queue one up a while from now?
 	}
 }
 
@@ -596,7 +747,8 @@ country_event = {
 		ai_chance = {
 			factor = 100
 		}
-		# Esthil TODO
+		add_splendor = 800
+		add_estate_loyalty = { estate = estate_castonath_patricians loyalty = 25 }
 	}
 }
 
@@ -615,7 +767,7 @@ country_event = {
 		ai_chance = {
 			factor = 100
 		}
-		# Esthil TODO
+		B54_se_increase_food_scarcity = yes
 	}
 }
 
@@ -634,7 +786,7 @@ country_event = {
 		ai_chance = {
 			factor = 100
 		}
-		# Esthil TODO
+		country_event = { id = flavor_esthil.17 days = 30 }
 	}
 }
 
@@ -653,7 +805,9 @@ country_event = {
 		ai_chance = {
 			factor = 100
 		}
-		# Esthil TODO
+		# Esthil TODO, make custom tooltip explaining upgrade.
+		set_country_flag = B54_flag_esthil_necronomics_death_tax_upgrade
+		hidden_effect = { country_event = { id = flavor_esthil.18 days = 30 } }
 	}
 }
 
@@ -672,7 +826,32 @@ country_event = {
 		ai_chance = {
 			factor = 100
 		}
-		# Esthil TODO
+		hidden_effect = { set_country_flag = B54_flag_unlock_mission_dealing_with_saboteurs }
+		swap_non_generic_missions = yes
+		random_owned_province = { limit = { OR = { trade_goods = grain trade_goods = livestock has_terrain = farmlands has_terrain = grasslands } }
+			spawn_rebels = { type = leadered_peasant_rebels size = 1 }
+		}
+		random_owned_province = { limit = { OR = { trade_goods = grain trade_goods = livestock has_terrain = farmlands has_terrain = grasslands } }
+			spawn_rebels = { type = leadered_peasant_rebels size = 1 }
+		}
+		random_owned_province = { limit = { OR = { trade_goods = grain trade_goods = livestock has_terrain = farmlands has_terrain = grasslands } }
+			spawn_rebels = { type = leadered_peasant_rebels size = 1 }
+		}
+		random_owned_province = { limit = { OR = { trade_goods = grain trade_goods = livestock has_terrain = farmlands has_terrain = grasslands } }
+			spawn_rebels = { type = leadered_peasant_rebels size = 1 }
+		}
+		random_owned_province = { limit = { OR = { trade_goods = grain trade_goods = livestock has_terrain = farmlands has_terrain = grasslands } }
+			spawn_rebels = { type = leadered_peasant_rebels size = 1 }
+		}
+		random_owned_province = { limit = { OR = { trade_goods = grain trade_goods = livestock has_terrain = farmlands has_terrain = grasslands } }
+			spawn_rebels = { type = leadered_peasant_rebels size = 1 }
+		}
+		random_owned_province = { limit = { B54_st_has_any_deadmines = yes }
+			spawn_rebels = { type = particularist_rebels size = 2 }
+		}
+		random_owned_province = { limit = { B54_st_has_any_deadmines = yes }
+			spawn_rebels = { type = particularist_rebels size = 2 }
+		}
 	}
 }
 
@@ -711,11 +890,16 @@ country_event = {
 		ai_chance = {
 			factor = 100
 		}
-		# Esthil TODO
+		865 = {
+			rename_capital = "Skull Keep"
+			change_province_name = "Skull Keep"
+			add_province_modifier = { name = B54_pmod_skull_keep duration = -1 }
+		}
 	}
 }
 
 # Zaamalot Rising
+# needs to use allow_war_wizard_after_exile?
 country_event = {
 	id = flavor_esthil.21
 	title = flavor_esthil.21.t
@@ -789,7 +973,8 @@ country_event = {
 		ai_chance = {
 			factor = 100
 		}
-		# Esthil TODO
+		hidden_effect = { set_country_flag = B54_flag_unlock_mission_zaamalot }
+		swap_non_generic_missions = yes
 	}
 }
 
