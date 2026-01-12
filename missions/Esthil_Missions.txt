@@ -653,7 +653,7 @@ esthil_missions_d1 = {
 						}
 						add_province_modifier = { name = divination_1_deposit_divination_local_mod duration = 1825 }
 					}
-					add_province_modifier = { name = B54_mod_active_deadmines_level_1 duration = -1 }
+					add_province_modifier = { name = B54_pmod_deadmines_active_level_1 duration = -1 }
 				}
 				serpentsmarck_area = { 
 					if = { limit = { NOT = { province_with_mineable_goods = yes } }
@@ -663,7 +663,7 @@ esthil_missions_d1 = {
 						}
 						add_province_modifier = { name = divination_1_deposit_divination_local_mod duration = 1825 }
 					}
-					add_province_modifier = { name = B54_mod_active_deadmines_level_1 duration = -1 }
+					add_province_modifier = { name = B54_pmod_deadmines_active_level_1 duration = -1 }
 				}
 				860 = { 
 					if = { limit = { NOT = { province_with_mineable_goods = yes } }
@@ -673,7 +673,7 @@ esthil_missions_d1 = {
 						}
 						add_province_modifier = { name = divination_1_deposit_divination_local_mod duration = 1825 }
 					}
-					add_province_modifier = { name = B54_mod_active_deadmines_level_1 duration = -1 }
+					add_province_modifier = { name = B54_pmod_deadmines_active_level_1 duration = -1 }
 				}
 			}
 		}
