@@ -4,7 +4,8 @@
  estate_mages_necrocratic_administration_rt:0 "The modifier '§YNecrocratic Administration§!' is removed from all provinces with a §YMage Tower§!."
  B54_pmod_necrocratic_administration:0 "Necrocratic Administration"
 
-
+ B54_tt_necronomics_upgrade_deadmines:0 "The following will happen in all provinces with the §YDeadmines§! modifier."
+ B54_tt_necronomics_upgrade_reapfields:0 "The following will happen in all provinces with the §YReapfields§! modifier."
 
 
 

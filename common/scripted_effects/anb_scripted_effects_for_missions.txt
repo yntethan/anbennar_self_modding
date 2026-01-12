@@ -21395,9 +21395,8 @@ B54_se_decrease_food_scarcity = {
 # Country scope
 B54_se_upgrade_deadmines = {
 	if = { limit = { has_country_flag = B54_flag_deadmines_level_2 }
-		set_country_flag = B54_flag_deadmines_level_3
-		clr_country_flag = B54_flag_deadmines_level_2
-		every_owned_province = { 
+		custom_tooltip = B54_tt_necronomics_upgrade_deadmines
+		random_owned_province = { 
 			limit = {
 				OR = {
 					has_province_modifier = B54_pmod_deadmines_active_2
@@ -21414,14 +21413,35 @@ B54_se_upgrade_deadmines = {
 					remove_province_modifier = B54_pmod_deadmines_inactive_2 
 					add_province_modifier = { name = B54_pmod_deadmines_inactive_3 duration = -1 } 
 				}
-
+			}
+		}
+		hidden_effect = {
+			set_country_flag = B54_flag_deadmines_level_3
+			clr_country_flag = B54_flag_deadmines_level_2
+			every_owned_province = { 
+				limit = {
+					OR = {
+						has_province_modifier = B54_pmod_deadmines_active_2
+						has_province_modifier = B54_pmod_deadmines_inactive_2
+					} 
+				}
+				trigger_switch = {
+					on_trigger = has_province_modifier
+					B54_pmod_deadmines_active_2 = { 
+						remove_province_modifier = B54_pmod_deadmines_active_2 
+						add_province_modifier = { name = B54_pmod_deadmines_active_3 duration = -1 } 
+					}
+					B54_pmod_deadmines_inactive_2 = { 
+						remove_province_modifier = B54_pmod_deadmines_inactive_2 
+						add_province_modifier = { name = B54_pmod_deadmines_inactive_3 duration = -1 } 
+					}
+				}
 			}
 		}
 	}
 	else_if = { limit = { has_country_flag = B54_flag_deadmines_level_1 }
-		set_country_flag = B54_flag_deadmines_level_2
-		clr_country_flag = B54_flag_deadmines_level_1
-		every_owned_province = {
+		custom_tooltip = B54_tt_necronomics_upgrade_deadmines
+		random_owned_province = {
 			limit = {
 				OR = {
 					has_province_modifier = B54_pmod_deadmines_active_1
@@ -21440,9 +21460,32 @@ B54_se_upgrade_deadmines = {
 				}
 			}
 		}
+		hidden_effect = {
+			set_country_flag = B54_flag_deadmines_level_2
+			clr_country_flag = B54_flag_deadmines_level_1
+			every_owned_province = {
+				limit = {
+					OR = {
+						has_province_modifier = B54_pmod_deadmines_active_1
+						has_province_modifier = B54_pmod_deadmines_inactive_1
+					} 
+				}
+				trigger_switch = {
+					on_trigger = has_province_modifier
+					B54_pmod_deadmines_active_1 = { 
+						remove_province_modifier = B54_pmod_deadmines_active_1 
+						add_province_modifier = { name = B54_pmod_deadmines_active_2 duration = -1 } 
+					}
+					B54_pmod_deadmines_inactive_1 = { 
+						remove_province_modifier = B54_pmod_deadmines_inactive_1 
+						add_province_modifier = { name = B54_pmod_deadmines_inactive_2 duration = -1 } 
+					}
+				}
+			}
+		}
 	}
 	else = {
-		set_country_flag = B54_flag_deadmines_level_1
+		hidden_effect = { set_country_flag = B54_flag_deadmines_level_1 }
 	}
 }
 
@@ -21506,9 +21549,8 @@ B54_se_disable_all_deadmines = {
 # Country scope
 B54_se_upgrade_reapfields = {
 	if = { limit = { has_country_flag = B54_flag_reapfields_level_2 }
-		set_country_flag = B54_flag_reapfields_level_3
-		clr_country_flag = B54_flag_reapfields_level_2
-		every_owned_province = { 
+		custom_tooltip = B54_tt_necronomics_upgrade_reapfields
+		random_owned_province = { 
 			limit = {
 				OR = {
 					has_province_modifier = B54_pmod_reapfields_active_2
@@ -21525,14 +21567,35 @@ B54_se_upgrade_reapfields = {
 					remove_province_modifier = B54_pmod_reapfields_inactive_2 
 					add_province_modifier = { name = B54_pmod_reapfields_inactive_3 duration = -1 } 
 				}
-
+			}
+		}
+		hidden_effect = {
+			set_country_flag = B54_flag_reapfields_level_3
+			clr_country_flag = B54_flag_reapfields_level_2
+			every_owned_province = { 
+				limit = {
+					OR = {
+						has_province_modifier = B54_pmod_reapfields_active_2
+						has_province_modifier = B54_pmod_reapfields_inactive_2
+					} 
+				}
+				trigger_switch = {
+					on_trigger = has_province_modifier
+					B54_pmod_reapfields_active_2 = { 
+						remove_province_modifier = B54_pmod_reapfields_active_2 
+						add_province_modifier = { name = B54_pmod_reapfields_active_3 duration = -1 } 
+					}
+					B54_pmod_reapfields_inactive_2 = { 
+						remove_province_modifier = B54_pmod_reapfields_inactive_2 
+						add_province_modifier = { name = B54_pmod_reapfields_inactive_3 duration = -1 } 
+					}
+				}
 			}
 		}
 	}
 	else_if = { limit = { has_country_flag = B54_flag_reapfields_level_1 }
-		set_country_flag = B54_flag_reapfields_level_2
-		clr_country_flag = B54_flag_reapfields_level_1
-		every_owned_province = {
+		custom_tooltip = B54_tt_necronomics_upgrade_reapfields
+		random_owned_province = {
 			limit = {
 				OR = {
 					has_province_modifier = B54_pmod_reapfields_active_1
@@ -21551,9 +21614,32 @@ B54_se_upgrade_reapfields = {
 				}
 			}
 		}
+		hidden_effect = {
+			set_country_flag = B54_flag_reapfields_level_2
+			clr_country_flag = B54_flag_reapfields_level_1
+			every_owned_province = {
+				limit = {
+					OR = {
+						has_province_modifier = B54_pmod_reapfields_active_1
+						has_province_modifier = B54_pmod_reapfields_inactive_1
+					} 
+				}
+				trigger_switch = {
+					on_trigger = has_province_modifier
+					B54_pmod_reapfields_active_1 = { 
+						remove_province_modifier = B54_pmod_reapfields_active_1 
+						add_province_modifier = { name = B54_pmod_reapfields_active_2 duration = -1 } 
+					}
+					B54_pmod_reapfields_inactive_1 = { 
+						remove_province_modifier = B54_pmod_reapfields_inactive_1 
+						add_province_modifier = { name = B54_pmod_reapfields_inactive_2 duration = -1 } 
+					}
+				}
+			}
+		}
 	}
 	else = {
-		set_country_flag = B54_flag_reapfields_level_1
+		hidden_effect = { set_country_flag = B54_flag_reapfields_level_1 }
 	}
 }
 
