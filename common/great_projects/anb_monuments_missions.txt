@@ -4072,7 +4072,7 @@ bladeskeep_shaded_monument = {
 	on_built = { }
 	on_destroyed = { }
 	can_upgrade_trigger = { 
-		is_or_was_tag = B54
+		is_or_was_tag = { tag = B54 }
 		if = { limit = { 817 = { has_great_project = { type = bladeskeep_shaded_monument tier = 2 } } }
 			always = yes
 			# is_ruler_X_schools_level_3 = { amount = 6 }
@@ -4086,7 +4086,7 @@ bladeskeep_shaded_monument = {
 			# is_ruler_X_schools_level_3 = { amount = 2 }
 		}
 	}
-	can_use_modifiers_trigger = { is_or_was_tag = B54 }
+	can_use_modifiers_trigger = { is_or_was_tag = { tag = B54 } }
 	keep_trigger = { always = yes }
 
 	#tier data
@@ -4170,7 +4170,7 @@ the_north_citadel_morgurax_monument = {
 	can_upgrade_trigger = { 
 		always = yes
 	}
-	can_use_modifiers_trigger = { is_or_was_tag = B54 }
+	can_use_modifiers_trigger = { is_or_was_tag = { tag = B54 } }
 	keep_trigger = { always = yes }
 
 	#tier data

@@ -526,7 +526,7 @@ estate_mages_magocratic_administration = {
 	is_valid = {
 		NOT = { religion = gods_of_the_taychend religion = oren_nayiru }
 		NOT = {
-			is_or_was_tag = B54
+			is_or_was_tag = { tag = B54 }
 			mission_completed = B54_mission_breaking_new_ground
 		}
 	}
@@ -621,7 +621,7 @@ estate_mages_reduced_research_regulations = {
 		}
 	}
 	conditional_modifier = {
-		trigger = { is_or_was_tag = B54 mission_completed = B54_mission_the_eastern_tower }
+		trigger = { is_or_was_tag = { tag = B54 } mission_completed = B54_mission_the_eastern_tower }
 		modifier = { mages_estate_experience_mod = 0.1 }
 	}
 	benefits = {
@@ -686,7 +686,7 @@ estate_mages_development_of_mage_towers = {
 	is_valid = { 
 		NOT = { tag = I02 } 
 		NOT = {
-			is_or_was_tag = B54
+			is_or_was_tag = { tag = B54 }
 			mission_completed = B54_mission_breaking_new_ground
 		}
 	}
@@ -1729,7 +1729,7 @@ estate_mages_mistress_of_the_lodge = {
 	loyalty = 0.1
 	max_absolutism = 0
 	is_valid = { 
-		is_or_was_tag = B54
+		is_or_was_tag = { tag = B54 }
 		mission_completed = B54_mission_lodge_of_necromancers
 	}
 
@@ -1840,7 +1840,7 @@ estate_mages_necrocratic_administration = {
 	influence = 0.1
 	max_absolutism = 0
 	is_valid = { 
-		is_or_was_tag = B54
+		is_or_was_tag = { tag = B54 }
 		mission_completed = B54_mission_breaking_new_ground
 	}
 

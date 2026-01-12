@@ -531,7 +531,7 @@ magic_advancement_abort_all_effect = { #Indiscriminate. Assumes nothing about yo
 		}
 
 		# Esthil Necronomics
-		if = { limit = { is_or_was_tag = B54 }
+		if = { limit = { is_or_was_tag = { tag = B54 } }
 			# ESTHIL TODO put in modifiers/flags set in magical project
 			clr_country_flag = esthil_necronomics_project
 		}

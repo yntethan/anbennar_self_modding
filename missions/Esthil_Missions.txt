@@ -198,7 +198,7 @@ esthil_missions_b1 = {
 		trigger = {
 			865 = {
 				owned_by = ROOT
-				if = { limit = { has_dlc = "Leviathan "} 
+				if = { limit = { has_dlc = "Leviathan" } 
 					num_of_times_expanded_infrastructure = 1
 				}
 				else = {
@@ -344,11 +344,11 @@ esthil_missions_b1 = {
 			# Tooltip saying that gold will not be flipped?
 			lower_nath_area = { 
 				change_trade_goods = wine
-				add_province_modifier = { name = B54_mod_active_reapfields_level_1 duration = -1}
+				add_province_modifier = { name = B54_pmod_reapfields_active_1 duration = -1}
 			}
 			nortmere_area = { 
 				change_trade_goods = grain
-				add_province_modifier = { name = B54_mod_active_reapfields_level_1 duration = -1}
+				add_province_modifier = { name = B54_pmod_reapfields_active_1 duration = -1}
 			}
 			B54_se_decrease_food_scarcity = yes
 			hidden_effect = { set_country_flag = B54_flag_reapfields_level_1 }
@@ -378,7 +378,7 @@ esthil_missions_c1 = {
 			840 = {
 				owned_by = ROOT
 				is_core = ROOT
-				if = { limit = { has_dlc = "Leviathan "} 
+				if = { limit = { has_dlc = "Leviathan" } 
 					num_of_times_expanded_infrastructure = 1
 				}
 				else = {
@@ -400,11 +400,11 @@ esthil_missions_c1 = {
 				add_treasury = -250
 				840 = { 
 					add_building_construction = { building = mage_tower speed = 0.5 cost = 0 } 
-					add_province_modifier = { name = B54_mod_esthil duration = -1 }
+					add_province_modifier = { name = B54_pmod_esthil duration = -1 }
 				}
 			}
 			else = {
-				840 = { add_province_modifier = { name = B54_mod_esthil duration = -1 } }
+				840 = { add_province_modifier = { name = B54_pmod_esthil duration = -1 } }
 			}
 			# ESTHIL TODO custom tooltip augmenting reduced research regulations
 		}
@@ -429,7 +429,7 @@ esthil_missions_c1 = {
 		}
 		
 		effect = {
-			832 = { add_province_modifier = { B54_pmod_esthil_academy_of_magic duration = -1 } }
+			832 = { add_province_modifier = { name = B54_pmod_esthil_academy_of_magic duration = -1 } }
 		}
 	}
 
@@ -645,7 +645,7 @@ esthil_missions_d1 = {
 			# ESTHIL TODO
 			# Custom tooltip explaining trade good flip plus Deadmines modifier and application of Deposit Divination.
 			random_owned_province = { limit = { OR = { area = coalwoud_area area = serpentsmarck_area province_id = 860 } }
-				add_province_modifier = { name = B54_pmod_deadmines_active_level_1 duration = -1 }
+				add_province_modifier = { name = B54_pmod_deadmines_active_1 duration = -1 }
 			}
 			hidden_effect = {
 				B54_se_upgrade_deadmines = yes
@@ -657,7 +657,7 @@ esthil_missions_d1 = {
 						}
 						add_province_modifier = { name = divination_1_deposit_divination_local_mod duration = 1825 }
 					}
-					add_province_modifier = { name = B54_pmod_deadmines_active_level_1 duration = -1 }
+					add_province_modifier = { name = B54_pmod_deadmines_active_1 duration = -1 }
 				}
 				serpentsmarck_area = { 
 					if = { limit = { NOT = { province_with_mineable_goods = yes } }
@@ -667,7 +667,7 @@ esthil_missions_d1 = {
 						}
 						add_province_modifier = { name = divination_1_deposit_divination_local_mod duration = 1825 }
 					}
-					add_province_modifier = { name = B54_pmod_deadmines_active_level_1 duration = -1 }
+					add_province_modifier = { name = B54_pmod_deadmines_active_1 duration = -1 }
 				}
 				860 = { 
 					if = { limit = { NOT = { province_with_mineable_goods = yes } }
@@ -677,7 +677,7 @@ esthil_missions_d1 = {
 						}
 						add_province_modifier = { name = divination_1_deposit_divination_local_mod duration = 1825 }
 					}
-					add_province_modifier = { name = B54_pmod_deadmines_active_level_1 duration = -1 }
+					add_province_modifier = { name = B54_pmod_deadmines_active_1 duration = -1 }
 				}
 			}
 		}
@@ -912,7 +912,7 @@ esthil_missions_e1 = {
 			834 = {
 				owned_by = ROOT
 				is_core = ROOT
-				if = { limit = { has_dlc = "Leviathan "} 
+				if = { limit = { has_dlc = "Leviathan" } 
 					num_of_times_expanded_infrastructure = 1
 				}
 				else = {
@@ -1299,7 +1299,7 @@ esthil_missions_d2 = {
 		}
 		
 		effect = {
-			add_province_modifier = { name = B54_cmod_well_of_souls duration = -1 }
+			add_country_modifier = { name = B54_cmod_well_of_souls duration = -1 }
 		}
 	}
 
