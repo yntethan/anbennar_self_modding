@@ -1103,6 +1103,7 @@ esthil_missions_a2 = {
 		}
 		
 		effect = {
+			every_known_country = { remove_country_modifier = B54_cmod_the_gleaming_blade }
 			# ESTHIL TODO, shaded keep transformation
 		}
 	}

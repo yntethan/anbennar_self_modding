@@ -661,7 +661,8 @@ country_event = {
 			skill = 2
 			discount = yes
 		}
-		# ESTHIL TODO custom tooltip
+		custom_tooltip = B54_tt_apply_within_white_walls_sans_castanor
+		830 = { add_province_modifier = { name = B54_pmod_noble_autonomy_1 duration = -1 } }
 		hidden_effect = {
 			inner_castanor_region = {
 				limit = {
@@ -673,6 +674,7 @@ country_event = {
 							area = nortessord_area
 							area = sarwood_area
 							province_id = 743
+							province_id = 840
 							province_id = 861
 						}
 					}
@@ -688,7 +690,8 @@ country_event = {
 		ai_chance = {
 			factor = 100
 		}
-		# ESTHIL TODO custom tooltip
+		custom_tooltip = B54_tt_apply_within_white_walls_sans_castanor
+		830 = { add_province_modifier = { name = B54_pmod_noble_autonomy_2 duration = -1 } }
 		hidden_effect = {
 			inner_castanor_region = {
 				limit = {
@@ -700,6 +703,7 @@ country_event = {
 							area = nortessord_area
 							area = sarwood_area
 							province_id = 743
+							province_id = 840
 							province_id = 861
 						}
 					}
@@ -805,9 +809,12 @@ country_event = {
 		ai_chance = {
 			factor = 100
 		}
-		# Esthil TODO, make custom tooltip explaining upgrade.
-		set_country_flag = B54_flag_esthil_necronomics_death_tax_upgrade
-		hidden_effect = { country_event = { id = flavor_esthil.18 days = 30 } }
+		custom_tooltip = B54_tt_necronomics_death_tax_get
+		# Esthil TODO, test whether gov power needs to be exported to the new mechanic
+		hidden_effect = { 
+			set_country_flag = B54_flag_esthil_necronomics_death_tax_upgrade
+			country_event = { id = flavor_esthil.18 days = 30 } 
+		}
 	}
 }
 
@@ -909,6 +916,7 @@ country_event = {
 	is_triggered_only = yes
 	fire_only_once = yes
 	
+	# TODO Esthil tooltip, also wait for balance re: ruler trait
 	option = {
 		name = "flavor_esthil.21.a"
 		ai_chance = {
@@ -935,7 +943,7 @@ country_event = {
 		ai_chance = {
 			factor = 100
 		}
-		# Esthil TODO
+		# Esthil TODO, wait for balance review, they might have something to say about this
 	}
 }
 
@@ -954,7 +962,8 @@ country_event = {
 		ai_chance = {
 			factor = 100
 		}
-		# Esthil TODO
+		necromancy_3_undead_army_effect = yes
+		hidden_effect = { country_event = { id = flavor_esthil.24 days = 30 } }
 	}
 }
 
@@ -995,7 +1004,7 @@ country_event = {
 		ai_chance = {
 			factor = 100
 		}
-		# Esthil TODO
+		hidden_effect = { country_event = { id = flavor_esthil.31 days = 30 } }
 	}
 }
 
@@ -1014,7 +1023,13 @@ country_event = {
 		ai_chance = {
 			factor = 100
 		}
-		# Esthil TODO
+		for = {
+			custom_tooltip = B54_tt_esthil_milling_around_unrest
+			amount = 10
+			effect = "random_owned_province = { limit = { OR = { trade_goods = grain trade_goods = livestock } } add_unrest = 10 }"
+		}
+
+		hidden_effect = { country_event = { id = flavor_esthil.32 days = 30 } }
 	}
 }
 
@@ -1033,7 +1048,7 @@ country_event = {
 		ai_chance = {
 			factor = 100
 		}
-		# Esthil TODO
+		hidden_effect = { country_event = { id = flavor_esthil.33 days = 30 } }
 	}
 }
 
@@ -1052,7 +1067,32 @@ country_event = {
 		ai_chance = {
 			factor = 100
 		}
-		# Esthil TODO
+
+		burnoll_area = { cede_province = B02 add_core = B02 }
+		escerfork_area = { cede_province = B02 add_core = B02 }
+		humacvord_area = { cede_province = B02 add_core = B02 }
+		medirleigh_area = { cede_province = B02 add_core = B02 }
+		themin_area = { cede_province = B02 add_core = B02 }
+
+		declare_war_with_cb = {
+			who = B02
+			casus_belli = cb_core
+		}
+
+		hidden_effect = { 
+			country_event = { id = flavor_esthil.34 days = 15 } 
+			country_event = { id = flavor_esthil.35 days = 30 }
+			B02 = {
+				while = { limit = { NOT = { mil_tech = ROOT } }
+					add_mil_tech = 1
+				}
+				add_treasury = 2500
+				add_manpower = 50000
+			}
+			create_unit_forcelimit_percentage = { type = infantry force_limit_percentage  = 0.8 }
+			create_unit_forcelimit_percentage = { type = cavalry force_limit_percentage  = 0.2 }
+			# Esthil TODO, add forts if not present?
+		}
 	}
 }
 
@@ -1065,13 +1105,43 @@ country_event = {
 	
 	is_triggered_only = yes
 	fire_only_once = yes
+
+	trigger = {
+	}
 	
 	option = {
 		name = "flavor_esthil.34.a"
+		trigger = {
+			B37 = {
+				ai = yes
+				NOT = { any_war_enemy_country = { ai = no } }
+				NOT = { any_ally = { ai = no } }
+			}
+		}
 		ai_chance = {
 			factor = 100
 		}
-		# Esthil TODO
+		B37 = { 
+			every_war_enemy_country = { white_peace = B37 }
+			join_all_defensive_wars_of = B02
+		}
+	}
+
+	option = {
+		trigger = {
+			NOT = {
+				B37 = {
+					ai = yes
+					NOT = { any_war_enemy_country = { ai = no } }
+					NOT = { any_ally = { ai = no } }
+				}
+			}
+		}
+		B02 = {
+			add_manpower = 25000
+			create_unit_forcelimit_percentage = { type = infantry force_limit_percentage  = 0.4 }
+			create_unit_forcelimit_percentage = { type = cavalry force_limit_percentage  = 0.1 }
+		}
 	}
 }
 
@@ -1091,6 +1161,7 @@ country_event = {
 			factor = 100
 		}
 		# Esthil TODO
+		hidden_effect = { country_event = { id = flavor_esthil.36 days = 15 } }
 	}
 }
 
@@ -1109,7 +1180,13 @@ country_event = {
 		ai_chance = {
 			factor = 100
 		}
-		# Esthil TODO
+
+		increase_witch_king_points_large = yes
+		increase_witch_king_points_large = yes
+		increase_witch_king_points_large = yes
+		increase_witch_king_points_large = yes
+
+		hidden_effect = { country_event = { id = flavor_esthil.37 days = 7 } }
 	}
 }
 
@@ -1129,6 +1206,10 @@ country_event = {
 			factor = 100
 		}
 		# Esthil TODO
+		hidden_effect = {
+			country_event = { id = flavor_esthil.38 days = 30 }
+			country_event = { id = flavor_esthil.40 days = 60 }
+		}
 	}
 }
 
@@ -1142,12 +1223,58 @@ country_event = {
 	is_triggered_only = yes
 	fire_only_once = yes
 	
+	immediate = {
+		if = { limit = { B02 = { exists = yes } }
+			B02 = {
+				save_event_target_as = B54_et_magisterium_mage_1
+				set_country_flag = B54_flag_magisterium_help
+			}
+		}
+		else = {
+			random_known_country = { limit = { war_with = ROOT capital_scope = { province_group = escann_proper } }
+				save_event_target_as = B54_et_magisterium_mage_1
+				set_country_flag = B54_flag_magisterium_help
+			}
+		}
+		random_known_country = { 
+			limit = { 
+				war_with = ROOT 
+				capital_scope = { province_group = escann_proper } 
+				NOT = { has_country_flag = B54_flag_magisterium_help } 
+			}
+			save_event_target_as = B54_et_magisterium_mage_2
+			set_country_flag = B54_flag_magisterium_help
+		}
+		random_known_country = { 
+			limit = { 
+				war_with = ROOT 
+				capital_scope = { province_group = escann_proper } 
+				NOT = { has_country_flag = B54_flag_magisterium_help } 
+			}
+			save_event_target_as = B54_et_magisterium_mage_3
+			set_country_flag = B54_flag_magisterium_help
+		}
+	}
+
+	after = {
+		hidden_effect = {
+			event_target:B54_et_magisterium_mage_1 = { clr_country_flag = B54_flag_magisterium_help }
+			event_target:B54_et_magisterium_mage_2 = { clr_country_flag = B54_flag_magisterium_help }
+			event_target:B54_et_magisterium_mage_3 = { clr_country_flag = B54_flag_magisterium_help }
+		}
+	}
+
 	option = {
 		name = "flavor_esthil.38.a"
 		ai_chance = {
 			factor = 100
 		}
-		# Esthil TODO
+
+		event_target:B54_et_magisterium_mage_1 = { define_war_wizard = { level = 3 } }
+		event_target:B54_et_magisterium_mage_2 = { define_war_wizard = { level = 3 } }
+		event_target:B54_et_magisterium_mage_3 = { define_war_wizard = { level = 3 } }
+		
+		hidden_effect = { country_event = { id = flavor_esthil.39 days = 60 } }
 	}
 }
 
@@ -1161,22 +1288,31 @@ country_event = {
 	is_triggered_only = yes
 	fire_only_once = yes
 	
+	immediate = {
+		hidden_effect = { B20 = { override_country_name = B54_MAGISTERIAL_EXPEDITION } }
+	}
+
 	option = {
 		name = "flavor_esthil.39.a"
 		ai_chance = {
 			factor = 100
 		}
-		# Esthil TODO
+		# Esthil TODO, revive Iron Scepter and use it as a dummy province
+		B20 = {
+			create_unit_forcelimit_percentage = { type = infantry force_limit_percentage  = 0.8 }
+			create_unit_forcelimit_percentage = { type = cavalry force_limit_percentage  = 0.2 }
+			define_war_wizard = { level = 3 }
+		}
 	}
 }
 
-# Floodborn Betrayal, Varina victory
 country_event = {
 	id = flavor_esthil.40
 	title = flavor_esthil.40.t
 	desc = flavor_esthil.40.d
 	picture = BIG_BOOK_eventPicture
 	
+	hidden = yes
 	is_triggered_only = yes
 	fire_only_once = yes
 	
@@ -1185,11 +1321,28 @@ country_event = {
 		ai_chance = {
 			factor = 100
 		}
-		# Esthil TODO
+		if = { 
+			limit = {
+				OR = {
+					AND = {
+						is_ruler_evocation_level_3 = yes
+						is_ruler_abjuration_level_2_minimum = yes
+					}
+					AND = {
+						is_ruler_evocation_level_2_minimum = yes
+						is_ruler_abjuration_level_3 = yes
+					}
+				}
+			}
+			country_event = { id = flavor_esthil.41 }
+		}
+		else = {
+			country_event = { id = flavor_esthil.43 }
+		}
 	}
 }
 
-# The Vault
+# Floodborn Betrayal, Varina victory
 country_event = {
 	id = flavor_esthil.41
 	title = flavor_esthil.41.t
@@ -1204,11 +1357,11 @@ country_event = {
 		ai_chance = {
 			factor = 100
 		}
-		# Esthil TODO
+		country_event = { id = flavor_esthil.42 }
 	}
 }
 
-# Floodborn Betrayal, Varina defeat
+# The Vault
 country_event = {
 	id = flavor_esthil.42
 	title = flavor_esthil.42.t
@@ -1223,11 +1376,27 @@ country_event = {
 		ai_chance = {
 			factor = 100
 		}
-		# Esthil TODO
+		831 = {
+			change_controller = REB
+			if = { limit = { NOT = { has_fort_building_trigger = yes } }
+				add_building = fort_16th
+			}
+			spawn_rebels = { type = castonath_patrician_rebel size = 2 }
+			spawn_rebels = { type = castonath_patrician_rebel size = 2 }
+		}
+		833 = {
+			change_controller = REB
+			if = { limit = { NOT = { has_fort_building_trigger = yes } }
+				add_building = fort_16th
+			}
+			spawn_rebels = { type = castonath_patrician_rebel size = 2 }
+			spawn_rebels = { type = castonath_patrician_rebel size = 2 }			
+		}
+		swap_non_generic_missions = yes
 	}
 }
 
-# The Flight
+# Floodborn Betrayal, Varina defeat
 country_event = {
 	id = flavor_esthil.43
 	title = flavor_esthil.43.t
@@ -1242,11 +1411,12 @@ country_event = {
 		ai_chance = {
 			factor = 100
 		}
-		# Esthil TODO
+		kill_ruler = yes
+		country_event = { id = flavor_esthil.44 }
 	}
 }
 
-# Let There be Light
+# The Flight
 country_event = {
 	id = flavor_esthil.44
 	title = flavor_esthil.44.t
@@ -1261,7 +1431,76 @@ country_event = {
 		ai_chance = {
 			factor = 100
 		}
-		# Esthil TODO
+		set_capital = 840
+		castonath_area = {
+			change_controller = REB
+			if = { limit = { NOT = { has_fort_building_trigger = yes } }
+				add_building = fort_16th
+			}
+			spawn_rebels = { type = castonath_patrician_rebel size = 3 }
+			spawn_rebels = { type = castonath_patrician_rebel size = 3 }
+		}
+		swap_non_generic_missions = yes
+	}
+}
+
+# Let There be Light
+country_event = {
+	id = flavor_esthil.45
+	title = flavor_esthil.45.t
+	desc = flavor_esthil.45.d
+	picture = BIG_BOOK_eventPicture
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+	
+	option = {
+		name = "flavor_esthil.45.a"
+		ai_chance = {
+			factor = 100
+		}
+		if = { limit = { B33 = { exists = yes } }
+			B33 = {
+				define_general = {
+					fire = 6
+					shock = 6
+					manuever = 4
+					siege = 4
+				}
+			}
+			if = { limit = { B33 = { is_subject_of = ROOT } }
+				B33 = { 
+					grant_independence = yes 
+					declare_war_with_cb = {
+						who = ROOT
+						casus_belli = cb_evil_ruler
+					}
+				}
+
+			}
+		}
+		else_if = { limit = { 817 = { owner = { OR = { tag = ROOT ai = no } } } }
+			817 = { cede_province = B33 }
+			B33 = {
+				define_general = {
+					fire = 6
+					shock = 6
+					manuever = 4
+					siege = 4
+				}
+				declare_war_with_cb = {
+					who = ROOT
+					casus_belli = cb_evil_ruler
+				}
+			}
+		}
+		every_enemy_country = { 
+			add_country_modifier = { name = B54_cmod_the_gleaming_blade duration = 3650 }
+		}
+		swap_non_generic_missions = yes
+		hidden_effect = {
+			set_country_flag = B54_flag_unlock_mission_gleam_no_more
+		}
 	}
 }
 

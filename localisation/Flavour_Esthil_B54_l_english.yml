@@ -7,7 +7,13 @@
  B54_tt_necronomics_upgrade_deadmines:0 "The following will happen in all provinces with the §YDeadmines§! modifier."
  B54_tt_necronomics_upgrade_reapfields:0 "The following will happen in all provinces with the §YReapfields§! modifier."
 
+ B54_tt_esthil_milling_around_unrest:0 "Unrest is rising among the peasantry..."
+ 
+ B54_tt_apply_within_white_walls_sans_castanor:0 "The following modifier will be applied to §Yall§! provinces within the §YWhite Walls§!, except for §Y[840.GetName]§! and the §Y[832.GetAreaName]§! area."
+ B54_tt_necronomics_death_tax_get:0 "We will now passively gain §Y1§! per development per month." # Esthil TODO figure out what gov power is actually called.
 
+ B54_MAGISTERIAL_EXPEDITION:0 "Magisterial Expedition"
+ B54_MAGISTERIAL_EXPEDITION_ADJ:0 "Expeditionary"
 
  #Events
  flavor_esthil.2.t:0 "An Ambitious Plan"
