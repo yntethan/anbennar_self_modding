@@ -619,3 +619,62 @@ country_event = {
 		capital_scope = { add_province_triggered_modifier = gacha_randomiser }
 	}
 }
+
+country_event = {
+	id = flavour_maranakavi.1000
+	title = flavour_maranakavi.1000.t
+	desc = flavour_maranakavi.1000.d
+	picture = CROSSROAD_eventPicture
+	
+	is_triggered_only = yes
+	hidden = yes
+	trigger = {
+		NOT = { is_in_war = { casus_belli = cb_adoption_war } }
+	}
+
+	after = {
+		clr_country_flag = adoption_protection_flag
+	}
+
+	option = {
+		name = flavour_maranakavi.1000.a
+		every_province = {
+			limit = { has_province_flag = awaiting_adoption_papers_flag }
+			if = {
+				limit = {
+					is_capital = yes
+					owner = { NOT = { has_country_flag = adoption_protection_Flag } }
+				}
+				owner = {
+					L40 = {
+						create_subject = {
+							subject = PREV
+							subject_type = kizynakavi_subject
+						}
+					}
+					change_government_to_republic = yes
+					add_government_reform = kizynakavi_reform
+				}
+			}
+			clr_province_flag = awaiting_adoption_papers_flag
+		}
+	}
+}
+
+country_event = {
+	id = flavour_maranakavi.1001
+	title = flavour_maranakavi.1001.t
+	desc = flavour_maranakavi.1001.d
+	picture = CROSSROAD_eventPicture
+	
+	is_triggered_only = yes
+	hidden = yes
+
+	option = {
+		name = flavour_maranakavi.1001.a
+		every_province = {
+			limit = { has_province_flag = awaiting_adoption_papers_flag }
+			clr_province_flag = awaiting_adoption_papers_flag
+		}
+	}
+}

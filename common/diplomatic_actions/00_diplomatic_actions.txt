@@ -4305,6 +4305,30 @@ requestpeace = {
 			always = no
         }
 	}
+
+	effect = {
+		if = {
+			limit = {
+				is_in_war = { casus_belli = cb_adoption_war }
+				FROM = { is_in_war = { casus_belli = cb_adoption_war } }
+			}
+			FROM = {
+				set_country_flag = adoption_protection_flag
+				every_owned_province = {
+					limit = { is_capital = no }
+					set_province_flag = awaiting_adoption_papers_flag 
+				}
+				country_event = {
+					id = flavour_maranakavi.1000
+					days = 2
+				}
+				country_event = {
+					id = flavour_maranakavi.1001
+					days = 3
+				}
+			}
+		}
+	}
 }
 
 support_heir = {

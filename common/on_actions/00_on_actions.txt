@@ -1221,8 +1221,6 @@ on_peace_actor = {
 			target = ROOT
 		}
 	}
-
-	
 }
 
 # country
