@@ -644,7 +644,11 @@ esthil_missions_d1 = {
 		effect = {
 			# ESTHIL TODO
 			# Custom tooltip explaining trade good flip plus Deadmines modifier and application of Deposit Divination.
+			random_owned_province = { limit = { OR = { area = coalwoud_area area = serpentsmarck_area province_id = 860 } }
+				add_province_modifier = { name = B54_pmod_deadmines_active_level_1 duration = -1 }
+			}
 			hidden_effect = {
+				B54_se_upgrade_deadmines = yes
 				coalwoud_area = { 
 					if = { limit = { NOT = { province_with_mineable_goods = yes } }
 						random_list = {
