@@ -40560,6 +40560,13 @@ B54_pmod_sapphire_eye_hq = {
 	min_local_autonomy = 0.5
 }
 
+# Morgurax mod
+B54_pmod_morgurax_dread = {
+	local_unrest = -5
+	local_governing_cost = -0.25
+	local_core_creation = -0.25
+}
+
 # Deadmines and Reapfields mods
 B54_pmod_deadmines_active_1 = { 
 	trade_goods_size = 0.1
