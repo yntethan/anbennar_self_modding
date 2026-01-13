@@ -31,6 +31,7 @@
  is_not_in_artificery_mode:0 "Is NOT in §YArtificery-Only§! artificery-magic mode"
  artificery_reset_mode_triggers:0 "Not locked in current artificery mode"
  no_artifice_research_tt:0 "We §Rcannot research§! and use §YArtificer Inventions§!."
+ no_artifice_research_but_inventions_yes_tt:0 We §Rcannot research§!."
  five_year_artifice_research_tt:0 "Artifice Research takes §Y5 years§!."
  ten_year_artifice_research_tt:0 "Artifice Research takes §Y10 years§!."
  fifteen_year_artifice_research_tt:0 "Artifice Research takes §Y15 years§!."
@@ -361,6 +362,7 @@
  artificery_tier_3_selection_tt:0 "Show Tier III Inventions"
  artificery_cultural_selection_tt:0 "Show Cultural/Religious/Racial Inventions"
  artificery_unique_selection_tt:0 "Show Unique Inventions"
+ artificery_unique_tab_tt:0 "Show Precursor Inventions"
  x:0 ""
  has_cultural_special_invention_tt:0 "Your Culture/Religion/Racial Military/Capital Location has access to special inventions."
  
@@ -453,7 +455,7 @@
  religion_invention_1_tt:0 "[Root.artificer_religion_invention_1_loc]"
  religion_invention_2_tt:0 "[Root.artificer_religion_invention_2_loc]"
  religion_invention_3_tt:0 "[Root.artificer_religion_invention_3_loc]"
- religion_invention_4_tt:0 ""
+ religion_invention_4_tt:0 "[Root.artificer_religion_invention_4_loc]"
  religion_invention_5_tt:0 ""
  religion_invention_6_tt:0 ""
  
@@ -486,6 +488,44 @@
  unique_invention_13_large_tt:0 "[Root.artificer_unique_invention_13_large_loc]"
  unique_invention_14_large_tt:0 "[Root.artificer_unique_invention_14_large_loc]"
  unique_invention_15_large_tt:0 ""
+
+ #Insyaa
+ insyaa_invention_empty:0 ""
+ insyaa_invention_mechanim_1_2_tt:0 "[insyaa_invention_mechanim_1_2_loc]"
+ insyaa_invention_mechanim_2_2_tt:0 "[insyaa_invention_mechanim_2_2_loc]"
+ insyaa_invention_mechanim_1_3_tt:0 "[insyaa_invention_mechanim_1_3_loc]"
+ insyaa_invention_mechanim_2_3_tt:0 "[insyaa_invention_mechanim_2_3_loc]"
+ insyaa_invention_mechanim_1_4_tt:0 ""
+ insyaa_invention_mechanim_2_4_tt:0 ""
+ insyaa_invention_gene_1_1_tt:0 "[insyaa_invention_gene_1_1_loc]"
+ insyaa_invention_gene_2_1_tt:0 "[insyaa_invention_gene_2_1_loc]"
+ insyaa_invention_gene_2_2_tt:0 "[insyaa_invention_gene_2_2_loc]"
+ insyaa_invention_gene_1_3_tt:0 "[insyaa_invention_gene_1_3_loc]"
+ insyaa_invention_gene_2_3_tt:0 "[insyaa_invention_gene_2_3_loc]"
+ insyaa_invention_gene_1_4_tt:0 ""
+ insyaa_invention_gene_2_4_tt:0 ""
+ insyaa_invention_precursor_2_2_tt:0 "[insyaa_invention_precursor_2_2_loc]"
+ insyaa_invention_precursor_1_3_tt:0 "[insyaa_invention_precursor_1_3_loc]"
+ insyaa_invention_precursor_2_3_tt:0 ""
+ insyaa_invention_precursor_1_4_tt:0 ""
+ insyaa_invention_precursor_2_4_tt:0 ""
+ #Mech Menu
+ insyaa_invention_head_menu_tt:0 "[insyaa_invention_head_menu_loc]"
+ insyaa_invention_torso_menu_tt:0 "[insyaa_invention_torso_menu_loc]"
+ insyaa_invention_chassis_menu_tt:0 "[insyaa_invention_chassis_menu_loc]"
+ insyaa_invention_arms_menu_tt:0 "[insyaa_invention_arms_menu_loc]"
+ insyaa_invention_legs_menu_tt:0 "[insyaa_invention_legs_menu_loc]"
+ #Mech parts
+ insyaa_invention_head_1_3_tt:0 ""
+ insyaa_invention_head_2_3_tt:0 ""
+ insyaa_invention_torso_1_3_tt:0 ""
+ insyaa_invention_torso_2_3_tt:0 ""
+ insyaa_invention_chassis_1_3_tt:0 ""
+ insyaa_invention_chassis_2_3_tt:0 ""
+ insyaa_invention_arms_3_1_tt:0 ""
+ insyaa_invention_arms_3_2_tt:0 ""
+ insyaa_invention_legs_3_1_tt:0 ""
+ insyaa_invention_legs_3_2_tt:0 ""
 
  artifice_ivory_tools_enact_tt:0 "All Ivory Provinces get §G-5%§! development cost."
  artifice_ivory_tools_tt:0 "The modifier '§YIvory Tools§!' is removed from all provinces with §YIvory§! as its tradegood."
@@ -677,6 +717,8 @@
  #Misc
  artifice_research.3.y1:0 "Drill Shells" #Allclan
  artifice_research.3.y2:0 "Super Boots" #Allclan
+ #Insyaa
+ artifice_research.3.insyaa.tt:0 "Was discovered in Insyaa more than 15 years ago."
  #Nothing left to research
  artifice_research.3.x:0 "Nothing left to research!"
  artifice_research.final:0 "If you see this something went wrong let me know"

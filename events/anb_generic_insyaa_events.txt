@@ -192,10 +192,10 @@ country_event = { #Life in the Mound
 		}
     }
 }
-country_event = { #Automatory event
-	id = insyaa_flavour.100
-	title = insyaa_flavour.100.t
-	desc = insyaa_flavour.100.d
+country_event = { #Automatory event Tolerant
+	id = insyaa_flavour.50
+	title = insyaa_flavour.50.t
+	desc = insyaa_flavour.50.d
 	picture = KOBOLD_HOARD_eventPicture
 	
 	is_triggered_only = yes
@@ -245,14 +245,963 @@ country_event = { #Automatory event
 	}
 	
 	option = {
-		name = insyaa_flavour.100.a
+		name = insyaa_flavour.50.a
 		goto = event_province
 		event_target:event_province = {
-			generic_add_race_minority_size_effect = { race = mechanim }
+			add_mechanim_minority_size_effect = yes
 			hidden_effect = {
-				generic_add_race_minority_size_effect = { race = mechanim }
+				add_mechanim_minority_size_effect = yes
 			}
 		}
 		ai_chance = { factor = 1 }
+	}
+}
+country_event = { #Automatory event NOT Tolerant
+	id = insyaa_flavour.51
+	title = insyaa_flavour.51.t
+	desc = insyaa_flavour.51.d
+	picture = KOBOLD_HOARD_eventPicture
+	
+	is_triggered_only = yes
+	trigger = {
+		any_owned_province = {
+			NOT = {
+				fast_has_pop_of_race = { race = mechanim }
+			}
+		}
+	}
+
+	immediate = {
+		random_owned_province = {
+			limit = {
+				development = 25
+				NOT = { fast_has_pop_of_race = { race = mechanim } }
+			}
+			save_event_target_as = event_province
+		}
+		if = {
+			limit = {
+				NOT = {
+					has_saved_event_target = event_province
+				}
+			}
+			random_owned_province = {
+				limit = {
+					development = 15
+					NOT = { fast_has_pop_of_race = { race = mechanim } }
+				}
+				save_event_target_as = event_province
+			}
+			if = {
+				limit = {
+					NOT = {
+						has_saved_event_target = event_province
+					}
+				}
+				random_owned_province = {
+					limit = {
+						NOT = { fast_has_pop_of_race = { race = mechanim } }
+					}
+					save_event_target_as = event_province
+				}
+			}
+		}
+	}
+	
+	option = {
+		name = insyaa_flavour.51.a
+		goto = event_province
+		event_target:event_province = {
+			add_mechanim_minority_size_effect = yes
+			hidden_effect = {
+				add_mechanim_minority_size_effect = yes
+			}
+		}
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = { #Enlarged Crops too much
+	id = insyaa_flavour.52
+	title = insyaa_flavour.52.t
+	desc = insyaa_flavour.52.d
+	picture = KOBOLD_HOARD_eventPicture
+	
+	is_triggered_only = yes
+
+	
+	option = {
+		name = insyaa_flavour.52.a
+		if = {
+			limit = {
+				has_estate_privilege = artifice_invention_crop_enlarge
+			}
+			custom_tooltip = insyaa_flavour.52.1tt
+			hidden_effect = {
+				every_owned_province = {
+					limit = {
+						trade_goods = grain
+						trade_goods = wine
+						trade_goods = fungi
+						trade_goods = serpentbloom
+					}
+					add_devastation = 25
+					owner = {
+						add_treasury = 25
+					}
+				}
+			}
+		}
+		if = {
+			limit = {
+				has_estate_privilege = artifice_invention_tgs_farmland
+			}
+			custom_tooltip = insyaa_flavour.52.2tt
+			hidden_effect = {
+				every_owned_province = {
+					limit = {
+						trade_goods = grain
+						trade_goods = wine
+						trade_goods = fungi
+						trade_goods = serpentbloom
+						trade_goods = coffee
+						trade_goods = cocoa
+						trade_goods = tobacco
+						trade_goods = cloves
+						trade_goods = spices
+						trade_goods = sugar
+					}
+					add_devastation = 25
+					owner = {
+						add_treasury = 25
+					}
+				}
+			}
+		}
+
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = { # Chikens everywhere!
+	id = insyaa_flavour.53
+	title = insyaa_flavour.53.t
+	desc = insyaa_flavour.53.d
+	picture = KOBOLD_HOARD_eventPicture
+	
+	is_triggered_only = yes
+
+	
+	option = {
+		name = insyaa_flavour.53.a
+		
+		custom_tooltip = insyaa_flavour.53.tt
+		hidden_effect = {
+			every_owned_province = {
+				limit = {
+					trade_goods = livestock
+					trade_goods = fish
+					trade_goods = fur
+				}
+				add_devastation = 25
+				owner = {
+					add_treasury = 25
+				}
+			}
+		}
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = { #artifice_invention_reverse_mechanim
+	id = insyaa_flavour.100
+	title = insyaa_flavour.100.t
+	desc = insyaa_flavour.100.d
+	picture = INVENTION_eventPicture
+
+	is_triggered_only = yes
+
+
+	option = {
+		name = artifice_inventions.69.a
+
+		add_faction_influence = {
+			faction = tec_mechanists
+			influence = 10
+		}
+
+		custom_tooltip = new_artifice_invention_tooltip
+	}
+}
+country_event = { #artifice_invention_industrial_automatories
+	id = insyaa_flavour.101
+	title = insyaa_flavour.101.t
+	desc = insyaa_flavour.101.d
+	picture = INVENTION_eventPicture
+
+	is_triggered_only = yes
+
+
+	option = {
+		name = artifice_inventions.69.a
+
+		add_faction_influence = {
+			faction = tec_mechanists
+			influence = 10
+		}
+
+		custom_tooltip = new_artifice_invention_tooltip
+	}
+}
+country_event = { #artifice_invention_memory_module
+	id = insyaa_flavour.102
+	title = insyaa_flavour.102.t
+	desc = insyaa_flavour.102.d
+	picture = INVENTION_eventPicture
+
+	is_triggered_only = yes
+
+
+	option = {
+		name = artifice_inventions.69.a
+
+		add_faction_influence = {
+			faction = tec_mechanists
+			influence = 10
+		}
+
+		custom_tooltip = new_artifice_invention_tooltip
+	}
+}
+country_event = { #artifice_invention_fireproof_plating
+	id = insyaa_flavour.103
+	title = insyaa_flavour.103.t
+	desc = insyaa_flavour.103.d
+	picture = INVENTION_eventPicture
+
+	is_triggered_only = yes
+
+
+	option = {
+		name = artifice_inventions.69.a
+
+		add_faction_influence = {
+			faction = tec_mechanists
+			influence = 10
+		}
+
+		custom_tooltip = new_artifice_invention_tooltip
+	}
+}
+country_event = { #artifice_invention_okalu_scanners
+	id = insyaa_flavour.104
+	title = insyaa_flavour.104.t
+	desc = insyaa_flavour.104.d
+	picture = INVENTION_eventPicture
+
+	is_triggered_only = yes
+
+
+	option = {
+		name = artifice_inventions.69.a
+
+		add_faction_influence = {
+			faction = tec_mechanists
+			influence = 10
+		}
+
+		custom_tooltip = new_artifice_invention_tooltip
+	}
+}
+country_event = { #artifice_invention_pillar_scouts
+	id = insyaa_flavour.105
+	title = insyaa_flavour.105.t
+	desc = insyaa_flavour.105.d
+	picture = INVENTION_eventPicture
+
+	is_triggered_only = yes
+
+
+	option = {
+		name = artifice_inventions.69.a
+
+		add_faction_influence = {
+			faction = tec_mechanists
+			influence = 10
+		}
+
+		custom_tooltip = new_artifice_invention_tooltip
+	}
+}
+country_event = { #artifice_invention_behavioral_chip
+	id = insyaa_flavour.106
+	title = insyaa_flavour.106.t
+	desc = insyaa_flavour.106.d
+	picture = INVENTION_eventPicture
+
+	is_triggered_only = yes
+
+
+	option = {
+		name = artifice_inventions.69.a
+
+		add_faction_influence = {
+			faction = tec_mechanists
+			influence = 15
+		}
+		small_decrease_of_mechanim_tolerance_effect = yes
+
+		custom_tooltip = new_artifice_invention_tooltip
+	}
+}		
+country_event = { #artifice_invention_construction_bots
+	id = insyaa_flavour.107
+	title = insyaa_flavour.107.t
+	desc = insyaa_flavour.107.d
+	picture = INVENTION_eventPicture
+	is_triggered_only = yes
+	option = {
+		name = artifice_inventions.69.a
+		add_faction_influence = {
+			faction = tec_mechanists
+			influence = 10
+		}
+		custom_tooltip = new_artifice_invention_tooltip
+	}
+}
+country_event = { #artifice_invention_mechanim_regiments
+	id = insyaa_flavour.108
+	title = insyaa_flavour.108.t
+	desc = insyaa_flavour.108.d
+	picture = INVENTION_eventPicture
+	is_triggered_only = yes
+	option = {
+		name = artifice_inventions.69.a
+		add_faction_influence = {
+			faction = tec_mechanists
+			influence = 10
+		}
+		custom_tooltip = new_artifice_invention_tooltip
+	}
+}	
+country_event = { #artifice_invention_auto_scribes
+	id = insyaa_flavour.109
+	title = insyaa_flavour.109.t
+	desc = insyaa_flavour.109.d
+	picture = INVENTION_eventPicture
+	is_triggered_only = yes
+	option = {
+		name = artifice_inventions.69.a
+		add_faction_influence = {
+			faction = tec_mechanists
+			influence = 10
+		}
+		custom_tooltip = new_artifice_invention_tooltip
+	}
+}		
+#Gene Magic		
+country_event = { #artifice_invention_crop_enlarge
+	id = insyaa_flavour.110
+	title = insyaa_flavour.110.t
+	desc = insyaa_flavour.110.d
+	picture = INVENTION_eventPicture
+	is_triggered_only = yes
+	option = {
+		name = artifice_inventions.69.a
+		add_faction_influence = {
+			faction = tec_brilliance
+			influence = 10
+		}
+		custom_tooltip = new_artifice_invention_tooltip
+	}
+}
+country_event = { #artifice_invention_assisted_growth
+	id = insyaa_flavour.111
+	title = insyaa_flavour.111.t
+	desc = insyaa_flavour.111.d
+	picture = INVENTION_eventPicture
+	is_triggered_only = yes
+	option = {
+		name = artifice_inventions.69.a
+		add_faction_influence = {
+			faction = tec_technomancy
+			influence = 10
+		}
+		custom_tooltip = new_artifice_invention_tooltip
+	}
+}	
+country_event = { #artifice_invention_animal_gene
+	id = insyaa_flavour.112
+	title = insyaa_flavour.112.t
+	desc = insyaa_flavour.112.d
+	picture = INVENTION_eventPicture
+	is_triggered_only = yes
+	option = {
+		name = artifice_inventions.69.a
+		add_faction_influence = {
+			faction = tec_technomancy
+			influence = 10
+		}
+		custom_tooltip = new_artifice_invention_tooltip
+	}
+}		
+country_event = { #artifice_invention_titano_thorns
+	id = insyaa_flavour.113
+	title = insyaa_flavour.113.t
+	desc = insyaa_flavour.113.d
+	picture = INVENTION_eventPicture
+	is_triggered_only = yes
+	option = {
+		name = artifice_inventions.69.a
+		add_faction_influence = {
+			faction = tec_technomancy
+			influence = 10
+		}
+		custom_tooltip = new_artifice_invention_tooltip
+	}
+}
+country_event = { #artifice_invention_titano_weed
+	id = insyaa_flavour.114
+	title = insyaa_flavour.114.t
+	desc = insyaa_flavour.114.d
+	picture = INVENTION_eventPicture
+	is_triggered_only = yes
+	option = {
+		name = artifice_inventions.69.a
+		add_faction_influence = {
+			faction = tec_technomancy
+			influence = 10
+		}
+		custom_tooltip = new_artifice_invention_tooltip
+	}
+}
+country_event = { #artifice_invention_seed_siege
+	id = insyaa_flavour.115
+	title = insyaa_flavour.115.t
+	desc = insyaa_flavour.115.d
+	picture = INVENTION_eventPicture
+	is_triggered_only = yes
+	option = {
+		name = artifice_inventions.69.a
+		add_faction_influence = {
+			faction = tec_brilliance
+			influence = 10
+		}
+		custom_tooltip = new_artifice_invention_tooltip
+	}
+}		
+country_event = { #artifice_invention_tgs_farmland
+	id = insyaa_flavour.116
+	title = insyaa_flavour.116.t
+	desc = insyaa_flavour.116.d
+	picture = INVENTION_eventPicture
+	is_triggered_only = yes
+	option = {
+		name = artifice_inventions.69.a
+		add_faction_influence = {
+			faction = tec_brilliance
+			influence = 10
+		}
+		custom_tooltip = new_artifice_invention_tooltip
+	}
+}		
+country_event = { #artifice_invention_tgs_livestock
+	id = insyaa_flavour.117
+	title = insyaa_flavour.117.t
+	desc = insyaa_flavour.117.d
+	picture = INVENTION_eventPicture
+	is_triggered_only = yes
+	option = {
+		name = artifice_inventions.69.a
+		add_faction_influence = {
+			faction = tec_brilliance
+			influence = 10
+		}
+		custom_tooltip = new_artifice_invention_tooltip
+	}
+}		
+country_event = { #artifice_invention_titano_artif
+	id = insyaa_flavour.118
+	title = insyaa_flavour.118.t
+	desc = insyaa_flavour.118.d
+	picture = INVENTION_eventPicture
+	is_triggered_only = yes
+	option = {
+		name = artifice_inventions.69.a
+		add_faction_influence = {
+			faction = tec_brilliance
+			influence = 10
+		}
+		custom_tooltip = new_artifice_invention_tooltip
+	}
+}		
+country_event = { #artifice_invention_titano_cav
+	id = insyaa_flavour.119
+	title = insyaa_flavour.119.t
+	desc = insyaa_flavour.119.d
+	picture = INVENTION_eventPicture
+	is_triggered_only = yes
+	option = {
+		name = artifice_inventions.69.a
+		add_faction_influence = {
+			faction = tec_brilliance
+			influence = 10
+		}
+		custom_tooltip = new_artifice_invention_tooltip
+	}
+}
+#Precursors
+country_event = { #artifice_invention_sonic_amplifiers
+	id = insyaa_flavour.120
+	title = insyaa_flavour.120.t
+	desc = insyaa_flavour.120.d
+	picture = INVENTION_eventPicture
+	is_triggered_only = yes
+	option = {
+		name = artifice_inventions.69.a
+		add_faction_influence = {
+			faction = tec_technomancy
+			influence = 10
+		}
+		custom_tooltip = new_artifice_invention_tooltip
+	}
+}
+country_event = { #artifice_invention_sonic_weaponary
+	id = insyaa_flavour.121
+	title = insyaa_flavour.121.t
+	desc = insyaa_flavour.121.d
+	picture = INVENTION_eventPicture
+	is_triggered_only = yes
+	option = {
+		name = artifice_inventions.69.a
+		add_faction_influence = {
+			faction = tec_mechanists
+			influence = 10
+		}
+		custom_tooltip = new_artifice_invention_tooltip
+	}
+}
+country_event = { #artifice_invention_flak_cannons
+	id = insyaa_flavour.122
+	title = insyaa_flavour.122.t
+	desc = insyaa_flavour.122.d
+	picture = INVENTION_eventPicture
+	is_triggered_only = yes
+	option = {
+		name = artifice_inventions.69.a
+		add_faction_influence = {
+			faction = tec_mechanists
+			influence = 10
+		}
+		custom_tooltip = new_artifice_invention_tooltip
+	}
+}	
+country_event = { #artifice_invention_terrain_shaper
+	id = insyaa_flavour.123
+	title = insyaa_flavour.123.t
+	desc = insyaa_flavour.123.d
+	picture = INVENTION_eventPicture
+	is_triggered_only = yes
+	option = {
+		name = artifice_inventions.69.a
+		add_faction_influence = {
+			faction = tec_technomancy
+			influence = 10
+		}
+		custom_tooltip = new_artifice_invention_tooltip
+	}
+}
+country_event = { #artifice_invention_steel_tracking
+	id = insyaa_flavour.124
+	title = insyaa_flavour.124.t
+	desc = insyaa_flavour.124.d
+	picture = INVENTION_eventPicture
+	is_triggered_only = yes
+	option = {
+		name = artifice_inventions.69.a
+		add_faction_influence = {
+			faction = tec_technomancy
+			influence = 10
+		}
+		custom_tooltip = new_artifice_invention_tooltip
+	}
+}
+country_event = { #artifice_invention_memory_storage
+	id = insyaa_flavour.125
+	title = insyaa_flavour.125.t
+	desc = insyaa_flavour.125.d
+	picture = INVENTION_eventPicture
+	is_triggered_only = yes
+	option = {
+		name = artifice_inventions.69.a
+		add_faction_influence = {
+			faction = tec_mechanists
+			influence = 10
+		}
+		custom_tooltip = new_artifice_invention_tooltip
+	}
+}
+country_event = { #artifice_invention_mechanim_deconstructor
+	id = insyaa_flavour.126
+	title = insyaa_flavour.126.t
+	desc = insyaa_flavour.126.d
+	picture = INVENTION_eventPicture
+	is_triggered_only = yes
+	option = {
+		name = artifice_inventions.69.a
+		add_faction_influence = {
+			faction = tec_mechanists
+			influence = 10
+		}
+		custom_tooltip = new_artifice_invention_tooltip
+	}
+}
+### Mechanim ###
+country_event = { #artifice_invention_mech_steel_detector
+	id = insyaa_flavour.127
+	title = insyaa_flavour.127.t
+	desc = insyaa_flavour.127.d
+	picture = INVENTION_eventPicture
+	is_triggered_only = yes
+	option = {
+		name = artifice_inventions.69.a
+		add_faction_influence = {
+			faction = tec_mechanists
+			influence = 10
+		}
+		custom_tooltip = new_artifice_invention_tooltip
+	}
+}
+country_event = { #artifice_invention_mech_reawakening_procedure
+	id = insyaa_flavour.128
+	title = insyaa_flavour.128.t
+	desc = insyaa_flavour.128.d
+	picture = INVENTION_eventPicture
+	is_triggered_only = yes
+	option = {
+		name = artifice_inventions.69.a
+		add_faction_influence = {
+			faction = tec_mechanists
+			influence = 10
+		}
+		custom_tooltip = new_artifice_invention_tooltip
+	}
+}
+country_event = { #artifice_invention_mech_building_plates
+	id = insyaa_flavour.129
+	title = insyaa_flavour.129.t
+	desc = insyaa_flavour.129.d
+	picture = INVENTION_eventPicture
+	is_triggered_only = yes
+	option = {
+		name = artifice_inventions.69.a
+		add_faction_influence = {
+			faction = tec_mechanists
+			influence = 10
+		}
+		custom_tooltip = new_artifice_invention_tooltip
+	}
+}
+country_event = { #artifice_invention_mech_terrain_specialization
+	id = insyaa_flavour.130
+	title = insyaa_flavour.130.t
+	desc = insyaa_flavour.130.d
+	picture = INVENTION_eventPicture
+	is_triggered_only = yes
+	option = {
+		name = artifice_inventions.69.a
+		add_faction_influence = {
+			faction = tec_mechanists
+			influence = 10
+		}
+		custom_tooltip = new_artifice_invention_tooltip
+	}
+}
+country_event = { #artifice_invention_mech_lava_cell
+	id = insyaa_flavour.131
+	title = insyaa_flavour.131.t
+	desc = insyaa_flavour.131.d
+	picture = INVENTION_eventPicture
+	is_triggered_only = yes
+	option = {
+		name = artifice_inventions.69.a
+		add_faction_influence = {
+			faction = tec_mechanists
+			influence = 10
+		}
+		custom_tooltip = new_artifice_invention_tooltip
+	}
+}
+country_event = { #artifice_invention_mech_fireproof_plating
+	id = insyaa_flavour.132
+	title = insyaa_flavour.132.t
+	desc = insyaa_flavour.132.d
+	picture = INVENTION_eventPicture
+	is_triggered_only = yes
+	option = {
+		name = artifice_inventions.69.a
+		add_faction_influence = {
+			faction = tec_mechanists
+			influence = 10
+		}
+		custom_tooltip = new_artifice_invention_tooltip
+	}
+}
+country_event = { #artifice_invention_mech_pillar_scouts
+	id = insyaa_flavour.133
+	title = insyaa_flavour.133.t
+	desc = insyaa_flavour.133.d
+	picture = INVENTION_eventPicture
+	is_triggered_only = yes
+	option = {
+		name = artifice_inventions.69.a
+		add_faction_influence = {
+			faction = tec_mechanists
+			influence = 10
+		}
+		custom_tooltip = new_artifice_invention_tooltip
+	}
+}
+#Heads
+country_event = { #artifice_invention_head_long_range
+	id = insyaa_flavour.134
+	title = insyaa_flavour.134.t
+	desc = insyaa_flavour.134.d
+	picture = KOBOLD_HOARD_eventPicture
+	is_triggered_only = yes
+	option = {
+		name = insyaa_flavour.134.a
+		
+		custom_tooltip = new_artifice_head_part_tooltip
+	}
+}
+country_event = { #artifice_invention_head_war_craved
+	id = insyaa_flavour.135
+	title = insyaa_flavour.135.t
+	desc = insyaa_flavour.135.d
+	picture = KOBOLD_HOARD_eventPicture
+	is_triggered_only = yes
+	option = {
+		name = insyaa_flavour.134.a
+		
+		custom_tooltip = new_artifice_head_part_tooltip
+	}
+}
+country_event = { #artifice_invention_head_human_like
+	id = insyaa_flavour.136
+	title = insyaa_flavour.136.t
+	desc = insyaa_flavour.136.d
+	picture = KOBOLD_HOARD_eventPicture
+	is_triggered_only = yes
+	option = {
+		name = insyaa_flavour.134.a
+		
+		custom_tooltip = new_artifice_head_part_tooltip
+	}
+}
+country_event = { #artifice_invention_head_adm_oversight
+	id = insyaa_flavour.137
+	title = insyaa_flavour.137.t
+	desc = insyaa_flavour.137.d
+	picture = KOBOLD_HOARD_eventPicture
+	is_triggered_only = yes
+	option = {
+		name = insyaa_flavour.134.a
+		
+		custom_tooltip = new_artifice_head_part_tooltip
+	}
+}
+#Torso
+country_event = { #artifice_invention_torso_self_repair
+	id = insyaa_flavour.138
+	title = insyaa_flavour.138.t
+	desc = insyaa_flavour.138.d
+	picture = KOBOLD_HOARD_eventPicture
+	is_triggered_only = yes
+	option = {
+		name = insyaa_flavour.134.a
+		
+		custom_tooltip = new_artifice_torso_part_tooltip
+	}
+}
+country_event = { #artifice_invention_torso_war_craved
+	id = insyaa_flavour.139
+	title = insyaa_flavour.139.t
+	desc = insyaa_flavour.139.d
+	picture = KOBOLD_HOARD_eventPicture
+	is_triggered_only = yes
+	option = {
+		name = insyaa_flavour.134.a
+		
+		custom_tooltip = new_artifice_torso_part_tooltip
+	}
+}
+
+country_event = { #artifice_invention_torso_container_part
+	id = insyaa_flavour.140
+	title = insyaa_flavour.140.t
+	desc = insyaa_flavour.140.d
+	picture = KOBOLD_HOARD_eventPicture
+	is_triggered_only = yes
+	option = {
+		name = insyaa_flavour.134.a
+		
+		custom_tooltip = new_artifice_torso_part_tooltip
+	}
+}
+country_event = { #artifice_invention_torso_war_machine
+	id = insyaa_flavour.141
+	title = insyaa_flavour.141.t
+	desc = insyaa_flavour.141.d
+	picture = KOBOLD_HOARD_eventPicture
+	is_triggered_only = yes
+	option = {
+		name = insyaa_flavour.134.a
+		
+		custom_tooltip = new_artifice_torso_part_tooltip
+	}
+}
+#Chassis
+country_event = { #artifice_invention_chassis_heavy
+	id = insyaa_flavour.142
+	title = insyaa_flavour.142.t
+	desc = insyaa_flavour.142.d
+	picture = KOBOLD_HOARD_eventPicture
+	is_triggered_only = yes
+	option = {
+		name = insyaa_flavour.134.a
+		
+		custom_tooltip = new_artifice_chassis_part_tooltip
+	}
+}
+country_event = { #artifice_invention_chassis_light
+	id = insyaa_flavour.143
+	title = insyaa_flavour.143.t
+	desc = insyaa_flavour.143.d
+	picture = KOBOLD_HOARD_eventPicture
+	is_triggered_only = yes
+	option = {
+		name = insyaa_flavour.134.a
+		
+		custom_tooltip = new_artifice_chassis_part_tooltip
+	}
+}
+country_event = { #artifice_invention_chassis_waterproof
+	id = insyaa_flavour.144
+	title = insyaa_flavour.144.t
+	desc = insyaa_flavour.144.d
+	picture = KOBOLD_HOARD_eventPicture
+	is_triggered_only = yes
+	option = {
+		name = insyaa_flavour.134.a
+		
+		custom_tooltip = new_artifice_chassis_part_tooltip
+	}
+}
+country_event = { #artifice_invention_chassis_soarer_struts
+	id = insyaa_flavour.145
+	title = insyaa_flavour.145.t
+	desc = insyaa_flavour.145.d
+	picture = KOBOLD_HOARD_eventPicture
+	is_triggered_only = yes
+	option = {
+		name = insyaa_flavour.134.a
+		
+		custom_tooltip = new_artifice_chassis_part_tooltip
+	}
+}
+#Arms
+country_event = { #artifice_invention_arms_dual_pair
+	id = insyaa_flavour.146
+	title = insyaa_flavour.146.t
+	desc = insyaa_flavour.146.d
+	picture = KOBOLD_HOARD_eventPicture
+	is_triggered_only = yes
+	option = {
+		name = insyaa_flavour.134.a
+		
+		custom_tooltip = new_artifice_arms_part_tooltip
+	}
+}
+country_event = { #artifice_invention_arms_stabilizer
+	id = insyaa_flavour.147
+	title = insyaa_flavour.147.t
+	desc = insyaa_flavour.147.d
+	picture = KOBOLD_HOARD_eventPicture
+	is_triggered_only = yes
+	option = {
+		name = insyaa_flavour.134.a
+		
+		custom_tooltip = new_artifice_arms_part_tooltip
+	}
+}
+country_event = { #artifice_invention_arms_construction
+	id = insyaa_flavour.148
+	title = insyaa_flavour.148.t
+	desc = insyaa_flavour.148.d
+	picture = KOBOLD_HOARD_eventPicture
+	is_triggered_only = yes
+	option = {
+		name = insyaa_flavour.134.a
+		
+		custom_tooltip = new_artifice_arms_part_tooltip
+	}
+}
+country_event = { #artifice_invention_arms_sonic_firearm
+	id = insyaa_flavour.149
+	title = insyaa_flavour.149.t
+	desc = insyaa_flavour.149.d
+	picture = KOBOLD_HOARD_eventPicture
+	is_triggered_only = yes
+	option = {
+		name = insyaa_flavour.134.a
+		
+		custom_tooltip = new_artifice_arms_part_tooltip
+	}
+}
+#Legs
+country_event = { #artifice_invention_legs_quadripedal
+	id = insyaa_flavour.150
+	title = insyaa_flavour.150.t
+	desc = insyaa_flavour.150.d
+	picture = KOBOLD_HOARD_eventPicture
+	is_triggered_only = yes
+	option = {
+		name = insyaa_flavour.134.a
+		
+		custom_tooltip = new_artifice_legs_part_tooltip
+	}
+}
+country_event = { #artifice_invention_legs_bipedal
+	id = insyaa_flavour.151
+	title = insyaa_flavour.151.t
+	desc = insyaa_flavour.151.d
+	picture = KOBOLD_HOARD_eventPicture
+	is_triggered_only = yes
+	option = {
+		name = insyaa_flavour.134.a
+		
+		custom_tooltip = new_artifice_legs_part_tooltip
+	}
+}
+country_event = { #artifice_invention_legs_octipedal
+	id = insyaa_flavour.152
+	title = insyaa_flavour.152.t
+	desc = insyaa_flavour.152.d
+	picture = KOBOLD_HOARD_eventPicture
+	is_triggered_only = yes
+	option = {
+		name = insyaa_flavour.134.a
+		
+		custom_tooltip = new_artifice_legs_part_tooltip
+	}
+}
+country_event = { #artifice_invention_legs_trailblazer
+	id = insyaa_flavour.153
+	title = insyaa_flavour.153.t
+	desc = insyaa_flavour.153.d
+	picture = KOBOLD_HOARD_eventPicture
+	is_triggered_only = yes
+	option = {
+		name = insyaa_flavour.134.a
+		
+		custom_tooltip = new_artifice_legs_part_tooltip
 	}
 }

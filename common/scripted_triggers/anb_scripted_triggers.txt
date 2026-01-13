@@ -130,6 +130,14 @@ has_artificers_organization_privilege = {
 		has_estate_privilege = estate_artificers_organization_strict_state_supervision
 	}
 }
+has_artificers_base_organization_privilege = {
+	OR = {
+		has_estate_privilege = estate_artificers_organization_international_gommo
+		has_estate_privilege = estate_artificers_organization_independent_unions
+		has_estate_privilege = estate_artificers_organization_state
+		has_estate_privilege = estate_artificers_organization_ravelian_control
+	}
+}
 
 has_artificers_special_organization_privilege = {
 	OR = {

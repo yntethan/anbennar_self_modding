@@ -549,7 +549,7 @@ custom_button = {
 #Unique Tab
 custom_button = {
 	name = artificery_unique_tab
-	tooltip = artificery_unique_selection_tt
+	tooltip = artificery_unique_tab_tt
 	potential = { artifice_invention_has_any_menu_open = yes }
 	frame = {
 		number = 1 
@@ -4740,6 +4740,7 @@ custom_button = {
 						has_country_flag = unlocked_artifice_invention_automated_translator
 						has_country_flag = unlocked_artifice_invention_veykoda_rune_protections
 						has_country_flag = unlocked_artifice_invention_warfare_simulator
+						has_country_flag = unlocked_artifice_invention_mech_building_plates
 					}
 				}
 			}
@@ -4771,6 +4772,7 @@ custom_button = {
 					has_estate_privilege = artifice_invention_automated_translator
 					has_estate_privilege = artifice_invention_veykoda_rune_protections
 					has_estate_privilege = artifice_invention_warfare_simulator
+					has_estate_privilege = artifice_invention_mech_building_plates
 				}
 			}
 			OR = {
@@ -4798,6 +4800,7 @@ custom_button = {
 				has_country_flag = unlocked_artifice_invention_automated_translator
 				has_country_flag = unlocked_artifice_invention_veykoda_rune_protections
 				has_country_flag = unlocked_artifice_invention_warfare_simulator
+				has_country_flag = unlocked_artifice_invention_mech_building_plates
 			}
 		}
 	}
@@ -4826,6 +4829,7 @@ custom_button = {
 				has_estate_privilege = artifice_invention_automated_translator
 				has_estate_privilege = artifice_invention_veykoda_rune_protections
 				has_estate_privilege = artifice_invention_warfare_simulator
+				has_estate_privilege = artifice_invention_mech_building_plates
 			}
 		}
 	}
@@ -4856,6 +4860,7 @@ custom_button = {
 				has_country_flag = unlocked_artifice_invention_automated_translator
 				has_country_flag = unlocked_artifice_invention_veykoda_rune_protections
 				has_country_flag = unlocked_artifice_invention_warfare_simulator
+				has_country_flag = unlocked_artifice_invention_mech_building_plates
 			}
 		}
 	}
@@ -5622,6 +5627,38 @@ custom_button = {
 				remove_estate_privilege = artifice_invention_warfare_simulator
 			}
 		}
+		else_if = {
+			limit = {
+				has_country_modifier = mechanim_administration
+			}
+			if = {
+				limit = {
+					artifice_can_select_invention_10 = yes
+					NOT = {
+						has_estate_privilege = artifice_invention_mech_building_plates
+					}
+				}
+				set_estate_privilege = artifice_invention_mech_building_plates
+			}
+			else_if = {
+				limit = {
+					artifice_can_select_invention_10 = no
+					NOT = {
+						has_estate_privilege = artifice_invention_mech_building_plates
+					}
+				}
+				custom_tooltip = artifice_cannot_afford_invention
+				tooltip = {
+					set_estate_privilege = artifice_invention_mech_building_plates
+				}
+			}
+			else_if = {
+				limit = {
+					has_estate_privilege = artifice_invention_mech_building_plates
+				}
+				remove_estate_privilege = artifice_invention_mech_building_plates
+			}
+		}
 	}
 }
 
@@ -5633,6 +5670,7 @@ custom_button = {
 		OR = {
 			culture_group = gnomish
 			culture_group = kobold
+			has_country_modifier = mechanim_administration
 		}
 	}
 	frame = {
@@ -5642,6 +5680,7 @@ custom_button = {
 				OR = {
 					has_country_flag = unlocked_artifice_invention_conversation_calibrator
 					has_country_flag = unlocked_artifice_invention_soarwing_grafts
+					has_country_flag = unlocked_artifice_invention_mech_steel_detector
 				}
 			}
 		}
@@ -5653,11 +5692,13 @@ custom_button = {
 				OR = {
 					has_estate_privilege = artifice_invention_conversation_calibrator
 					has_estate_privilege = artifice_invention_soarwing_grafts
+					has_estate_privilege = artifice_invention_mech_steel_detector
 				}
 			}
 			OR = {
 				has_country_flag = unlocked_artifice_invention_conversation_calibrator
 				has_country_flag = unlocked_artifice_invention_soarwing_grafts
+				has_country_flag = unlocked_artifice_invention_mech_steel_detector
 			}
 		}
 	}
@@ -5667,6 +5708,7 @@ custom_button = {
 			OR = {
 				has_estate_privilege = artifice_invention_conversation_calibrator
 				has_estate_privilege = artifice_invention_soarwing_grafts
+				has_estate_privilege = artifice_invention_mech_steel_detector
 			}
 		}
 	}
@@ -5675,6 +5717,7 @@ custom_button = {
 			OR = {
 				has_country_flag = unlocked_artifice_invention_conversation_calibrator
 				has_country_flag = unlocked_artifice_invention_soarwing_grafts
+				has_country_flag = unlocked_artifice_invention_mech_steel_detector
 			}
 		}
 	}
@@ -5704,13 +5747,13 @@ custom_button = {
 					set_estate_privilege = artifice_invention_conversation_calibrator
 				}
 			}
-		else_if = {
-			limit = {
-				has_estate_privilege = artifice_invention_conversation_calibrator
-				unable_to_disable_society_inventions = yes
+			else_if = {
+				limit = {
+					has_estate_privilege = artifice_invention_conversation_calibrator
+					unable_to_disable_society_inventions = yes
+				}
+				custom_tooltip = can_disable_society_inventions_no_tt
 			}
-			custom_tooltip = can_disable_society_inventions_no_tt
-		}
 			else_if = {
 				limit = {
 					has_estate_privilege = artifice_invention_conversation_calibrator
@@ -5750,6 +5793,38 @@ custom_button = {
 				remove_estate_privilege = artifice_invention_soarwing_grafts
 			}
 		}
+		else_if = {
+			limit = {
+				has_country_modifier = mechanim_administration
+			}
+			if = {
+				limit = {
+					artifice_can_select_invention_10 = yes
+					NOT = {
+						has_estate_privilege = artifice_invention_mech_steel_detector
+					}
+				}
+				set_estate_privilege = artifice_invention_mech_steel_detector
+			}
+			else_if = {
+				limit = {
+					artifice_can_select_invention_10 = no
+					NOT = {
+						has_estate_privilege = artifice_invention_mech_steel_detector
+					}
+				}
+				custom_tooltip = artifice_cannot_afford_invention
+				tooltip = {
+					set_estate_privilege = artifice_invention_mech_steel_detector
+				}
+			}
+			else_if = {
+				limit = {
+					has_estate_privilege = artifice_invention_mech_steel_detector
+				}
+				remove_estate_privilege = artifice_invention_mech_steel_detector
+			}
+		}
 	}
 }
 
@@ -5761,6 +5836,7 @@ custom_button = {
 		OR = {
 			culture_group = gnomish
 			culture_group = kobold
+			has_country_modifier = mechanim_administration
 		}
 	}
 	frame = {
@@ -5770,6 +5846,7 @@ custom_button = {
 				OR = {
 					has_country_flag = unlocked_artifice_invention_gu_boats
 					has_country_flag = unlocked_artifice_invention_burrower_arms
+					has_country_flag = unlocked_artifice_invention_mech_reawakening_procedure
 				}
 			}
 		}
@@ -5781,11 +5858,13 @@ custom_button = {
 				OR = {
 					has_estate_privilege = artifice_invention_gu_boats
 					has_estate_privilege = artifice_invention_burrower_arms
+					has_estate_privilege = artifice_invention_mech_reawakening_procedure
 				}
 			}
 			OR = {
 				has_country_flag = unlocked_artifice_invention_gu_boats
 				has_country_flag = unlocked_artifice_invention_burrower_arms
+				has_country_flag = unlocked_artifice_invention_mech_reawakening_procedure
 			}
 		}
 	}
@@ -5795,6 +5874,7 @@ custom_button = {
 			OR = {
 				has_estate_privilege = artifice_invention_gu_boats
 				has_estate_privilege = artifice_invention_burrower_arms
+				has_estate_privilege = artifice_invention_mech_reawakening_procedure
 			}
 		}
 	}
@@ -5803,6 +5883,7 @@ custom_button = {
 			OR = {
 				has_country_flag = unlocked_artifice_invention_gu_boats
 				has_country_flag = unlocked_artifice_invention_burrower_arms
+				has_country_flag = unlocked_artifice_invention_mech_reawakening_procedure
 			}
 		}
 	}
@@ -5869,6 +5950,38 @@ custom_button = {
 					has_estate_privilege = artifice_invention_burrower_arms
 				}
 				remove_estate_privilege = artifice_invention_burrower_arms
+			}
+		}
+		else_if = {
+			limit = {
+				has_country_modifier = mechanim_administration
+			}
+			if = {
+				limit = {
+					artifice_can_select_invention_10 = yes
+					NOT = {
+						has_estate_privilege = artifice_invention_mech_reawakening_procedure
+					}
+				}
+				set_estate_privilege = artifice_invention_mech_reawakening_procedure
+			}
+			else_if = {
+				limit = {
+					artifice_can_select_invention_10 = no
+					NOT = {
+						has_estate_privilege = artifice_invention_mech_reawakening_procedure
+					}
+				}
+				custom_tooltip = artifice_cannot_afford_invention
+				tooltip = {
+					set_estate_privilege = artifice_invention_mech_reawakening_procedure
+				}
+			}
+			else_if = {
+				limit = {
+					has_estate_privilege = artifice_invention_mech_reawakening_procedure
+				}
+				remove_estate_privilege = artifice_invention_mech_reawakening_procedure
 			}
 		}
 	}
@@ -5990,6 +6103,7 @@ custom_button = {
 					has_country_flag = unlocked_artifice_invention_dragonblood_gene_warriors
 					has_country_flag = unlocked_artifice_invention_controlled_rage_serum
 					has_country_flag = unlocked_artifice_invention_giantshape_warframe
+					has_country_flag = unlocked_artifice_invention_mech_lava_cell
 				}
 			}
 		}
@@ -6009,6 +6123,7 @@ custom_button = {
 					has_estate_privilege = artifice_invention_dragonblood_gene_warriors
 					has_estate_privilege = artifice_invention_controlled_rage_serum
 					has_estate_privilege = artifice_invention_giantshape_warframe
+					has_estate_privilege = artifice_invention_mech_lava_cell
 				}
 			}
 			OR = {
@@ -6022,6 +6137,7 @@ custom_button = {
 				has_country_flag = unlocked_artifice_invention_dragonblood_gene_warriors
 				has_country_flag = unlocked_artifice_invention_controlled_rage_serum
 				has_country_flag = unlocked_artifice_invention_giantshape_warframe
+				has_country_flag = unlocked_artifice_invention_mech_lava_cell
 			}
 		}
 	}
@@ -6039,6 +6155,7 @@ custom_button = {
 				has_estate_privilege = artifice_invention_dragonblood_gene_warriors
 				has_estate_privilege = artifice_invention_controlled_rage_serum
 				has_estate_privilege = artifice_invention_giantshape_warframe
+				has_estate_privilege = artifice_invention_mech_lava_cell
 			}
 		}
 	}
@@ -6055,6 +6172,7 @@ custom_button = {
 				has_country_flag = unlocked_artifice_invention_dragonblood_gene_warriors
 				has_country_flag = unlocked_artifice_invention_controlled_rage_serum
 				has_country_flag = unlocked_artifice_invention_giantshape_warframe
+				has_country_flag = unlocked_artifice_invention_mech_lava_cell
 			}
 		}
 	}
@@ -6286,6 +6404,38 @@ custom_button = {
 				remove_estate_privilege = artifice_invention_giantshape_warframe
 			}
 		}
+		else_if = {
+			limit = {
+				has_country_modifier = mechanim_military
+			}
+			if = {
+				limit = {
+					artifice_can_select_invention_10 = yes
+					NOT = {
+						has_estate_privilege = artifice_invention_mech_lava_cell
+					}
+				}
+				set_estate_privilege = artifice_invention_mech_lava_cell
+			}
+			else_if = {
+				limit = {
+					artifice_can_select_invention_10 = no
+					NOT = {
+						has_estate_privilege = artifice_invention_mech_lava_cell
+					}
+				}
+				custom_tooltip = artifice_cannot_afford_invention
+				tooltip = {
+					set_estate_privilege = artifice_invention_mech_lava_cell
+				}
+			}
+			else_if = {
+				limit = {
+					has_estate_privilege = artifice_invention_mech_lava_cell
+				}
+				remove_estate_privilege = artifice_invention_mech_lava_cell
+			}
+		}
 	}
 }
 
@@ -6298,6 +6448,7 @@ custom_button = {
 			has_country_modifier = dwarven_military
 			has_country_modifier = goblin_military
 			has_country_modifier = kobold_military
+			has_country_modifier = mechanim_military
 		}
 	}
 	frame = {
@@ -6308,6 +6459,7 @@ custom_button = {
 					has_country_flag = unlocked_artifice_invention_platinum_warsuit
 					has_country_flag = unlocked_artifice_invention_chase_em_rockets
 					has_country_flag = unlocked_artifice_invention_dragonscale_plating
+					has_country_flag = unlocked_artifice_invention_mech_fireproof_plating
 				}
 			}
 		}
@@ -6320,12 +6472,14 @@ custom_button = {
 					has_estate_privilege = artifice_invention_platinum_warsuit
 					has_estate_privilege = artifice_invention_chase_em_rockets
 					has_estate_privilege = artifice_invention_dragonscale_plating
+					has_estate_privilege = artifice_invention_mech_fireproof_plating
 				}
 			}
 			OR = {
 				has_country_flag = unlocked_artifice_invention_platinum_warsuit
 				has_country_flag = unlocked_artifice_invention_chase_em_rockets
 				has_country_flag = unlocked_artifice_invention_dragonscale_plating
+				has_country_flag = unlocked_artifice_invention_mech_fireproof_plating
 			}
 		}
 	}
@@ -6336,6 +6490,7 @@ custom_button = {
 				has_estate_privilege = artifice_invention_platinum_warsuit
 				has_estate_privilege = artifice_invention_chase_em_rockets
 				has_estate_privilege = artifice_invention_dragonscale_plating
+				has_estate_privilege = artifice_invention_mech_fireproof_plating
 			}
 		}
 	}
@@ -6345,6 +6500,7 @@ custom_button = {
 				has_country_flag = unlocked_artifice_invention_platinum_warsuit
 				has_country_flag = unlocked_artifice_invention_chase_em_rockets
 				has_country_flag = unlocked_artifice_invention_dragonscale_plating
+				has_country_flag = unlocked_artifice_invention_mech_fireproof_plating
 			}
 		}
 	}
@@ -6445,6 +6601,38 @@ custom_button = {
 				remove_estate_privilege = artifice_invention_dragonscale_plating
 			}
 		}
+		else_if = {
+			limit = {
+				has_country_modifier = mechanim_military
+			}
+			if = {
+				limit = {
+					artifice_can_select_invention_10 = yes
+					NOT = {
+						has_estate_privilege = artifice_invention_mech_fireproof_plating
+					}
+				}
+				set_estate_privilege = artifice_invention_mech_fireproof_plating
+			}
+			else_if = {
+				limit = {
+					artifice_can_select_invention_10 = no
+					NOT = {
+						has_estate_privilege = artifice_invention_mech_fireproof_plating
+					}
+				}
+				custom_tooltip = artifice_cannot_afford_invention
+				tooltip = {
+					set_estate_privilege = artifice_invention_mech_fireproof_plating
+				}
+			}
+			else_if = {
+				limit = {
+					has_estate_privilege = artifice_invention_mech_fireproof_plating
+				}
+				remove_estate_privilege = artifice_invention_mech_fireproof_plating
+			}
+		}
 	}
 }
 
@@ -6453,13 +6641,19 @@ custom_button = {
 	tooltip = racial_military_invention_3_tt
 	potential = {
 		has_country_flag = artifice_invention_menu_open_cultural
-		has_country_modifier = goblin_military
+		OR = {
+			has_country_modifier = goblin_military
+			has_country_modifier = mechanim_military
+		}
 	}
 	frame = {
 		number = 1
 		trigger = {
 			NOT = {
-				has_country_flag = unlocked_artifice_invention_eplusplus_compound
+				OR = {
+					has_country_flag = unlocked_artifice_invention_eplusplus_compound
+					has_country_flag = unlocked_artifice_invention_mech_pillar_scouts
+				}
 			}
 		}
 	}
@@ -6467,20 +6661,38 @@ custom_button = {
 		number = 2
 		trigger = {
 			NOT = {
-				has_estate_privilege = artifice_invention_eplusplus_compound
+				OR = {
+					has_estate_privilege = artifice_invention_eplusplus_compound
+					has_estate_privilege = artifice_invention_mech_pillar_scouts
+				}
 			}
-			has_country_flag = unlocked_artifice_invention_eplusplus_compound
+			OR = {
+				has_country_flag = unlocked_artifice_invention_eplusplus_compound
+				has_country_flag = unlocked_artifice_invention_mech_pillar_scouts
+			}
 		}
 	}
 	frame = {
 		number = 3
 		trigger = {
-			has_estate_privilege = artifice_invention_eplusplus_compound
+			OR = {
+				has_estate_privilege = artifice_invention_eplusplus_compound
+				has_estate_privilege = artifice_invention_mech_pillar_scouts
+			}
 		}
 	}
 	trigger = {
 		hidden_trigger = {
-			has_country_flag = unlocked_artifice_invention_eplusplus_compound
+			OR = {
+				AND = {
+					has_country_flag = unlocked_artifice_invention_eplusplus_compound
+					has_country_modifier = goblin_military
+				}
+				AND = {
+					has_country_flag = unlocked_artifice_invention_mech_pillar_scouts
+					has_country_modifier = mechanim_military
+				}
+			}
 		}
 	}
 	effect = { 
@@ -6514,6 +6726,36 @@ custom_button = {
 					has_estate_privilege = artifice_invention_eplusplus_compound
 				}
 				remove_estate_privilege = artifice_invention_eplusplus_compound
+			}
+		}
+		else_if = {
+			limit = { has_country_modifier = mechanim_military }
+			if = {
+				limit = {
+					artifice_can_select_invention_10 = yes
+					NOT = {
+						has_estate_privilege = artifice_invention_mech_pillar_scouts
+					}
+				}
+				set_estate_privilege = artifice_invention_mech_pillar_scouts
+			}
+			else_if = {
+				limit = {
+					artifice_can_select_invention_10 = no
+					NOT = {
+						has_estate_privilege = artifice_invention_mech_pillar_scouts
+					}
+				}
+				custom_tooltip = artifice_cannot_afford_invention
+				tooltip = {
+					set_estate_privilege = artifice_invention_mech_pillar_scouts
+				}
+			}
+			else_if = {
+				limit = {
+					has_estate_privilege = artifice_invention_mech_pillar_scouts
+				}
+				remove_estate_privilege = artifice_invention_mech_pillar_scouts
 			}
 		}
 	}
@@ -7399,13 +7641,74 @@ custom_button = {
 	}
 }
 
-# custom_button = {
-# 	name = religion_invention_4
-# 	tooltip = religion_invention_4_tt
-# 	potential = { has_country_flag = artifice_invention_menu_open_cultural }
-# 	trigger = { }
-# 	effect = { }
-# }
+ custom_button = {
+ 	name = religion_invention_4
+ 	tooltip = religion_invention_4_tt
+ 	potential = {
+		has_country_flag = artifice_invention_menu_open_cultural
+		has_country_modifier = mechanim_administration
+	}
+	frame = {
+		number = 1
+		trigger = {
+			NOT = {
+				has_country_flag = unlocked_artifice_invention_mech_terrain_specialization
+			}
+		}
+	}
+	frame = {
+		number = 2
+		trigger = {
+			NOT = {
+				has_estate_privilege = artifice_invention_mech_terrain_specialization
+			}
+			has_country_flag = unlocked_artifice_invention_mech_terrain_specialization
+		}
+	}
+	frame = {
+		number = 3
+		trigger = {
+			has_estate_privilege = artifice_invention_mech_terrain_specialization
+		}
+	}
+	trigger = {
+		has_country_flag = unlocked_artifice_invention_mech_terrain_specialization
+	}
+ 	effect = { 
+		if = {
+			limit = {
+				has_country_modifier = mechanim_administration
+			}
+			if = {
+				limit = {
+					artifice_can_select_invention_10 = yes
+					NOT = {
+						has_estate_privilege = artifice_invention_mech_terrain_specialization
+					}
+				}
+				set_estate_privilege = artifice_invention_mech_terrain_specialization
+			}
+			else_if = {
+				limit = {
+					artifice_can_select_invention_10 = no
+					NOT = {
+						has_estate_privilege = artifice_invention_mech_terrain_specialization
+					}
+				}
+				custom_tooltip = artifice_cannot_afford_invention
+				tooltip = {
+					set_estate_privilege = artifice_invention_mech_terrain_specialization
+				}
+			}
+			else_if = {
+				limit = {
+					has_estate_privilege = artifice_invention_mech_terrain_specialization
+				}
+				remove_estate_privilege = artifice_invention_mech_terrain_specialization
+			}
+		}
+	}
+ }
 
 # custom_button = {
 # 	name = religion_invention_5
@@ -11730,7 +12033,7 @@ custom_button = {
 }
 custom_button = {
 	name = insyaa_invention_mechanim_2_1
-	tooltip = insyaa_invention_mechanim_2_1_tt
+	tooltip = artifice_invention_industrial_automatories
 	potential = {
 		has_country_flag = artifice_invention_menu_open_insyaa_biological
 	}
@@ -11738,7 +12041,7 @@ custom_button = {
 		number = 1
 		trigger = {
 			NOT = {
-				has_country_flag = unlocked_artifice_invention_reverse_mechanim
+				has_country_flag = unlocked_artifice_invention_industrial_automatories 
 			}
 		}
 	}
@@ -11746,20 +12049,20 @@ custom_button = {
 		number = 2
 		trigger = {
 			NOT = {
-				has_estate_privilege = artifice_invention_reverse_mechanim
+				has_estate_privilege = artifice_invention_industrial_automatories 
 			}
-			has_country_flag = unlocked_artifice_invention_reverse_mechanim
+			has_country_flag = unlocked_artifice_invention_industrial_automatories 
 		}
 	}
 	frame = {
 		number = 3
 		trigger = {
-			has_estate_privilege = artifice_invention_reverse_mechanim
+			has_estate_privilege = artifice_invention_industrial_automatories 
 		}
 	}
 	trigger = {
 		hidden_trigger = {
-			has_country_flag = unlocked_artifice_invention_reverse_mechanim
+			has_country_flag = unlocked_artifice_invention_industrial_automatories 
 		}
 	}
 	effect = {
@@ -11767,28 +12070,28 @@ custom_button = {
 			limit = {
 				artifice_can_select_invention_10 = yes
 				NOT = {
-					has_estate_privilege = artifice_invention_reverse_mechanim
+					has_estate_privilege = artifice_invention_industrial_automatories 
 				}
 			}
-			set_estate_privilege = artifice_invention_reverse_mechanim
+			set_estate_privilege = artifice_invention_industrial_automatories 
 		}
 		else_if = {
 			limit = {
 				artifice_can_select_invention_10 = no
 				NOT = {
-					has_estate_privilege = artifice_invention_reverse_mechanim
+					has_estate_privilege = artifice_invention_industrial_automatories 
 				}
 			}
 			custom_tooltip = artifice_cannot_afford_invention
 			tooltip = {
-				set_estate_privilege = artifice_invention_reverse_mechanim
+				set_estate_privilege = artifice_invention_industrial_automatories 
 			}
 		}
 		else_if = {
 			limit = {
-				has_estate_privilege = artifice_invention_reverse_mechanim
+				has_estate_privilege = artifice_invention_industrial_automatories 
 			}
-			remove_estate_privilege = artifice_invention_reverse_mechanim
+			remove_estate_privilege = artifice_invention_industrial_automatories 
 		}
 	}
 }
@@ -11801,8 +12104,16 @@ custom_button = {
 	frame = {
 		number = 1
 		trigger = {
-			NOT = {
-				has_country_flag = unlocked_artifice_invention_reverse_mechanim
+			if = {
+				limit = {
+					capital_scope = {
+						continent = oceania
+					}
+				}
+				NOT = { has_country_flag = unlocked_artifice_invention_memory_module }
+			}
+			else = {
+				NOT = { has_country_flag = unlocked_artifice_invention_behavioral_chip }
 			}
 		}
 	}
@@ -11810,49 +12121,107 @@ custom_button = {
 		number = 2
 		trigger = {
 			NOT = {
-				has_estate_privilege = artifice_invention_reverse_mechanim
+				has_estate_privilege = artifice_invention_memory_module
+				has_estate_privilege = artifice_invention_behavioral_chip
 			}
-			has_country_flag = unlocked_artifice_invention_reverse_mechanim
+			if = {
+				limit = {
+					capital_scope = {
+						continent = oceania
+					}
+				}
+				has_country_flag = unlocked_artifice_invention_memory_module
+			}
+			else = {
+				has_country_flag = unlocked_artifice_invention_behavioral_chip
+			}
 		}
 	}
 	frame = {
 		number = 3
 		trigger = {
-			has_estate_privilege = artifice_invention_reverse_mechanim
+			has_estate_privilege = artifice_invention_memory_module
+			has_estate_privilege = artifice_invention_behavioral_chip
 		}
 	}
 	trigger = {
 		hidden_trigger = {
-			has_country_flag = unlocked_artifice_invention_reverse_mechanim
+			if = {
+				limit = {
+					capital_scope = {
+						continent = oceania
+					}
+				}
+				has_country_flag = unlocked_artifice_invention_memory_module
+			}
+			else = {
+				has_country_flag = unlocked_artifice_invention_behavioral_chip
+			}
 		}
 	}
 	effect = {
 		if = {
 			limit = {
-				artifice_can_select_invention_10 = yes
-				NOT = {
-					has_estate_privilege = artifice_invention_reverse_mechanim
+				capital_scope = {
+					continent = oceania
 				}
 			}
-			set_estate_privilege = artifice_invention_reverse_mechanim
-		}
-		else_if = {
-			limit = {
-				artifice_can_select_invention_10 = no
-				NOT = {
-					has_estate_privilege = artifice_invention_reverse_mechanim
+			if = {
+				limit = {
+					artifice_can_select_invention_10 = yes
+					NOT = {
+						has_estate_privilege = artifice_invention_memory_module
+					}
+				}
+				set_estate_privilege = artifice_invention_memory_module
+			}
+			else_if = {
+				limit = {
+					artifice_can_select_invention_10 = no
+					NOT = {
+						has_estate_privilege = artifice_invention_memory_module
+					}
+				}
+				custom_tooltip = artifice_cannot_afford_invention
+				tooltip = {
+					set_estate_privilege = artifice_invention_memory_module
 				}
 			}
-			custom_tooltip = artifice_cannot_afford_invention
-			tooltip = {
-				set_estate_privilege = artifice_invention_reverse_mechanim
+			else_if = {
+				limit = {
+					has_estate_privilege = artifice_invention_memory_module
+				}
+				remove_estate_privilege = artifice_invention_memory_module
 			}
 		}
-		else_if = {
-			limit = {
-				has_estate_privilege = artifice_invention_reverse_mechanim
+		else = {
+			if = {
+				limit = {
+					artifice_can_select_invention_10 = yes
+					NOT = {
+						has_estate_privilege = artifice_invention_behavioral_chip
+					}
+				}
+				set_estate_privilege = artifice_invention_behavioral_chip
 			}
-			remove_estate_privilege = artifice_invention_reverse_mechanim
+			else_if = {
+				limit = {
+					artifice_can_select_invention_10 = no
+					NOT = {
+						has_estate_privilege = artifice_invention_behavioral_chip
+					}
+				}
+				custom_tooltip = artifice_cannot_afford_invention
+				tooltip = {
+					set_estate_privilege = artifice_invention_behavioral_chip
+				}
+			}
+			else_if = {
+				limit = {
+					has_estate_privilege = artifice_invention_behavioral_chip
+				}
+				remove_estate_privilege = artifice_invention_behavioral_chip
+			}
 		}
 	}
 }
@@ -11865,8 +12234,16 @@ custom_button = {
 	frame = {
 		number = 1
 		trigger = {
-			NOT = {
-				has_country_flag = unlocked_artifice_invention_reverse_mechanim
+			if = {
+				limit = {
+					capital_scope = {
+						continent = oceania
+					}
+				}
+				NOT = { has_country_flag = unlocked_artifice_invention_okalu_scanners }
+			}
+			else = {
+				NOT = { has_country_flag = unlocked_artifice_invention_construction_bots }
 			}
 		}
 	}
@@ -11874,49 +12251,107 @@ custom_button = {
 		number = 2
 		trigger = {
 			NOT = {
-				has_estate_privilege = artifice_invention_reverse_mechanim
+				has_estate_privilege = artifice_invention_okalu_scanners
+				has_estate_privilege = artifice_invention_construction_bots
 			}
-			has_country_flag = unlocked_artifice_invention_reverse_mechanim
+			if = {
+				limit = {
+					capital_scope = {
+						continent = oceania
+					}
+				}
+				has_country_flag = unlocked_artifice_invention_okalu_scanners
+			}
+			else = {
+				has_country_flag = unlocked_artifice_invention_construction_bots
+			}
 		}
 	}
 	frame = {
 		number = 3
 		trigger = {
-			has_estate_privilege = artifice_invention_reverse_mechanim
+			has_estate_privilege = artifice_invention_okalu_scanners
+			has_estate_privilege = artifice_invention_construction_bots
 		}
 	}
 	trigger = {
 		hidden_trigger = {
-			has_country_flag = unlocked_artifice_invention_reverse_mechanim
+			if = {
+				limit = {
+					capital_scope = {
+						continent = oceania
+					}
+				}
+				has_country_flag = unlocked_artifice_invention_okalu_scanners
+			}
+			else = {
+				has_country_flag = unlocked_artifice_invention_construction_bots
+			}
 		}
 	}
 	effect = {
 		if = {
 			limit = {
-				artifice_can_select_invention_10 = yes
-				NOT = {
-					has_estate_privilege = artifice_invention_reverse_mechanim
+				capital_scope = {
+					continent = oceania
 				}
 			}
-			set_estate_privilege = artifice_invention_reverse_mechanim
-		}
-		else_if = {
-			limit = {
-				artifice_can_select_invention_10 = no
-				NOT = {
-					has_estate_privilege = artifice_invention_reverse_mechanim
+			if = {
+				limit = {
+					artifice_can_select_invention_10 = yes
+					NOT = {
+						has_estate_privilege = artifice_invention_okalu_scanners
+					}
+				}
+				set_estate_privilege = artifice_invention_okalu_scanners
+			}
+			else_if = {
+				limit = {
+					artifice_can_select_invention_10 = no
+					NOT = {
+						has_estate_privilege = artifice_invention_okalu_scanners
+					}
+				}
+				custom_tooltip = artifice_cannot_afford_invention
+				tooltip = {
+					set_estate_privilege = artifice_invention_okalu_scanners
 				}
 			}
-			custom_tooltip = artifice_cannot_afford_invention
-			tooltip = {
-				set_estate_privilege = artifice_invention_reverse_mechanim
+			else_if = {
+				limit = {
+					has_estate_privilege = artifice_invention_okalu_scanners
+				}
+				remove_estate_privilege = artifice_invention_okalu_scanners
 			}
 		}
-		else_if = {
-			limit = {
-				has_estate_privilege = artifice_invention_reverse_mechanim
+		else = {
+			if = {
+				limit = {
+					artifice_can_select_invention_10 = yes
+					NOT = {
+						has_estate_privilege = artifice_invention_construction_bots
+					}
+				}
+				set_estate_privilege = artifice_invention_construction_bots
 			}
-			remove_estate_privilege = artifice_invention_reverse_mechanim
+			else_if = {
+				limit = {
+					artifice_can_select_invention_10 = no
+					NOT = {
+						has_estate_privilege = artifice_invention_construction_bots
+					}
+				}
+				custom_tooltip = artifice_cannot_afford_invention
+				tooltip = {
+					set_estate_privilege = artifice_invention_construction_bots
+				}
+			}
+			else_if = {
+				limit = {
+					has_estate_privilege = artifice_invention_construction_bots
+				}
+				remove_estate_privilege = artifice_invention_construction_bots
+			}
 		}
 	}
 }
@@ -11929,8 +12364,16 @@ custom_button = {
 	frame = {
 		number = 1
 		trigger = {
-			NOT = {
-				has_country_flag = unlocked_artifice_invention_reverse_mechanim
+			if = {
+				limit = {
+					capital_scope = {
+						continent = oceania
+					}
+				}
+				NOT = { has_country_flag = unlocked_artifice_invention_fireproof_plating }
+			}
+			else = {
+				NOT = { has_country_flag = unlocked_artifice_invention_mechanim_regiments }
 			}
 		}
 	}
@@ -11938,49 +12381,107 @@ custom_button = {
 		number = 2
 		trigger = {
 			NOT = {
-				has_estate_privilege = artifice_invention_reverse_mechanim
+				has_estate_privilege = artifice_invention_fireproof_plating
+				has_estate_privilege = artifice_invention_mechanim_regiments
 			}
-			has_country_flag = unlocked_artifice_invention_reverse_mechanim
+			if = {
+				limit = {
+					capital_scope = {
+						continent = oceania
+					}
+				}
+				has_country_flag = unlocked_artifice_invention_fireproof_plating
+			}
+			else = {
+				has_country_flag = unlocked_artifice_invention_mechanim_regiments
+			}
 		}
 	}
 	frame = {
 		number = 3
 		trigger = {
-			has_estate_privilege = artifice_invention_reverse_mechanim
+			has_estate_privilege = artifice_invention_fireproof_plating
+			has_estate_privilege = artifice_invention_mechanim_regiments
 		}
 	}
 	trigger = {
 		hidden_trigger = {
-			has_country_flag = unlocked_artifice_invention_reverse_mechanim
+			if = {
+				limit = {
+					capital_scope = {
+						continent = oceania
+					}
+				}
+				has_country_flag = unlocked_artifice_invention_fireproof_plating
+			}
+			else = {
+				has_country_flag = unlocked_artifice_invention_construction_bots
+			}
 		}
 	}
 	effect = {
 		if = {
 			limit = {
-				artifice_can_select_invention_10 = yes
-				NOT = {
-					has_estate_privilege = artifice_invention_reverse_mechanim
+				capital_scope = {
+					continent = oceania
 				}
 			}
-			set_estate_privilege = artifice_invention_reverse_mechanim
-		}
-		else_if = {
-			limit = {
-				artifice_can_select_invention_10 = no
-				NOT = {
-					has_estate_privilege = artifice_invention_reverse_mechanim
+			if = {
+				limit = {
+					artifice_can_select_invention_10 = yes
+					NOT = {
+						has_estate_privilege = artifice_invention_fireproof_plating
+					}
+				}
+				set_estate_privilege = artifice_invention_fireproof_plating
+			}
+			else_if = {
+				limit = {
+					artifice_can_select_invention_10 = no
+					NOT = {
+						has_estate_privilege = artifice_invention_fireproof_plating
+					}
+				}
+				custom_tooltip = artifice_cannot_afford_invention
+				tooltip = {
+					set_estate_privilege = artifice_invention_fireproof_plating
 				}
 			}
-			custom_tooltip = artifice_cannot_afford_invention
-			tooltip = {
-				set_estate_privilege = artifice_invention_reverse_mechanim
+			else_if = {
+				limit = {
+					has_estate_privilege = artifice_invention_fireproof_plating
+				}
+				remove_estate_privilege = artifice_invention_fireproof_plating
 			}
 		}
-		else_if = {
-			limit = {
-				has_estate_privilege = artifice_invention_reverse_mechanim
+		else = {
+			if = {
+				limit = {
+					artifice_can_select_invention_10 = yes
+					NOT = {
+						has_estate_privilege = artifice_invention_mechanim_regiments
+					}
+				}
+				set_estate_privilege = artifice_invention_mechanim_regiments
 			}
-			remove_estate_privilege = artifice_invention_reverse_mechanim
+			else_if = {
+				limit = {
+					artifice_can_select_invention_10 = no
+					NOT = {
+						has_estate_privilege = artifice_invention_mechanim_regiments
+					}
+				}
+				custom_tooltip = artifice_cannot_afford_invention
+				tooltip = {
+					set_estate_privilege = artifice_invention_mechanim_regiments
+				}
+			}
+			else_if = {
+				limit = {
+					has_estate_privilege = artifice_invention_mechanim_regiments
+				}
+				remove_estate_privilege = artifice_invention_mechanim_regiments
+			}
 		}
 	}
 }
@@ -11993,8 +12494,16 @@ custom_button = {
 	frame = {
 		number = 1
 		trigger = {
-			NOT = {
-				has_country_flag = unlocked_artifice_invention_reverse_mechanim
+			if = {
+				limit = {
+					capital_scope = {
+						continent = oceania
+					}
+				}
+				NOT = { has_country_flag = unlocked_artifice_invention_pillar_scouts }
+			}
+			else = {
+				NOT = { has_country_flag = unlocked_artifice_invention_auto_scribes }
 			}
 		}
 	}
@@ -12002,49 +12511,107 @@ custom_button = {
 		number = 2
 		trigger = {
 			NOT = {
-				has_estate_privilege = artifice_invention_reverse_mechanim
+				has_estate_privilege = artifice_invention_pillar_scouts
+				has_estate_privilege = artifice_invention_auto_scribes
 			}
-			has_country_flag = unlocked_artifice_invention_reverse_mechanim
+			if = {
+				limit = {
+					capital_scope = {
+						continent = oceania
+					}
+				}
+				has_country_flag = unlocked_artifice_invention_pillar_scouts
+			}
+			else = {
+				has_country_flag = unlocked_artifice_invention_auto_scribes
+			}
 		}
 	}
 	frame = {
 		number = 3
 		trigger = {
-			has_estate_privilege = artifice_invention_reverse_mechanim
+			has_estate_privilege = artifice_invention_pillar_scouts
+			has_estate_privilege = artifice_invention_auto_scribes
 		}
 	}
 	trigger = {
 		hidden_trigger = {
-			has_country_flag = unlocked_artifice_invention_reverse_mechanim
+			if = {
+				limit = {
+					capital_scope = {
+						continent = oceania
+					}
+				}
+				has_country_flag = unlocked_artifice_invention_pillar_scouts
+			}
+			else = {
+				has_country_flag = unlocked_artifice_invention_auto_scribes
+			}
 		}
 	}
 	effect = {
 		if = {
 			limit = {
-				artifice_can_select_invention_10 = yes
-				NOT = {
-					has_estate_privilege = artifice_invention_reverse_mechanim
+				capital_scope = {
+					continent = oceania
 				}
 			}
-			set_estate_privilege = artifice_invention_reverse_mechanim
-		}
-		else_if = {
-			limit = {
-				artifice_can_select_invention_10 = no
-				NOT = {
-					has_estate_privilege = artifice_invention_reverse_mechanim
+			if = {
+				limit = {
+					artifice_can_select_invention_10 = yes
+					NOT = {
+						has_estate_privilege = artifice_invention_pillar_scouts
+					}
+				}
+				set_estate_privilege = artifice_invention_pillar_scouts
+			}
+			else_if = {
+				limit = {
+					artifice_can_select_invention_10 = no
+					NOT = {
+						has_estate_privilege = artifice_invention_pillar_scouts
+					}
+				}
+				custom_tooltip = artifice_cannot_afford_invention
+				tooltip = {
+					set_estate_privilege = artifice_invention_pillar_scouts
 				}
 			}
-			custom_tooltip = artifice_cannot_afford_invention
-			tooltip = {
-				set_estate_privilege = artifice_invention_reverse_mechanim
+			else_if = {
+				limit = {
+					has_estate_privilege = artifice_invention_pillar_scouts
+				}
+				remove_estate_privilege = artifice_invention_pillar_scouts
 			}
 		}
-		else_if = {
-			limit = {
-				has_estate_privilege = artifice_invention_reverse_mechanim
+		else = {
+			if = {
+				limit = {
+					artifice_can_select_invention_10 = yes
+					NOT = {
+						has_estate_privilege = artifice_invention_auto_scribes
+					}
+				}
+				set_estate_privilege = artifice_invention_auto_scribes
 			}
-			remove_estate_privilege = artifice_invention_reverse_mechanim
+			else_if = {
+				limit = {
+					artifice_can_select_invention_10 = no
+					NOT = {
+						has_estate_privilege = artifice_invention_auto_scribes
+					}
+				}
+				custom_tooltip = artifice_cannot_afford_invention
+				tooltip = {
+					set_estate_privilege = artifice_invention_auto_scribes
+				}
+			}
+			else_if = {
+				limit = {
+					has_estate_privilege = artifice_invention_auto_scribes
+				}
+				remove_estate_privilege = artifice_invention_auto_scribes
+			}
 		}
 	}
 }
@@ -12124,8 +12691,14 @@ custom_button = {
 	frame = {
 		number = 1
 		trigger = {
-			NOT = {
-				has_country_flag = unlocked_artifice_invention_reverse_mechanim
+			if = {
+				limit = {
+					has_country_flag = magic_artificery_artificery_only
+				}
+				NOT = { has_country_flag = unlocked_artifice_invention_crop_enlarge }
+			}
+			else = {
+				NOT = { has_country_flag = unlocked_artifice_invention_assisted_growth }
 			}
 		}
 	}
@@ -12133,49 +12706,101 @@ custom_button = {
 		number = 2
 		trigger = {
 			NOT = {
-				has_estate_privilege = artifice_invention_reverse_mechanim
+				has_estate_privilege = artifice_invention_pillar_scouts
+				has_estate_privilege = artifice_invention_assisted_growth
 			}
-			has_country_flag = unlocked_artifice_invention_reverse_mechanim
+			if = {
+				limit = {
+					has_country_flag = magic_artificery_artificery_only
+				}
+				has_country_flag = unlocked_artifice_invention_crop_enlarge
+			}
+			else = {
+				has_country_flag = unlocked_artifice_invention_assisted_growth
+			}
 		}
 	}
 	frame = {
 		number = 3
 		trigger = {
-			has_estate_privilege = artifice_invention_reverse_mechanim
+			has_estate_privilege = artifice_invention_crop_enlarge
+			has_estate_privilege = artifice_invention_assisted_growth
 		}
 	}
 	trigger = {
 		hidden_trigger = {
-			has_country_flag = unlocked_artifice_invention_reverse_mechanim
+			if = {
+				limit = {
+					has_country_flag = magic_artificery_artificery_only
+				}
+				has_country_flag = unlocked_artifice_invention_crop_enlarge
+			}
+			else = {
+				has_country_flag = unlocked_artifice_invention_assisted_growth
+			}
 		}
 	}
 	effect = {
 		if = {
 			limit = {
-				artifice_can_select_invention_10 = yes
-				NOT = {
-					has_estate_privilege = artifice_invention_reverse_mechanim
+				has_country_flag = magic_artificery_artificery_only
+			}
+			if = {
+				limit = {
+					artifice_can_select_invention_10 = yes
+					NOT = {
+						has_estate_privilege = artifice_invention_crop_enlarge
+					}
+				}
+				set_estate_privilege = artifice_invention_crop_enlarge
+			}
+			else_if = {
+				limit = {
+					artifice_can_select_invention_10 = no
+					NOT = {
+						has_estate_privilege = artifice_invention_crop_enlarge
+					}
+				}
+				custom_tooltip = artifice_cannot_afford_invention
+				tooltip = {
+					set_estate_privilege = artifice_invention_crop_enlarge
 				}
 			}
-			set_estate_privilege = artifice_invention_reverse_mechanim
+			else_if = {
+				limit = {
+					has_estate_privilege = artifice_invention_crop_enlarge
+				}
+				remove_estate_privilege = artifice_invention_crop_enlarge
+			}
 		}
-		else_if = {
-			limit = {
-				artifice_can_select_invention_10 = no
-				NOT = {
-					has_estate_privilege = artifice_invention_reverse_mechanim
+		else = {
+			if = {
+				limit = {
+					artifice_can_select_invention_10 = yes
+					NOT = {
+						has_estate_privilege = artifice_invention_assisted_growth
+					}
+				}
+				set_estate_privilege = artifice_invention_assisted_growth
+			}
+			else_if = {
+				limit = {
+					artifice_can_select_invention_10 = no
+					NOT = {
+						has_estate_privilege = artifice_invention_assisted_growth
+					}
+				}
+				custom_tooltip = artifice_cannot_afford_invention
+				tooltip = {
+					set_estate_privilege = artifice_invention_assisted_growth
 				}
 			}
-			custom_tooltip = artifice_cannot_afford_invention
-			tooltip = {
-				set_estate_privilege = artifice_invention_reverse_mechanim
+			else_if = {
+				limit = {
+					has_estate_privilege = artifice_invention_assisted_growth
+				}
+				remove_estate_privilege = artifice_invention_assisted_growth
 			}
-		}
-		else_if = {
-			limit = {
-				has_estate_privilege = artifice_invention_reverse_mechanim
-			}
-			remove_estate_privilege = artifice_invention_reverse_mechanim
 		}
 	}
 }
@@ -12188,8 +12813,16 @@ custom_button = {
 	frame = {
 		number = 1
 		trigger = {
-			NOT = {
-				has_country_flag = unlocked_artifice_invention_reverse_mechanim
+			if = {
+				limit = {
+					capital_scope = {
+						continent = oceania
+					}
+				}
+				NOT = { has_country_flag = unlocked_artifice_invention_titano_weed }
+			}
+			else = {
+				NOT = { has_country_flag = unlocked_artifice_invention_tgs_farmlandh }
 			}
 		}
 	}
@@ -12197,55 +12830,113 @@ custom_button = {
 		number = 2
 		trigger = {
 			NOT = {
-				has_estate_privilege = artifice_invention_reverse_mechanim
+				has_estate_privilege = artifice_invention_titano_weed
+				has_estate_privilege = artifice_invention_tgs_farmland
 			}
-			has_country_flag = unlocked_artifice_invention_reverse_mechanim
+			if = {
+				limit = {
+					capital_scope = {
+						continent = oceania
+					}
+				}
+				has_country_flag = unlocked_artifice_invention_titano_weed
+			}
+			else = {
+				has_country_flag = unlocked_artifice_invention_tgs_farmland
+			}
 		}
 	}
 	frame = {
 		number = 3
 		trigger = {
-			has_estate_privilege = artifice_invention_reverse_mechanim
+			has_estate_privilege = artifice_invention_titano_weed
+			has_estate_privilege = artifice_invention_tgs_farmland
 		}
 	}
 	trigger = {
 		hidden_trigger = {
-			has_country_flag = unlocked_artifice_invention_reverse_mechanim
+			if = {
+				limit = {
+					capital_scope = {
+						continent = oceania
+					}
+				}
+				has_country_flag = unlocked_artifice_invention_titano_weed
+			}
+			else = {
+				has_country_flag = unlocked_artifice_invention_tgs_farmland
+			}
 		}
 	}
 	effect = {
 		if = {
 			limit = {
-				artifice_can_select_invention_10 = yes
-				NOT = {
-					has_estate_privilege = artifice_invention_reverse_mechanim
+				capital_scope = {
+					continent = oceania
 				}
 			}
-			set_estate_privilege = artifice_invention_reverse_mechanim
-		}
-		else_if = {
-			limit = {
-				artifice_can_select_invention_10 = no
-				NOT = {
-					has_estate_privilege = artifice_invention_reverse_mechanim
+			if = {
+				limit = {
+					artifice_can_select_invention_10 = yes
+					NOT = {
+						has_estate_privilege = artifice_invention_titano_weed
+					}
+				}
+				set_estate_privilege = artifice_invention_titano_weed
+			}
+			else_if = {
+				limit = {
+					artifice_can_select_invention_10 = no
+					NOT = {
+						has_estate_privilege = artifice_invention_titano_weed
+					}
+				}
+				custom_tooltip = artifice_cannot_afford_invention
+				tooltip = {
+					set_estate_privilege = artifice_invention_titano_weed
 				}
 			}
-			custom_tooltip = artifice_cannot_afford_invention
-			tooltip = {
-				set_estate_privilege = artifice_invention_reverse_mechanim
+			else_if = {
+				limit = {
+					has_estate_privilege = artifice_invention_titano_weed
+				}
+				remove_estate_privilege = artifice_invention_titano_weed
 			}
 		}
-		else_if = {
-			limit = {
-				has_estate_privilege = artifice_invention_reverse_mechanim
+		else = {
+			if = {
+				limit = {
+					artifice_can_select_invention_10 = yes
+					NOT = {
+						has_estate_privilege = artifice_invention_tgs_farmland
+					}
+				}
+				set_estate_privilege = artifice_invention_tgs_farmland
 			}
-			remove_estate_privilege = artifice_invention_reverse_mechanim
+			else_if = {
+				limit = {
+					artifice_can_select_invention_10 = no
+					NOT = {
+						has_estate_privilege = artifice_invention_tgs_farmland
+					}
+				}
+				custom_tooltip = artifice_cannot_afford_invention
+				tooltip = {
+					set_estate_privilege = artifice_invention_tgs_farmland
+				}
+			}
+			else_if = {
+				limit = {
+					has_estate_privilege = artifice_invention_tgs_farmland
+				}
+				remove_estate_privilege = artifice_invention_tgs_farmland
+			}
 		}
 	}
 }
 custom_button = {
 	name = insyaa_invention_gene_1_2
-	tooltip = insyaa_invention_gene_1_2_tt
+	tooltip = artifice_invention_titano_thorns
 	potential = {
 		has_country_flag = artifice_invention_menu_open_insyaa_biological
 	}
@@ -12253,7 +12944,7 @@ custom_button = {
 		number = 1
 		trigger = {
 			NOT = {
-				has_country_flag = unlocked_artifice_invention_reverse_mechanim
+				has_country_flag = unlocked_artifice_invention_titano_thorns
 			}
 		}
 	}
@@ -12261,20 +12952,20 @@ custom_button = {
 		number = 2
 		trigger = {
 			NOT = {
-				has_estate_privilege = artifice_invention_reverse_mechanim
+				has_estate_privilege = artifice_invention_titano_thorns
 			}
-			has_country_flag = unlocked_artifice_invention_reverse_mechanim
+			has_country_flag = unlocked_artifice_invention_titano_thorns
 		}
 	}
 	frame = {
 		number = 3
 		trigger = {
-			has_estate_privilege = artifice_invention_reverse_mechanim
+			has_estate_privilege = artifice_invention_titano_thorns
 		}
 	}
 	trigger = {
 		hidden_trigger = {
-			has_country_flag = unlocked_artifice_invention_reverse_mechanim
+			has_country_flag = unlocked_artifice_invention_titano_thorns
 		}
 	}
 	effect = {
@@ -12282,28 +12973,28 @@ custom_button = {
 			limit = {
 				artifice_can_select_invention_10 = yes
 				NOT = {
-					has_estate_privilege = artifice_invention_reverse_mechanim
+					has_estate_privilege = artifice_invention_titano_thorns
 				}
 			}
-			set_estate_privilege = artifice_invention_reverse_mechanim
+			set_estate_privilege = artifice_invention_titano_thorns
 		}
 		else_if = {
 			limit = {
 				artifice_can_select_invention_10 = no
 				NOT = {
-					has_estate_privilege = artifice_invention_reverse_mechanim
+					has_estate_privilege = artifice_invention_titano_thorns
 				}
 			}
 			custom_tooltip = artifice_cannot_afford_invention
 			tooltip = {
-				set_estate_privilege = artifice_invention_reverse_mechanim
+				set_estate_privilege = artifice_invention_titano_thorns
 			}
 		}
 		else_if = {
 			limit = {
-				has_estate_privilege = artifice_invention_reverse_mechanim
+				has_estate_privilege = artifice_invention_titano_thorns
 			}
-			remove_estate_privilege = artifice_invention_reverse_mechanim
+			remove_estate_privilege = artifice_invention_titano_thorns
 		}
 	}
 }
@@ -12316,8 +13007,16 @@ custom_button = {
 	frame = {
 		number = 1
 		trigger = {
-			NOT = {
-				has_country_flag = unlocked_artifice_invention_reverse_mechanim
+			if = {
+				limit = {
+					capital_scope = {
+						continent = oceania
+					}
+				}
+				NOT = { has_country_flag = unlocked_artifice_invention_animal_gene }
+			}
+			else = {
+				NOT = { has_country_flag = unlocked_artifice_invention_tgs_livestock }
 			}
 		}
 	}
@@ -12325,49 +13024,107 @@ custom_button = {
 		number = 2
 		trigger = {
 			NOT = {
-				has_estate_privilege = artifice_invention_reverse_mechanim
+				has_estate_privilege = artifice_invention_animal_gene
+				has_estate_privilege = artifice_invention_tgs_livestock
 			}
-			has_country_flag = unlocked_artifice_invention_reverse_mechanim
+			if = {
+				limit = {
+					capital_scope = {
+						continent = oceania
+					}
+				}
+				has_country_flag = unlocked_artifice_invention_animal_gene
+			}
+			else = {
+				has_country_flag = unlocked_artifice_invention_tgs_livestock
+			}
 		}
 	}
 	frame = {
 		number = 3
 		trigger = {
-			has_estate_privilege = artifice_invention_reverse_mechanim
+			has_estate_privilege = artifice_invention_animal_gene
+			has_estate_privilege = artifice_invention_tgs_livestock
 		}
 	}
 	trigger = {
 		hidden_trigger = {
-			has_country_flag = unlocked_artifice_invention_reverse_mechanim
+			if = {
+				limit = {
+					capital_scope = {
+						continent = oceania
+					}
+				}
+				has_country_flag = unlocked_artifice_invention_animal_gene
+			}
+			else = {
+				has_country_flag = unlocked_artifice_invention_tgs_livestock
+			}
 		}
 	}
 	effect = {
 		if = {
 			limit = {
-				artifice_can_select_invention_10 = yes
-				NOT = {
-					has_estate_privilege = artifice_invention_reverse_mechanim
+				capital_scope = {
+					continent = oceania
 				}
 			}
-			set_estate_privilege = artifice_invention_reverse_mechanim
-		}
-		else_if = {
-			limit = {
-				artifice_can_select_invention_10 = no
-				NOT = {
-					has_estate_privilege = artifice_invention_reverse_mechanim
+			if = {
+				limit = {
+					artifice_can_select_invention_10 = yes
+					NOT = {
+						has_estate_privilege = artifice_invention_animal_gene
+					}
+				}
+				set_estate_privilege = artifice_invention_animal_gene
+			}
+			else_if = {
+				limit = {
+					artifice_can_select_invention_10 = no
+					NOT = {
+						has_estate_privilege = artifice_invention_animal_gene
+					}
+				}
+				custom_tooltip = artifice_cannot_afford_invention
+				tooltip = {
+					set_estate_privilege = artifice_invention_animal_gene
 				}
 			}
-			custom_tooltip = artifice_cannot_afford_invention
-			tooltip = {
-				set_estate_privilege = artifice_invention_reverse_mechanim
+			else_if = {
+				limit = {
+					has_estate_privilege = artifice_invention_animal_gene
+				}
+				remove_estate_privilege = artifice_invention_animal_gene
 			}
 		}
-		else_if = {
-			limit = {
-				has_estate_privilege = artifice_invention_reverse_mechanim
+		else = {
+			if = {
+				limit = {
+					artifice_can_select_invention_10 = yes
+					NOT = {
+						has_estate_privilege = artifice_invention_tgs_livestock
+					}
+				}
+				set_estate_privilege = artifice_invention_tgs_livestock
 			}
-			remove_estate_privilege = artifice_invention_reverse_mechanim
+			else_if = {
+				limit = {
+					artifice_can_select_invention_10 = no
+					NOT = {
+						has_estate_privilege = artifice_invention_tgs_livestock
+					}
+				}
+				custom_tooltip = artifice_cannot_afford_invention
+				tooltip = {
+					set_estate_privilege = artifice_invention_tgs_livestock
+				}
+			}
+			else_if = {
+				limit = {
+					has_estate_privilege = artifice_invention_tgs_livestock
+				}
+				remove_estate_privilege = artifice_invention_tgs_livestock
+			}
 		}
 	}
 }
@@ -12380,8 +13137,16 @@ custom_button = {
 	frame = {
 		number = 1
 		trigger = {
-			NOT = {
-				has_country_flag = unlocked_artifice_invention_reverse_mechanim
+			if = {
+				limit = {
+					capital_scope = {
+						continent = oceania
+					}
+				}
+				NOT = { has_country_flag = unlocked_artifice_invention_seed_siege }
+			}
+			else = {
+				NOT = { has_country_flag = unlocked_artifice_invention_titano_artif }
 			}
 		}
 	}
@@ -12389,49 +13154,107 @@ custom_button = {
 		number = 2
 		trigger = {
 			NOT = {
-				has_estate_privilege = artifice_invention_reverse_mechanim
+				has_estate_privilege = artifice_invention_seed_siege
+				has_estate_privilege = artifice_invention_titano_artif
 			}
-			has_country_flag = unlocked_artifice_invention_reverse_mechanim
+			if = {
+				limit = {
+					capital_scope = {
+						continent = oceania
+					}
+				}
+				has_country_flag = unlocked_artifice_invention_seed_siege
+			}
+			else = {
+				has_country_flag = unlocked_artifice_invention_titano_artif
+			}
 		}
 	}
 	frame = {
 		number = 3
 		trigger = {
-			has_estate_privilege = artifice_invention_reverse_mechanim
+			has_estate_privilege = artifice_invention_seed_siege
+			has_estate_privilege = artifice_invention_titano_artif
 		}
 	}
 	trigger = {
 		hidden_trigger = {
-			has_country_flag = unlocked_artifice_invention_reverse_mechanim
+			if = {
+				limit = {
+					capital_scope = {
+						continent = oceania
+					}
+				}
+				has_country_flag = unlocked_artifice_invention_seed_siege
+			}
+			else = {
+				has_country_flag = unlocked_artifice_invention_titano_artif
+			}
 		}
 	}
 	effect = {
 		if = {
 			limit = {
-				artifice_can_select_invention_10 = yes
-				NOT = {
-					has_estate_privilege = artifice_invention_reverse_mechanim
+				capital_scope = {
+					continent = oceania
 				}
 			}
-			set_estate_privilege = artifice_invention_reverse_mechanim
-		}
-		else_if = {
-			limit = {
-				artifice_can_select_invention_10 = no
-				NOT = {
-					has_estate_privilege = artifice_invention_reverse_mechanim
+			if = {
+				limit = {
+					artifice_can_select_invention_10 = yes
+					NOT = {
+						has_estate_privilege = artifice_invention_seed_siege
+					}
+				}
+				set_estate_privilege = artifice_invention_seed_siege
+			}
+			else_if = {
+				limit = {
+					artifice_can_select_invention_10 = no
+					NOT = {
+						has_estate_privilege = artifice_invention_seed_siege
+					}
+				}
+				custom_tooltip = artifice_cannot_afford_invention
+				tooltip = {
+					set_estate_privilege = artifice_invention_seed_siege
 				}
 			}
-			custom_tooltip = artifice_cannot_afford_invention
-			tooltip = {
-				set_estate_privilege = artifice_invention_reverse_mechanim
+			else_if = {
+				limit = {
+					has_estate_privilege = artifice_invention_seed_siege
+				}
+				remove_estate_privilege = artifice_invention_seed_siege
 			}
 		}
-		else_if = {
-			limit = {
-				has_estate_privilege = artifice_invention_reverse_mechanim
+		else = {
+			if = {
+				limit = {
+					artifice_can_select_invention_10 = yes
+					NOT = {
+						has_estate_privilege = artifice_invention_titano_artif
+					}
+				}
+				set_estate_privilege = artifice_invention_titano_artif
 			}
-			remove_estate_privilege = artifice_invention_reverse_mechanim
+			else_if = {
+				limit = {
+					artifice_can_select_invention_10 = no
+					NOT = {
+						has_estate_privilege = artifice_invention_titano_artif
+					}
+				}
+				custom_tooltip = artifice_cannot_afford_invention
+				tooltip = {
+					set_estate_privilege = artifice_invention_titano_artif
+				}
+			}
+			else_if = {
+				limit = {
+					has_estate_privilege = artifice_invention_titano_artif
+				}
+				remove_estate_privilege = artifice_invention_titano_artif
+			}
 		}
 	}
 }
@@ -12444,8 +13267,16 @@ custom_button = {
 	frame = {
 		number = 1
 		trigger = {
-			NOT = {
-				has_country_flag = unlocked_artifice_invention_reverse_mechanim
+			if = {
+				limit = {
+					capital_scope = {
+						continent = oceania
+					}
+				}
+				NOT = { always = no }
+			}
+			else = {
+				NOT = { has_country_flag = unlocked_artifice_invention_titano_cav }
 			}
 		}
 	}
@@ -12453,49 +13284,79 @@ custom_button = {
 		number = 2
 		trigger = {
 			NOT = {
-				has_estate_privilege = artifice_invention_reverse_mechanim
+				has_estate_privilege = artifice_invention_titano_cav
 			}
-			has_country_flag = unlocked_artifice_invention_reverse_mechanim
+			if = {
+				limit = {
+					capital_scope = {
+						continent = oceania
+					}
+				}
+				always = no
+			}
+			else = {
+				has_country_flag = unlocked_artifice_invention_assisted_growth
+			}
 		}
 	}
 	frame = {
 		number = 3
 		trigger = {
-			has_estate_privilege = artifice_invention_reverse_mechanim
+			has_estate_privilege = artifice_invention_titano_cav
 		}
 	}
 	trigger = {
 		hidden_trigger = {
-			has_country_flag = unlocked_artifice_invention_reverse_mechanim
+			if = {
+				limit = {
+					capital_scope = {
+						continent = oceania
+					}
+				}
+				always = no
+			}
+			else = {
+				has_country_flag = unlocked_artifice_invention_titano_cav
+			}
 		}
 	}
 	effect = {
 		if = {
 			limit = {
-				artifice_can_select_invention_10 = yes
-				NOT = {
-					has_estate_privilege = artifice_invention_reverse_mechanim
+				capital_scope = {
+					continent = oceania
 				}
 			}
-			set_estate_privilege = artifice_invention_reverse_mechanim
+
 		}
-		else_if = {
-			limit = {
-				artifice_can_select_invention_10 = no
-				NOT = {
-					has_estate_privilege = artifice_invention_reverse_mechanim
+		else = {
+			if = {
+				limit = {
+					artifice_can_select_invention_10 = yes
+					NOT = {
+						has_estate_privilege = artifice_invention_titano_cav
+					}
+				}
+				set_estate_privilege = artifice_invention_titano_cav
+			}
+			else_if = {
+				limit = {
+					artifice_can_select_invention_10 = no
+					NOT = {
+						has_estate_privilege = artifice_invention_titano_cav
+					}
+				}
+				custom_tooltip = artifice_cannot_afford_invention
+				tooltip = {
+					set_estate_privilege = artifice_invention_titano_cav
 				}
 			}
-			custom_tooltip = artifice_cannot_afford_invention
-			tooltip = {
-				set_estate_privilege = artifice_invention_reverse_mechanim
+			else_if = {
+				limit = {
+					has_estate_privilege = artifice_invention_titano_cav
+				}
+				remove_estate_privilege = artifice_invention_titano_cav
 			}
-		}
-		else_if = {
-			limit = {
-				has_estate_privilege = artifice_invention_reverse_mechanim
-			}
-			remove_estate_privilege = artifice_invention_reverse_mechanim
 		}
 	}
 }
@@ -12568,7 +13429,7 @@ custom_button = {
 #Precursor Tech
 custom_button = {
 	name = insyaa_invention_precursor_1_1
-	tooltip = insyaa_invention_precursor_1_1_tt
+	tooltip = artifice_invention_flak_cannons
 	potential = {
 		has_country_flag = artifice_invention_menu_open_insyaa_biological
 	}
@@ -12576,7 +13437,7 @@ custom_button = {
 		number = 1
 		trigger = {
 			NOT = {
-				has_country_flag = unlocked_artifice_invention_reverse_mechanim
+				has_country_flag = unlocked_artifice_invention_flak_cannons
 			}
 		}
 	}
@@ -12584,20 +13445,20 @@ custom_button = {
 		number = 2
 		trigger = {
 			NOT = {
-				has_estate_privilege = artifice_invention_reverse_mechanim
+				has_estate_privilege = artifice_invention_flak_cannons
 			}
-			has_country_flag = unlocked_artifice_invention_reverse_mechanim
+			has_country_flag = unlocked_artifice_invention_flak_cannons
 		}
 	}
 	frame = {
 		number = 3
 		trigger = {
-			has_estate_privilege = artifice_invention_reverse_mechanim
+			has_estate_privilege = artifice_invention_flak_cannons
 		}
 	}
 	trigger = {
 		hidden_trigger = {
-			has_country_flag = unlocked_artifice_invention_reverse_mechanim
+			has_country_flag = unlocked_artifice_invention_flak_cannons
 		}
 	}
 	effect = {
@@ -12605,34 +13466,34 @@ custom_button = {
 			limit = {
 				artifice_can_select_invention_10 = yes
 				NOT = {
-					has_estate_privilege = artifice_invention_reverse_mechanim
+					has_estate_privilege = artifice_invention_flak_cannons
 				}
 			}
-			set_estate_privilege = artifice_invention_reverse_mechanim
+			set_estate_privilege = artifice_invention_flak_cannons
 		}
 		else_if = {
 			limit = {
 				artifice_can_select_invention_10 = no
 				NOT = {
-					has_estate_privilege = artifice_invention_reverse_mechanim
+					has_estate_privilege = artifice_invention_flak_cannons
 				}
 			}
 			custom_tooltip = artifice_cannot_afford_invention
 			tooltip = {
-				set_estate_privilege = artifice_invention_reverse_mechanim
+				set_estate_privilege = artifice_invention_flak_cannons
 			}
 		}
 		else_if = {
 			limit = {
-				has_estate_privilege = artifice_invention_reverse_mechanim
+				has_estate_privilege = artifice_invention_flak_cannons
 			}
-			remove_estate_privilege = artifice_invention_reverse_mechanim
+			remove_estate_privilege = artifice_invention_flak_cannons
 		}
 	}
 }
 custom_button = {
 	name = insyaa_invention_precursor_2_1
-	tooltip = insyaa_invention_precursor_2_1_tt
+	tooltip = artifice_invention_steel_tracking
 	potential = {
 		has_country_flag = artifice_invention_menu_open_insyaa_biological
 	}
@@ -12640,7 +13501,7 @@ custom_button = {
 		number = 1
 		trigger = {
 			NOT = {
-				has_country_flag = unlocked_artifice_invention_reverse_mechanim
+				has_country_flag = unlocked_artifice_invention_steel_tracking
 			}
 		}
 	}
@@ -12648,20 +13509,20 @@ custom_button = {
 		number = 2
 		trigger = {
 			NOT = {
-				has_estate_privilege = artifice_invention_reverse_mechanim
+				has_estate_privilege = artifice_invention_steel_tracking
 			}
-			has_country_flag = unlocked_artifice_invention_reverse_mechanim
+			has_country_flag = unlocked_artifice_invention_steel_tracking
 		}
 	}
 	frame = {
 		number = 3
 		trigger = {
-			has_estate_privilege = artifice_invention_reverse_mechanim
+			has_estate_privilege = artifice_invention_steel_tracking
 		}
 	}
 	trigger = {
 		hidden_trigger = {
-			has_country_flag = unlocked_artifice_invention_reverse_mechanim
+			has_country_flag = unlocked_artifice_invention_steel_tracking
 		}
 	}
 	effect = {
@@ -12669,34 +13530,34 @@ custom_button = {
 			limit = {
 				artifice_can_select_invention_10 = yes
 				NOT = {
-					has_estate_privilege = artifice_invention_reverse_mechanim
+					has_estate_privilege = artifice_invention_steel_tracking
 				}
 			}
-			set_estate_privilege = artifice_invention_reverse_mechanim
+			set_estate_privilege = artifice_invention_steel_tracking
 		}
 		else_if = {
 			limit = {
 				artifice_can_select_invention_10 = no
 				NOT = {
-					has_estate_privilege = artifice_invention_reverse_mechanim
+					has_estate_privilege = artifice_invention_steel_tracking
 				}
 			}
 			custom_tooltip = artifice_cannot_afford_invention
 			tooltip = {
-				set_estate_privilege = artifice_invention_reverse_mechanim
+				set_estate_privilege = artifice_invention_steel_tracking
 			}
 		}
 		else_if = {
 			limit = {
-				has_estate_privilege = artifice_invention_reverse_mechanim
+				has_estate_privilege = artifice_invention_steel_tracking
 			}
-			remove_estate_privilege = artifice_invention_reverse_mechanim
+			remove_estate_privilege = artifice_invention_steel_tracking
 		}
 	}
 }
 custom_button = {
 	name = insyaa_invention_precursor_1_2
-	tooltip = insyaa_invention_precursor_1_2_tt
+	tooltip = artifice_invention_terrain_shaper
 	potential = {
 		has_country_flag = artifice_invention_menu_open_insyaa_biological
 	}
@@ -12704,7 +13565,7 @@ custom_button = {
 		number = 1
 		trigger = {
 			NOT = {
-				has_country_flag = unlocked_artifice_invention_reverse_mechanim
+				has_country_flag = unlocked_artifice_invention_terrain_shaper
 			}
 		}
 	}
@@ -12712,20 +13573,20 @@ custom_button = {
 		number = 2
 		trigger = {
 			NOT = {
-				has_estate_privilege = artifice_invention_reverse_mechanim
+				has_estate_privilege = artifice_invention_terrain_shaper
 			}
-			has_country_flag = unlocked_artifice_invention_reverse_mechanim
+			has_country_flag = unlocked_artifice_invention_terrain_shaper
 		}
 	}
 	frame = {
 		number = 3
 		trigger = {
-			has_estate_privilege = artifice_invention_reverse_mechanim
+			has_estate_privilege = artifice_invention_terrain_shaper
 		}
 	}
 	trigger = {
 		hidden_trigger = {
-			has_country_flag = unlocked_artifice_invention_reverse_mechanim
+			has_country_flag = unlocked_artifice_invention_terrain_shaper
 		}
 	}
 	effect = {
@@ -12733,28 +13594,28 @@ custom_button = {
 			limit = {
 				artifice_can_select_invention_10 = yes
 				NOT = {
-					has_estate_privilege = artifice_invention_reverse_mechanim
+					has_estate_privilege = artifice_invention_terrain_shaper
 				}
 			}
-			set_estate_privilege = artifice_invention_reverse_mechanim
+			set_estate_privilege = artifice_invention_terrain_shaper
 		}
 		else_if = {
 			limit = {
 				artifice_can_select_invention_10 = no
 				NOT = {
-					has_estate_privilege = artifice_invention_reverse_mechanim
+					has_estate_privilege = artifice_invention_terrain_shaper
 				}
 			}
 			custom_tooltip = artifice_cannot_afford_invention
 			tooltip = {
-				set_estate_privilege = artifice_invention_reverse_mechanim
+				set_estate_privilege = artifice_invention_terrain_shaper
 			}
 		}
 		else_if = {
 			limit = {
-				has_estate_privilege = artifice_invention_reverse_mechanim
+				has_estate_privilege = artifice_invention_terrain_shaper
 			}
-			remove_estate_privilege = artifice_invention_reverse_mechanim
+			remove_estate_privilege = artifice_invention_terrain_shaper
 		}
 	}
 }
@@ -12767,8 +13628,14 @@ custom_button = {
 	frame = {
 		number = 1
 		trigger = {
-			NOT = {
-				has_country_flag = unlocked_artifice_invention_reverse_mechanim
+			if = {
+				limit = {
+					has_country_flag = magic_artificery_artificery_only
+				}
+				NOT = { has_country_flag = unlocked_artifice_invention_sonic_weaponary }
+			}
+			else = {
+				NOT = { has_country_flag = unlocked_artifice_invention_sonic_amplifiers }
 			}
 		}
 	}
@@ -12776,49 +13643,101 @@ custom_button = {
 		number = 2
 		trigger = {
 			NOT = {
-				has_estate_privilege = artifice_invention_reverse_mechanim
+				has_estate_privilege = artifice_invention_sonic_weaponary
+				has_estate_privilege = artifice_invention_sonic_amplifiers
 			}
-			has_country_flag = unlocked_artifice_invention_reverse_mechanim
+			if = {
+				limit = {
+					has_country_flag = magic_artificery_artificery_only
+				}
+				has_country_flag = unlocked_artifice_invention_sonic_weaponary
+			}
+			else = {
+				has_country_flag = unlocked_artifice_invention_sonic_amplifiers
+			}
 		}
 	}
 	frame = {
 		number = 3
 		trigger = {
-			has_estate_privilege = artifice_invention_reverse_mechanim
+			has_estate_privilege = artifice_invention_sonic_weaponary
+			has_estate_privilege = artifice_invention_sonic_amplifiers
 		}
 	}
 	trigger = {
 		hidden_trigger = {
-			has_country_flag = unlocked_artifice_invention_reverse_mechanim
+			if = {
+				limit = {
+					has_country_flag = magic_artificery_artificery_only
+				}
+				has_country_flag = unlocked_artifice_invention_sonic_weaponary
+			}
+			else = {
+				has_country_flag = unlocked_artifice_invention_sonic_amplifiers
+			}
 		}
 	}
 	effect = {
 		if = {
 			limit = {
-				artifice_can_select_invention_10 = yes
-				NOT = {
-					has_estate_privilege = artifice_invention_reverse_mechanim
+				has_country_flag = magic_artificery_artificery_only
+			}
+			if = {
+				limit = {
+					artifice_can_select_invention_10 = yes
+					NOT = {
+						has_estate_privilege = artifice_invention_sonic_weaponary
+					}
+				}
+				set_estate_privilege = artifice_invention_sonic_weaponary
+			}
+			else_if = {
+				limit = {
+					artifice_can_select_invention_10 = no
+					NOT = {
+						has_estate_privilege = artifice_invention_sonic_weaponary
+					}
+				}
+				custom_tooltip = artifice_cannot_afford_invention
+				tooltip = {
+					set_estate_privilege = artifice_invention_sonic_weaponary
 				}
 			}
-			set_estate_privilege = artifice_invention_reverse_mechanim
+			else_if = {
+				limit = {
+					has_estate_privilege = artifice_invention_sonic_weaponary
+				}
+				remove_estate_privilege = artifice_invention_sonic_weaponary
+			}
 		}
-		else_if = {
-			limit = {
-				artifice_can_select_invention_10 = no
-				NOT = {
-					has_estate_privilege = artifice_invention_reverse_mechanim
+		else = {
+			if = {
+				limit = {
+					artifice_can_select_invention_10 = yes
+					NOT = {
+						has_estate_privilege = artifice_invention_sonic_amplifiers
+					}
+				}
+				set_estate_privilege = artifice_invention_sonic_amplifiers
+			}
+			else_if = {
+				limit = {
+					artifice_can_select_invention_10 = no
+					NOT = {
+						has_estate_privilege = artifice_invention_sonic_amplifiers
+					}
+				}
+				custom_tooltip = artifice_cannot_afford_invention
+				tooltip = {
+					set_estate_privilege = artifice_invention_sonic_amplifiers
 				}
 			}
-			custom_tooltip = artifice_cannot_afford_invention
-			tooltip = {
-				set_estate_privilege = artifice_invention_reverse_mechanim
+			else_if = {
+				limit = {
+					has_estate_privilege = artifice_invention_sonic_amplifiers
+				}
+				remove_estate_privilege = artifice_invention_sonic_amplifiers
 			}
-		}
-		else_if = {
-			limit = {
-				has_estate_privilege = artifice_invention_reverse_mechanim
-			}
-			remove_estate_privilege = artifice_invention_reverse_mechanim
 		}
 	}
 }
@@ -12831,8 +13750,16 @@ custom_button = {
 	frame = {
 		number = 1
 		trigger = {
-			NOT = {
-				has_country_flag = unlocked_artifice_invention_reverse_mechanim
+			if = {
+				limit = {
+					capital_scope = {
+						continent = oceania
+					}
+				}
+				NOT = { has_country_flag = unlocked_artifice_memory_storage }
+			}
+			else = {
+				NOT = { has_country_flag = unlocked_artifice_mechanim_deconstructor }
 			}
 		}
 	}
@@ -12840,49 +13767,107 @@ custom_button = {
 		number = 2
 		trigger = {
 			NOT = {
-				has_estate_privilege = artifice_invention_reverse_mechanim
+				has_estate_privilege = artifice_invention_memory_storage
+				has_estate_privilege = artifice_invention_mechanim_deconstructor
 			}
-			has_country_flag = unlocked_artifice_invention_reverse_mechanim
+			if = {
+				limit = {
+					capital_scope = {
+						continent = oceania
+					}
+				}
+				has_country_flag = unlocked_artifice_invention_memory_storage
+			}
+			else = {
+				has_country_flag = unlocked_artifice_invention_mechanim_deconstructor
+			}
 		}
 	}
 	frame = {
 		number = 3
 		trigger = {
-			has_estate_privilege = artifice_invention_reverse_mechanim
+			has_estate_privilege = artifice_invention_memory_storage
+			has_estate_privilege = artifice_invention_mechanim_deconstructor
 		}
 	}
 	trigger = {
 		hidden_trigger = {
-			has_country_flag = unlocked_artifice_invention_reverse_mechanim
+			if = {
+				limit = {
+					capital_scope = {
+						continent = oceania
+					}
+				}
+				has_country_flag = unlocked_artifice_invention_memory_storage
+			}
+			else = {
+				has_country_flag = unlocked_artifice_invention_mechanim_deconstructor
+			}
 		}
 	}
 	effect = {
 		if = {
 			limit = {
-				artifice_can_select_invention_10 = yes
-				NOT = {
-					has_estate_privilege = artifice_invention_reverse_mechanim
+				capital_scope = {
+					continent = oceania
 				}
 			}
-			set_estate_privilege = artifice_invention_reverse_mechanim
-		}
-		else_if = {
-			limit = {
-				artifice_can_select_invention_10 = no
-				NOT = {
-					has_estate_privilege = artifice_invention_reverse_mechanim
+			if = {
+				limit = {
+					artifice_can_select_invention_10 = yes
+					NOT = {
+						has_estate_privilege = artifice_invention_memory_storage
+					}
+				}
+				set_estate_privilege = artifice_invention_memory_storage
+			}
+			else_if = {
+				limit = {
+					artifice_can_select_invention_10 = no
+					NOT = {
+						has_estate_privilege = artifice_invention_memory_storage
+					}
+				}
+				custom_tooltip = artifice_cannot_afford_invention
+				tooltip = {
+					set_estate_privilege = artifice_invention_memory_storage
 				}
 			}
-			custom_tooltip = artifice_cannot_afford_invention
-			tooltip = {
-				set_estate_privilege = artifice_invention_reverse_mechanim
+			else_if = {
+				limit = {
+					has_estate_privilege = artifice_invention_memory_storage
+				}
+				remove_estate_privilege = artifice_invention_memory_storage
 			}
 		}
-		else_if = {
-			limit = {
-				has_estate_privilege = artifice_invention_reverse_mechanim
+		else = {
+			if = {
+				limit = {
+					artifice_can_select_invention_10 = yes
+					NOT = {
+						has_estate_privilege = artifice_invention_mechanim_deconstructor
+					}
+				}
+				set_estate_privilege = artifice_invention_mechanim_deconstructor
 			}
-			remove_estate_privilege = artifice_invention_reverse_mechanim
+			else_if = {
+				limit = {
+					artifice_can_select_invention_10 = no
+					NOT = {
+						has_estate_privilege = artifice_invention_mechanim_deconstructor
+					}
+				}
+				custom_tooltip = artifice_cannot_afford_invention
+				tooltip = {
+					set_estate_privilege = artifice_invention_mechanim_deconstructor
+				}
+			}
+			else_if = {
+				limit = {
+					has_estate_privilege = artifice_invention_mechanim_deconstructor
+				}
+				remove_estate_privilege = artifice_invention_mechanim_deconstructor
+			}
 		}
 	}
 }
@@ -12895,59 +13880,28 @@ custom_button = {
 	frame = {
 		number = 1
 		trigger = {
-			NOT = {
-				has_country_flag = unlocked_artifice_invention_reverse_mechanim
-			}
+			always = yes
 		}
 	}
 	frame = {
 		number = 2
 		trigger = {
-			NOT = {
-				has_estate_privilege = artifice_invention_reverse_mechanim
-			}
-			has_country_flag = unlocked_artifice_invention_reverse_mechanim
+			always = no
 		}
 	}
 	frame = {
 		number = 3
 		trigger = {
-			has_estate_privilege = artifice_invention_reverse_mechanim
+			always = no
 		}
 	}
 	trigger = {
 		hidden_trigger = {
-			has_country_flag = unlocked_artifice_invention_reverse_mechanim
+			always = no
 		}
 	}
 	effect = {
-		if = {
-			limit = {
-				artifice_can_select_invention_10 = yes
-				NOT = {
-					has_estate_privilege = artifice_invention_reverse_mechanim
-				}
-			}
-			set_estate_privilege = artifice_invention_reverse_mechanim
-		}
-		else_if = {
-			limit = {
-				artifice_can_select_invention_10 = no
-				NOT = {
-					has_estate_privilege = artifice_invention_reverse_mechanim
-				}
-			}
-			custom_tooltip = artifice_cannot_afford_invention
-			tooltip = {
-				set_estate_privilege = artifice_invention_reverse_mechanim
-			}
-		}
-		else_if = {
-			limit = {
-				has_estate_privilege = artifice_invention_reverse_mechanim
-			}
-			remove_estate_privilege = artifice_invention_reverse_mechanim
-		}
+		
 	}
 }
 custom_button = {
@@ -13019,7 +13973,7 @@ custom_button = {
 #Tier 4 Inventions
 custom_button = {
 	name = insyaa_invention_mechanim_tier4_bio
-	tooltip = insyaa_invention_precursor_mechanim_tier4_bio_tt
+	tooltip = artifice_invention_kraken_galleons
 	potential = {
 		has_country_flag = artifice_invention_menu_open_insyaa_biological
 	}
@@ -13083,7 +14037,7 @@ custom_button = {
 }
 custom_button = {
 	name = insyaa_invention_mechanim_tier4_mech
-	tooltip = insyaa_invention_precursor_mechanim_tier4_mech_tt
+	tooltip = artifice_invention_kraken_galleons
 	potential = {
 		has_country_flag = artifice_invention_menu_open_insyaa_mechanim
 	}
@@ -13211,7 +14165,7 @@ custom_button = {
 }
 custom_button = {
 	name = insyaa_invention_gene_tier4_mech
-	tooltip = insyaa_invention_gene_tier4_mech_tt
+	tooltip = artifice_invention_bio_amalgamat
 	potential = {
 		has_country_flag = artifice_invention_menu_open_insyaa_mechanim
 	}
@@ -13275,7 +14229,7 @@ custom_button = {
 }
 custom_button = {
 	name = insyaa_invention_precursor_tier4_bio
-	tooltip = insyaa_invention_precursor_tier4_bio_tt
+	tooltip = artifice_invention_spirit_munition
 	potential = {
 		has_country_flag = artifice_invention_menu_open_insyaa_biological
 	}
@@ -13339,7 +14293,7 @@ custom_button = {
 }
 custom_button = {
 	name = insyaa_invention_precursor_tier4_mech
-	tooltip = insyaa_invention_precursor_tier4_mech_tt
+	tooltip = artifice_invention_spirit_munition
 	potential = {
 		has_country_flag = artifice_invention_menu_open_insyaa_mechanim
 	}
@@ -13413,7 +14367,14 @@ custom_button = {
 	frame = {
 		number = 2
 		trigger = {
+			NOT = { has_country_flag = insyaa_invention_head_menu_unlocked }
+		}
+	}
+	frame = {
+		number = 2
+		trigger = {
 			NOT = { has_country_flag = insyaa_invention_head_menu_open }
+			has_country_flag = insyaa_invention_head_menu_unlocked
 		}
 	}
 	frame = {
@@ -13785,9 +14746,16 @@ custom_button = {
 		has_country_flag = artifice_invention_menu_open_insyaa_mechanim
 	}
 	frame = {
+		number = 1
+		trigger = {
+			NOT = { has_country_flag = insyaa_invention_torso_menu_unlocked }
+		}
+	}
+	frame = {
 		number = 2
 		trigger = {
 			NOT = { has_country_flag = insyaa_invention_torso_menu_open }
+			has_country_flag = insyaa_invention_torso_menu_unlocked
 		}
 	}
 	frame = {
@@ -14159,9 +15127,16 @@ custom_button = {
 		has_country_flag = artifice_invention_menu_open_insyaa_mechanim
 	}
 	frame = {
+		number = 1
+		trigger = {
+			NOT = { has_country_flag = insyaa_invention_chassis_menu_unlocked }
+		}
+	}
+	frame = {
 		number = 2
 		trigger = {
 			NOT = { has_country_flag = insyaa_invention_chassis_menu_open }
+			has_country_flag = insyaa_invention_chassis_menu_unlocked
 		}
 	}
 	frame = {
@@ -14533,9 +15508,16 @@ custom_button = {
 		has_country_flag = artifice_invention_menu_open_insyaa_mechanim
 	}
 	frame = {
+		number = 1
+		trigger = {
+			NOT = { has_country_flag = insyaa_invention_arms_menu_unlocked }
+		}
+	}
+	frame = {
 		number = 2
 		trigger = {
 			NOT = { has_country_flag = insyaa_invention_arms_menu_open }
+			has_country_flag = insyaa_invention_arms_menu_unlocked
 		}
 	}
 	frame = {
@@ -14907,9 +15889,16 @@ custom_button = {
 		has_country_flag = artifice_invention_menu_open_insyaa_mechanim
 	}
 	frame = {
+		number = 1
+		trigger = {
+			NOT = { has_country_flag = insyaa_invention_legs_menu_unlocked }
+		}
+	}
+	frame = {
 		number = 2
 		trigger = {
 			NOT = { has_country_flag = insyaa_invention_legs_menu_open }
+			has_country_flag = insyaa_invention_legs_menu_unlocked
 		}
 	}
 	frame = {

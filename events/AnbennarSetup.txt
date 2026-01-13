@@ -1381,6 +1381,13 @@ country_event = {
 				days = 1
 			}
 		}
+		else_if = { #Setup for Mechanim
+			limit = { has_country_modifier = mechanim_administration }
+			set_country_flag = magic_artificery_artificery_only
+			set_country_flag = artificery_unlocked
+			set_country_flag = banned_magic
+			set_country_flag = artifice_no_research_yes_inventions
+		}
 		else = {
 			set_country_flag = magic_artificery_mage_only
 		}

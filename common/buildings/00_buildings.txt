@@ -4800,9 +4800,9 @@ automatory = {
 		factor = 1
 	}
 	on_built = {
-		generic_add_race_minority_size_effect = { race = mechanim }
+		add_mechanim_minority_size_effect = yes
 		hidden_effect = {
-			generic_add_race_minority_size_effect = { race = mechanim }
+			add_mechanim_minority_size_effect = yes
 			set_province_flag = automatory_cooldown
 			owner = {
 				if = {
@@ -4810,8 +4810,18 @@ automatory = {
 					if = {
 						limit = { NOT = { has_country_flag = first_automatory_build } }
 						set_country_flag = first_automatory_build
-						country_event = {
-							id = insyaa_flavour.100
+						if = {
+							limit = {
+								high_tolerance_mechanim_race_trigger = yes
+							}
+							country_event = {
+								id = insyaa_flavour.50
+							}
+						}
+						else = {
+							country_event = {
+								id = insyaa_flavour.51
+							}
 						}
 					}
 					else_if = {
@@ -4819,14 +4829,34 @@ automatory = {
 							NOT = { has_country_flag = second_automatory_build }
 						}
 						set_country_flag = second_automatory_build
-						country_event = {
-							id = insyaa_flavour.100
+						if = {
+							limit = {
+								high_tolerance_mechanim_race_trigger = yes
+							}
+							country_event = {
+								id = insyaa_flavour.50
+							}
+						}
+						else = {
+							country_event = {
+								id = insyaa_flavour.51
+							}
 						}
 					}
 					else = {
 						set_country_flag = third_automatory_build
-						country_event = {
-							id = insyaa_flavour.100
+						if = {
+							limit = {
+								high_tolerance_mechanim_race_trigger = yes
+							}
+							country_event = {
+								id = insyaa_flavour.50
+							}
+						}
+						else = {
+							country_event = {
+								id = insyaa_flavour.51
+							}
 						}
 					}
 				}

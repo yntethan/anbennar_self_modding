@@ -305,8 +305,32 @@ artifice_wyvern_incendiary_nebulizers = {
 artifice_bio_amalgamat_modifier = {
 	is_rajput_modifier = yes
 	fire_damage_received = -0.2
-	shock_damage = -0.25
+	shock_damage = 0.25
 	regiment_manpower_usage = -0.25
+}
+artifice_memory_module_modifier = {
+	local_unrest = -1
+	local_autonomy = -0.05
+}
+artifice_fireproof_plating_modifier = {
+	is_rajput_modifier = yes
+	fire_damage_received = -0.1
+	regiment_manpower_usage = -0.1
+}
+artifice_behavioral_chip_modifier = {
+	trade_goods_size_modifier = 0.25
+}
+artifice_mechanim_regiments_modifier = {
+	is_rajput_modifier = yes
+	infantry_cost = -0.1
+	regiment_manpower_usage = -0.1
+}
+
+artifice_crop_enlarge_modifier = {
+	trade_goods_size = 1
+}
+artifice_animal_gene_modifier = {
+	local_development_cost = -0.1
 }
 
 mechanim_chassis_waterproof_modifier = {

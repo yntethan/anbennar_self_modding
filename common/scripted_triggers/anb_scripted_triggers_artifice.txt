@@ -1117,8 +1117,8 @@ artifice_invention_researched_all = {
 			OR = {
 				NOT = {
 					OR = {
-					tag = Y20
-					was_tag = Y20
+						tag = Y20
+						was_tag = Y20
 					}
 				}
 				AND = {
@@ -1134,6 +1134,435 @@ artifice_invention_researched_all = {
 					has_country_flag = unlocked_feiten_invention_lightning_amplifier
 					has_country_flag = unlocked_feiten_invention_steel_rudders
 					has_country_flag = unlocked_feiten_invention_skywriting
+				}
+			}
+			#Insyaa out of general order because most of them are in if
+			if = { #For Insyaans
+				limit = {
+					capital_scope = {
+						continent = oceania
+					}
+				}
+				OR = {
+					NOT = {
+						6234 = {
+							had_province_flag = {
+								flag = unlocked_artifice_invention_reverse_mechanim_local
+								days = 5475
+							}
+						}
+					}
+					has_country_flag = unlocked_artifice_invention_reverse_mechanim
+				}
+				OR = {
+					NOT = {
+						6234 = {
+							had_province_flag = {
+								flag = unlocked_artifice_invention_industrial_automatories_local
+								days = 5475
+							}
+						}
+					}
+					has_country_flag = unlocked_artifice_invention_industrial_automatories
+				}
+				OR = {
+					NOT = {
+						6234 = {
+							had_province_flag = {
+								flag = unlocked_artifice_invention_titano_thorns_local
+								days = 5475
+							}
+						}
+					}
+					has_country_flag = unlocked_artifice_invention_titano_thorns
+				}
+				OR = {
+					NOT = {
+						6234 = {
+							had_province_flag = {
+								flag = unlocked_artifice_invention_flak_cannons_local
+								days = 5475
+							}
+						}
+					}
+					has_country_flag = unlocked_artifice_invention_flak_cannons
+				}
+				OR = {
+					NOT = {
+						6234 = {
+							had_province_flag = {
+								flag = unlocked_artifice_invention_terrain_shaper_local
+								days = 5475
+							}
+						}
+					}
+					has_country_flag = unlocked_artifice_invention_terrain_shaper
+				}
+				OR = {
+					NOT = {
+						6234 = {
+							had_province_flag = {
+								flag = unlocked_artifice_invention_steel_tracking_local
+								days = 5475
+							}
+						}
+					}
+					has_country_flag = unlocked_artifice_invention_steel_tracking
+				}
+				####
+				OR = {
+					NOT = {
+						6234 = {
+							had_province_flag = {
+								flag = unlocked_artifice_invention_memory_module_local
+								days = 5475
+							}
+						}
+					}
+					has_country_flag = unlocked_artifice_invention_memory_module
+				}
+				OR = {
+					NOT = {
+						6234 = {
+							had_province_flag = {
+								flag = unlocked_artifice_invention_fireproof_plating_local
+								days = 5475
+							}
+						}
+					}
+					has_country_flag = unlocked_artifice_invention_fireproof_plating
+				}
+				OR = {
+					NOT = {
+						6234 = {
+							had_province_flag = {
+								flag = unlocked_artifice_invention_okalu_scanners_local
+								days = 5475
+							}
+						}
+					}
+					has_country_flag = unlocked_artifice_invention_okalu_scanners
+				}
+				OR = {
+					NOT = {
+						6234 = {
+							had_province_flag = {
+								flag = unlocked_artifice_invention_pillar_scouts_local
+								days = 5475
+							}
+						}
+					}
+					has_country_flag = unlocked_artifice_invention_pillar_scouts
+				}
+				OR = {
+					NOT = {
+						6234 = {
+							had_province_flag = {
+								flag = unlocked_artifice_invention_animal_gene_local
+								days = 5475
+							}
+						}
+					}
+					has_country_flag = unlocked_artifice_invention_animal_gene
+				}
+				OR = {
+					NOT = {
+						6234 = {
+							had_province_flag = {
+								flag = unlocked_artifice_invention_titano_weed_local
+								days = 5475
+							}
+						}
+					}
+					has_country_flag = unlocked_artifice_invention_titano_weed
+				}
+				OR = {
+					NOT = {
+						6234 = {
+							had_province_flag = {
+								flag = unlocked_artifice_invention_seed_siege_local
+								days = 5475
+							}
+						}
+					}
+					has_country_flag = unlocked_artifice_invention_seed_siege
+				}
+				OR = {
+					NOT = {
+						6234 = {
+							had_province_flag = {
+								flag = unlocked_artifice_invention_memory_storage_local
+								days = 5475
+							}
+						}
+					}
+					has_country_flag = unlocked_artifice_invention_memory_storage
+				}
+				if = { #Full Artificery
+					limit = { has_country_flag = magic_artificery_artificery_only }
+					OR = {
+						NOT = {
+							6234 = {
+								had_province_flag = {
+									flag = unlocked_artifice_invention_crop_enlarge_local
+									days = 5475
+								}
+							}
+						}
+						has_country_flag = unlocked_artifice_invention_crop_enlarge
+					}
+					OR = {
+						NOT = {
+							6234 = {
+								had_province_flag = {
+									flag = unlocked_artifice_invention_sonic_weaponary_local
+									days = 5475
+								}
+							}
+						}
+						has_country_flag = unlocked_artifice_invention_sonic_weaponary
+					}
+				}
+				else = { #Mixed
+					OR = {
+						NOT = {
+							6234 = {
+								had_province_flag = {
+									flag = unlocked_artifice_invention_assisted_growth_local
+									days = 5475
+								}
+							}
+						}
+						has_country_flag = unlocked_artifice_invention_assisted_growth
+					}
+					OR = {
+						NOT = {
+							6234 = {
+								had_province_flag = {
+									flag = unlocked_artifice_invention_sonic_amplifiers_local
+									days = 5475
+								}
+							}
+						}
+						has_country_flag = unlocked_artifice_invention_sonic_amplifiers
+					}
+				}
+			}
+			else = { #NON INSYAANS
+				OR = {
+					NOT = {
+						6234 = {
+							had_province_flag = {
+								flag = unlocked_artifice_invention_reverse_mechanim_global
+								days = 5475
+							}
+						}
+					}
+					has_country_flag = unlocked_artifice_invention_reverse_mechanim
+				}
+				OR = {
+					NOT = {
+						6234 = {
+							had_province_flag = {
+								flag = unlocked_artifice_invention_industrial_automatories_global
+								days = 5475
+							}
+						}
+					}
+					has_country_flag = unlocked_artifice_invention_industrial_automatories
+				}
+				OR = {
+					NOT = {
+						6234 = {
+							had_province_flag = {
+								flag = unlocked_artifice_invention_titano_thorns_global
+								days = 5475
+							}
+						}
+					}
+					has_country_flag = unlocked_artifice_invention_titano_thorns
+				}
+				OR = {
+					NOT = {
+						6234 = {
+							had_province_flag = {
+								flag = unlocked_artifice_invention_flak_cannons_global
+								days = 5475
+							}
+						}
+					}
+					has_country_flag = unlocked_artifice_invention_flak_cannons
+				}
+				OR = {
+					NOT = {
+						6234 = {
+							had_province_flag = {
+								flag = unlocked_artifice_invention_terrain_shaper_global
+								days = 5475
+							}
+						}
+					}
+					has_country_flag = unlocked_artifice_invention_terrain_shaper
+				}
+				OR = {
+					NOT = {
+						6234 = {
+							had_province_flag = {
+								flag = unlocked_artifice_invention_steel_tracking_global
+								days = 5475
+							}
+						}
+					}
+					has_country_flag = unlocked_artifice_invention_steel_tracking
+				}
+				####
+				OR = {
+					NOT = {
+						6234 = {
+							had_province_flag = {
+								flag = unlocked_artifice_invention_behavioral_chip_global
+								days = 5475
+							}
+						}
+					}
+					has_country_flag = unlocked_artifice_invention_behavioral_chip
+				}
+				OR = {
+					NOT = {
+						6234 = {
+							had_province_flag = {
+								flag = unlocked_artifice_invention_construction_bots_global
+								days = 5475
+							}
+						}
+					}
+					has_country_flag = unlocked_artifice_invention_construction_bots
+				}
+				OR = {
+					NOT = {
+						6234 = {
+							had_province_flag = {
+								flag = unlocked_artifice_invention_mechanim_regiments_global
+								days = 5475
+							}
+						}
+					}
+					has_country_flag = unlocked_artifice_invention_mechanim_regiments
+				}
+				OR = {
+					NOT = {
+						6234 = {
+							had_province_flag = {
+								flag = unlocked_artifice_invention_auto_scribes_global
+								days = 5475
+							}
+						}
+					}
+					has_country_flag = unlocked_artifice_invention_auto_scribes
+				}
+				OR = {
+					NOT = {
+						6234 = {
+							had_province_flag = {
+								flag = unlocked_artifice_invention_tgs_livestock
+								days = 5475
+							}
+						}
+					}
+					has_country_flag = unlocked_artifice_invention_tgs_livestock
+				}
+				OR = {
+					NOT = {
+						6234 = {
+							had_province_flag = {
+								flag = unlocked_artifice_invention_tgs_farmland_global
+								days = 5475
+							}
+						}
+					}
+					has_country_flag = unlocked_artifice_invention_tgs_farmland
+				}
+				OR = {
+					NOT = {
+						6234 = {
+							had_province_flag = {
+								flag = unlocked_artifice_invention_titano_artif_global
+								days = 5475
+							}
+						}
+					}
+					has_country_flag = unlocked_artifice_invention_titano_artif
+				}
+				OR = {
+					NOT = {
+						6234 = {
+							had_province_flag = {
+								flag = unlocked_artifice_invention_titano_cav_global
+								days = 5475
+							}
+						}
+					}
+					has_country_flag = unlocked_artifice_invention_titano_cav
+				}
+				OR = {
+					NOT = {
+						6234 = {
+							had_province_flag = {
+								flag = unlocked_artifice_invention_mechanim_deconstructor_global
+								days = 5475
+							}
+						}
+					}
+					has_country_flag = unlocked_artifice_invention_mechanim_deconstructor
+				}
+				if = { #Full Artificery
+					limit = { has_country_flag = magic_artificery_artificery_only }
+					OR = {
+						NOT = {
+							6234 = {
+								had_province_flag = {
+									flag = unlocked_artifice_invention_crop_enlarge_global
+									days = 5475
+								}
+							}
+						}
+						has_country_flag = unlocked_artifice_invention_crop_enlarge
+					}
+					OR = {
+						NOT = {
+							6234 = {
+								had_province_flag = {
+									flag = unlocked_artifice_invention_sonic_weaponary_global
+									days = 5475
+								}
+							}
+						}
+						has_country_flag = unlocked_artifice_invention_sonic_weaponary
+					}
+				}
+				else = { #Mixed
+					OR = {
+						NOT = {
+							6234 = {
+								had_province_flag = {
+									flag = unlocked_artifice_invention_assisted_growth_global
+									days = 5475
+								}
+							}
+						}
+						has_country_flag = unlocked_artifice_invention_assisted_growth
+					}
+					OR = {
+						NOT = {
+							6234 = {
+								had_province_flag = {
+									flag = unlocked_artifice_invention_sonic_amplifiers_global
+									days = 5475
+								}
+							}
+						}
+						has_country_flag = unlocked_artifice_invention_sonic_amplifiers
+					}
 				}
 			}
 		}
@@ -1199,6 +1628,8 @@ artifice_has_cultural_invention = {
 		culture = anbenncoster
 		culture_group = ynnic_ruinborn_elf
 		culture_group = hobgoblin
+		#All of Mechanims
+		has_country_modifier = mechanim_administration
 	}
 }
 
@@ -1212,6 +1643,7 @@ artifice_has_racial_military_invention = {
 		has_country_modifier = orcish_military
 		has_country_modifier = troll_military
 		has_country_modifier = ogre_military
+		has_country_modifier = mechanim_military
 	}
 }
 
@@ -1234,6 +1666,7 @@ artifice_has_religious_invention = {
 		religion = skaldhyrric_faith
 		religion = the_thought
 		religion = xhazobkult
+		has_country_modifier = mechanim_administration
 	}
 }
 
@@ -1584,34 +2017,6 @@ artifice_has_any_other_precursor_tech_invention = {
 			has_estate_privilege = artifice_invention_steel_tracking
 			has_estate_privilege = artifice_invention_memory_storage
 			has_estate_privilege = artifice_invention_mechanim_deconstructor
-		}
-	}
-}
-artifice_has_any_other_mech_cultural_invention = { #For Mechanims
-	custom_trigger_tooltip = {
-		tooltip = artifice_has_any_other_mech_cultural_invention.tt
-		OR = {
-			has_estate_privilege = artifice_invention_mech_steel_detector
-			has_estate_privilege = artifice_invention_mech_reawakening_procedure
-		}
-	}
-}
-artifice_has_any_other_mech_religious_invention = { #For Mechanims
-	custom_trigger_tooltip = {
-		tooltip = artifice_has_any_other_mech_religious_invention.tt
-		OR = {
-			has_estate_privilege = artifice_invention_mech_building_plates
-			has_estate_privilege = artifice_invention_mech_terrain_specialization
-		}
-	}
-}
-artifice_has_any_other_mech_military_invention = { #For Mechanims
-	custom_trigger_tooltip = {
-		tooltip = artifice_has_any_other_mech_military_invention.tt
-		OR = {
-			has_estate_privilege = artifice_invention_mech_lava_cell
-			has_estate_privilege = artifice_invention_mech_fireproof_plating
-			has_estate_privilege = artifice_invention_mech_pillar_scouts
 		}
 	}
 }

@@ -481,6 +481,77 @@ estate_artificers_organization_ravelian_control = {
 		factor = 5
 	}
 }
+estate_artificers_organization_pillar_expedition = {
+	icon = privilege_promote_maratha_nobility
+	max_absolutism = -10
+	loyalty = 0.15
+	influence = -0.1
+	is_valid = {
+		NOT = { has_artificers_base_organization_privilege = yes }
+		NOT = { has_artificers_special_organization_privilege = yes }
+		has_estate_privilege = estate_artificers_organization_pillar_expedition #Dont ever show up unwanted
+	}
+	can_select = {
+		#???? no?
+	}
+	can_revoke = {
+		always = no
+	}
+	on_granted = {
+		custom_tooltip = no_artifice_research_but_inventions_yes_tt
+		custom_tooltip = artificer_points_hover_over_me_tt
+		if = {
+			limit = {
+				has_artificers_organization_privilege = yes
+				NOT = { has_estate_privilege = estate_artificers_organization_pillar_expedition }
+			}
+			if = {
+				limit = {
+					estate_loyalty = {
+						estate = estate_artificers
+						loyalty = 60
+					}
+				}
+				add_dip_power = -100
+				add_stability = -1
+			}
+			else = {
+				add_stability = -2
+				add_dip_power = -200
+			}
+			custom_tooltip = estate_artificers_organization_cost_tooltip
+			custom_tooltip = estate_artificers_organization_revoke_tooltip
+			clear_artificers_organization_effect = yes
+		}
+		hidden_effect = {
+			set_country_flag = artifice_no_research_yes_inventions
+		}
+	}
+	on_revoked = {
+		custom_tooltip = no_artifice_research_but_inventions_yes_tt
+		custom_tooltip = artificer_points_hover_over_me_tt
+		hidden_effect = {
+			clr_country_flag = artifice_no_research_yes_inventions
+		}
+	}
+	on_invalid = { 
+		custom_tooltip = no_artifice_research_but_inventions_yes_tt
+		custom_tooltip = artificer_points_hover_over_me_tt
+		hidden_effect = {
+			clr_country_flag = artifice_no_research_yes_inventions
+		}
+	}
+	mechanics = {
+        enables_rajput_regiments
+    }
+	penalties = {
+	}
+	benefits = {
+	}
+	ai_will_do = {
+		factor = 0
+	}
+}
 
 estate_artificers_organization_sun_elf = {
 	icon = privilege_promote_maratha_nobility
@@ -15357,7 +15428,9 @@ artifice_invention_kraken_galleons = {
 	}
 
 	can_revoke = {
-		always = no
+		hidden_trigger = {
+			always = no
+		}
 	}
 
 	on_granted = {
@@ -15409,7 +15482,9 @@ artifice_invention_spirit_munition = {
 	}
 
 	can_revoke = {
-		always = no
+		hidden_trigger = {
+			always = no
+		}
 	}
 
 	on_granted = {
@@ -15462,7 +15537,9 @@ artifice_invention_bio_amalgamat = {
 	}
 
 	can_revoke = {
-		always = no
+		hidden_trigger = {
+			always = no
+		}
 	}
 
 	on_granted = {
@@ -15522,7 +15599,9 @@ artifice_invention_reverse_mechanim = {
 	}
 
 	can_revoke = {
-		always = no
+		hidden_trigger = {
+			always = no
+		}
 	}
 
 	on_granted = {
@@ -15584,7 +15663,9 @@ artifice_invention_industrial_automatories = {
 	}
 
 	can_revoke = {
-		always = no
+		hidden_trigger = {
+			always = no
+		}
 	}
 
 	on_granted = {
@@ -15638,6 +15719,9 @@ artifice_invention_memory_module = {
 		NOT = {
 			has_country_modifier = mechanim_administration
 		}
+		capital_scope = {
+			continent = oceania
+		}
 	}
 
 	can_select = {
@@ -15646,7 +15730,9 @@ artifice_invention_memory_module = {
 	}
 
 	can_revoke = {
-		always = no
+		hidden_trigger = {
+			always = no
+		}
 	}
 
 	on_granted = {
@@ -15654,6 +15740,17 @@ artifice_invention_memory_module = {
 			artifice_inventions_currently_used_increase = yes
 		}
 		artifice_granted_10 = yes
+		custom_tooltip = artifice_invention_memory_module.tt
+	}
+
+	on_granted_province = {
+		if = {
+			limit = { fast_has_pop_of_race = { race = mechanim } }
+			add_province_modifier = {
+				name = artifice_memory_module_modifier
+				duration = -1
+			}
+		}
 	}
 
 	on_revoked = {
@@ -15663,11 +15760,25 @@ artifice_invention_memory_module = {
 		artifice_remove_10 = yes
 	}
 
+	on_revoked_province = {
+		if = {
+			limit = { has_province_modifier = artifice_memory_module_modifier }
+			remove_province_modifier = artifice_memory_module_modifier
+		}
+	}
+
 	on_invalid = {
 		hidden_effect = {
 			artifice_inventions_currently_used_decrease = yes
 		}
 		artifice_remove_10 = yes
+	}
+
+	on_invalid_province = {
+		if = {
+			limit = { has_province_modifier = artifice_memory_module_modifier }
+			remove_province_modifier = artifice_memory_module_modifier
+		}
 	}
 
 	penalties = { }
@@ -15695,6 +15806,9 @@ artifice_invention_fireproof_plating = {
 		NOT = {
 			has_country_modifier = mechanim_administration
 		}
+		capital_scope = {
+			continent = oceania
+		}
 	}
 
 	can_select = {
@@ -15703,7 +15817,9 @@ artifice_invention_fireproof_plating = {
 	}
 
 	can_revoke = {
-		always = no
+		hidden_trigger = {
+			always = no
+		}
 	}
 
 	on_granted = {
@@ -15711,6 +15827,10 @@ artifice_invention_fireproof_plating = {
 			artifice_inventions_currently_used_increase = yes
 		}
 		artifice_granted_10 = yes
+		add_country_modifier = {
+			name = artifice_fireproof_plating_modifier
+			duration = -1
+		}
 	}
 
 	on_revoked = {
@@ -15718,6 +15838,7 @@ artifice_invention_fireproof_plating = {
 			artifice_inventions_currently_used_decrease = yes
 		}
 		artifice_remove_10 = yes
+		remove_country_modifier = artifice_fireproof_plating_modifier
 	}
 
 	on_invalid = {
@@ -15725,6 +15846,7 @@ artifice_invention_fireproof_plating = {
 			artifice_inventions_currently_used_decrease = yes
 		}
 		artifice_remove_10 = yes
+		remove_country_modifier = artifice_fireproof_plating_modifier
 	}
 
 	penalties = { }
@@ -15752,6 +15874,9 @@ artifice_invention_okalu_scanners = {
 		NOT = {
 			has_country_modifier = mechanim_administration
 		}
+		capital_scope = {
+			continent = oceania
+		}
 	}
 
 	can_select = {
@@ -15760,7 +15885,9 @@ artifice_invention_okalu_scanners = {
 	}
 
 	can_revoke = {
-		always = no
+		hidden_trigger = {
+			always = no
+		}
 	}
 
 	on_granted = {
@@ -15788,6 +15915,8 @@ artifice_invention_okalu_scanners = {
 	
 	benefits = {
 		artificers_privilege_slots = 1
+		advisor_cost = -0.1
+		advisor_pool = 2
 	}
 
 	ai_will_do = {
@@ -15809,6 +15938,9 @@ artifice_invention_pillar_scouts = {
 		NOT = {
 			has_country_modifier = mechanim_administration
 		}
+		capital_scope = {
+			continent = oceania
+		}
 	}
 
 	can_select = {
@@ -15817,7 +15949,9 @@ artifice_invention_pillar_scouts = {
 	}
 
 	can_revoke = {
-		always = no
+		hidden_trigger = {
+			always = no
+		}
 	}
 
 	on_granted = {
@@ -15865,6 +15999,9 @@ artifice_invention_behavioral_chip = {
 		has_country_flag = unlocked_artifice_invention_behavioral_chip
 		NOT = {
 			has_country_modifier = mechanim_administration
+			capital_scope = {
+				continent = oceania
+			}
 		}
 	}
 
@@ -15874,23 +16011,47 @@ artifice_invention_behavioral_chip = {
 	}
 
 	can_revoke = {
-		always = no
+		hidden_trigger = {
+			always = no
+		}
 	}
 
 	on_granted = {
 		custom_tooltip = artifice_invention_behavioral_chip.tt
-		hidden_effect = {
-			artifice_inventions_currently_used_increase = yes
-		}
+		custom_tooltip = artifice_invention_behavioral_chip2.tt
 		artifice_granted_10 = yes
+	}
+
+	on_granted_province = {
+		if = {
+			limit = { fast_has_pop_of_race = { race = mechanim } }
+			add_province_modifier = {
+				name = artifice_behavioral_chip_modifier
+				duration = -1
+			}
+		}
 	}
 
 	on_revoked = {
 		artifice_remove_10 = yes
 	}
 
+	on_revoked_province = {
+		if = {
+			limit = { has_province_modifier = artifice_behavioral_chip_modifier }
+			remove_province_modifier = artifice_behavioral_chip_modifier
+		}
+	}
+
 	on_invalid = {
 		artifice_remove_10 = yes
+	}
+
+	on_invalid_province = {
+		if = {
+			limit = { has_province_modifier = artifice_behavioral_chip_modifier }
+			remove_province_modifier = artifice_behavioral_chip_modifier
+		}
 	}
 
 	penalties = { }
@@ -15917,6 +16078,9 @@ artifice_invention_construction_bots = {
 		has_country_flag = unlocked_artifice_invention_construction_bots
 		NOT = {
 			has_country_modifier = mechanim_administration
+			capital_scope = {
+				continent = oceania
+			}
 		}
 	}
 
@@ -15926,13 +16090,16 @@ artifice_invention_construction_bots = {
 	}
 
 	can_revoke = {
-		always = no
+		hidden_trigger = {
+			always = no
+		}
 	}
 
 	on_granted = {
 		hidden_effect = {
 			artifice_inventions_currently_used_increase = yes
 		}
+		custom_tooltip = artifice_invention_construction_bots.tt
 		artifice_granted_10 = yes
 	}
 
@@ -15954,6 +16121,7 @@ artifice_invention_construction_bots = {
 	
 	benefits = {
 		artificers_privilege_slots = 1
+		build_cost = -0.15
 	}
 
 	ai_will_do = {
@@ -15974,6 +16142,9 @@ artifice_invention_mechanim_regiments = {
 		has_country_flag = unlocked_artifice_invention_mechanim_regiments
 		NOT = {
 			has_country_modifier = mechanim_administration
+			capital_scope = {
+				continent = oceania
+			}
 		}
 	}
 
@@ -15983,12 +16154,18 @@ artifice_invention_mechanim_regiments = {
 	}
 
 	can_revoke = {
-		always = no
+		hidden_trigger = {
+			always = no
+		}
 	}
 
 	on_granted = {
 		hidden_effect = {
 			artifice_inventions_currently_used_increase = yes
+		}
+		add_country_modifier = {
+			name = artifice_mechanim_regiments_modifier
+			duration = -1
 		}
 		artifice_granted_10 = yes
 	}
@@ -15997,6 +16174,7 @@ artifice_invention_mechanim_regiments = {
 		hidden_effect = {
 			artifice_inventions_currently_used_decrease = yes
 		}
+		remove_country_modifier = artifice_mechanim_regiments_modifier
 		artifice_remove_10 = yes
 	}
 
@@ -16004,6 +16182,7 @@ artifice_invention_mechanim_regiments = {
 		hidden_effect = {
 			artifice_inventions_currently_used_decrease = yes
 		}
+		remove_country_modifier = artifice_mechanim_regiments_modifier
 		artifice_remove_10 = yes
 	}
 
@@ -16031,6 +16210,9 @@ artifice_invention_auto_scribes = {
 		has_country_flag = unlocked_artifice_invention_auto_scribes
 		NOT = {
 			has_country_modifier = mechanim_administration
+			capital_scope = {
+				continent = oceania
+			}
 		}
 	}
 
@@ -16040,13 +16222,16 @@ artifice_invention_auto_scribes = {
 	}
 
 	can_revoke = {
-		always = no
+		hidden_trigger = {
+			always = no
+		}
 	}
 
 	on_granted = {
 		hidden_effect = {
 			artifice_inventions_currently_used_increase = yes
 		}
+		custom_tooltip = artifice_invention_auto_scribes.tt
 		artifice_granted_10 = yes
 	}
 
@@ -16068,6 +16253,7 @@ artifice_invention_auto_scribes = {
 	
 	benefits = {
 		artificers_privilege_slots = 1
+		state_maintenance_modifier = -0.1
 	}
 
 	ai_will_do = {
@@ -16090,6 +16276,7 @@ artifice_invention_crop_enlarge = {
 		NOT = {
 			has_country_modifier = mechanim_administration
 		}
+		has_country_flag = magic_artificery_artificery_only
 	}
 
 	can_select = {
@@ -16098,14 +16285,35 @@ artifice_invention_crop_enlarge = {
 	}
 
 	can_revoke = {
-		always = no
+		hidden_trigger = {
+			always = no
+		}
 	}
 
 	on_granted = {
 		hidden_effect = {
 			artifice_inventions_currently_used_increase = yes
 		}
+		custom_tooltip = artifice_invention_crop_enlarge.tt
+		custom_tooltip = artifice_unforeseen_consequences.tt
 		artifice_granted_10 = yes
+	}
+
+	on_granted_province = {
+		if = {
+			limit = {
+				OR = {
+					trade_goods = fungi
+					trade_goods = grain
+					trade_goods = serpentbloom
+					trade_goods = wine
+				}
+			}
+			add_province_modifier = {
+				name = artifice_crop_enlarge_modifier
+				duration = -1
+			}
+		}
 	}
 
 	on_revoked = {
@@ -16115,6 +16323,13 @@ artifice_invention_crop_enlarge = {
 		artifice_remove_10 = yes
 	}
 
+	on_revoked_province = {
+		if = {
+			limit = { has_province_modifier = artifice_crop_enlarge_modifier }
+			remove_province_modifier = artifice_crop_enlarge_modifier
+		}
+	}
+
 	on_invalid = {
 		hidden_effect = {
 			artifice_inventions_currently_used_decrease = yes
@@ -16122,10 +16337,18 @@ artifice_invention_crop_enlarge = {
 		artifice_remove_10 = yes
 	}
 
+	on_invalid_province = {
+		if = {
+			limit = { has_province_modifier = artifice_crop_enlarge_modifier }
+			remove_province_modifier = artifice_crop_enlarge_modifier
+		}
+	}
+
 	penalties = { }
 	
 	benefits = {
 		artificers_privilege_slots = 1
+		supply_limit_modifier = 0.15
 	}
 
 	ai_will_do = {
@@ -16146,6 +16369,7 @@ artifice_invention_assisted_growth = {
 		has_country_flag = unlocked_artifice_invention_assisted_growth
 		NOT = {
 			has_country_modifier = mechanim_administration
+			has_country_flag = magic_artificery_artificery_only
 		}
 	}
 
@@ -16155,12 +16379,21 @@ artifice_invention_assisted_growth = {
 	}
 
 	can_revoke = {
-		always = no
+		hidden_trigger = {
+			always = no
+		}
 	}
 
 	on_granted = {
 		hidden_effect = {
 			artifice_inventions_currently_used_increase = yes
+		}
+		custom_tooltip = artifice_invention_assisted_growth.tt
+		hidden_effect = {
+			add_country_modifier = {
+				name = transmutation_1_plant_growth_spell_free
+				duration = -1
+			}
 		}
 		artifice_granted_10 = yes
 	}
@@ -16169,6 +16402,7 @@ artifice_invention_assisted_growth = {
 		hidden_effect = {
 			artifice_inventions_currently_used_decrease = yes
 		}
+		remove_country_modifier = transmutation_1_plant_growth_spell_free
 		artifice_remove_10 = yes
 	}
 
@@ -16176,6 +16410,7 @@ artifice_invention_assisted_growth = {
 		hidden_effect = {
 			artifice_inventions_currently_used_decrease = yes
 		}
+		remove_country_modifier = transmutation_1_plant_growth_spell_free
 		artifice_remove_10 = yes
 	}
 
@@ -16212,14 +16447,32 @@ artifice_invention_animal_gene = {
 	}
 
 	can_revoke = {
-		always = no
+		hidden_trigger = {
+			always = no
+		}
 	}
 
 	on_granted = {
 		hidden_effect = {
 			artifice_inventions_currently_used_increase = yes
 		}
+		custom_tooltip = artifice_invention_animal_gene.tt
+		custom_tooltip = artifice_unforeseen_consequences.tt
 		artifice_granted_10 = yes
+	}
+
+	on_granted_province = {
+		if = {
+			limit = {
+				trade_goods = livestock
+				trade_goods = fish
+				trade_goods = fur
+			}
+			add_province_modifier = {
+				name = artifice_animal_gene_modifier
+				duration = -1
+			}
+		}
 	}
 
 	on_revoked = {
@@ -16229,11 +16482,19 @@ artifice_invention_animal_gene = {
 		artifice_remove_10 = yes
 	}
 
+	on_revoked_province = {
+		remove_province_modifier = artifice_animal_gene_modifier
+	}
+
 	on_invalid = {
 		hidden_effect = {
 			artifice_inventions_currently_used_decrease = yes
 		}
 		artifice_remove_10 = yes
+	}
+
+	on_invalid_province = {
+		remove_province_modifier = artifice_animal_gene_modifier
 	}
 
 	penalties = { }
@@ -16269,7 +16530,9 @@ artifice_invention_titano_thorns = {
 	}
 
 	can_revoke = {
-		always = no
+		hidden_trigger = {
+			always = no
+		}
 	}
 
 	on_granted = {
@@ -16320,6 +16583,9 @@ artifice_invention_titano_weed = {
 		NOT = {
 			has_country_modifier = mechanim_administration
 		}
+		capital_scope = {
+			continent = oceania
+		}
 	}
 
 	can_select = {
@@ -16328,7 +16594,9 @@ artifice_invention_titano_weed = {
 	}
 
 	can_revoke = {
-		always = no
+		hidden_trigger = {
+			always = no
+		}
 	}
 
 	on_granted = {
@@ -16377,6 +16645,9 @@ artifice_invention_seed_siege = {
 		NOT = {
 			has_country_modifier = mechanim_administration
 		}
+		capital_scope = {
+			continent = oceania
+		}
 	}
 
 	can_select = {
@@ -16385,7 +16656,9 @@ artifice_invention_seed_siege = {
 	}
 
 	can_revoke = {
-		always = no
+		hidden_trigger = {
+			always = no
+		}
 	}
 
 	on_granted = {
@@ -16433,6 +16706,9 @@ artifice_invention_tgs_farmland = {
 		has_country_flag = unlocked_artifice_invention_tgs_farmland
 		NOT = {
 			has_country_modifier = mechanim_administration
+			capital_scope = {
+				continent = oceania
+			}
 		}
 	}
 
@@ -16442,13 +16718,16 @@ artifice_invention_tgs_farmland = {
 	}
 
 	can_revoke = {
-		always = no
+		hidden_trigger = {
+			always = no
+		}
 	}
 
 	on_granted = {
 		hidden_effect = {
 			artifice_inventions_currently_used_increase = yes
 		}
+		custom_tooltip = artifice_unforeseen_consequences.tt
 		artifice_granted_10 = yes
 	}
 
@@ -16490,6 +16769,9 @@ artifice_invention_tgs_livestock = {
 		has_country_flag = unlocked_artifice_invention_tgs_livestock
 		NOT = {
 			has_country_modifier = mechanim_administration
+			capital_scope = {
+				continent = oceania
+			}
 		}
 	}
 
@@ -16499,13 +16781,16 @@ artifice_invention_tgs_livestock = {
 	}
 
 	can_revoke = {
-		always = no
+		hidden_trigger = {
+			always = no
+		}
 	}
 
 	on_granted = {
 		hidden_effect = {
 			artifice_inventions_currently_used_increase = yes
 		}
+		custom_tooltip = artifice_unforeseen_consequences.tt
 		artifice_granted_10 = yes
 	}
 
@@ -16547,6 +16832,9 @@ artifice_invention_titano_artif = {
 		has_country_flag = unlocked_artifice_invention_titano_artif
 		NOT = {
 			has_country_modifier = mechanim_administration
+			capital_scope = {
+				continent = oceania
+			}
 		}
 	}
 
@@ -16556,7 +16844,9 @@ artifice_invention_titano_artif = {
 	}
 
 	can_revoke = {
-		always = no
+		hidden_trigger = {
+			always = no
+		}
 	}
 
 	on_granted = {
@@ -16604,6 +16894,9 @@ artifice_invention_titano_cav = {
 		has_country_flag = unlocked_artifice_invention_titano_cav
 		NOT = {
 			has_country_modifier = mechanim_administration
+			capital_scope = {
+				continent = oceania
+			}
 		}
 	}
 
@@ -16613,7 +16906,9 @@ artifice_invention_titano_cav = {
 	}
 
 	can_revoke = {
-		always = no
+		hidden_trigger = {
+			always = no
+		}
 	}
 
 	on_granted = {
@@ -16671,7 +16966,9 @@ artifice_invention_sonic_amplifiers = {
 	}
 
 	can_revoke = {
-		always = no
+		hidden_trigger = {
+			always = no
+		}
 	}
 
 	on_granted = {
@@ -16728,7 +17025,9 @@ artifice_invention_sonic_weaponary = {
 	}
 
 	can_revoke = {
-		always = no
+		hidden_trigger = {
+			always = no
+		}
 	}
 
 	on_granted = {
@@ -16785,7 +17084,9 @@ artifice_invention_flak_cannons = {
 	}
 
 	can_revoke = {
-		always = no
+		hidden_trigger = {
+			always = no
+		}
 	}
 
 	on_granted = {
@@ -16842,7 +17143,9 @@ artifice_invention_terrain_shaper = {
 	}
 
 	can_revoke = {
-		always = no
+		hidden_trigger = {
+			always = no
+		}
 	}
 
 	on_granted = {
@@ -16899,7 +17202,9 @@ artifice_invention_steel_tracking = {
 	}
 
 	can_revoke = {
-		always = no
+		hidden_trigger = {
+			always = no
+		}
 	}
 
 	on_granted = {
@@ -16948,6 +17253,9 @@ artifice_invention_memory_storage = {
 		NOT = {
 			has_country_modifier = mechanim_administration
 		}
+		capital_scope = {
+			continent = oceania
+		}
 	}
 
 	can_select = {
@@ -16956,7 +17264,9 @@ artifice_invention_memory_storage = {
 	}
 
 	can_revoke = {
-		always = no
+		hidden_trigger = {
+			always = no
+		}
 	}
 
 	on_granted = {
@@ -17004,6 +17314,9 @@ artifice_invention_mechanim_deconstructor = {
 		has_country_flag = unlocked_artifice_invention_mechanim_deconstructor
 		NOT = {
 			has_country_modifier = mechanim_administration
+			capital_scope = {
+				continent = oceania
+			}
 		}
 	}
 
@@ -17013,7 +17326,9 @@ artifice_invention_mechanim_deconstructor = {
 	}
 
 	can_revoke = {
-		always = no
+		hidden_trigger = {
+			always = no
+		}
 	}
 
 	on_granted = {
@@ -17069,11 +17384,15 @@ artifice_invention_head_long_range = {
 	}
 
 	can_revoke = {
-		always = no
+		hidden_trigger = {
+			always = no
+		}
 	}
 
 	on_granted = {
-		
+		hidden_effect = {
+			set_country_flag = artifice_has_head_selected
+		}
 	}
 
 	on_revoked = {
@@ -17115,11 +17434,15 @@ artifice_invention_head_war_craved = {
 	}
 
 	can_revoke = {
-		always = no
+		hidden_trigger = {
+			always = no
+		}
 	}
 
 	on_granted = {
-		
+		hidden_effect = {
+			set_country_flag = artifice_has_head_selected
+		}
 	}
 
 	on_revoked = {
@@ -17161,11 +17484,15 @@ artifice_invention_head_human_like = {
 	}
 
 	can_revoke = {
-		always = no
+		hidden_trigger = {
+			always = no
+		}
 	}
 
 	on_granted = {
-		
+		hidden_effect = {
+			set_country_flag = artifice_has_head_selected
+		}
 	}
 
 	on_revoked = {
@@ -17207,11 +17534,15 @@ artifice_invention_head_adm_oversight = {
 	}
 
 	can_revoke = {
-		always = no
+		hidden_trigger = {
+			always = no
+		}
 	}
 
 	on_granted = {
-		
+		hidden_effect = {
+			set_country_flag = artifice_has_head_selected
+		}
 	}
 
 	on_revoked = {
@@ -17254,10 +17585,15 @@ artifice_invention_torso_self_repair = {
 	}
 
 	can_revoke = {
-		always = no
+		hidden_trigger = {
+			always = no
+		}
 	}
 
 	on_granted = {
+		hidden_effect = {
+			set_country_flag = artifice_has_torso_selected
+		}
 		#custom tooltip RISE!
 	}
 
@@ -17300,11 +17636,15 @@ artifice_invention_torso_war_craved = {
 	}
 
 	can_revoke = {
-		always = no
+		hidden_trigger = {
+			always = no
+		}
 	}
 
 	on_granted = {
-		
+		hidden_effect = {
+			set_country_flag = artifice_has_torso_selected
+		}
 	}
 
 	on_revoked = {
@@ -17346,11 +17686,15 @@ artifice_invention_torso_container_part = {
 	}
 
 	can_revoke = {
-		always = no
+		hidden_trigger = {
+			always = no
+		}
 	}
 
 	on_granted = {
-		
+		hidden_effect = {
+			set_country_flag = artifice_has_torso_selected
+		}
 	}
 
 	on_revoked = {
@@ -17392,11 +17736,15 @@ artifice_invention_torso_war_machine = {
 	}
 
 	can_revoke = {
-		always = no
+		hidden_trigger = {
+			always = no
+		}
 	}
 
 	on_granted = {
-		
+		hidden_effect = {
+			set_country_flag = artifice_has_torso_selected
+		}
 	}
 
 	on_revoked = {
@@ -17439,11 +17787,15 @@ artifice_invention_chassis_heavy = {
 	}
 
 	can_revoke = {
-		always = no
+		hidden_trigger = {
+			always = no
+		}
 	}
 
 	on_granted = {
-		
+		hidden_effect = {
+			set_country_flag = artifice_has_chassis_selected
+		}
 	}
 
 	on_revoked = {
@@ -17485,11 +17837,15 @@ artifice_invention_chassis_light = {
 	}
 
 	can_revoke = {
-		always = no
+		hidden_trigger = {
+			always = no
+		}
 	}
 
 	on_granted = {
-		
+		hidden_effect = {
+			set_country_flag = artifice_has_chassis_selected
+		}
 	}
 
 	on_revoked = {
@@ -17531,10 +17887,15 @@ artifice_invention_chassis_waterproof = {
 	}
 
 	can_revoke = {
-		always = no
+		hidden_trigger = {
+			always = no
+		}
 	}
 
 	on_granted = {
+		hidden_effect = {
+			set_country_flag = artifice_has_chassis_selected
+		}
 		add_country_modifier = {
 			name = mechanim_chassis_waterproof_modifier
 			duration = -1
@@ -17580,11 +17941,15 @@ artifice_invention_chassis_soarer_struts = {
 	}
 
 	can_revoke = {
-		always = no
+		hidden_trigger = {
+			always = no
+		}
 	}
 
 	on_granted = {
-		
+		hidden_effect = {
+			set_country_flag = artifice_has_chassis_selected
+		}
 	}
 
 	on_revoked = {
@@ -17628,11 +17993,15 @@ artifice_invention_arms_dual_pair = {
 	}
 
 	can_revoke = {
-		always = no
+		hidden_trigger = {
+			always = no
+		}
 	}
 
 	on_granted = {
-		
+		hidden_effect = {
+			set_country_flag = artifice_has_arms_selected
+		}
 	}
 
 	on_revoked = {
@@ -17674,11 +18043,15 @@ artifice_invention_arms_stabilizer = {
 	}
 
 	can_revoke = {
-		always = no
+		hidden_trigger = {
+			always = no
+		}
 	}
 
 	on_granted = {
-		
+		hidden_effect = {
+			set_country_flag = artifice_has_arms_selected
+		}
 	}
 
 	on_revoked = {
@@ -17720,11 +18093,15 @@ artifice_invention_arms_construction = {
 	}
 
 	can_revoke = {
-		always = no
+		hidden_trigger = {
+			always = no
+		}
 	}
 
 	on_granted = {
-		
+		hidden_effect = {
+			set_country_flag = artifice_has_arms_selected
+		}
 	}
 
 	on_revoked = {
@@ -17766,11 +18143,15 @@ artifice_invention_arms_sonic_firearm = {
 	}
 
 	can_revoke = {
-		always = no
+		hidden_trigger = {
+			always = no
+		}
 	}
 
 	on_granted = {
-		
+		hidden_effect = {
+			set_country_flag = artifice_has_arms_selected
+		}
 	}
 
 	on_revoked = {
@@ -17813,11 +18194,15 @@ artifice_invention_legs_quadripedal = {
 	}
 
 	can_revoke = {
-		always = no
+		hidden_trigger = {
+			always = no
+		}
 	}
 
 	on_granted = {
-		
+		hidden_effect = {
+			set_country_flag = artifice_has_legs_selected
+		}
 	}
 
 	on_revoked = {
@@ -17859,11 +18244,15 @@ artifice_invention_legs_bipedal = {
 	}
 
 	can_revoke = {
-		always = no
+		hidden_trigger = {
+			always = no
+		}
 	}
 
 	on_granted = {
-		
+		hidden_effect = {
+			set_country_flag = artifice_has_legs_selected
+		}
 	}
 
 	on_revoked = {
@@ -17905,11 +18294,15 @@ artifice_invention_legs_octipedal = {
 	}
 
 	can_revoke = {
-		always = no
+		hidden_trigger = {
+			always = no
+		}
 	}
 
 	on_granted = {
-		
+		hidden_effect = {
+			set_country_flag = artifice_has_legs_selected
+		}
 	}
 
 	on_revoked = {
@@ -17951,11 +18344,15 @@ artifice_invention_legs_trailblazer = {
 	}
 
 	can_revoke = {
-		always = no
+		hidden_trigger = {
+			always = no
+		}
 	}
 
 	on_granted = {
-		
+		hidden_effect = {
+			set_country_flag = artifice_has_legs_selected
+		}
 	}
 
 	on_revoked = {
@@ -18000,7 +18397,9 @@ artifice_invention_mech_steel_detector = {
 	}
 
 	can_revoke = {
-		always = no
+		hidden_trigger = {
+			always = no
+		}
 	}
 
 	on_granted = {
@@ -18055,7 +18454,9 @@ artifice_invention_mech_reawakening_procedure = {
 	}
 
 	can_revoke = {
-		always = no
+		hidden_trigger = {
+			always = no
+		}
 	}
 
 	on_granted = {
@@ -18110,7 +18511,9 @@ artifice_invention_mech_building_plates = {
 	}
 
 	can_revoke = {
-		always = no
+		hidden_trigger = {
+			always = no
+		}
 	}
 
 	on_granted = {
@@ -18165,7 +18568,9 @@ artifice_invention_mech_terrain_specialization = {
 	}
 
 	can_revoke = {
-		always = no
+		hidden_trigger = {
+			always = no
+		}
 	}
 
 	on_granted = {
@@ -18211,7 +18616,7 @@ artifice_invention_mech_lava_cell = {
 
 	is_valid = {
 		has_country_flag = unlocked_artifice_invention_mech_terrain_specialization
-		has_country_modifier = mechanim_administration
+		has_country_modifier = mechanim_military
 	}
 
 	can_select = {
@@ -18220,7 +18625,9 @@ artifice_invention_mech_lava_cell = {
 	}
 
 	can_revoke = {
-		always = no
+		hidden_trigger = {
+			always = no
+		}
 	}
 
 	on_granted = {
@@ -18266,7 +18673,7 @@ artifice_invention_mech_fireproof_plating = {
 
 	is_valid = {
 		has_country_flag = unlocked_artifice_invention_mech_fireproof_plating
-		has_country_modifier = mechanim_administration
+		has_country_modifier = mechanim_military
 	}
 
 	can_select = {
@@ -18275,7 +18682,9 @@ artifice_invention_mech_fireproof_plating = {
 	}
 
 	can_revoke = {
-		always = no
+		hidden_trigger = {
+			always = no
+		}
 	}
 
 	on_granted = {
@@ -18321,7 +18730,7 @@ artifice_invention_mech_pillar_scouts = {
 
 	is_valid = {
 		has_country_flag = unlocked_artifice_invention_mech_pillar_scouts
-		has_country_modifier = mechanim_administration
+		has_country_modifier = mechanim_military
 	}
 
 	can_select = {
@@ -18330,7 +18739,9 @@ artifice_invention_mech_pillar_scouts = {
 	}
 
 	can_revoke = {
-		always = no
+		hidden_trigger = {
+			always = no
+		}
 	}
 
 	on_granted = {

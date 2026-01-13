@@ -12467,6 +12467,43 @@ on_four_year_pulse_4 = {
 			value = 100
 		}
 	}
+	random_list = {
+		2 = {
+			trigger = {
+				has_estate_privilege = artifice_invention_crop_enlarge
+			}
+			country_event = {
+				id = insyaa_flavour.52
+			}
+		}
+		2 = {
+			trigger = {
+				has_estate_privilege = artifice_invention_tgs_farmland
+			}
+			country_event = {
+				id = insyaa_flavour.52
+			}
+		}
+		1 = {
+			trigger = {
+				has_estate_privilege = artifice_invention_animal_gene
+			}
+			country_event = {
+				id = insyaa_flavour.53
+			}
+		}
+		2 = {
+			trigger = {
+				has_estate_privilege = artifice_invention_tgs_livestock
+			}
+			country_event = {
+				id = insyaa_flavour.53
+			}
+		}
+		10 = {
+
+		}
+	}
 }
 
 on_five_year_pulse = {
@@ -21516,7 +21553,8 @@ on_trade_good_changed = {
 				has_province_modifier = copperlord_copper
 				has_province_modifier = gov_vg_efficiency
 				has_province_modifier = bloodwine_temple_wine
-				
+				has_province_modifier = artifice_crop_enlarge_modifier
+				has_province_modifier = artifice_animal_gene_modifier
 			}
 		}
 		remove_province_modifier = wine_bonus_prod
@@ -21542,6 +21580,8 @@ on_trade_good_changed = {
 		remove_province_modifier = copperlord_copper
 		remove_province_modifier = gov_vg_efficiency
 		remove_province_modifier = bloodwine_temple_wine
+		remove_province_modifier = artifice_crop_enlarge_modifier
+		remove_province_modifier = artifice_animal_gene_modifier
 	}
 	if = {
 		limit = {
@@ -21667,6 +21707,39 @@ on_trade_good_changed = {
 				name = artifice_growth_beans
 				duration = -1
 				hidden = yes
+			}
+		}
+		if = {
+			limit = {
+				owner = {
+					has_estate_privilege = artifice_invention_crop_enlarge
+				}
+				OR = {
+					trade_goods = fungi
+					trade_goods = grain
+					trade_goods = serpentbloom
+					trade_goods = wine
+				}
+			}
+			add_province_modifier = {
+				name = artifice_crop_enlarge_modifier
+				duration = -1
+			}
+		}
+		if = {
+			limit = {
+				owner = {
+					has_estate_privilege = artifice_invention_animal_gene
+				}
+				OR = {
+					trade_goods = livestock
+					trade_goods = fur
+					trade_goods = fish
+				}
+			}
+			add_province_modifier = {
+				name = artifice_animal_gene_modifier
+				duration = -1
 			}
 		}
 		if = {

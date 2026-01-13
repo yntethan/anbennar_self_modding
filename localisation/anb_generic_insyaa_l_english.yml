@@ -39,8 +39,185 @@
   insyaa_flavour.5.d:0 "What started off as a military outpost to prevent the resurgence of the termite colony in the megapolis has quickly become a bustling settlement, filled with new colonists seeking to make use of the protection from the elements and hinuifauna that the mound naturally provides. These incoming colonists have transitioned into life in the mound remarkably well, building rudimentary buildings within the mound's central cavity and even taking over management of the termite's abandoned fungal farms to sustain the quickly growing colony. \n\nColonists living in the mound have discovered that the material of which the mound is made has various beneficial properties. The material, mostly composed of a mix of termite saliva, fungal resin, soil, and feces, has self-repairing properties that allow the material to stiffen under stress. This material is clearly the reason the mound has been able to reach such gargantuan heights without collapsing in on itself. The fungal resin mixed into the mound’s material appears to have thermally conductive properties, promoting airflow within the mound. The termites are truly far greater engineers than we ever could have imagined. \n\nRegarding said termites, small rump colonies continue to survive in the dark corners of the megapolis, sometimes coming into conflict with the settlers living within the mounds. With the sheer size of the mound, it will likely take years to fully exterminate the vermin from their old home. In due time though, the mound will finally be ours and ours alone."
   insyaa_flavour.5.a:0 "The fruits of conquest are sweet indeed."
 
+  insyaa_flavour.50.t: "The Art of Kauga Carving"
+  insyaa_flavour.50.d: "      Perhaps never before has the gravity of creation sat so heavily within our hands. To imbue a Mechanim with a Kauga is to etch a soul into existence; it is a grave responsibility to breathe life into a child with one’s own sculpting. One wrong hammer blow– one errant slip– and the soul is altered irrevocably.\n     And so, we have agonized over every chip and chisel, burning the midnight oil so that we may meet our children that much faster. We have made many first and second and thirty-second drafts, trying to perfect their hearts. We have cursed our own clumsy hands.\n    But now, at long last, they stir, and take their first wobbly steps into the world."
+  insyaa_flavour.50.a: "May they know boundless joy."
+  insyaa_flavour.51.t: "Prototypes Manufactured!"
+  insyaa_flavour.51.d: "      The fabrication of automatons is no easy endeavor. The fever of industry demands sacrifice and diligence. Everything from raw ore to kitchen spoons found their way into our smelters, and the roaring clang of hammers resounded against the delicate “tinks” of finesmiths until, at last, the fruits of our labor grew ripe.\n     From our factories sputter forth the first experimental frames– children of molten scrap and salvage, with tong-hands and gutter-brows. The first cogs of an indefatigable industrial machine, but far from the last."
+  insyaa_flavour.51.a: "Continue iterating. They’ll now help build the next generation."
+ 
+  insyaa_flavour.52.t: "TODO"
+  insyaa_flavour.52.d: "TO DO?"
+  insyaa_flavour.52.a: "TO DO!"
+  insyaa_flavour.52.1tt: "Every owned province producing §YGrain§!, §YWine§!, §YFungi§! or §YSerpentbloom§! gets §R25§! devastation and you get §G25§! gold for every affected province."
+  insyaa_flavour.52.2tt: "Every owned province producing §YGrain§!, §YWine§!, §YFungi§!, §YSerpentbloom§!, §YCoffe§!, §YCocoa§!, §YTobacco§!, §YCloves§!, §YSpices§! or §YSugar§! gets §R25§! devastation and you get §G25§! gold for every affected province."
+
+  insyaa_flavour.53.t: "TODO"
+  insyaa_flavour.53.d: "TO DO?"
+  insyaa_flavour.53.a: "TO DO!"
+  insyaa_flavour.53.tt: "Every owned province producing §YLivestock§!, §YFur§! or §YFish§! gets §R25§! devastation and you get §G25§! gold for every affected province."
+#Inventions
   insyaa_flavour.100.t: "TODO"
   insyaa_flavour.100.d: "TO DO?"
-  insyaa_flavour.100.a: "TO DO!"
+
+  insyaa_flavour.101.t: "TODO"
+  insyaa_flavour.101.d: "TO DO?"
+
+  insyaa_flavour.102.t: "TODO"
+  insyaa_flavour.102.d: "TO DO?"
+
+  insyaa_flavour.103.t: "TODO"
+  insyaa_flavour.103.d: "TO DO?"
+
+  insyaa_flavour.104.t: "TODO"
+  insyaa_flavour.104.d: "TO DO?"
+
+  insyaa_flavour.105.t: "TODO"
+  insyaa_flavour.105.d: "TO DO?"
+
+  insyaa_flavour.106.t: "TODO"
+  insyaa_flavour.106.d: "TO DO?"
+
+  insyaa_flavour.107.t: "TODO"
+  insyaa_flavour.107.d: "TO DO?"
+
+  insyaa_flavour.108.t: "TODO"
+  insyaa_flavour.108.d: "TO DO?"
+
+  insyaa_flavour.109.t: "TODO"
+  insyaa_flavour.109.d: "TO DO?"
+
+  insyaa_flavour.111.t: "TODO"
+  insyaa_flavour.111.d: "TO DO?"
+
+  insyaa_flavour.112.t: "TODO"
+  insyaa_flavour.112.d: "TO DO?"
+
+  insyaa_flavour.113.t: "TODO"
+  insyaa_flavour.113.d: "TO DO?"
+
+  insyaa_flavour.114.t: "TODO"
+  insyaa_flavour.114.d: "TO DO?"
+
+  insyaa_flavour.115.t: "TODO"
+  insyaa_flavour.115.d: "TO DO?"
+
+  insyaa_flavour.116.t: "TODO"
+  insyaa_flavour.116.d: "TO DO?"
+
+  insyaa_flavour.117.t: "TODO"
+  insyaa_flavour.117.d: "TO DO?"
+
+  insyaa_flavour.118.t: "TODO"
+  insyaa_flavour.118.d: "TO DO?"
+
+  insyaa_flavour.119.t: "TODO"
+  insyaa_flavour.119.d: "TO DO?"
+
+  insyaa_flavour.120.t: "TODO"
+  insyaa_flavour.120.d: "TO DO?"
+
+  insyaa_flavour.121.t: "TODO"
+  insyaa_flavour.121.d: "TO DO?"
+
+  insyaa_flavour.122.t: "TODO"
+  insyaa_flavour.122.d: "TO DO?"
+
+  insyaa_flavour.123.t: "TODO"
+  insyaa_flavour.123.d: "TO DO?"
+
+  insyaa_flavour.124.t: "TODO"
+  insyaa_flavour.124.d: "TO DO?"
+
+  insyaa_flavour.125.t: "TODO"
+  insyaa_flavour.125.d: "TO DO?"
+
+  insyaa_flavour.126.t: "TODO"
+  insyaa_flavour.126.d: "TO DO?"
+
+  insyaa_flavour.127.t: "TODO"
+  insyaa_flavour.127.d: "TO DO?"
+
+  insyaa_flavour.128.t: "TODO"
+  insyaa_flavour.128.d: "TO DO?"
+
+  insyaa_flavour.129.t: "TODO"
+  insyaa_flavour.129.d: "TO DO?"
+
+  insyaa_flavour.130.t: "TODO"
+  insyaa_flavour.130.d: "TO DO?"
+
+  insyaa_flavour.131.t: "TODO"
+  insyaa_flavour.131.d: "TO DO?"
+
+  insyaa_flavour.132.t: "TODO"
+  insyaa_flavour.132.d: "TO DO?"
+
+  insyaa_flavour.133.t: "TODO"
+  insyaa_flavour.133.d: "TO DO?"
+
+#Mechanim Body Parts
+  insyaa_flavour.134.t: "TODO"
+  insyaa_flavour.134.d: "TO DO?"
+  insyaa_flavour.134.a: "NEW BODY PAAAARTTTTTTTTTT TODO!"
+
+  insyaa_flavour.135.t: "TODO"
+  insyaa_flavour.135.d: "TO DO?"
+
+  insyaa_flavour.136.t: "TODO"
+  insyaa_flavour.136.d: "TO DO?"
+
+  insyaa_flavour.137.t: "TODO"
+  insyaa_flavour.137.d: "TO DO?"
+
+  insyaa_flavour.138.t: "TODO"
+  insyaa_flavour.138.d: "TO DO?"
+
+  insyaa_flavour.139.t: "TODO"
+  insyaa_flavour.139.d: "TO DO?"
+
+  insyaa_flavour.140.t: "TODO"
+  insyaa_flavour.140.d: "TO DO?"
+
+  insyaa_flavour.141.t: "TODO"
+  insyaa_flavour.141.d: "TO DO?"
+
+  insyaa_flavour.142.t: "TODO"
+  insyaa_flavour.142.d: "TO DO?"
+
+  insyaa_flavour.143.t: "TODO"
+  insyaa_flavour.143.d: "TO DO?"
+
+  insyaa_flavour.144.t: "TODO"
+  insyaa_flavour.144.d: "TO DO?"
+
+  insyaa_flavour.145.t: "TODO"
+  insyaa_flavour.145.d: "TO DO?"
+
+  insyaa_flavour.146.t: "TODO"
+  insyaa_flavour.146.d: "TO DO?"
+
+  insyaa_flavour.147.t: "TODO"
+  insyaa_flavour.147.d: "TO DO?"
+
+  insyaa_flavour.148.t: "TODO"
+  insyaa_flavour.148.d: "TO DO?"
+
+  insyaa_flavour.149.t: "TODO"
+  insyaa_flavour.149.d: "TO DO?"
+
+  insyaa_flavour.150.t: "TODO"
+  insyaa_flavour.150.d: "TO DO?"
+
+  insyaa_flavour.151.t: "TODO"
+  insyaa_flavour.151.d: "TO DO?"
+
+  insyaa_flavour.152.t: "TODO"
+  insyaa_flavour.152.d: "TO DO?"
+
+  insyaa_flavour.153.t: "TODO"
+  insyaa_flavour.153.d: "TO DO?"
+
+
 
 
