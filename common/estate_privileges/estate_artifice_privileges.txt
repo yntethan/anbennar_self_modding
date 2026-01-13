@@ -44,6 +44,13 @@ estate_artificers_organization_international_gommo = {
 	}
 	can_select = {
 		if = {
+			limit = { has_country_flag = artifice_no_base_privileges }
+			custom_trigger_tooltip = {
+				tooltip = artifice_no_base_privileges.tt
+				always = no
+			}
+		}
+		if = {
 			limit = { has_artificers_organization_privilege = yes }
 			
 			NOT = {
@@ -161,6 +168,13 @@ estate_artificers_organization_state = {
 		NOT = { has_country_flag = artificers_regular_organization_locked }
 	}
 	can_select = {
+		if = {
+			limit = { has_country_flag = artifice_no_privileges }
+			custom_trigger_tooltip = {
+				tooltip = artifice_no_privileges.tt
+				always = no
+			}
+		}
 		if = {
 			limit = { has_artificers_organization_privilege = yes }
 			
@@ -289,6 +303,13 @@ estate_artificers_organization_independent_unions = {
 	}
 	can_select = {
 		if = {
+			limit = { has_country_flag = artifice_no_base_privileges }
+			custom_trigger_tooltip = {
+				tooltip = artifice_no_base_privileges.tt
+				always = no
+			}
+		}
+		if = {
 			limit = { has_artificers_organization_privilege = yes }
 			NOT = {
 				estate_influence = {
@@ -388,6 +409,13 @@ estate_artificers_organization_ravelian_control = {
 	}
 	can_select = {
 		if = {
+			limit = { has_country_flag = artifice_no_base_privileges }
+			custom_trigger_tooltip = {
+				tooltip = artifice_no_base_privileges.tt
+				always = no
+			}
+		}
+		if = {
 			limit = { has_artificers_organization_privilege = yes }
 			NOT = {
 				estate_influence = {
@@ -481,7 +509,7 @@ estate_artificers_organization_ravelian_control = {
 		factor = 5
 	}
 }
-estate_artificers_organization_pillar_expedition = {
+estate_artificers_organization_pillar_expedition = { #Fake organization not allowing for reaserch and will be swaped upon manufacturies
 	icon = privilege_promote_maratha_nobility
 	max_absolutism = -10
 	loyalty = 0.15
@@ -1254,6 +1282,13 @@ estate_artificers_monopoly_of_damestear = {
 		}
 	}
 	can_select = {
+		if = {
+			limit = { has_country_flag = artifice_no_privileges }
+			custom_trigger_tooltip = {
+				tooltip = artifice_no_privileges.tt
+				always = no
+			}
+		}
 		custom_trigger_tooltip = {
 			tooltip = unavailable_during_revolution_disaster
 			NOT = { has_disaster = revolution }
@@ -1351,6 +1386,13 @@ estate_artificers_monopoly_of_relics = {
 		}
 	}
 	can_select = {
+		if = {
+			limit = { has_country_flag = artifice_no_privileges }
+			custom_trigger_tooltip = {
+				tooltip = artifice_no_privileges.tt
+				always = no
+			}
+		}
 		custom_trigger_tooltip = {
 			tooltip = unavailable_during_revolution_disaster
 			NOT = { has_disaster = revolution }
@@ -1439,6 +1481,13 @@ estate_artificers_artificer_generals = {
 		
 	}
 	can_select = {
+		if = {
+			limit = { has_country_flag = artifice_no_privileges }
+			custom_trigger_tooltip = {
+				tooltip = artifice_no_privileges.tt
+				always = no
+			}
+		}
 	}
 	on_granted = {
 		enable_estate_action = {
@@ -1504,6 +1553,13 @@ estate_artificers_relic_fueled_artificery = {
 		NOT = { has_country_flag = gor_vazumbrog_limited_artificery_privileges }
 	}
 	can_select = {
+		if = {
+			limit = { has_country_flag = artifice_no_privileges }
+			custom_trigger_tooltip = {
+				tooltip = artifice_no_privileges.tt
+				always = no
+			}
+		}
 		custom_trigger_tooltip = {
 			tooltip = artifice_requires_artificery_only_mode_tt
 			has_country_flag = magic_artificery_artificery_only
@@ -1646,6 +1702,13 @@ estate_artificers_ravelian_emissaries = {
 		religion = ravelian
 	}
 	can_select = {
+		if = {
+			limit = { has_country_flag = artifice_no_privileges }
+			custom_trigger_tooltip = {
+				tooltip = artifice_no_privileges.tt
+				always = no
+			}
+		}
 		papal_influence = 20
 		num_of_cardinals = 1
 	}
@@ -1684,6 +1747,13 @@ estate_artificers_development_tools = {
 	is_valid = {
 	}
 	can_select = {
+		if = {
+			limit = { has_country_flag = artifice_no_privileges }
+			custom_trigger_tooltip = {
+				tooltip = artifice_no_privileges.tt
+				always = no
+			}
+		}
 		if = {
 			limit = {
 				has_country_flag = gor_vazumbrog_artificers_development_tools_available # unlocked by MT
@@ -1739,6 +1809,13 @@ estate_artificers_precursor_weapons = { #Not sure how you want this implemented
 	}
 
 	can_select = {
+		if = {
+			limit = { has_country_flag = artifice_no_privileges }
+			custom_trigger_tooltip = {
+				tooltip = artifice_no_privileges.tt
+				always = no
+			}
+		}
 		custom_trigger_tooltip = {
 			tooltip = artifice_requires_artificery_only_mode_tt
 			has_country_flag = magic_artificery_artificery_only
@@ -1962,6 +2039,13 @@ estate_artificers_ivory_tools = {
 		
 	}
 	can_select = {
+		if = {
+			limit = { has_country_flag = artifice_no_privileges }
+			custom_trigger_tooltip = {
+				tooltip = artifice_no_privileges.tt
+				always = no
+			}
+		}
 		num_of_owned_provinces_with = {
 			value = 2
 			trade_goods = ivory
@@ -2220,6 +2304,13 @@ estate_artificers_focus_on_artificer_units = {
 	}
 
 	can_select = {
+		if = {
+			limit = { has_country_flag = artifice_no_privileges }
+			custom_trigger_tooltip = {
+				tooltip = artifice_no_privileges.tt
+				always = no
+			}
+		}
 		custom_trigger_tooltip = {
 			tooltip = artifice_requires_artificery_only_mode_tt
 			has_country_flag = magic_artificery_artificery_only

@@ -31,7 +31,7 @@
  is_not_in_artificery_mode:0 "Is NOT in §YArtificery-Only§! artificery-magic mode"
  artificery_reset_mode_triggers:0 "Not locked in current artificery mode"
  no_artifice_research_tt:0 "We §Rcannot research§! and use §YArtificer Inventions§!."
- no_artifice_research_but_inventions_yes_tt:0 We §Rcannot research§!."
+ no_artifice_research_but_inventions_yes_tt:0 "We §Rcannot research§!."
  five_year_artifice_research_tt:0 "Artifice Research takes §Y5 years§!."
  ten_year_artifice_research_tt:0 "Artifice Research takes §Y10 years§!."
  fifteen_year_artifice_research_tt:0 "Artifice Research takes §Y15 years§!."

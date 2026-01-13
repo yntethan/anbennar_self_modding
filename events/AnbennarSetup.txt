@@ -1387,6 +1387,7 @@ country_event = {
 			set_country_flag = artificery_unlocked
 			set_country_flag = banned_magic
 			set_country_flag = artifice_no_research_yes_inventions
+			set_country_flag = artifice_no_privileges
 		}
 		else = {
 			set_country_flag = magic_artificery_mage_only

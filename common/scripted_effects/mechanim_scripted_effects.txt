@@ -11,6 +11,7 @@ mechanim_advancement_scripted_effect = {
 			}
 		}
 		set_country_flag = mechanim_doubled_dormancy
+		artifice_unlock_random_part_all_30 = yes
 	}
 	if = {
 		limit = {
@@ -26,6 +27,7 @@ mechanim_advancement_scripted_effect = {
 			}
 		}
 		set_country_flag = mechanim_free_permanent_damestear
+		artifice_unlock_random_part_all_30 = yes
 	}
 	if = {
 		limit = {
@@ -41,6 +43,7 @@ mechanim_advancement_scripted_effect = {
 			}
 		}
 		mission_reward_artifice_points_10 = yes
+		artifice_unlock_random_part_all_30 = yes
 	}
 	if = {
 		limit = {
@@ -56,6 +59,7 @@ mechanim_advancement_scripted_effect = {
 			}
 		}
 		set_country_flag = mechanim_free_feudalism
+		artifice_unlock_random_part_all_30 = yes
 	}
 	if = {
 		limit = {

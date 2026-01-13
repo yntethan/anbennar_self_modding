@@ -759,6 +759,19 @@ set_up_artifice_system = {
 		set_country_flag = artificery_choice
 	}
 	else_if = {
+		limit = {
+			has_estate_privilege = estate_artificers_organization_pillar_expedition
+			has_institution = manufactories
+			NOT = { has_country_flag = artificery_choice }
+		}
+		country_event = {
+			id = magic_artificery_setup.2
+		}	
+		set_country_flag = artificery_choice
+		clr_country_flag = artifice_no_research_yes_inventions
+		clr_country_flag = artifice_no_privileges
+	}
+	else_if = {
 		limit = { #you have no flags and are a spawnable
 			is_not_in_mage_mode = yes
 			is_not_in_mixed_mode = yes
@@ -6921,6 +6934,30 @@ artifice_unlock_random_part_legs = {
 				country_event = {
 					id = insyaa_flavour.153
 				}
+			}
+		}
+	}
+}
+artifice_unlock_random_part_all_30 = { #30% to get something
+	hidden_effect = {
+		random_list = {
+			6 = {
+				artifice_unlock_random_part_head = yes
+			}
+			6 = {
+				artifice_unlock_random_part_torso = yes
+			}
+			6 = {
+				artifice_unlock_random_part_chassis = yes
+			}
+			6 = {
+				artifice_unlock_random_part_arms = yes
+			}
+			6 = {
+				artifice_unlock_random_part_legs = yes
+			}
+			70 = {
+
 			}
 		}
 	}
