@@ -2245,6 +2245,11 @@ defined_text = {
 			has_estate_privilege = artifice_invention_head_adm_oversight
 		}
 	}
+	text = {
+		localisation_key = insyaa_invention_head_menu_loc_empty
+		trigger = {
+		}
+	}
 }
 defined_text = {
 	name = insyaa_invention_torso_menu_loc
@@ -2272,6 +2277,11 @@ defined_text = {
 		localisation_key = artifice_invention_torso_container_part
 		trigger = {
 			has_estate_privilege = artifice_invention_torso_container_part
+		}
+	}
+	text = {
+		localisation_key = insyaa_invention_torso_menu_loc_empty
+		trigger = {
 		}
 	}
 }
@@ -2303,6 +2313,11 @@ defined_text = {
 			has_estate_privilege = artifice_invention_chassis_soarer_struts
 		}
 	}
+	text = {
+		localisation_key = insyaa_invention_chassis_menu_loc_empty
+		trigger = {
+		}
+	}
 }
 defined_text = {
 	name = insyaa_invention_arms_menu_loc
@@ -2332,9 +2347,14 @@ defined_text = {
 			has_estate_privilege = artifice_invention_arms_sonic_firearm
 		}
 	}
+	text = {
+		localisation_key = insyaa_invention_arms_menu_loc_empty
+		trigger = {
+		}
+	}
 }
 defined_text = {
-	name = insyaa_invention_arms_menu_loc
+	name = insyaa_invention_legs_menu_loc
 	random = no
 	
 	text = {
@@ -2359,6 +2379,11 @@ defined_text = {
 		localisation_key = artifice_invention_legs_trailblazer
 		trigger = {
 			has_estate_privilege = artifice_invention_legs_trailblazer
+		}
+	}
+	text = {
+		localisation_key = insyaa_invention_head_legs_loc_empty
+		trigger = {
 		}
 	}
 }

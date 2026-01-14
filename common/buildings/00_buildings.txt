@@ -3032,6 +3032,7 @@ wharf = {
 	}
 
 	on_destroyed = {
+		on_destroyed_manufactory_effect = yes
 		on_production_manufactory_destroyed_effect = yes
 		remove_development_from_building = {
 			building = manufactory
@@ -3171,6 +3172,7 @@ weapons = {
 	}
 
 	on_destroyed = {
+		on_destroyed_manufactory_effect = yes
 		on_production_manufactory_destroyed_effect = yes
 		remove_development_from_building = {
 			building = manufactory
@@ -3273,6 +3275,7 @@ textile = {
 	}
 
 	on_destroyed = {
+		on_destroyed_manufactory_effect = yes
 		on_production_manufactory_destroyed_effect = yes
 		remove_development_from_building = {
 			building = manufactory
@@ -3363,6 +3366,7 @@ plantations = {
 	}
 
 	on_destroyed = {
+		on_destroyed_manufactory_effect = yes
 		on_production_manufactory_destroyed_effect = yes
 		remove_development_from_building = {
 			building = manufactory
@@ -3473,6 +3477,7 @@ tradecompany = {
 	}
 
 	on_destroyed = {
+		on_destroyed_manufactory_effect = yes
 		on_production_manufactory_destroyed_effect = yes
 		remove_development_from_building = {
 			building = manufactory
@@ -3630,6 +3635,7 @@ farm_estate = {
 	}
 
 	on_destroyed = {
+		on_destroyed_manufactory_effect = yes
 		on_production_manufactory_destroyed_effect = yes
 		remove_development_from_building = {
 			building = manufactory
@@ -3768,6 +3774,7 @@ mills = {
 		}
 	}
 	on_destroyed = {
+		on_destroyed_manufactory_effect = yes
 		on_production_manufactory_destroyed_effect = yes
 		remove_development_from_building = {
 			building = manufactory
@@ -3857,6 +3864,7 @@ furnace = {
 	}
 
 	on_destroyed = {
+		on_destroyed_manufactory_effect = yes
 		remove_development_from_building = {
 			building = manufactory
 			type = production
@@ -3944,6 +3952,7 @@ ramparts = {
 	}
 
 	on_destroyed = { #1.35
+		on_destroyed_manufactory_effect = yes
 		remove_dev_from_building = {
 			building = manufactory 
 			type = manpower 
@@ -4102,6 +4111,7 @@ soldier_households = {
 	}
 
 	on_destroyed = {
+		on_destroyed_manufactory_effect = yes
 		remove_development_from_building = {
 			building = manufactory
 			type = production
@@ -4246,6 +4256,7 @@ impressment_offices = {
 		on_built_manufactory_effect = yes
 	}
 	on_destroyed = {
+		on_destroyed_manufactory_effect = yes
 		remove_development_from_building = {
 			building = impressment_offices
 			type = manpower
@@ -4389,6 +4400,7 @@ state_house = {
 		}
 	}
 	on_destroyed = {
+		on_destroyed_manufactory_effect = yes
 		remove_development_from_building = {
 			building = state_house
 			type = tax
@@ -4654,6 +4666,7 @@ mage_tower = {
 		umbral_fog_apply = yes #umbral covenant
 	}
 	on_destroyed = {
+		on_destroyed_manufactory_effect = yes
 		if = {
 			limit = { has_province_modifier = U10_containment_array }
 			remove_province_modifier = U10_containment_array
@@ -4905,6 +4918,7 @@ automatory = {
 		on_built_manufactory_effect = yes
 	}
 	on_destroyed = {
+		on_destroyed_manufactory_effect = yes
 		if = {
 			limit = { FROM = { has_reform = kai_diligent_bureucracy } }
 			anb_manufactory_discount_remove = yes

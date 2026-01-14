@@ -1904,6 +1904,7 @@ artificery_locked_artificery_mode = {
 				has_government_attribute = is_technocracy #technocracies are locked to artificery_only
 				NOT = { is_or_was_tag = { tag = I12 } } #orlghelovar is mixed
 			}
+			has_country_modifier = mechanim_administration
 		}
 	}
 }

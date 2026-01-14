@@ -4218,6 +4218,12 @@ on_siege_won_province = {
 			}
 		}
 	}
+	if = {
+		limit = {
+			has_province_modifier = artifice_seed_siege_modifier
+		}
+		remove_province_modifier = artifice_seed_siege_modifier
+	}
 }
 
 # province
@@ -21555,6 +21561,9 @@ on_trade_good_changed = {
 				has_province_modifier = bloodwine_temple_wine
 				has_province_modifier = artifice_crop_enlarge_modifier
 				has_province_modifier = artifice_animal_gene_modifier
+				has_province_modifier = artifice_tgs_farmland2_modifier
+				has_province_modifier = artifice_tgs_farmland_modifier
+				has_province_modifier = artifice_tgs_livestock_modifier
 			}
 		}
 		remove_province_modifier = wine_bonus_prod
@@ -21582,6 +21591,9 @@ on_trade_good_changed = {
 		remove_province_modifier = bloodwine_temple_wine
 		remove_province_modifier = artifice_crop_enlarge_modifier
 		remove_province_modifier = artifice_animal_gene_modifier
+		remove_province_modifier = artifice_tgs_farmland2_modifier
+		remove_province_modifier = artifice_tgs_farmland_modifier
+		remove_province_modifier = artifice_tgs_livestock_modifier
 	}
 	if = {
 		limit = {
@@ -21740,6 +21752,43 @@ on_trade_good_changed = {
 			add_province_modifier = {
 				name = artifice_animal_gene_modifier
 				duration = -1
+			}
+		}
+		if = {
+			limit = {
+				owner = {
+					has_estate_privilege = artifice_invention_tgs_livestock
+				}
+				OR = {
+					trade_goods = livestock
+					trade_goods = fur
+					trade_goods = fish
+				}
+			}
+			add_province_modifier = {
+				name = artifice_tgs_livestock_modifier
+				duration = -1
+			}
+		}
+		if = {
+			limit = {
+				owner = {
+					has_estate_privilege = artifice_invention_tgs_farmland
+				}
+				province_with_arable_goods = yes
+			}
+			if = {
+				limit = { has_manufactory_no_custom_tooltip_trigger = yes }
+				add_province_modifier = {
+					name = artifice_tgs_farmland2_modifier
+					duration = -1
+				}
+			}
+			else = {
+				add_province_modifier = {
+					name = artifice_tgs_farmland_modifier
+					duration = -1
+				}
 			}
 		}
 		if = {
@@ -25893,6 +25942,16 @@ on_barrage = { #ROOT - barraging country, FROM - barraged province
 			}
 		}
 		FROM = { ROOT = { evocation_0_fireball_effect = yes } }
+	}
+	if = {
+		limit = {
+			has_estate_privilege = artifice_invention_seed_siege
+		}
+		add_devastation = 50
+		add_province_modifier = {
+			name = artifice_seed_siege_modifier
+			duration = 255
+		}
 	}
 }
 

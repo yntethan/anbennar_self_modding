@@ -94,12 +94,19 @@
 
  artifice_invention_seed_siege: "Hinuiflora Seed Siege Weaponry"
  artifice_invention_seed_siege_desc: ""
+ artifice_invention_seed_siege.tt: "On barraging a fort, gain additional §G+20%§! assaulting damage and deal 50 devastation." #It should be probably be rewrited be
+ artifice_seed_siege_modifier: "Hinuiflora Seed Siege Weaponry"
 
  artifice_invention_tgs_farmland: "Titanoflora Gene Sequenced Farmland"
  artifice_invention_tgs_farmland_desc: ""
+ artifice_invention_tgs_farmland.tt: "Every owned province producing §YGrain§!, §YWine§!, §YSpices§!, §YTea§!, §YCoffe§!, §YCocoa§!, §YCotton§!, §YSugar§!, §YTobacco§!, §YCloves§!, §YIncense§!, §YTropical Wood§!, §YFungi§! or §YSerpentbloom§! gets '§YTitanoflora Gene Sequenced Farmland§!', giving the following effects:\nLocal Goods Produced Modifier §G+15%§!\nBonus is doubled in provinces with §YManufactory§!"
+ artifice_tgs_farmland_modifier: "Titanoflora Gene Sequenced Farmland"
+ artifice_tgs_farmland2_modifier: "Titanoflora Gene Sequenced Farmland"
 
  artifice_invention_tgs_livestock: "Titanoflora Gene Sequenced Livestock"
  artifice_invention_tgs_livestock_desc: ""
+ artifice_invention_tgs_livestock.tt: "Every owned province producing §YLivestock§!, §PFur§! or §MFish§! gets '§YAnimal Gene Sequencer§!', giving the following effects:\nLocal Development Cost §G-10%§!"
+ artifice_tgs_livestock_modifier: "Titanoflora Gene Sequenced Livestock"
 
  artifice_invention_titano_artif: "Titano-Growth Artificer Unit Augmentation"
  artifice_invention_titano_artif_desc: ""

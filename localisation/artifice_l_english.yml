@@ -511,10 +511,15 @@
  insyaa_invention_precursor_2_4_tt:0 ""
  #Mech Menu
  insyaa_invention_head_menu_tt:0 "[insyaa_invention_head_menu_loc]"
+ insyaa_invention_head_loc_empty:0 "Mechanim Head Menu"
  insyaa_invention_torso_menu_tt:0 "[insyaa_invention_torso_menu_loc]"
+ insyaa_invention_torso_loc_empty:0 "Mechanim Torso Menu"
  insyaa_invention_chassis_menu_tt:0 "[insyaa_invention_chassis_menu_loc]"
+ insyaa_invention_chassis_loc_empty:0 "Mechanim Chassis Menu"
  insyaa_invention_arms_menu_tt:0 "[insyaa_invention_arms_menu_loc]"
+ insyaa_invention_arms_loc_empty:0 "Mechanim Arms Menu"
  insyaa_invention_legs_menu_tt:0 "[insyaa_invention_legs_menu_loc]"
+ insyaa_invention_legs_loc_empty:0 "Mechanim Legs Menu"
  #Mech parts
  insyaa_invention_head_1_3_tt:0 ""
  insyaa_invention_head_2_3_tt:0 ""

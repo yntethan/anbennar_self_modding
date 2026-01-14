@@ -14387,7 +14387,9 @@ custom_button = {
 		}
 	}
 	trigger = {
-		has_country_flag = insyaa_invention_head_menu_unlocked
+		hidden_trigger = {
+			has_country_flag = insyaa_invention_head_menu_unlocked
+		}
 	}
 	effect = {
 		if = {
@@ -14768,7 +14770,9 @@ custom_button = {
 		}
 	}
 	trigger = {
-		has_country_flag = insyaa_invention_torso_menu_unlocked
+		hidden_trigger = {
+			has_country_flag = insyaa_invention_torso_menu_unlocked
+		}
 	}
 	effect = {
 		if = {
@@ -15149,7 +15153,9 @@ custom_button = {
 		}
 	}
 	trigger = {
-		has_country_flag = insyaa_invention_chassis_menu_unlocked
+		hidden_trigger = {
+			has_country_flag = insyaa_invention_chassis_menu_unlocked
+		}
 	}
 	effect = {
 		if = {
@@ -15530,7 +15536,9 @@ custom_button = {
 		}
 	}
 	trigger = {
-		has_country_flag = insyaa_invention_arms_menu_unlocked
+		hidden_trigger = {
+			has_country_flag = insyaa_invention_arms_menu_unlocked
+		}
 	}
 	effect = {
 		if = {
@@ -15911,7 +15919,9 @@ custom_button = {
 		}
 	}
 	trigger = {
-		has_country_flag = insyaa_invention_legs_menu_unlocked
+		hidden_trigger = {
+			has_country_flag = insyaa_invention_legs_menu_unlocked
+		}
 	}
 	effect = {
 		if = {
