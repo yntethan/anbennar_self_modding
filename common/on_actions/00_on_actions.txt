@@ -2845,6 +2845,7 @@ on_war_lost = {
 	
 
 	update_artifice_points = yes #needs to be last
+
 }
 
 on_main_war_lost = {
@@ -8502,6 +8503,8 @@ on_yearly_pulse = {
 		bulwar_flavour.158 #The death of Arantir Birzartanzuir
 
 		flavour_maranakavi.3
+		flavour_maranakavi.1000
+		flavour_maranakavi.1001
 	}
 	if = {
 		limit = { tag = R62 }
@@ -21603,6 +21606,27 @@ on_country_released = {
 		limit = { religion = fangaulan_pantheon }
 		fangaulan_pantheon_apply_holy_site_bonus = yes
 	}
+
+	#Maranakavi
+	if = {
+		limit = {
+			FROM = { tag = L40 }
+			FROM = { has_country_flag = L40_adoption_war_unlocked }
+		}
+		FROM = {
+			create_subject = {
+				subject = ROOT
+				subject_type = kizynakavi_subject
+			}
+		}
+		change_government_to_republic = yes
+		add_government_reform = kizynakavi_reform
+		if = {
+			limit = { NOT = { religion = nakavy_avo } }
+			FROM = { set_country_flag = force_converted }
+		 	change_religion = nakavy_avo
+		}
+	}
 }
 
 # ROOT = province, FROM = country
@@ -26419,6 +26443,23 @@ on_war_ended = { #ROOT - Winer FROM - Loser
 		country_event = {
 			id = caergaraen.2 #Judging The Guilty
 		}
+	}
+
+	if = {
+		limit = {
+			OR = {
+				AND = {
+					has_country_flag = adoption_war_primary_target
+					NOT = { is_in_war = { casus_belli = cb_adoption_war } }
+				}
+				AND = {
+					FROM = { has_country_flag = adoption_war_primary_target }
+					FROM = { NOT = { is_in_war = { casus_belli = cb_adoption_war } } }
+				}
+			}
+		}
+		clr_country_flag = adoption_war_primary_target
+		FROM = { clr_country_flag = adoption_war_primary_target }
 	}
 }
 

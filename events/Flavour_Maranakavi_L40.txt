@@ -211,6 +211,7 @@ country_event = {
 	
 	is_triggered_only = yes
 	trigger = {
+		tag = L40
 		has_country_flag = L40_land_of_the_free_active
 		L37 = {
 			any_owned_or_subject_province = {
@@ -629,34 +630,35 @@ country_event = {
 	is_triggered_only = yes
 	hidden = yes
 	trigger = {
-		NOT = { is_in_war = { casus_belli = cb_adoption_war } }
-	}
-
-	after = {
-		clr_country_flag = adoption_protection_flag
+		L40 = {
+			has_casus_belli = {
+				type = cb_adoption_war
+				target = ROOT
+			}
+		}
+		any_neighbor_country = {
+			OR = {
+				tag = L40
+				overlord = L40
+			}
+		}
+		OR = {
+			AND = {
+				L40 = { NOT = { has_country_flag = L40_better_adoption_flag } }
+				development = 150
+			}
+			AND = {
+				L40 = { has_country_flag = L40_better_adoption_flag }
+				development = 300
+			}
+		}
 	}
 
 	option = {
 		name = flavour_maranakavi.1000.a
-		every_province = {
-			limit = { has_province_flag = awaiting_adoption_papers_flag }
-			if = {
-				limit = {
-					is_capital = yes
-					owner = { NOT = { has_country_flag = adoption_protection_Flag } }
-				}
-				owner = {
-					L40 = {
-						create_subject = {
-							subject = PREV
-							subject_type = kizynakavi_subject
-						}
-					}
-					change_government_to_republic = yes
-					add_government_reform = kizynakavi_reform
-				}
-			}
-			clr_province_flag = awaiting_adoption_papers_flag
+		reverse_remove_casus_belli = {
+			target = L40
+			type = cb_adoption_war
 		}
 	}
 }
@@ -669,12 +671,36 @@ country_event = {
 	
 	is_triggered_only = yes
 	hidden = yes
+	trigger = {
+		any_neighbor_country = {
+			OR = {
+				tag = L40
+				overlord = L40
+			}
+		}
+		NOT = {
+			L40 = {
+				has_casus_belli = {
+					type = cb_adoption_war
+					target = ROOT
+				}
+			}
+		}
+		OR = {
+			NOT = { development = 150 }
+			AND = {
+				L40 = { has_country_flag = L40_better_adoption_flag }
+				NOT = { development = 300 }
+			}
+		}
+	}
 
 	option = {
 		name = flavour_maranakavi.1001.a
-		every_province = {
-			limit = { has_province_flag = awaiting_adoption_papers_flag }
-			clr_province_flag = awaiting_adoption_papers_flag
+		reverse_add_casus_belli = {
+			target = L40
+			type = cb_adoption_war
+			months = 4800
 		}
 	}
 }

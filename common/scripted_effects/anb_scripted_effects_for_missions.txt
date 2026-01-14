@@ -21361,14 +21361,3 @@ S61_upgrade_ways_of_war = {
     }
 }
 
-#Maranakavi
-L40_create_kizynakavi_effect = {
-	create_subject = {
-		subject = FROM
-		subject_type = kizynakavi_subject
-	}
-	FROM = {
-		change_government_to_republic = yes
-		add_government_reform = kizynakavi_reform
-	}
-}

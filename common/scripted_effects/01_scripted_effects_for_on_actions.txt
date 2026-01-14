@@ -6859,6 +6859,21 @@ on_war_declaration_effect = {
 		}
 		add_stability = -2
 	}
+
+	#Maranakavi
+	if = {
+		limit = { 
+			FROM = { is_in_war = { casus_belli = cb_adoption_war } }
+			OR = {
+				FROM = { NOT = { development = 150 } }
+				AND = {
+					L40 = { has_country_flag = L40_better_adoption_flag }
+					FROM = { NOT = { development = 300 } }
+				}
+			}
+		}
+		FROM = { set_country_flag = adoption_war_primary_target }
+	}
 }
 
 remove_all_age_of_discovery_modifiers = {
@@ -8819,6 +8834,36 @@ on_development_effect = {
 				ashhana_blood_curse_add_control_by_source = {
 					canvas_strength = 0.5
 				}
+			}
+		}
+	}
+
+	#Maranakavi
+	if = {
+		limit = {
+			owner = {
+				L40 = { 
+					has_casus_belli = {
+						type = cb_adoption_war
+						target = PREV
+					}
+				}
+			}
+			OR = {
+				AND = {
+					L40 = { NOT = { has_country_flag = L40_better_adoption_flag } }
+					owner = { development = 150 }
+				}
+				AND = {
+					L40 = { has_country_flag = L40_better_adoption_flag }
+					owner = { development = 300 }
+				}
+			}
+		}
+		owner = {
+			reverse_remove_casus_belli = {
+				target = L40
+				type = cb_adoption_war
 			}
 		}
 	}
@@ -14690,6 +14735,71 @@ on_province_owner_change_effect = {
 			every_owned_or_subject_province = {
 				limit = { has_province_modifier = L40_ananenas_orbit }
 				remove_province_modifier = L40_ananenas_orbit
+			}
+		}
+	}
+	if = {
+		limit = {
+			L40 = { has_country_flag = L40_adoption_war_unlocked }
+			NOT = {
+				owner = {
+					L40 = { 
+						has_casus_belli = {
+							type = cb_adoption_war
+							target = PREV
+						}
+					}
+				}
+			}
+			owner = {
+				any_neighbor_country = {
+					OR = {
+						tag = L40
+						overlord = { tag = L40 }
+					}
+				}
+			}
+			OR = {
+				NOT = { owner = { development = 150 } }
+				AND = {
+					L40 = { has_country_flag = L40_better_adoption_flag }
+					NOT = { owner = { development = 300 } }
+				}
+			}
+		}
+		owner = {
+			reverse_add_casus_belli = {
+				target = L40
+				type = cb_adoption_war
+				months = 4800
+			}
+		}
+	}
+	if = {
+		limit = {
+			owner = {
+				L40 = { 
+					has_casus_belli = {
+						type = cb_adoption_war
+						target = PREV
+					}
+				}
+			}
+			OR = {
+				AND = {
+					L40 = { NOT = { has_country_flag = L40_better_adoption_flag } }
+					owner = { development = 150 }
+				}
+				AND = {
+					L40 = { has_country_flag = L40_better_adoption_flag }
+					owner = { development = 300 }
+				}
+			}
+		}
+		owner = {
+			reverse_remove_casus_belli = {
+				target = L40
+				type = cb_adoption_war
 			}
 		}
 	}

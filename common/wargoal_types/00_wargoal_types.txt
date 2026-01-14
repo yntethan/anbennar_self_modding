@@ -6789,13 +6789,14 @@ umbral_war_for_soul = {
 	war_name = WAR_FOR_SOUL_OF_WORLD
 }
 
+#Adoption War
 adoption_war = {
 	type = take_capital
 	
 	attacker = {
 		badboy_factor = 1
 		prestige_factor = 1
-		peace_cost_factor = 1
+		peace_cost_factor = 0.5
 
 		allowed_provinces_are_eligible = yes
 		allowed_provinces = {
@@ -6803,6 +6804,8 @@ adoption_war = {
 			OR = {
 				is_claim = ROOT
 				ROOT = { any_subject_country = { is_claim = PREV_PREV } }
+				is_core = ROOT
+				ROOT = { any_subject_country = { is_core = PREV_PREV } }
 			}
 		}
 
@@ -6811,7 +6814,10 @@ adoption_war = {
 			po_release_annexed
 			po_return_cores
 			po_permit_safe_passage
+			po_redraw_familial_influence
 			po_gold
+			po_annul_treaties
+			po_concede_defeat
 			po_demand_provinces
 		}
 	}

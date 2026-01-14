@@ -42,14 +42,29 @@ po_adopt = {
 	}
 	is_allowed = { # Defaults to equivalent of "always = yes"
 		FROM = { capital_scope = { controlled_by = THIS } }
-		if = {
-			limit = { has_country_flag = L40_better_adoption_flag }
-			FROM = { NOT = { development = 300 } }
+		OR = {
+			AND = {
+				has_country_flag = L40_better_adoption_flag
+				FROM = { NOT = { development = 300 } }
+			}
+			FROM = { NOT = { development = 150 } }
+			FROM = { has_country_flag = adoption_war_primary_target }
 		}
-		else = { FROM = { NOT = { development = 150 } } }
 	}
 	effect = { # Defaults to empty effect (which makes error log entry but is safe)
-		L40_create_kizynakavi_effect = yes
+		create_subject = {
+			subject = FROM
+			subject_type = kizynakavi_subject
+		}
+		FROM = {
+			change_government_to_republic = yes
+			add_government_reform = kizynakavi_reform
+		}
+		if = {
+			limit = { FROM = { NOT = { religion = nakavy_avo } } }
+			set_country_flag = force_converted
+			FROM = { change_religion = nakavy_avo }
+		}
 	}
 	ai_weight = { # Defaults to always evaluate to 0
 		export_to_variable = {
