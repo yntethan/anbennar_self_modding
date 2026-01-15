@@ -31,15 +31,15 @@
  #Mechanim
  artifice_invention_reverse_mechanim: "Reverse-Engineered Mechanim"
  artifice_invention_reverse_mechanim_desc: ""
- artifice_invention_reverse_mechanim.tt: "Gain the ability to build the Manufactory §YMechanim Automatory§!.\nAutomatories will spread §YMechanim Minorities§! in provinces you own every §Y10§! years, §Rdepleting the development§! of the province the building is based in. The amount of mechanim spread will increase every §Y15§! development, to a maximum of §Y15§! mechanim spreads per Mechanim Automatory."
+ artifice_invention_reverse_mechanim.tt: "Gain the ability to build the Manufactory §YMechanim Automatory§!.\nAutomatories will spread §YMechanim Minorities§! in provinces you own every §Y10§! years, §Rdepleting the development§! of the province the building is based in. The amount of mechanim spread will increase every §Y15§! development, to a maximum of §Y15§! mechanim spreads per Mechanim Automatory.\n"
 
  artifice_invention_industrial_automatories: "Industrialised Automatories"
  artifice_invention_industrial_automatories_desc: ""
- artifice_invention_industrial_automatories.tt: "Gain the ability to build the Manufactory §YMechanim Automatory§!.\nAutomatories will spread §YMechanim Minorities§! in provinces you own every §Y5§! years, §Rdepleting the development§! of the province the building is based in. The amount of mechanim spread will increase every §Y15§! development, to a maximum of §Y15§! mechanim spreads per Mechanim Automatory."
+ artifice_invention_industrial_automatories.tt: "Gain the ability to build the Manufactory §YMechanim Automatory§!.\nAutomatories will spread §YMechanim Minorities§! in provinces you own every §Y5§! years, §Rdepleting the development§! of the province the building is based in. The amount of mechanim spread will increase every §Y15§! development, to a maximum of §Y15§! mechanim spreads per Mechanim Automatory.\n"
 
  artifice_invention_memory_module: "Cultural Memory Module"
  artifice_invention_memory_module_desc: ""
- artifice_invention_memory_module.tt: "Every owned province with mechanim present gets '§YCultural Memory Module§!', giving the following effects:\nLocal Unrest: §Y-1§!\nLocal Autonomy: §G-0.05§!"
+ artifice_invention_memory_module.tt: "Every owned province with mechanim present gets '§YCultural Memory Module§!', giving the following effects:\nLocal Unrest: §Y-1§!\nLocal Autonomy: §G-0.05§!\n"
  artifice_memory_module_modifier: "Cultural Memory Module"
 
  artifice_invention_fireproof_plating: "Fireproof Plating Artificer Auxiliaries"
@@ -54,13 +54,13 @@
 
  artifice_invention_behavioral_chip: "Mechanim Behavioral Chip"
  artifice_invention_behavioral_chip_desc: ""
- artifice_invention_behavioral_chip.tt: "Do not use Artificer invention slot\n\nEvery owned province with mechanim present gets '§YMechanim Behavioral Chip§!', giving the following effects:\nLocal Goods Produced Modifier: §G+15.0%§!\n"
+ artifice_invention_behavioral_chip.tt: "§GDoes not use an Artificer invention slot.§!\n\nEvery owned province with mechanim present gets '§YMechanim Behavioral Chip§!', giving the following effects:\nLocal Goods Produced Modifier: §G+15.0%§!"
  artifice_invention_behavioral_chip2.tt: "\n§REvery Mechanim produced at Automatory will lower our tolerance of them.§!\n"
  artifice_behavioral_chip_modifier: "Mechanim Behavioral Chip"
 
  artifice_invention_construction_bots: "Construction Bots"
  artifice_invention_construction_bots_desc: ""
- artifice_invention_construction_bots.tt: "Constructing buildings has §G10%§! chance to add mechanim minority to the province."
+ artifice_invention_construction_bots.tt: "Constructing buildings has §G10%§! chance to add mechanim minority to the province.\n"
 
  artifice_invention_mechanim_regiments: "Mechanim-Augmented Artificer Regiments"
  artifice_invention_mechanim_regiments_desc: ""
@@ -68,13 +68,13 @@
 
  artifice_invention_auto_scribes: "Auto-Scribes"
  artifice_invention_auto_scribes_desc: ""
- artifice_invention_auto_scribes.tt: "§YAutomatory§! building has §G10%§! chance to add administrative development to the province when spreading mechanims."
+ artifice_invention_auto_scribes.tt: "§YAutomatory§! building has §G10%§! chance to add administrative development to the province when spreading mechanims.\n"
 
  #Gene Magic
- artifice_unforeseen_consequences.tt: "\n\n§RThis can have unforeseen consequences.§!"
+ artifice_unforeseen_consequences.tt: "\n§RThis can have unforeseen consequences.§!"
  artifice_invention_crop_enlarge: "Gene Magic Crop Enlargement"
  artifice_invention_crop_enlarge_desc: ""
- artifice_invention_crop_enlarge.tt: "Every owned province producing §YGrain§!, §PWine§!, §gFungi§! or §MSerpentbloom§! gets '§YGene Magic Crop Enlargement§!', giving the following effects:\nLocal Goods Produced §G+1§!"
+ artifice_invention_crop_enlarge.tt: "Every owned province producing §YGrain§!, §PWine§!, §gFungi§! or §MSerpentbloom§! gets '§YGene Magic Crop Enlargement§!', giving the following effects:\nLocal Goods Produced: §G+1§!"
  artifice_crop_enlarge_modifier: "Gene Magic Crop Enlargement"
 
  artifice_invention_assisted_growth: "Artificer-Assisted Plant Growth"
@@ -82,7 +82,7 @@
  artifice_invention_assisted_growth_desc: ""
 
  artifice_invention_animal_gene: "Animal Gene Sequencer"
- artifice_invention_animal_gene.tt: "Every owned province producing §YLivestock§!, §PFur§! or §MFish§! gets '§YAnimal Gene Sequencer§!', giving the following effects:\nLocal Development Cost §G-10%§!"
+ artifice_invention_animal_gene.tt: "Every owned province producing §YLivestock§!, §YFur§! or §YFish§! gets '§YAnimal Gene Sequencer§!', giving the following effects:\nLocal Development Cost §G-10%§!"
  artifice_invention_animal_gene_desc: ""
  artifice_animal_gene_modifier: "Animal Gene Sequencer"
 
@@ -99,13 +99,13 @@
 
  artifice_invention_tgs_farmland: "Titanoflora Gene Sequenced Farmland"
  artifice_invention_tgs_farmland_desc: ""
- artifice_invention_tgs_farmland.tt: "Every owned province producing §YGrain§!, §YWine§!, §YSpices§!, §YTea§!, §YCoffe§!, §YCocoa§!, §YCotton§!, §YSugar§!, §YTobacco§!, §YCloves§!, §YIncense§!, §YTropical Wood§!, §YFungi§! or §YSerpentbloom§! gets '§YTitanoflora Gene Sequenced Farmland§!', giving the following effects:\nLocal Goods Produced Modifier §G+15%§!\nBonus is doubled in provinces with §YManufactory§!"
+ artifice_invention_tgs_farmland.tt: "Every owned province producing §YGrain§!, §YWine§!, §YSpices§!, §YTea§!, §YCoffe§!, §YCocoa§!, §YCotton§!, §YSugar§!, §YTobacco§!, §YCloves§!, §YIncense§!, §YTropical Wood§!, §YFungi§! or §YSerpentbloom§! gets '§YTitanoflora Gene Sequenced Farmland§!', giving the following effects:\nLocal Goods Produced Modifier §G+15%§!\nBonus is doubled in provinces with §YManufactory§!."
  artifice_tgs_farmland_modifier: "Titanoflora Gene Sequenced Farmland"
  artifice_tgs_farmland2_modifier: "Titanoflora Gene Sequenced Farmland"
 
  artifice_invention_tgs_livestock: "Titanoflora Gene Sequenced Livestock"
  artifice_invention_tgs_livestock_desc: ""
- artifice_invention_tgs_livestock.tt: "Every owned province producing §YLivestock§!, §PFur§! or §MFish§! gets '§YAnimal Gene Sequencer§!', giving the following effects:\nLocal Development Cost §G-10%§!"
+ artifice_invention_tgs_livestock.tt: "Every owned province producing §YLivestock§!, §YFur§! or §YFish§! gets '§YAnimal Gene Sequencer§!', giving the following effects:\nLocal Development Cost §G-10%§!"
  artifice_tgs_livestock_modifier: "Titanoflora Gene Sequenced Livestock"
 
  artifice_invention_titano_artif: "Titano-Growth Artificer Unit Augmentation"
@@ -132,10 +132,10 @@
 
  artifice_invention_terrain_shaper: "Terrain Shapers"
  artifice_invention_terrain_shaper_desc: ""
- artifice_invention_terrain_shaper.tt: "Random development will be added when expanding infrastructure."
+ artifice_invention_terrain_shaper.tt: "Expanding Infrastracture in a province gives it §G+1§! random development.\n"
 
  artifice_invention_steel_tracking: "Precursor Steel Tracking Modules"
- artifice_invention_steel_tracking.tt: "Increases chance of finding Precursor Relics while colonising Insyaa."
+ artifice_invention_steel_tracking.tt: "Increases chance of finding §YPrecursor Relics§! while colonising Insyaa.\n"
  artifice_invention_steel_tracking_desc: ""
 
  artifice_invention_memory_storage: "Mechanim Memory Storage Salvage Protocols"
@@ -143,7 +143,7 @@
 
  artifice_invention_mechanim_deconstructor: "Mechanim Tech Deconstructor"
  artifice_invention_mechanim_deconstructor_desc: ""
- artifice_invention_mechanim_deconstructor.tt: "§OMechanims will be slowly deconstructed.§!"
+ artifice_invention_mechanim_deconstructor.tt: "§OMechanims will be slowly deconstructed.§!\n"
 
  #Mechanim Head
  artifice_invention_head_long_range: "Long Range Sighting Attachements"
@@ -161,7 +161,7 @@
  #Mechanim Torso
  artifice_invention_torso_self_repair: "Inbuilt Self-Repair Kit Storage"
  artifice_invention_torso_self_repair_desc: ""
- artifice_invention_torso_self_repair.tt: "Some of our soldiers will be able to repair themselfs after battle."
+ artifice_invention_torso_self_repair.tt: "Some of our soldiers will be able to repair themselfs after battle.\n"
 
  artifice_invention_torso_war_craved: "Horror Carved War Plating"
  artifice_invention_torso_war_craved_desc: ""

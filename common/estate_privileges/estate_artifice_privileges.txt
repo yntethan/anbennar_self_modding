@@ -17911,6 +17911,7 @@ artifice_invention_head_long_range = {
 		hidden_effect = {
 			set_country_flag = artifice_has_head_selected
 		}
+		artifice_cost_of_changing_parts = yes
 	}
 
 	on_revoked = {
@@ -17961,6 +17962,7 @@ artifice_invention_head_war_craved = {
 		hidden_effect = {
 			set_country_flag = artifice_has_head_selected
 		}
+		artifice_cost_of_changing_parts = yes
 	}
 
 	on_revoked = {
@@ -18011,6 +18013,7 @@ artifice_invention_head_human_like = {
 		hidden_effect = {
 			set_country_flag = artifice_has_head_selected
 		}
+		artifice_cost_of_changing_parts = yes
 	}
 
 	on_revoked = {
@@ -18061,6 +18064,7 @@ artifice_invention_head_adm_oversight = {
 		hidden_effect = {
 			set_country_flag = artifice_has_head_selected
 		}
+		artifice_cost_of_changing_parts = yes
 	}
 
 	on_revoked = {
@@ -18112,7 +18116,8 @@ artifice_invention_torso_self_repair = {
 		hidden_effect = {
 			set_country_flag = artifice_has_torso_selected
 		}
-		#custom tooltip RISE!
+		custom_tooltip = artifice_invention_torso_self_repair.tt
+		artifice_cost_of_changing_parts = yes
 	}
 
 	on_revoked = {
@@ -18163,6 +18168,7 @@ artifice_invention_torso_war_craved = {
 		hidden_effect = {
 			set_country_flag = artifice_has_torso_selected
 		}
+		artifice_cost_of_changing_parts = yes
 	}
 
 	on_revoked = {
@@ -18213,6 +18219,7 @@ artifice_invention_torso_container_part = {
 		hidden_effect = {
 			set_country_flag = artifice_has_torso_selected
 		}
+		artifice_cost_of_changing_parts = yes
 	}
 
 	on_revoked = {
@@ -18263,6 +18270,7 @@ artifice_invention_torso_war_machine = {
 		hidden_effect = {
 			set_country_flag = artifice_has_torso_selected
 		}
+		artifice_cost_of_changing_parts = yes
 	}
 
 	on_revoked = {
@@ -18314,6 +18322,7 @@ artifice_invention_chassis_heavy = {
 		hidden_effect = {
 			set_country_flag = artifice_has_chassis_selected
 		}
+		artifice_cost_of_changing_parts = yes
 	}
 
 	on_revoked = {
@@ -18364,6 +18373,7 @@ artifice_invention_chassis_light = {
 		hidden_effect = {
 			set_country_flag = artifice_has_chassis_selected
 		}
+		artifice_cost_of_changing_parts = yes
 	}
 
 	on_revoked = {
@@ -18418,6 +18428,7 @@ artifice_invention_chassis_waterproof = {
 			name = mechanim_chassis_waterproof_modifier
 			duration = -1
 		}
+		artifice_cost_of_changing_parts = yes
 	}
 
 	on_revoked = {
@@ -18468,6 +18479,7 @@ artifice_invention_chassis_soarer_struts = {
 		hidden_effect = {
 			set_country_flag = artifice_has_chassis_selected
 		}
+		artifice_cost_of_changing_parts = yes
 	}
 
 	on_revoked = {
@@ -18520,6 +18532,7 @@ artifice_invention_arms_dual_pair = {
 		hidden_effect = {
 			set_country_flag = artifice_has_arms_selected
 		}
+		artifice_cost_of_changing_parts = yes
 	}
 
 	on_revoked = {
@@ -18570,6 +18583,7 @@ artifice_invention_arms_stabilizer = {
 		hidden_effect = {
 			set_country_flag = artifice_has_arms_selected
 		}
+		artifice_cost_of_changing_parts = yes
 	}
 
 	on_revoked = {
@@ -18620,6 +18634,7 @@ artifice_invention_arms_construction = {
 		hidden_effect = {
 			set_country_flag = artifice_has_arms_selected
 		}
+		artifice_cost_of_changing_parts = yes
 	}
 
 	on_revoked = {
@@ -18670,6 +18685,7 @@ artifice_invention_arms_sonic_firearm = {
 		hidden_effect = {
 			set_country_flag = artifice_has_arms_selected
 		}
+		artifice_cost_of_changing_parts = yes
 	}
 
 	on_revoked = {
@@ -18721,6 +18737,7 @@ artifice_invention_legs_quadripedal = {
 		hidden_effect = {
 			set_country_flag = artifice_has_legs_selected
 		}
+		artifice_cost_of_changing_parts = yes
 	}
 
 	on_revoked = {
@@ -18771,6 +18788,7 @@ artifice_invention_legs_bipedal = {
 		hidden_effect = {
 			set_country_flag = artifice_has_legs_selected
 		}
+		artifice_cost_of_changing_parts = yes
 	}
 
 	on_revoked = {
@@ -18821,6 +18839,7 @@ artifice_invention_legs_octipedal = {
 		hidden_effect = {
 			set_country_flag = artifice_has_legs_selected
 		}
+		artifice_cost_of_changing_parts = yes
 	}
 
 	on_revoked = {
@@ -18871,6 +18890,7 @@ artifice_invention_legs_trailblazer = {
 		hidden_effect = {
 			set_country_flag = artifice_has_legs_selected
 		}
+		artifice_cost_of_changing_parts = yes
 	}
 
 	on_revoked = {
