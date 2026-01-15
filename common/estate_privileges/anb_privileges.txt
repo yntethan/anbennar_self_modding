@@ -22600,3 +22600,20 @@ estate_burghers_ananena_calling = {
 
 	ai_will_do = { factor = 10 }
 }
+estate_adventurers_freedom_first = {
+	icon = privilege_artificers_gnommo_diplomacy
+	loyalty = 0.05
+	is_valid = { has_estate_privilege = estate_adventurers_freedom_first }
+	can_revoke = { always = no }
+	benefits = {
+		adventurers_privilege_slots = 1
+	}
+	conditional_modifier = {
+		trigger = {
+			NOT = { absolutism = 1 }
+		}
+		modifier = {
+			discipline = 0.05
+		}
+	}
+}

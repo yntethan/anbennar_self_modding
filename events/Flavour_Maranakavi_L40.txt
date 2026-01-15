@@ -478,9 +478,20 @@ country_event = {
 		custom_tooltip = mouthersbane_war_random_tt
 		L37 = {
 			hidden_effect = {
-				every_ally = {
-					break_alliance = L37
-					white_peace = L40
+				if = {
+					limit = {
+						OR = {
+							L37 = { ai = yes }
+							AND = {
+								L37 = { ai = no }
+								L40 = { ai = yes }
+							}
+						}
+					}
+					every_ally = {
+						break_alliance = L37
+						white_peace = L40
+					}
 				}
 				every_owned_province = {
 					limit = { has_province_flag = land_of_the_free_picked is_capital = no }
@@ -541,9 +552,20 @@ country_event = {
 		custom_tooltip = mouthersbane_war_random_tt
 		L37 = {
 			hidden_effect = {
-				every_ally = {
-					break_alliance = L37
-					white_peace = L40
+				if = {
+					limit = {
+						OR = {
+							L37 = { ai = yes }
+							AND = {
+								L37 = { ai = no }
+								L40 = { ai = yes }
+							}
+						}
+					}
+					every_ally = {
+						break_alliance = L37
+						white_peace = L40
+					}
 				}
 				every_owned_province = {
 					limit = { has_province_flag = land_of_the_free_picked is_capital = no }
@@ -567,6 +589,189 @@ country_event = {
 			name = L40_super_go_for_the_throat
 			duration = 1825
 		}
+	}
+}
+
+country_event = {
+	id = flavour_maranakavi.7
+	title = flavour_maranakavi.7.t
+	desc = flavour_maranakavi.7.d
+	picture = CROSSROAD_eventPicture
+	
+	is_triggered_only = yes
+
+	immediate = {
+		hidden_effect = {
+			add_country_modifier = {
+				name = L40_angry_men
+				duration = 365
+			}
+			country_event = {
+				id = flavour_maranakavi.8
+				days = 365
+			}
+			if = {
+				limit = { tag = L40 }
+				country_event = {
+					id = flavour_maranakavi.9
+					days = 995
+					random = 200
+				}
+			}
+		}
+	}
+
+	option = {
+		name = flavour_maranakavi.7.a
+		tooltip = {
+			add_country_modifier = {
+				name = L40_angry_men
+				duration = 365
+			}
+			country_event = {
+				id = flavour_maranakavi.8
+				days = 365
+			}
+		}
+		if = {
+			limit = { tag = L40 exists = L33 }
+			custom_tooltip = L40_song_tt
+		}
+		else_if = { 
+			limit = { tag = L33 }
+			custom_tooltip = L33_song_tt 
+		}
+	}
+}
+
+country_event = {
+	id = flavour_maranakavi.8
+	title = flavour_maranakavi.8.t
+	desc = flavour_maranakavi.8.d
+	picture = CROSSROAD_eventPicture
+	
+	is_triggered_only = yes
+
+	option = {
+		name = flavour_maranakavi.8.a
+		trigger = { tag = L40 }
+		add_stability_or_adm_power = yes
+		if = {
+			limit = { L35 = { is_subject_of = L40 } }
+			inherit = L35
+		}
+		if = {
+			limit = { L39 = { is_subject_of = L40 } }
+			inherit = L39
+		}
+		every_province = {
+			limit = { culture = amezatany region = fahvanosy_region }
+			add_permanent_claim = L33
+			if = {
+				limit = {
+					OR = {
+						owner = { tag = L40 }
+						owner = { is_subject_of = L40 }
+					}
+				}
+				cede_province = L33
+				add_territorial_core = L33
+			}
+		}
+		set_country_flag = L40_amezatany_agreement_flag
+		add_government_reform = raynakavi
+		create_kizynakavi_subject = { country = L33 }
+		set_estate_privilege = estate_mages_great_agenda
+		hidden_effect = {
+			every_country = {
+				limit = { any_owned_province = { region = fahvanosy_region } }
+				set_country_flag = L40_manual_adoption_flag
+				reverse_add_casus_belli = {
+					target = L40
+					type = cb_adoption_war
+					months = 4800
+				}
+			}
+		}
+	}
+
+	option = {
+		name = flavour_maranakavi.8.b
+		trigger = { tag = L33 }
+		add_stability_or_adm_power = yes
+		tooltip = {
+			L40 = {
+				add_stability_or_adm_power = yes
+				if = {
+					limit = { L35 = { is_subject_of = L40 } }
+					inherit = L35
+				}
+				if = {
+					limit = { L39 = { is_subject_of = L40 } }
+					inherit = L39
+				}
+				every_province = {
+					limit = { culture = amezatany region = fahvanosy_region }
+					add_permanent_claim = L33
+					if = {
+						limit = {
+							OR = {
+								owner = { tag = L40 }
+								owner = { is_subject_of = L40 }
+							}
+						}
+						cede_province = L33
+						add_territorial_core = L33
+					}
+				}
+				set_country_flag = L40_amezatany_agreement_flag
+				add_government_reform = raynakavi
+				create_kizynakavi_subject = { country = L33 }
+				set_estate_privilege = estate_mages_great_agenda
+				hidden_effect = {
+					every_country = {
+						limit = { any_owned_province = { region = fahvanosy_region } }
+						set_country_flag = L40_manual_adoption_flag
+						reverse_add_casus_belli = {
+							target = L40
+							type = cb_adoption_war
+							months = 4800
+						}
+					}
+				}
+			}
+		}
+	}
+}
+
+country_event = {
+	id = flavour_maranakavi.9
+	title = flavour_maranakavi.9.t
+	desc = flavour_maranakavi.9.d
+	picture = CROSSROAD_eventPicture
+	
+	is_triggered_only = yes
+
+	option = {
+		name = flavour_maranakavi.9.a
+		add_country_modifier = {
+			name = L40_bribed
+			duration = 7300
+		}
+	}
+
+	option = {
+		name = flavour_maranakavi.9.b
+		add_stability = -1
+		every_owned_province = {
+			limit = { has_province_flag = land_of_the_free_picked }
+			add_nationalism = -10
+		}
+		add_country_modifier = {
+			name = L40_national_razor
+			duration = 3650
+		}
+		6612 = { nakavy_avo_rebels = 2 }
 	}
 }
 
@@ -636,12 +841,6 @@ country_event = {
 				target = ROOT
 			}
 		}
-		any_neighbor_country = {
-			OR = {
-				tag = L40
-				overlord = L40
-			}
-		}
 		OR = {
 			AND = {
 				L40 = { NOT = { has_country_flag = L40_better_adoption_flag } }
@@ -652,6 +851,7 @@ country_event = {
 				development = 300
 			}
 		}
+		NOT = { has_country_flag = L40_manual_adoption_flag }
 	}
 
 	option = {
@@ -702,5 +902,50 @@ country_event = {
 			type = cb_adoption_war
 			months = 4800
 		}
+	}
+}
+
+country_event = {
+	id = flavour_maranakavi.1500
+	title = flavour_maranakavi.1500.t
+	desc = flavour_maranakavi.1500.d
+	picture = CROSSROAD_eventPicture
+	
+	is_triggered_only = yes
+
+	option = {
+		name = flavour_maranakavi.1500.a
+		add_country_modifier = {
+			name = L40_three_greats
+			duration = -1
+		}
+	}
+}
+
+country_event = {
+	id = flavour_maranakavi.1501
+	title = flavour_maranakavi.1501.t
+	desc = flavour_maranakavi.1501.d
+	picture = CROSSROAD_eventPicture
+	
+	is_triggered_only = yes
+
+	option = {
+		name = flavour_maranakavi.1501.a
+		set_estate_privilege = estate_adventurers_freedom_first
+	}
+}
+
+country_event = {
+	id = flavour_maranakavi.1502
+	title = flavour_maranakavi.1502.t
+	desc = flavour_maranakavi.1502.d
+	picture = CROSSROAD_eventPicture
+	
+	is_triggered_only = yes
+
+	option = {
+		name = flavour_maranakavi.1502.a
+		#REVOLUTION
 	}
 }

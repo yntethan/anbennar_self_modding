@@ -25063,6 +25063,22 @@ on_new_age = {
 		clr_country_flag = I78_livestock_upgrade
 		every_owned_province = { remove_province_modifier = I78_livestock_production }
 	}
+
+	if = {
+		limit = { has_reform = democratic_fidelity }
+		if = {
+			limit = { current_age = age_of_reformation }
+			country_event = { id = flavour_maranakavi.1500 }
+		}
+		if = {
+			limit = { current_age = age_of_absolutism }
+			country_event = { id = flavour_maranakavi.1501 }
+		}
+		if = {
+			limit = { current_age = age_of_revolutions }
+			country_event = { id = flavour_maranakavi.1502 }
+		}
+	}
 }
 
 #ROOT = province

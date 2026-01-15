@@ -21361,3 +21361,17 @@ S61_upgrade_ways_of_war = {
     }
 }
 
+create_kizynakavi_subject = {
+	create_subject = {
+		subject_type = kizynakavi_subject
+		subject = $country$
+	}
+	$country$ = {
+		change_government_to_republic = yes
+		add_government_reform = kizynakavi_reform
+	}
+	if = {
+		limit = { $country$ = { NOT = { religion = nakavy_avo } } }
+		$country$ = { change_religion = nakavy_avo }
+	}
+}

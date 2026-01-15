@@ -5884,7 +5884,7 @@ kizynakavi_subject = {
 	has_overlords_ruler = no
 	can_fight_independence_war = yes
 	is_voluntary = no
-	transfer_trade_power = yes
+	transfer_trade_power = no
 	joins_overlords_wars = no
 	can_be_co_belligerented = yes    #1.35 Enemies can force this subject to join its overlord into the defense war. Only used when the subject has the "joins_overlords_wars = no". By default it's "no".
 	must_accept_cta_from_overlord = yes    #1.35 Overlord can ask subject to join wars like it could ask allies to join. You would require favors  to call them to wars. Only used when the subject has the "joins_overlords_wars = no". By default it's "no"
@@ -5898,7 +5898,7 @@ kizynakavi_subject = {
 	can_release_and_play = no
 	uses_tariffs = no
 	dynamically_created_during_history = no			
-	overlord_can_attack = no
+	overlord_can_attack = yes
 	overlord_can_be_subject = no
 	can_have_subjects_of_other_types = yes 
 	can_be_annexed = no

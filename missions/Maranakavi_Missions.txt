@@ -238,15 +238,75 @@ maranakavi_missions_2 = {
 		position = 3
 
 		provinces_to_highlight = {
-			
+			OR = {
+				AND = {
+					OR = {
+						owned_by = L39
+						owned_by = L35
+					}
+					is_capital = yes
+					NOT = { owned_by_subject_of = ROOT }
+				}
+				AND = {
+					owned_by = L33
+					is_capital = yes
+					owner = { NOT = { has_100_opinion_improved_relation = { target = ROOT } } }
+				}
+				AND = {
+					NOT = { exists = L33 }
+					is_capital = yes
+					owner = { owns = 6601 }
+					NOT = {
+						owner = {
+							has_spy_network_from = {
+								who = ROOT
+								value = 20
+							}
+						}
+					}
+				}
+			}
 		}
 
 		trigger = {
-			
+			L39 = {
+				OR = {
+					exists = no
+					is_subject_of = ROOT
+				}
+			}
+			L35 = {
+				OR = {
+					exists = no
+					is_subject_of = ROOT
+				}
+			}
+			if = {
+				limit = { exists = L33 }
+				L33 = { has_100_opinion_improved_relation = { target = ROOT } }
+				army_size = L33
+			}
+			else = {
+				6601 = {
+					owner = {
+						has_spy_network_from = {
+							who = ROOT
+							value = 20
+						}
+						NOT = { army_size = ROOT }
+					}
+				}
+				stability = 1
+			}
+			OR = {
+				advisor = statesman
+				advisor = diplomat
+			}
 		}
 
 		effect = {
-			
+			country_event = { id = flavour_maranakavi.7 }
+			hidden_effect = { L33 = { country_event = { id = flavour_maranakavi.7 } } }
 		}
 	}
 
@@ -477,15 +537,73 @@ maranakavi_missions_3 = {
 		position = 3
 
 		provinces_to_highlight = {
-			
+			OR = {
+				AND = {
+					OR = {
+						area = havoamihipha_area
+						province_id = 6616
+						province_id = 5822
+						province_id = 6611
+						province_id = 6610
+					}
+					OR = {
+						NOT = { owned_by = ROOT }
+						AND = {
+							owned_by = ROOT
+							NOT = { is_state_core = ROOT }
+						}
+					}
+				}
+				AND = {
+					is_capital = yes
+					owner = {
+						OR = {
+							primary_culture = mboala
+							primary_culture = fomarati
+						}
+					}
+					owner = { has_been_insulted_by_root = no }
+				}
+			}
 		}
 
 		trigger = {
-			
+			havoamihipha_area = {
+				type = all
+				owned_by = ROOT
+				is_state_core = ROOT
+			}
+			6616 = {
+				owned_by = ROOT
+				is_state_core = ROOT
+			}
+			5822 = {
+				owned_by = ROOT
+				is_state_core = ROOT
+			}
+			6611 = {
+				owned_by = ROOT
+				is_state_core = ROOT
+			}
+			6610 = {
+				owned_by = ROOT
+				is_state_core = ROOT
+			}
+			every_country = {
+				limit = { OR = { primary_culture = mboala primary_culture = fomarati } }
+				has_been_insulted_by_root = yes
+			}
 		}
 
 		effect = {
-			
+			custom_tooltip = L40_hot_streak_tt
+			hidden_effect = {
+				every_province = {
+					limit = { OR = { culture = mboala culture = fomarati province_id = 6621 } }
+					add_permanent_claim = ROOT
+				}
+			}
+			6615 = { center_of_trade = 1 }
 		}
 	}
 

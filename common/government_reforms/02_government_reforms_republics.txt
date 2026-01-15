@@ -10582,7 +10582,6 @@ kizynakavi_reform = {
 
 	modifiers = {
 		global_institution_spread = 0.33
-		liberty_desire = -10
 		republican_tradition = 0.5
 		max_absolutism = -120
 	}
@@ -10620,6 +10619,21 @@ democratic_fidelity = {
 
 	modifiers = {
 		mages_estate_experience_mod = 0.1
+	}
+
+	effect = {
+		if = {
+			limit = { current_age = age_of_reformation }
+			country_event = { id = flavour_maranakavi.1500 }
+		}
+		if = {
+			limit = { current_age = age_of_absolutism }
+			country_event = { id = flavour_maranakavi.1501 }
+		}
+		if = {
+			limit = { current_age = age_of_revolutions }
+			country_event = { id = flavour_maranakavi.1502 }
+		}
 	}
 
 	custom_attributes = {

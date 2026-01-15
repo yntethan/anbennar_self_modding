@@ -1703,3 +1703,29 @@ estate_mages_train_rhaidd = {
 		factor = 0
 	}
 }
+
+#Maranakavi
+estate_mages_great_agenda = {
+	icon = privilege_demand_more_troops
+
+	can_select = {
+		has_estate_privilege = estate_mages_great_agenda
+	}
+	is_valid = {
+		has_estate_privilege = estate_mages_great_agenda
+	}
+	can_revoke = {
+		always = no
+	}
+	benefits = {
+		mages_privilege_slots = 1
+	}
+	on_granted = {
+		hidden_effect = { set_country_flag = L40_manual_adoption_flag }
+		custom_tooltip = L40_unlocked_adoption_war_tt
+	}
+
+	ai_will_do = {
+		factor = 0
+	}
+}
