@@ -1966,6 +1966,25 @@ artifice_research_select_innovation_options_effect = {
 					value = 1
 				}
 			}
+			1 = {
+				trigger = {
+					NOT = {
+						OR = {
+							has_country_flag = research_artifice_invention_hanging_houses
+							has_country_flag = unlocked_artifice_invention_hanging_houses
+							has_country_flag = artifice_researching_military
+							has_country_flag = artifice_researching_society
+						}
+					}
+					is_bulwari_influenced_harpy_culture = yes
+					NOT = { is_or_was_tag = { tag = F50 } }
+				}
+				set_country_flag = research_artifice_invention_hanging_houses
+				subtract_variable = {
+					which = artificeResearchOptionsTier1
+					value = 1
+				}
+			}
 			#Military
 			1 = {
 				trigger = {
@@ -2248,6 +2267,24 @@ artifice_research_select_innovation_options_effect = {
 					culture_group = gnomish
 				}
 				set_country_flag = research_artifice_invention_conversation_calibrator
+				subtract_variable = {
+					which = artificeResearchOptionsTier1
+					value = 1
+				}
+			}
+			1 = {
+				trigger = {
+					NOT = {
+						OR = {
+							has_country_flag = research_artifice_invention_voice_vessels
+							has_country_flag = unlocked_artifice_invention_voice_vessels
+							has_country_flag = artifice_researching_economic
+							has_country_flag = artifice_researching_military
+						}
+					}
+					religion = the_hunt
+				}
+				set_country_flag = research_artifice_invention_voice_vessels
 				subtract_variable = {
 					which = artificeResearchOptionsTier1
 					value = 1
@@ -2936,6 +2973,24 @@ artifice_research_select_innovation_options_effect = {
 					}
 				}
 				set_country_flag = research_artifice_invention_arcane_blaster
+				subtract_variable = {
+					which = artificeResearchOptionsTier2
+					value = 1
+				}
+			}
+			1 = {
+				trigger = {
+					NOT = {
+						OR = {
+							has_country_flag = research_artifice_invention_seismic_armor
+							has_country_flag = unlocked_artifice_invention_seismic_armor
+							has_country_flag = artifice_researching_economic
+							has_country_flag = artifice_researching_society
+						}
+					}
+					is_bulwari_influenced_harpy_culture = yes
+				}
+				set_country_flag = research_artifice_invention_seismic_armor
 				subtract_variable = {
 					which = artificeResearchOptionsTier2
 					value = 1
@@ -4032,6 +4087,24 @@ artifice_research_select_innovation_options_effect = {
 					}
 				}
 				set_country_flag = research_artifice_invention_damestear_reactor_megacannon
+				subtract_variable = {
+					which = artificeResearchOptionsTier3
+					value = 1
+				}
+			}
+			1 = {
+				trigger = {
+					NOT = {
+						OR = {
+							has_country_flag = research_artifice_invention_scream_beamers
+							has_country_flag = unlocked_artifice_invention_scream_beamers
+							has_country_flag = artifice_researching_economic
+							has_country_flag = artifice_researching_society
+						}
+					}
+					is_bulwari_influenced_harpy_culture = yes
+				}
+				set_country_flag = research_artifice_invention_scream_beamers
 				subtract_variable = {
 					which = artificeResearchOptionsTier3
 					value = 1
@@ -5378,6 +5451,29 @@ artifice_unlock_random_invention_effect = {
 					}
 					set_country_flag = unlocked_artifice_invention_sustaining_arks
 				}
+				1 = {
+					trigger = {
+						NOT = {
+							has_country_flag = research_artifice_invention_hanging_houses
+							has_country_flag = unlocked_artifice_invention_hanging_houses
+						}
+						is_bulwari_influenced_harpy_culture = yes
+						NOT = { is_or_was_tag = { tag = F50 } }
+					}
+					set_country_flag = unlocked_artifice_invention_hanging_houses
+				}
+				1 = {
+					trigger = {
+						NOT = {
+							OR = {
+								has_country_flag = research_artifice_invention_voice_vessels
+								has_country_flag = unlocked_artifice_invention_voice_vessels
+							}
+						}
+						religion = the_hunt
+					}
+					set_country_flag = unlocked_artifice_invention_voice_vessels
+				}
 				#Military
 				1 = {
 					trigger = {
@@ -6054,6 +6150,18 @@ artifice_unlock_random_invention_effect = {
 					}
 					set_country_flag = unlocked_artifice_invention_talking_god_temples
 				}
+				1 = {
+					trigger = {
+						NOT = {
+							OR = {
+								has_country_flag = research_artifice_invention_seismic_armor
+								has_country_flag = unlocked_artifice_invention_seismic_armor
+							}
+						}
+						is_bulwari_influenced_harpy_culture = yes
+					}
+					set_country_flag = unlocked_artifice_invention_seismic_armor
+				}
 			}
 		}
 	
@@ -6353,6 +6461,18 @@ artifice_unlock_random_invention_effect = {
 						has_estate_privilege = estate_artificers_organization_discombobulatorium
 					}
 					set_country_flag = unlocked_artifice_invention_divendancer_speedboat
+				}
+				1 = {
+					trigger = {
+						NOT = {
+							OR = {
+								has_country_flag = research_artifice_invention_scream_beamers
+								has_country_flag = unlocked_artifice_invention_scream_beamers
+							}
+						}
+						is_bulwari_influenced_harpy_culture = yes
+					}
+					set_country_flag = unlocked_artifice_invention_scream_beamers
 				}
 			}
 		}
