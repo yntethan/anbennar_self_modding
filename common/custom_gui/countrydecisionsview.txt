@@ -16016,7 +16016,7 @@ custom_button = {
 				remove_estate_privilege = artifice_invention_legs_octipedal
 				remove_estate_privilege = artifice_invention_legs_trailblazer
 			}
-			set_estate_privilege = artifice_invention_legs_sonic_firearm
+			set_estate_privilege = artifice_invention_legs_quadripedal
 		}
 		else_if = {
 			limit = {
@@ -16075,7 +16075,7 @@ custom_button = {
 				remove_estate_privilege = artifice_invention_legs_octipedal
 				remove_estate_privilege = artifice_invention_legs_trailblazer
 			}
-			set_estate_privilege = artifice_invention_legs_sonic_firearm
+			set_estate_privilege = artifice_invention_legs_bipedal
 		}
 		else_if = {
 			limit = {

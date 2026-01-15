@@ -40,7 +40,7 @@
   insyaa_flavour.5.a:0 "The fruits of conquest are sweet indeed."
 
   insyaa_flavour.50.t: "The Art of Kauga Carving"
-  insyaa_flavour.50.d: "      Perhaps never before has the gravity of creation sat so heavily within our hands. To imbue a Mechanim with a Kauga is to etch a soul into existence; it is a grave responsibility to breathe life into a child with one’s own sculpting. One wrong hammer blow– one errant slip– and the soul is altered irrevocably.\n     And so, we have agonized over every chip and chisel, burning the midnight oil so that we may meet our children that much faster. We have made many first and second and thirty-second drafts, trying to perfect their hearts. We have cursed our own clumsy hands.\n    But now, at long last, they stir, and take their first wobbly steps into the world."
+  insyaa_flavour.50.d: "      Perhaps never before has the gravity of creation sat so heavily within our hands.\nTo imbue a Mechanim with a Kauga is to etch a soul into existence; it is a grave responsibility to breathe life into a child with one’s own sculpting. One wrong hammer blow– one errant slip– and the soul is altered irrevocably.\n     And so, we have agonized over every chip and chisel, burning the midnight oil so that we may meet our children that much faster. We have made many first and second and thirty-second drafts, trying to perfect their hearts. We have cursed our own clumsy hands.\n    But now, at long last, they stir, and take their first wobbly steps into the world."
   insyaa_flavour.50.a: "May they know boundless joy."
   insyaa_flavour.51.t: "Prototypes Manufactured!"
   insyaa_flavour.51.d: "      The fabrication of automatons is no easy endeavor. The fever of industry demands sacrifice and diligence. Everything from raw ore to kitchen spoons found their way into our smelters, and the roaring clang of hammers resounded against the delicate “tinks” of finesmiths until, at last, the fruits of our labor grew ripe.\n     From our factories sputter forth the first experimental frames– children of molten scrap and salvage, with tong-hands and gutter-brows. The first cogs of an indefatigable industrial machine, but far from the last."
@@ -56,6 +56,12 @@
   insyaa_flavour.53.d: "TO DO?"
   insyaa_flavour.53.a: "TO DO!"
   insyaa_flavour.53.tt: "Every owned province producing §YLivestock§!, §YFur§! or §YFish§! gets §R25§! devastation and you get §G25§! gold for every affected province."
+
+  insyaa_flavour.55.t: "Dauntless, Fearless, Doubtless"
+  insyaa_flavour.55.d: "      Make no mistake: there is no such thing as indestructibility.\n      However, even so, our valiant soldiers waver not upon the field of battle.\nThey gallantly and selflessly march forth, always the first to expose themselves to danger, always the last to retreat. They fight with a bravery only known to themselves and the invincible, welding closed their own wounds and advancing atop gleaming refurbished limbs. Yet when the fireballs cease to whorl and the arrows cease to rain, our battalions march home just as vigorously.\n      Because our soldiers know they are not indestructible. They are merely irreplaceable."
+  insyaa_flavour.55.a: "At ease, soldiers."
+  insyaa_flavour.55.b: "At ease, soldiers.(hide event for future)"
+  insyaa_flavour.55.tt: "Gain §G[Root.self_repair.GetValue]§! Manpower."
 #Inventions
   insyaa_flavour.100.t: "TODO"
   insyaa_flavour.100.d: "TO DO?"

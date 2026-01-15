@@ -12510,6 +12510,18 @@ on_four_year_pulse_4 = {
 
 		}
 	}
+	if = {
+		limit = {
+			has_estate_privilege = artifice_invention_mechanim_deconstructor
+		}
+		random_owned_province = {
+			limit = {
+				fast_has_pop_of_race = { race = mechanim }
+			}
+			remove_mechanim_minority_size_effect = yes
+			medium_decrease_of_mechanim_tolerance_effect = yes
+		}
+	}
 }
 
 on_five_year_pulse = {
@@ -24480,6 +24492,12 @@ on_expanded_infrastructure = {
 			}
 		}
 	}
+	if = {
+		limit = {
+			has_estate_privilege = artifice_invention_terrain_shaper
+		}
+		add_random_development = 1
+	}
 }
 
 on_expanded_infrastructure_removed = {
@@ -24566,6 +24584,12 @@ on_expanded_infrastructure_removed = {
 				value = -250
 			}
 		}
+	}
+	if = {
+		limit = {
+			has_estate_privilege = artifice_invention_terrain_shaper
+		}
+		remove_random_development = yes
 	}
 }
 

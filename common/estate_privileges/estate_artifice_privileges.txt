@@ -17079,6 +17079,7 @@ artifice_invention_titano_artif = {
 		hidden_effect = {
 			artifice_inventions_currently_used_decrease = yes
 		}
+		remove_country_modifier = artifice_titano_artif_modifier
 		artifice_remove_10 = yes
 	}
 
@@ -17086,6 +17087,7 @@ artifice_invention_titano_artif = {
 		hidden_effect = {
 			artifice_inventions_currently_used_decrease = yes
 		}
+		remove_country_modifier = artifice_titano_artif_modifier
 		artifice_remove_10 = yes
 	}
 
@@ -17134,6 +17136,10 @@ artifice_invention_titano_cav = {
 		hidden_effect = {
 			artifice_inventions_currently_used_increase = yes
 		}
+		add_country_modifier = {
+			name = artifice_titano_cav_modifier
+			duration = -1
+		}
 		artifice_granted_10 = yes
 	}
 
@@ -17141,6 +17147,7 @@ artifice_invention_titano_cav = {
 		hidden_effect = {
 			artifice_inventions_currently_used_decrease = yes
 		}
+		remove_country_modifier = artifice_titano_cav_modifier
 		artifice_remove_10 = yes
 	}
 
@@ -17148,6 +17155,7 @@ artifice_invention_titano_cav = {
 		hidden_effect = {
 			artifice_inventions_currently_used_decrease = yes
 		}
+		remove_country_modifier = artifice_titano_cav_modifier
 		artifice_remove_10 = yes
 	}
 
@@ -17194,6 +17202,7 @@ artifice_invention_sonic_amplifiers = {
 		hidden_effect = {
 			artifice_inventions_currently_used_increase = yes
 		}
+		custom_tooltip = artifice_invention_sonic_amplifiers.tt
 		artifice_granted_10 = yes
 	}
 
@@ -17253,6 +17262,10 @@ artifice_invention_sonic_weaponary = {
 		hidden_effect = {
 			artifice_inventions_currently_used_increase = yes
 		}
+		add_country_modifier = {
+			name = artifice_sonic_weaponary_modifier
+			duration = -1
+		}
 		artifice_granted_10 = yes
 	}
 
@@ -17260,6 +17273,7 @@ artifice_invention_sonic_weaponary = {
 		hidden_effect = {
 			artifice_inventions_currently_used_decrease = yes
 		}
+		remove_country_modifier = artifice_sonic_weaponary_modifier
 		artifice_remove_10 = yes
 	}
 
@@ -17267,6 +17281,7 @@ artifice_invention_sonic_weaponary = {
 		hidden_effect = {
 			artifice_inventions_currently_used_decrease = yes
 		}
+		remove_country_modifier = artifice_sonic_weaponary_modifier
 		artifice_remove_10 = yes
 	}
 
@@ -17333,6 +17348,8 @@ artifice_invention_flak_cannons = {
 	
 	benefits = {
 		artificers_privilege_slots = 1
+		artillery_levels_available_vs_fort = 2
+		backrow_artillery_damage = 0.1
 	}
 
 	ai_will_do = {
@@ -17371,6 +17388,7 @@ artifice_invention_terrain_shaper = {
 		hidden_effect = {
 			artifice_inventions_currently_used_increase = yes
 		}
+		custom_tooltip = artifice_invention_terrain_shaper.tt
 		artifice_granted_10 = yes
 	}
 
@@ -17392,6 +17410,7 @@ artifice_invention_terrain_shaper = {
 	
 	benefits = {
 		artificers_privilege_slots = 1
+		development_cost = -0.15
 	}
 
 	ai_will_do = {
@@ -17430,6 +17449,7 @@ artifice_invention_steel_tracking = {
 		hidden_effect = {
 			artifice_inventions_currently_used_increase = yes
 		}
+		custom_tooltip = artifice_invention_steel_tracking.tt
 		artifice_granted_10 = yes
 	}
 
@@ -17513,6 +17533,7 @@ artifice_invention_memory_storage = {
 	
 	benefits = {
 		artificers_privilege_slots = 1
+		artificers_research_time = -0.2
 	}
 
 	ai_will_do = {
@@ -17554,6 +17575,7 @@ artifice_invention_mechanim_deconstructor = {
 		hidden_effect = {
 			artifice_inventions_currently_used_increase = yes
 		}
+		custom_tooltip = artifice_invention_mechanim_deconstructor.tt
 		artifice_granted_10 = yes
 	}
 
@@ -17575,6 +17597,7 @@ artifice_invention_mechanim_deconstructor = {
 	
 	benefits = {
 		artificers_privilege_slots = 1
+		artificers_research_time = -0.30
 	}
 
 	ai_will_do = {
@@ -18151,7 +18174,7 @@ artifice_invention_chassis_soarer_struts = {
 	influence = 0 #artificer privileges must never affect influence due to the fact influence affects points
 
 	is_valid = {
-		has_country_flag = unlocked_artifice_invention_soarer_struts
+		has_country_flag = unlocked_artifice_invention_chassis_soarer_struts
 		has_country_modifier = mechanim_administration
 	}
 
@@ -18353,7 +18376,7 @@ artifice_invention_arms_sonic_firearm = {
 	influence = 0 #artificer privileges must never affect influence due to the fact influence affects points
 
 	is_valid = {
-		has_country_flag = unlocked_artifice_invention_sonic_firearm
+		has_country_flag = unlocked_artifice_invention_arms_sonic_firearm
 		has_country_modifier = mechanim_administration
 	}
 
@@ -18599,6 +18622,7 @@ artifice_invention_legs_trailblazer = {
 		}
 	}
 }
+#SPECIAL
 artifice_invention_mech_steel_detector = {
 	icon = Artf_Uniq2
 	max_absolutism = 0
@@ -18625,6 +18649,7 @@ artifice_invention_mech_steel_detector = {
 		hidden_effect = {
 			artifice_inventions_currently_used_increase = yes
 		}
+		custom_tooltip = artifice_invention_steel_tracking.tt
 		artifice_granted_10 = yes
 	}
 
@@ -18703,6 +18728,8 @@ artifice_invention_mech_reawakening_procedure = {
 	
 	benefits = {
 		artificers_privilege_slots = 1
+		colonist_placement_chance = 0.1
+		colony_development_boost = 1
 	}
 
 	ai_will_do = {
@@ -18760,6 +18787,7 @@ artifice_invention_mech_building_plates = {
 	
 	benefits = {
 		artificers_privilege_slots = 1
+		fort_maintenance_modifier = -0.15
 	}
 
 	ai_will_do = {
@@ -18796,6 +18824,20 @@ artifice_invention_mech_terrain_specialization = {
 		hidden_effect = {
 			artifice_inventions_currently_used_increase = yes
 		}
+		custom_tooltip = artifice_invention_mech_terrain_specialization.tt
+		hidden_effect = {
+			if = {
+				limit = {
+					capital_scope = {
+						has_terrain_titanoflora = yes
+					}
+				}
+				add_country_modifier = {
+					name = artifice_terrain_specialization_modifier
+					duration = -1
+				}
+			}
+		}
 		artifice_granted_10 = yes
 	}
 
@@ -18803,6 +18845,7 @@ artifice_invention_mech_terrain_specialization = {
 		hidden_effect = {
 			artifice_inventions_currently_used_decrease = yes
 		}
+		remove_country_modifier = artifice_terrain_specialization_modifier
 		artifice_remove_10 = yes
 	}
 
@@ -18810,6 +18853,7 @@ artifice_invention_mech_terrain_specialization = {
 		hidden_effect = {
 			artifice_inventions_currently_used_decrease = yes
 		}
+		remove_country_modifier = artifice_terrain_specialization_modifier
 		artifice_remove_10 = yes
 	}
 
@@ -18874,6 +18918,7 @@ artifice_invention_mech_lava_cell = {
 	
 	benefits = {
 		artificers_privilege_slots = 1
+		artillery_levels_available_vs_fort = 2
 	}
 
 	ai_will_do = {
@@ -18931,6 +18976,7 @@ artifice_invention_mech_fireproof_plating = {
 	
 	benefits = {
 		artificers_privilege_slots = 1
+		attrition = -0.2
 	}
 
 	ai_will_do = {

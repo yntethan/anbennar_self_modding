@@ -5480,3 +5480,11 @@ cannor_sponsor_of_aelant_exp_csltc = {
 	}
 	NOT = { is_or_was_tag = { tag = A95 } }
 }
+has_terrain_titanoflora = {
+	OR = {
+		has_terrain = titanoflora_forest_terrain
+		has_terrain = titanoflora_jungle_terrain
+		has_terrain = titanoflora_wetland_terrain
+		has_terrain = titanoflora_grassland_terrain
+	}
+}

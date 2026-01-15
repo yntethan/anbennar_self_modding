@@ -351,11 +351,30 @@ artifice_titano_artif_modifier = {
 	infantry_shock = 2
 	land_morale = -0.05
 }
-
+artifice_titano_cav_modifier = {
+	cavalry_shock = 2
+	cavalry_flanking = 0.25
+	land_morale = -0.05
+}
+artifice_sonic_weaponary_modifier = {
+	is_rajput_modifier = yes
+	morale_damage = 0.10
+	land_morale = 0.05
+}
+artifice_terrain_specialization_modifier = {
+	attack_bonus_in_capital_terrain = 1
+}
 
 mechanim_chassis_waterproof_modifier = {
 	infantry_fire = 2
 	is_marine_modifier = yes
+}
+mechanim_sonic_amplifiers_modifier_province = {
+	local_hostile_movement_speed = -0.1
+}
+mechanim_sonic_amplifiers_modifier_country = {
+	ae_impact = -0.05
+	land_morale = 0.05
 }
 
 artifice_research_temporarily_disabled = {

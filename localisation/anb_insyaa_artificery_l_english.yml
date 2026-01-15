@@ -110,24 +110,32 @@
 
  artifice_invention_titano_artif: "Titano-Growth Artificer Unit Augmentation"
  artifice_invention_titano_artif_desc: ""
+ artifice_titano_artif_modifier: "Titano-Growth Artificer Unit Augmentation"
 
  artifice_invention_titano_cav: "Titano-Growth Cavalry Augmentation"
  artifice_invention_titano_cav_desc: ""
+ artifice_titano_cav_modifier: "Titano-Growth Cavalry Augmentation"
 
  #Precursor
  artifice_invention_sonic_amplifiers: "Sonic Amplifers"
  artifice_invention_sonic_amplifiers_desc: ""
+ artifice_invention_sonic_amplifiers.tt: "Amplifies offensive spells:\n§OFireball:  §!Increase the siege progress by additional §Y+1§!.\n§OManipulated Fortune:  §!Reduce movement speed of enemy armies in your country by §R-10%§!.\n§OFear and Loathing:  §!Hextuple number of Rebels spawn.\n§OMass Charm:  §!Morale of Armies §G+5%§! and Aggresive Expansion Impact §G-5%§! for 5 years."
+ mechanim_sonic_amplifiers_modifier_province: "Sonic Amplifers"
+ mechanim_sonic_amplifiers_modifier_country: "Sonic Amplifers"
 
  artifice_invention_sonic_weaponary: "Sonic Weaponry"
  artifice_invention_sonic_weaponary_desc: ""
+ artifice_sonic_weaponary_modifier: "Sonic Weaponry"
 
  artifice_invention_flak_cannons: "Precursor Flak Cannons"
  artifice_invention_flak_cannons_desc: ""
 
  artifice_invention_terrain_shaper: "Terrain Shapers"
  artifice_invention_terrain_shaper_desc: ""
+ artifice_invention_terrain_shaper.tt: "Random development will be added when expanding infrastructure."
 
  artifice_invention_steel_tracking: "Precursor Steel Tracking Modules"
+ artifice_invention_steel_tracking.tt: "Increases chance of finding Precursor Relics while colonising Insyaa."
  artifice_invention_steel_tracking_desc: ""
 
  artifice_invention_memory_storage: "Mechanim Memory Storage Salvage Protocols"
@@ -135,6 +143,7 @@
 
  artifice_invention_mechanim_deconstructor: "Mechanim Tech Deconstructor"
  artifice_invention_mechanim_deconstructor_desc: ""
+ artifice_invention_mechanim_deconstructor.tt: "§OMechanims will be slowly deconstructed.§!"
 
  #Mechanim Head
  artifice_invention_head_long_range: "Long Range Sighting Attachements"
@@ -152,6 +161,7 @@
  #Mechanim Torso
  artifice_invention_torso_self_repair: "Inbuilt Self-Repair Kit Storage"
  artifice_invention_torso_self_repair_desc: ""
+ artifice_invention_torso_self_repair.tt: "Some of our soldiers will be able to repair themselfs after battle."
 
  artifice_invention_torso_war_craved: "Horror Carved War Plating"
  artifice_invention_torso_war_craved_desc: ""
@@ -212,6 +222,8 @@
 
  artifice_invention_mech_terrain_specialization: "Hinui Terrain Specialized Equipment"
  artifice_invention_mech_terrain_specialization_desc: ""
+ artifice_invention_mech_terrain_specialization.tt: "We will have §G+1§! attack bonus in provinces that have the same terrain as our capital, on condition that our capital is located in Titanoflora."
+ artifice_terrain_specialization_modifier: "Hinui Terrain Specialized Equipment"
 
  artifice_invention_mech_lava_cell: "Lava Containment Cell"
  artifice_invention_mech_lava_cell_desc: ""

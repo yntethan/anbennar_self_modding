@@ -410,6 +410,62 @@ country_event = { # Chikens everywhere!
 		ai_chance = { factor = 1 }
 	}
 }
+country_event = { #RISE! but mechanim
+	id = insyaa_flavour.54
+	title = insyaa_flavour.55.t
+	desc = insyaa_flavour.55.d
+	picture = KOBOLD_HOARD_eventPicture
+
+	is_triggered_only = yes
+	trigger = { check_variable = { self_repair = 3001 } } #Don't raise if it was a nothing battle
+
+	option = {
+		name = artifice_inventions.55.a
+
+		divide_variable = { self_repair = 2 } #50% of the dead are repaired yey!
+		round_variable = { #truncate decimal portion yes yes!
+			which = self_repair
+			value = -1
+		}
+
+		if = {
+			limit = { has_country_flag = hide_repair_on_battle }
+			divide_variable = { self_repair = 1000 }
+			var_effect_granular = { effect = add_manpower var = self_repair sign = + }
+		}
+		else = {
+			country_event = { id = insyaa_flavour.55 }
+		}
+	}
+}
+country_event = { #Self Repair Army Manpower notif event
+	id = insyaa_flavour.55
+	title = insyaa_flavour.55.t
+	desc = insyaa_flavour.55.d
+	picture = KOBOLD_HOARD_eventPicture
+	
+	is_triggered_only = yes
+
+	option = {	#Rise!
+		name = insyaa_flavour.55.a
+		
+		custom_tooltip = insyaa_flavour.55.tt
+	}
+	
+	option = {	#Rise! (But hide these pop-ups from now on)
+		name = insyaa_flavour.55.b
+		
+		custom_tooltip = insyaa_flavour.55.tt
+		hidden_effect = { set_country_flag = hide_repair_on_battle }
+	}
+
+	after = {
+		hidden_effect = {
+			divide_variable = { self_repair = 1000 }
+			var_effect_granular = { effect = add_manpower var = self_repair sign = + }
+		}
+	}
+}
 country_event = { #artifice_invention_reverse_mechanim
 	id = insyaa_flavour.100
 	title = insyaa_flavour.100.t

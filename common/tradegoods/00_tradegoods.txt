@@ -2881,6 +2881,16 @@ precursor_relics = {
 			factor = 0.0001
 			region = domandrod_region
 		}
+		modifier = {
+			factor = 0.0009
+			continent = oceania
+			owner = {
+				OR = {
+					has_estate_privilege = artifice_invention_steel_tracking
+					has_estate_privilege = artifice_invention_mech_steel_detector
+				}
+			}
+		}
 	}
 }
 
