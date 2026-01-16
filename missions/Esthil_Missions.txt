@@ -351,7 +351,7 @@ esthil_missions_b1 = {
 				add_province_modifier = { name = B54_pmod_reapfields_active_1 duration = -1}
 			}
 			B54_se_decrease_food_scarcity = yes
-			hidden_effect = { set_country_flag = B54_flag_reapfields_level_1 }
+			hidden_effect = { set_country_flag = B54_cflag_reapfields_level_1 }
 		}
 	}
 }
@@ -690,7 +690,7 @@ esthil_missions_d1_hidden = {
 	has_country_shield = yes
 	potential = {
 		tag = B54
-		# has_country_flag = B54_flag_unlock_mission_dealing_with_saboteurs
+		# has_country_flag = B54_cflag_unlock_mission_dealing_with_saboteurs
 	}
 
 	B54_mission_dealing_with_saboteurs = {

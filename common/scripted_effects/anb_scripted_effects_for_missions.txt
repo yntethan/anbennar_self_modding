@@ -21394,7 +21394,7 @@ B54_se_decrease_food_scarcity = {
 
 # Country scope
 B54_se_upgrade_deadmines = {
-	if = { limit = { has_country_flag = B54_flag_deadmines_level_2 }
+	if = { limit = { has_country_flag = B54_cflag_deadmines_level_2 }
 		custom_tooltip = B54_tt_necronomics_upgrade_deadmines
 		random_owned_province = { 
 			limit = {
@@ -21416,8 +21416,8 @@ B54_se_upgrade_deadmines = {
 			}
 		}
 		hidden_effect = {
-			set_country_flag = B54_flag_deadmines_level_3
-			clr_country_flag = B54_flag_deadmines_level_2
+			set_country_flag = B54_cflag_deadmines_level_3
+			clr_country_flag = B54_cflag_deadmines_level_2
 			every_owned_province = { 
 				limit = {
 					OR = {
@@ -21439,7 +21439,7 @@ B54_se_upgrade_deadmines = {
 			}
 		}
 	}
-	else_if = { limit = { has_country_flag = B54_flag_deadmines_level_1 }
+	else_if = { limit = { has_country_flag = B54_cflag_deadmines_level_1 }
 		custom_tooltip = B54_tt_necronomics_upgrade_deadmines
 		random_owned_province = {
 			limit = {
@@ -21461,8 +21461,8 @@ B54_se_upgrade_deadmines = {
 			}
 		}
 		hidden_effect = {
-			set_country_flag = B54_flag_deadmines_level_2
-			clr_country_flag = B54_flag_deadmines_level_1
+			set_country_flag = B54_cflag_deadmines_level_2
+			clr_country_flag = B54_cflag_deadmines_level_1
 			every_owned_province = {
 				limit = {
 					OR = {
@@ -21485,38 +21485,38 @@ B54_se_upgrade_deadmines = {
 		}
 	}
 	else = {
-		hidden_effect = { set_country_flag = B54_flag_deadmines_level_1 }
+		hidden_effect = { set_country_flag = B54_cflag_deadmines_level_1 }
 	}
 }
 
 # Province scope
 B54_se_apply_current_deadmines = {
-	if = { limit = { owner = { has_country_flag = B54_flag_deadmines_level_3 } }
+	if = { limit = { owner = { has_country_flag = B54_cflag_deadmines_level_3 } }
 		add_province_modifier = { name = B54_pmod_deadmines_active_3 duration = -1 }
 	}
-	else_if = { limit = { owner = { has_country_flag = B54_flag_deadmines_level_2 } }
+	else_if = { limit = { owner = { has_country_flag = B54_cflag_deadmines_level_2 } }
 		add_province_modifier = { name = B54_pmod_deadmines_active_2 duration = -1 }
 	}
-	else_if = { limit = { owner = { has_country_flag = B54_flag_deadmines_level_1 } }
+	else_if = { limit = { owner = { has_country_flag = B54_cflag_deadmines_level_1 } }
 		add_province_modifier = { name = B54_pmod_deadmines_active_1 duration = -1 }
 	}
 }
 
 # Country scope
 B54_se_enable_all_deadmines = {
-	if = { limit = { has_country_flag = B54_flag_deadmines_level_3 }
+	if = { limit = { has_country_flag = B54_cflag_deadmines_level_3 }
 		every_owned_province = { limit = { has_province_modifier = B54_pmod_deadmines_inactive_3 } 
 			remove_province_modifier = B54_pmod_deadmines_inactive_3
 			add_province_modifier = { name = B54_pmod_deadmines_active_3 duration = -1 }
 		}
 	}
-	else_if = { limit = { has_country_flag = B54_flag_deadmines_level_2 }
+	else_if = { limit = { has_country_flag = B54_cflag_deadmines_level_2 }
 		every_owned_province = { limit = { has_province_modifier = B54_pmod_deadmines_inactive_2 } 
 			remove_province_modifier = B54_pmod_deadmines_inactive_2
 			add_province_modifier = { name = B54_pmod_deadmines_active_2 duration = -1 }
 		}
 	}
-	else_if = { limit = { has_country_flag = B54_flag_deadmines_level_1 }
+	else_if = { limit = { has_country_flag = B54_cflag_deadmines_level_1 }
 		every_owned_province = { limit = { has_province_modifier = B54_pmod_deadmines_inactive_1 } 
 			remove_province_modifier = B54_pmod_deadmines_inactive_1
 			add_province_modifier = { name = B54_pmod_deadmines_active_1 duration = -1 }
@@ -21526,19 +21526,19 @@ B54_se_enable_all_deadmines = {
 
 # Country scope
 B54_se_disable_all_deadmines = {
-	if = { limit = { has_country_flag = B54_flag_deadmines_level_3 }
+	if = { limit = { has_country_flag = B54_cflag_deadmines_level_3 }
 		every_owned_province = { limit = { has_province_modifier = B54_pmod_deadmines_active_3 } 
 			remove_province_modifier = B54_pmod_deadmines_active_3
 			add_province_modifier = { name = B54_pmod_deadmines_inactive_3 duration = -1 }
 		}
 	}
-	else_if = { limit = { has_country_flag = B54_flag_deadmines_level_2 }
+	else_if = { limit = { has_country_flag = B54_cflag_deadmines_level_2 }
 		every_owned_province = { limit = { has_province_modifier = B54_pmod_deadmines_active_2 } 
 			remove_province_modifier = B54_pmod_deadmines_active_2
 			add_province_modifier = { name = B54_pmod_deadmines_inactive_2 duration = -1 }
 		}
 	}
-	else_if = { limit = { has_country_flag = B54_flag_deadmines_level_1 }
+	else_if = { limit = { has_country_flag = B54_cflag_deadmines_level_1 }
 		every_owned_province = { limit = { has_province_modifier = B54_pmod_deadmines_active_1 } 
 			remove_province_modifier = B54_pmod_deadmines_active_1
 			add_province_modifier = { name = B54_pmod_deadmines_inactive_1 duration = -1 }
@@ -21548,7 +21548,7 @@ B54_se_disable_all_deadmines = {
 
 # Country scope
 B54_se_upgrade_reapfields = {
-	if = { limit = { has_country_flag = B54_flag_reapfields_level_2 }
+	if = { limit = { has_country_flag = B54_cflag_reapfields_level_2 }
 		custom_tooltip = B54_tt_necronomics_upgrade_reapfields
 		random_owned_province = { 
 			limit = {
@@ -21570,8 +21570,8 @@ B54_se_upgrade_reapfields = {
 			}
 		}
 		hidden_effect = {
-			set_country_flag = B54_flag_reapfields_level_3
-			clr_country_flag = B54_flag_reapfields_level_2
+			set_country_flag = B54_cflag_reapfields_level_3
+			clr_country_flag = B54_cflag_reapfields_level_2
 			every_owned_province = { 
 				limit = {
 					OR = {
@@ -21593,7 +21593,7 @@ B54_se_upgrade_reapfields = {
 			}
 		}
 	}
-	else_if = { limit = { has_country_flag = B54_flag_reapfields_level_1 }
+	else_if = { limit = { has_country_flag = B54_cflag_reapfields_level_1 }
 		custom_tooltip = B54_tt_necronomics_upgrade_reapfields
 		random_owned_province = {
 			limit = {
@@ -21615,8 +21615,8 @@ B54_se_upgrade_reapfields = {
 			}
 		}
 		hidden_effect = {
-			set_country_flag = B54_flag_reapfields_level_2
-			clr_country_flag = B54_flag_reapfields_level_1
+			set_country_flag = B54_cflag_reapfields_level_2
+			clr_country_flag = B54_cflag_reapfields_level_1
 			every_owned_province = {
 				limit = {
 					OR = {
@@ -21639,38 +21639,38 @@ B54_se_upgrade_reapfields = {
 		}
 	}
 	else = {
-		hidden_effect = { set_country_flag = B54_flag_reapfields_level_1 }
+		hidden_effect = { set_country_flag = B54_cflag_reapfields_level_1 }
 	}
 }
 
 # Province scope
 B54_se_apply_current_reapfields = {
-	if = { limit = { owner = { has_country_flag = B54_flag_reapfields_level_3 } }
+	if = { limit = { owner = { has_country_flag = B54_cflag_reapfields_level_3 } }
 		add_province_modifier = { name = B54_mod_active_reapfields_3 duration = -1 }
 	}
-	else_if = { limit = { owner = { has_country_flag = B54_flag_reapfields_level_2 } }
+	else_if = { limit = { owner = { has_country_flag = B54_cflag_reapfields_level_2 } }
 		add_province_modifier = { name = B54_mod_active_reapfields_2 duration = -1 }
 	}
-	else_if = { limit = { owner = { has_country_flag = B54_flag_reapfields_level_1 } }
+	else_if = { limit = { owner = { has_country_flag = B54_cflag_reapfields_level_1 } }
 		add_province_modifier = { name = B54_mod_active_reapfields_1 duration = -1 }
 	}
 }
 
 # Country scope
 B54_se_enable_all_reapfields = {
-	if = { limit = { has_country_flag = B54_flag_reapfields_level_3 }
+	if = { limit = { has_country_flag = B54_cflag_reapfields_level_3 }
 		every_owned_province = { limit = { has_province_modifier = B54_pmod_reapfields_inactive_3 } 
 			remove_province_modifier = B54_pmod_reapfields_inactive_3
 			add_province_modifier = { name = B54_mod_active_reapfields_3 duration = -1 }
 		}
 	}
-	else_if = { limit = { has_country_flag = B54_flag_reapfields_level_2 }
+	else_if = { limit = { has_country_flag = B54_cflag_reapfields_level_2 }
 		every_owned_province = { limit = { has_province_modifier = B54_pmod_reapfields_inactive_2 } 
 			remove_province_modifier = B54_pmod_reapfields_inactive_2
 			add_province_modifier = { name = B54_mod_active_reapfields_2 duration = -1 }
 		}
 	}
-	else_if = { limit = { has_country_flag = B54_flag_reapfields_level_1 }
+	else_if = { limit = { has_country_flag = B54_cflag_reapfields_level_1 }
 		every_owned_province = { limit = { has_province_modifier = B54_pmod_reapfields_inactive_1 } 
 			remove_province_modifier = B54_pmod_reapfields_inactive_1
 			add_province_modifier = { name = B54_mod_active_reapfields_1 duration = -1 }
@@ -21679,19 +21679,19 @@ B54_se_enable_all_reapfields = {
 }
 
 B54_se_disable_all_reapfields = {
-	if = { limit = { has_country_flag = B54_flag_reapfields_level_3 }
+	if = { limit = { has_country_flag = B54_cflag_reapfields_level_3 }
 		every_owned_province = { limit = { has_province_modifier = B54_mod_active_reapfields_3 } 
 			remove_province_modifier = B54_mod_active_reapfields_3
 			add_province_modifier = { name = B54_pmod_reapfields_inactive_3 duration = -1 }
 		}
 	}
-	else_if = { limit = { has_country_flag = B54_flag_reapfields_level_2 }
+	else_if = { limit = { has_country_flag = B54_cflag_reapfields_level_2 }
 		every_owned_province = { limit = { has_province_modifier = B54_mod_active_reapfields_2 } 
 			remove_province_modifier = B54_mod_active_reapfields_2
 			add_province_modifier = { name = B54_pmod_reapfields_inactive_2 duration = -1 }
 		}
 	}
-	else_if = { limit = { has_country_flag = B54_flag_reapfields_level_1 }
+	else_if = { limit = { has_country_flag = B54_cflag_reapfields_level_1 }
 		every_owned_province = { limit = { has_province_modifier = B54_mod_active_reapfields_1 } 
 			remove_province_modifier = B54_mod_active_reapfields_1
 			add_province_modifier = { name = B54_pmod_reapfields_inactive_1 duration = -1 }

@@ -812,7 +812,7 @@ country_event = {
 		custom_tooltip = B54_tt_necronomics_death_tax_get
 		# Esthil TODO, test whether gov power needs to be exported to the new mechanic
 		hidden_effect = { 
-			set_country_flag = B54_flag_esthil_necronomics_death_tax_upgrade
+			set_country_flag = B54_cflag_esthil_necronomics_death_tax_upgrade
 			country_event = { id = flavor_esthil.18 days = 30 } 
 		}
 	}
@@ -833,7 +833,7 @@ country_event = {
 		ai_chance = {
 			factor = 100
 		}
-		hidden_effect = { set_country_flag = B54_flag_unlock_mission_dealing_with_saboteurs }
+		hidden_effect = { set_country_flag = B54_cflag_unlock_mission_dealing_with_saboteurs }
 		swap_non_generic_missions = yes
 		random_owned_province = { limit = { OR = { trade_goods = grain trade_goods = livestock has_terrain = farmlands has_terrain = grasslands } }
 			spawn_rebels = { type = leadered_peasant_rebels size = 1 }
@@ -982,7 +982,7 @@ country_event = {
 		ai_chance = {
 			factor = 100
 		}
-		hidden_effect = { set_country_flag = B54_flag_unlock_mission_zaamalot }
+		hidden_effect = { set_country_flag = B54_cflag_unlock_mission_zaamalot }
 		swap_non_generic_missions = yes
 	}
 }
@@ -1227,40 +1227,40 @@ country_event = {
 		if = { limit = { B02 = { exists = yes } }
 			B02 = {
 				save_event_target_as = B54_et_magisterium_mage_1
-				set_country_flag = B54_flag_magisterium_help
+				set_country_flag = B54_cflag_magisterium_help
 			}
 		}
 		else = {
 			random_known_country = { limit = { war_with = ROOT capital_scope = { province_group = escann_proper } }
 				save_event_target_as = B54_et_magisterium_mage_1
-				set_country_flag = B54_flag_magisterium_help
+				set_country_flag = B54_cflag_magisterium_help
 			}
 		}
 		random_known_country = { 
 			limit = { 
 				war_with = ROOT 
 				capital_scope = { province_group = escann_proper } 
-				NOT = { has_country_flag = B54_flag_magisterium_help } 
+				NOT = { has_country_flag = B54_cflag_magisterium_help } 
 			}
 			save_event_target_as = B54_et_magisterium_mage_2
-			set_country_flag = B54_flag_magisterium_help
+			set_country_flag = B54_cflag_magisterium_help
 		}
 		random_known_country = { 
 			limit = { 
 				war_with = ROOT 
 				capital_scope = { province_group = escann_proper } 
-				NOT = { has_country_flag = B54_flag_magisterium_help } 
+				NOT = { has_country_flag = B54_cflag_magisterium_help } 
 			}
 			save_event_target_as = B54_et_magisterium_mage_3
-			set_country_flag = B54_flag_magisterium_help
+			set_country_flag = B54_cflag_magisterium_help
 		}
 	}
 
 	after = {
 		hidden_effect = {
-			event_target:B54_et_magisterium_mage_1 = { clr_country_flag = B54_flag_magisterium_help }
-			event_target:B54_et_magisterium_mage_2 = { clr_country_flag = B54_flag_magisterium_help }
-			event_target:B54_et_magisterium_mage_3 = { clr_country_flag = B54_flag_magisterium_help }
+			event_target:B54_et_magisterium_mage_1 = { clr_country_flag = B54_cflag_magisterium_help }
+			event_target:B54_et_magisterium_mage_2 = { clr_country_flag = B54_cflag_magisterium_help }
+			event_target:B54_et_magisterium_mage_3 = { clr_country_flag = B54_cflag_magisterium_help }
 		}
 	}
 
@@ -1499,7 +1499,7 @@ country_event = {
 		}
 		swap_non_generic_missions = yes
 		hidden_effect = {
-			set_country_flag = B54_flag_unlock_mission_gleam_no_more
+			set_country_flag = B54_cflag_unlock_mission_gleam_no_more
 		}
 	}
 }

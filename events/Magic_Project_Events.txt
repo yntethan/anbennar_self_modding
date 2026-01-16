@@ -8420,7 +8420,7 @@ country_event = { #Esthil necronomics event handler
 		ai_chance = { factor = 1 }
 
 
-		if = { limit = { has_country_flag = B54_flag_esthil_necronomics_2 }
+		if = { limit = { has_country_flag = B54_cflag_esthil_necronomics_2 }
 			if = {
 				limit = { at_least_magic_project_level = { project = esthil_necronomics level = 3 } }
 				country_event = { id = magic_project_esthil_necronomics.10 }
@@ -8440,7 +8440,7 @@ country_event = { #Esthil necronomics event handler
 				country_event = { id = magic_project_esthil_necronomics.9 }
 			}
 		}
-		else_if = { limit = { has_country_flag = B54_flag_esthil_necronomics_1 }
+		else_if = { limit = { has_country_flag = B54_cflag_esthil_necronomics_1 }
 			if = {
 				limit = { at_least_magic_project_level = { project = esthil_necronomics level = 2 } }
 				country_event = { id = magic_project_esthil_necronomics.7 }
