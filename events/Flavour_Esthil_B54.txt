@@ -393,7 +393,7 @@ country_event = {
 			}
 			add_opinion = {
 				who = B54
-				modifier = esthil_fear_of_second_pestilence
+				modifier = B54_omod_fear_of_second_pestilence
 			}
 		}
 		add_country_modifier = { name = B54_cmod_canrecs_texts duration = -1 }
