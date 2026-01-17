@@ -8485,9 +8485,9 @@ country_event = { #Esthil necronomics event handler
 
 # Initial event
 country_event = {
-	id = esthil_necronomics_project.1
-	title = esthil_necronomics_project.1.t
-	desc = esthil_necronomics_project.1.d
+	id = magic_project_esthil_necronomics.1
+	title = magic_project_esthil_necronomics.1.t
+	desc = magic_project_esthil_necronomics.1.d
 	picture = DEATH_OF_HEIR_eventPicture
 	# Esthil TODO, needs alternate descs based on stage
 
@@ -8496,7 +8496,7 @@ country_event = {
 	after = { clr_country_flag = in_magic_progress_event }
 	
 	option = {
-		name = esthil_necronomics_project.1.a
+		name = magic_project_esthil_necronomics.1.a
 		ai_chance = { factor = 50 }
 	}
 }
@@ -8504,9 +8504,9 @@ country_event = {
 ## Stage 1: Ghoulstock
 # Souls in pain when bound to animals
 country_event = {
-	id = esthil_necronomics_project.2
-	title = esthil_necronomics_project.2.t
-	desc = esthil_necronomics_project.2.d
+	id = magic_project_esthil_necronomics.2
+	title = magic_project_esthil_necronomics.2.t
+	desc = magic_project_esthil_necronomics.2.d
 	picture = DEATH_OF_HEIR_eventPicture
 
 	is_triggered_only = yes
@@ -8514,16 +8514,16 @@ country_event = {
 	after = { clr_country_flag = in_magic_progress_event }
 	
 	option = {
-		name = esthil_necronomics_project.2.a
+		name = magic_project_esthil_necronomics.2.a
 		ai_chance = { factor = 50 }
 	}
 }
 
 # Prototypes
 country_event = {
-	id = esthil_necronomics_project.3
-	title = esthil_necronomics_project.3.t
-	desc = esthil_necronomics_project.3.d
+	id = magic_project_esthil_necronomics.3
+	title = magic_project_esthil_necronomics.3.t
+	desc = magic_project_esthil_necronomics.3.d
 	picture = DEATH_OF_HEIR_eventPicture
 
 	is_triggered_only = yes
@@ -8531,22 +8531,22 @@ country_event = {
 	after = { clr_country_flag = in_magic_progress_event }
 	
 	option = {
-		name = esthil_necronomics_project.3.a
+		name = magic_project_esthil_necronomics.3.a
 		ai_chance = { factor = 50 }
 	}
 }
 
 # Stage completion
 country_event = {
-	id = esthil_necronomics_project.4
-	title = esthil_necronomics_project.4.t
-	desc = esthil_necronomics_project.4.d
+	id = magic_project_esthil_necronomics.4
+	title = magic_project_esthil_necronomics.4.t
+	desc = magic_project_esthil_necronomics.4.d
 	picture = DEATH_OF_HEIR_eventPicture
 
 	is_triggered_only = yes
 	
 	option = {
-		name = esthil_necronomics_project.4.a
+		name = magic_project_esthil_necronomics.4.a
 		ai_chance = { factor = 50 }
 	}
 }
@@ -8554,9 +8554,9 @@ country_event = {
 ## Stage 2: Soul Wards
 # Killing not needed, simply pain
 country_event = {
-	id = esthil_necronomics_project.5
-	title = esthil_necronomics_project.5.t
-	desc = esthil_necronomics_project.5.d
+	id = magic_project_esthil_necronomics.5
+	title = magic_project_esthil_necronomics.5.t
+	desc = magic_project_esthil_necronomics.5.d
 	picture = DEATH_OF_HEIR_eventPicture
 
 	is_triggered_only = yes
@@ -8564,16 +8564,16 @@ country_event = {
 	after = { clr_country_flag = in_magic_progress_event }
 	
 	option = {
-		name = esthil_necronomics_project.5.a
+		name = magic_project_esthil_necronomics.5.a
 		ai_chance = { factor = 50 }
 	}
 }
 
 # Maximizing pain
 country_event = {
-	id = esthil_necronomics_project.6
-	title = esthil_necronomics_project.6.t
-	desc = esthil_necronomics_project.6.d
+	id = magic_project_esthil_necronomics.6
+	title = magic_project_esthil_necronomics.6.t
+	desc = magic_project_esthil_necronomics.6.d
 	picture = DEATH_OF_HEIR_eventPicture
 
 	is_triggered_only = yes
@@ -8581,22 +8581,22 @@ country_event = {
 	after = { clr_country_flag = in_magic_progress_event }
 	
 	option = {
-		name = esthil_necronomics_project.6.a
+		name = magic_project_esthil_necronomics.6.a
 		ai_chance = { factor = 50 }
 	}
 }
 
 # Stage completion
 country_event = {
-	id = esthil_necronomics_project.7
-	title = esthil_necronomics_project.7.t
-	desc = esthil_necronomics_project.7.d
+	id = magic_project_esthil_necronomics.7
+	title = magic_project_esthil_necronomics.7.t
+	desc = magic_project_esthil_necronomics.7.d
 	picture = DEATH_OF_HEIR_eventPicture
 
 	is_triggered_only = yes
 	
 	option = {
-		name = esthil_necronomics_project.7.a
+		name = magic_project_esthil_necronomics.7.a
 		ai_chance = { factor = 50 }
 	}
 }
@@ -8604,9 +8604,9 @@ country_event = {
 ## Stage 3: Unrotting Zombies
 # Promising prototypes
 country_event = {
-	id = esthil_necronomics_project.8
-	title = esthil_necronomics_project.8.t
-	desc = esthil_necronomics_project.8.d
+	id = magic_project_esthil_necronomics.8
+	title = magic_project_esthil_necronomics.8.t
+	desc = magic_project_esthil_necronomics.8.d
 	picture = DEATH_OF_HEIR_eventPicture
 
 	is_triggered_only = yes
@@ -8614,16 +8614,16 @@ country_event = {
 	after = { clr_country_flag = in_magic_progress_event }
 	
 	option = {
-		name = esthil_necronomics_project.8.a
+		name = magic_project_esthil_necronomics.8.a
 		ai_chance = { factor = 50 }
 	}
 }
 
 # Meshing with Animate Dead
 country_event = {
-	id = esthil_necronomics_project.9
-	title = esthil_necronomics_project.9.t
-	desc = esthil_necronomics_project.9.d
+	id = magic_project_esthil_necronomics.9
+	title = magic_project_esthil_necronomics.9.t
+	desc = magic_project_esthil_necronomics.9.d
 	picture = DEATH_OF_HEIR_eventPicture
 
 	is_triggered_only = yes
@@ -8631,22 +8631,22 @@ country_event = {
 	after = { clr_country_flag = in_magic_progress_event }
 	
 	option = {
-		name = esthil_necronomics_project.9.a
+		name = magic_project_esthil_necronomics.9.a
 		ai_chance = { factor = 50 }
 	}
 }
 
 # Stage completion
 country_event = {
-	id = esthil_necronomics_project.10
-	title = esthil_necronomics_project.10.t
-	desc = esthil_necronomics_project.10.d
+	id = magic_project_esthil_necronomics.10
+	title = magic_project_esthil_necronomics.10.t
+	desc = magic_project_esthil_necronomics.10.d
 	picture = DEATH_OF_HEIR_eventPicture
 
 	is_triggered_only = yes
 	
 	option = {
-		name = esthil_necronomics_project.10.a
+		name = magic_project_esthil_necronomics.10.a
 		ai_chance = { factor = 50 }
 	}
 }
