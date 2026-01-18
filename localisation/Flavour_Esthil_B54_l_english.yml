@@ -1,21 +1,101 @@
 ﻿l_english:
  # New
+ # Missions
+ B54_mission_gather_canrecs_texts_title:0 "Gather Canrec's Texts"
+ B54_mission_gather_canrecs_texts_desc:0 ""
 
- estate_mages_necrocratic_administration_rt:0 "The modifier '§YNecrocratic Administration§!' is removed from all provinces with a §YMage Tower§!."
- B54_pmod_necrocratic_administration:0 "Necrocratic Administration"
+ B54_mission_lodge_of_necromancers_title:0 "Lodge of Necromancers"
+ B54_mission_lodge_of_necromancers_desc:0 ""
 
- B54_tt_necronomics_upgrade_deadmines:0 "The following will happen in all provinces with the §YDeadmines§! modifier."
- B54_tt_necronomics_upgrade_reapfields:0 "The following will happen in all provinces with the §YReapfields§! modifier."
+ B54_mission_in_morgurax_footsteps_title:0 "In Morgurax's Footsteps"
+ B54_mission_in_morgurax_footsteps_desc:0 ""
 
- B54_tt_esthil_milling_around_unrest:0 "Unrest is rising among the peasantry..."
- 
- B54_tt_apply_within_white_walls_sans_castanor:0 "The following modifier will be applied to §Yall§! provinces within the §YWhite Walls§!, except for §Y[840.GetName]§! and the §Y[832.GetAreaName]§! area."
- B54_tt_necronomics_death_tax_get:0 "We will now passively gain §Y1§! per development per month." # Esthil TODO figure out what gov power is actually called.
+ B54_mission_a_source_of_power_title:0 "A Source of Power"
+ B54_mission_a_source_of_power_desc:0 ""
 
- B54_MAGISTERIAL_EXPEDITION:0 "Magisterial Expedition"
- B54_MAGISTERIAL_EXPEDITION_ADJ:0 "Expeditionary"
+ B54_mission_the_invaders_title:0 "The Invaders"
+ B54_mission_the_invaders_desc:0 ""
 
- #Events
+ B54_mission_breaking_new_ground_title:0 "Breaking New Ground"
+ B54_mission_breaking_new_ground_desc:0 ""
+
+ B54_mission_necrocrats_title:0 "Necrocrats"
+ B54_mission_necrocrats_desc:0 ""
+
+ B54_mission_reapfields_title:0 "Reapfields"
+ B54_mission_reapfields_desc:0 ""
+
+ B54_mission_the_eastern_tower_title:0 "The Eastern Tower"
+ B54_mission_the_eastern_tower_desc:0 ""
+
+ B54_mission_the_esthil_academy_of_magic_title:0 "The Esthil Academy of Magic"
+ B54_mission_the_esthil_academy_of_magic_desc:0 ""
+
+ B54_mission_the_castonath_academy_title:0 "The Castonath Academy"
+ B54_mission_the_castonath_academy_desc:0 ""
+
+ B54_mission_castonath_restored_title:0 "Castonath, Restored"
+ B54_mission_castonath_restored_desc:0 ""
+
+ B54_mission_necronomic_theory_title:0 "Necronomic Theory"
+ B54_mission_necronomic_theory_desc:0 ""
+
+ B54_mission_from_souls_to_steel_title:0 "From Souls to Steel"
+ B54_mission_from_souls_to_steel_desc:0 ""
+
+ B54_mission_the_practice_of_necronomics_title:0 "The Practice of Necronomics"
+ B54_mission_the_practice_of_necronomics_desc:0 ""
+
+ B54_mission_the_deadmines_title:0 "The Deadmines"
+ B54_mission_the_deadmines_desc:0 ""
+
+ B54_mission_dealing_with_saboteurs_title:0 "Dealing with Saboteurs"
+ B54_mission_dealing_with_saboteurs_desc:0 ""
+
+ B54_mission_legitimize_our_rule_title:0 "Legitimize Our Rule"
+ B54_mission_legitimize_our_rule_desc:0 ""
+
+ B54_mission_within_white_walls_title:0 "Within White Walls"
+ B54_mission_within_white_walls_desc:0 ""
+
+ B54_mission_order_of_the_sapphire_eye_title:0 "Order of the Sapphire Eye"
+ B54_mission_order_of_the_sapphire_eye_desc:0 ""
+
+ B54_mission_inviting_claimants_title:0 "Inviting Claimants"
+ B54_mission_inviting_claimants_desc:0 ""
+
+ B54_mission_needs_must_title:0 "Needs Must"
+ B54_mission_needs_must_desc:0 ""
+
+ B54_mission_gleam_no_more_title:0 "Gleam No More"
+ B54_mission_gleam_no_more_desc:0 ""
+
+ B54_mission_putting_down_zealots_title:0 "Putting Down Zealots"
+ B54_mission_putting_down_zealots_desc:0 ""
+
+ B54_mission_zaamalot_title:0 "Zaamalot"
+ B54_mission_zaamalot_desc:0 ""
+
+ B54_mission_rule_from_the_skies_title:0 "Rule from the Skies"
+ B54_mission_rule_from_the_skies_desc:0 ""
+
+ B54_mission_the_traitors_due_title:0 "The Traitor's Due"
+ B54_mission_the_traitors_due_desc:0 ""
+
+ B54_mission_morgurax_title:0 "Morgurax"
+ B54_mission_morgurax_desc:0 ""
+
+ B54_mission_black_empire_rising_title:0 "Black Empire Rising"
+ B54_mission_black_empire_rising_desc:0 ""
+
+ B54_mission_let_the_drowned_serve_title:0 "Let the Drowned Serve"
+ B54_mission_let_the_drowned_serve_desc:0 ""
+
+ B54_mission_inner_circle_everliving_title:0 "Inner Circle Everliving"
+ B54_mission_inner_circle_everliving_desc:0 ""
+
+ ## Events
+ # Regular Events
  flavor_esthil.2.t:0 "An Ambitious Plan"
  flavor_esthil.2.d:0 "Canrec the Defiler, acolyte of the Sorcerer-King and architect of the White Pestilence. While the name might strike fear or anger into some, for Varina, it held neither. A certain amount of healthy respect, of course, but in truth, she would have loved to have met the man in his time.\n\nInstead, she has settled for reading his works. Copied by the furtive hands of acolytes and poseurs who wished to emulate him or keep his knowledge in circulation, pages and documents written by the man have survived in secret places. But while the collection she holds in her hands now is great, perhaps greater then any before, they are not enough. Key texts are missing, and the only place in the world they might rest is in the original copy of Canrec's biography: the §O(Grimoire of the Defiler)§!. In the hands of the Orda Aldresia who defeated Canrec so long ago.\n\nThe only way forward is to take what they have locked away."
  flavor_esthil.2.a:0 "It shall be done."
@@ -56,48 +136,267 @@
  flavor_esthil.9.d:0 "After the initial cheering is done (for even most of those who voted against her in the last round still respected her), Varina rises gracefully and takes her place at the center of the assembly. A hush falls over the crowd as the young woman begins to speak, her voice distant, but full of conviction:\n\n"My people. I have my thanks to give, but most of all a promise - I swear on this day you have chosen the path of strength. Too long have our minds been shackled to the old world; shackled to ideas about how strength should be used, and where strength should come from. About what is right, and what is wrong.\n\n"My people, I stand before you today to tell you that what is right is not merely surviving, but thriving. From the ashes of the old world shall arise a new order, one that I will build, with your help, and soon we shall all reap the rewards of it; I pledge to you that before my time is done, this new nation shall be a nation of abundance.\n\n"My people, from this day forth know that no orc shall threaten us, no goblin take our children for their stewpot; no mother be driven from her home with only her clothes and her child; no soldier dying for some corrupt noble fleeing with his wealth; no farmer starving while the wealthy grow fat.\n\n"Let us begin our great works, and claim what is rightfully ours by our strength!""
  flavor_esthil.9.a:0 "Long Live Varina!"
 
- flavor_esthil.12.t:0 "Moving Morgurax"
- flavor_esthil.12.d:0 "Prepare the palace to move!"
- flavor_esthil.12.a:0 "On the other hand, we don't need to move today."
- flavor_esthil.12.b:0 "[migration_candidate_1.GetAreaName]"
- flavor_esthil.12.c:0 "[migration_candidate_2.GetAreaName]"
- flavor_esthil.12.e:0 "[migration_candidate_3.GetAreaName]"
- flavor_esthil.12.f:0 "[migration_candidate_4.GetAreaName]"
- flavor_esthil.12.g:0 "[migration_candidate_5.GetAreaName]"
- flavor_esthil.12.h:0 "[migration_candidate_6.GetAreaName]"
- flavor_esthil.12.i:0 "[migration_candidate_7.GetAreaName]"
- flavor_esthil.12.j:0 "[migration_candidate_8.GetAreaName]"
+ flavor_esthil.10.t:0 ""
+ flavor_esthil.10.d:0 ""
+ flavor_esthil.10.a:0 ""
 
- flavor_esthil.13.t:0 "A Shadow Upon the Vale"
- flavor_esthil.13.d:0 "The people of Marrhold have been long used to the long shadows of the morning light; as the sun rises in the east, the great mountains block its rays, and the valleys and the dales fill with light as if by pouring. But today, a shadow is cast from the west, as the sun sets.\n\nWith the setting sun behind it it, the people of Marrhold look up, and see the magnificence of Morgurax, it's shadow piercing across the valleys towards the entrance to mountain itself. The Archmage had arrived.\n\nBelow her gaze, valleys laid out like the claws of some vast beast zigzagged back and forth, rising up to the great mountain entrance of the conquered peoples home hold. Griffon riders were already in the air to receive her, ready to receive their new ruler and her entourage."
- flavor_esthil.13.a:0 "I am sick of the cold already."
+ flavor_esthil.11.t:0 ""
+ flavor_esthil.11.d:0 ""
+ flavor_esthil.11.a:0 ""
 
- flavor_esthil.14.t:0 "A Shadow Upon the Blade"
- flavor_esthil.14.d:0 "Past the farmlands of Humacfeld, Morgurax moved as languidly as the river that flowed through Bladeskeep. The former capital of one of the great hegemons of Escann once again fell in shadow, this time from the floating necropolis, and beneath the gaze of the Archmage it seemed as a whispering shadow compared to the grandeur of the palace, no matter how the restoration was proceeding.\n\nThe people of Bladeskeep could but look up and know that their future was assured by the Archmage, who had bought safety, security, and order. In the shadow of the palace, they were reminded of their new place in history."
- flavor_esthil.14.a:0 "I wonder where the sword went."
+ flavor_esthil.12.t:0 ""
+ flavor_esthil.12.d:0 ""
+ flavor_esthil.12.a:0 ""
+ flavor_esthil.12.b:0 ""
+ flavor_esthil.12.c:0 ""
 
- flavor_esthil.15.t:0 "A Shadow Upon the Road"
- flavor_esthil.15.d:0 "The sentries at the entrace to Khugdihr had perhaps the greatest view of the magnificent necropolis in the world; high above the hills below, above the Khugsroad, the floating palace could be seen coming around the curve of the land below, as a dark haze at first, then solidifying into well polished black stone.\n\nNever again would the realm be threatened by monsters pouring forth from the dark 'neath the world, the Archmage had promised, and so they would not. For here at the Khrugsroad they could watch and see and stare into the darkness; and they would make sure that the darkness blinked first."
- flavor_esthil.15.a:0 "I can see my house from here!"
+ flavor_esthil.13.t:0 ""
+ flavor_esthil.13.d:0 ""
+ flavor_esthil.13.a:0 ""
 
- flavor_esthil.16.t:0 "A Shadow Upon the Tournament"
- flavor_esthil.16.d:0 "With the arrival of the necropolis at the tourney grounds, one could observe in glance something men of letters had long sought to capture. Below, the once proud staging ground for the ancient tourneys, a noble and glorious tradition long since past its necessity or use, and one some say condemned Escann to death. Above, the grand necropolis and palace of the Archmage of Esthíl, which had promised and built a brighter, safer future for the people of the realm, using its might to ensure it.\n\nFor the Archmage, the ancient city below represented the weakness of the old world; arguments had been made to raze it to the ground. But throwing away such infrastructure was wasteful, and the people still craved entertainment. But never again would the land suffer the vanity of fools holding jousting matches, where strength must instead prevail."
- flavor_esthil.16.a:0 "Pompous fools." 
+ flavor_esthil.14.t:0 ""
+ flavor_esthil.14.d:0 ""
+ flavor_esthil.14.a:0 ""
 
- flavor_esthil.17.t:0 "A Shadow Upon the Metalworks"
- flavor_esthil.17.d:0 "Even floating above the vast metalworks of the south, the noise of the forges ringing was audible. As the hungry Deadmines to the north churned out ore at rates beyond mortal capacity, so to did the forges of the south thirst for it, and the old metalworks of Vernham were no different. The shadow cast by the grand necropolis was hardly noticed by the denizens of the metalworks, being only a slightly darker shade of black to those who dwelt beneath the endless smoke.\n\nWinged servants of necrotic flesh swooped and swept the outside of the palace, making sure the dark stone remained polish even in the onslaught of smoke, with their controllers having little hope of success; and nothing could cover the sound of the hammers below."
- flavor_esthil.17.a:0 "This place is too loud." 
+ flavor_esthil.15.t:0 ""
+ flavor_esthil.15.d:0 ""
+ flavor_esthil.15.a:0 ""
 
- flavor_esthil.18.t:0 "A Shadow Upon the Lake"
- flavor_esthil.18.d:0 "The undead workers, moving mechanically, did not even glance up as the sun disappeared in the midst of their day. Their controllers, however, did, as did the few agricultural experts who advised them. Floating serenely, peacefully, the great palace of the Archmage made its way towards the lakes edge, and the great silos that held the bounty of their harvest. Necromancer and expert alike removed their hats respectfully, a silent tribute to the being who had ensured that never again would their families face hunger.\n\nHigh above, the Archmage had to admire the beauty of the land transformed to the use of man. For miles, as far as the eye could see, were well laid out irrigation ditches and farmland and roads, with the port city at the head. Carts flowed in and out, and ships with high mast carried the precious cargo across the lake to other ports. There was always an irony in such life flourishing at the hands of the dead."
- flavor_esthil.18.a:0 "It's growing nicely." 
- #Decision
- B54_move_morgurax_title:0 "Move Morgurax"
- B54_move_morgurax_desc:0 "Morgurax is a floating citadel and seat of the Archmage of Esthíl, and does not need to sit in one place if the Archmage so desires. It is possible to move the great palace around the country, so the Archmage may personally oversee the land."
+ flavor_esthil.16.t:0 ""
+ flavor_esthil.16.d:0 ""
+ flavor_esthil.16.a:0 ""
+
+ flavor_esthil.17.t:0 ""
+ flavor_esthil.17.d:0 ""
+ flavor_esthil.17.a:0 ""
+
+ flavor_esthil.18.t:0 ""
+ flavor_esthil.18.d:0 ""
+ flavor_esthil.18.a:0 ""
 
  flavor_esthil.19.t:0 "Theft within the Vaults"
  flavor_esthil.19.d:0 "The Custodian of the Vaults went about his grim business, his underlings bringing him a steady string of reports from the vault beneath as they checked the security systems. Someone had broken through, and now came the audit, to find what was taken.\n\nWith a falling silence echoing up the corridor, the custodian looked up to see one of the young members of the order, his face drained of all blood. The Custodian looked at him, then down at the great ledger, his hand trembling as he traced his finger down to the one unaccounted for item.\n\nThe Grimoire of the Defiler, the personal research notes of Canrec the Defiler, was gone."
  flavor_esthil.19.a:0 "We must prepare for the worse."
+
+ flavor_esthil.20.t:0 ""
+ flavor_esthil.20.d:0 ""
+ flavor_esthil.20.a:0 ""
+
+ flavor_esthil.21.t:0 ""
+ flavor_esthil.21.d:0 ""
+ flavor_esthil.21.a:0 ""
+
+ flavor_esthil.22.t:0 ""
+ flavor_esthil.22.d:0 ""
+ flavor_esthil.22.a:0 ""
+
+ flavor_esthil.23.t:0 ""
+ flavor_esthil.23.d:0 ""
+ flavor_esthil.23.a:0 ""
+
+ flavor_esthil.24.t:0 ""
+ flavor_esthil.24.d:0 ""
+ flavor_esthil.24.a:0 ""
+ 
+ flavor_esthil.50.t: ""
+ flavor_esthil.50.d: ""
+ flavor_esthil.50.a: ""
+
+
+ # War of the Black Tower buildup
+ flavor_esthil.30.t:0 ""
+ flavor_esthil.30.d:0 ""
+ flavor_esthil.30.a:0 ""
+
+ flavor_esthil.31.t:0 ""
+ flavor_esthil.31.d:0 ""
+ flavor_esthil.31.a:0 ""
+
+ flavor_esthil.32.t:0 ""
+ flavor_esthil.32.d:0 ""
+ flavor_esthil.32.a:0 ""
+
+ flavor_esthil.33.t:0 ""
+ flavor_esthil.33.d:0 ""
+ flavor_esthil.33.a:0 ""
+
+ flavor_esthil.34.t:0 ""
+ flavor_esthil.34.d:0 ""
+ flavor_esthil.34.a:0 ""
+
+ flavor_esthil.35.t:0 ""
+ flavor_esthil.35.d:0 ""
+ flavor_esthil.35.a:0 ""
+
+ flavor_esthil.36.t: ""
+ flavor_esthil.36.d: ""
+ flavor_esthil.36.a: ""
+
+ flavor_esthil.37.t: ""
+ flavor_esthil.37.d: ""
+ flavor_esthil.37.a: ""
+
+ flavor_esthil.38.t: ""
+ flavor_esthil.38.d: ""
+ flavor_esthil.38.a: ""
+
+ flavor_esthil.39.t: ""
+ flavor_esthil.39.d: ""
+ flavor_esthil.39.a: ""
+
+ flavor_esthil.40.t: ""
+ flavor_esthil.40.d: ""
+ flavor_esthil.40.a: ""
+
+ flavor_esthil.41.t: ""
+ flavor_esthil.41.d: ""
+ flavor_esthil.41.a: ""
+
+ flavor_esthil.42.t: ""
+ flavor_esthil.42.d: ""
+ flavor_esthil.42.a: ""
+
+ flavor_esthil.43.t: ""
+ flavor_esthil.43.d: ""
+ flavor_esthil.43.a: ""
+
+ flavor_esthil.44.t: ""
+ flavor_esthil.44.d: ""
+ flavor_esthil.44.a: ""
+
+ flavor_esthil.45.t: ""
+ flavor_esthil.45.d: ""
+ flavor_esthil.45.a: ""
+
+ # Magic Project events
+ magic_project_esthil_necronomics.0.t: ""
+ magic_project_esthil_necronomics.0.d: ""
+ magic_project_esthil_necronomics.0.a: ""
+ magic_project_esthil_necronomics.1.t: ""
+ magic_project_esthil_necronomics.1.d: ""
+ magic_project_esthil_necronomics.1.a: ""
+ magic_project_esthil_necronomics.2.t: ""
+ magic_project_esthil_necronomics.2.d: ""
+ magic_project_esthil_necronomics.2.a: ""
+ magic_project_esthil_necronomics.3.t: ""
+ magic_project_esthil_necronomics.3.d: ""
+ magic_project_esthil_necronomics.3.a: ""
+ magic_project_esthil_necronomics.4.t: ""
+ magic_project_esthil_necronomics.4.d: ""
+ magic_project_esthil_necronomics.4.a: ""
+ magic_project_esthil_necronomics.5.t: ""
+ magic_project_esthil_necronomics.5.d: ""
+ magic_project_esthil_necronomics.5.a: ""
+ magic_project_esthil_necronomics.6.t: ""
+ magic_project_esthil_necronomics.6.d: ""
+ magic_project_esthil_necronomics.6.a: ""
+ magic_project_esthil_necronomics.7.t: ""
+ magic_project_esthil_necronomics.7.d: ""
+ magic_project_esthil_necronomics.7.a: ""
+ magic_project_esthil_necronomics.8.t: ""
+ magic_project_esthil_necronomics.8.d: ""
+ magic_project_esthil_necronomics.8.a: ""
+ magic_project_esthil_necronomics.9.t: ""
+ magic_project_esthil_necronomics.9.d: ""
+ magic_project_esthil_necronomics.9.a: ""
+ magic_project_esthil_necronomics.10.t: ""
+ magic_project_esthil_necronomics.10.d: ""
+ magic_project_esthil_necronomics.10.a: ""
+
+ # Modifiers
+ B54_cmod_canrecs_texts:0 "Canrec's Texts"
+ B54_cmod_canrecs_texts_desc:0 ""
+ B54_cmod_well_of_souls:0 "Well of Souls"
+ B54_cmod_well_of_souls_desc:0 ""
+ B54_cmod_everliving_lieutenants:0 "Everliving Lieutenants"
+ B54_cmod_everliving_lieutenants_desc:0 ""
+ B54_cmod_lichqueen_of_escann_1:0 "Lich Queen of Escann"
+ B54_cmod_lichqueen_of_escann_1_desc:0 ""
+ B54_cmod_food_scarcity_1:0 "Mild Food Scarcity"
+ B54_cmod_food_scarcity_1_desc:0 ""
+ B54_cmod_food_scarcity_2:0 "Moderate Food Scarcity"
+ B54_cmod_food_scarcity_2_desc:0 ""
+ B54_cmod_food_scarcity_3:0 "Major Food Scarcity"
+ B54_cmod_food_scarcity_3_desc:0 ""
+ B54_cmod_nobles_angry:0 "Alienated Nobility"
+ B54_cmod_nobles_angry_desc:0 ""
+ B54_cmod_nobles_happy:0 "Pleased Nobility"
+ B54_cmod_nobles_happy_desc:0 ""
+ B54_cmod_the_gleaming_blade:0 "§OCalindal, The Gleaming Blade§!"
+ B54_cmod_the_gleaming_blade_desc:0 ""
+
+ B54_pmod_esthil:0 "Esthíl"
+ B54_pmod_esthil_desc:0 ""
+ B54_pmod_esthil_academy_of_magic:0 "Esthíli Academy of Magic"
+ B54_pmod_esthil_academy_of_magic_desc:0 ""
+ B54_pmod_within_white_walls:0 "Within White Walls"
+ B54_pmod_within_white_walls_desc:0 ""
+ B54_pmod_the_black_sepulcher:0 "The Black Sepulcher"
+ B54_pmod_the_black_sepulcher_desc:0 ""
+ B54_pmod_castonath_academy:0 "Castonath Academy"
+ B54_pmod_castonath_academy_desc:0 ""
+ B54_pmod_skull_keep:0 "Skull Keep"
+ B54_pmod_skull_keep_desc:0 ""
+ B54_pmod_gulenhyl_mint:0 "The Gulenhyl Mint"
+ B54_pmod_gulenhyl_mint_desc:0 ""
+ B54_pmod_necrocratic_administration:0 "Necrocratic Administration"
+ B54_pmod_necrocratic_administration_desc:0 ""
+ B54_pmod_esthil_manufactory_bonus:0 "Magic for Manual Work"
+ B54_pmod_esthil_manufactory_bonus_desc:0 ""
+ B54_pmod_noble_autonomy_1:0 "Limited Noble Rights"
+ B54_pmod_noble_autonomy_1_desc:0 ""
+ B54_pmod_noble_autonomy_2:0 "Extensive Noble Rights"
+ B54_pmod_noble_autonomy_2_desc:0 ""
+ B54_pmod_sapphire_eye_hq:0 "Sapphire Eye Headquarters"
+ B54_pmod_sapphire_eye_hq_desc:0 ""
+ B54_pmod_morgurax_dread:0 "Cowed from the Skies"
+ B54_pmod_morgurax_dread_desc:0 ""
+ B54_pmod_deadmines_active_1:0 "Early Deadmines"
+ B54_pmod_deadmines_active_1_desc:0 ""
+ B54_pmod_deadmines_active_2:0 "Established Deadmines"
+ B54_pmod_deadmines_active_2_desc:0 ""
+ B54_pmod_deadmines_active_3:0 "Extensive Deadmines"
+ B54_pmod_deadmines_active_3_desc:0 ""
+ B54_pmod_deadmines_inactive_1:0 "Early Deadmines (Inactive)"
+ B54_pmod_deadmines_inactive_1_desc:0 ""
+ B54_pmod_deadmines_inactive_2:0 "Establisshed Deadmines (Inactive)"
+ B54_pmod_deadmines_inactive_2_desc:0 ""
+ B54_pmod_deadmines_inactive_3:0 "Extensive Deadmines (Inactive)"
+ B54_pmod_deadmines_inactive_3_desc:0 ""
+ B54_pmod_reapfields_active_1:0 "Early Reapfields"
+ B54_pmod_reapfields_active_1_desc:0 ""
+ B54_pmod_reapfields_active_2:0 "Established Reapfields"
+ B54_pmod_reapfields_active_2_desc:0 ""
+ B54_pmod_reapfields_active_3:0 "Extensive Reapfields"
+ B54_pmod_reapfields_active_3_desc:0 ""
+ B54_pmod_reapfields_inactive_1:0 "Early Reapfields (Inactive)"
+ B54_pmod_reapfields_inactive_1_desc:0 ""
+ B54_pmod_reapfields_inactive_2:0 "Established Reapfields (Inactive)"
+ B54_pmod_reapfields_inactive_2_desc:0 ""
+ B54_pmod_reapfields_inactive_3:0 "Extensive Reapfields (Inactive)" 
+ B54_pmod_reapfields_inactive_3_desc:0 "" 
+
+ # Other 
+ estate_mages_necrocratic_administration_rt:0 "The modifier '§YNecrocratic Administration§!' is removed from all provinces with a §YMage Tower§!."
+ B54_pmod_necrocratic_administration:0 "Necrocratic Administration"
+
+ B54_tt_necronomics_upgrade_deadmines:0 "The following will happen in all provinces with the §YDeadmines§! modifier."
+ B54_tt_necronomics_upgrade_reapfields:0 "The following will happen in all provinces with the §YReapfields§! modifier."
+
+ B54_tt_esthil_milling_around_unrest:0 "Unrest is rising among the peasantry..."
+ 
+ B54_tt_apply_within_white_walls_sans_castanor:0 "The following modifier will be applied to §Yall§! provinces within the §YWhite Walls§!, except for §Y[840.GetName]§! and the §Y[832.GetAreaName]§! area."
+ B54_tt_necronomics_death_tax_get:0 "We will now passively gain §Y1§! per development per month." # Esthil TODO figure out what gov power is actually called.
+
+ B54_MAGISTERIAL_EXPEDITION:0 "Magisterial Expedition"
+ B54_MAGISTERIAL_EXPEDITION_ADJ:0 "Expeditionary"
+
+
+
+
+
+ # OLD
+ 
 
  #Generic Flavour Events
 
