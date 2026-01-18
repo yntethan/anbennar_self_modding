@@ -40534,7 +40534,6 @@ B54_pmod_skull_keep = {
 	local_unrest = 5
 	global_unrest = -1
 	stability_cost_modifier = -0.1
-	# Esthil TODO monthly gov power from this
 }
 B54_pmod_gulenhyl_mint = {
 	local_gold_depletion_chance_modifier = -1

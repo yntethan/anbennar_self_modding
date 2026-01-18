@@ -6400,6 +6400,33 @@ S90_Ikomeye_reform = {
 	}
 }
 
+# Esthil government reform
+B54_gov_reform_the_dead_toil = {
+	icon = "landscape"
+	allow_normal_conversion = no
+	lock_level_when_selected = yes
+	potential = {
+		is_or_was_tag = { tag = B54 }
+		OR = {
+			has_reform = B54_gov_reform_the_dead_toil
+			have_had_reform = B54_gov_reform_the_dead_toil
+		}
+	}
+	modifiers = {
+		great_project_upgrade_cost = -0.25
+		great_project_upgrade_time = -0.25
+	}
+
+	custom_attributes = {
+		locked_government_type = yes
+	}
+
+	government_abilities = {
+		esthil_necronomics_mechanic_1
+		esthil_necronomics_mechanic_2
+	}
+}
+
 # Yemotaferi - Council of Wardens T1
 yemotaferi_council_of_wardens = {
 	icon = "people_walking"

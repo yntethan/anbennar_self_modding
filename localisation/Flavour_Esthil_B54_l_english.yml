@@ -306,6 +306,8 @@
  # Modifiers
  B54_cmod_canrecs_texts:0 "Canrec's Texts"
  B54_cmod_canrecs_texts_desc:0 ""
+ B54_cmod_want_not:0 "Want Not"
+ B54_cmod_want_not_desc:0 ""
  B54_cmod_well_of_souls:0 "Well of Souls"
  B54_cmod_well_of_souls_desc:0 ""
  B54_cmod_everliving_lieutenants:0 "Everliving Lieutenants"
@@ -376,17 +378,28 @@
  B54_pmod_reapfields_inactive_3:0 "Extensive Reapfields (Inactive)" 
  B54_pmod_reapfields_inactive_3_desc:0 "" 
 
- # Other 
- estate_mages_necrocratic_administration_rt:0 "The modifier '§YNecrocratic Administration§!' is removed from all provinces with a §YMage Tower§!."
- B54_pmod_necrocratic_administration:0 "Necrocratic Administration"
+ # Custom tooltips
+ B54_tt_necronomics_upgrade_deadmines:0 "Upgrade all §YDeadmines§!!."
+ B54_tt_necronomics_upgrade_reapfields:0 "Upgrade all §YReapfields§!!."
 
- B54_tt_necronomics_upgrade_deadmines:0 "The following will happen in all provinces with the §YDeadmines§! modifier."
- B54_tt_necronomics_upgrade_reapfields:0 "The following will happen in all provinces with the §YReapfields§! modifier."
+ unlock_privilege_estate_mages_B54_mistress_of_the_lodge_tt:0 "§YUnlock§! the §YMistress of the Lodge§! privilege.\n"
+ unlock_privilege_estate_mages_B54_necrocratic_administration_tt:0 "§YUnlock§! the §YNecrocratic Administration§! privilege.\n"
 
- B54_tt_esthil_milling_around_unrest:0 "Unrest is rising among the peasantry..."
- 
+ B54_tt_necrocrats_disable_privileges:0 "§YDisable§! the §YMagocratic Administration! and §YCaretakers of Mage Towers§! privileges."
+ B54_tt_a_source_of_power_divination:0 "If or when Mages are §ZProficient§! in Divination:"
+ B54_tt_a_source_of_power_transmutation:0 "\nIf or when Mages are §ZProficient§! in Transmutation:" 
+ B54_tt_a_source_of_power_later:0 "\nThese effects can be achieved at a later point, once the requisite Estate Spell Levels have been achieved."
+
  B54_tt_apply_within_white_walls_sans_castanor:0 "The following modifier will be applied to §Yall§! provinces within the §YWhite Walls§!, except for §Y[840.GetName]§! and the §Y[832.GetAreaName]§! area."
  B54_tt_necronomics_death_tax_get:0 "We will now passively gain §Y1§! per development per month." # Esthil TODO figure out what gov power is actually called.
+
+ B54_tt_esthil_milling_around_unrest:0 "Unrest is rising among the peasantry..."
+
+ # Other 
+ estate_mages_B54_necrocratic_administration_rt:0 "The modifier '§YNecrocratic Administration§!' is removed from all provinces with a §YMage Tower§!."
+ B54_pmod_necrocratic_administration:0 "Necrocratic Administration"
+
+
 
  B54_MAGISTERIAL_EXPEDITION:0 "Magisterial Expedition"
  B54_MAGISTERIAL_EXPEDITION_ADJ:0 "Expeditionary"

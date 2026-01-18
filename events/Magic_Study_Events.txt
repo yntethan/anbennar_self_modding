@@ -498,6 +498,8 @@ country_event = { #Estate Study Success
 			change_variable = { num_times_studied_magic_total = 1 }
 		}
 
+		B54_on_estate_study_effect = yes
+
 		trigger_switch = {
 			on_trigger = has_country_flag
 		

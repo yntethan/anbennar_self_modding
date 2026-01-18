@@ -40,7 +40,7 @@ esthil_missions_a1 = {
 		}
 		
 		effect = {
-			# ESTHIL TODO
+			country_event = { id = flavor_esthil.2 }
 		}
 	}
 
@@ -65,7 +65,7 @@ esthil_missions_a1 = {
 		
 		effect = {
 			give_magical_infrastructure_perm_bypass = yes
-			# ESTHIL TODO, estate privilege
+			unlock_estate_privilege = { estate_privilege = estate_mages_B54_mistress_of_the_lodge }
 			change_estate_land_share = { estate = estate_church share = -2.5 }	
 			change_estate_land_share = { estate = estate_nobles share = -2.5 }	
 			change_estate_land_share = { estate = estate_burghers share = -2.5 }	
@@ -118,6 +118,24 @@ esthil_missions_a1 = {
 		
 		effect = {
 			add_country_modifier = { name = B54_cmod_want_not duration = -1 }
+			simple_dynamic_effect_without_alternative = {
+				first_custom_tooltip = "B54_tt_a_source_of_power_divination"
+				first_limit = "is_estate_divination_level_1_minimum = yes"
+				first_effect = "B54_se_upgrade_deadmines = yes"
+				second_custom_tooltip = "B54_tt_a_source_of_power_transmutation"
+				second_limit = "is_estate_transmutation_level_1_minimum = yes"
+				second_effect = "B54_se_upgrade_reapfields = yes"
+			}
+			custom_tooltip = B54_tt_a_source_of_power_later
+
+			hidden_effect = {
+				if = { limit = { NOT = { is_estate_divination_level_1_minimum = yes } }
+					set_country_flag = B54_cflag_deadmines_upgrade_pending
+				}
+				if = { limit = { NOT = { is_estate_transmutation_level_1_minimum = yes } }
+					set_country_flag = B54_cflag_reapfields_upgrade_pending
+				}
+			}
 		}
 	}
 }
@@ -159,7 +177,7 @@ esthil_missions_b1 = {
 				# ESTHIL TODO, having won battles against orcs, rather than casualties?
 				NOT = {
 					custom_trigger_tooltip = {
-						tooltip = B54_the_invaders_cttt
+						tooltip = B54_tt_the_invaders
 						inner_castanor_region = {
 							type = any
 							owner = {
@@ -181,7 +199,7 @@ esthil_missions_b1 = {
 		}
 		
 		effect = {
-			# ESTHIL TODO
+			add_government_reform = B54_gov_reform_the_dead_toil
 			hidden_effect = { country_event = { id = flavor_esthil.11 days = 90 } }
 		}
 	}
@@ -239,10 +257,10 @@ esthil_missions_b1 = {
 			has_estate_privilege = estate_mages_development_of_mage_towers
 			has_estate_privilege = estate_mages_magocratic_administration
 		}
-		
+	
 		effect = {
-			# ESTHIL TODO
-			# Needs to make custom TT explainign privileges being disabled and new ones being made.
+			custom_tooltip = B54_tt_necrocrats_disable_privileges
+			unlock_estate_privilege = { estate_privilege = estate_mages_B54_necrocratic_administration }
 		}
 	}
 
