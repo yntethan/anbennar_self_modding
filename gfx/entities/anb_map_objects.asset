@@ -106,7 +106,7 @@ entity = {
 entity = {
 	name = "turt_entity"
 	pdxmesh = "turt_mesh"
-
+		
 	state = { name = "idle"		animation = "idle" }
 }
 
