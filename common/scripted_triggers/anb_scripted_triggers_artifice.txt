@@ -1682,7 +1682,6 @@ artifice_has_religious_invention = {
 		religion = the_thought
 		religion = xhazobkult
 		religion = the_hunt
-		has_country_modifier = mechanim_administration
 	}
 }
 
