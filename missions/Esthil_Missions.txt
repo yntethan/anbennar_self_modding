@@ -235,8 +235,7 @@ esthil_missions_b1 = {
 		}
 		
 		effect = {
-			# ESTHIL TODO
-			# Custom tooltip, unlocks project
+			# ESTHIL TODO, Custom tooltip, unlocks project
 			B54_se_add_gov_power = { added_gov_power = -1000 }
 			865 = { add_province_modifier = { name = B54_pmod_the_black_sepulcher duration = -1 } }
 		}
@@ -290,7 +289,10 @@ esthil_missions_b1 = {
 		}
 		
 		trigger = {
-			# ESTHIL TODO level 1 magical project requirement
+			custom_trigger_tooltip = {
+				tooltip = B54_tt_magic_project_stage_1_done
+				has_country_flag = B54_cflag_esthil_necronomics_1
+			}
 			nortmere_area = {
 				type = all
 				owned_by = ROOT
@@ -357,19 +359,46 @@ esthil_missions_b1 = {
 		}
 		
 		effect = {
-			# Esthil TODO
-			# Tooltip explaining farm estate allowing extra manufactory.
-			# Tooltip saying that gold will not be flipped?
 			lower_nath_area = { 
 				change_trade_goods = wine
-				add_province_modifier = { name = B54_pmod_reapfields_active_1 duration = -1}
+				B54_se_apply_current_reapfields = yes
 			}
 			nortmere_area = { 
 				change_trade_goods = grain
-				add_province_modifier = { name = B54_pmod_reapfields_active_1 duration = -1}
+				B54_se_apply_current_reapfields = yes
+			}
+			if = { 
+				limit = {
+					OR = {
+						lower_nath_area = {
+							type = any
+							trade_goods = gold
+						}
+						nortmere_area = {
+							type = any
+							trade_goods = gold
+						}
+					}
+				}
+				custom_tooltip = B54_tt_no_gold_flip
 			}
 			B54_se_decrease_food_scarcity = yes
-			hidden_effect = { set_country_flag = B54_cflag_reapfields_level_1 }
+			custom_tooltip = B54_tt_farm_estates_bonus
+			tooltip = {
+				random_owned_province = { limit = { has_building = farm_estate }
+					add_province_modifier = { name = B54_pmod_esthil_manufactory_bonus duration = -1 }
+				}
+			}
+			custom_tooltip = B54_tt_reapfields_enabled
+			hidden_effect = {
+				B54_se_upgrade_reapfields = yes
+				every_owned_province = { limit = { has_building = farm_estate }
+					add_province_modifier = { name = B54_pmod_esthil_manufactory_bonus duration = -1 }
+					if = { limit = { has_building = mage_tower }
+						B54_se_apply_current_reapfields = yes
+					}
+				}
+			}
 		}
 	}
 }
@@ -663,7 +692,8 @@ esthil_missions_d1 = {
 			# ESTHIL TODO
 			# Custom tooltip explaining trade good flip plus Deadmines modifier and application of Deposit Divination.
 			random_owned_province = { limit = { OR = { area = coalwoud_area area = serpentsmarck_area province_id = 860 } }
-				add_province_modifier = { name = B54_pmod_deadmines_active_1 duration = -1 }
+				B54_se_apply_current_deadmines = yes
+				add_province_modifier = { name = divination_1_deposit_divination_local_mod duration = 1825 }
 			}
 			hidden_effect = {
 				B54_se_upgrade_deadmines = yes
@@ -673,9 +703,9 @@ esthil_missions_d1 = {
 							1 = { change_trade_goods = iron }
 							1 = { change_trade_goods = copper }
 						}
-						add_province_modifier = { name = divination_1_deposit_divination_local_mod duration = 1825 }
 					}
-					add_province_modifier = { name = B54_pmod_deadmines_active_1 duration = -1 }
+					add_province_modifier = { name = divination_1_deposit_divination_local_mod duration = 1825 }
+					B54_se_apply_current_deadmines = yes
 				}
 				serpentsmarck_area = { 
 					if = { limit = { NOT = { province_with_mineable_goods = yes } }
@@ -683,9 +713,9 @@ esthil_missions_d1 = {
 							1 = { change_trade_goods = iron }
 							1 = { change_trade_goods = copper }
 						}
-						add_province_modifier = { name = divination_1_deposit_divination_local_mod duration = 1825 }
 					}
-					add_province_modifier = { name = B54_pmod_deadmines_active_1 duration = -1 }
+					add_province_modifier = { name = divination_1_deposit_divination_local_mod duration = 1825 }
+					B54_se_apply_current_deadmines = yes
 				}
 				860 = { 
 					if = { limit = { NOT = { province_with_mineable_goods = yes } }
@@ -693,9 +723,9 @@ esthil_missions_d1 = {
 							1 = { change_trade_goods = iron }
 							1 = { change_trade_goods = copper }
 						}
-						add_province_modifier = { name = divination_1_deposit_divination_local_mod duration = 1825 }
 					}
-					add_province_modifier = { name = B54_pmod_deadmines_active_1 duration = -1 }
+					add_province_modifier = { name = divination_1_deposit_divination_local_mod duration = 1825 }
+					B54_se_apply_current_deadmines = yes
 				}
 			}
 		}

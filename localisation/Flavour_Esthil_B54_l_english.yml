@@ -9,7 +9,6 @@
  # Writing by ???
  # Government Mechanic art by Helgi
 
-
  # New
  # Missions
  B54_mission_gather_canrecs_texts_title:0 "Gather Canrec's Texts"
@@ -395,6 +394,11 @@
 
  unlock_privilege_estate_mages_B54_mistress_of_the_lodge_tt:0 "§YUnlock§! the §YMistress of the Lodge§! privilege.\n"
  unlock_privilege_estate_mages_B54_necrocratic_administration_tt:0 "§YUnlock§! the §YNecrocratic Administration§! privilege.\n"
+
+ B54_tt_magic_project_stage_1_done:0 "Has completed the §Yfirst stage§! of the §YNecronomics§! magic project." # Esthil TODO, final name
+ B54_tt_farm_estates_bonus:0 "Every current and future province with a §YFarm Estate§! gains the following bonus:"
+ B54_tt_reapfields_enabled:0 "Every current and future provinces with both §YFarm Estates§! and a §YMage Tower§! will gain the §YReapfields§! modifier."
+ B54_tt_no_gold_flip:0 "Any province producing §YGold§! is exempt from this effect."
 
  B54_tt_necrocrats_disable_privileges:0 "§YDisable§! the §YMagocratic Administration! and §YCaretakers of Mage Towers§! privileges."
  B54_tt_a_source_of_power_divination:0 "If or when Mages are §ZProficient§! in Divination:"
