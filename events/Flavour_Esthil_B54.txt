@@ -1086,7 +1086,7 @@ country_event = {
 					add_mil_tech = 1
 				}
 				add_treasury = 2500
-				add_manpower = 50000
+				add_manpower = 50
 			}
 			create_unit_forcelimit_percentage = { type = infantry force_limit_percentage  = 0.8 }
 			create_unit_forcelimit_percentage = { type = cavalry force_limit_percentage  = 0.2 }
@@ -1137,7 +1137,7 @@ country_event = {
 			}
 		}
 		B02 = {
-			add_manpower = 25000
+			add_manpower = 25
 			create_unit_forcelimit_percentage = { type = infantry force_limit_percentage  = 0.4 }
 			create_unit_forcelimit_percentage = { type = cavalry force_limit_percentage  = 0.1 }
 		}

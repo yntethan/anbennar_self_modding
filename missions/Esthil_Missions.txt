@@ -597,11 +597,48 @@ esthil_missions_c1 = {
 			B54_mission_needs_must
 		}
 		
-		provinces_to_highlight = { }
+		provinces_to_highlight = {
+			OR = {
+				AND = {
+					region = south_castanor_region
+					NOT = { owned_by = ROOT }
+					OR = {
+						area = burnoll_area
+						area = escerfork_area
+						area = humacvord_area
+						area = medirleigh_area
+						area = themin_area
+					}
+				}
+				AND = {
+					owned_by = ROOT
+					OR = {
+						AND = {
+							OR = {
+								trade_goods = iron
+								trade_goods = copper
+								trade_goods = mithril
+							}
+							NOT = { B54_st_has_any_deadmines = yes }
+						}
+						AND = {
+							OR = {
+								trade_goods = grain
+								trade_goods = livestock
+								trade_goods = wine
+								trade_goods = fungi
+								trade_goods = serpentbloom
+							}
+							NOT = { B54_st_has_any_reapfields = yes }
+						}
+					}
+				}
+			}
+		}
 		
 		trigger = {
 			custom_trigger_tooltip = {
-				tooltip = B54_the_practice_of_necronomics_cttt
+				tooltip = B54_tt_the_practice_of_necronomics_claims
 				burnoll_area = { type = all owned_by = ROOT }
 				escerfork_area = { type = all owned_by = ROOT }
 				humacvord_area = { type = all owned_by = ROOT }
@@ -611,15 +648,17 @@ esthil_missions_c1 = {
 			is_estate_necromancy_level_2_minimum = yes 
 			calc_true_if = {
 				all_owned_province = { 
-					B54_st_has_active_deadmines = yes
+					B54_st_has_any_deadmines = yes
 				}
 				amount = 10
+				desc = B54_tt_num_of_deadmines
 			}
 			calc_true_if = {
 				all_owned_province = { 
-					B54_st_has_active_reapfields = yes
+					B54_st_has_any_reapfields = yes
 				}
 				amount = 10
+				desc = B54_tt_num_of_reapfields
 			}
 			is_month = 8
 			NOT = { is_month = 10 }
@@ -893,7 +932,7 @@ esthil_missions_e1 = {
 		
 		trigger = {
 			custom_trigger_tooltip = {
-				tooltip = B54_from_souls_to_steel_cttt
+				tooltip = B54_tt_owns_land_within_white_walls
 				owns = 756
 				inner_castanor_region = {
 					type = all
