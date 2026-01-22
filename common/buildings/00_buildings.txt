@@ -99,6 +99,7 @@ marketplace = {
 
 	on_construction_started = {  #Fires when you start the construction,  ROOT - Province FROM - Country that started 1.35
 		anb_instantly_finish_next_construction = yes
+		B54_se_subtract_construction_cost = { cost_100 = yes }
 	}
 	on_construction_canceled = { } #Fires when you cancel the construction, ROOT - Province FROM - Country that canceled 1.25
 
@@ -169,6 +170,7 @@ workshop = {
 
 	on_construction_started = {  #Fires when you start the construction,  ROOT - Province FROM - Country that started 1.35
 		anb_instantly_finish_next_construction = yes
+		B54_se_subtract_construction_cost = { cost_100 = yes }
 	}
 
 	allow_in_gold_provinces = no
@@ -402,6 +404,7 @@ temple = {
 
 	on_construction_started = {  #Fires when you start the construction,  ROOT - Province FROM - Country that started 1.35
 		anb_instantly_finish_next_construction = yes
+		B54_se_subtract_construction_cost = { cost_100 = yes }
 	}
 
 	ai_will_do = {
@@ -493,6 +496,7 @@ barracks = {
 
 	on_construction_started = {  #Fires when you start the construction,  ROOT - Province FROM - Country that started 1.35
 		anb_instantly_finish_next_construction = yes
+		B54_se_subtract_construction_cost = { cost_100 = yes }
 	}
 
 	ai_will_do = {
@@ -537,6 +541,7 @@ shipyard = {
 
 	on_construction_started = {  #Fires when you start the construction,  ROOT - Province FROM - Country that started 1.35
 		anb_instantly_finish_next_construction = yes
+		B54_se_subtract_construction_cost = { cost_100 = yes }
 	}
 
 	ai_will_do = {
@@ -811,6 +816,7 @@ fort_15th = {
 
 	on_construction_started = {  #Fires when you start the construction,  ROOT - Province FROM - Country that started 1.35
 		anb_instantly_finish_next_construction = yes
+		B54_se_subtract_construction_cost = { cost_200 = yes }
 	}
 
 	onmap = yes
@@ -906,6 +912,7 @@ coastal_defence = {
 
 	on_construction_started = {  #Fires when you start the construction,  ROOT - Province FROM - Country that started 1.35
 		anb_instantly_finish_next_construction = yes
+		B54_se_subtract_construction_cost = { cost_100 = yes }
 	}
 
 	ai_will_do = {
@@ -970,6 +977,7 @@ courthouse = {
 
 	on_construction_started = {  #Fires when you start the construction,  ROOT - Province FROM - Country that started 1.35
 		anb_instantly_finish_next_construction = yes
+		B54_se_subtract_construction_cost = { cost_100 = yes }
 	}
 
 	ai_will_do = {
@@ -1105,6 +1113,7 @@ dock = {
 
 	on_construction_started = {  #Fires when you start the construction,  ROOT - Province FROM - Country that started 1.35
 		anb_instantly_finish_next_construction = yes
+		B54_se_subtract_construction_cost = { cost_100 = yes }
 	}
 
 	ai_will_do = {
@@ -1198,6 +1207,7 @@ regimental_camp = {
 
 	on_construction_started = {  #Fires when you start the construction,  ROOT - Province FROM - Country that started 1.35
 		anb_instantly_finish_next_construction = yes
+		B54_se_subtract_construction_cost = { cost_200 = yes }
 	}
 
 	ai_will_do = {
@@ -1446,6 +1456,7 @@ fort_16th = {
 
 	on_construction_started = {  #Fires when you start the construction,  ROOT - Province FROM - Country that started 1.35
 		anb_instantly_finish_next_construction = yes
+		B54_se_subtract_construction_cost = { cost_400 = yes }
 	}
 
 	onmap = yes
@@ -1542,6 +1553,7 @@ naval_battery = {
 
 	on_construction_started = {  #Fires when you start the construction,  ROOT - Province FROM - Country that started 1.35
 		anb_instantly_finish_next_construction = yes
+		B54_se_subtract_construction_cost = { cost_200 = yes }
 	}
 
 	modifier = {
@@ -1700,6 +1712,7 @@ cathedral = {
 
 	on_construction_started = {  #Fires when you start the construction,  ROOT - Province FROM - Country that started 1.35
 		anb_instantly_finish_next_construction = yes
+		B54_se_subtract_construction_cost = { cost_300 = yes }
 	}
 
 	ai_will_do = {
@@ -1781,6 +1794,7 @@ university = {
 
 	on_construction_started = {  #Fires when you start the construction,  ROOT - Province FROM - Country that started 1.35
 		anb_instantly_finish_next_construction = yes
+		B54_se_subtract_construction_cost = { cost_300 = yes }
 	}
 
 	ai_will_do = {
@@ -1917,6 +1931,7 @@ trade_depot = {
 
 	on_construction_started = {  #Fires when you start the construction,  ROOT - Province FROM - Country that started 1.35
 		anb_instantly_finish_next_construction = yes
+		B54_se_subtract_construction_cost = { cost_300 = yes }
 	}
 
 	ai_will_do = {
@@ -1978,6 +1993,7 @@ grand_shipyard = {
 
 	on_construction_started = {  #Fires when you start the construction,  ROOT - Province FROM - Country that started 1.35
 		anb_instantly_finish_next_construction = yes
+		B54_se_subtract_construction_cost = { cost_300 = yes }
 	}
 
 	ai_will_do = {
@@ -2087,6 +2103,7 @@ training_fields = {
 
 	on_construction_started = {  #Fires when you start the construction,  ROOT - Province FROM - Country that started 1.35
 		anb_instantly_finish_next_construction = yes
+		B54_se_subtract_construction_cost = { cost_300 = yes }
 	}
 
 	ai_will_do = {
@@ -2325,6 +2342,7 @@ fort_17th = {
 
 	on_construction_started = {  #Fires when you start the construction,  ROOT - Province FROM - Country that started 1.35
 		anb_instantly_finish_next_construction = yes
+		B54_se_subtract_construction_cost = { cost_600 = yes }
 	}
 
 	onmap = yes
@@ -2445,6 +2463,7 @@ stock_exchange = {
 
 	on_construction_started = {  #Fires when you start the construction,  ROOT - Province FROM - Country that started 1.35
 		anb_instantly_finish_next_construction = yes
+		B54_se_subtract_construction_cost = { cost_400 = yes }
 	}
 
 	ai_will_do = {
@@ -2492,6 +2511,7 @@ counting_house = {
 
 	on_construction_started = {  #Fires when you start the construction,  ROOT - Province FROM - Country that started 1.35
 		anb_instantly_finish_next_construction = yes
+		B54_se_subtract_construction_cost = { cost_400 = yes }
 	}
 
 	allow_in_gold_provinces = no
@@ -2548,6 +2568,7 @@ town_hall = {
 
 	on_construction_started = {  #Fires when you start the construction,  ROOT - Province FROM - Country that started 1.35
 		anb_instantly_finish_next_construction = yes
+		B54_se_subtract_construction_cost = { cost_200 = yes }
 	}
 
 	ai_will_do = {
@@ -2679,6 +2700,7 @@ drydock = {
 
 	on_construction_started = {  #Fires when you start the construction,  ROOT - Province FROM - Country that started 1.35
 		anb_instantly_finish_next_construction = yes
+		B54_se_subtract_construction_cost = { cost_300 = yes }
 	}
 
 
@@ -2738,6 +2760,7 @@ conscription_center = {
 
 	on_construction_started = {  #Fires when you start the construction,  ROOT - Province FROM - Country that started 1.35
 		anb_instantly_finish_next_construction = yes
+		B54_se_subtract_construction_cost = { cost_400 = yes }
 	}
 
 	ai_will_do = {
@@ -2972,6 +2995,7 @@ fort_18th = {
 
 	on_construction_started = {  #Fires when you start the construction,  ROOT - Province FROM - Country that started 1.35
 		anb_instantly_finish_next_construction = yes
+		B54_se_subtract_construction_cost = { cost_800 = yes }
 	}
 
 	onmap = yes
@@ -3095,6 +3119,7 @@ wharf = {
 
 	on_construction_started = {  #Fires when you start the construction,  ROOT - Province FROM - Country that started 1.35
 		anb_instantly_finish_next_construction = yes
+		B54_se_subtract_construction_cost = { cost_500 = yes }
 	}
 
 	ai_will_do = {
@@ -3198,6 +3223,7 @@ weapons = {
 		gronstunad_building_authority_effect = { value = 5 }
 		on_production_manufactory_built_effect = yes
 		on_built_manufactory_effect = yes
+		B54_se_add_manufactory_province_modifiers = { weapons = yes }
 	}
 
 	on_destroyed = {
@@ -3221,12 +3247,14 @@ weapons = {
 			limit = { has_province_modifier = beikling_better_forging }
 			remove_province_modifier = beikling_better_forging
 		}
+		B54_se_remove_manufactory_province_modifiers = { weapons = yes }
 	}
 	on_obsolete = {
 	}
 
 	on_construction_started = {  #Fires when you start the construction,  ROOT - Province FROM - Country that started 1.35
 		anb_instantly_finish_next_construction = yes
+		B54_se_subtract_construction_cost = { cost_500 = yes }
 	}
 
 	ai_will_do = {
@@ -3328,6 +3356,7 @@ textile = {
 
 	on_construction_started = {  #Fires when you start the construction,  ROOT - Province FROM - Country that started 1.35
 		anb_instantly_finish_next_construction = yes
+		B54_se_subtract_construction_cost = { cost_500 = yes }
 	}
 
 	ai_will_do = {
@@ -3412,6 +3441,7 @@ plantations = {
 
 	on_construction_started = {  #Fires when you start the construction,  ROOT - Province FROM - Country that started 1.35
 		anb_instantly_finish_next_construction = yes
+		B54_se_subtract_construction_cost = { cost_500 = yes }
 	}
 
 	ai_will_do = {
@@ -3533,6 +3563,7 @@ tradecompany = {
 
 	on_construction_started = {  #Fires when you start the construction,  ROOT - Province FROM - Country that started 1.35
 		anb_instantly_finish_next_construction = yes
+		B54_se_subtract_construction_cost = { cost_500 = yes }
 	}
 
 	ai_will_do = {
@@ -3653,6 +3684,8 @@ farm_estate = {
 				duration = -1
 			}
 		}
+		
+		B54_se_add_manufactory_province_modifiers = { farm_estate = yes }
 	}
 
 	on_destroyed = {
@@ -3711,12 +3744,15 @@ farm_estate = {
 
 		#shelokmengi
 		remove_province_modifier = S57_empire_of_grain
+
+		B54_se_remove_manufactory_province_modifiers = { farm_estate = yes }
 	}
 	on_obsolete = {
 	}
 
 	on_construction_started = {  #Fires when you start the construction,  ROOT - Province FROM - Country that started 1.35
 		anb_instantly_finish_next_construction = yes
+		B54_se_subtract_construction_cost = { cost_500 = yes }
 	}
 
 	ai_will_do = {
@@ -3820,6 +3856,7 @@ mills = {
 
 	on_construction_started = {  #Fires when you start the construction,  ROOT - Province FROM - Country that started 1.35
 		anb_instantly_finish_next_construction = yes
+		B54_se_subtract_construction_cost = { cost_500 = yes }
 	}
 
 	ai_will_do = {
@@ -3896,6 +3933,7 @@ furnace = {
 
 	on_construction_started = {  #Fires when you start the construction,  ROOT - Province FROM - Country that started 1.35
 		anb_instantly_finish_next_construction = yes
+		B54_se_subtract_construction_cost = { cost_500 = yes }
 	}
 
 	ai_will_do = {
@@ -3986,6 +4024,7 @@ ramparts = {
 
 	on_construction_started = {  #Fires when you start the construction,  ROOT - Province FROM - Country that started 1.35
 		anb_instantly_finish_next_construction = yes
+		B54_se_subtract_construction_cost = { cost_500 = yes }
 	}
 
 
@@ -4186,6 +4225,7 @@ soldier_households = {
 
 	on_construction_started = {  #Fires when you start the construction,  ROOT - Province FROM - Country that started 1.35
 		anb_instantly_finish_next_construction = yes
+		B54_se_subtract_construction_cost = { cost_500 = yes }
 	}
 
 	ai_will_do = {
@@ -4295,6 +4335,7 @@ impressment_offices = {
 
 	on_construction_started = {  #Fires when you start the construction,  ROOT - Province FROM - Country that started 1.35
 		anb_instantly_finish_next_construction = yes
+		B54_se_subtract_construction_cost = { cost_500 = yes }
 	}
 
 	ai_will_do = {
@@ -4437,6 +4478,7 @@ state_house = {
 
 	on_construction_started = {  #Fires when you start the construction,  ROOT - Province FROM - Country that started 1.35
 		anb_instantly_finish_next_construction = yes
+		B54_se_subtract_construction_cost = { cost_500 = yes }
 	}
 
 	ai_will_do = {
@@ -4691,6 +4733,8 @@ mage_tower = {
 				}
 			}
 		}
+
+		B54_se_add_manufactory_province_modifiers = { mage_tower = yes}
 	}
 	on_destroyed = {
 		if = {
@@ -4791,10 +4835,13 @@ mage_tower = {
 		umbral_fog_clear = yes #umbral covenant
 		#Mage Estate
 		remove_province_modifier = estate_mages_development_of_mage_towers_mod
+
+		B54_se_remove_manufactory_province_modifiers = { mage_tower = yes }
 	}
 
 	on_construction_started = {  #Fires when you start the construction,  ROOT - Province FROM - Country that started 1.35
 		anb_instantly_finish_next_construction = yes
+		B54_se_subtract_construction_cost = { cost_500 = yes }
 	}
 }
 

@@ -1522,3 +1522,47 @@ country_event = {
 		# Esthil TODO
 	}
 }
+
+## Necronomics events
+# Tried Aid Construction, had too little gov power.
+country_event = {
+	id = flavor_esthil.100
+	title = flavor_esthil.100.t
+	desc = flavor_esthil.100.d
+	picture = BIG_BOOK_eventPicture
+	
+	is_triggered_only = yes
+	
+	# Notification. "Alright", "Don't tell me again for X years" (10?), or "Never tell me again".
+	option = {
+		name = "flavor_esthil.100.a"
+		ai_chance = {
+			factor = 100
+		}
+		# Esthil TODO
+	}
+}
+
+# Ran out of gov power, turn off Deadmines and Reapfields.
+country_event = {
+	id = flavor_esthil.101
+	title = flavor_esthil.101.t
+	desc = flavor_esthil.101.d
+	picture = BIG_BOOK_eventPicture
+	
+	is_triggered_only = yes
+	
+	immediate = {
+		hidden_effect = {
+			# ESTHIL TODO, turn off everything
+		}
+	}
+
+	option = {
+		name = "flavor_esthil.101.a"
+		ai_chance = {
+			factor = 100
+		}
+		# Esthil TODO
+	}
+}
