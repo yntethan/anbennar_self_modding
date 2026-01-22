@@ -4482,6 +4482,7 @@ on_siege_lost_province =  {
 # root = location, from = country that abandons colony
 # Fired right before the colony is abandoned.
 on_abandon_colony = {
+	remove_province_flag = precursor_steel_tracking
 }
 
 # province
@@ -23850,6 +23851,18 @@ on_colony_established = {
 			name = reveria_nostalgic_cold
 			duration = -1
 		}
+	}
+	if = {
+		limit = {
+			continent = oceania
+			FROM = {
+				OR = {
+					has_estate_privilege = artifice_invention_steel_tracking
+					has_estate_privilege = artifice_invention_mech_steel_detector
+				}
+			}			
+		}
+		set_province_flag = precursor_steel_tracking
 	}
 }
 
