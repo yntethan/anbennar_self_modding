@@ -1723,7 +1723,6 @@ estate_mages_train_rhaidd = {
 	}
 }
 
-# ESTHIL TODO, Mistress of the Lodge + Necrocratic Administration
 estate_mages_B54_mistress_of_the_lodge = {
 	icon = privilege_temple_complex
 	loyalty = 0.1
@@ -1862,14 +1861,20 @@ estate_mages_B54_necrocratic_administration = {
 	}
 	on_revoked_province = {
 		remove_province_modifier = B54_pmod_necrocratic_administration
-		if = { limit = { NOT = { has_building = farm_estate has_building = weapons } }
+		hidden_effect = {
 			remove_province_modifier = B54_pmod_esthil_manufactory_bonus
+			if = { limit = { OR = { has_building = weapons has_building = farm_estate } }
+				add_province_modifier = { name = B54_pmod_esthil_manufactory_bonus duration = -1 }
+			}
 		}
 	}
 	on_invalid_province = {
 		remove_province_modifier = B54_pmod_necrocratic_administration
-		if = { limit = { NOT = { has_building = farm_estate has_building = weapons } }
+		hidden_effect = {
 			remove_province_modifier = B54_pmod_esthil_manufactory_bonus
+			if = { limit = { OR = { has_building = weapons has_building = farm_estate } }
+				add_province_modifier = { name = B54_pmod_esthil_manufactory_bonus duration = -1 }
+			}
 		}
 	}
 
@@ -1882,16 +1887,6 @@ estate_mages_B54_necrocratic_administration = {
 		}
 		modifier = { 
 			max_estate_spell_levels = 3
-		}
-		is_bad = no
-	}
-	conditional_modifier = {
-		trigger = { 
-			mission_completed = B54_mission_inner_circle_everliving
-			is_estate_necromancy_level_2 = yes
-		}
-		modifier = { 
-			max_estate_spell_levels = 2
 		}
 		is_bad = no
 	}
