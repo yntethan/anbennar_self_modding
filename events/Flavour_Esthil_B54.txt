@@ -520,7 +520,12 @@ country_event = {
 			factor = 100
 		}
 		add_historical_rival = B02
-		# ESTHIL TODO determine which Escanni states to count as evil. Luciande and Wyvernheart, for example, has nothing to complain about.
+		every_known_country = { limit = { capital_scope = { province_group = escann_proper } NOT = { has_country_modifier = monstrous_nation } } 
+			add_opinion = {
+				who = B54
+				modifier = B54_omod_blatant_necromancer
+			}
+		}
 		random_owned_province = { spawn_rebels = { type = particularist_rebels size = 2 } }
 	}
 }
@@ -731,7 +736,11 @@ country_event = {
 		ai_chance = {
 			factor = 100
 		}
-		# Esthil TODO, exceptional willpower effect. Recursive event? Or just queue one up a while from now?
+
+		custom_tooltip = B54_tt_varina_slow_study_exemption
+		hidden_effect = {
+			set_ruler_flag = B54_rflag_varina_slow_study_exemption
+		}
 	}
 }
 
@@ -942,7 +951,8 @@ country_event = {
 		ai_chance = {
 			factor = 100
 		}
-		# Esthil TODO, wait for balance review, they might have something to say about this
+		B54_se_apply_lich_queen_modifiers = yes
+		custom_tooltip = B54_tt_esthil_lich_queen_of_escann
 	}
 }
 

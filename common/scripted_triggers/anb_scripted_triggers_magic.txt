@@ -1859,6 +1859,14 @@ slow_study_ruler = {
 		is_long_lived_ruler = yes
 		ruler_is_immortal = yes
 	}
+	# Varina exemption from a MT reward
+	NOT = {
+		AND = {
+			has_ruler_flag = esthil_varina
+			has_ruler_flag = B54_rflag_varina_slow_study_exemption
+			NOT = { ruler_age = 100 }
+		}
+	}
 }
 slow_study_heir = {
 	OR = {

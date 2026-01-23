@@ -1,4 +1,4 @@
-l_english:
+﻿l_english:
  # Designed and implemented by Magnive.
  # Region review by Crist, TheForsaken, and AvaterOfKhaine.
  # UI review by Jothell
@@ -407,26 +407,52 @@ l_english:
  B54_tt_necronomics_upgrade_deadmines:0 "Upgrade all §YDeadmines§!!."
  B54_tt_necronomics_upgrade_reapfields:0 "Upgrade all §YReapfields§!!."
 
+ B54_tt_reduced_research_regulations_augmentation:0 "§YReduced Research Regulations§! will provide §G+10%§! Estate Experience Modifier."
+
  unlock_privilege_estate_mages_B54_mistress_of_the_lodge_tt:0 "§YUnlock§! the §YMistress of the Lodge§! privilege.\n"
  unlock_privilege_estate_mages_B54_necrocratic_administration_tt:0 "§YUnlock§! the §YNecrocratic Administration§! privilege.\n"
 
+ B54_tt_necronomics_unlock:0 "Enables the §YNecronomics§! Magical Project."
+
  B54_tt_magic_project_stage_1_done:0 "Has completed the §Yfirst stage§! of the §YNecronomics§! magic project." # Esthil TODO, final name
- B54_tt_farm_estates_bonus:0 "Every current and future province with a §YFarm Estate§! gains the following bonus:"
- B54_tt_reapfields_enabled:0 "Every current and future provinces with both §YFarm Estates§! and a §YMage Tower§! will gain the §YReapfields§! modifier."
+ B54_tt_farm_estates_bonus:0 "Every current and future province with §YFarm Estate§! gains the following bonus:"
+ B54_tt_reapfields_enabled:0 "Every current and future provinces with both §YFarm Estates§! and a §YMage Tower§! will gain the §YReapfields§! modifier, if not already present."
  B54_tt_no_gold_flip:0 "Any province producing §YGold§! is exempt from this effect."
 
+ B54_tt_weapons_bonus:0 "Every current and future province with a §YWeapons Manufactory§! gains the following bonus:"
+ B54_tt_deadmines_enabled:0 "Every current and future provinces with both a §YWeapons Manufactory§! and a §YMage Tower§! will gain the §YDeadmines! modifier, if not already present."
+
  B54_tt_necrocrats_disable_privileges:0 "§YDisable§! the §YMagocratic Administration! and §YCaretakers of Mage Towers§! privileges."
- B54_tt_a_source_of_power_divination:0 "If or when Mages are §ZProficient§! in Divination:"
- B54_tt_a_source_of_power_transmutation:0 "\nIf or when Mages are §ZProficient§! in Transmutation:" 
+ B54_tt_a_source_of_power_divination:0 "If or when the §Y[Root.GetMagesName]§! are §ZProficient§! in Divination:"
+ B54_tt_a_source_of_power_transmutation:0 "\nIf or when the §Y[Root.GetMagesName]§! are §ZProficient§! in Transmutation:" 
  B54_tt_a_source_of_power_later:0 "\nThese effects can be achieved at a later point, once the requisite Estate Spell Levels have been achieved."
 
- B54_tt_owns_land_within_white_walls:0 "Own all of the §YWhite Walls§!, as well as the lands they enclose."
+ B54_tt_deadmines_established_1:0 "Every required province gains the following modifiers:"
+ B54_tt_deadmines_established_2:0 "Furthermore, required provinces that do not produce a mineable good will change its trade good to either §YIron§! or §YCopper§!."
+
+ B54_tt_owns_land_within_white_walls:0 "Own the entirety of the §YWhite Walls§! and the lands they enclose."
  B54_tt_apply_within_white_walls_sans_castanor:0 "The following modifier will be applied to §Yall§! provinces within the §YWhite Walls§!, except for §Y[840.GetName]§! and the §Y[832.GetAreaName]§! area."
  B54_tt_necronomics_death_tax_get:0 "We will now passively gain §Y1§! per development per month." # Esthil TODO figure out what gov power is actually called.
 
  B54_tt_the_practice_of_necronomics_claims:0 "Own all provinces in the areas of §YBurnoll§!, §YEscerfork§!, §YHumacvord§!, §YMedirleigh§!, and §YThemin§!."
  B54_tt_num_of_deadmines:0 " owned provinces have §YDeadmines§!."
  B54_tt_num_of_reapfields:0 " owned provinces have §YReapfields§!."
+
+ B54_tt_castanor_heartland_claims:0 "We will gain claims on the entirety of the §YWhite Walls§! and the lands they enclose."
+ 
+ B54_tt_within_white_walls_effects:0 "For the §YWhite Walls§! and the lands they enclose:"
+
+ B54_tt_claimants_claims:0 "We will gain claims on §Y[861.GetName]§Y, as well as the areas of §YBurnoll§!, §YEscerfork§!, §YHumacvord§!, §YMedirleigh§!, §YThemin§!, §YEsshyl§!, §YSarwood§!, §YClouded Wood§!, and §YNortessord§!"
+ B54_tt_claimants_claims_conditions:0 "\nWhen these claims are pressed, the following will happen in the province:"
+ B54_tt_claimants_claims_conditions_improve_both:0 "\nTo entirely mitigate this modifier, cast the spell '§YEnchanting Embassy II§!' and have §Y6§! Diplomatic Ruler Skill. Doing so will ensure that pressing these claims only results in a temporary §R+25%§! Local Autonomy when conquered."
+ B54_tt_claimants_claims_conditions_improve_either:0 "\nTo partially mitigate this modifier, cast the spell '§YEnchanting Embassy II§!' or have §Y6§! Diplomatic Ruler Skill. To entirely mitigate it, ensure that both are true."
+
+ B54_tt_necrocratic_administration_augmentation:0 "§YNecrocratic Administration§! will provide §G+3§! Maximum Estate Spell Levels."
+ B54_tt_immortal_BD_acolytes:0 "If we form §bBlack Desmesne§!, our Acolytes will be §YImmortal§!, unless slain in battle."
+
+ B54_tt_varina_slow_study_exemption:0 "Varina is exempt from the effects of §YLong-Lived Race Studying§! while she is less than §Y100§! years old."
+
+ B54_tt_esthil_lich_queen_of_escann:0 "This modifier provides §G1.25%§! Discipline and §G2.5%§! Max Absolutism Effect per School of Magic Varina is §yLegendary§! in."
 
  B54_tt_esthil_milling_around_unrest:0 "Unrest is rising among the peasantry..."
 
@@ -632,6 +658,7 @@ l_english:
 
  #Other
  B54_omod_fear_of_second_pestilence:0 "Fear of Another White Pestilence"
+ B54_omod_blatant_necromancer:0 "Necromancer Ruler"
  southern_walls:0 "Southern White Walls of Castanor"
  northern_walls:0 "Northern White Walls of Castanor"
 

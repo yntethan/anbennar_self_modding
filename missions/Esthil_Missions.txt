@@ -235,7 +235,7 @@ esthil_missions_b1 = {
 		}
 		
 		effect = {
-			# ESTHIL TODO, Custom tooltip, unlocks project
+			custom_tooltip = B54_tt_necronomics_unlock
 			B54_se_add_gov_power = { added_gov_power = -1000 }
 			865 = { add_province_modifier = { name = B54_pmod_the_black_sepulcher duration = -1 } }
 		}
@@ -385,9 +385,7 @@ esthil_missions_b1 = {
 			B54_se_decrease_food_scarcity = yes
 			custom_tooltip = B54_tt_farm_estates_bonus
 			tooltip = {
-				random_owned_province = { limit = { has_building = farm_estate }
-					add_province_modifier = { name = B54_pmod_esthil_manufactory_bonus duration = -1 }
-				}
+				add_province_modifier = { name = B54_pmod_esthil_manufactory_bonus duration = -1 }
 			}
 			custom_tooltip = B54_tt_reapfields_enabled
 			hidden_effect = {
@@ -453,7 +451,7 @@ esthil_missions_c1 = {
 			else = {
 				840 = { add_province_modifier = { name = B54_pmod_esthil duration = -1 } }
 			}
-			# ESTHIL TODO custom tooltip augmenting reduced research regulations
+			custom_tooltip = B54_tt_reduced_research_regulations_augmentation
 		}
 	}
 
@@ -578,11 +576,42 @@ esthil_missions_c1 = {
 		provinces_to_highlight = { }
 		
 		trigger = {
-			# ESTHIL TODO, were just copy-paste of Deadmines requirements
+			OR = {
+				A62 = { has_opinion = { who = ROOT value = 150 } }
+				dip_power = 200
+			}
+			860 = { base_production = 15 }
+			OR = {
+				860 = { has_building = weapons }
+				AND = {
+					860 = { NOT = { has_construction = any } }
+					treasury = 500
+				}
+			}
 		}
 		
 		effect = {
-			# ESTHIL TODO
+			if = { limit = { NOT = { has_opinion = { who = ROOT value = 150 } } }
+				add_dip_power = -200
+			}
+			if = { limit = { NOT = { 860 = { has_building = weapons } } }
+				add_treasury = -500
+				860 = { add_building_construction = { building = weapons speed = 0.5 cost = 0 } }
+			}
+			B54_se_upgrade_deadmines = yes
+			custom_tooltip = B54_tt_weapons_bonus
+			tooltip = {
+				add_province_modifier = { name = B54_pmod_esthil_manufactory_bonus duration = -1 }
+			}
+			custom_tooltip = B54_tt_deadmines_enabled
+			hidden_effect = {
+				every_owned_province = { limit = { has_building = weapons }
+					add_province_modifier = { name = B54_pmod_esthil_manufactory_bonus duration = -1 }
+					if = { limit = { has_building = mage_tower }
+						B54_se_apply_current_deadmines = yes
+					}
+				}
+			}
 		}
 	}
 
@@ -728,12 +757,12 @@ esthil_missions_d1 = {
 		}
 		
 		effect = {
-			# ESTHIL TODO
-			# Custom tooltip explaining trade good flip plus Deadmines modifier and application of Deposit Divination.
-			random_owned_province = { limit = { OR = { area = coalwoud_area area = serpentsmarck_area province_id = 860 } }
+			custom_tooltip = B54_tt_deadmines_established_1
+			tooltip = {
 				B54_se_apply_current_deadmines = yes
 				add_province_modifier = { name = divination_1_deposit_divination_local_mod duration = 1825 }
 			}
+			custom_tooltip = B54_tt_deadmines_established_2
 			hidden_effect = {
 				B54_se_upgrade_deadmines = yes
 				coalwoud_area = { 
@@ -869,7 +898,7 @@ esthil_missions_e1 = {
 				}
 			}
 			set_capital = 832
-			# Esthil TODO custom tooltip
+			custom_tooltip = B54_tt_castanor_heartland_claims
 			hidden_effect = {
 				inner_castanor_region = {
 					limit = {
@@ -886,6 +915,7 @@ esthil_missions_e1 = {
 					}
 					add_permanent_claim = ROOT
 				}
+				756 = { add_permanent_claim = ROOT }
 			}
 		}
 	}
@@ -961,7 +991,8 @@ esthil_missions_e1 = {
 		}
 		
 		effect = {
-			# ESTHIL TODO custom tooltip
+			custom_tooltip = B54_tt_within_white_walls_effects
+			tooltip = { add_province_modifier = { name = B54_pmod_within_white_walls duration = -1 } }
 			hidden_effect = {
 				inner_castanor_region = {
 					limit = {
@@ -1165,8 +1196,9 @@ esthil_missions_e1 = {
 		}
 		
 		effect = {
-			# ESTHIL TODO, custom tooltip for Deadmines flip. Can just reuse from main Deadmines mission.
-			B54_se_decrease_food_scarcity = yes
+			custom_tooltip = B54_tt_deadmines_established_1
+			tooltip = { B54_se_apply_current_deadmines = yes } 
+			custom_tooltip = B54_tt_deadmines_established_2
 			hidden_effect = {
 				861 = {
 					if = { limit = { NOT = { province_with_mineable_goods = yes } }
@@ -1174,7 +1206,6 @@ esthil_missions_e1 = {
 							1 = { change_trade_goods = iron }
 							1 = { change_trade_goods = copper }
 						}
-						add_province_modifier = { name = divination_1_deposit_divination_local_mod duration = 1825 }
 					}
 					B54_se_apply_current_deadmines = yes
 				}
@@ -1184,7 +1215,6 @@ esthil_missions_e1 = {
 							1 = { change_trade_goods = iron }
 							1 = { change_trade_goods = copper }
 						}
-						add_province_modifier = { name = divination_1_deposit_divination_local_mod duration = 1825 }
 					}
 					B54_se_apply_current_deadmines = yes
 				}
@@ -1194,7 +1224,6 @@ esthil_missions_e1 = {
 							1 = { change_trade_goods = iron }
 							1 = { change_trade_goods = copper }
 						}
-						add_province_modifier = { name = divination_1_deposit_divination_local_mod duration = 1825 }
 					}
 					B54_se_apply_current_deadmines = yes
 				}
@@ -1204,11 +1233,11 @@ esthil_missions_e1 = {
 							1 = { change_trade_goods = iron }
 							1 = { change_trade_goods = copper }
 						}
-						add_province_modifier = { name = divination_1_deposit_divination_local_mod duration = 1825 }
 					}
 					B54_se_apply_current_deadmines = yes
 				}
 			}
+			B54_se_decrease_food_scarcity = yes
 		}
 	}
 }
@@ -1283,8 +1312,18 @@ esthil_missions_b2 = {
 			}
 		}
 	}
+}
 
-	# Esthil TODO break this block up to let zaamalot be hidden
+esthil_missions_b3 = {
+	slot = 2
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = {
+		tag = B54
+		has_country_flag = B54_cflag_unlock_mission_zaamalot
+	}
+
 	B54_mission_zaamalot = {
 		icon = mission_court_education
 		position = 10
@@ -1303,6 +1342,16 @@ esthil_missions_b2 = {
 			B54_se_add_gov_power = { added_gov_power = -25000 }
 			country_event = { id = flavor_esthil.21 days = 90 }
 		}
+	}
+}
+
+esthil_missions_b4 = {
+	slot = 2
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = {
+		tag = B54
 	}
 
 	B54_mission_rule_from_the_skies = {
@@ -1461,6 +1510,7 @@ esthil_missions_d2 = {
 		}
 		
 		trigger = {
+			has_estate_privilege = estate_mages_B54_necrocratic_administration
 			is_estate_necromancy_level_3 = yes
 			adm_power = 100
 			dip_power = 100

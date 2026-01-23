@@ -1195,6 +1195,11 @@ B54_omod_fear_of_second_pestilence = {
 	yearly_decay = 1
 }
 
+B54_omod_blatant_necromancer = {
+	opinion = -50
+	yearly_decay = 1
+}
+
 elikhand_accepted_invite = {
 	opinion = 25
 	yearly_decay = 1

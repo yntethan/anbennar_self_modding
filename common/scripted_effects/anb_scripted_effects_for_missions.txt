@@ -21781,16 +21781,21 @@ B54_se_add_manufactory_province_modifiers = {
 				owner = { is_or_was_tag = { tag = B54 } } # Deadmines and Reapfields should only ever be placed in Esthil provinces
 			}
 
-			add_province_modifier = { name = B54_pmod_esthil_manufactory_bonus duration = -1 }
 
 			[[weapons]
-				if = { limit = { has_building = mage_tower }
-					B54_se_apply_current_deadmines = yes
+				if = { limit = { mission_completed = B54_mission_from_souls_to_steel }
+					if = { limit = { has_building = mage_tower }
+						B54_se_apply_current_deadmines = yes
+					}
+					add_province_modifier = { name = B54_pmod_esthil_manufactory_bonus duration = -1 }
 				}
 			]
 			[[farm_estate]
-				if = { limit = { has_building = mage_tower }
-					B54_se_apply_current_reapfields = yes
+				if = { limit = { mission_completed = B54_mission_reapfields }
+					if = { limit = { has_building = mage_tower }
+						B54_se_apply_current_reapfields = yes
+					}
+					add_province_modifier = { name = B54_pmod_esthil_manufactory_bonus duration = -1 }
 				}
 			]
 			[[mage_tower]
@@ -21803,6 +21808,7 @@ B54_se_add_manufactory_province_modifiers = {
 
 				if = { limit = { has_estate_privilege = estate_mages_B54_necrocratic_administration }
 					add_province_modifier = { name = B54_pmod_necrocratic_administration duration = -1 }
+					add_province_modifier = { name = B54_pmod_esthil_manufactory_bonus duration = -1 }
 				}
 			]
 		}
