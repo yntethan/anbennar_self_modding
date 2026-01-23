@@ -4075,7 +4075,7 @@ bladeskeep_shaded_monument = {
 		owner = { is_or_was_tag = { tag = B54 } }
 		if = { limit = { 817 = { has_great_project = { type = bladeskeep_shaded_monument tier = 2 } } }
 			always = yes
-			# is_ruler_X_schools_level_3 = { amount = 6 }
+			# is_ruler_X_schools_level_3 = { amount = 6 } # ESTHIL TODO once the trigger is merged.
 		}
 		else_if = { limit = { 817 = { has_great_project = { type = bladeskeep_shaded_monument tier = 2 } } }
 			always = yes
@@ -4150,6 +4150,7 @@ bladeskeep_shaded_monument = {
 	}
 }
 
+# ESTHIL TODO get Morgurax moving
 the_north_citadel_morgurax_monument = {
 	start = 840		#The North Citadel Morgurax
 	date = 1821.1.1

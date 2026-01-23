@@ -1191,7 +1191,11 @@ esthil_missions_a2 = {
 		
 		effect = {
 			every_known_country = { remove_country_modifier = B54_cmod_the_gleaming_blade }
-			# ESTHIL TODO, shaded keep transformation
+			817 = { 
+				destroy_great_project = { type = bladeskeep_monument } 
+				hidden_effect = { set_province_flag = B54_pflag_shaded_monument }	
+				add_great_project = { type = bladeskeep_shaded_monument instant = yes }
+			}
 		}
 	}
 }
@@ -1326,7 +1330,11 @@ esthil_missions_c2 = {
 		}
 		
 		effect = {
-			# ESTHIL TODO, north citadel transformation
+			840 = { 
+				destroy_great_project = { type = the_north_citadel } 
+				hidden_effect = { set_province_flag = B54_pflag_morgurax_monument }	
+				add_great_project = { type = the_north_citadel_morgurax_monument instant = yes }
+			}
 		}
 	}
 
