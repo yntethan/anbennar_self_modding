@@ -1160,7 +1160,47 @@ country_event = {
 			factor = 100
 		}
 		# Esthil TODO
-		hidden_effect = { country_event = { id = flavor_esthil.36 days = 15 } }
+		hidden_effect = { 
+			country_event = { id = flavor_esthil.36 days = 15 } 
+
+			# Still need to remove noble autonomy modifiers, plus them strenghtening rebels.
+
+			# Cleanup of noble autonomy flags
+			burnoll_area = { clr_province_flag = B54_pflag_invited_claimants_0 }
+			escerfork_area = { clr_province_flag = B54_pflag_invited_claimants_0 }
+			humacvord_area = { clr_province_flag = B54_pflag_invited_claimants_0 }
+			medirleigh_area = { clr_province_flag = B54_pflag_invited_claimants_0 }
+			themin_area = { clr_province_flag = B54_pflag_invited_claimants_0 }
+			esshyl_area = { clr_province_flag = B54_pflag_invited_claimants_0 }
+			sarwood_area = { clr_province_flag = B54_pflag_invited_claimants_0 }
+			clouded_wood_area = { clr_province_flag = B54_pflag_invited_claimants_0 }
+			nortessord_area = { clr_province_flag = B54_pflag_invited_claimants_0 }
+			861 = { clr_province_flag = B54_pflag_invited_claimants_0 }
+
+			burnoll_area = { clr_province_flag = B54_pflag_invited_claimants_1 }
+			escerfork_area = { clr_province_flag = B54_pflag_invited_claimants_1 }
+			humacvord_area = { clr_province_flag = B54_pflag_invited_claimants_1 }
+			medirleigh_area = { clr_province_flag = B54_pflag_invited_claimants_1 }
+			themin_area = { clr_province_flag = B54_pflag_invited_claimants_1 }
+			esshyl_area = { clr_province_flag = B54_pflag_invited_claimants_1 }
+			sarwood_area = { clr_province_flag = B54_pflag_invited_claimants_1 }
+			clouded_wood_area = { clr_province_flag = B54_pflag_invited_claimants_1 }
+			nortessord_area = { clr_province_flag = B54_pflag_invited_claimants_1 }
+			861 = { clr_province_flag = B54_pflag_invited_claimants_1 }
+
+			burnoll_area = { clr_province_flag = B54_pflag_invited_claimants_2 }
+			escerfork_area = { clr_province_flag = B54_pflag_invited_claimants_2 }
+			humacvord_area = { clr_province_flag = B54_pflag_invited_claimants_2 }
+			medirleigh_area = { clr_province_flag = B54_pflag_invited_claimants_2 }
+			themin_area = { clr_province_flag = B54_pflag_invited_claimants_2 }
+			esshyl_area = { clr_province_flag = B54_pflag_invited_claimants_2 }
+			sarwood_area = { clr_province_flag = B54_pflag_invited_claimants_2 }
+			clouded_wood_area = { clr_province_flag = B54_pflag_invited_claimants_2 }
+			nortessord_area = { clr_province_flag = B54_pflag_invited_claimants_2 }
+			861 = { clr_province_flag = B54_pflag_invited_claimants_2 }
+		}
+
+
 	}
 }
 

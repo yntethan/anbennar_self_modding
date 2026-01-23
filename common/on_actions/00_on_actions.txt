@@ -17152,6 +17152,19 @@ on_province_owner_change = {
 		}
 		add_province_modifier = { name = shifters_generic_province_allow duration = -1 hidden = yes }
 	}
+
+	# Esthil
+	if = { limit = { owner = { tag = B54 } }
+		if = { limit = { has_province_flag = B54_pflag_invited_claimants_0 }
+			add_local_autonomy = 25
+		}
+		else_if = { limit = { has_province_flag = B54_pflag_invited_claimants_1 }
+			add_province_modifier = { name = B54_pmod_noble_autonomy_1 duration = -1 }
+		}
+		else_if = { limit = { has_province_flag = B54_pflag_invited_claimants_2 }
+			add_province_modifier = { name = B54_pmod_noble_autonomy_2 duration = -1 }
+		}
+	}
 }
 
 # country 1.35
