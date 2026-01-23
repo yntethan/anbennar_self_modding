@@ -2001,6 +2001,9 @@ country_decisions = {
 				limit = { tag = B20 }
 				change_tag = B54
 				swap_non_generic_missions = yes
+				hidden_effect = { 
+					set_variable = { which = var_B54_battles_won_against_orcs_goblins value = 0 } # Initialize variable used in MT.
+				}
 			}
 			else_if = { #Rosande
 				limit = { tag = B04 }
