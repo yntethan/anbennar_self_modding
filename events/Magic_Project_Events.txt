@@ -8511,7 +8511,10 @@ country_event = {
 	picture = DEATH_OF_HEIR_eventPicture
 
 	is_triggered_only = yes
-	immediate = { set_country_flag = in_magic_progress_event }
+
+	trigger = { NOT = { has_country_flag = B54_cflag_project_stage_1_event_1_happened } }
+
+	immediate = { set_country_flag = in_magic_progress_event set_country_flag = B54_cflag_project_stage_1_event_1_happened }
 	after = { clr_country_flag = in_magic_progress_event }
 	
 	option = {
@@ -8528,7 +8531,10 @@ country_event = {
 	picture = DEATH_OF_HEIR_eventPicture
 
 	is_triggered_only = yes
-	immediate = { set_country_flag = in_magic_progress_event }
+
+	trigger = { NOT = { has_country_flag = B54_cflag_project_stage_1_event_2_happened } }
+
+	immediate = { set_country_flag = in_magic_progress_event set_country_flag = B54_cflag_project_stage_1_event_2_happened }
 	after = { clr_country_flag = in_magic_progress_event }
 	
 	option = {
@@ -8561,7 +8567,10 @@ country_event = {
 	picture = DEATH_OF_HEIR_eventPicture
 
 	is_triggered_only = yes
-	immediate = { set_country_flag = in_magic_progress_event }
+
+	trigger = { NOT = { has_country_flag = B54_cflag_project_stage_2_event_1_happened } }
+
+	immediate = { set_country_flag = in_magic_progress_event set_country_flag = B54_cflag_project_stage_2_event_1_happened }
 	after = { clr_country_flag = in_magic_progress_event }
 	
 	option = {
@@ -8578,7 +8587,10 @@ country_event = {
 	picture = DEATH_OF_HEIR_eventPicture
 
 	is_triggered_only = yes
-	immediate = { set_country_flag = in_magic_progress_event }
+
+	trigger = { NOT = { has_country_flag = B54_cflag_project_stage_2_event_2_happened } }
+
+	immediate = { set_country_flag = in_magic_progress_event set_country_flag = B54_cflag_project_stage_2_event_2_happened }
 	after = { clr_country_flag = in_magic_progress_event }
 	
 	option = {
@@ -8611,7 +8623,10 @@ country_event = {
 	picture = DEATH_OF_HEIR_eventPicture
 
 	is_triggered_only = yes
-	immediate = { set_country_flag = in_magic_progress_event }
+
+	trigger = { NOT = { has_country_flag = B54_cflag_project_stage_3_event_1_happened } }
+
+	immediate = { set_country_flag = in_magic_progress_event set_country_flag = B54_cflag_project_stage_3_event_1_happened }
 	after = { clr_country_flag = in_magic_progress_event }
 	
 	option = {
@@ -8628,7 +8643,10 @@ country_event = {
 	picture = DEATH_OF_HEIR_eventPicture
 
 	is_triggered_only = yes
-	immediate = { set_country_flag = in_magic_progress_event }
+
+	trigger = { NOT = { has_country_flag = B54_cflag_project_stage_3_event_2_happened } }
+
+	immediate = { set_country_flag = in_magic_progress_event set_country_flag = B54_cflag_project_stage_3_event_2_happened }
 	after = { clr_country_flag = in_magic_progress_event }
 	
 	option = {
