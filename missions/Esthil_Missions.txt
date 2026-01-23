@@ -174,7 +174,7 @@ esthil_missions_b1 = {
 		
 		trigger = {
 			OR = {
-				# ESTHIL TODO, having won battles against orcs, rather than casualties?
+				check_variable = { which = var_B54_battles_won_against_orcs_goblins value = 15 }
 				NOT = {
 					custom_trigger_tooltip = {
 						tooltip = B54_tt_the_invaders

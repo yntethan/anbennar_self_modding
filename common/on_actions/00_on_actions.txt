@@ -3299,6 +3299,18 @@ on_battle_won_country = {
 			which = 1
 		}
 	}
+
+	# Esthil winning battles against Orcs or Goblins
+	if = { 
+		limit = { 
+			tag = B54 
+			FROM = { OR = { has_country_modifier = orcish_administration has_country_modifier = goblin_administration } }
+		}
+		change_variable = {
+			which = var_B54_battles_won_against_orcs_goblins
+			which = 1
+		}
+	}
 }
 
 # #Unit Scope OnAction for Battle Lost
