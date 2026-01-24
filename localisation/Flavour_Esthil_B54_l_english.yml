@@ -466,6 +466,9 @@
 
  B54_tt_esthil_milling_around_unrest:0 "Unrest is rising among the peasantry..."
 
+ B54_tt_effect_for_deadmines:0 "In every §YDeadmines§! province:"
+ B54_tt_effect_for_reapfields:0 "In every §YReapfields§! province:"
+
  # Privileges
  estate_mages_B54_mistress_of_the_lodge:0 "Mistress of the Lodge"
  estate_mages_B54_mistress_of_the_lodge_desc:0 "" # ESTHIL TODO
@@ -473,6 +476,10 @@
  estate_mages_B54_necrocratic_administration_rt:0 "The modifier '§YNecrocratic Administration§!' is removed from all provinces with a §YMage Tower§!."
  estate_mages_B54_necrocratic_administration:0 "Necrocratic Administration"
  estate_mages_B54_necrocratic_administration_desc:0 "" # ESTHIL TODO
+
+ # Necronomics gov mechanic
+ B54_tt_necronomics_btn_aid_build:0 ""
+
 
  # Other 
  var_B54_battles_won_against_orcs_goblins:0 "Battles won against Orcs or Goblins"

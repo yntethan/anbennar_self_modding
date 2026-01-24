@@ -1692,3 +1692,91 @@ custom_icon = {
 	}
 	tooltip = disable_abdication_tt
 }
+
+# Esthil Necronomics
+custom_window = {
+	name = B54_gui_necronomics_window
+	potential = {
+		is_or_was_tag = { tag = B54 }
+		# Esthil TODO, trigger for gov reform?
+	}
+}
+custom_button = {
+	name = B54_gui_necronomics_btn_aid_build
+
+	potential = { always = yes }
+
+	trigger = { always = yes }
+
+	effect = {
+		if = { limit = { has_country_modifier = B54_cmod_necronomics_aid_construction }
+			B54_se_disable_aid_construction = yes
+		}
+		else = {
+			B54_se_enable_aid_construction = yes
+		}
+	}
+	
+	tooltip = B54_tt_necronomics_btn_aid_build
+}
+custom_button = {
+	name = B54_gui_necronomics_btn_deadmines
+
+	potential = { always = yes }
+
+	trigger = { mission_completed = B54_mission_the_deadmines }
+
+	effect = {
+		if = { limit = { has_country_flag = B54_cflag_deadmines_disabled }
+			B54_se_enable_all_deadmines = yes
+		}
+		else = {
+			B54_se_disable_all_deadmines = yes
+		}
+	}
+	
+	tooltip = B54_tt_necronomics_btn_aid_deadmines
+}
+custom_button = {
+	name = B54_gui_necronomics_btn_reapfields
+
+	potential = { always = yes }
+
+	trigger = { mission_completed = B54_mission_reapfields }
+
+	effect = {
+		if = { limit = { has_country_flag = B54_cflag_reapfields_disabled }
+			B54_se_enable_all_reapfields = yes
+		}
+		else = {
+			B54_se_disable_all_reapfields = yes
+		}
+	}
+	
+	tooltip = B54_tt_necronomics_btn_aid_reapfields
+}
+custom_button = {
+	name = B54_gui_necronomics_btn_aid_dev
+
+	potential = { always = yes }
+
+	trigger = { at_least_magic_project_level = { project = esthil_necronomics level = 1 } }
+
+	effect = {
+		if = { 
+			limit = { 
+				OR = {
+					has_country_modifier = B54_cmod_necronomics_aid_development_1
+					has_country_modifier = B54_cmod_necronomics_aid_development_2
+					has_country_modifier = B54_cmod_necronomics_aid_development_3					
+				}
+			}
+			B54_se_disable_aid_development = yes
+		}
+		else = {
+			B54_se_enable_aid_development = yes
+		}
+	}
+	
+	tooltip = B54_tt_necronomics_btn_aid_dev
+}

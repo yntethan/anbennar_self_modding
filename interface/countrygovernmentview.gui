@@ -2164,6 +2164,49 @@ guiTypes = {
 			}
 		}
 
+		# Esthil Necronomics
+		windowType = {
+			name = "B54_gui_necronomics_window"
+			position = { x = 14 y = 227 }
+			moveable = 0
+			Orientation = "UPPER_LEFT"
+			scripted = yes
+
+			iconType = {
+				name = "B54_gui_necronomics_bg"
+				position = { x = 0 y = 0 }
+				quadTextureSprite = "GFX_B54_gui_necronomics_bg" 
+			}
+			guiButtonType = {
+				name = "B54_gui_necronomics_btn_aid_build"
+				position = { x = 40 y = 20 }
+				quadTextureSprite = "GFX_B54_gui_necronomics_btn_aid_build"
+				scripted = yes
+				clicksound = back_click
+			}
+			guiButtonType = {
+				name = "B54_gui_necronomics_btn_deadmines"
+				position = { x = 124 y = 15 }
+				quadTextureSprite = "GFX_B54_gui_necronomics_btn_deadmines"
+				scripted = yes
+				clicksound = back_click
+			}
+			guiButtonType = {
+				name = "B54_gui_necronomics_btn_reapfields"
+				position = { x = 188 y = 15 }
+				quadTextureSprite = "GFX_B54_gui_necronomics_btn_reapfields"
+				scripted = yes
+				clicksound = back_click
+			}
+			guiButtonType = {
+				name = "B54_gui_necronomics_btn_aid_dev"
+				position = { x = 255 y = 20 }
+				quadTextureSprite = "GFX_B54_gui_necronomics_btn_aid_dev"
+				scripted = yes
+				clicksound = back_click
+			}
+		}
+
 		### MODIFIER VIEW (for when you click on the modifier list button in the top right)
 		windowType = {
 			name = "modifier_view"
