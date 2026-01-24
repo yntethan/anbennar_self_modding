@@ -21417,22 +21417,32 @@ B54_on_estate_study_effect = {
 
 # Country scope
 B54_se_enable_aid_construction = {
-	set_country_flag = B54_cflag_aid_construction_enabled
+	add_country_modifier = { name = B54_cmod_necronomics_aid_construction duration = -1 }
 }
 
 # Country scope
 B54_se_disable_aid_construction = {
-	clr_country_flag = B54_cflag_aid_construction_enabled
+	remove_country_modifier = B54_cmod_necronomics_aid_construction
 }
 
 # Country scope
 B54_se_enable_aid_development = {
-	set_country_flag = B54_cflag_aid_development_enabled
+	if = { limit = { exactly_magic_project_level = { project = esthil_necronomics level = 3 } }
+		add_country_modifier = { name = B54_cmod_necronomics_aid_development_3 duration = -1 }
+	}
+	else_if = { limit = { exactly_magic_project_level = { project = esthil_necronomics level = 2 } }
+		add_country_modifier = { name = B54_cmod_necronomics_aid_development_2 duration = -1 }
+	}
+	else_if = { limit = { exactly_magic_project_level = { project = esthil_necronomics level = 1 } }
+		add_country_modifier = { name = B54_cmod_necronomics_aid_development_1 duration = -1 }
+	}
 }
 
 # Country scope
 B54_se_disable_aid_development = {
-	clr_country_flag = B54_cflag_aid_development_enabled
+	remove_country_modifier = B54_cmod_necronomics_aid_development_1
+	remove_country_modifier = B54_cmod_necronomics_aid_development_2
+	remove_country_modifier = B54_cmod_necronomics_aid_development_3
 }
 
 # Country scope
@@ -21493,26 +21503,26 @@ B54_se_upgrade_deadmines = {
 
 # Province scope
 B54_se_apply_current_deadmines = {
-	if = { limit = { owner = { has_country_flag = B54_cflag_deadmines_enabled } }
-		if = { limit = { owner = { has_country_flag = B54_cflag_deadmines_level_3 } }
-			add_province_modifier = { name = B54_pmod_deadmines_active_3 duration = -1 }
-		}
-		else_if = { limit = { owner = { has_country_flag = B54_cflag_deadmines_level_2 } }
-			add_province_modifier = { name = B54_pmod_deadmines_active_2 duration = -1 }
-		}
-		else_if = { limit = { owner = { has_country_flag = B54_cflag_deadmines_level_1 } }
-			add_province_modifier = { name = B54_pmod_deadmines_active_1 duration = -1 }
-		}
-	}
-	else_if = { limit = { owner = { has_country_flag = B54_cflag_deadmines_disabled } }
+	if = { limit = { owner = { has_country_flag = B54_cflag_deadmines_disabled } }
 		if = { limit = { owner = { has_country_flag = B54_cflag_deadmines_level_3 } }
 			add_province_modifier = { name = B54_pmod_deadmines_inactive_3 duration = -1 }
 		}
 		else_if = { limit = { owner = { has_country_flag = B54_cflag_deadmines_level_2 } }
 			add_province_modifier = { name = B54_pmod_deadmines_inactive_2 duration = -1 }
 		}
-		else_if = { limit = { owner = { has_country_flag = B54_cflag_deadmines_level_1 } }
+		else = {
 			add_province_modifier = { name = B54_pmod_deadmines_inactive_1 duration = -1 }
+		}
+	}
+	else = {
+		if = { limit = { owner = { has_country_flag = B54_cflag_deadmines_level_3 } }
+			add_province_modifier = { name = B54_pmod_deadmines_active_3 duration = -1 }
+		}
+		else_if = { limit = { owner = { has_country_flag = B54_cflag_deadmines_level_2 } }
+			add_province_modifier = { name = B54_pmod_deadmines_active_2 duration = -1 }
+		}
+		else = {
+			add_province_modifier = { name = B54_pmod_deadmines_active_1 duration = -1 }
 		}
 	}
 }
@@ -21520,7 +21530,6 @@ B54_se_apply_current_deadmines = {
 # Country scope
 B54_se_enable_all_deadmines = {
 	hidden_effect = {
-		set_country_flag = B54_cflag_deadmines_enabled
 		clr_country_flag = B54_cflag_deadmines_disabled
 
 		if = { limit = { has_country_flag = B54_cflag_deadmines_level_3 }
@@ -21548,7 +21557,6 @@ B54_se_enable_all_deadmines = {
 B54_se_disable_all_deadmines = {
 	hidden_effect = {
 		set_country_flag = B54_cflag_deadmines_disabled
-		clr_country_flag = B54_cflag_deadmines_enabled
 
 		if = { limit = { has_country_flag = B54_cflag_deadmines_level_3 }
 			every_owned_province = { limit = { has_province_modifier = B54_pmod_deadmines_active_3 } 
@@ -21629,26 +21637,26 @@ B54_se_upgrade_reapfields = {
 
 # Province scope
 B54_se_apply_current_reapfields = {
-	if = { limit = { owner = { has_country_flag = B54_cflag_reapfields_enabled } }
-		if = { limit = { owner = { has_country_flag = B54_cflag_reapfields_level_3 } }
-			add_province_modifier = { name = B54_pmod_reapfields_active_3 duration = -1 }
-		}
-		else_if = { limit = { owner = { has_country_flag = B54_cflag_reapfields_level_2 } }
-			add_province_modifier = { name = B54_pmod_reapfields_active_2 duration = -1 }
-		}
-		else_if = { limit = { owner = { has_country_flag = B54_cflag_reapfields_level_1 } }
-			add_province_modifier = { name = B54_pmod_reapfields_active_1 duration = -1 }
-		}
-	}
-	else_if = { limit = { owner = { has_country_flag = B54_cflag_reapfields_disabled } }
+	if = { limit = { owner = { has_country_flag = B54_cflag_reapfields_disabled } }
 		if = { limit = { owner = { has_country_flag = B54_cflag_reapfields_level_3 } }
 			add_province_modifier = { name = B54_pmod_reapfields_inactive_3 duration = -1 }
 		}
 		else_if = { limit = { owner = { has_country_flag = B54_cflag_reapfields_level_2 } }
 			add_province_modifier = { name = B54_pmod_reapfields_inactive_2 duration = -1 }
 		}
-		else_if = { limit = { owner = { has_country_flag = B54_cflag_reapfields_level_1 } }
+		else = {
 			add_province_modifier = { name = B54_pmod_reapfields_inactive_1 duration = -1 }
+		}
+	}
+	else = {
+		if = { limit = { owner = { has_country_flag = B54_cflag_reapfields_level_3 } }
+			add_province_modifier = { name = B54_pmod_reapfields_active_3 duration = -1 }
+		}
+		else_if = { limit = { owner = { has_country_flag = B54_cflag_reapfields_level_2 } }
+			add_province_modifier = { name = B54_pmod_reapfields_active_2 duration = -1 }
+		}
+		else = {
+			add_province_modifier = { name = B54_pmod_reapfields_active_1 duration = -1 }
 		}
 	}
 }
@@ -21656,7 +21664,6 @@ B54_se_apply_current_reapfields = {
 # Country scope
 B54_se_enable_all_reapfields = {
 	hidden_effect = {
-		set_country_flag = B54_cflag_reapfields_enabled
 		clr_country_flag = B54_cflag_reapfields_disabled
 
 		if = { limit = { has_country_flag = B54_cflag_reapfields_level_3 }
@@ -21684,7 +21691,6 @@ B54_se_enable_all_reapfields = {
 B54_se_disable_all_reapfields = {
 	hidden_effect = {
 		set_country_flag = B54_cflag_reapfields_disabled
-		clr_country_flag = B54_cflag_reapfields_enabled
 
 		if = { limit = { has_country_flag = B54_cflag_reapfields_level_3 }
 			every_owned_province = { limit = { has_province_modifier = B54_pmod_reapfields_active_3 } 
@@ -21735,7 +21741,7 @@ B54_se_subtract_construction_cost = {
 					has_government_mechanic = esthil_necronomics_mechanic_1
 					has_government_mechanic = esthil_necronomics_mechanic_2
 				}
-				has_country_flag = B54_cflag_aid_construction_enabled
+				has_country_modifier = B54_cmod_necronomics_aid_construction
 			} 
 		}
 		# Esthil TODO is all of this necessary, or can it be a single parameter pass in the buildings file?
@@ -21904,5 +21910,93 @@ B54_se_apply_lich_queen_modifiers = {
 		else = {
 			add_ruler_modifier = { name = B54_rmod_lichqueen_of_escann_1 duration = -1 }
 		}
+	}
+}
+
+# Province scope, FROM is country
+B54_se_move_morgurax_to_province = {
+	# Subtract mana cost. Cannot use variables since province_distance is not a simple trigger.
+	# Could be optimized, but will be called rarely enough that I'm not going to bother. :P
+	if = { limit = { NOT = { province_distance = { who = event_target:B54_global_et_morgurax_location distance = 25 } } }
+		change_mana = { amount = 5 }
+	}
+	else_if = { limit = { NOT = { province_distance = { who = event_target:B54_global_et_morgurax_location distance = 50 } } }
+		change_mana = { amount = 10 }
+	}
+	else_if = { limit = { NOT = { province_distance = { who = event_target:B54_global_et_morgurax_location distance = 75 } } }
+		change_mana = { amount = 15 }
+	}
+	else_if = { limit = { NOT = { province_distance = { who = event_target:B54_global_et_morgurax_location distance = 100 } } }
+		change_mana = { amount = 20 }
+	}
+	else_if = { limit = { NOT = { province_distance = { who = event_target:B54_global_et_morgurax_location distance = 125 } } }
+		change_mana = { amount = 25 }
+	}
+	else_if = { limit = { NOT = { province_distance = { who = event_target:B54_global_et_morgurax_location distance = 150 } } }
+		change_mana = { amount = 30 }
+	}
+	else_if = { limit = { NOT = { province_distance = { who = event_target:B54_global_et_morgurax_location distance = 175 } } }
+		change_mana = { amount = 35 }
+	}
+	else_if = { limit = { NOT = { province_distance = { who = event_target:B54_global_et_morgurax_location distance = 200 } } }
+		change_mana = { amount = 40 }
+	}
+
+	# Cooldown modifier.
+	FROM = { add_country_modifier = { name = B54_dummymod_morgurax_relocation_cooldown duration = 365 } }
+
+	hidden_effect = {
+		event_target:B54_global_et_morgurax_location = {
+			# Clean up existing Morgurax modifiers
+			every_neighbor_province = {
+				remove_province_modifier = B54_pmod_morgurax_dread
+				every_neighbor_province = {
+					remove_province_modifier = B54_pmod_morgurax_dread
+					every_neighbor_province = {
+						remove_province_modifier = B54_pmod_morgurax_dread
+					}
+				}
+			}
+		}
+	}
+
+	move_great_project = {
+		type = the_north_citadel_morgurax_monument
+		province = THIS
+		instant = yes
+	}
+
+	# Apply new Morgurax modifiers
+	hidden_effect = {
+		save_global_event_target_as = B54_global_et_morgurax_location
+		FROM = { save_event_target_as = B54_et_estil_or_formable }
+		B54_se_apply_morgurax_modifiers = yes
+	}
+}
+
+# Province scope
+# Event target B54_et_estil_or_formable must be set before calling this effect.
+B54_se_apply_morgurax_modifiers = {
+	every_neighbor_province = { limit = { is_wasteland = no }
+		if = { limit = { owned_by = event_target:B54_et_estil_or_formable }
+			add_province_modifier = { name = B54_pmod_morgurax_dread duration = -1 } 
+		}
+		if = { limit = { event_target:B54_global_et_morgurax_location = { has_great_project = { type = the_north_citadel_morgurax_monument tier = 2 } } }
+			every_neighbor_province = { limit = { is_wasteland = no }
+				if = { limit = { owned_by = event_target:B54_et_estil_or_formable }
+					add_province_modifier = { name = B54_pmod_morgurax_dread duration = -1 } 
+				}
+				if = { limit = { event_target:B54_global_et_morgurax_location = { has_great_project = { type = the_north_citadel_morgurax_monument tier = 3 } } }
+					every_neighbor_province = { limit = { is_wasteland = no }
+						if = { limit = { owned_by = event_target:B54_et_estil_or_formable }
+							add_province_modifier = { name = B54_pmod_morgurax_dread duration = -1 } 
+						}
+					}
+				}
+			}
+		}
+	}
+	hidden_effect = {
+		remove_province_modifier = B54_pmod_morgurax_dread
 	}
 }

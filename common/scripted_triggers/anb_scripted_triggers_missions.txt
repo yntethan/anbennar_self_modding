@@ -2900,11 +2900,14 @@ B54_st_has_any_reapfields = {
 	}
 }
 B54_st_has_or_is_adjacent_to_mage_tower = {
-	OR = {
-		has_building = mage_tower
-		any_neighbor_province = {
+	custom_trigger_tooltip = {
+		tooltip = B54_tt_has_or_is_adjacent_to_mage_tower
+		OR = {
 			has_building = mage_tower
-			owned_by = ROOT
+			any_neighbor_province = {
+				has_building = mage_tower
+				owned_by = ROOT
+			}
 		}
 	}
 }

@@ -4204,11 +4204,8 @@ the_north_citadel_morgurax_monument = {
 		}
 
 		on_upgraded = { 
-			every_neighbor_province = { 
-				if = { limit = { owned_by = ROOT }
-					add_province_modifier = { name = B54_pmod_morgurax_dread duration = -1 } 
-				}
-			}
+			hidden_effect = { FROM = { save_event_target_as = B54_et_estil_or_formable } }
+			B54_se_apply_morgurax_modifiers = yes
 		}
 	}
 
@@ -4230,19 +4227,8 @@ the_north_citadel_morgurax_monument = {
 		}
 
 		on_upgraded = { 
-			every_neighbor_province = { 
-				if = { limit = { owned_by = ROOT }
-					add_province_modifier = { name = B54_pmod_morgurax_dread duration = -1 } 
-				}
-				every_neighbor_province = {
-					if = { limit = { owned_by = ROOT }
-						add_province_modifier = { name = B54_pmod_morgurax_dread duration = -1 } 
-					}
-				}
-			}
-			hidden_effect = {
-				remove_province_modifier = B54_pmod_morgurax_dread
-			}
+			hidden_effect = { FROM = { save_event_target_as = B54_et_estil_or_formable } }
+			B54_se_apply_morgurax_modifiers = yes
 		}
 	}
 
@@ -4265,24 +4251,8 @@ the_north_citadel_morgurax_monument = {
 		}
 
 		on_upgraded = { 
-			every_neighbor_province = { 
-				if = { limit = { owned_by = ROOT }
-					add_province_modifier = { name = B54_pmod_morgurax_dread duration = -1 } 
-				}
-				every_neighbor_province = { 
-					if = { limit = { owned_by = ROOT }
-						add_province_modifier = { name = B54_pmod_morgurax_dread duration = -1 } 
-					}
-					every_neighbor_province = {
-						if = { limit = { owned_by = ROOT }
-							add_province_modifier = { name = B54_pmod_morgurax_dread duration = -1 } 
-						}
-					}
-				}
-			}
-			hidden_effect = {
-				remove_province_modifier = B54_pmod_morgurax_dread
-			}
+			hidden_effect = { FROM = { save_event_target_as = B54_et_estil_or_formable } }
+			B54_se_apply_morgurax_modifiers = yes
 		}
 	}
 }

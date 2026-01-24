@@ -40566,16 +40566,16 @@ B54_pmod_esthil_manufactory_bonus = {
 
 # Province mods that get removed before the end of the MT
 B54_pmod_noble_autonomy_1 = {
-	min_local_autonomy = 0.1
+	min_local_autonomy = 10
 }
 B54_pmod_noble_autonomy_2 = {
-	min_local_autonomy = 0.2
+	min_local_autonomy = 20
 }
 
 B54_pmod_sapphire_eye_hq = {
 	diplomatic_reputation = 1
 	cavalry_power = 0.1
-	min_local_autonomy = 0.5
+	min_local_autonomy = 50
 }
 
 # Morgurax mod
@@ -40583,6 +40583,26 @@ B54_pmod_morgurax_dread = {
 	local_unrest = -5
 	local_governing_cost = -0.25
 	local_core_creation = -0.25
+}
+
+# Dummy Morgurax mods
+B54_dummymod_morgurax_relocation_cooldown = { }
+B54_dummymod_morgurax_once_a_day = { }
+
+## Necronomics modifiers
+# Country modifiers
+B54_cmod_necronomics_aid_construction = {
+	build_cost = -0.25
+	build_time = -0.5
+}
+B54_cmod_necronomics_aid_development_1 = {
+	development_cost = -0.1
+}
+B54_cmod_necronomics_aid_development_2 = {
+	development_cost = -0.15
+}
+B54_cmod_necronomics_aid_development_3 = {
+	development_cost = -0.2
 }
 
 # Deadmines and Reapfields mods

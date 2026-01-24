@@ -17218,7 +17218,7 @@ on_province_owner_change = {
 	}
 
 	# Esthil
-	if = { limit = { owner = { tag = B54 } }
+	if = { limit = { owner = { is_or_was_tag = { tag = B54 } } }
 		if = { limit = { has_province_flag = B54_pflag_invited_claimants_0 }
 			add_local_autonomy = 25
 		}
@@ -17227,6 +17227,24 @@ on_province_owner_change = {
 		}
 		else_if = { limit = { has_province_flag = B54_pflag_invited_claimants_2 }
 			add_province_modifier = { name = B54_pmod_noble_autonomy_2 duration = -1 }
+		}
+
+		# Applying Morgurax modifiers
+		# Instead of calculating whether Morgurax is 3 provinces away from the province for every province, 
+		# that changes owner, simply apply Morgurax modifiers to all valid provinces once, using a dummy
+		# modifier to prevent it from firing repeatedly.
+		if = { 
+			limit = { 
+				has_saved_global_event_target = B54_global_et_morgurax_location 
+				NOT = { owner = { has_country_modifier = B54_dummymod_morgurax_once_a_day } } 
+			}
+			owner = { 
+				save_event_target_as = B54_et_estil_or_formable 
+				add_country_modifier = { name = B54_dummymod_morgurax_once_a_day duration = 1 hidden = yes }
+			}
+			event_target:B54_global_et_morgurax_location = {
+				B54_se_apply_morgurax_modifiers = yes
+			}
 		}
 	}
 }

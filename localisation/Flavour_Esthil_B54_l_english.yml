@@ -38,7 +38,7 @@
  B54_mission_the_eastern_tower_title:0 "The Eastern Tower"
  B54_mission_the_eastern_tower_desc:0 ""
 
- B54_mission_the_esthil_academy_of_magic_title:0 "The Esthil Academy of Magic"
+ B54_mission_the_esthil_academy_of_magic_title:0 "An Academy of Magic"
  B54_mission_the_esthil_academy_of_magic_desc:0 ""
 
  B54_mission_the_castonath_academy_title:0 "The Castonath Academy"
@@ -403,26 +403,34 @@
  B54_pmod_reapfields_inactive_3:0 "Extensive Reapfields (Inactive)" 
  desc_B54_pmod_reapfields_inactive_3:0 "" 
 
+ B54_dummymod_morgurax_relocation_cooldown:0 "Morgurax moved recently"
+ desc_B54_dummymod_morgurax_relocation_cooldown:0 ""
+
+ B54_dummymod_morgurax_once_a_day:0 ""
+ desc_B54_dummymod_morgurax_once_a_day:0 ""
+
  # Custom tooltips
- B54_tt_necronomics_upgrade_deadmines:0 "Upgrade all §YDeadmines§!!."
- B54_tt_necronomics_upgrade_reapfields:0 "Upgrade all §YReapfields§!!."
+ B54_tt_necronomics_upgrade_deadmines:0 "Upgrade all current and future §YDeadmines§!."
+ B54_tt_necronomics_upgrade_reapfields:0 "Upgrade all current and future §YReapfields§!."
 
  B54_tt_reduced_research_regulations_augmentation:0 "§YReduced Research Regulations§! will provide §G+10%§! Estate Experience Modifier."
 
- unlock_privilege_estate_mages_B54_mistress_of_the_lodge_tt:0 "§YUnlock§! the §YMistress of the Lodge§! privilege.\n"
- unlock_privilege_estate_mages_B54_necrocratic_administration_tt:0 "§YUnlock§! the §YNecrocratic Administration§! privilege.\n"
+ B54_tt_the_invaders:0 "The Orcs and Goblins have been driven beyond the §YWhite Walls§!."
 
- B54_tt_necronomics_unlock:0 "Enables the §YNecronomics§! Magical Project."
+ unlock_privilege_estate_mages_B54_mistress_of_the_lodge_tt:0 "§YUnlock§! the §YMistress of the Lodge§! privilege for the §Y[Root.GetMagesName]§!.\n"
+ unlock_privilege_estate_mages_B54_necrocratic_administration_tt:0 "§YUnlock§! the §YNecrocratic Administration§! privilege for the §Y[Root.GetMagesName]§!.\n"
+
+ B54_tt_necronomics_unlock:0 "Enables the §YNecronomics§! Magical Project.\n"
 
  B54_tt_magic_project_stage_1_done:0 "Has completed the §Yfirst stage§! of the §YNecronomics§! magic project." # Esthil TODO, final name
  B54_tt_farm_estates_bonus:0 "Every current and future province with §YFarm Estate§! gains the following bonus:"
  B54_tt_reapfields_enabled:0 "Every current and future provinces with both §YFarm Estates§! and a §YMage Tower§! will gain the §YReapfields§! modifier, if not already present."
  B54_tt_no_gold_flip:0 "Any province producing §YGold§! is exempt from this effect."
 
- B54_tt_weapons_bonus:0 "Every current and future province with a §YWeapons Manufactory§! gains the following bonus:"
- B54_tt_deadmines_enabled:0 "Every current and future provinces with both a §YWeapons Manufactory§! and a §YMage Tower§! will gain the §YDeadmines! modifier, if not already present."
+ B54_tt_weapons_bonus:0 "\nEvery current and future province with a §YWeapons Manufactory§! gains the following bonus:"
+ B54_tt_deadmines_enabled:0 "Every current and future provinces with both a §YWeapons Manufactory§! and a §YMage Tower§! will gain the §YDeadmines§! modifier, if not already present.\n"
 
- B54_tt_necrocrats_disable_privileges:0 "§YDisable§! the §YMagocratic Administration! and §YCaretakers of Mage Towers§! privileges."
+ B54_tt_necrocrats_disable_privileges:0 "§YDisable§! the §YMagocratic Administration§! and §YCaretakers of Mage Towers§! privileges."
  B54_tt_a_source_of_power_divination:0 "If or when the §Y[Root.GetMagesName]§! are §ZProficient§! in Divination:"
  B54_tt_a_source_of_power_transmutation:0 "\nIf or when the §Y[Root.GetMagesName]§! are §ZProficient§! in Transmutation:" 
  B54_tt_a_source_of_power_later:0 "\nThese effects can be achieved at a later point, once the requisite Estate Spell Levels have been achieved."
@@ -438,21 +446,23 @@
  B54_tt_num_of_deadmines:0 " owned provinces have §YDeadmines§!."
  B54_tt_num_of_reapfields:0 " owned provinces have §YReapfields§!."
 
- B54_tt_castanor_heartland_claims:0 "We will gain claims on the entirety of the §YWhite Walls§! and the lands they enclose."
+ B54_tt_castanor_heartland_claims:0 "\nWe will gain claims on the entirety of the §YWhite Walls§! and the lands they enclose."
  
- B54_tt_within_white_walls_effects:0 "For the §YWhite Walls§! and the lands they enclose:"
+ B54_tt_within_white_walls_effects:0 "The following will happen to all §YWhite Walls§! and the lands they enclose:"
 
- B54_tt_claimants_claims:0 "We will gain claims on §Y[861.GetName]§Y, as well as the areas of §YBurnoll§!, §YEscerfork§!, §YHumacvord§!, §YMedirleigh§!, §YThemin§!, §YEsshyl§!, §YSarwood§!, §YClouded Wood§!, and §YNortessord§!"
+ B54_tt_claimants_claims:0 "We will gain claims on §Y[861.GetName]§!, as well as the areas of §YBurnoll§!, §YEscerfork§!, §YHumacvord§!, §YMedirleigh§!, §YThemin§!, §YEsshyl§!, §YSarwood§!, §YClouded Wood§!, and §YNortessord§!."
  B54_tt_claimants_claims_conditions:0 "\nWhen these claims are pressed, the following will happen in the province:"
- B54_tt_claimants_claims_conditions_improve_both:0 "\nTo entirely mitigate this modifier, cast the spell '§YEnchanting Embassy II§!' and have §Y6§! Diplomatic Ruler Skill. Doing so will ensure that pressing these claims only results in a temporary §R+25%§! Local Autonomy when conquered."
- B54_tt_claimants_claims_conditions_improve_either:0 "\nTo partially mitigate this modifier, cast the spell '§YEnchanting Embassy II§!' or have §Y6§! Diplomatic Ruler Skill. To entirely mitigate it, ensure that both are true."
+ B54_tt_claimants_claims_conditions_improve_both:0 "To entirely mitigate this modifier, cast the spell '§YEnchanting Embassy II§!' and have §Y6§! Diplomatic Ruler Skill. Doing so will ensure that pressing these claims only results in a temporary §R+25%§! Local Autonomy when conquered."
+ B54_tt_claimants_claims_conditions_improve_either:0 "To partially mitigate this modifier, cast the spell '§YEnchanting Embassy II§!' or have §Y6§! Diplomatic Ruler Skill. To entirely mitigate it, ensure that both are true."
 
  B54_tt_necrocratic_administration_augmentation:0 "§YNecrocratic Administration§! will provide §G+3§! Maximum Estate Spell Levels."
- B54_tt_immortal_BD_acolytes:0 "If we form §bBlack Desmesne§!, our Acolytes will be §YImmortal§!, unless slain in battle."
+ B54_tt_immortal_BD_acolytes:0 "If we form §YBlack Desmesne§!, our Acolytes will be §YImmortal§!, unless slain in battle."
 
  B54_tt_varina_slow_study_exemption:0 "Varina is exempt from the effects of §YLong-Lived Race Studying§! while she is less than §Y100§! years old."
 
  B54_tt_esthil_lich_queen_of_escann:0 "This modifier provides §G1.25%§! Discipline and §G2.5%§! Max Absolutism Effect per School of Magic Varina is §yLegendary§! in."
+
+ B54_tt_has_or_is_adjacent_to_mage_tower:0 "Have a §YMage Tower§! or is next to an owned §YMage Tower§!."
 
  B54_tt_esthil_milling_around_unrest:0 "Unrest is rising among the peasantry..."
 
@@ -465,7 +475,7 @@
  estate_mages_B54_necrocratic_administration_desc:0 "" # ESTHIL TODO
 
  # Other 
-
+ var_B54_battles_won_against_orcs_goblins:0 "Battles won against Orcs or Goblins"
 
 
  B54_MAGISTERIAL_EXPEDITION:0 "Magisterial Expedition"

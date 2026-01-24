@@ -507,6 +507,7 @@ esthil_missions_c1 = {
 		position = 5
 		required_missions = {
 			B54_mission_the_castonath_academy
+			B54_mission_the_deadmines
 		}
 		
 		provinces_to_highlight = { }
@@ -598,12 +599,12 @@ esthil_missions_c1 = {
 				add_treasury = -500
 				860 = { add_building_construction = { building = weapons speed = 0.5 cost = 0 } }
 			}
-			B54_se_upgrade_deadmines = yes
 			custom_tooltip = B54_tt_weapons_bonus
 			tooltip = {
 				add_province_modifier = { name = B54_pmod_esthil_manufactory_bonus duration = -1 }
 			}
 			custom_tooltip = B54_tt_deadmines_enabled
+			B54_se_upgrade_deadmines = yes
 			hidden_effect = {
 				every_owned_province = { limit = { has_building = weapons }
 					add_province_modifier = { name = B54_pmod_esthil_manufactory_bonus duration = -1 }
@@ -689,8 +690,8 @@ esthil_missions_c1 = {
 				amount = 10
 				desc = B54_tt_num_of_reapfields
 			}
-			is_month = 8
-			NOT = { is_month = 10 }
+			is_month = 7
+			NOT = { is_month = 9 }
 			OR = {
 				has_cast_plant_growth = yes
 				has_cast_deposit_divination = yes
@@ -721,36 +722,39 @@ esthil_missions_d1 = {
 			B54_mission_within_white_walls
 		}
 		
-		provinces_to_highlight = { }
+		provinces_to_highlight = { 
+			OR = {
+				area = coalwoud_area
+				area = serpentsmarck_area
+				province_id = 860
+			}
+			OR = {
+				NOT = { owned_by = ROOT }
+				NOT = { development = 5 }
+				NOT = { has_production_or_gold_building_trigger = yes }
+				NOT = { B54_st_has_or_is_adjacent_to_mage_tower = yes }
+			}
+		}
 		
 		trigger = {
 			coalwoud_area = {
 				type = all
 				owned_by = ROOT
 				development = 5
-				OR = {
-					has_building = workshop
-					trade_goods = gold
-				}
+				has_production_or_gold_building_trigger = yes
 				B54_st_has_or_is_adjacent_to_mage_tower = yes
 			}
 			serpentsmarck_area = {
 				type = all
 				owned_by = ROOT
 				development = 5
-				OR = {
-					has_building = workshop
-					trade_goods = gold
-				}
+				has_production_or_gold_building_trigger = yes
 				B54_st_has_or_is_adjacent_to_mage_tower = yes
 			}
 			860 = {
 				owned_by = ROOT
 				development = 5
-				OR = {
-					has_building = workshop
-					trade_goods = gold
-				}
+				has_production_or_gold_building_trigger = yes
 				B54_st_has_or_is_adjacent_to_mage_tower = yes
 			}
 			has_cast_deposit_divination = yes
@@ -1145,37 +1149,48 @@ esthil_missions_e1 = {
 			B54_mission_inviting_claimants
 		}
 		
-		provinces_to_highlight = { }
+		provinces_to_highlight = { 
+			OR = {
+				province_id = 861
+				area = clouded_wood_area
+				area = nortessord_area
+				AND = {
+					area = esshyl_area
+					NOT = { province_id = 880 }
+				}
+			}
+			OR = {
+				NOT = { owned_by = ROOT }
+				NOT = { development = 5 }
+				NOT = { has_production_or_gold_building_trigger = yes }
+				NOT = { B54_st_has_or_is_adjacent_to_mage_tower = yes }
+				AND = {
+					province_id = 871
+					NOT = { base_production = 8 }
+				}
+			}
+		}
 		
 		trigger = {
 			871 = { base_production = 8 }
 			861 = {
 				owned_by = ROOT
 				base_production = 5
-				OR = {
-					has_building = workshop
-					trade_goods = gold
-				}
+				has_production_or_gold_building_trigger = yes
 				B54_st_has_or_is_adjacent_to_mage_tower = yes				
 			}
 			clouded_wood_area = {
 				type = all
 				owned_by = ROOT
 				base_production = 5
-				OR = {
-					has_building = workshop
-					trade_goods = gold
-				}
+				has_production_or_gold_building_trigger = yes
 				B54_st_has_or_is_adjacent_to_mage_tower = yes
 			}
 			nortessord_area = {
 				type = all
 				owned_by = ROOT
 				base_production = 5
-				OR = {
-					has_building = workshop
-					trade_goods = gold
-				}
+				has_production_or_gold_building_trigger = yes
 				B54_st_has_or_is_adjacent_to_mage_tower = yes
 			}
 			esshyl_area = {
@@ -1185,10 +1200,7 @@ esthil_missions_e1 = {
 					AND = {
 						owned_by = ROOT
 						base_production = 5
-						OR = {
-							has_building = workshop
-							trade_goods = gold
-						}
+						has_production_or_gold_building_trigger = yes
 						B54_st_has_or_is_adjacent_to_mage_tower = yes
 					}
 				}
@@ -1430,7 +1442,7 @@ esthil_missions_c2 = {
 		effect = {
 			840 = { 
 				destroy_great_project = { type = the_north_citadel } 
-				hidden_effect = { set_province_flag = B54_pflag_morgurax_monument }	
+				hidden_effect = { set_province_flag = B54_pflag_morgurax_monument save_global_event_target_as = B54_global_et_morgurax_location }	
 				add_great_project = { type = the_north_citadel_morgurax_monument instant = yes }
 			}
 		}

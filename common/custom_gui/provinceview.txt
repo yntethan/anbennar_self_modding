@@ -2145,6 +2145,34 @@ custom_button = {
 	}
 }
 
+custom_button = { # Esthil move Morgurax
+	name = B54_button_move_morgurax
+	tooltip = B54_tt_move_morgurax
+	potential = {
+		owner = {
+			is_or_was_tag = { tag = B54 }
+			OR = {
+				tag = FROM
+				is_subject_of = FROM
+			}
+		}
+		has_saved_global_event_target = B54_global_et_morgurax_location
+		OR = {
+			continent = europe
+			continent = africa
+			continent = asia
+		}
+	}
+	trigger = {
+		FROM = { NOT = { has_country_modifier = B54_dummymod_morgurax_relocation_cooldown } }
+		NOT = { province_distance = { who = event_target:B54_global_et_morgurax_location distance = 200 } }
+	}
+
+	effect = {
+		B54_se_move_morgurax_to_province = yes # Scripted effect since it's more than 50 lines.
+	}
+}
+
 #################################
 # Anbennar Province UI Expanded #
 #################################
