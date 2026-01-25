@@ -408,34 +408,6 @@ country_event = { # Golodh, Wandering
 	}
 }
 
-country_event = { #Mechanim Over Forcelimit event
-	id = insyaa_flavour.100
-	title = insyaa_flavour.100.t
-	desc = insyaa_flavour.100.d
-	picture = OVEREXTENSION_eventPicture
-
-	is_triggered_only = yes
-
-	trigger = {
-		ai = no
-		has_country_modifier = mechanim_military
-		army_size_percentage = 1.001
-		NOT = { has_country_modifier = mechanim_over_forcelimit }
-	}
-
-	option = {
-		name = insyaa_flavour.100.a
-		if = {
-			limit = { army_size_percentage = 1.001 }
-			add_country_modifier = {
-				name = mechanim_over_forcelimit
-				duration = -1
-			}
-			custom_tooltip = mechanim_over_forcelimit_tt
-		}
-	}
-}
-
 country_event = { #Automatory event Tolerant
 	id = insyaa_flavour.50
 	title = insyaa_flavour.50.t
@@ -1505,6 +1477,7 @@ country_event = { #artifice_invention_legs_trailblazer
 		custom_tooltip = new_artifice_legs_part_tooltip
 	}
 }
+
 country_event = { #Mechanim Over Forcelimit event
 	id = insyaa_flavour.1000
 	title = insyaa_flavour.1000.t
@@ -1520,24 +1493,8 @@ country_event = { #Mechanim Over Forcelimit event
 		NOT = { has_country_modifier = mechanim_over_forcelimit }
 	}
 
-#	option = {
-#		name = insyaa_flavour.1000.a #Ai-only option
-#		ai_chance = { factor = 1 }
-#		trigger = { ai = yes }
-#		random_owned_province = {
-#			limit = { units_in_province = ROOT }
-#			kill_units = {
-#				who = owner
-#				amount = 5
-#			}
-#		}
-#		random_hired_mercenary_company = { disband_mercenary_company = THIS }
-#	}
-
 	option = {
-		name = insyaa_flavour.1000.a #Player-only option
-#		ai_chance = { factor = 0 }
-#		trigger = { ai = no }
+		name = insyaa_flavour.1000.a
 		if = {
 			limit = { army_size_percentage = 1.001 }
 			add_country_modifier = {
