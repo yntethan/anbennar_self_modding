@@ -3733,7 +3733,7 @@ guiTypes = {
 			clicksound = back_click
 		}
 		guiButtonType = {
-			name = "insyaa_invention_legs_2_1"
+			name = "insyaa_invention_legs_1_3"
 			if_resolution = {
 				max_height = 1047
 				position = { x = 332 y = 259 }
@@ -3749,7 +3749,7 @@ guiTypes = {
 			clicksound = back_click
 		}
 		guiButtonType = {
-			name = "insyaa_invention_legs_2_2"
+			name = "insyaa_invention_legs_2_1"
 			if_resolution = {
 				max_height = 1047
 				position = { x = 332 y = 259 }
@@ -3765,7 +3765,7 @@ guiTypes = {
 			clicksound = back_click
 		}
 		guiButtonType = {
-			name = "insyaa_invention_legs_3_1"
+			name = "insyaa_invention_legs_2_2"
 			if_resolution = {
 				max_height = 1047
 				position = { x = 332 y = 259 }
@@ -3781,7 +3781,7 @@ guiTypes = {
 			clicksound = back_click
 		}
 		guiButtonType = {
-			name = "insyaa_invention_legs_3_2"
+			name = "insyaa_invention_legs_2_3"
 			if_resolution = {
 				max_height = 1047
 				position = { x = 332 y = 259 }
