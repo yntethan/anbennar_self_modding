@@ -121,10 +121,10 @@ esthil_missions_a1 = {
 			simple_dynamic_effect_without_alternative = {
 				first_custom_tooltip = "B54_tt_a_source_of_power_divination"
 				first_limit = "is_estate_divination_level_1_minimum = yes"
-				first_effect = "B54_se_upgrade_deadmines = yes"
+				first_effect = "B54_se_upgrade_deadmines_reapfields = { type = deadmines }"
 				second_custom_tooltip = "B54_tt_a_source_of_power_transmutation"
 				second_limit = "is_estate_transmutation_level_1_minimum = yes"
-				second_effect = "B54_se_upgrade_reapfields = yes"
+				second_effect = "B54_se_upgrade_deadmines_reapfields = { type = reapfields }"
 			}
 			custom_tooltip = B54_tt_a_source_of_power_later
 
@@ -361,11 +361,11 @@ esthil_missions_b1 = {
 		effect = {
 			lower_nath_area = { 
 				change_trade_goods = wine
-				B54_se_apply_current_reapfields = yes
+				B54_se_apply_current_deadmines_reapfields = { type = reapfields }
 			}
 			nortmere_area = { 
 				change_trade_goods = grain
-				B54_se_apply_current_reapfields = yes
+				B54_se_apply_current_deadmines_reapfields = { type = reapfields }
 			}
 			if = { 
 				limit = {
@@ -389,11 +389,11 @@ esthil_missions_b1 = {
 			}
 			custom_tooltip = B54_tt_reapfields_enabled
 			hidden_effect = {
-				B54_se_upgrade_reapfields = yes
+				B54_se_upgrade_deadmines_reapfields = { type = reapfields }
 				every_owned_province = { limit = { has_building = farm_estate }
 					add_province_modifier = { name = B54_pmod_esthil_manufactory_bonus duration = -1 }
 					if = { limit = { has_building = mage_tower }
-						B54_se_apply_current_reapfields = yes
+						B54_se_apply_current_deadmines_reapfields = { type = reapfields }
 					}
 				}
 			}
@@ -604,12 +604,12 @@ esthil_missions_c1 = {
 				add_province_modifier = { name = B54_pmod_esthil_manufactory_bonus duration = -1 }
 			}
 			custom_tooltip = B54_tt_deadmines_enabled
-			B54_se_upgrade_deadmines = yes
+			B54_se_upgrade_deadmines_reapfields = { type = deadmines }
 			hidden_effect = {
 				every_owned_province = { limit = { has_building = weapons }
 					add_province_modifier = { name = B54_pmod_esthil_manufactory_bonus duration = -1 }
 					if = { limit = { has_building = mage_tower }
-						B54_se_apply_current_deadmines = yes
+						B54_se_apply_current_deadmines_reapfields = { type = deadmines }
 					}
 				}
 			}
@@ -763,12 +763,12 @@ esthil_missions_d1 = {
 		effect = {
 			custom_tooltip = B54_tt_deadmines_established_1
 			tooltip = {
-				B54_se_apply_current_deadmines = yes
+				B54_se_apply_current_deadmines_reapfields = { type = deadmines }
 				add_province_modifier = { name = divination_1_deposit_divination_local_mod duration = 1825 }
 			}
 			custom_tooltip = B54_tt_deadmines_established_2
 			hidden_effect = {
-				B54_se_upgrade_deadmines = yes
+				B54_se_upgrade_deadmines_reapfields = { type = deadmines }
 				coalwoud_area = { 
 					if = { limit = { NOT = { province_with_mineable_goods = yes } }
 						random_list = {
@@ -777,7 +777,7 @@ esthil_missions_d1 = {
 						}
 					}
 					add_province_modifier = { name = divination_1_deposit_divination_local_mod duration = 1825 }
-					B54_se_apply_current_deadmines = yes
+					B54_se_apply_current_deadmines_reapfields = { type = deadmines }
 				}
 				serpentsmarck_area = { 
 					if = { limit = { NOT = { province_with_mineable_goods = yes } }
@@ -787,7 +787,7 @@ esthil_missions_d1 = {
 						}
 					}
 					add_province_modifier = { name = divination_1_deposit_divination_local_mod duration = 1825 }
-					B54_se_apply_current_deadmines = yes
+					B54_se_apply_current_deadmines_reapfields = { type = deadmines }
 				}
 				860 = { 
 					if = { limit = { NOT = { province_with_mineable_goods = yes } }
@@ -797,7 +797,7 @@ esthil_missions_d1 = {
 						}
 					}
 					add_province_modifier = { name = divination_1_deposit_divination_local_mod duration = 1825 }
-					B54_se_apply_current_deadmines = yes
+					B54_se_apply_current_deadmines_reapfields = { type = deadmines }
 				}
 			}
 		}
@@ -1209,7 +1209,7 @@ esthil_missions_e1 = {
 		
 		effect = {
 			custom_tooltip = B54_tt_deadmines_established_1
-			tooltip = { B54_se_apply_current_deadmines = yes } 
+			tooltip = { B54_se_apply_current_deadmines_reapfields = { type = deadmines } } 
 			custom_tooltip = B54_tt_deadmines_established_2
 			hidden_effect = {
 				861 = {
@@ -1219,7 +1219,7 @@ esthil_missions_e1 = {
 							1 = { change_trade_goods = copper }
 						}
 					}
-					B54_se_apply_current_deadmines = yes
+					B54_se_apply_current_deadmines_reapfields = { type = deadmines }
 				}
 				coalwoud_area = { 
 					if = { limit = { NOT = { province_with_mineable_goods = yes } }
@@ -1228,7 +1228,7 @@ esthil_missions_e1 = {
 							1 = { change_trade_goods = copper }
 						}
 					}
-					B54_se_apply_current_deadmines = yes
+					B54_se_apply_current_deadmines_reapfields = { type = deadmines }
 				}
 				nortessord_area = { 
 					if = { limit = { NOT = { province_with_mineable_goods = yes } }
@@ -1237,7 +1237,7 @@ esthil_missions_e1 = {
 							1 = { change_trade_goods = copper }
 						}
 					}
-					B54_se_apply_current_deadmines = yes
+					B54_se_apply_current_deadmines_reapfields = { type = deadmines }
 				}
 				esshyl_area = { limit = { NOT = { province_id = 880 } }
 					if = { limit = { NOT = { province_with_mineable_goods = yes } }
@@ -1246,7 +1246,7 @@ esthil_missions_e1 = {
 							1 = { change_trade_goods = copper }
 						}
 					}
-					B54_se_apply_current_deadmines = yes
+					B54_se_apply_current_deadmines_reapfields = { type = deadmines }
 				}
 			}
 			B54_se_decrease_food_scarcity = yes

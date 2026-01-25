@@ -1728,10 +1728,10 @@ custom_button = {
 
 	effect = {
 		if = { limit = { has_country_flag = B54_cflag_deadmines_disabled }
-			B54_se_enable_all_deadmines = yes
+			B54_se_enable_all_deadmines_reapfields = { type = deadmines }
 		}
 		else = {
-			B54_se_disable_all_deadmines = yes
+			B54_se_disable_all_deadmines_reapfields = { type = deadmines }
 		}
 	}
 	
@@ -1746,10 +1746,10 @@ custom_button = {
 
 	effect = {
 		if = { limit = { has_country_flag = B54_cflag_reapfields_disabled }
-			B54_se_enable_all_reapfields = yes
+			B54_se_enable_all_deadmines_reapfields = { type = reapfields }
 		}
 		else = {
-			B54_se_disable_all_reapfields = yes
+			B54_se_disable_all_deadmines_reapfields = { type = reapfields }
 		}
 	}
 	

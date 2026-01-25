@@ -17229,6 +17229,14 @@ on_province_owner_change = {
 			add_province_modifier = { name = B54_pmod_noble_autonomy_2 duration = -1 }
 		}
 
+		# Apply manufactory-based modifiers.
+		trigger_switch = {
+			on_trigger = has_building
+			mage_tower = { B54_se_add_manufactory_province_modifiers = { mage_tower = yes } }
+			weapons = { B54_se_add_manufactory_province_modifiers = { weapons = yes } }
+			farm_estate = { B54_se_add_manufactory_province_modifiers = { farm_estate = yes } }
+		}
+
 		# Applying Morgurax modifiers
 		# Instead of calculating whether Morgurax is 3 provinces away from the province for every province, 
 		# that changes owner, simply apply Morgurax modifiers to all valid provinces once, using a dummy
@@ -17245,6 +17253,16 @@ on_province_owner_change = {
 			event_target:B54_global_et_morgurax_location = {
 				B54_se_apply_morgurax_modifiers = yes
 			}
+		}
+	}
+	if = { limit = { FROM = { is_or_was_tag = { tag = B54 } } }
+		if = { limit = { has_province_flag = B54_pflag_deadmines_province }
+			clr_province_flag = B54_pflag_deadmines_province
+			FROM = { B54_se_deadmines_reapfields_num_change_effect = { type = deadmines decrement = yes } }
+		}
+		if = { limit = { has_province_flag = B54_pflag_reapfields_province }
+			clr_province_flag = B54_pflag_reapfields_province
+			FROM = { B54_se_deadmines_reapfields_num_change_effect = { type = reapfields decrement = yes } }
 		}
 	}
 }
