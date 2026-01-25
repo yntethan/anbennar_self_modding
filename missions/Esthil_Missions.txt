@@ -45,7 +45,7 @@ esthil_missions_a1 = {
 	}
 
 	B54_mission_lodge_of_necromancers = {
-		icon = mission_court_education
+		icon = mission_dark_book
 		position = 2
 		required_missions = {
 			B54_mission_gather_canrecs_texts
@@ -75,7 +75,7 @@ esthil_missions_a1 = {
 	}
 
 	B54_mission_in_morgurax_footsteps = {
-		icon = mission_court_education
+		icon = mission_blackpurgis
 		position = 5
 		required_missions = {
 			B54_mission_lodge_of_necromancers
@@ -93,7 +93,7 @@ esthil_missions_a1 = {
 	}
 
 	B54_mission_a_source_of_power = {
-		icon = mission_court_education
+		icon = mission_empowerment
 		position = 7
 		required_missions = {
 			B54_mission_necrocrats
@@ -150,7 +150,7 @@ esthil_missions_b1 = {
 	}
 
 	B54_mission_the_invaders = {
-		icon = mission_court_education
+		icon = mission_skull
 		position = 3
 		required_missions = {
 			B54_mission_lodge_of_necromancers
@@ -205,7 +205,7 @@ esthil_missions_b1 = {
 	}
 
 	B54_mission_breaking_new_ground = {
-		icon = mission_court_education
+		icon = mission_diplomacy_missive
 		position = 4
 		required_missions = {
 			B54_mission_the_invaders
@@ -242,7 +242,7 @@ esthil_missions_b1 = {
 	}
 
 	B54_mission_necrocrats = {
-		icon = mission_court_education
+		icon = mission_missive
 		position = 6
 		required_missions = {
 			B54_mission_in_morgurax_footsteps
@@ -264,7 +264,7 @@ esthil_missions_b1 = {
 	}
 
 	B54_mission_reapfields = {
-		icon = mission_court_education
+		icon = mission_green_village
 		position = 7
 		required_missions = {
 			B54_mission_necrocrats
@@ -411,7 +411,7 @@ esthil_missions_c1 = {
 	}
 
 	B54_mission_the_eastern_tower = {
-		icon = mission_court_education
+		icon = mission_sinister_castle
 		position = 1
 		required_missions = { }
 		
@@ -456,7 +456,7 @@ esthil_missions_c1 = {
 	}
 
 	B54_mission_the_esthil_academy_of_magic = {
-		icon = mission_court_education
+		icon = mission_magic_tower
 		position = 2
 		required_missions = {
 			B54_mission_the_eastern_tower
@@ -479,7 +479,7 @@ esthil_missions_c1 = {
 	}
 
 	B54_mission_the_castonath_academy = {
-		icon = mission_court_education
+		icon = mission_book_of_royal_degrees
 		position = 4
 		required_missions = {
 			B54_mission_the_esthil_academy_of_magic
@@ -503,7 +503,7 @@ esthil_missions_c1 = {
 	}
 
 	B54_mission_castonath_restored = {
-		icon = mission_court_education
+		icon = mission_city_prosperity
 		position = 5
 		required_missions = {
 			B54_mission_the_castonath_academy
@@ -531,7 +531,7 @@ esthil_missions_c1 = {
 	}
 
 	B54_mission_necronomic_theory = {
-		icon = mission_court_education
+		icon = mission_writing_book
 		position = 6
 		required_missions = {
 			B54_mission_castonath_restored
@@ -566,7 +566,7 @@ esthil_missions_c1 = {
 	}
 
 	B54_mission_from_souls_to_steel = {
-		icon = mission_court_education
+		icon = mission_iron_and_copper
 		position = 7
 		required_missions = {
 			B54_mission_necrocrats
@@ -617,7 +617,7 @@ esthil_missions_c1 = {
 	}
 
 	B54_mission_the_practice_of_necronomics = {
-		icon = mission_court_education
+		icon = mission_pol_breadbasket_europe
 		position = 8
 		required_missions = {
 			B54_mission_a_source_of_power
@@ -715,7 +715,7 @@ esthil_missions_d1 = {
 	}
 
 	B54_mission_the_deadmines = {
-		icon = mission_court_education
+		icon = mission_mechanical_mining
 		position = 4
 		required_missions = {
 			B54_mission_the_invaders
@@ -814,7 +814,7 @@ esthil_missions_d1_hidden = {
 	}
 
 	B54_mission_dealing_with_saboteurs = {
-		icon = mission_court_education
+		icon = mission_dark_ritual
 		position = 7
 		required_missions = { }
 		
@@ -847,7 +847,7 @@ esthil_missions_e1 = {
 	}
 
 	B54_mission_legitimize_our_rule = {
-		icon = mission_court_education
+		icon = mission_diplomatic_relation
 		position = 1
 		required_missions = { }
 		
@@ -925,7 +925,7 @@ esthil_missions_e1 = {
 	}
 
 	B54_mission_within_white_walls = {
-		icon = mission_court_education
+		icon = mission_magnificent_castle
 		position = 3
 		required_missions = {
 			B54_mission_legitimize_our_rule
@@ -1020,7 +1020,7 @@ esthil_missions_e1 = {
 	}
 
 	B54_mission_order_of_the_sapphire_eye = {
-		icon = mission_court_education
+		icon = mission_dual_diplomacy
 		position = 5
 		required_missions = {
 			B54_mission_within_white_walls
@@ -1055,7 +1055,7 @@ esthil_missions_e1 = {
 	}
 
 	B54_mission_inviting_claimants = {
-		icon = mission_court_education
+		icon = mission_feast
 		position = 6
 		required_missions = {
 			B54_mission_castonath_restored
@@ -1143,7 +1143,7 @@ esthil_missions_e1 = {
 	}
 
 	B54_mission_needs_must = {
-		icon = mission_court_education
+		icon = mission_zambezi_gold
 		position = 7
 		required_missions = {
 			B54_mission_inviting_claimants
@@ -1264,7 +1264,7 @@ esthil_missions_a2 = {
 	}
 
 	B54_mission_gleam_no_more = {
-		icon = mission_court_education
+		icon = mission_burning_castle
 		position = 10
 
 		required_missions = { 
@@ -1300,7 +1300,7 @@ esthil_missions_b2 = {
 	}
 
 	B54_mission_putting_down_zealots = {
-		icon = mission_court_education
+		icon = mission_burning_man
 		position = 9
 
 		required_missions = { 
@@ -1337,7 +1337,7 @@ esthil_missions_b3 = {
 	}
 
 	B54_mission_zaamalot = {
-		icon = mission_court_education
+		icon = mission_necromancy
 		position = 10
 
 		required_missions = { 
@@ -1367,7 +1367,7 @@ esthil_missions_b4 = {
 	}
 
 	B54_mission_rule_from_the_skies = {
-		icon = mission_court_education
+		icon = mission_burning_parthenon
 		position = 11
 
 		required_missions = { 
@@ -1401,7 +1401,7 @@ esthil_missions_c2 = {
 	}
 
 	B54_mission_the_traitors_due = {
-		icon = mission_court_education
+		icon = mission_murder
 		position = 9
 
 		required_missions = { 
@@ -1423,7 +1423,7 @@ esthil_missions_c2 = {
 	}
 
 	B54_mission_morgurax = {
-		icon = mission_court_education
+		icon = mission_ghost_town
 		position = 10
 
 		required_missions = { 
@@ -1449,7 +1449,7 @@ esthil_missions_c2 = {
 	}
 
 	B54_mission_black_empire_rising = {
-		icon = mission_court_education
+		icon = mission_destroyed_city
 		position = 12
 
 		required_missions = { 
@@ -1482,7 +1482,7 @@ esthil_missions_d2 = {
 	}
 
 	B54_mission_let_the_drowned_serve = {
-		icon = mission_court_education
+		icon = mission_well_of_majesty
 		position = 10
 
 		required_missions = { 
@@ -1505,12 +1505,13 @@ esthil_missions_d2 = {
 		}
 		
 		effect = {
+			add_country_modifier = { name = B54_cmod_want_not duration = -1 }
 			add_country_modifier = { name = B54_cmod_well_of_souls duration = -1 }
 		}
 	}
 
 	B54_mission_inner_circle_everliving = {
-		icon = mission_court_education
+		icon = mission_magy
 		position = 10
 
 		required_missions = { 
