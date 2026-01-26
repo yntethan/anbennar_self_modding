@@ -627,12 +627,21 @@ country_event = { #Undead Army Manpower notif event
 		name = magic_spell.701.a
 		
 		custom_tooltip = magic_spell_raise_undead_tt
+
+		if = { limit = { is_or_was_tag = { tag = B54 } }
+			change_variable = { which = var_B54_total_gov_power which = var_B54_raise_gov_power }
+		}
 	}
 	
 	option = {	#Rise! (But hide these pop-ups from now on)
 		name = magic_spell.701.b
 		
 		custom_tooltip = magic_spell_raise_undead_tt
+
+		if = { limit = { is_or_was_tag = { tag = B54 } }
+			change_variable = { which = var_B54_total_gov_power which = var_B54_raise_gov_power }
+		}
+		
 		hidden_effect = { set_country_flag = hide_necromancy_on_battle }
 	}
 }

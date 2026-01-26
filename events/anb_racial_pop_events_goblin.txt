@@ -2637,6 +2637,8 @@ country_event = {
 		}
 		
 		large_decrease_of_goblin_tolerance_effect = yes
+
+		B54_se_purge_effect = { gov_power_gained = 5000 }
 	}
 	
 	option = {		#Special: Evil Purge them entirely
@@ -2660,6 +2662,8 @@ country_event = {
 		}
 		
 		large_decrease_of_goblin_tolerance_effect = yes
+
+		B54_se_purge_effect = { gov_power_gained = 10000 }
 	}
 	
 }
@@ -2915,6 +2919,8 @@ country_event = {
 		}
 		
 		large_decrease_of_goblin_tolerance_effect = yes
+
+		B54_se_purge_effect = { gov_power_gained = 15000 }
 	}
 	
 	

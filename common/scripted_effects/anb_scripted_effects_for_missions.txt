@@ -21753,6 +21753,16 @@ B54_se_subtract_construction_cost_effect = {
 	}
 }
 
+B54_se_purge_effect = {
+	if = {  
+		limit = { 
+			is_or_was_tag = { tag = B54 }  
+			has_reform = B54_gov_reform_the_dead_toil 
+		}
+		change_variable = { which = var_B54_total_gov_power value = $gov_power_gained$ }
+	}
+}
+
 # Province scope
 B54_se_add_manufactory_province_modifiers = {
 	hidden_effect = {
@@ -21995,5 +22005,50 @@ B54_se_apply_morgurax_modifiers = {
 	}
 	hidden_effect = {
 		remove_province_modifier = B54_pmod_morgurax_dread
+	}
+}
+
+# Country scope
+B54_se_on_battle_won = {
+	if = { limit = { is_or_was_tag = { tag = B54 } has_reform = B54_gov_reform_the_dead_toil }
+		set_variable = { which = raise_undead which = land_units_killed }
+		change_variable = { which = raise_undead which = land_units_lost }
+
+		divide_variable = { raise_undead = 100 } # 1% of the dead
+		round_variable = { which = raise_undead value = -1 } #truncate decimal portion
+
+		set_variable = { which = var_B54_raise_gov_power which = raise_undead }
+
+		# Check whether AotD has been cast.
+		if = { limit = { has_cast_undead_army = yes }
+			# Multiply by fraction assigned to raising undead.
+			multiply_variable = { which = var_B54_raise_gov_power which = var_B54_raise_fraction_gov_power }
+
+			multiply_variable = { which = raise_undead which = var_B54_raise_fraction_manpower }
+
+			if = { limit = { has_country_flag = hide_necromancy_on_battle }
+				change_variable = { which = var_B54_total_gov_power which = var_B54_raise_gov_power }
+				divide_variable = { raise_undead = 1000 }
+				var_effect_granular = { effect = add_manpower var = raise_undead sign = + }
+			}
+			else = {
+				country_event = { id = magic_spell.701 }
+			}
+		}
+		else_if = { limit = { all_war_enemy_countries = { OR = { has_country_modifier = orcish_administration has_country_modifier = goblin_administration } } }
+			if = { limit = { is_estate_necromancy_level_3 = yes } 
+				multiply_variable = { which = var_B54_raise_gov_power value = 50 }
+			} 
+			else_if = { limit = { is_estate_necromancy_level_2 = yes } 
+				multiply_variable = { which = var_B54_raise_gov_power value = 40 }
+			}
+			else = {
+				multiply_variable = { which = var_B54_raise_gov_power value = 30 }
+			}
+
+			change_variable = { which = var_B54_total_gov_power which = var_B54_raise_gov_power }
+
+		}
+
 	}
 }

@@ -4055,8 +4055,10 @@ on_battle_won_country_effect = {
 		ogre_battle_count_win = yes
 		vf_battle_count_win = yes
 
+		B54_se_on_battle_won = yes
+
 		if = {
-			limit = { has_cast_undead_army = yes }
+			limit = { has_cast_undead_army = yes NOT = { is_or_was_tag = { tag = B54 } } } # Esthil gets a special variant.
 			set_variable = {
 				which = raise_undead
 				which = land_units_killed
