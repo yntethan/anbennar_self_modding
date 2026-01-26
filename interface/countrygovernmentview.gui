@@ -2167,7 +2167,7 @@ guiTypes = {
 		# Esthil Necronomics
 		windowType = {
 			name = "B54_gui_necronomics_window"
-			position = { x = 14 y = 227 }
+			position = { x = 8 y = 220 }
 			moveable = 0
 			Orientation = "UPPER_LEFT"
 			scripted = yes
@@ -2176,6 +2176,17 @@ guiTypes = {
 				name = "B54_gui_necronomics_bg"
 				position = { x = 0 y = 0 }
 				quadTextureSprite = "GFX_B54_gui_necronomics_bg" 
+			}
+			instantTextBoxType = {
+				name = "B54_gui_necronomics_gov_power"
+				position = { x = 136 y = 83 }
+				font = "vic_22"
+				borderSize = {x = 0 y = 0}
+				text = ""
+				maxWidth = 125
+				maxHeight = 32
+				format = center
+				scripted = yes
 			}
 			guiButtonType = {
 				name = "B54_gui_necronomics_btn_aid_build"

@@ -200,7 +200,10 @@ esthil_missions_b1 = {
 		
 		effect = {
 			add_government_reform = B54_gov_reform_the_dead_toil
-			hidden_effect = { country_event = { id = flavor_esthil.11 days = 90 } }
+			hidden_effect = { 
+				country_event = { id = flavor_esthil.11 days = 90 } 
+				B54_se_initialize_necronomics_vars = yes
+			}
 		}
 	}
 

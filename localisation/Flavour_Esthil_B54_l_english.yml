@@ -410,9 +410,6 @@
  desc_B54_dummymod_morgurax_once_a_day:0 ""
 
  # Custom tooltips
- B54_tt_necronomics_upgrade_deadmines:0 "Upgrade all current and future §YDeadmines§!."
- B54_tt_necronomics_upgrade_reapfields:0 "Upgrade all current and future §YReapfields§!."
-
  B54_tt_reduced_research_regulations_augmentation:0 "§YReduced Research Regulations§! will provide §G+10%§! Estate Experience Modifier."
 
  B54_tt_the_invaders:0 "The Orcs and Goblins have been driven beyond the §YWhite Walls§!."
@@ -480,6 +477,26 @@
  # Necronomics gov mechanic
  B54_tt_necronomics_btn_aid_build:0 ""
 
+ B54_gui_necronomics_gov_power:0 "[Root.var_B54_total_gov_power.GetValue]"
+
+ B54_tt_gov_power:0 "Current Souls available: §Y[Root.var_B54_total_gov_power.GetValue]§!\nMonthly Change in Souls: [dyn_loc_B54_gov_power_monthly_change]\n\nMonthly Change Breakdown:[dyn_loc_B54_dev][dyn_loc_B54_deadmines][dyn_loc_B54_reapfields]"
+
+ dyn_loc_B54_gov_power_monthly_change_positive:0 "\n§G+[Root.var_B54_gov_power_monthly_change.GetValue]§! Souls per month."
+ dyn_loc_B54_gov_power_monthly_change_negative:0 "\n§R[Root.var_B54_gov_power_monthly_change.GetValue]§! Souls per month."
+ dyn_loc_B54_dev_yes:0 "\n§G+[Root.var_B54_dev.GetValue]§! Souls from §Y[Root.var_B54_dev.GetValue]§! development."
+ dyn_loc_B54_dev_no:0 ""
+ dyn_loc_B54_deadmines_disabled:0 ""
+ dyn_loc_B54_deadmines_enabled:0 "\n§R-[Root.var_B54_deadmines_upkeep.GetValue]§! Souls from §Y[Root.var_B54_deadmines_num.GetValue]§! Deadmines."
+ dyn_loc_B54_reapfields_disabled:0 ""
+ dyn_loc_B54_reapfields_enabled:0 "\n§R-[Root.var_B54_reapfields_upkeep.GetValue]§! Souls from §Y[Root.var_B54_reapfields_num.GetValue]§! Reapfields."
+
+ B54_tt_enable_deadmines:0 "Enable §Y[Root.var_B54_deadmines_num.GetValue]§! Deadmines, costing §R-[Root.var_B54_deadmines_upkeep.GetValue]§! Souls per month."
+ B54_tt_disable_deadmines:0 "Disable §Y[Root.var_B54_deadmines_num.GetValue]§! Deadmines, saving §G[Root.var_B54_deadmines_upkeep.GetValue]§! Souls per month."
+ B54_tt_enable_reapfields:0 "Enable §Y[Root.var_B54_reapfields_num.GetValue]§! Reapfields, costing §R-[Root.var_B54_reapfields_upkeep.GetValue]§! Souls per month."
+ B54_tt_disable_reapfields:0 "Disable §Y[Root.var_B54_reapfields_num.GetValue]§! Reapfields, saving §G[Root.var_B54_reapfields_upkeep.GetValue]§! Souls per month."
+
+ B54_tt_necronomics_upgrade_deadmines:0 "Upgrade all current and future §YDeadmines§!, increasing their monthly Souls cost by 10."
+ B54_tt_necronomics_upgrade_reapfields:0 "Upgrade all current and future §YReapfields§!, increasing their monthly Souls cost by 10."
 
  # Other 
  var_B54_battles_won_against_orcs_goblins:0 "Battles won against Orcs or Goblins"

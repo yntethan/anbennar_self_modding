@@ -1701,6 +1701,12 @@ custom_window = {
 		# Esthil TODO, trigger for gov reform?
 	}
 }
+custom_text_box = {
+	name = B54_gui_necronomics_gov_power 
+	potential = { always = yes }
+	tooltip = B54_tt_gov_power
+}
+
 custom_button = {
 	name = B54_gui_necronomics_btn_aid_build
 

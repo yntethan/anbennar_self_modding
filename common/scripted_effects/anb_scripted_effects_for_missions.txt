@@ -21361,7 +21361,13 @@ S61_upgrade_ways_of_war = {
     }
 }
 
-# Esthil
+## Esthil
+# Constants
+# Change the loc if these are changed.
+@necronomics_level_1_cost = 5
+@necronomics_level_2_cost = 15
+@necronomics_level_3_cost = 25
+
 # Country scope
 B54_se_increase_food_scarcity = {
 	if = { limit = { has_country_modifier = B54_cmod_food_scarcity_2 }
@@ -21446,58 +21452,112 @@ B54_se_disable_aid_development = {
 }
 
 # Country scope
+B54_se_initialize_necronomics_vars = {
+	set_variable = { which = var_B54_total_gov_power 			value = 0 }
+	set_variable = { which = var_B54_gov_power_monthly_change 	value = 0 }
+	set_variable = { which = var_B54_deadmines_upkeep 			value = 0 }
+	set_variable = { which = var_B54_deadmines_num 				value = 0 }
+	set_variable = { which = var_B54_reapfields_upkeep 			value = 0 }
+	set_variable = { which = var_B54_reapfields_num 			value = 0 }
+	set_variable = { which = var_B54_dev 						value = 0 }	
+}
+
+# Country scope
+B54_se_update_total_gov_power = {
+	B54_se_calc_monthly_change = yes
+	change_variable = { which = var_B54_total_gov_power which = var_B54_gov_power_monthly_change }
+	if = { limit = { NOT = { check_variable = { which = var_B54_total_gov_power value = 0 } } }
+		B54_se_disable_all_deadmines_reapfields = { type = deadmines }
+		B54_se_disable_all_deadmines_reapfields = { type = reapfields }
+		country_event = { id = flavor_esthil.101 }
+	}
+}
+
+B54_se_calc_monthly_change = {
+	set_variable = { which = var_B54_gov_power_monthly_change 	value = 0 }
+	if = { limit = { has_country_flag = B54_cflag_esthil_necronomics_death_tax_upgrade }
+		export_to_variable = { which = var_B54_dev value = trigger_value:total_development }
+		change_variable = { which = var_B54_gov_power_monthly_change which = var_B54_dev }
+	}
+	if = { limit = { NOT = { has_country_flag = B54_cflag_deadmines_disabled } }
+		subtract_variable = { which = var_B54_gov_power_monthly_change which = var_B54_deadmines_upkeep }
+	}
+	if = { limit = { NOT = { has_country_flag = B54_cflag_reapfields_disabled } }
+		subtract_variable = { which = var_B54_gov_power_monthly_change which = var_B54_reapfields_upkeep }
+	}
+}
+
+# Country scope
+B54_se_recalculate_necronomics_vars = {
+	# Total gov power should not be recalculated.
+	set_variable = { which = var_B54_deadmines_upkeep 			value = 0 }
+	set_variable = { which = var_B54_deadmines_num 				value = 0 }
+	set_variable = { which = var_B54_reapfields_upkeep 			value = 0 }
+	set_variable = { which = var_B54_reapfields_num 			value = 0 }
+	set_variable = { which = var_B54_dev 						value = 0 }	
+
+	every_owned_province = {
+		if = { limit = { has_province_flag = B54_pflag_deadmines_province }
+			owner = { B54_se_increment_decrement_deadmines_reapfields = { type = deadmines increment = yes } }
+		}
+		if = { limit = { has_province_flag = B54_pflag_reapfields_province }
+			owner = { B54_se_increment_decrement_deadmines_reapfields = { type = reapfields increment = yes } }
+		}
+	}
+
+	B54_se_calc_monthly_change = yes
+}
+
+# Country scope
 B54_se_upgrade_deadmines_reapfields = {
 	custom_tooltip = B54_tt_necronomics_upgrade_$type$
 	hidden_effect = {
+		set_variable = { which = var_B54_temp which = var_B54_$type$_cost }
+		set_variable = { which = var_B54_$type$_total_cost which = var_B54_$type$_num }
+
 		if = { limit = { has_country_flag = B54_cflag_$type$_level_2 }
 			set_country_flag = B54_cflag_$type$_level_3
 			clr_country_flag = B54_cflag_$type$_level_2
-			every_owned_province = { 
-				limit = {
-					OR = {
-						has_province_modifier = B54_pmod_$type$_active_2
-						has_province_modifier = B54_pmod_$type$_inactive_2
-					} 
+			set_variable = { which = var_B54_$type$_cost value = @necronomics_level_3_cost }
+
+			if = { limit = { has_country_flag = B54_cflag_$type$_disabled }
+				every_owned_province = { limit = { has_province_modifier = B54_pmod_$type$_inactive_2 }
+					remove_province_modifier = B54_pmod_$type$_inactive_2
+					add_province_modifier = { name = B54_pmod_$type$_inactive_3 duration = -1 }
 				}
-				trigger_switch = {
-					on_trigger = has_province_modifier
-					B54_pmod_$type$_active_2 = { 
-						remove_province_modifier = B54_pmod_$type$_active_2 
-						add_province_modifier = { name = B54_pmod_$type$_active_3 duration = -1 } 
-					}
-					B54_pmod_$type$_inactive_2 = { 
-						remove_province_modifier = B54_pmod_$type$_inactive_2 
-						add_province_modifier = { name = B54_pmod_$type$_inactive_3 duration = -1 } 
-					}
+			}
+			else = {
+				every_owned_province = { limit = { has_province_modifier = B54_pmod_$type$_active_2 }
+					remove_province_modifier = B54_pmod_$type$_active_2
+					add_province_modifier = { name = B54_pmod_$type$_active_3 duration = -1 }
 				}
 			}
 		}
 		else_if = { limit = { has_country_flag = B54_cflag_$type$_level_1 }
 			set_country_flag = B54_cflag_$type$_level_2
 			clr_country_flag = B54_cflag_$type$_level_1
-			every_owned_province = {
-				limit = {
-					OR = {
-						has_province_modifier = B54_pmod_$type$_active_1
-						has_province_modifier = B54_pmod_$type$_inactive_1
-					} 
+			set_variable = { which = var_B54_$type$_cost value = @necronomics_level_2_cost }
+
+			if = { limit = { has_country_flag = B54_cflag_$type$_disabled }
+				every_owned_province = { limit = { has_province_modifier = B54_pmod_$type$_inactive_1 }
+					remove_province_modifier = B54_pmod_$type$_inactive_1
+					add_province_modifier = { name = B54_pmod_$type$_inactive_2 duration = -1 }
 				}
-				trigger_switch = {
-					on_trigger = has_province_modifier
-					B54_pmod_$type$_active_1 = { 
-						remove_province_modifier = B54_pmod_$type$_active_1 
-						add_province_modifier = { name = B54_pmod_$type$_active_2 duration = -1 } 
-					}
-					B54_pmod_$type$_inactive_1 = { 
-						remove_province_modifier = B54_pmod_$type$_inactive_1 
-						add_province_modifier = { name = B54_pmod_$type$_inactive_2 duration = -1 } 
-					}
+			}
+			else = {
+				every_owned_province = { limit = { has_province_modifier = B54_pmod_$type$_active_1 }
+					remove_province_modifier = B54_pmod_$type$_active_1
+					add_province_modifier = { name = B54_pmod_$type$_active_2 duration = -1 }
 				}
 			}
 		}
 		else = {
 			set_country_flag = B54_cflag_$type$_level_1
+			set_variable = { which = var_B54_$type$_cost value = @necronomics_level_1_cost }
 		}
+
+		set_variable = { which = var_B54_$type$_upkeep which = var_B54_$type$_num }
+		multiply_variable = { which = var_B54_$type$_upkeep which = var_B54_$type$_cost }
 	}
 }
 
@@ -21528,7 +21588,7 @@ B54_se_apply_current_deadmines_reapfields = {
 	hidden_effect = { 
 		set_province_flag = B54_pflag_$type$_province 
 		owner = { 
-			B54_se_deadmines_reapfields_num_change_effect = { type = $type$ increment = yes }
+			B54_se_increment_decrement_deadmines_reapfields = { type = $type$ increment = yes }
 		}
 	}
 }
@@ -21574,6 +21634,8 @@ B54_se_enable_all_deadmines_reapfields = {
 			}
 		}		
 	}
+
+	custom_tooltip = B54_tt_enable_$type$
 }
 
 # Country scope
@@ -21616,6 +21678,35 @@ B54_se_disable_all_deadmines_reapfields = {
 				add_province_modifier = { name = B54_pmod_$type$_inactive_1 duration = -1 }
 			}
 		}
+	}
+
+	custom_tooltip = B54_tt_disable_$type$
+}
+
+# Country scope
+B54_se_increment_decrement_deadmines_reapfields = {
+	[[increment]
+		change_variable = { which = var_B54_$type$_num value = 1 } 
+		change_variable = { which = var_B54_$type$_upkeep which = var_B54_$type$_cost }
+	]
+	[[decrement]
+		change_variable = { which = var_B54_$type$_num value = -1 } 
+		subtract_variable = { which = var_B54_$type$_upkeep which = var_B54_$type$_cost }
+	]
+}
+
+# Country scope
+B54_se_gov_power_monthly_change = {
+	hidden_effect = {
+		export_to_variable = { which = var_B54_dev value = trigger_value:total_development }
+		set_variable = { which = var_B54_monthly_gov_power_total_delta which = var_B54_dev }
+		subtract_variable = { which = var_B54_monthly_gov_power_total_delta which = var_B54_monthly_gov_power_upkeep }
+
+		change_variable = { which = var_B54_total_gov_power value = var_B54_monthly_gov_power_total_delta }
+	}
+
+	if = { limit = { NOT = { check_variable = { which = var_B54_total_gov_power value = 0 } } }
+		# ESTHIL TODO fire event about shutting off Reapfields and Deadmines.
 	}
 }
 
@@ -21737,7 +21828,11 @@ B54_se_remove_manufactory_province_modifiers = {
 				remove_province_modifier = B54_pmod_deadmines_inactive_1
 				remove_province_modifier = B54_pmod_deadmines_inactive_2
 				remove_province_modifier = B54_pmod_deadmines_inactive_3
-				clr_province_flag = B54_pflag_deadmines_province
+
+				if = { limit = { has_province_flag = B54_pflag_deadmines_province }
+					clr_province_flag = B54_pflag_deadmines_province
+					owner = { B54_se_increment_decrement_deadmines_reapfields = { type = deadmines decrement = yes } }
+				}
 
 				remove_province_modifier = B54_pmod_esthil_manufactory_bonus
 			]
@@ -21748,7 +21843,11 @@ B54_se_remove_manufactory_province_modifiers = {
 				remove_province_modifier = B54_pmod_reapfields_inactive_1
 				remove_province_modifier = B54_pmod_reapfields_inactive_2
 				remove_province_modifier = B54_pmod_reapfields_inactive_3
-				clr_province_flag = B54_pflag_reapfields_province
+
+				if = { limit = { has_province_flag = B54_pflag_reapfields_province }
+					clr_province_flag = B54_pflag_reapfields_province
+					owner = { B54_se_increment_decrement_deadmines_reapfields = { type = reapfields decrement = yes } }
+				}
 
 				remove_province_modifier = B54_pmod_esthil_manufactory_bonus
 			]
@@ -21759,7 +21858,11 @@ B54_se_remove_manufactory_province_modifiers = {
 				remove_province_modifier = B54_pmod_deadmines_inactive_1
 				remove_province_modifier = B54_pmod_deadmines_inactive_2
 				remove_province_modifier = B54_pmod_deadmines_inactive_3
-				clr_province_flag = B54_pflag_deadmines_province
+
+				if = { limit = { has_province_flag = B54_pflag_deadmines_province }
+					clr_province_flag = B54_pflag_deadmines_province
+					owner = { B54_se_increment_decrement_deadmines_reapfields = { type = deadmines decrement = yes } }
+				}
 
 				remove_province_modifier = B54_pmod_reapfields_active_1
 				remove_province_modifier = B54_pmod_reapfields_active_2
@@ -21767,7 +21870,11 @@ B54_se_remove_manufactory_province_modifiers = {
 				remove_province_modifier = B54_pmod_reapfields_inactive_1
 				remove_province_modifier = B54_pmod_reapfields_inactive_2
 				remove_province_modifier = B54_pmod_reapfields_inactive_3
-				clr_province_flag = B54_pflag_reapfields_province
+
+				if = { limit = { has_province_flag = B54_pflag_reapfields_province }
+					clr_province_flag = B54_pflag_reapfields_province
+					owner = { B54_se_increment_decrement_deadmines_reapfields = { type = reapfields decrement = yes } }
+				}
 
 				remove_province_modifier = B54_pmod_esthil_manufactory_bonus
 				remove_province_modifier = B54_pmod_necrocratic_administration
@@ -21777,7 +21884,6 @@ B54_se_remove_manufactory_province_modifiers = {
 			if = { limit = { OR = { has_building = weapons has_building = farm_estate has_building = mage_tower } }
 				add_province_modifier = { name = B54_pmod_esthil_manufactory_bonus duration = -1 }
 			}
-
 		}
 	}
 }
@@ -21912,44 +22018,15 @@ B54_se_apply_morgurax_modifiers = {
 }
 
 ## Necronomics power
-# Constants
-@necronomics_level_1_cost = 5
-@necronomics_level_2_cost = 15
-@necronomics_level_3_cost = 25
-
 # Esthil TODO, these should only happen once.
 
 # Country scope
-B54_se_monthly_change = {
-	change_variable = { which = var_B54_total_gov_power value = var_B54_monthly_gov_power_change }
-	if = { limit = { NOT = { check_variable = { which = var_B54_total_gov_power value = 0 } } }
-		# ESTHIL TODO fire event about shutting off Reapfields and Deadmines.
-	}
-}
-
-# Country scope
-B54_se_deadmines_reapfields_num_change_effect = {
-	set_variable = { which = var_B54_cost_temp value = 1 }
-	multiply_variable = { which = var_B54_cost_temp which = var_B54_$type$_cost }
-
-	[[increment]
-		change_variable = { which = var_B54_$type$_num value = 1 } 
-		subtract_variable = { which = var_B54_monthly_gov_power_change value = var_B54_cost_temp }
-	]
-	[[decrement]
-		change_variable = { which = var_B54_$type$_num value = -1 } 
-		change_variable = { which = var_B54_monthly_gov_power_change value = var_B54_cost_temp }
-	]
-}
-
-
-# Country scope
 B54_se_recalculate_monthly_necronomics_power = {
-	set_variable = { which = var_B54_monthly_gov_power_change value = 0 }	
+	set_variable = { which = var_B54_monthly_gov_power_upkeep value = 0 }	
 
 	if = { limit = { has_government_mechanic = esthil_necronomics_mechanic_2 }
 		export_to_variable = { which = var_B54_total_dev value = trigger_value:total_development }
-		change_variable = { which = var_B54_monthly_gov_power_change value = var_B54_total_dev }
+		change_variable = { which = var_B54_monthly_gov_power_upkeep value = var_B54_total_dev }
 	}
 
 	set_variable = { which = var_B54_deadmines_num value = 0 }
@@ -21978,7 +22055,7 @@ B54_se_recalculate_monthly_necronomics_power = {
 	}
 
 	if = { limit = { NOT = { has_country_flag = B54_cflag_deadmines_disabled } }
-		subtract_variable = { which = var_B54_monthly_gov_power_change value = var_B54_deadmines_cost }
+		subtract_variable = { which = var_B54_monthly_gov_power_upkeep value = var_B54_deadmines_cost }
 	}
 
 	if = { limit = { has_country_flag = B54_cflag_reapfields_level_3 }
@@ -21992,6 +22069,6 @@ B54_se_recalculate_monthly_necronomics_power = {
 	}
 
 	if = { limit = { NOT = { has_country_flag = B54_cflag_reapfields_disabled } }
-		subtract_variable = { which = var_B54_monthly_gov_power_change value = var_B54_reapfields_cost }
+		subtract_variable = { which = var_B54_monthly_gov_power_upkeep value = var_B54_reapfields_cost }
 	}
 }

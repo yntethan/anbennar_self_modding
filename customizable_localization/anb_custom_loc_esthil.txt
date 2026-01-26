@@ -1,0 +1,59 @@
+defined_text = {
+	name = dyn_loc_B54_gov_power_monthly_change
+	random = no
+
+	text = {
+		localisation_key =  dyn_loc_B54_gov_power_monthly_change_positive
+		trigger = { check_variable = { which = var_B54_gov_power_monthly_change value = 0 } }
+	}
+
+	text = {
+		localisation_key =  dyn_loc_B54_gov_power_monthly_change_negative
+		trigger = { always = yes }
+	}
+}
+
+defined_text = {
+	name = dyn_loc_B54_dev
+	random = no
+
+	text = {
+		localisation_key =  dyn_loc_B54_dev_yes
+		trigger = { has_country_flag = B54_cflag_esthil_necronomics_death_tax_upgrade }
+	}
+
+	text = {
+		localisation_key =  dyn_loc_B54_dev_no
+		trigger = { always = yes }
+	}
+}
+
+defined_text = {
+	name = dyn_loc_B54_deadmines
+	random = no
+
+	text = {
+		localisation_key =  dyn_loc_B54_deadmines_disabled
+		trigger = { has_country_flag = B54_cflag_deadmines_disabled }
+	}
+
+	text = {
+		localisation_key =  dyn_loc_B54_deadmines_enabled
+		trigger = { always = yes }
+	}
+}
+
+defined_text = {
+	name = dyn_loc_B54_reapfields
+	random = no
+
+	text = {
+		localisation_key =  dyn_loc_B54_reapfields_disabled
+		trigger = { has_country_flag = B54_cflag_reapfields_disabled }
+	}
+
+	text = {
+		localisation_key =  dyn_loc_B54_reapfields_enabled
+		trigger = { always = yes }
+	}
+}

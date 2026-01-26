@@ -4150,7 +4150,6 @@ bladeskeep_shaded_monument = {
 	}
 }
 
-# ESTHIL TODO get Morgurax moving
 the_north_citadel_morgurax_monument = {
 	start = 840		#The North Citadel Morgurax
 	date = 1821.1.1
