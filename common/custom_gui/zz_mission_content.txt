@@ -1701,6 +1701,21 @@ custom_window = {
 		# Esthil TODO, trigger for gov reform?
 	}
 }
+
+custom_icon = {
+	name = B54_gui_necronomics_sign_indicator 
+	potential = { always = yes }
+
+	frame = {
+		number = 1
+		trigger = { check_variable = { which = var_B54_gov_power_monthly_change value = 1 } }
+	}
+	frame = {
+		number = 2
+		trigger = { NOT = { check_variable = { which = var_B54_gov_power_monthly_change value = 1 } } }
+	}
+}
+
 custom_text_box = {
 	name = B54_gui_necronomics_gov_power 
 	potential = { always = yes }

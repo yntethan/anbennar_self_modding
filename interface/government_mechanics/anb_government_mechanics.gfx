@@ -826,6 +826,13 @@ spriteTypes = {
 		transparencecheck = yes
 	}
 	spriteType = {
+		name = "GFX_B54_gui_necronomics_sign_indicator"
+		texturefile = "gfx/interface/combat_view_posneg.dds"
+		loadType = "INGAME"
+		transparencecheck = yes
+		noOfFrames = 2
+	}
+	spriteType = {
 		name = "GFX_B54_gui_necronomics_btn_aid_build"
 		texturefile = "gfx/interface/government_mechanics/esthil_necronomics/esthil_necronomics_btn_aid_build.dds"
 		loadType = "INGAME"

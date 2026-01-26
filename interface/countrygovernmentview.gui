@@ -2177,6 +2177,12 @@ guiTypes = {
 				position = { x = 0 y = 0 }
 				quadTextureSprite = "GFX_B54_gui_necronomics_bg" 
 			}
+			iconType = {
+				name = "B54_gui_necronomics_sign_indicator"
+				position = { x = 140 y = 85 }
+				quadTextureSprite = "GFX_B54_gui_necronomics_sign_indicator" 
+				scripted = yes
+			}
 			instantTextBoxType = {
 				name = "B54_gui_necronomics_gov_power"
 				position = { x = 136 y = 83 }
