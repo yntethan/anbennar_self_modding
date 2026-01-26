@@ -21704,10 +21704,10 @@ B54_se_increment_decrement_deadmines_reapfields = {
 B54_se_gov_power_monthly_change = {
 	hidden_effect = {
 		export_to_variable = { which = var_B54_dev value = trigger_value:total_development }
-		set_variable = { which = var_B54_monthly_gov_power_total_delta which = var_B54_dev }
-		subtract_variable = { which = var_B54_monthly_gov_power_total_delta which = var_B54_monthly_gov_power_upkeep }
+		set_variable = { which = var_B54_temp which = var_B54_dev }
+		subtract_variable = { which = var_B54_temp which = var_B54_monthly_gov_power_upkeep }
 
-		change_variable = { which = var_B54_total_gov_power value = var_B54_monthly_gov_power_total_delta }
+		change_variable = { which = var_B54_total_gov_power value = var_B54_temp }
 	}
 
 	if = { limit = { NOT = { check_variable = { which = var_B54_total_gov_power value = 0 } } }

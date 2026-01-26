@@ -481,8 +481,8 @@
 
  B54_tt_gov_power:0 "Current Souls available: §Y[Root.var_B54_total_gov_power.GetValue]§!\nMonthly Change in Souls: [dyn_loc_B54_gov_power_monthly_change]\n\nMonthly Change Breakdown:[dyn_loc_B54_dev][dyn_loc_B54_deadmines][dyn_loc_B54_reapfields]"
 
- dyn_loc_B54_gov_power_monthly_change_positive:0 "\n§G+[Root.var_B54_gov_power_monthly_change.GetValue]§! Souls per month."
- dyn_loc_B54_gov_power_monthly_change_negative:0 "\n§R[Root.var_B54_gov_power_monthly_change.GetValue]§! Souls per month."
+ dyn_loc_B54_gov_power_monthly_change_positive:0 "§G+[Root.var_B54_gov_power_monthly_change.GetValue]§!"
+ dyn_loc_B54_gov_power_monthly_change_negative:0 "§R[Root.var_B54_gov_power_monthly_change.GetValue]§!"
  dyn_loc_B54_dev_yes:0 "\n§G+[Root.var_B54_dev.GetValue]§! Souls from §Y[Root.var_B54_dev.GetValue]§! development."
  dyn_loc_B54_dev_no:0 ""
  dyn_loc_B54_deadmines_disabled:0 ""
