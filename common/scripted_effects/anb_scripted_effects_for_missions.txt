@@ -21505,6 +21505,11 @@ B54_se_recalculate_necronomics_vars = {
 		}
 	}
 
+	set_variable = { which = var_B54_deadmines_upkeep which = var_B54_deadmines_num }
+	multiply_variable = { which = var_B54_deadmines_upkeep which = var_B54_deadmines_cost }
+	set_variable = { which = var_B54_reapfields_upkeep which = var_B54_reapfields_num }
+	multiply_variable = { which = var_B54_reapfields_upkeep which = var_B54_reapfields_cost }
+
 	B54_se_calc_monthly_change = yes
 }
 
@@ -22014,61 +22019,5 @@ B54_se_apply_morgurax_modifiers = {
 	}
 	hidden_effect = {
 		remove_province_modifier = B54_pmod_morgurax_dread
-	}
-}
-
-## Necronomics power
-# Esthil TODO, these should only happen once.
-
-# Country scope
-B54_se_recalculate_monthly_necronomics_power = {
-	set_variable = { which = var_B54_monthly_gov_power_upkeep value = 0 }	
-
-	if = { limit = { has_government_mechanic = esthil_necronomics_mechanic_2 }
-		export_to_variable = { which = var_B54_total_dev value = trigger_value:total_development }
-		change_variable = { which = var_B54_monthly_gov_power_upkeep value = var_B54_total_dev }
-	}
-
-	set_variable = { which = var_B54_deadmines_num value = 0 }
-	set_variable = { which = var_B54_reapfields_num value = 0 }
-
-	every_owned_province = {
-		if = { limit = { B54_st_has_any_deadmines = yes }
-			change_variable = { which = var_B54_deadmines_num value = 1 which = ROOT } 
-		}
-		if = { limit = { B54_st_has_any_reapfields = yes }
-			change_variable = { which = var_B54_reapfields_num value = 1 which = ROOT } 
-		}
-	}
-
-	set_variable = { which = var_B54_deadmines_cost which = var_B54_deadmines_num }
-	set_variable = { which = var_B54_reapfields_cost which = var_B54_reapfields_num }
-
-	if = { limit = { has_country_flag = B54_cflag_deadmines_level_3 }
-		multiply_variable = { which = var_B54_deadmines_cost value = @necronomics_level_3_cost }
-	}
-	else_if = { limit = { has_country_flag = B54_cflag_deadmines_level_2 }
-		multiply_variable = { which = var_B54_deadmines_cost value = @necronomics_level_2_cost }
-	}
-	else = {
-		multiply_variable = { which = var_B54_deadmines_cost value = @necronomics_level_1_cost }
-	}
-
-	if = { limit = { NOT = { has_country_flag = B54_cflag_deadmines_disabled } }
-		subtract_variable = { which = var_B54_monthly_gov_power_upkeep value = var_B54_deadmines_cost }
-	}
-
-	if = { limit = { has_country_flag = B54_cflag_reapfields_level_3 }
-		multiply_variable = { which = var_B54_reapfields_cost value = @necronomics_level_3_cost }
-	}
-	else_if = { limit = { has_country_flag = B54_cflag_reapfields_level_2 }
-		multiply_variable = { which = var_B54_reapfields_cost value = @necronomics_level_2_cost }
-	}
-	else = {
-		multiply_variable = { which = var_B54_reapfields_cost value = @necronomics_level_1_cost }
-	}
-
-	if = { limit = { NOT = { has_country_flag = B54_cflag_reapfields_disabled } }
-		subtract_variable = { which = var_B54_monthly_gov_power_upkeep value = var_B54_reapfields_cost }
 	}
 }
