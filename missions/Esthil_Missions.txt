@@ -200,9 +200,9 @@ esthil_missions_b1 = {
 		
 		effect = {
 			add_government_reform = B54_gov_reform_the_dead_toil
+			change_variable = { which = var_B54_total_gov_power value = 10000 }
 			hidden_effect = { 
 				country_event = { id = flavor_esthil.11 days = 90 } 
-				B54_se_initialize_necronomics_vars = yes
 			}
 		}
 	}
@@ -234,12 +234,12 @@ esthil_missions_b1 = {
 				}
 				amount = 2
 			}
-			B54_st_has_gov_power = { needed_gov_power = 1000 }
+			check_variable = { which = var_B54_total_gov_power value = 1000 }
 		}
 		
 		effect = {
 			custom_tooltip = B54_tt_necronomics_unlock
-			B54_se_add_gov_power = { added_gov_power = -1000 }
+			change_variable = { which = var_B54_total_gov_power value = -1000 }
 			865 = { add_province_modifier = { name = B54_pmod_the_black_sepulcher duration = -1 } }
 		}
 	}
@@ -523,11 +523,11 @@ esthil_missions_c1 = {
 				num_of_buildings_in_province = 4
 				has_manufactory_trigger = yes
 			}
-			B54_st_has_gov_power = { needed_gov_power = 5000 }
+			check_variable = { which = var_B54_total_gov_power value = 5000 }
 		}
 		
 		effect = {
-			B54_se_add_gov_power = { added_gov_power = -5000 }
+			change_variable = { which = var_B54_total_gov_power value = -5000 }
 			country_event = { id = flavor_esthil.14 }
 			hidden_effect = { country_event = { id = flavor_esthil.15 days = 90 } }
 		}
@@ -1350,11 +1350,11 @@ esthil_missions_b3 = {
 		provinces_to_highlight = { }
 		
 		trigger = {
-			B54_st_has_gov_power = { needed_gov_power = 25000 }
+			check_variable = { which = var_B54_total_gov_power value = 25000 }
 		}
 		
 		effect = {
-			B54_se_add_gov_power = { added_gov_power = -25000 }
+			change_variable = { which = var_B54_total_gov_power value = -25000 }
 			country_event = { id = flavor_esthil.21 days = 90 }
 		}
 	}
