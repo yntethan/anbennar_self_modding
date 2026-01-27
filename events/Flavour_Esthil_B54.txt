@@ -1406,7 +1406,9 @@ country_event = {
 		ai_chance = {
 			factor = 100
 		}
-		remove_country_modifier = B54_cmod_want_not
+		if = { limit = { NOT = { at_least_magical_infrastructure_level_3 = yes } } 
+			remove_country_modifier = B54_cmod_want_not
+		}
 		country_event = { id = flavor_esthil.42 }
 	}
 }
@@ -1462,7 +1464,9 @@ country_event = {
 			factor = 100
 		}
 		kill_ruler = yes
-		remove_country_modifier = B54_cmod_want_not
+		if = { limit = { NOT = { at_least_magical_infrastructure_level_3 = yes } } 
+			remove_country_modifier = B54_cmod_want_not
+		}
 		country_event = { id = flavor_esthil.44 }
 	}
 }
