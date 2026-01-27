@@ -6438,11 +6438,6 @@ B54_gov_reform_the_dead_toil = {
 	custom_attributes = {
 		locked_government_type = yes
 	}
-
-	government_abilities = {
-		esthil_necronomics_mechanic_1
-		esthil_necronomics_mechanic_2
-	}
 }
 
 # Yemotaferi - Council of Wardens T1

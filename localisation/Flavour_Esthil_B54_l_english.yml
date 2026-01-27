@@ -477,6 +477,8 @@
  # Necronomics gov mechanic
  B54_tt_necronomics_btn_aid_build:0 ""
 
+ B54_tt_necronomics_btn_locked:0 "This ability has not yet been unlocked."
+
  B54_gui_necronomics_gov_power:0 "[Root.var_B54_total_gov_power.GetValue]"
 
  B54_tt_gov_power:0 "Current Souls available: §Y[Root.var_B54_total_gov_power.GetValue]§!\nMonthly Change in Souls: [dyn_loc_B54_gov_power_monthly_change]\n\nMonthly Change Breakdown:[dyn_loc_B54_dev][dyn_loc_B54_deadmines][dyn_loc_B54_reapfields]"

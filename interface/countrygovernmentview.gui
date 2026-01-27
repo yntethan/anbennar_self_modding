@@ -2167,7 +2167,7 @@ guiTypes = {
 		# Esthil Necronomics
 		windowType = {
 			name = "B54_gui_necronomics_window"
-			position = { x = 8 y = 220 }
+			position = { x = 8 y = 216 }
 			moveable = 0
 			Orientation = "UPPER_LEFT"
 			scripted = yes
@@ -2185,7 +2185,7 @@ guiTypes = {
 			}
 			instantTextBoxType = {
 				name = "B54_gui_necronomics_gov_power"
-				position = { x = 136 y = 83 }
+				position = { x = 140 y = 81 }
 				font = "vic_22"
 				borderSize = {x = 0 y = 0}
 				text = ""
@@ -2196,28 +2196,28 @@ guiTypes = {
 			}
 			guiButtonType = {
 				name = "B54_gui_necronomics_btn_aid_build"
-				position = { x = 40 y = 20 }
+				position = { x = 38 y = 18 }
 				quadTextureSprite = "GFX_B54_gui_necronomics_btn_aid_build"
 				scripted = yes
 				clicksound = back_click
 			}
 			guiButtonType = {
 				name = "B54_gui_necronomics_btn_deadmines"
-				position = { x = 124 y = 15 }
+				position = { x = 122 y = 14 }
 				quadTextureSprite = "GFX_B54_gui_necronomics_btn_deadmines"
 				scripted = yes
 				clicksound = back_click
 			}
 			guiButtonType = {
 				name = "B54_gui_necronomics_btn_reapfields"
-				position = { x = 188 y = 15 }
+				position = { x = 187 y = 14 }
 				quadTextureSprite = "GFX_B54_gui_necronomics_btn_reapfields"
 				scripted = yes
 				clicksound = back_click
 			}
 			guiButtonType = {
 				name = "B54_gui_necronomics_btn_aid_dev"
-				position = { x = 255 y = 20 }
+				position = { x = 254 y = 18 }
 				quadTextureSprite = "GFX_B54_gui_necronomics_btn_aid_dev"
 				scripted = yes
 				clicksound = back_click

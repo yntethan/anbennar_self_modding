@@ -21448,6 +21448,7 @@ B54_se_enable_aid_development = {
 	else = {
 		add_country_modifier = { name = B54_cmod_necronomics_aid_development_1 duration = -1 }
 	}
+	hidden_effect = { set_country_flag = B54_cflag_necronomics_aid_development_enabled }
 }
 
 # Country scope
@@ -21455,6 +21456,7 @@ B54_se_disable_aid_development = {
 	remove_country_modifier = B54_cmod_necronomics_aid_development_1
 	remove_country_modifier = B54_cmod_necronomics_aid_development_2
 	remove_country_modifier = B54_cmod_necronomics_aid_development_3
+	hidden_effect = { clr_country_flag = B54_cflag_necronomics_aid_development_enabled }
 }
 
 # Country scope
@@ -21717,7 +21719,7 @@ B54_se_gov_power_monthly_change = {
 	}
 
 	if = { limit = { NOT = { check_variable = { which = var_B54_total_gov_power value = 0 } } }
-		# ESTHIL TODO fire event about shutting off Reapfields and Deadmines.
+		country_event = { id = flavor_esthil.101 }
 	}
 }
 

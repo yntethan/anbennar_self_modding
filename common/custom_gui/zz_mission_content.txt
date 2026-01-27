@@ -1698,7 +1698,7 @@ custom_window = {
 	name = B54_gui_necronomics_window
 	potential = {
 		is_or_was_tag = { tag = B54 }
-		# Esthil TODO, trigger for gov reform?
+		has_reform = B54_gov_reform_the_dead_toil
 	}
 }
 
@@ -1739,6 +1739,15 @@ custom_button = {
 	}
 	
 	tooltip = B54_tt_necronomics_btn_aid_build
+
+	frame = {
+		number = 1
+		trigger = { has_country_modifier = B54_cmod_necronomics_aid_construction }
+	}
+	frame = {
+		number = 2
+		trigger = { NOT = { has_country_modifier = B54_cmod_necronomics_aid_construction } }
+	}
 }
 custom_button = {
 	name = B54_gui_necronomics_btn_deadmines
@@ -1748,7 +1757,10 @@ custom_button = {
 	trigger = { mission_completed = B54_mission_the_deadmines }
 
 	effect = {
-		if = { limit = { has_country_flag = B54_cflag_deadmines_disabled }
+		if = { limit = { NOT = { mission_completed = B54_mission_the_deadmines } }
+			custom_tooltip = B54_tt_necronomics_btn_locked
+		}
+		else_if = { limit = { has_country_flag = B54_cflag_deadmines_disabled }
 			B54_se_enable_all_deadmines_reapfields = { type = deadmines }
 		}
 		else = {
@@ -1757,6 +1769,19 @@ custom_button = {
 	}
 	
 	tooltip = B54_tt_necronomics_btn_aid_deadmines
+
+	frame = {
+		number = 1
+		trigger = { NOT = { mission_completed = B54_mission_the_deadmines } }
+	}
+	frame = {
+		number = 2
+		trigger = { mission_completed = B54_mission_the_deadmines NOT = { has_country_flag = B54_cflag_deadmines_disabled } }
+	}
+	frame = {
+		number = 3
+		trigger = { mission_completed = B54_mission_the_deadmines has_country_flag = B54_cflag_deadmines_disabled }
+	}
 }
 custom_button = {
 	name = B54_gui_necronomics_btn_reapfields
@@ -1775,6 +1800,19 @@ custom_button = {
 	}
 	
 	tooltip = B54_tt_necronomics_btn_aid_reapfields
+
+	frame = {
+		number = 1
+		trigger = { NOT = { mission_completed = B54_mission_reapfields } }
+	}
+	frame = {
+		number = 2
+		trigger = { mission_completed = B54_mission_reapfields has_country_flag = B54_cflag_reapfields_disabled }
+	}
+	frame = {
+		number = 3
+		trigger = { mission_completed = B54_mission_reapfields NOT = { has_country_flag = B54_cflag_reapfields_disabled } }
+	}
 }
 custom_button = {
 	name = B54_gui_necronomics_btn_aid_dev
@@ -1784,14 +1822,10 @@ custom_button = {
 	trigger = { at_least_magic_project_level = { project = esthil_necronomics level = 1 } }
 
 	effect = {
-		if = { 
-			limit = { 
-				OR = {
-					has_country_modifier = B54_cmod_necronomics_aid_development_1
-					has_country_modifier = B54_cmod_necronomics_aid_development_2
-					has_country_modifier = B54_cmod_necronomics_aid_development_3					
-				}
-			}
+		if = { limit = { NOT = { at_least_magic_project_level = { project = esthil_necronomics level = 1 } } }
+			custom_tooltip = B54_tt_necronomics_btn_locked
+		}
+		else_if = { limit = { has_country_flag = B54_cflag_necronomics_aid_development_enabled }
 			B54_se_disable_aid_development = yes
 		}
 		else = {
@@ -1800,4 +1834,17 @@ custom_button = {
 	}
 	
 	tooltip = B54_tt_necronomics_btn_aid_dev
+
+	frame = {
+		number = 1
+		trigger = { NOT = { at_least_magic_project_level = { project = esthil_necronomics level = 1 } } }
+	}
+	frame = {
+		number = 2
+		trigger = { at_least_magic_project_level = { project = esthil_necronomics level = 1 } has_country_flag = B54_cflag_necronomics_aid_development_enabled }
+	}
+	frame = {
+		number = 3
+		trigger = { at_least_magic_project_level = { project = esthil_necronomics level = 1 } NOT = { has_country_flag = B54_cflag_necronomics_aid_development_enabled } }
+	}
 }
