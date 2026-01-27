@@ -873,7 +873,7 @@ spriteTypes = {
 		transparencecheck = yes
 	}
 	spriteType = {
-		name = "GFX_B54_gui_necronomics_btn_skellyboys"
+		name = "GFX_B54_gui_necronomics_icon_skellyboys"
 		texturefile = "gfx/interface/government_mechanics/esthil_necronomics/esthil_necronomics_icon_skellyboys.dds"
 		loadType = "INGAME"
 		transparencecheck = yes

@@ -6438,6 +6438,10 @@ B54_gov_reform_the_dead_toil = {
 	custom_attributes = {
 		locked_government_type = yes
 	}
+
+	removed_effect = {
+		# Esthil TODO clear Necronomics modifiers.
+	}
 }
 
 # Yemotaferi - Council of Wardens T1

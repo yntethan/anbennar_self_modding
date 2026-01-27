@@ -12,70 +12,70 @@
  # New
  # Missions
  B54_mission_gather_canrecs_texts_title:0 "Gather Canrec's Texts"
- B54_mission_gather_canrecs_texts_desc:0 ""
+ B54_mission_gather_canrecs_texts_desc:0 "Orda Aldresia has Canrec texts, and we want them."
 
  B54_mission_lodge_of_necromancers_title:0 "Lodge of Necromancers"
- B54_mission_lodge_of_necromancers_desc:0 ""
+ B54_mission_lodge_of_necromancers_desc:0 "Gather mages without morals and teach them necromancy."
 
  B54_mission_in_morgurax_footsteps_title:0 "In Morgurax's Footsteps"
- B54_mission_in_morgurax_footsteps_desc:0 ""
+ B54_mission_in_morgurax_footsteps_desc:0 "Become a lich, yo."
 
  B54_mission_a_source_of_power_title:0 "A Source of Power"
- B54_mission_a_source_of_power_desc:0 ""
+ B54_mission_a_source_of_power_desc:0 "Need power to improve necronomics!"
 
  B54_mission_the_invaders_title:0 "The Invaders"
- B54_mission_the_invaders_desc:0 ""
+ B54_mission_the_invaders_desc:0 "Orcs and goblins are invaders, slay them and put them to work. Yes, in that order."
 
  B54_mission_breaking_new_ground_title:0 "Breaking New Ground"
- B54_mission_breaking_new_ground_desc:0 ""
+ B54_mission_breaking_new_ground_desc:0 "Experiment with binding orc/goblin souls to animal corpses, as that might provide a stronger zombie/skeleton with a more suitable shape for some tasks."
 
  B54_mission_necrocrats_title:0 "Necrocrats"
- B54_mission_necrocrats_desc:0 ""
+ B54_mission_necrocrats_desc:0 "Empowering experienced necromancers and giving them land grats where they control the undead, as well as ensuring that they have a small retinue of bound spirits from learned people to advise them on "mundane" matters."
 
  B54_mission_reapfields_title:0 "Reapfields"
- B54_mission_reapfields_desc:0 ""
+ B54_mission_reapfields_desc:0 "Use skeletons to work the fields."
 
  B54_mission_the_eastern_tower_title:0 "The Eastern Tower"
- B54_mission_the_eastern_tower_desc:0 ""
+ B54_mission_the_eastern_tower_desc:0 "Establish the titular Esthil, the Eastern Tower."
 
  B54_mission_the_esthil_academy_of_magic_title:0 "An Academy of Magic"
- B54_mission_the_esthil_academy_of_magic_desc:0 ""
+ B54_mission_the_esthil_academy_of_magic_desc:0 "Yer a wizard, Harry."
 
  B54_mission_the_castonath_academy_title:0 "The Castonath Academy"
- B54_mission_the_castonath_academy_desc:0 ""
+ B54_mission_the_castonath_academy_desc:0 "Yer also a student, Harry."
 
  B54_mission_castonath_restored_title:0 "Castonath, Restored"
- B54_mission_castonath_restored_desc:0 ""
+ B54_mission_castonath_restored_desc:0 "Make a bunch of skeletons and zombie clear out debris and rubble from Castonath, what an amazing idea!"
 
  B54_mission_necronomic_theory_title:0 "Necronomic Theory"
- B54_mission_necronomic_theory_desc:0 ""
+ B54_mission_necronomic_theory_desc:0 "Figuring out how to do Necronomics sustainably."
 
  B54_mission_from_souls_to_steel_title:0 "From Souls to Steel"
- B54_mission_from_souls_to_steel_desc:0 ""
+ B54_mission_from_souls_to_steel_desc:0 "Getting foundries in Steelhyl back up and running to provide better tools for Deadmines and to let them be established more easily."
 
  B54_mission_the_practice_of_necronomics_title:0 "The Practice of Necronomics"
- B54_mission_the_practice_of_necronomics_desc:0 ""
+ B54_mission_the_practice_of_necronomics_desc:0 "Doing a bunch of Necronomics. Surely this is a great idea!"
 
  B54_mission_the_deadmines_title:0 "The Deadmines"
- B54_mission_the_deadmines_desc:0 ""
+ B54_mission_the_deadmines_desc:0 "Mining is backbreaking work: perfect for the undead."
 
  B54_mission_dealing_with_saboteurs_title:0 "Dealing with Saboteurs"
- B54_mission_dealing_with_saboteurs_desc:0 ""
+ B54_mission_dealing_with_saboteurs_desc:0 "Because locking up dissidents is surely the sign of an enlightened nation."
 
  B54_mission_legitimize_our_rule_title:0 "Legitimize Our Rule"
- B54_mission_legitimize_our_rule_desc:0 ""
+ B54_mission_legitimize_our_rule_desc:0 "Getting Patricians to go 'yo, these people are cool'."
 
  B54_mission_within_white_walls_title:0 "Within White Walls"
- B54_mission_within_white_walls_desc:0 ""
+ B54_mission_within_white_walls_desc:0 "If we control the White Walls and the lands within, it becomes much safer and easier to dev."
 
  B54_mission_order_of_the_sapphire_eye_title:0 "Order of the Sapphire Eye"
- B54_mission_order_of_the_sapphire_eye_desc:0 ""
+ B54_mission_order_of_the_sapphire_eye_desc:0 "Letting the Sapphire Eye back in, if they say nice things about us."
 
  B54_mission_inviting_claimants_title:0 "Inviting Claimants"
- B54_mission_inviting_claimants_desc:0 ""
+ B54_mission_inviting_claimants_desc:0 "Figuring out who should technically own land we want, and then inviting those people to our nation to give us excuses to take it."
 
  B54_mission_needs_must_title:0 "Needs Must"
- B54_mission_needs_must_desc:0 ""
+ B54_mission_needs_must_desc:0 "We need gold, so we'll take it."
 
  B54_mission_gleam_no_more_title:0 "Gleam No More"
  B54_mission_gleam_no_more_desc:0 ""
@@ -335,6 +335,15 @@
  B54_cmod_the_gleaming_blade:0 "§OCalindal, The Gleaming Blade§!"
  desc_B54_cmod_the_gleaming_blade:0 ""
 
+ B54_cmod_necronomics_aid_construction:0 "Aid Construction"
+ desc_B54_cmod_necronomics_aid_construction:0 ""
+ B54_cmod_necronomics_aid_development_1:0 "Aid Development"
+ desc_B54_cmod_necronomics_aid_development_1:0 ""
+ B54_cmod_necronomics_aid_development_2:0 "Aid Development"
+ desc_B54_cmod_necronomics_aid_development_2:0 ""
+ B54_cmod_necronomics_aid_development_3:0 "Aid Development"
+ desc_B54_cmod_necronomics_aid_development_3:0 ""
+
  B54_rmod_lichqueen_of_escann_1:0 "Lich Queen of Escann"
  desc_B54_rmod_lichqueen_of_escann_1:0 ""
  B54_rmod_lichqueen_of_escann_2:0 "Lich Queen of Escann"
@@ -421,11 +430,11 @@
 
  B54_tt_magic_project_stage_1_done:0 "Has completed the §Yfirst stage§! of the §YNecronomics§! magic project." # Esthil TODO, final name
  B54_tt_farm_estates_bonus:0 "Every current and future province with §YFarm Estate§! gains the following bonus:"
- B54_tt_reapfields_enabled:0 "Every current and future provinces with both §YFarm Estates§! and a §YMage Tower§! will gain the §YReapfields§! modifier, if not already present."
+ B54_tt_reapfields_enabled:0 "Every current and future provinces with both §YFarm Estates§! and a §YMage Tower§! will gain the §YReapfields§! modifier if not already present, costing §R-[Root.var_B54_deadmines_cost.GetValue]§! §PToiling Souls§! per month."
  B54_tt_no_gold_flip:0 "Any province producing §YGold§! is exempt from this effect."
 
  B54_tt_weapons_bonus:0 "\nEvery current and future province with a §YWeapons Manufactory§! gains the following bonus:"
- B54_tt_deadmines_enabled:0 "Every current and future provinces with both a §YWeapons Manufactory§! and a §YMage Tower§! will gain the §YDeadmines§! modifier, if not already present.\n"
+ B54_tt_deadmines_enabled:0 "Every current and future provinces with both a §YWeapons Manufactory§! and a §YMage Tower§! will gain the §YDeadmines§! modifier if not already present, costing §R-[Root.var_B54_deadmines_cost.GetValue]§! §PToiling Souls§! per month.\n"
 
  B54_tt_necrocrats_disable_privileges:0 "§YDisable§! the §YMagocratic Administration§! and §YCaretakers of Mage Towers§! privileges."
  B54_tt_a_source_of_power_divination:0 "If or when the §Y[Root.GetMagesName]§! are §ZProficient§! in Divination:"
@@ -437,7 +446,7 @@
 
  B54_tt_owns_land_within_white_walls:0 "Own the entirety of the §YWhite Walls§! and the lands they enclose."
  B54_tt_apply_within_white_walls_sans_castanor:0 "The following modifier will be applied to §Yall§! provinces within the §YWhite Walls§!, except for §Y[840.GetName]§! and the §Y[832.GetAreaName]§! area."
- B54_tt_necronomics_death_tax_get:0 "We will now passively gain §Y1§! per development per month." # Esthil TODO figure out what gov power is actually called.
+ B54_tt_necronomics_death_tax_get:0 "We will now passively gain §Y1§! §PToiling Soul§! per development per month."
 
  B54_tt_the_practice_of_necronomics_claims:0 "Own all provinces in the areas of §YBurnoll§!, §YEscerfork§!, §YHumacvord§!, §YMedirleigh§!, and §YThemin§!."
  B54_tt_num_of_deadmines:0 " owned provinces have §YDeadmines§!."
@@ -475,35 +484,44 @@
  estate_mages_B54_necrocratic_administration_desc:0 "" # ESTHIL TODO
 
  # Necronomics gov mechanic
- B54_tt_necronomics_btn_aid_build:0 ""
+ B54_tt_necronomics_btn_aid_build:0 "Toggle §YAid Construction§!"
+ B54_tt_necronomics_btn_aid_deadmines:0 "Toggle §YDeadmines§!"
+ B54_tt_necronomics_btn_aid_reapfields:0 "Toggle §YReapfields§!"
+ B54_tt_necronomics_btn_aid_dev:0 "Toggle §YAid Development§!"
 
  B54_tt_necronomics_btn_locked:0 "This ability has not yet been unlocked."
 
  B54_gui_necronomics_gov_power:0 "[Root.var_B54_total_gov_power.GetValue]"
 
- B54_tt_gov_power:0 "Current Souls available: §Y[Root.var_B54_total_gov_power.GetValue]§!\nMonthly Change in Souls: [dyn_loc_B54_gov_power_monthly_change]\n\nMonthly Change Breakdown:[dyn_loc_B54_dev][dyn_loc_B54_deadmines][dyn_loc_B54_reapfields]"
+ B54_tt_gov_power:0 "Current §PToiling Souls§! available: §Y[Root.var_B54_total_gov_power.GetValue]§!\nMonthly Change in §PToiling Souls§!: [dyn_loc_B54_gov_power_monthly_change]\n\nMonthly Change Breakdown:[dyn_loc_B54_dev][dyn_loc_B54_deadmines][dyn_loc_B54_reapfields]"
 
  dyn_loc_B54_gov_power_monthly_change_positive:0 "§G+[Root.var_B54_gov_power_monthly_change.GetValue]§!"
  dyn_loc_B54_gov_power_monthly_change_negative:0 "§R[Root.var_B54_gov_power_monthly_change.GetValue]§!"
- dyn_loc_B54_dev_yes:0 "\n§G+[Root.var_B54_dev.GetValue]§! Souls from §Y[Root.var_B54_dev.GetValue]§! development."
+ dyn_loc_B54_dev_yes:0 "\n§G+[Root.var_B54_dev.GetValue]§! §PToiling Souls§! from §Y[Root.var_B54_dev.GetValue]§! development."
  dyn_loc_B54_dev_no:0 ""
  dyn_loc_B54_deadmines_disabled:0 ""
- dyn_loc_B54_deadmines_enabled:0 "\n§R-[Root.var_B54_deadmines_upkeep.GetValue]§! Souls from §Y[Root.var_B54_deadmines_num.GetValue]§! Deadmines."
+ dyn_loc_B54_deadmines_enabled:0 "\n§R-[Root.var_B54_deadmines_upkeep.GetValue]§! §PToiling Souls§! from §Y[Root.var_B54_deadmines_num.GetValue]§! Deadmines."
  dyn_loc_B54_reapfields_disabled:0 ""
- dyn_loc_B54_reapfields_enabled:0 "\n§R-[Root.var_B54_reapfields_upkeep.GetValue]§! Souls from §Y[Root.var_B54_reapfields_num.GetValue]§! Reapfields."
+ dyn_loc_B54_reapfields_enabled:0 "\n§R-[Root.var_B54_reapfields_upkeep.GetValue]§! §PToiling Souls§! from §Y[Root.var_B54_reapfields_num.GetValue]§! Reapfields."
 
- B54_tt_enable_deadmines:0 "Enable §Y[Root.var_B54_deadmines_num.GetValue]§! Deadmines, costing §R-[Root.var_B54_deadmines_upkeep.GetValue]§! Souls per month."
- B54_tt_disable_deadmines:0 "Disable §Y[Root.var_B54_deadmines_num.GetValue]§! Deadmines, saving §G[Root.var_B54_deadmines_upkeep.GetValue]§! Souls per month."
- B54_tt_enable_reapfields:0 "Enable §Y[Root.var_B54_reapfields_num.GetValue]§! Reapfields, costing §R-[Root.var_B54_reapfields_upkeep.GetValue]§! Souls per month."
- B54_tt_disable_reapfields:0 "Disable §Y[Root.var_B54_reapfields_num.GetValue]§! Reapfields, saving §G[Root.var_B54_reapfields_upkeep.GetValue]§! Souls per month."
+ B54_tt_enable_deadmines:0 "Enable §Y[Root.var_B54_deadmines_num.GetValue]§! Deadmines, costing §R-[Root.var_B54_deadmines_upkeep.GetValue]§! §PToiling Souls§! per month."
+ B54_tt_disable_deadmines:0 "Disable §Y[Root.var_B54_deadmines_num.GetValue]§! Deadmines, saving §G[Root.var_B54_deadmines_upkeep.GetValue]§! §PToiling Souls§! per month."
+ B54_tt_enable_reapfields:0 "Enable §Y[Root.var_B54_reapfields_num.GetValue]§! Reapfields, costing §R-[Root.var_B54_reapfields_upkeep.GetValue]§! §PToiling Souls§! per month."
+ B54_tt_disable_reapfields:0 "Disable §Y[Root.var_B54_reapfields_num.GetValue]§! Reapfields, saving §G[Root.var_B54_reapfields_upkeep.GetValue]§! §PToiling Souls§! per month."
 
- B54_tt_necronomics_upgrade_deadmines:0 "Upgrade all current and future §YDeadmines§!, increasing their monthly Souls cost by 10."
- B54_tt_necronomics_upgrade_reapfields:0 "Upgrade all current and future §YReapfields§!, increasing their monthly Souls cost by 10."
+ B54_tt_necronomics_upgrade_deadmines:0 "Upgrade all current and future §YDeadmines§!, increasing their monthly §PToiling Souls§! cost by 10."
+ B54_tt_necronomics_upgrade_reapfields:0 "Upgrade all current and future §YReapfields§!, increasing their monthly §PToiling Souls§! cost by 10."
 
- # Other 
+ B54_tt_necronomics_btn_more_workers:0 "Direct our Necromancers to raise more slain enemies as workers, increasing the proportion of casualties in won battles going to §PToiling Souls§! by §Y5%§!. (Currently: §Y[Root.var_B54_raise_fraction_gov_power.GetValue]%§!/§Y50%§!)"
+ B54_tt_necronomics_btn_more_soldiers:0 "Direct our Necromancers to raise more slain enemies as soldiers, increasing the proportion of casualties in won battles being turned to soldiers by §Y5%§!. (Currently: §Y[Root.var_B54_raise_fraction_manpower.GetValue]%§!/§Y50%§!)"
+
+ # Magical Projects
+
+ # Variables
  var_B54_battles_won_against_orcs_goblins:0 "Battles won against Orcs or Goblins"
+ var_B54_total_gov_power:0 "§PToiling Souls§!"
 
-
+ # Other
  B54_MAGISTERIAL_EXPEDITION:0 "Magisterial Expedition"
  B54_MAGISTERIAL_EXPEDITION_ADJ:0 "Expeditionary"
 
@@ -653,7 +671,7 @@
  esthil_countryside_1:0 "Undead Countryside"
  esthil_countryside_2:0 "Extensive Undead Countryside"
  esthil_silvervord_grain:0 "Silvervord Grain Boom"
- esthil_necronomics:0 "§VThe Necronomics§!"
+ # esthil_necronomics:0 "§VThe Necronomics§!"
  esthil_unholy_aliance:0 "Unholy Alliance"
  esthil_cleanse:0 "Cleanse"
  esthil_building_morgurax:0 "Building Morgurax"

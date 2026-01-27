@@ -21423,7 +21423,10 @@ B54_on_estate_study_effect = {
 			hidden_effect = { clr_country_flag = B54_cflag_reapfields_upgrade_pending }
 			B54_se_upgrade_deadmines_reapfields = { type = reapfields }
 		}
-
+		if = { limit = { has_country_flag = necromancy_advancement is_estate_necromancy_level_2 = yes }
+			change_variable = { which = var_B54_raise_fraction_gov_power 	value = 5 }
+			change_variable = { which = var_B54_raise_fraction_manpower 	value = 5 }
+		}
 	}
 }
 
@@ -21465,9 +21468,13 @@ B54_se_initialize_necronomics_vars = {
 	set_variable = { which = var_B54_gov_power_monthly_change 	value = 0 }
 	set_variable = { which = var_B54_deadmines_upkeep 			value = 0 }
 	set_variable = { which = var_B54_deadmines_num 				value = 0 }
+	set_variable = { which = var_B54_deadmines_cost 			value = @necronomics_level_1_cost }
 	set_variable = { which = var_B54_reapfields_upkeep 			value = 0 }
 	set_variable = { which = var_B54_reapfields_num 			value = 0 }
+	set_variable = { which = var_B54_reapfields_cost 			value = @necronomics_level_1_cost }
 	set_variable = { which = var_B54_dev 						value = 0 }	
+	set_variable = { which = var_B54_raise_fraction_gov_power 	value = 20 }
+	set_variable = { which = var_B54_raise_fraction_manpower 	value = 20 }
 }
 
 # Country scope
@@ -21715,7 +21722,7 @@ B54_se_gov_power_monthly_change = {
 		set_variable = { which = var_B54_temp which = var_B54_dev }
 		subtract_variable = { which = var_B54_temp which = var_B54_monthly_gov_power_upkeep }
 
-		change_variable = { which = var_B54_total_gov_power value = var_B54_temp }
+		change_variable = { which = var_B54_total_gov_power which = var_B54_temp }
 	}
 
 	if = { limit = { NOT = { check_variable = { which = var_B54_total_gov_power value = 0 } } }
@@ -21774,18 +21781,10 @@ B54_se_purge_effect = {
 # Province scope
 B54_se_add_manufactory_province_modifiers = {
 	hidden_effect = {
-		if = {
-			limit = { 
-				FROM = { 
-					is_or_was_tag = { tag = B54 } 
-					has_reform = B54_gov_reform_the_dead_toil
-				} 
-				owner = { is_or_was_tag = { tag = B54 } } # Deadmines and Reapfields should only ever be placed in Esthil provinces
-			}
-
+		if = { limit = { owner = { is_or_was_tag = { tag = B54 } has_reform = B54_gov_reform_the_dead_toil }  }
 
 			[[weapons]
-				if = { limit = { mission_completed = B54_mission_from_souls_to_steel }
+				if = { limit = { owner = { mission_completed = B54_mission_from_souls_to_steel } }
 					if = { limit = { has_building = mage_tower }
 						B54_se_apply_current_deadmines_reapfields = { type = deadmines }
 					}
@@ -21793,7 +21792,7 @@ B54_se_add_manufactory_province_modifiers = {
 				}
 			]
 			[[farm_estate]
-				if = { limit = { mission_completed = B54_mission_reapfields }
+				if = { limit = { owner = { mission_completed = B54_mission_reapfields } }
 					if = { limit = { has_building = mage_tower }
 						B54_se_apply_current_deadmines_reapfields = { type = reapfields }
 					}
@@ -21983,26 +21982,24 @@ B54_se_move_morgurax_to_province = {
 	# Apply new Morgurax modifiers
 	hidden_effect = {
 		save_global_event_target_as = B54_global_et_morgurax_location
-		FROM = { save_event_target_as = B54_et_estil_or_formable }
 		B54_se_apply_morgurax_modifiers = yes
 	}
 }
 
 # Province scope
-# Event target B54_et_estil_or_formable must be set before calling this effect.
 B54_se_apply_morgurax_modifiers = {
 	every_neighbor_province = { limit = { is_wasteland = no }
-		if = { limit = { owned_by = event_target:B54_et_estil_or_formable }
+		if = { limit = { owner = { is_or_was_tag = { tag = B54 } } }
 			add_province_modifier = { name = B54_pmod_morgurax_dread duration = -1 } 
 		}
 		if = { limit = { event_target:B54_global_et_morgurax_location = { has_great_project = { type = the_north_citadel_morgurax_monument tier = 2 } } }
 			every_neighbor_province = { limit = { is_wasteland = no }
-				if = { limit = { owned_by = event_target:B54_et_estil_or_formable }
+				if = { limit = { owner = { is_or_was_tag = { tag = B54 } } }
 					add_province_modifier = { name = B54_pmod_morgurax_dread duration = -1 } 
 				}
 				if = { limit = { event_target:B54_global_et_morgurax_location = { has_great_project = { type = the_north_citadel_morgurax_monument tier = 3 } } }
 					every_neighbor_province = { limit = { is_wasteland = no }
-						if = { limit = { owned_by = event_target:B54_et_estil_or_formable }
+						if = { limit = { owner = { is_or_was_tag = { tag = B54 } } }
 							add_province_modifier = { name = B54_pmod_morgurax_dread duration = -1 } 
 						}
 					}
@@ -22054,8 +22051,6 @@ B54_se_on_battle_won = {
 			}
 
 			change_variable = { which = var_B54_total_gov_power which = var_B54_raise_gov_power }
-
 		}
-
 	}
 }

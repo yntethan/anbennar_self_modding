@@ -203,6 +203,8 @@ esthil_missions_b1 = {
 			change_variable = { which = var_B54_total_gov_power value = 10000 }
 			hidden_effect = { 
 				country_event = { id = flavor_esthil.11 days = 90 } 
+				set_country_flag = mission_faster_goblin_purging
+				set_country_flag = mission_faster_orcish_purging
 			}
 		}
 	}
