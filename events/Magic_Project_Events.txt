@@ -8424,41 +8424,41 @@ country_event = { #Esthil necronomics event handler
 		if = { limit = { has_country_flag = B54_cflag_esthil_necronomics_2 }
 			if = {
 				limit = { at_least_magic_project_level = { project = esthil_necronomics level = 3 } }
-				country_event = { id = magic_project_esthil_necronomics.10 }
+				country_event = { id = magic_project_esthil_necronomics.12 }
 			}
 			else_if = {
 				limit = {
 					check_variable = { current_experience_percent = 33 }
 					NOT = { has_ruler_modifier = studying_lichdom_prep has_ruler_modifier = studying_lichdom_circle }
 				}
-				country_event = { id = magic_project_esthil_necronomics.8 }
+				country_event = { id = magic_project_esthil_necronomics.10 }
 			}
 			else_if = {
 				limit = {
 					check_variable = { current_experience_percent = 67 }
 					NOT = { has_ruler_modifier = studying_lichdom_cleansing has_ruler_modifier = studying_lichdom_cleansinger }
 				}
-				country_event = { id = magic_project_esthil_necronomics.9 }
+				country_event = { id = magic_project_esthil_necronomics.11 }
 			}
 		}
 		else_if = { limit = { has_country_flag = B54_cflag_esthil_necronomics_1 }
 			if = {
 				limit = { at_least_magic_project_level = { project = esthil_necronomics level = 2 } }
-				country_event = { id = magic_project_esthil_necronomics.7 }
+				country_event = { id = magic_project_esthil_necronomics.8 }
 			}
 			else_if = {
 				limit = {
 					check_variable = { current_experience_percent = 33 }
 					NOT = { has_ruler_modifier = studying_lichdom_roots has_ruler_modifier = studying_lichdom_bowls has_ruler_modifier = studying_lichdom_blooms }
 				}
-				country_event = { id = magic_project_esthil_necronomics.5 }
+				country_event = { id = magic_project_esthil_necronomics.6 }
 			}
 			else_if = {
 				limit = {
 					check_variable = { current_experience_percent = 67 }
 					NOT = { has_ruler_modifier = studying_lichdom_korashi has_ruler_modifier = studying_lichdom_venom has_ruler_modifier = studying_lichdom_wyvern }
 				}
-				country_event = { id = magic_project_esthil_necronomics.6 }
+				country_event = { id = magic_project_esthil_necronomics.7 }
 			}
 		}
 		else = {
@@ -8484,28 +8484,42 @@ country_event = { #Esthil necronomics event handler
 	}
 }
 
-# Initial event
+## Stage 1: Ghoulstock
+# Initial event, wanting to bind souls to animal corpses
 country_event = {
 	id = magic_project_esthil_necronomics.1
 	title = magic_project_esthil_necronomics.1.t
 	desc = magic_project_esthil_necronomics.1.d
 	picture = DEATH_OF_HEIR_eventPicture
-	# Esthil TODO, needs alternate descs based on stage
 
 	is_triggered_only = yes
 	immediate = { set_country_flag = in_magic_progress_event }
 	after = { clr_country_flag = in_magic_progress_event }
 	
 	option = {
+		trigger = { }
 		name = magic_project_esthil_necronomics.1.a
 		ai_chance = { factor = 50 }
 	}
+	option = {
+		name = magic_project_esthil_necronomics.1.b
+		trigger = { check_variable = { which = var_B54_total_gov_power value = 5000 } }
+		ai_chance = { factor = 50 }
+		change_variable = { which = var_B54_total_gov_power value = -5000 }
+		add_country_modifier = { name = B54_cmod_magic_project_mod_1_1 duration = -1 }
+	}
+	option = {
+		name = magic_project_esthil_necronomics.1.c
+		trigger = { check_variable = { which = var_B54_total_gov_power value = 20000 } }
+		ai_chance = { factor = 50 }
+		change_variable = { which = var_B54_total_gov_power value = -20000 }
+		add_country_modifier = { name = B54_cmod_magic_project_mod_1_2 duration = -1 }
+	}
 }
 
-## Stage 1: Ghoulstock
 # Souls in pain when bound to animals
 country_event = {
-	id = magic_project_esthil_necronomics.2
+	id = magic_project_estohil_necronmics.2
 	title = magic_project_esthil_necronomics.2.t
 	desc = magic_project_esthil_necronomics.2.d
 	picture = DEATH_OF_HEIR_eventPicture
@@ -8521,6 +8535,13 @@ country_event = {
 		name = magic_project_esthil_necronomics.2.a
 		ai_chance = { factor = 50 }
 	}
+
+	option = {
+		name = magic_project_esthil_necronomics.2.b
+		ai_chance = { factor = 50 }
+		add_country_modifier = { name = B54_cmod_magic_project_mod_2_1 duration = -1 }
+		define_advisor = { type = court_mage skill = 3 discount = yes }
+	}
 }
 
 # Prototypes
@@ -8534,12 +8555,44 @@ country_event = {
 
 	trigger = { NOT = { has_country_flag = B54_cflag_project_stage_1_event_2_happened } }
 
-	immediate = { set_country_flag = in_magic_progress_event set_country_flag = B54_cflag_project_stage_1_event_2_happened }
+	immediate = { 
+		set_country_flag = in_magic_progress_event set_country_flag = B54_cflag_project_stage_1_event_2_happened 
+		hidden_effect = {
+			random_owned_province = { limit = { OR = { has_terrain = farmlands has_terrain = grasslands } } 
+				save_event_target_as = prov1
+				set_province_flag = temp_flag
+			}
+			random_owned_province = { limit = { OR = { has_terrain = farmlands has_terrain = grasslands } NOT = { has_province_flag = temp_flag } } 
+				save_event_target_as = prov2
+				set_province_flag = temp_flag
+			}
+			random_owned_province = { limit = { OR = { has_terrain = farmlands has_terrain = grasslands } NOT = { has_province_flag = temp_flag } } 
+				save_event_target_as = prov3
+			}
+			event_target:prov1 = { clr_province_flag = temp_flag }
+			event_target:prov2 = { clr_province_flag = temp_flag }
+		}
+		
+	}
 	after = { clr_country_flag = in_magic_progress_event }
 	
 	option = {
 		name = magic_project_esthil_necronomics.3.a
 		ai_chance = { factor = 50 }
+	}
+	option = {
+		name = magic_project_esthil_necronomics.3.b
+		ai_chance = { factor = 50 }
+		add_country_modifier = { name = B54_cmod_magic_project_mod_3_1 duration = -1 }
+		event_target:prov1 = { spawn_rebels = { size = 1 type = leadered_peasant_rebels } }
+	}
+	option = {
+		name = magic_project_esthil_necronomics.3.c
+		ai_chance = { factor = 50 }
+		add_country_modifier = { name = B54_cmod_magic_project_mod_3_2 duration = -1 }
+		event_target:prov1 = { spawn_rebels = { size = 1 type = leadered_peasant_rebels } }
+		event_target:prov2 = { spawn_rebels = { size = 1 type = leadered_peasant_rebels } }
+		event_target:prov3 = { spawn_rebels = { size = 1 type = leadered_peasant_rebels } }
 	}
 }
 
@@ -8555,15 +8608,48 @@ country_event = {
 	option = {
 		name = magic_project_esthil_necronomics.4.a
 		ai_chance = { factor = 50 }
+
+		custom_tooltip = B54_tt_enable_aid_development
+		hidden_effect = { set_country_flag = B54_cflag_necronomics_aid_development_enabled }
 	}
 }
 
 ## Stage 2: Soul Wards
-# Killing not needed, simply pain
+# Killing pests
 country_event = {
 	id = magic_project_esthil_necronomics.5
 	title = magic_project_esthil_necronomics.5.t
 	desc = magic_project_esthil_necronomics.5.d
+	picture = DEATH_OF_HEIR_eventPicture
+
+	is_triggered_only = yes
+	immediate = { set_country_flag = in_magic_progress_event }
+	after = { clr_country_flag = in_magic_progress_event }
+	
+	option = {
+		trigger = { }
+		name = magic_project_esthil_necronomics.5.a
+		ai_chance = { factor = 50 }
+	}
+	option = {
+		name = magic_project_esthil_necronomics.5.b
+		ai_chance = { factor = 50 }
+		add_treasury = -250
+		add_country_modifier = { name = B54_cmod_magic_project_mod_5_1 duration = -1 }
+	}
+	option = {
+		name = magic_project_esthil_necronomics.5.c
+		B54_se_increase_food_scarcity = yes
+		custom_tooltip = B54_tt_food_scarcity_project
+		hidden_effect = { set_country_flag = B54_cflag_food_scarcity_from_magic_project }
+	}
+}
+
+# Killing not needed, simply pain
+country_event = {
+	id = magic_project_esthil_necronomics.6
+	title = magic_project_esthil_necronomics.6.t
+	desc = magic_project_esthil_necronomics.6.d
 	picture = DEATH_OF_HEIR_eventPicture
 
 	is_triggered_only = yes
@@ -8574,16 +8660,31 @@ country_event = {
 	after = { clr_country_flag = in_magic_progress_event }
 	
 	option = {
-		name = magic_project_esthil_necronomics.5.a
+		name = magic_project_esthil_necronomics.6.a
 		ai_chance = { factor = 50 }
+	}
+
+	option = {
+		name = magic_project_esthil_necronomics.6.b
+		ai_chance = { factor = 50 }
+		add_treasury = -250
+		add_country_modifier = { name = B54_cmod_magic_project_mod_5_1 duration = -1 }
+	}
+
+	option = {
+		name = magic_project_esthil_necronomics.6.c
+		ai_chance = { factor = 50 }
+		B54_se_increase_food_scarcity = yes
+		custom_tooltip = B54_tt_food_scarcity_project
+		hidden_effect = { set_country_flag = B54_cflag_food_scarcity_from_magic_project }
 	}
 }
 
 # Maximizing pain
 country_event = {
-	id = magic_project_esthil_necronomics.6
-	title = magic_project_esthil_necronomics.6.t
-	desc = magic_project_esthil_necronomics.6.d
+	id = magic_project_esthil_necronomics.7
+	title = magic_project_esthil_necronomics.7.t
+	desc = magic_project_esthil_necronomics.7.d
 	picture = DEATH_OF_HEIR_eventPicture
 
 	is_triggered_only = yes
@@ -8594,32 +8695,77 @@ country_event = {
 	after = { clr_country_flag = in_magic_progress_event }
 	
 	option = {
-		name = magic_project_esthil_necronomics.6.a
+		name = magic_project_esthil_necronomics.7.a
 		ai_chance = { factor = 50 }
 	}
 }
 
 # Stage completion
 country_event = {
-	id = magic_project_esthil_necronomics.7
-	title = magic_project_esthil_necronomics.7.t
-	desc = magic_project_esthil_necronomics.7.d
+	id = magic_project_esthil_necronomics.8
+	title = magic_project_esthil_necronomics.8.t
+	desc = magic_project_esthil_necronomics.8.d
 	picture = DEATH_OF_HEIR_eventPicture
 
 	is_triggered_only = yes
 	
 	option = {
-		name = magic_project_esthil_necronomics.7.a
+		name = magic_project_esthil_necronomics.8.a
 		ai_chance = { factor = 50 }
+
+		custom_tooltip = B54_tt_upgrade_aid_development
+		hidden_effect = {
+			if = { limit = { has_country_flag = B54_cflag_necronomics_aid_development_enabled }
+				B54_se_disable_aid_development = yes
+				B54_se_enable_aid_development = yes
+			}
+		}
+
+		if = { limit = { has_country_flag = B54_cflag_food_scarcity_from_magic_project }
+			hidden_effect = {
+				B54_se_decrease_food_scarcity = yes
+				clr_country_flag = B54_cflag_food_scarcity_from_magic_project
+			}
+		}
 	}
 }
 
 ## Stage 3: Unrotting Zombies
+# Accidental discovery
+country_event = {
+	id = magic_project_esthil_necronomics.9
+	title = magic_project_esthil_necronomics.9.t
+	desc = magic_project_esthil_necronomics.9.d
+	picture = DEATH_OF_HEIR_eventPicture
+
+	is_triggered_only = yes
+	immediate = { set_country_flag = in_magic_progress_event }
+	after = { clr_country_flag = in_magic_progress_event }
+	
+	option = {
+		trigger = { }
+		name = magic_project_esthil_necronomics.9.a
+		ai_chance = { factor = 50 }
+	}
+	option = {
+		name = magic_project_esthil_necronomics.9.b
+		ai_chance = { factor = 50 }
+		add_treasury = -250
+		add_country_modifier = { name = B54_cmod_magic_project_mod_5_1 duration = -1 }
+	}
+	option = {
+		name = magic_project_esthil_necronomics.9.c
+		B54_se_increase_food_scarcity = yes
+		custom_tooltip = B54_tt_food_scarcity_project
+		hidden_effect = { set_country_flag = B54_cflag_food_scarcity_from_magic_project }
+	}
+}
+
 # Promising prototypes
 country_event = {
-	id = magic_project_esthil_necronomics.8
-	title = magic_project_esthil_necronomics.8.t
-	desc = magic_project_esthil_necronomics.8.d
+	id = magic_project_esthil_necronomics.10
+	title = magic_project_esthil_necronomics.10.t
+	desc = magic_project_esthil_necronomics.10.d
 	picture = DEATH_OF_HEIR_eventPicture
 
 	is_triggered_only = yes
@@ -8630,16 +8776,16 @@ country_event = {
 	after = { clr_country_flag = in_magic_progress_event }
 	
 	option = {
-		name = magic_project_esthil_necronomics.8.a
+		name = magic_project_esthil_necronomics.10.a
 		ai_chance = { factor = 50 }
 	}
 }
 
 # Meshing with Animate Dead
 country_event = {
-	id = magic_project_esthil_necronomics.9
-	title = magic_project_esthil_necronomics.9.t
-	desc = magic_project_esthil_necronomics.9.d
+	id = magic_project_esthil_necronomics.11
+	title = magic_project_esthil_necronomics.11.t
+	desc = magic_project_esthil_necronomics.11.d
 	picture = DEATH_OF_HEIR_eventPicture
 
 	is_triggered_only = yes
@@ -8650,23 +8796,31 @@ country_event = {
 	after = { clr_country_flag = in_magic_progress_event }
 	
 	option = {
-		name = magic_project_esthil_necronomics.9.a
+		name = magic_project_esthil_necronomics.11.a
 		ai_chance = { factor = 50 }
 	}
 }
 
 # Stage completion
 country_event = {
-	id = magic_project_esthil_necronomics.10
-	title = magic_project_esthil_necronomics.10.t
-	desc = magic_project_esthil_necronomics.10.d
+	id = magic_project_esthil_necronomics.12
+	title = magic_project_esthil_necronomics.12.t
+	desc = magic_project_esthil_necronomics.12.d
 	picture = DEATH_OF_HEIR_eventPicture
 
 	is_triggered_only = yes
 	
 	option = {
-		name = magic_project_esthil_necronomics.10.a
+		name = magic_project_esthil_necronomics.12.a
 		ai_chance = { factor = 50 }
+
+		custom_tooltip = B54_tt_upgrade_aid_development
+		hidden_effect = {
+			if = { limit = { has_country_flag = B54_cflag_necronomics_aid_development_enabled }
+				B54_se_disable_aid_development = yes
+				B54_se_enable_aid_development = yes
+			}
+		}
 	}
 }
 
