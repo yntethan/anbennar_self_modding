@@ -501,6 +501,8 @@ country_event = {
 		}
 
 		add_stability_or_adm_power = yes
+
+		# Esthil TODO preventing AotD from being cast, tooltip explaining such.
 	}
 }
 
@@ -818,7 +820,6 @@ country_event = {
 			factor = 100
 		}
 		custom_tooltip = B54_tt_necronomics_death_tax_get
-		# Esthil TODO, test whether gov power needs to be exported to the new mechanic
 		hidden_effect = { 
 			set_country_flag = B54_cflag_esthil_necronomics_death_tax_upgrade
 			country_event = { id = flavor_esthil.18 days = 30 } 
@@ -1580,18 +1581,18 @@ country_event = {
 }
 
 ## Necronomics events
-# Tried Aid Construction, had too little gov power.
+# Tried Aid Development, had too little gov power.
 country_event = {
-	id = flavor_esthil.100
-	title = flavor_esthil.100.t
-	desc = flavor_esthil.100.d
+	id = flavor_esthil.101
+	title = flavor_esthil.101.t
+	desc = flavor_esthil.101.d
 	picture = BIG_BOOK_eventPicture
 	
 	is_triggered_only = yes
 	
 	# Notification. "Alright", "Don't tell me again for X years" (10?), or "Never tell me again".
 	option = {
-		name = "flavor_esthil.100.a"
+		name = "flavor_esthil.101.a"
 		ai_chance = {
 			factor = 100
 		}
@@ -1601,9 +1602,9 @@ country_event = {
 
 # Ran out of gov power, turn off Deadmines and Reapfields.
 country_event = {
-	id = flavor_esthil.101
-	title = flavor_esthil.101.t
-	desc = flavor_esthil.101.d
+	id = flavor_esthil.102
+	title = flavor_esthil.102.t
+	desc = flavor_esthil.102.d
 	picture = BIG_BOOK_eventPicture
 	
 	is_triggered_only = yes
@@ -1615,7 +1616,7 @@ country_event = {
 	}
 
 	option = {
-		name = "flavor_esthil.101.a"
+		name = "flavor_esthil.102.a"
 		ai_chance = {
 			factor = 100
 		}

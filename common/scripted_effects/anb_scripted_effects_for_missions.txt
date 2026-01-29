@@ -21488,7 +21488,8 @@ B54_se_update_total_gov_power = {
 	}
 }
 
-B54_se_calc_monthly_change = {
+# Country scope
+B54_se_calc_monthly_change = { # Esthil TODO, pulsing PTM or monthly event
 	set_variable = { which = var_B54_gov_power_monthly_change 	value = 0 }
 	if = { limit = { has_country_flag = B54_cflag_esthil_necronomics_death_tax_upgrade }
 		export_to_variable = { which = var_B54_dev value = trigger_value:total_development }
@@ -21752,6 +21753,7 @@ B54_se_subtract_construction_cost = {
 }
 
 # Province scope
+# Esthil TODO tooltip with current gov power?
 B54_se_subtract_construction_cost_effect = {
 	if = { limit = { owner = { check_variable = { which = var_B54_total_gov_power value = $gov_power_cost$ } } }
 		tooltip = { change_variable = { which = var_B54_total_gov_power value = -$gov_power_cost$ } }

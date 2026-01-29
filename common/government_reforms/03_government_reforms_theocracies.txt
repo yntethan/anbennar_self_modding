@@ -6440,7 +6440,11 @@ B54_gov_reform_the_dead_toil = {
 	}
 
 	removed_effect = {
-		# Esthil TODO clear Necronomics modifiers.
+		remove_country_modifier = B54_cmod_necronomics_aid_construction
+		remove_country_modifier = B54_cmod_necronomics_aid_development_1
+		remove_country_modifier = B54_cmod_necronomics_aid_development_2
+		remove_country_modifier = B54_cmod_necronomics_aid_development_3
+		# Esthil TODO, Reapfields and Deadmines?
 	}
 }
 

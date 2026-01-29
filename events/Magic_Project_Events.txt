@@ -8501,6 +8501,7 @@ country_event = {
 		name = magic_project_esthil_necronomics.1.a
 		ai_chance = { factor = 50 }
 	}
+
 	option = {
 		name = magic_project_esthil_necronomics.1.b
 		trigger = { check_variable = { which = var_B54_total_gov_power value = 5000 } }
@@ -8508,6 +8509,7 @@ country_event = {
 		change_variable = { which = var_B54_total_gov_power value = -5000 }
 		add_country_modifier = { name = B54_cmod_magic_project_mod_1_1 duration = -1 }
 	}
+
 	option = {
 		name = magic_project_esthil_necronomics.1.c
 		trigger = { check_variable = { which = var_B54_total_gov_power value = 20000 } }
@@ -8580,12 +8582,14 @@ country_event = {
 		name = magic_project_esthil_necronomics.3.a
 		ai_chance = { factor = 50 }
 	}
+
 	option = {
 		name = magic_project_esthil_necronomics.3.b
 		ai_chance = { factor = 50 }
 		add_country_modifier = { name = B54_cmod_magic_project_mod_3_1 duration = -1 }
 		event_target:prov1 = { spawn_rebels = { size = 1 type = leadered_peasant_rebels } }
 	}
+
 	option = {
 		name = magic_project_esthil_necronomics.3.c
 		ai_chance = { factor = 50 }
@@ -8631,12 +8635,14 @@ country_event = {
 		name = magic_project_esthil_necronomics.5.a
 		ai_chance = { factor = 50 }
 	}
+
 	option = {
 		name = magic_project_esthil_necronomics.5.b
 		ai_chance = { factor = 50 }
 		add_treasury = -250
 		add_country_modifier = { name = B54_cmod_magic_project_mod_5_1 duration = -1 }
 	}
+
 	option = {
 		name = magic_project_esthil_necronomics.5.c
 		B54_se_increase_food_scarcity = yes
@@ -8665,18 +8671,16 @@ country_event = {
 	}
 
 	option = {
+		trigger = { check_variable = { which = var_B54_total_gov_power value = 10000 } }
 		name = magic_project_esthil_necronomics.6.b
 		ai_chance = { factor = 50 }
-		add_treasury = -250
-		add_country_modifier = { name = B54_cmod_magic_project_mod_5_1 duration = -1 }
+		change_variable = { which = var_B54_total_gov_power value = -10000 }
 	}
 
 	option = {
 		name = magic_project_esthil_necronomics.6.c
 		ai_chance = { factor = 50 }
-		B54_se_increase_food_scarcity = yes
-		custom_tooltip = B54_tt_food_scarcity_project
-		hidden_effect = { set_country_flag = B54_cflag_food_scarcity_from_magic_project }
+		add_country_modifier = { name = B54_cmod_magic_project_mod_6_1 duration = -1 }
 	}
 }
 
@@ -8697,6 +8701,13 @@ country_event = {
 	option = {
 		name = magic_project_esthil_necronomics.7.a
 		ai_chance = { factor = 50 }
+	}
+
+	option = {
+		name = magic_project_esthil_necronomics.7.b
+		ai_chance = { factor = 50 }
+		add_country_modifier = { name = B54_cmod_magic_project_mod_7_1 duration = -1 }
+		add_manpower = -10
 	}
 }
 
@@ -8746,18 +8757,6 @@ country_event = {
 		trigger = { }
 		name = magic_project_esthil_necronomics.9.a
 		ai_chance = { factor = 50 }
-	}
-	option = {
-		name = magic_project_esthil_necronomics.9.b
-		ai_chance = { factor = 50 }
-		add_treasury = -250
-		add_country_modifier = { name = B54_cmod_magic_project_mod_5_1 duration = -1 }
-	}
-	option = {
-		name = magic_project_esthil_necronomics.9.c
-		B54_se_increase_food_scarcity = yes
-		custom_tooltip = B54_tt_food_scarcity_project
-		hidden_effect = { set_country_flag = B54_cflag_food_scarcity_from_magic_project }
 	}
 }
 

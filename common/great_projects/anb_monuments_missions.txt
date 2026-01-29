@@ -4203,7 +4203,6 @@ the_north_citadel_morgurax_monument = {
 		}
 
 		on_upgraded = { 
-			hidden_effect = { FROM = { save_event_target_as = B54_et_estil_or_formable } }
 			B54_se_apply_morgurax_modifiers = yes
 		}
 	}
@@ -4226,7 +4225,6 @@ the_north_citadel_morgurax_monument = {
 		}
 
 		on_upgraded = { 
-			hidden_effect = { FROM = { save_event_target_as = B54_et_estil_or_formable } }
 			B54_se_apply_morgurax_modifiers = yes
 		}
 	}
@@ -4250,7 +4248,6 @@ the_north_citadel_morgurax_monument = {
 		}
 
 		on_upgraded = { 
-			hidden_effect = { FROM = { save_event_target_as = B54_et_estil_or_formable } }
 			B54_se_apply_morgurax_modifiers = yes
 		}
 	}
