@@ -20678,6 +20678,16 @@ on_institution_embracement = {
 		}
 		303 = { change_trade_goods = coal }
 	}
+
+	# karakhanbar upgrade smelters
+	if = {
+		limit = {
+			is_or_was_tag = { tag = Z54 } 
+			has_institution = manufactories
+			has_country_modifier = karakhanbar_prototype_smelters
+		}
+		country_event = { id = flavour_karakhanbar.14 }
+	}
 }
 
 on_national_focus_change = {
