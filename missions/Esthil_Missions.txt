@@ -174,7 +174,7 @@ esthil_missions_b1 = {
 		
 		trigger = {
 			OR = {
-				check_variable = { which = var_B54_battles_won_against_orcs_goblins value = 15 }
+				check_variable = { which = var_B54_raise_gov_power value = 30000 }
 				NOT = {
 					custom_trigger_tooltip = {
 						tooltip = B54_tt_the_invaders
@@ -200,11 +200,13 @@ esthil_missions_b1 = {
 		
 		effect = {
 			add_government_reform = B54_gov_reform_the_dead_toil
-			change_variable = { which = var_B54_total_gov_power value = 10000 }
+			if = { limit = { NOT = { check_variable = { which = var_B54_raise_gov_power value = 10000 } } }
+				set_variable = { which = var_B54_total_gov_power value = 10000 }
+			}
+			set_country_flag = mission_faster_goblin_purging
+			set_country_flag = mission_faster_orcish_purging
 			hidden_effect = { 
 				country_event = { id = flavor_esthil.11 days = 90 } 
-				set_country_flag = mission_faster_goblin_purging
-				set_country_flag = mission_faster_orcish_purging
 			}
 		}
 	}

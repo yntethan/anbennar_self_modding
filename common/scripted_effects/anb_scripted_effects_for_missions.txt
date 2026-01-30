@@ -21478,7 +21478,7 @@ B54_se_initialize_necronomics_vars = {
 }
 
 # Country scope
-B54_se_update_total_gov_power = {
+B54_se_monthly_effect = {
 	B54_se_calc_monthly_change = yes
 	change_variable = { which = var_B54_total_gov_power which = var_B54_gov_power_monthly_change }
 	if = { limit = { NOT = { check_variable = { which = var_B54_total_gov_power value = 0 } } }
@@ -21764,18 +21764,14 @@ B54_se_subtract_construction_cost_effect = {
 		B54_se_disable_aid_construction = yes
 		hidden_effect = { 
 			FROM = { 
-				country_event = { id = flavor_esthil.100 }
+				country_event = { id = flavor_esthil.102 }
 			}
 		}
 	}
 }
 
 B54_se_purge_effect = {
-	if = {  
-		limit = { 
-			is_or_was_tag = { tag = B54 }  
-			has_reform = B54_gov_reform_the_dead_toil 
-		}
+	if = {  limit = { is_or_was_tag = { tag = B54 } }
 		change_variable = { which = var_B54_total_gov_power value = $gov_power_gained$ }
 	}
 }
@@ -22016,7 +22012,7 @@ B54_se_apply_morgurax_modifiers = {
 
 # Country scope
 B54_se_on_battle_won = {
-	if = { limit = { is_or_was_tag = { tag = B54 } has_reform = B54_gov_reform_the_dead_toil }
+	if = { limit = { is_or_was_tag = { tag = B54 } }
 		set_variable = { which = raise_undead which = land_units_killed }
 		change_variable = { which = raise_undead which = land_units_lost }
 
@@ -22048,8 +22044,11 @@ B54_se_on_battle_won = {
 			else_if = { limit = { is_estate_necromancy_level_2 = yes } 
 				multiply_variable = { which = var_B54_raise_gov_power value = 40 }
 			}
-			else = {
+			else_if = { limit = { is_estate_necromancy_level_1 = yes }
 				multiply_variable = { which = var_B54_raise_gov_power value = 30 }
+			}
+			else = {
+				multiply_variable = { which = var_B54_raise_gov_power value = 20 }
 			}
 
 			change_variable = { which = var_B54_total_gov_power which = var_B54_raise_gov_power }

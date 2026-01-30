@@ -3311,18 +3311,6 @@ on_battle_won_country = {
 			value = 1
 		}
 	}
-
-	# Esthil winning battles against Orcs or Goblins
-	if = { 
-		limit = { 
-			tag = B54 
-			FROM = { OR = { has_country_modifier = orcish_administration has_country_modifier = goblin_administration } }
-		}
-		change_variable = {
-			which = var_B54_battles_won_against_orcs_goblins
-			which = 1
-		}
-	}
 }
 
 # #Unit Scope OnAction for Battle Lost
@@ -7071,6 +7059,7 @@ on_monthly_pulse = {
 		oren_nayiru.4 #The Calsithara Revolt
 		holohana_events.100 #Holohana Migration
 		insyaa_flavour.100 #Mechanim Over Forcelimit event
+		flavor_esthil.100 # Esthil monthly faux gov bar calcs
 	}
 	
 	monthly_magic_upkeep_pulse = yes

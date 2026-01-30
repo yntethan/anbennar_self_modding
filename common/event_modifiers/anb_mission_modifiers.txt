@@ -40645,3 +40645,11 @@ B54_pmod_reapfields_inactive_2 = { picture = "B54_reapfields_mod" }
 B54_pmod_reapfields_inactive_3 = { picture = "B54_reapfields_mod" }
 
 # Magical project modifiers
+B54_cmod_magic_project_mod_1_1 = { necromancy_experience_mod = 0.25 }
+B54_cmod_magic_project_mod_1_2 = { necromancy_experience_mod = 0.5 }
+B54_cmod_magic_project_mod_2_1 = { necromancy_experience_mod = -0.25 }
+B54_cmod_magic_project_mod_3_1 = { necromancy_experience_mod = 0.25 }
+B54_cmod_magic_project_mod_3_2 = { necromancy_experience_mod = 0.5 }
+B54_cmod_magic_project_mod_5_1 = { necromancy_experience_mod = 0.25 }
+B54_cmod_magic_project_mod_6_1 = { necromancy_experience_mod = 0.25 }
+B54_cmod_magic_project_mod_7_1 = { necromancy_experience_mod = 0.25 }
