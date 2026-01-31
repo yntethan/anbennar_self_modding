@@ -229,6 +229,6 @@ spriteTypes = {
 	spriteType = {
 		name = "inventions_menu_background_frames_middle"
 		texturefile = "gfx//interface//custom_gui//artificery//inventions_menu_background_frames_middle.dds"
-		noOfFrames = 4
+		noOfFrames = 6
 	}
 }
