@@ -3936,3 +3936,18 @@ ameion_harbouring_the_traitor = {
 	opinion = -50
 	yearly_deacy = 2
 }
+#Iochand
+A80_rewanwood_dissatisfied = {
+	opinion = -75
+	yearly_decay = 5
+}
+
+A80_angered_triarchy = {
+	opinion = -50
+	yearly_decay = 5
+}
+
+A80_daccasded_opinion_war = {
+	opinion = -100
+	yearly_decay = 5
+}
