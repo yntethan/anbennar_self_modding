@@ -41,7 +41,7 @@ po_adopt = {
 		FROM = { is_in_war = { casus_belli = cb_adoption_war } }
 	}
 	is_allowed = { # Defaults to equivalent of "always = yes"
-		FROM = { capital_scope = { controlled_by = THIS } }
+		FROM = { capital_scope = { controlled_by = ROOT } }
 		OR = {
 			AND = {
 				has_country_flag = L40_better_adoption_flag
@@ -64,6 +64,25 @@ po_adopt = {
 			limit = { FROM = { NOT = { religion = nakavy_avo } } }
 			set_country_flag = force_converted
 			FROM = { change_religion = nakavy_avo }
+		}
+		if = {
+			limit = {
+				FROM = {
+					any_owned_province = {
+						region = fahvanosy_region
+						NOT = { culture = mazava }
+					}
+				}
+			}
+			FROM = {
+				every_owned_province = {
+					limit = {
+						region = fahvanosy_region
+						NOT = { culture = mazava }
+					}
+					cede_province = ROOT
+				}
+			}
 		}
 	}
 	ai_weight = { # Defaults to always evaluate to 0
