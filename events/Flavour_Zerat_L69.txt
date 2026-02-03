@@ -1,0 +1,119 @@
+namespace = flavour_zerat
+
+country_event = {
+	id = flavour_zerat.1000
+	title = flavour_zerat.1000.t
+	desc = flavour_zerat.1000.d
+	picture = DIPLOMACY_eventPicture
+
+	is_triggered_only = yes
+	hidden = yes
+
+	trigger = {
+		tag = L69 #Zerat
+		has_country_flag = anzara_resurgence_unlocked
+	}
+	
+	immediate = {
+		export_estate_influence_to_var = { 
+			estate = estate_nobles
+			var = zerat_noble_influence 
+		}
+
+		multiply_variable = { #Every Point Of Noble Influence Reduces 0.01 Gov Power
+			which = zerat_noble_influence
+			value = 0.01
+		}
+
+		set_variable = { #Used For TT
+			which = zerat_resurgence_influence_lost
+			which = zerat_noble_influence
+		}
+
+		gov_power_var_effect_granular = { #Reduce Gov Power
+			mechanic = anzara_resurgence_mechanic
+			power = anzara_resurgence_power
+			var = zerat_noble_influence
+			sign = -
+		}
+	}
+}
+
+country_event = {
+	id = flavour_zerat.1
+	title = flavour_zerat.1.t
+	desc = flavour_zerat.1.d
+	picture = DIPLOMACY_eventPicture
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	trigger = {
+		tag = L69 #Zerat
+	}
+	
+	option = {
+		name = flavour_zerat.1.a
+		add_stability = -1
+		add_estate_loyalty = {
+			estate = estate_nobles
+			loyalty = -40
+		}
+		add_manpower = -3
+		every_subject_country = {
+			add_liberty_desire = 25
+		}
+		hidden_effect = {
+			if = {
+				limit = { ai = no }
+				L95 = { #Rayaz
+					every_owned_province = {
+						set_province_flag = rayaz_starting_province
+					}
+				}
+			}
+		}
+	}
+}
+
+country_event = {
+	id = flavour_zerat.2
+	title = flavour_zerat.2.t
+	desc = flavour_zerat.2.d
+	picture = DIPLOMACY_eventPicture
+
+	is_triggered_only = yes
+
+	trigger = {
+		NOT = { owns = 5921 } #Zerat City
+	}
+	
+	option = {
+		name = flavour_zerat.1.a
+		add_manpower = -10
+		add_country_modifier = {
+			name = zerat_you_suck
+			duration = 1825 #5 Years
+		}
+	}
+}
+
+country_event = {
+	id = flavour_zerat.3
+	title = flavour_zerat.3.t
+	desc = flavour_zerat.3.d
+	picture = DIPLOMACY_eventPicture
+
+	is_triggered_only = yes
+
+	trigger = {
+	}
+	
+	option = {
+		name = flavour_zerat.3.a
+		set_country_flag = anzara_resurgence
+		set_country_flag = anzara_resurgence_unlocked
+		regenerate_government_mechanics = yes
+		custom_tooltip = anzara_resurgence_unlocked_tt
+	}
+}

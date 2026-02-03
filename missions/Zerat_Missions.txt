@@ -1,0 +1,654 @@
+zerat_1 = {
+	slot = 1
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = { tag = L69 } 
+
+	zerat_consolidate_the_manors = {
+		icon = ned_dykes
+		position = 5
+		required_missions = { zerat_assemble_the_court } 
+		provinces_to_highlight = {  } 
+
+		trigger = {  } 
+
+		effect = {  } 
+	}
+
+	zerat_defending_taneyas = {
+		icon = ned_dykes
+		position = 6
+		required_missions = {
+			zerat_consolidate_the_manors
+			zerat_revive_our_lake
+		}
+		provinces_to_highlight = {  } 
+
+		trigger = {  } 
+
+		effect = {  } 
+	}
+
+	zerat_oust_the_dragon = {
+		icon = ned_dykes
+		position = 7
+		required_missions = { zerat_defending_taneyas } 
+		provinces_to_highlight = {  } 
+
+		trigger = {  } 
+
+		effect = {  } 
+	}
+
+	zerat_the_western_plains = {
+		icon = ned_dykes
+		position = 10
+		required_missions = { zerat_the_empires_return } 
+		provinces_to_highlight = {  } 
+
+		trigger = {  } 
+
+		effect = {  } 
+	}
+
+	zerat_resparking_our_grudges = {
+		icon = ned_dykes
+		position = 11
+		required_missions = {
+			zerat_the_western_plains
+			zerat_the_highland_khets
+		}
+		provinces_to_highlight = {  } 
+
+		trigger = {  } 
+
+		effect = {  } 
+	}
+
+	zerat_the_fangaulan_march = {
+		icon = ned_dykes
+		position = 12
+		required_missions = { zerat_resparking_our_grudges } 
+		provinces_to_highlight = {  } 
+
+		trigger = {  } 
+
+		effect = {  } 
+	}
+}
+zerat_2 = {
+	slot = 2
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = { tag = L69 } 
+
+	zerat_assemble_the_court = {
+		icon = ned_dykes
+		position = 4
+		required_missions = { zerat_reclaim_our_home } 
+		provinces_to_highlight = {  } 
+
+		trigger = {  } 
+
+		effect = {  } 
+	}
+
+	zerat_revive_our_lake = {
+		icon = ned_dykes
+		position = 5
+		required_missions = { zerat_assemble_the_court } 
+		provinces_to_highlight = {  } 
+
+		trigger = {  } 
+
+		effect = {  } 
+	}
+
+	zerat_towards_our_spire = {
+		icon = ned_dykes
+		position = 7
+		required_missions = {
+			zerat_defending_taneyas
+			zerat_the_city_of_the_south
+		}
+		provinces_to_highlight = {  } 
+
+		trigger = {  } 
+
+		effect = {  } 
+	}
+
+	zerat_our_spire_once_more = {
+		icon = ned_dykes
+		position = 8
+		required_missions = {
+			zerat_oust_the_dragon
+			zerat_towards_our_spire
+		}
+		provinces_to_highlight = {  } 
+
+		trigger = {  } 
+
+		effect = {  } 
+	}
+
+	zerat_the_highland_khets = {
+		icon = ned_dykes
+		position = 10
+		required_missions = { zerat_the_empires_return } 
+		provinces_to_highlight = {  } 
+
+		trigger = {  } 
+
+		effect = {  } 
+	}
+
+	zerat_zerats_glory = {
+		icon = ned_dykes
+		position = 11
+		required_missions = { zerat_establish_the_capitals } 
+		provinces_to_highlight = {  } 
+
+		trigger = {  } 
+
+		effect = {  } 
+	}
+
+	zerat_across_the_plains = {
+		icon = ned_dykes
+		position = 12
+		required_missions = { zerat_resparking_our_grudges } 
+		provinces_to_highlight = {  } 
+
+		trigger = {  } 
+
+		effect = {  } 
+	}
+
+	zerat_the_rivals_of_the_jungles = {
+		icon = ned_dykes
+		position = 13
+		required_missions = {
+			zerat_the_fangaulan_march
+			zerat_across_the_plains
+			zerat_the_noble_adventurers
+		}
+		provinces_to_highlight = {  } 
+
+		trigger = {  } 
+
+		effect = {  } 
+	}
+
+	zerat_the_rival_of_the_past = {
+		icon = ned_dykes
+		position = 14
+		required_missions = { zerat_the_rivals_of_the_jungles } 
+		provinces_to_highlight = {  } 
+
+		trigger = {  } 
+
+		effect = {  } 
+	}
+}
+zerat_3 = {
+	slot = 3
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = { tag = L69 } 
+
+	zerat_rallying_loyalists = {
+		icon = ned_dykes
+		position = 1
+		provinces_to_highlight = {  } 
+
+		trigger = {  
+			army_size_percentage = 0.75
+			estate_loyalty = {
+				estate = estate_nobles
+				loyalty = 30
+			}
+			has_mil_advisor = yes
+		} 
+
+		effect = {  
+			add_army_tradition = 25
+			add_stability = 1
+			L99 = { #Katsanada
+				add_country_modifier = {
+					name = zerat_loyalist_bulwark
+					duration = -1
+				}
+			}
+			L90 = { #Askha
+				add_country_modifier = {
+					name = zerat_loyalist_bulwark
+					duration = -1
+				}
+			}
+		} 
+	}
+
+	zerat_to_defy_fate = {
+		icon = ned_dykes
+		position = 2
+		required_missions = { zerat_rallying_loyalists } 
+		provinces_to_highlight = {  } 
+
+		trigger = {  
+			NOT = { truce_with = L95 } #Rayaz
+			custom_trigger_tooltip = {
+				tooltip = zerat_brother_war_ended_tt
+				OR = {
+					L96 = { #Asarta
+						NOT = { 
+							war_with = L68  #Karassk
+						}
+						NOT = { owns = 5898 } #Karassk City
+					}
+					has_global_flag = asarta_betrayal
+				}
+			}
+			army_size_percentage = 0.9
+			custom_trigger_tooltip = {
+				tooltip = zerat_rayaz_alliance_spy_tt
+				OR = {
+					L96 = { #Asarta
+						NOT = { alliance_with = L95 } #Rayaz
+					}
+					has_spy_network_in = {
+						who = L95 #Rayaz
+						value = 25
+					}
+				}
+			}
+		} 
+
+		effect = {  
+			custom_tooltip = zerat_rayaz_alliance_break_tt
+			if = {
+				limit = {
+					L96 = { #Asarta
+						alliance_with = L95 #Rayaz
+					}
+				}
+				custom_tooltip = BONUS_REWARD_YES
+				hidden_effect = {
+					L96 = { break_alliance = L95 }
+				}
+			}
+			else = { custom_tooltip = BONUS_REWARD_YES }
+			tooltip = {
+				L95 = { break_alliance = L96 }
+			}
+			add_country_modifier = {
+				name = zerat_the_last_gasp
+				duration = 1095 #3 Years
+			}
+			custom_tooltip = zerat_last_wind_tt
+			hidden_effect = {
+				country_event = {
+					id = flavour_zerat.2
+					days = 1095 #3 Years
+				}
+			}
+		} 
+	}
+
+	zerat_reclaim_our_home = {
+		icon = ned_dykes
+		position = 3
+		required_missions = { zerat_to_defy_fate } 
+		provinces_to_highlight = {  
+			is_core = ROOT
+			NOT = {
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+		} 
+
+		trigger = {  
+			all_core_province = {
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			total_development = L95 #Rayaz
+		} 
+
+		effect = {  
+			set_capital = 5921 #Zerat City
+			5921 = {
+				add_province_modifier = {
+					name = zerat_emperor_return
+					duration = 1825 #5 Years
+				}
+			}
+			custom_tooltip = zerat_rayaz_claims_tt
+			hidden_effect = {
+				katala_raz_region = {
+					limit = { has_province_flag = rayaz_starting_province }
+					add_permanent_claim = ROOT
+				}
+			}
+			custom_tooltip = zerat_state_loyal_naga_tt
+			country_event = {
+				id = flavour_zerat.3 
+			}
+		} 
+	}
+
+	zerat_end_the_pretender = {
+		icon = ned_dykes
+		position = 4
+		required_missions = { zerat_reclaim_our_home } 
+		provinces_to_highlight = {  } 
+
+		trigger = {  } 
+
+		effect = {  } 
+	}
+
+	zerat_the_city_of_the_south = {
+		icon = ned_dykes
+		position = 6
+		required_missions = {
+			zerat_revive_our_lake
+			zerat_remove_the_riverclaws
+		}
+		provinces_to_highlight = {  } 
+
+		trigger = {  } 
+
+		effect = {  } 
+	}
+
+	zerat_the_empires_return = {
+		icon = ned_dykes
+		position = 9
+		required_missions = {
+			zerat_our_spire_once_more
+			zerat_the_former_capital
+		}
+		provinces_to_highlight = {  } 
+
+		trigger = {  } 
+
+		effect = {  } 
+	}
+
+	zerat_establish_the_capitals = {
+		icon = ned_dykes
+		position = 10
+		required_missions = { zerat_the_empires_return } 
+		provinces_to_highlight = {  } 
+
+		trigger = {  } 
+
+		effect = {  } 
+	}
+
+	zerat_karaasks_control = {
+		icon = ned_dykes
+		position = 11
+		required_missions = { zerat_establish_the_capitals } 
+		provinces_to_highlight = {  } 
+
+		trigger = {  } 
+
+		effect = {  } 
+	}
+
+	zerat_the_noble_adventurers = {
+		icon = ned_dykes
+		position = 12
+		required_missions = {
+			zerat_zerats_glory
+			zerat_karaasks_control
+			zerat_shalazars_prestige
+		}
+		provinces_to_highlight = {  } 
+
+		trigger = {  } 
+
+		effect = {  } 
+	}
+
+	zerat_the_eternal_cities = {
+		icon = ned_dykes
+		position = 13
+		required_missions = { zerat_the_noble_adventurers } 
+		provinces_to_highlight = {  } 
+
+		trigger = {  } 
+
+		effect = {  } 
+	}
+
+	zerat_the_final_arbiter = {
+		icon = ned_dykes
+		position = 15
+		required_missions = {
+			zerat_the_rival_of_the_past
+			zerat_the_eternal_cities
+			zerat_the_rival_of_the_future
+		}
+		provinces_to_highlight = {  } 
+
+		trigger = {  } 
+
+		effect = {  } 
+	}
+}
+zerat_4 = {
+	slot = 4
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = { tag = L69 } 
+
+	zerat_the_ashana_threat = {
+		icon = ned_dykes
+		position = 3
+		required_missions = { zerat_to_defy_fate } 
+		provinces_to_highlight = {  } 
+
+		trigger = {  } 
+
+		effect = {  } 
+	}
+
+	zerat_our_most_loyal_lords = {
+		icon = ned_dykes
+		position = 4
+		required_missions = { zerat_reclaim_our_home } 
+		provinces_to_highlight = {  } 
+
+		trigger = {  } 
+
+		effect = {  } 
+	}
+
+	zerat_remove_the_riverclaws = {
+		icon = mission_sykar_riverclaw
+		position = 5
+		required_missions = {
+			zerat_end_the_pretender
+			zerat_the_lands_reclaimed
+		}
+		provinces_to_highlight = {  } 
+
+		trigger = {  } 
+
+		effect = {  } 
+	}
+
+	zerat_control_the_rivers = {
+		icon = ned_dykes
+		position = 7
+		required_missions = {
+			zerat_the_city_of_the_south
+			zerat_avenge_the_shadowfang_invasion
+		}
+		provinces_to_highlight = {  } 
+
+		trigger = {  } 
+
+		effect = {  } 
+	}
+
+	zerat_the_former_capital = {
+		icon = ned_dykes
+		position = 8
+		required_missions = { zerat_control_the_rivers } 
+		provinces_to_highlight = {  } 
+
+		trigger = {  } 
+
+		effect = {  } 
+	}
+
+	zerat_shalazars_prestige = {
+		icon = ned_dykes
+		position = 11
+		required_missions = { zerat_establish_the_capitals } 
+		provinces_to_highlight = {  } 
+
+		trigger = {  } 
+
+		effect = {  } 
+	}
+
+	zerat_our_eastern_spire = {
+		icon = ned_dykes
+		position = 12
+		required_missions = {
+			zerat_shalazars_prestige
+			zerat_our_final_revenge
+		}
+		provinces_to_highlight = {  } 
+
+		trigger = {  } 
+
+		effect = {  } 
+	}
+
+	zerat_the_rivals_of_the_seas = {
+		icon = ned_dykes
+		position = 13
+		required_missions = {
+			zerat_our_eastern_spire
+			zerat_the_southern_threat
+			zerat_the_noble_adventurers
+		}
+		provinces_to_highlight = {  } 
+
+		trigger = {  } 
+
+		effect = {  } 
+	}
+
+	zerat_the_rival_of_the_future = {
+		icon = ned_dykes
+		position = 14
+		required_missions = { zerat_the_rivals_of_the_seas } 
+		provinces_to_highlight = {  } 
+
+		trigger = {  } 
+
+		effect = {  } 
+	}
+}
+zerat_5 = {
+	slot = 5
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = { tag = L69 } 
+
+	zerat_the_lands_reclaimed = {
+		icon = ned_dykes
+		position = 4
+		required_missions = { zerat_the_ashana_threat } 
+		provinces_to_highlight = {  } 
+
+		trigger = {  } 
+
+		effect = {  } 
+	}
+
+	zerat_prepare_our_vengeance = {
+		icon = ned_dykes
+		position = 5
+		required_missions = {
+			zerat_our_most_loyal_lords
+			zerat_the_lands_reclaimed
+		}
+		provinces_to_highlight = {  } 
+
+		trigger = {  } 
+
+		effect = {  } 
+	}
+
+	zerat_avenge_the_shadowfang_invasion = {
+		icon = ned_dykes
+		position = 6
+		required_missions = {
+			zerat_remove_the_riverclaws
+			zerat_prepare_our_vengeance
+		}
+		provinces_to_highlight = {  } 
+
+		trigger = {  } 
+
+		effect = {  } 
+	}
+
+	zerat_improve_the_compounds = {
+		icon = ned_dykes
+		position = 7
+		required_missions = { zerat_avenge_the_shadowfang_invasion } 
+		provinces_to_highlight = {  } 
+
+		trigger = {  } 
+
+		effect = {  } 
+	}
+
+	zerat_the_northern_threat = {
+		icon = ned_dykes
+		position = 10
+		required_missions = {
+			zerat_the_empires_return
+			zerat_improve_the_compounds
+		}
+		provinces_to_highlight = {  } 
+
+		trigger = {  } 
+
+		effect = {  } 
+	}
+
+	zerat_our_final_revenge = {
+		icon = ned_dykes
+		position = 11
+		required_missions = { zerat_the_northern_threat } 
+		provinces_to_highlight = {  } 
+
+		trigger = {  } 
+
+		effect = {  } 
+	}
+
+	zerat_the_southern_threat = {
+		icon = ned_dykes
+		position = 12
+		required_missions = { zerat_our_final_revenge } 
+		provinces_to_highlight = {  } 
+
+		trigger = {  } 
+
+		effect = {  } 
+	}
+}

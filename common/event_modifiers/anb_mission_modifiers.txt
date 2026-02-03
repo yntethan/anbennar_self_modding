@@ -40822,3 +40822,22 @@ badakhan_mil_debuff_3 = {
 badakhan_mil_debuff_4 = {
 	monthly_badakhan_orcish_soul_struggle = -0.2
 }
+
+#Zerat
+zerat_loyalist_bulwark = {
+	land_morale = 0.1
+	liberty_desire = -25
+}
+
+zerat_you_suck = {
+	land_morale = -0.1
+}
+
+zerat_emperor_return = {
+	local_development_cost = -0.2
+	local_build_cost = -0.2
+}
+
+zerat_the_last_gasp = {
+	land_morale = 0.1
+}

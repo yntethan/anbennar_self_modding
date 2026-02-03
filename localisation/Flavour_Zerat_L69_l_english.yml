@@ -1,0 +1,167 @@
+﻿l_english:
+ zerat_consolidate_the_manors_title:0 "Consolidate The Manors"
+ zerat_consolidate_the_manors_desc:0 ""
+
+ zerat_defending_taneyas_title:0 "Defending Taneyas"
+ zerat_defending_taneyas_desc:0 ""
+
+ zerat_oust_the_dragon_title:0 "Oust The Dragon"
+ zerat_oust_the_dragon_desc:0 ""
+
+ zerat_the_western_plains_title:0 "The Western Plains"
+ zerat_the_western_plains_desc:0 ""
+
+ zerat_resparking_our_grudges_title:0 "Resparking Our Grudges"
+ zerat_resparking_our_grudges_desc:0 ""
+
+ zerat_the_fangaulan_march_title:0 "The Fangaulan March"
+ zerat_the_fangaulan_march_desc:0 ""
+
+ zerat_assemble_the_court_title:0 "Assemble The Court"
+ zerat_assemble_the_court_desc:0 ""
+
+ zerat_revive_our_lake_title:0 "Revive Our Lake"
+ zerat_revive_our_lake_desc:0 ""
+
+ zerat_towards_our_spire_title:0 "Towards Our Spire"
+ zerat_towards_our_spire_desc:0 ""
+
+ zerat_our_spire_once_more_title:0 "Our Spire Once More"
+ zerat_our_spire_once_more_desc:0 ""
+
+ zerat_the_highland_khets_title:0 "The Highland Khets"
+ zerat_the_highland_khets_desc:0 ""
+
+ zerat_zerats_glory_title:0 "Zerat's Glory"
+ zerat_zerats_glory_desc:0 ""
+
+ zerat_across_the_plains_title:0 "Across The Plains"
+ zerat_across_the_plains_desc:0 ""
+
+ zerat_the_rivals_of_the_jungles_title:0 "The Rivals Of The Jungles"
+ zerat_the_rivals_of_the_jungles_desc:0 ""
+
+ zerat_the_rival_of_the_past_title:0 "The Rival Of The Past"
+ zerat_the_rival_of_the_past_desc:0 ""
+
+ zerat_rallying_loyalists_title:0 "Rallying Loyalists"
+ zerat_rallying_loyalists_desc:0 ""
+
+ zerat_to_defy_fate_title:0 "To Defy Fate"
+ zerat_to_defy_fate_desc:0 ""
+
+ zerat_reclaim_our_home_title:0 "Reclaim Our Home"
+ zerat_reclaim_our_home_desc:0 ""
+
+ zerat_end_the_pretender_title:0 "End The Pretender"
+ zerat_end_the_pretender_desc:0 ""
+
+ zerat_the_city_of_the_south_title:0 "The City Of The South"
+ zerat_the_city_of_the_south_desc:0 ""
+
+ zerat_the_empires_return_title:0 "The Empire's Return"
+ zerat_the_empires_return_desc:0 ""
+
+ zerat_establish_the_capitals_title:0 "Establish The Capitals"
+ zerat_establish_the_capitals_desc:0 ""
+
+ zerat_karaasks_control_title:0 "Karassk's Control"
+ zerat_karaasks_control_desc:0 ""
+
+ zerat_the_noble_adventurers_title:0 "The Noble Adventurers"
+ zerat_the_noble_adventurers_desc:0 ""
+
+ zerat_the_eternal_cities_title:0 "The Eternal Cities"
+ zerat_the_eternal_cities_desc:0 ""
+
+ zerat_the_final_arbiter_title:0 "The Final Arbiter"
+ zerat_the_final_arbiter_desc:0 ""
+
+ zerat_the_ashana_threat_title:0 "The Ashana Threat"
+ zerat_the_ashana_threat_desc:0 ""
+
+ zerat_our_most_loyal_lords_title:0 "Our Most Loyal Lords"
+ zerat_our_most_loyal_lords_desc:0 ""
+
+ zerat_remove_the_riverclaws_title:0 "Remove The Riverclaws"
+ zerat_remove_the_riverclaws_desc:0 ""
+
+ zerat_control_the_rivers_title:0 "Control The Rivers"
+ zerat_control_the_rivers_desc:0 ""
+
+ zerat_the_former_capital_title:0 "The Former Capital"
+ zerat_the_former_capital_desc:0 ""
+
+ zerat_shalazars_prestige_title:0 "Shalazar's Prestige"
+ zerat_shalazars_prestige_desc:0 ""
+
+ zerat_our_eastern_spire_title:0 "Our Eastern Spire"
+ zerat_our_eastern_spire_desc:0 ""
+
+ zerat_the_rivals_of_the_seas_title:0 "The Rivals Of The Seas"
+ zerat_the_rivals_of_the_seas_desc:0 ""
+
+ zerat_the_rival_of_the_future_title:0 "The Rival Of The Future"
+ zerat_the_rival_of_the_future_desc:0 ""
+
+ zerat_the_lands_reclaimed_title:0 "The Lands Reclaimed"
+ zerat_the_lands_reclaimed_desc:0 ""
+
+ zerat_prepare_our_vengeance_title:0 "Prepare Our Vengeance"
+ zerat_prepare_our_vengeance_desc:0 ""
+
+ zerat_avenge_the_shadowfang_invasion_title:0 "Avenge The Shadowfang Invasion"
+ zerat_avenge_the_shadowfang_invasion_desc:0 ""
+
+ zerat_improve_the_compounds_title:0 "Improve The Compounds"
+ zerat_improve_the_compounds_desc:0 ""
+
+ zerat_the_northern_threat_title:0 "The Northern Threat"
+ zerat_the_northern_threat_desc:0 ""
+
+ zerat_our_final_revenge_title:0 "Our Final Revenge"
+ zerat_our_final_revenge_desc:0 ""
+
+ zerat_the_southern_threat_title:0 "The Southern Threat"
+ zerat_the_southern_threat_desc:0 ""
+
+
+ #Events
+ flavour_zerat.1.t:0 "The Aftermath"
+ flavour_zerat.1.d:0 "Its never been more over"
+ flavour_zerat.1.a:0 "We're Cooked"
+ flavour_zerat.2.t:0 "The Wind Has Died"
+ flavour_zerat.2.d:0 "Damn we suck"
+ flavour_zerat.2.a:0 "ahh"
+ flavour_zerat.3.t:0 "The Race Against Ourselves"
+ flavour_zerat.3.d:0 "None recognizes our aura"
+ flavour_zerat.3.a:0 "We need to farm aura"
+
+ #Tooltip
+ zerat_brother_war_ended_tt:0 "§YAsarta§! has failed their invasion or a certain §YBetrayal§! has happened"
+ zerat_rayaz_alliance_spy_tt:0 "If §YRayaz§! and §YAsarta§! are allied to each other, we need to have a §Y25%§! Spy Network on them"
+ zerat_rayaz_alliance_break_tt:0 "If §YRayaz§! and §YAsarta§! are still allied to each other:"
+ zerat_last_wind_tt:0 "We need to secure our city of §YZerat§! within the next §Y3§! Years, otherwise our §RWind Has Died§!"
+ zerat_rayaz_claims_tt:0 "Gain §YPermnanet Claims§! on all of §Rayaz's§! starting provinces"
+ zerat_state_loyal_naga_tt:0 "The §YState-Loyal Nagas will now be §YUnrevokeable§! and gain the following modifiers:\n§R+20.0%§! Core Creation Cost\n§G-5§! Years of Separatism"
+ anzara_resurgence_unlocked_tt:0 "Unlock the §YAnzara Resurgence§! Government Mechanic"
+
+ #Gov Mechanic
+ ability_anzara_resurgence_mechanic:0 "§YAnzara Resurgence§!"
+ anzara_resurgence_power:0 "[anzara_power_name]"
+ anzara_resurgence_power_desc:0 "[anzara_resurgence_explanation]\n\n§Y[anzara_power_name]§! is §GGained§! and §RLost§! from the following:\n§G+0.1§!/§R-0.1§! from owning/not owning the cities of §YAnzara§! §g(Zerat[anzara_zerat_city_check], Karassk[anzara_karassk_city_check], Shalazar[anzara_shalazar_city_check])§!\n§R-0.01§! for every point of §Y[Root.GetNobilityName] Estate Influence £estate_influence£§! §g(Last month we lost §R[anzara_influence_lost_check]§!)§!\n\n[anzara_power_effect_desc_check]\n\n"
+ anzara_resurgence_desc:0 "§YResurgence§! represents how well we are at reclaiming our lost core lands"
+ anzara_hegemony_desc:0 "§YHegemony§! represents how well we are at projecting our power across our vassals"
+ anzara_resurgence_effect_desc:0 "At Minimum Power, §Y[anzara_power_name]§! gives:\n§R-10.0%§! Land Morale"
+ anzara_hegemony_effect_desc:0 "At Maximum Power, §Y[anzara_power_name]§! gives:\n§G+10.0%§! Land Morale\n§G-20.0%§! Subject Liberty Desire\n§G+50.0%§! Vassal Force Limit Contribution"
+ monthly_anzara_resurgence_power:0 "Monthly [anzara_power_name]"
+ anzara_zerat_button:0 "§YZerat's [anzara_zerat_button]§!"
+ anzara_karassk_button:0 "§YKarassk's [anzara_karassk_button]§!"
+ anzara_shalazar_button:0 "§YShalazar's [anzara_shalazar_button]§!"
+ 
+
+ #Modifiers
+ zerat_loyalist_bulwark:0 "The Loyalist Bulwark"
+ zerat_you_suck:0 "A Wind Blown Over"
+ zerat_emperor_return:0 "The Rightful Emperor's Return"
+ zerat_the_last_gasp:0 "The Last Gasp"
