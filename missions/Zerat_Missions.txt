@@ -88,11 +88,39 @@ zerat_2 = {
 		icon = ned_dykes
 		position = 4
 		required_missions = { zerat_reclaim_our_home } 
-		provinces_to_highlight = {  } 
+		provinces_to_highlight = {  
 
-		trigger = {  } 
+		} 
 
-		effect = {  } 
+		trigger = {  
+			5921 = { #Zerat City
+				development = 30
+			}
+			has_adm_advisor = yes
+			has_dip_advisor = yes
+			has_mil_advisor	= yes
+			OR = {
+				has_adm_advisor_2 = yes
+				has_dip_advisor_2 = yes
+				has_mil_advisor_2 = yes
+			}
+			estate_loyalty = {
+				estate = estate_nobles
+				loyalty = 60
+			}
+			estate_influence = {
+				estate = estate_nobles
+				influence = 50
+			}
+		} 
+
+		effect = {  
+			set_country_flag = zerat_unlock_court_privilege
+			custom_tooltip = zerat_unlock_court_of_zerat_privilege_tt
+			tooltip = {
+				set_estate_privilege = estate_nobles_court_of_zerat
+			}
+		} 
 	}
 
 	zerat_revive_our_lake = {
@@ -291,7 +319,7 @@ zerat_3 = {
 			custom_tooltip = zerat_last_wind_tt
 			hidden_effect = {
 				country_event = {
-					id = flavour_zerat.2
+					id = flavour_zerat.2 #The Wind Has Died
 					days = 1095 #3 Years
 				}
 			}
@@ -333,7 +361,7 @@ zerat_3 = {
 			}
 			custom_tooltip = zerat_state_loyal_naga_tt
 			country_event = {
-				id = flavour_zerat.3 
+				id = flavour_zerat.3 #The Race Against Ourselves
 			}
 		} 
 	}
@@ -342,11 +370,37 @@ zerat_3 = {
 		icon = ned_dykes
 		position = 4
 		required_missions = { zerat_reclaim_our_home } 
-		provinces_to_highlight = {  } 
+		provinces_to_highlight = {  
+			province_id = 5908 #Rayaz City
+			NOT = {
+				owned_by = ROOT
+				num_of_units_in_province = {
+					who = ROOT
+					type = infantry
+					amount = 10
+				}
+			}
+		} 
 
-		trigger = {  } 
+		trigger = {  
+			L95 = { #Rayaz
+				NOT = { total_development = 50 }
+			}
+			5908 = { #Rayaz City
+				owned_by = ROOT
+				num_of_units_in_province = {
+					who = ROOT
+					type = infantry
+					amount = 10
+				}
+			}
+		} 
 
-		effect = {  } 
+		effect = {  
+			country_event = {
+				id = flavour_zerat.4 #Sack of Rayaz
+			}
+		} 
 	}
 
 	zerat_the_city_of_the_south = {
@@ -451,11 +505,84 @@ zerat_4 = {
 		icon = ned_dykes
 		position = 3
 		required_missions = { zerat_to_defy_fate } 
-		provinces_to_highlight = {  } 
+		provinces_to_highlight = {
+			OR = {
+				AND = {
+					OR = {
+						area = adgur_area #Adgur
+						area = karashan_area #Karashan
+					}
+					NOT = {
+						owned_by = ROOT
+						has_tax_building_trigger = yes
+					}
+				}
+				AND = {
+					OR = {
+						province_id = 5977 #Kagyan
+						province_id = 5980 #Khazyn
+					}
+					NOT = {
+						num_of_units_in_province = {
+							who = ROOT
+							type = infantry
+							amount = 5
+						}
+					}
+				}
+			}
+		}  
 
-		trigger = {  } 
+		trigger = {  
+			adgur_area = { #Adgur
+				type = all
+				owned_by = ROOT
+				has_tax_building_trigger = yes
+			}
+			karashan_area = { #Karashan
+				type = all
+				owned_by = ROOT
+				has_tax_building_trigger = yes
+			}
+			5977 = { #Kagyan
+				num_of_units_in_province = {
+					who = ROOT
+					type = infantry
+					amount = 5
+				}
+			}
+			5980 = { #Khazyn
+				num_of_units_in_province = {
+					who = ROOT
+					type = infantry
+					amount = 5
+				}
+			}
+		} 
 
-		effect = {  } 
+		effect = {  
+			5977 = { #Kagyan
+				set_base_tax = 1
+				set_base_production = 1
+				add_province_modifier = {
+					name = zerat_prototype_ashana_compounds
+					duration = -1
+				}
+			}
+			5980 = { #Khazyn
+				set_base_tax = 1
+				set_base_production = 1
+				add_province_modifier = {
+					name = zerat_prototype_ashana_compounds
+					duration = -1
+				}
+			}
+			add_country_modifier = {
+				name = zerat_one_lizard
+				duration = -1
+			}
+
+		} 
 	}
 
 	zerat_our_most_loyal_lords = {
@@ -464,9 +591,85 @@ zerat_4 = {
 		required_missions = { zerat_reclaim_our_home } 
 		provinces_to_highlight = {  } 
 
-		trigger = {  } 
+		trigger = {  
+			L99 = { #Katsanada
+				OR = {
+					exists = no
+					AND = {
+						has_opinion = {
+							who = ROOT
+							value = 190
+						}
+						is_subject_of = ROOT
+					}	
+				}
+			}
+			5924 = { #Sutnasaak
+				has_tax_building_trigger = yes
+			}
+			L90 = { #Ashka
+				OR = {
+					exists = no
+					AND = {
+						has_opinion = {
+							who = ROOT
+							value = 190
+						}
+						is_subject_of = ROOT
+					}
+				}
+			}
+			6062 = { #Akhanekas
+				has_tax_building_trigger = yes
+			}
+			OR = {
+				advisor = statesman
+				advisor = diplomat
+				has_dip_advisor_of_level = { level = 2 }
+			}	
+		} 
 
-		effect = {  } 
+		effect = {  
+			custom_tooltip = zerat_inherit_vassal_if_exist_tt
+			if = {
+				limit = {
+					L99 = { #Katsanada
+						is_subject_of = ROOT
+					}
+				}
+				inherit = L99
+				L99 = {
+					every_core_province = {
+						add_province_modifier = {
+							name = zerat_loyalty_rewarded
+							duration = 9125 #25 Years
+						}
+					}
+				}
+			}
+			else = {
+				add_adm_power = 150
+			}
+			if = {
+				limit = {
+					L90 = { #Ashka
+						is_subject_of = ROOT
+					}
+				}
+				inherit = L90
+				L90 = {
+					every_core_province = {
+						add_province_modifier = {
+							name = zerat_loyalty_rewarded
+							duration = 9125 #25 Years
+						}
+					}
+				}
+			}
+			else = {
+				add_adm_power = 150
+			}
+		} 
 	}
 
 	zerat_remove_the_riverclaws = {
@@ -570,11 +773,56 @@ zerat_5 = {
 		icon = ned_dykes
 		position = 4
 		required_missions = { zerat_the_ashana_threat } 
-		provinces_to_highlight = {  } 
+		provinces_to_highlight = {  
+			OR = {
+				area = adgur_area
+				AND = {
+					area = karashan_area
+					NOT = {
+						province_id = 5976 #Karashan
+						province_id = 5977 #Kazyn
+					}
+				}
+			}
+			NOT = {
+				religion = anzalkatsa
+				culture = ichiadza_lizardfolk
+			}
+		} 
 
-		trigger = {  } 
+		trigger = {  
+			adgur_area = {
+				type = all
+				religion = anzalkatsa
+				culture = ichiadza_lizardfolk
+			}
+			adgur_area = {
+				type = all
+				OR = {
+					province_id = 5976 #Karashan
+					province_id = 5977 #Kazyn
+					AND = {
+						religion = anzalkatsa
+						culture = ichiadza_lizardfolk
+					}
+				}
+			}
+			5971 = { #Metat Tagokag
+				has_fort_building_trigger = yes
+			}
+		} 
 
-		effect = {  } 
+		effect = {  
+			define_advisor = {
+				type = theologian
+				skill = 2
+				discount = yes
+				religion = ROOT
+				culture = ROOT
+			}
+			custom_tooltip = 333_can_repair_khaga_yatsa
+			set_country_flag = can_repair_spire_bypass_khaga_yatsa
+		} 
 	}
 
 	zerat_prepare_our_vengeance = {

@@ -76,7 +76,7 @@ country_event = {
 	}
 }
 
-country_event = {
+country_event = { #The Wind Has Died
 	id = flavour_zerat.2
 	title = flavour_zerat.2.t
 	desc = flavour_zerat.2.d
@@ -99,7 +99,7 @@ country_event = {
 }
 
 country_event = {
-	id = flavour_zerat.3
+	id = flavour_zerat.3 #The Race Against Ourselves
 	title = flavour_zerat.3.t
 	desc = flavour_zerat.3.d
 	picture = DIPLOMACY_eventPicture
@@ -115,5 +115,37 @@ country_event = {
 		set_country_flag = anzara_resurgence_unlocked
 		regenerate_government_mechanics = yes
 		custom_tooltip = anzara_resurgence_unlocked_tt
+	}
+}
+
+country_event = {
+	id = flavour_zerat.4 #Sack of Rayaz
+	title = flavour_zerat.4.t
+	desc = flavour_zerat.4.d
+	picture = DIPLOMACY_eventPicture
+
+	is_triggered_only = yes
+
+	trigger = {
+	}
+	
+	option = {
+		name = flavour_zerat.4.a
+		5908 = { #Rayaz City
+			add_base_tax = -3
+			add_base_production = -3
+			add_base_manpower = -3
+			add_devastation = 75
+		}
+		add_legitimacy = 25
+		anzara_add_gov_power = { amount = 30 }
+		add_treasury = 300
+		add_country_modifier = {
+			name = zerat_resurgent_mod
+			duration = 9125 #25 Years
+		}
+		every_owned_province = {
+			add_nationalism = -5
+		}
 	}
 }

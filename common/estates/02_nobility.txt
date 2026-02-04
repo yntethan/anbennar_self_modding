@@ -777,6 +777,9 @@ estate_nobles = {
 		#Ibekisedara
 		estate_nobles_amilaks_tithe
 		estate_nobles_crusader_culture
+
+		#Zerat
+		estate_nobles_court_of_zerat
 	}
 
 	agendas = {

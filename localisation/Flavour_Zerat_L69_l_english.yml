@@ -136,6 +136,14 @@
  flavour_zerat.3.t:0 "The Race Against Ourselves"
  flavour_zerat.3.d:0 "None recognizes our aura"
  flavour_zerat.3.a:0 "We need to farm aura"
+ flavour_zerat.4.t:0 "Sack of Rayaz"
+ flavour_zerat.4.d:0 "Revenge"
+ flavour_zerat.4.a:0 "ahh"
+
+ #Privileges
+ estate_nobles_court_of_zerat:0 "The Court Of Zerat"
+ estate_nobles_court_of_zerat_desc:0 "Placeholder"
+
 
  #Tooltip
  zerat_brother_war_ended_tt:0 "§YAsarta§! has failed their invasion or a certain §YBetrayal§! has happened"
@@ -145,6 +153,8 @@
  zerat_rayaz_claims_tt:0 "Gain §YPermnanet Claims§! on all of §Rayaz's§! starting provinces"
  zerat_state_loyal_naga_tt:0 "The §YState-Loyal Nagas will now be §YUnrevokeable§! and gain the following modifiers:\n§R+20.0%§! Core Creation Cost\n§G-5§! Years of Separatism"
  anzara_resurgence_unlocked_tt:0 "Unlock the §YAnzara Resurgence§! Government Mechanic"
+ zerat_unlock_court_of_zerat_privilege_tt:0 "Unlock The §YCourt of Zerat§! privilege which gives:"
+ zerat_inherit_vassal_if_exist_tt:0 "If §YKatsanada§! and §YAskha§! are still our vassals, we will §YInherit§! them. Otherwise gain §G150§!£adm£ for each of them."
 
  #Gov Mechanic
  ability_anzara_resurgence_mechanic:0 "§YAnzara Resurgence§!"
@@ -165,3 +175,7 @@
  zerat_you_suck:0 "A Wind Blown Over"
  zerat_emperor_return:0 "The Rightful Emperor's Return"
  zerat_the_last_gasp:0 "The Last Gasp"
+ zerat_prototype_ashana_compounds:0 "Prototype Ashana Compunds"
+ zerat_one_lizard:0 "One Lizardfolk"
+ zerat_resurgent_mod:0 "The Resurgent Ichiadza"
+ zerat_loyalty_rewarded:0 "Loyalty Rewarded"

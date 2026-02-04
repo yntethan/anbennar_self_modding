@@ -40841,3 +40841,27 @@ zerat_emperor_return = {
 zerat_the_last_gasp = {
 	land_morale = 0.1
 }
+
+zerat_prototype_ashana_compounds = {
+	local_culture_conversion_cost = -100
+	local_missionary_strength = -1
+	local_tax_modifier = -1
+	local_unrest = 5
+	trade_goods_size = -2
+	local_manpower = 1 
+}
+
+zerat_one_lizard = {
+	culture_conversion_cost = -0.25
+	culture_conversion_time = -0.25
+	development_cost_in_primary_culture = -0.05
+}
+
+zerat_resurgent_mod = {
+	years_of_nationalism = -5
+}
+
+zerat_loyalty_rewarded = {
+	local_unrest = -3
+	min_local_autonomy = 25
+}
