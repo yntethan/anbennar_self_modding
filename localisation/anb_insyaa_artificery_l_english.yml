@@ -78,7 +78,7 @@
  artifice_crop_enlarge_modifier: "Gene Magic Crop Enlargement"
 
  artifice_invention_assisted_growth: "Artificer-Assisted Plant Growth"
- artifice_invention_assisted_growth.tt: "Allow casting Plant Growth without cost."
+ artifice_invention_assisted_growth.tt: "§GAllow casting Plant Growth without a cost.§!\n"
  artifice_invention_assisted_growth_desc: ""
 
  artifice_invention_animal_gene: "Animal Gene Sequencer"
