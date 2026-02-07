@@ -646,3 +646,5 @@
  B54_tt_morgurax_range_3:0 "This modifier will also be applied to all owned provinces within three provinces of [Root.GetName]."
 
  B54_tt_move_morgurax:0 "Move §YMorgurax§!!"
+
+ B54_rider_of_zaamalot:0 "Rider of Zaamalot"

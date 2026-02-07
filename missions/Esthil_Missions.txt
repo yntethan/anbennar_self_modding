@@ -873,7 +873,7 @@ esthil_missions_e1 = {
 				has_estate = estate_castonath_patricians
 				dip_power = 200
 			}
-			has_cast_enchanting_embassy = yes
+			has_cast_enchanting_envoy_embassy = yes
 		}
 		
 		effect = {
@@ -1103,7 +1103,7 @@ esthil_missions_e1 = {
 				861 = { add_permanent_claim = ROOT }
 			}
 			custom_tooltip = B54_tt_claimants_claims_conditions
-			if = { limit = { AND = { has_country_modifier = enchantment_2_enchanting_embassy_2_mod dip = 6 } }
+			if = { limit = { AND = { has_cast_enchanting_embassy = yes dip = 6 } }
 				tooltip = { add_local_autonomy = 25 }
 				hidden_effect = {
 					burnoll_area = { limit = { NOT = { owned_by = ROOT } } set_province_flag = B54_pflag_invited_claimants_0 }
@@ -1118,7 +1118,7 @@ esthil_missions_e1 = {
 					861 = { if = { limit = { NOT = { owned_by = ROOT } } set_province_flag = B54_pflag_invited_claimants_0 } }
 				}
 			}
-			else_if = { limit = { OR = { has_country_modifier = enchantment_2_enchanting_embassy_2_mod dip = 6 } }
+			else_if = { limit = { OR = { has_cast_enchanting_embassy = yes dip = 6 } }
 				tooltip = { add_province_modifier = { name = B54_pmod_noble_autonomy_1 duration = -1 } }
 				custom_tooltip = B54_tt_claimants_claims_conditions_improve_both
 				hidden_effect = {
