@@ -101,12 +101,73 @@ anzara_resurgence_mechanic = {
 
 	interactions = {
 		anzara_zerat_button = {
-			
+			trigger = {
+				if = {
+					limit = {
+						has_country_flag = anzara_resurgence
+					}
+					custom_trigger_tooltip = {
+						tooltip = zerat_conquest_trigger_tt
+						any_neighbor_country = {
+							NOT = { is_subject_of = ROOT }
+							NOT = { alliance_with = ROOT }
+							any_owned_province = {
+								is_neighbor_of = ROOT
+								area_for_scope_province = {
+									type = all
+									NOT = { owned_by = ROOT }
+								}
+							}
+						}
+					}
+				}
+			}
+			effect = {
+				if = {
+					limit = {
+						has_country_flag = anzara_resurgence
+					}
+					random_neighbor_country = {
+						limit = {
+							NOT = { is_subject_of = ROOT }
+							NOT = { alliance_with = ROOT }
+						}
+						random_owned_province = {
+							limit = {
+								is_neighbor_of = ROOT
+								area_for_scope_province = {
+									type = all
+									NOT = { owned_by = ROOT }
+								}
+							}
+							area = {
+								add_claim = ROOT
+								hidden_effect = {
+									save_global_event_target_as = zerat_conquest_goal
+								}
+							}
+							custom_tooltip = zerat_conquest_goal_exp_tt
+						}
+					}
+				}
+			}
 			cooldown_years = 0
 		}
 
 		anzara_karassk_button = {
-			
+			trigger = {
+				if = {
+					limit = { 
+						has_country_flag = anzara_resurgence
+					}
+					has_country_flag = zerat_karassk_splendor_button 
+				}
+			}
+			effect = {
+				country_event = {
+					id = flavour_zerat.1001
+				}
+			}
 			cooldown_years = 0
 		}
 

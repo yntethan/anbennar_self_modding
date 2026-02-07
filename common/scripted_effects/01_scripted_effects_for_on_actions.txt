@@ -7830,6 +7830,16 @@ on_province_culture_converted_effect = {
 		add_base_production = 1
 		set_province_flag = arm_converted_bonus
 	}
+	if = {
+		limit = {
+			owner = { has_country_flag = random_dev_on_culture_conversion }
+		}
+		add_random_development = yes
+	}
+	if = {
+		limit = { has_province_modifier = zerat_the_last_stand_of_ashana }
+		remove_province_modifier = zerat_the_last_stand_of_ashana
+	}
 }
 
 on_colony_finished_effect = {

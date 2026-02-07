@@ -12170,3 +12170,12 @@ export_estate_influence_to_var = {
 		}
 	}
 }
+
+add_years_of_separatism_in_owned_provinces = { #Goes from 1-10, accepts - values
+	custom_tooltip = add_$years$_of_separatism_tt
+	hidden_effect = {
+		every_owned_province = {
+			add_nationalism = $years$
+		}
+	}
+}

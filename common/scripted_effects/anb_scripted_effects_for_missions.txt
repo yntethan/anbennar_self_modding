@@ -21369,7 +21369,9 @@ S61_upgrade_ways_of_war = {
 
 #Zerat/Anzara
 anzara_add_gov_power = {
-	mechanic_type = anzara_resurgence_mechanic
-	power_type = anzara_resurgence_power
-	value = $amount$
+	add_government_power = {
+		mechanic_type = anzara_resurgence_mechanic
+		power_type = anzara_resurgence_power
+		value = $amount$
+	}
 }

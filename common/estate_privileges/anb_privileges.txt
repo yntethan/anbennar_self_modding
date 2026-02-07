@@ -11395,6 +11395,16 @@ estate_nobility_scaleguard_minor_houses = {
 	benefits = {
 		heir_chance = 1
 	}
+	conditional_modifier = {
+		trigger = {
+			has_country_flag = zerat_scaleguard_reward
+		}
+
+		modifier = {
+			global_tax_income = 18
+			legitimacy = 1
+		}
+	}
 	ai_will_do = {
 		factor = -300
 	}
@@ -11604,8 +11614,20 @@ estate_church_state_loyal_nagas = {
 		trigger = {
 			mission_completed = zerat_reclaim_our_home
 		}
-		core_creation = 0.2
-		years_of_nationalism = -5
+		modifier = {
+			core_creation = 0.2
+			years_of_nationalism = -5
+		}
+	}
+
+	conditional_modifier = {
+		trigger = {
+			mission_completed = zerat_remove_the_riverclaws
+		}
+		modifier = {
+			core_creation = -0.1
+			tolerance_own = 1
+		}
 	}
 	ai_will_do = {
 		factor = -300

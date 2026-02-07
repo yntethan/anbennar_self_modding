@@ -40843,7 +40843,7 @@ zerat_the_last_gasp = {
 }
 
 zerat_prototype_ashana_compounds = {
-	local_culture_conversion_cost = -100
+	local_culture_conversion_cost = 100
 	local_missionary_strength = -1
 	local_tax_modifier = -1
 	local_unrest = 5
@@ -40857,6 +40857,12 @@ zerat_one_lizard = {
 	development_cost_in_primary_culture = -0.05
 }
 
+zerat_one_lizard_2 = {
+	culture_conversion_cost = -0.5
+	culture_conversion_time = -0.5
+	development_cost_in_primary_culture = -0.05
+}
+
 zerat_resurgent_mod = {
 	years_of_nationalism = -5
 }
@@ -40864,4 +40870,37 @@ zerat_resurgent_mod = {
 zerat_loyalty_rewarded = {
 	local_unrest = -3
 	min_local_autonomy = 25
+}
+
+zerat_scaleguard_consolidation = {
+	state_maintenance_modifier = -0.25
+	stability_cost_modifier = -0.1
+}
+
+zerat_lake_revial = {
+	local_manpower_modifier = 0.2
+}
+
+zerat_avenging_the_catastrophe = {
+	shock_damage = 0.15
+}
+
+zerat_the_northern_bulwark = {
+	defensiveness = 0.2
+}
+
+zerat_shield_of_taneyas = {
+	defensiveness = 0.25
+}
+
+zerat_push_out_the_ashana = {
+	global_missionary_strength = 0.02
+}
+
+zerat_the_last_stand_of_ashana = {
+	local_unrest = 20
+}
+
+zerat_the_gamyi_reclamation = {
+	land_morale = 0.1
 }

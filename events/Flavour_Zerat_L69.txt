@@ -37,6 +37,38 @@ country_event = {
 			sign = -
 		}
 	}
+
+	option = {
+		name = flavour_zerat.1.a
+	}
+}
+
+country_event = {
+	id = flavour_zerat.1001
+	title = flavour_zerat.1001.t
+	desc = flavour_zerat.1001.d
+	picture = DIPLOMACY_eventPicture
+
+	is_triggered_only = yes
+
+	trigger = {
+	}
+
+	option = {
+		name = flavour_zerat.1001.a
+		anzara_add_gov_power = { amount = 10 }
+	}
+
+	option = {
+		name = flavour_zerat.1001.b
+		5898 = { #Karassk
+			light_ship = ROOT
+			light_ship = ROOT
+			light_ship = ROOT
+			light_ship = ROOT
+			light_ship = ROOT
+		}
+	}
 }
 
 country_event = {
@@ -69,6 +101,16 @@ country_event = {
 				L95 = { #Rayaz
 					every_owned_province = {
 						set_province_flag = rayaz_starting_province
+					}
+				}
+				L96 = { #Asarta
+					every_owned_province = {
+						set_province_flag = asarta_starting_province
+					}
+				}
+				L97 = { #Arazin
+					every_owned_province = {
+						set_province_flag = arazin_starting_province
 					}
 				}
 			}
@@ -144,8 +186,39 @@ country_event = {
 			name = zerat_resurgent_mod
 			duration = 9125 #25 Years
 		}
-		every_owned_province = {
-			add_nationalism = -5
+		add_years_of_separatism_in_owned_provinces = { years = -5 }
+	}
+}
+
+country_event = {
+	id = flavour_zerat.5 #An Old Enemy
+	title = flavour_zerat.5.t
+	desc = flavour_zerat.5.d
+	picture = DIPLOMACY_eventPicture
+
+	is_triggered_only = yes
+
+	trigger = {
+	}
+	
+	option = {
+		name = flavour_zerat.5.a
+		5870 = { #Aramoole City
+			kill_units = {
+				who = ROOT
+				type = infantry
+				amount = 10
+			}
 		}
+		aramoole_area = {
+			add_devastation = 50
+			add_base_tax = -1
+			add_base_production = -1
+			add_base_manpower = -1
+			change_culture = ROOT
+			change_religion = ROOT
+		}
+		add_treasury = 250
+		anzara_add_gov_power = { amount = 10 }
 	}
 }
