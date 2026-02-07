@@ -6436,7 +6436,7 @@ B54_gov_reform_the_dead_toil = {
 	}
 
 	effect = {
-		custom_tooltip = B54_gov_reform_the_dead_toil_tt
+		custom_tooltip = B54_tt_gov_reform_enabled
 	}
 
 	custom_attributes = {

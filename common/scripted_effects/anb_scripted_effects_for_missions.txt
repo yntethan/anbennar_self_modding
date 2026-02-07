@@ -22002,34 +22002,43 @@ B54_se_move_morgurax_to_province = {
 	# Apply new Morgurax modifiers
 	hidden_effect = {
 		save_global_event_target_as = B54_global_et_morgurax_location
-		B54_se_apply_morgurax_modifiers = yes
+	}
+	B54_se_apply_morgurax_modifiers = yes
+	if = { limit = { event_target:B54_global_et_morgurax_location = { has_great_project = { type = the_north_citadel_morgurax_monument tier = 3 } } }
+		custom_tooltip = B54_tt_morgurax_range_3
+	}
+	else_if = { limit = { event_target:B54_global_et_morgurax_location = { has_great_project = { type = the_north_citadel_morgurax_monument tier = 2 } } }
+		custom_tooltip = B54_tt_morgurax_range_2
+	}
+	else = {
+		custom_tooltip = B54_tt_morgurax_range_1
 	}
 }
 
 # Province scope
 B54_se_apply_morgurax_modifiers = {
-	every_neighbor_province = { limit = { is_wasteland = no }
-		if = { limit = { owner = { is_or_was_tag = { tag = B54 } } }
-			add_province_modifier = { name = B54_pmod_morgurax_dread duration = -1 } 
-		}
-		if = { limit = { event_target:B54_global_et_morgurax_location = { has_great_project = { type = the_north_citadel_morgurax_monument tier = 2 } } }
-			every_neighbor_province = { limit = { is_wasteland = no }
-				if = { limit = { owner = { is_or_was_tag = { tag = B54 } } }
-					add_province_modifier = { name = B54_pmod_morgurax_dread duration = -1 } 
-				}
-				if = { limit = { event_target:B54_global_et_morgurax_location = { has_great_project = { type = the_north_citadel_morgurax_monument tier = 3 } } }
-					every_neighbor_province = { limit = { is_wasteland = no }
-						if = { limit = { owner = { is_or_was_tag = { tag = B54 } } }
-							add_province_modifier = { name = B54_pmod_morgurax_dread duration = -1 } 
+	hidden_effect = {
+		every_neighbor_province = { limit = { is_wasteland = no }
+			if = { limit = { owner = { is_or_was_tag = { tag = B54 } } }
+				add_province_modifier = { name = B54_pmod_morgurax_dread duration = -1 } 
+			}
+			if = { limit = { event_target:B54_global_et_morgurax_location = { has_great_project = { type = the_north_citadel_morgurax_monument tier = 2 } } }
+				every_neighbor_province = { limit = { is_wasteland = no }
+					if = { limit = { owner = { is_or_was_tag = { tag = B54 } } }
+						add_province_modifier = { name = B54_pmod_morgurax_dread duration = -1 } 
+					}
+					if = { limit = { event_target:B54_global_et_morgurax_location = { has_great_project = { type = the_north_citadel_morgurax_monument tier = 3 } } }
+						every_neighbor_province = { limit = { is_wasteland = no }
+							if = { limit = { owner = { is_or_was_tag = { tag = B54 } } }
+								add_province_modifier = { name = B54_pmod_morgurax_dread duration = -1 } 
+							}
 						}
 					}
 				}
 			}
 		}
 	}
-	hidden_effect = {
-		remove_province_modifier = B54_pmod_morgurax_dread
-	}
+	tooltip = { add_province_modifier = { name = B54_pmod_morgurax_dread duration = -1 } }
 }
 
 # Country scope

@@ -205,6 +205,7 @@ esthil_missions_b1 = {
 			set_country_flag = mission_faster_goblin_purging
 			set_country_flag = mission_faster_orcish_purging
 			add_government_reform = B54_gov_reform_the_dead_toil
+			custom_tooltip = B54_gov_reform_the_dead_toil_desc
 			complex_dynamic_effect = {
 				first_custom_tooltip = "B54_tt_min_10000_toiling_souls"
 				first_limit = "NOT = { check_variable = { which = var_B54_total_gov_power value = 10000 } }"
@@ -592,7 +593,6 @@ esthil_missions_c1 = {
 			}
 			if = { limit = { NOT = { innovativeness = 40 } }
 				custom_tooltip = B54_tt_necronomic_theory_inno_discount
-
 			}
 			country_event = { id = flavor_esthil.16 }
 		}
@@ -1291,10 +1291,12 @@ esthil_missions_a2 = {
 		}
 		
 		effect = {
-			every_known_country = { remove_country_modifier = B54_cmod_the_gleaming_blade }
+			custom_tooltip = B54_tt_gleam_no_more_effect
+			hidden_effect = { every_known_country = { remove_country_modifier = B54_cmod_the_gleaming_blade } }
 			817 = { 
 				destroy_great_project = { type = bladeskeep_monument } 
-				hidden_effect = { set_province_flag = B54_pflag_shaded_monument }	
+				hidden_effect = { set_province_flag = B54_pflag_shaded_monument }
+				custom_tooltip = B54_tt_newline
 				add_great_project = { type = bladeskeep_shaded_monument instant = yes }
 			}
 		}
@@ -1330,9 +1332,8 @@ esthil_missions_b2 = {
 		}
 		
 		effect = {
-			if = { limit = { exists = B02 }
-				inherit = B02
-			}
+			custom_tooltip = B54_tt_annex_corintar
+			hidden_effect = { B02 = { every_owned_province = { cede_province = ROOT } } }
 		}
 	}
 }
@@ -1390,8 +1391,8 @@ esthil_missions_b4 = {
 		provinces_to_highlight = { }
 		
 		trigger = {
-			# 817 = { has_great_project = { type = bladeskeep_shaded_monument tier = 3 } }
-			# any_owned_province = { has_great_project = { type = the_north_citadel_morgurax_monument tier = 3 } }
+			817 = { has_great_project = { type = bladeskeep_shaded_monument tier = 3 } }
+			any_owned_province = { has_great_project = { type = the_north_citadel_morgurax_monument tier = 3 } }
 			always = yes
 		}
 		
@@ -1453,7 +1454,8 @@ esthil_missions_c2 = {
 		effect = {
 			840 = { 
 				destroy_great_project = { type = the_north_citadel } 
-				hidden_effect = { set_province_flag = B54_pflag_morgurax_monument save_global_event_target_as = B54_global_et_morgurax_location }	
+				hidden_effect = { set_province_flag = B54_pflag_morgurax_monument save_global_event_target_as = B54_global_et_morgurax_location }
+				custom_tooltip = B54_tt_newline	
 				add_great_project = { type = the_north_citadel_morgurax_monument instant = yes }
 			}
 		}

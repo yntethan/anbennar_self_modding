@@ -40526,9 +40526,6 @@ B54_cmod_food_scarcity_3 = {
 B54_cmod_nobles_angry = { nobles_loyalty_modifier = -0.1 }
 B54_cmod_nobles_happy = { nobles_loyalty_modifier = 0.1 }
 
-# Given to enemies.
-B54_cmod_the_gleaming_blade = { land_morale = 0.2 }
-
 ## Province modifiers
 # Permanent province rewards
 B54_pmod_esthil = { advisor_cost = -0.1 }
@@ -40657,4 +40654,6 @@ B54_cmod_magic_project_mod_6_1 = { necromancy_experience_mod = 0.25 }
 B54_cmod_magic_project_mod_7_1 = { necromancy_experience_mod = 0.25 }
 
 # War of the Black Tower mods
+# Given to enemies.
+B54_cmod_the_gleaming_blade = { land_morale = 0.2 }
 B54_cmod_magisterial_expedition = { land_forcelimit = 50 global_regiment_cost = -1 }

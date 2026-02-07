@@ -370,7 +370,7 @@
  desc_B54_cmod_nobles_angry:0 ""
  B54_cmod_nobles_happy:0 "Pleased Nobility"
  desc_B54_cmod_nobles_happy:0 ""
- B54_cmod_the_gleaming_blade:0 "§OCalindal, The Gleaming Blade§!"
+ B54_cmod_the_gleaming_blade:0 "Following §OCalindal, The Gleaming Blade§!"
  desc_B54_cmod_the_gleaming_blade:0 ""
 
  B54_cmod_necronomics_aid_construction:0 "Aid Construction"
@@ -461,8 +461,8 @@
  B54_tt_varina_2:0 "§YPrevents§! Army of the Dead from being cast.\n"
  B54_tt_varina_3:0 "§Y20%§! of casualties in won battles against non-rebels while solely at war with §YOrcs§! or §YGoblins§! will be turned into §PToiling Souls§!, which can be leveraged after completing the mission §YThe Invaders§!. Purging Orc or Goblin majorities will give §Y15000§! §PToiling Souls§!, while minorities give §Y5000§!."
 
- B54_tt_lodge_of_necromancers_casualties_boost:0 "\nEach §YLodge of Necromancers§! level of Necromancy will increase the proportion of casualties turned into §PToiling Souls§! by §Y10§!."
- B54_tt_lodge_of_necromancers_rename:0 "\nThe §YMages§! will now be known as the §YLodge of Necromancers§!."
+ B54_tt_lodge_of_necromancers_rename:0 "The §YMages§! will now be known as the §YLodge of Necromancers§!.\n"
+ B54_tt_lodge_of_necromancers_casualties_boost:0 "Each §YLodge of Necromancers§! level of Necromancy will increase the proportion of casualties turned into §PToiling Souls§! by §Y10%§!."
 
  B54_tt_reduced_research_regulations_augmentation:0 "§YReduced Research Regulations§! will provide §G+10%§! Estate Experience Modifier."
 
@@ -472,7 +472,7 @@
  unlock_privilege_estate_mages_B54_mistress_of_the_lodge_tt:0 "§YUnlock§! the §YMistress of the Lodge§! privilege for the §Y[Root.GetMagesName]§!.\n"
  unlock_privilege_estate_mages_B54_necrocratic_administration_tt:0 "§YUnlock§! the §YNecrocratic Administration§! privilege for the §Y[Root.GetMagesName]§!.\n"
 
- B54_tt_faster_purging:0 "§YOrcs§! and §YGoblins§! will be purged twice as fast."
+ B54_tt_faster_purging:0 "§YOrcs§! and §YGoblins§! will be purged twice as fast.\n"
 
  B54_tt_necronomics_unlock:0 "Unlocks the §YNecronomics§! Magical Project.\n"
 
@@ -536,6 +536,9 @@
 
  B54_tt_floodborn_source_of_power_easier:0 "The level of §YMagical Infrastructure§! required for §YA Source of Power§! has been reduced to §Y2§!."
 
+ B54_tt_annex_corintar:0 "§YAnnex§! the §YCorintar§!!"
+ B54_tt_gleam_no_more_effect:0 "Shatter §OCalindal, The Gleaming Blade§!, removing the morale boost enjoyed by our enemies.\n"
+ 
  B54_tt_rider_of_zaamalot:0 "Turning §YVarina§! into a War Wizard will give her a trait giving §G+20%§! Morale Damage, as well as providing 1 additional point of Shock and Siege."
 
  # Privileges
@@ -548,7 +551,7 @@
  estate_mages_B54_necrocratic_administration_desc:0 "" # ESTHIL TODO
 
  # Necronomics gov mechanic
- B54_gov_reform_the_dead_toil_tt:0 "Enable the §YNecronomics§! government mechanic!
+ B54_tt_gov_reform_enabled:0 "Enable the §YNecronomics§! government mechanic!
  B54_tt_necronomics_btn_aid_build:0 "Toggle §YAid Construction§!"
  B54_tt_necronomics_btn_aid_build_effect:0 "While §YAid Construction§! is enabled, subtract §Y1000§! §PToiling Souls§! per 100¤ base cost of constructed buildings."
  B54_tt_necronomics_btn_aid_deadmines:0 "Toggle §YDeadmines§!"
@@ -624,206 +627,22 @@
  var_B54_total_gov_power:0 "§PToiling Souls§!"
 
  # Other
+ B54_tt_newline:0 "\n"
+ B54_gov_reform_the_dead_toil:0 "The Dead Toil"
+ B54_gov_reform_the_dead_toil_desc:0 "§YSpecial Mechanics:§!\nEnables the §YNecronomics§! Government Mechanic." # Esthil TODO
+
  B54_MAGISTERIAL_EXPEDITION:0 "Magisterial Expedition"
  B54_MAGISTERIAL_EXPEDITION_ADJ:0 "Expeditionary"
 
  estate_lodge_of_necromancers:0 "Lodge of Necromancers"
 
  cb_war_of_the_black_tower:0 "War of the Black Tower"
-
- # OLD
  
+ bladeskeep_shaded_monument:0 "The Shaded Keep"
+ the_north_citadel_morgurax_monument:0 "Morgurax, the Flying Citadel"
 
- #Generic Flavour Events
+ B54_tt_morgurax_range_1:0 "This modifier will also be applied to all owned provinces adjacent to [Root.GetName]."
+ B54_tt_morgurax_range_2:0 "This modifier will also be applied to all owned provinces within two provinces of [Root.GetName]."
+ B54_tt_morgurax_range_3:0 "This modifier will also be applied to all owned provinces within three provinces of [Root.GetName]."
 
-
-
-
- #Missions
- B54_gather_canrecs_texts_title:0 "Gather Canrec's Texts"
- B54_gather_canrecs_texts_desc:0 "Despite her rule being firmly established, Varina still worries for the future of Esthíl. Mages are erratic by nature, and prone to squabbles - but perhaps if Esthíl was ruled by a sole leader that could guide it indefinitely...."
-
- B54_defeating_time_title:0 "Defeating Time"
- B54_defeating_time_desc:0 "It is said that the wheel need not be reinvented, and indeed, with Canrec's texts we see his own experiences with lichdom, as well as his collected memoirs of other notable liches such as the Lich King Xamarzu, and even Morgurax the First. It is quite humbling, really, that even with all the power and vast evil needed to achieve lichdom that our predecessors all kept journals of their initial days and lamentations. What's important however, are the regimens and rituals they used to make the most of their first few years as masters of undeath."
-
- B54_crown_of_the_damned_title:0 "Crown of the Damned"
- B54_crown_of_the_damned_desc:0 "The Crown of the Damned, a potent magical artifact of white gold fit with gems of Damestear, ensures the ruler of our country shall never suffer rebellion from the undead or those who rule them; the wearer of the crown is able to influence and control any undead they encounter."
-
- B54_the_southern_walls_title:0 "The Southern Walls"
- B54_the_southern_walls_desc:0 "With these regions under control we now have full control of the southern wall, stretching from Lake Silvermere to Steelhyl. The steward of this, as in times past, shall be at the Ardent Keep, ever watchful of the east."
-
- B54_the_skull_keep_title:0 "The Skull Keep"
- B54_the_skull_keep_desc:0 "The Skull Keep not only acts as a central bastion of power in the east of our realm, but doubles as a prison (and some say lab) for those enemies of the state; orc-apologist, anti-imperialist, and of course, anti-undead activists."
-
- B54_the_dread_legion_title:0 "The Dread Legion"
- B54_the_dread_legion_desc:0 "The internal policing of our realms is of paramount import; while the Black Gate to the south provides for our defense from without, the Dread Legion out of Skullkeep maintains peace and order within. Led by intelligent undead, they are responsible for the maintenence of prosperity in our realm."
-
- B54_the_wightknights_title:0 "Knights of the Black Eye"
- B54_the_wightknights_desc:0 "The Order of the Sapphire Eye was largely responsible for the fall of Escann to the Greentide. For years they pushed this misbegotten idea of chivalry, and relegated the once heirs of Castanor into sorting their mettle with duels rather than war! They still put up a valiant fight when the orcs came, but now they can finally redeem themselves in undeath."
-
- B54_esthil_title:0 "Esthíl Tower"
- B54_esthil_desc:0 "We mages need a place to call home away from the prying eyes of the Magisterium. A place to gather and study, to do magic unbound by follies of magisterial law. Esthíl (meaning "Eastern Tower") shall serve as the home of our magisters-in-exile, as well as a symbol of our newfound nation."
-
- B54_castle_esthil_title:0 "Southgate Fortifications"
- B54_castle_esthil_desc:0 "Southgate once stood at the center of the vast White Walls, but since even before The Greentide it had fallen into disrepair, but now its gates shall be repaired again; but the keep at the gate shall be black, in mourning, and a greater fortification and garrison established to ensure the defense of Esthíl."
- 
- B54_white_walls_for_a_black_empire_title:0 "White Walls, Black Empire"
- B54_white_walls_for_a_black_empire_desc:0 "With the first step, our claim has been staked; we have announced to the world our intentions, and have made it clear that the White Walls belong to our empire alone."
-
- B54_the_northern_walls_title:0 "The Northern Walls"
- B54_the_northern_walls_desc:0 "With the conquest of the northern wall, we have secured our country's borders against the ever growing threats to the west and north; the foul northern orcs and the squabbling forces of old Cannor."
-
- B54_settle_the_north_title:0 "Settle the North"
- B54_settle_the_north_desc:0 "Northern Castanor, even prior to the Greentide, was a largely undeveloped region, filled with dark gloomy forests given away to the gerudian raiders of yore. With our ambitions, however, this cannot stand. The urban focus of our living subjects must be accounted for, and we must improve these settlements for their comfort."
-
- B54_the_pale_legion_title:0 "The Pale Host"
- B54_the_pale_legion_desc:0 "The Pale Host - a swirling swarm of souls bound to our will. They are a spectral army of the most unfortunate dying, whether from war or famine, their languish now serves to strengthen our dominion."
-
- B54_fortify_the_entrances_title:0 "Fortify the Entrances"
- B54_fortify_the_entrances_desc:0 "Never again shall we be taken by surprise from the darkness under the mountain. A permanent garrison of deathless, sleepless sentries shall control the passes in and out of the Dwarovar."
-
- B54_our_own_land_title:0 "Our Own Land"
- B54_our_own_land_desc:0 "From the time of the fall to now, we have always had one goal in reestablishing a proper Escanni kingdom. This territory is but the first step on the path to glory."
-
- B54_a_capital_for_an_empire_title:0 "A Capital for an Empire"
- B54_a_capital_for_an_empire_desc:0 "Despite the ravages of the Greentide and time, the stone city of Castonath remains the greatest prize of the Escanni cities. Sitting on the prosperous River Alen, it is the logical choice for the administrative capital of any would-be empire."
-
- B54_excavate_the_steelhills_title:0 "Excavate the Steelhills"
- B54_excavate_the_steelhills_desc:0 "Regardless of the nature of our armies, they must be equipped. Bone will shatter under steel, but bone clad in steel can withstand. In the days of Chivalric Escann Steehyl and its surrounds were the main source of ores, and with it under our control and magics we can mine the land to its fullest potential."
-
- B54_bodies_for_the_mines_title:0 "Bodies for the Mines"
- B54_bodies_for_the_mines_desc:0 "It is hard work in the mines. Toiling by candlelight day and night striking at the hardened earth. It is no job for a mage, for certain, and not a job for but the strongest or most unfortunate of man (or dwarves, of course). As ever, the orcish strength can be of use, in life as well as death. The necromancers are prepared to utilize the soon-to-be-slaughtered orcs as the foundation of our projects, for surely their skeletons will bear the strength of their living form?"
-
- B54_the_deadmines_title:0 "The Deadmines"
- B54_the_deadmines_desc:0 "The dead have proved all too effective at their job; the Steelhills, now called the Deadmines, is said to rumble with the sound of chipping stones, producing ore day and night."
-
- B54_wood_for_the_mines_title:0 "Wood for the Mines"
- B54_wood_for_the_mines_desc:0 "Now that the northern provinces have been properly settled, the necromancers and artisans there can begin to exploit the vast woods. The undead of the mines can dig deeper then any living creature, and need proper props to do so."
- 
- B54_the_control_point_title:0 "The Control Point"
- B54_the_control_point_desc:0 "While more efficient then a living labor force, direction and control of the undead requires greater effort, requiring several necromancers to keep the undead subservient and functioning.\n\nTo this end the vast deadmines require more necromancers at hand, controlling fewer undead in order to improve the quality of work, as well as a centralized focus of magic and control to further increase its efficiency."
-
-
- B54_shroud_over_esthil_title:0 "Shroud Over Esthíl"
- B54_shroud_over_esthil_desc:0 "While Esthíl has always welcomed necromancy, seeing it not as a dark art but a tool just like any other form of magic, Varina's rise to rule has put necromancy at the forefront of the realm; this seems to have caused a surge in necromantic apprentices throughout the kingdom."
-
- B54_esthil_uni_of_dark_arts_title:0 "University of the Dark Arts"
- B54_esthil_uni_of_dark_arts_desc:0 "While other nations balk at the idea, it has become clear to the enlightened people of Esthíl that necromancy is a legitimate and useful art. The establishment of a proper university means standardized practices and an abundance of new necromancers."
-
- B54_a_city_of_the_dead_title:0 "A City of the Dead"
- B54_a_city_of_the_dead_desc:0 "Castonath was stained by the settlement of orcs and other invaders in the region; our necromancers and soldiers have solved that problem, and even now that stain is being swept away by the never ending work of our new legions of undead workers. No city in the world is as clean."
-
- B54_death_tax_title:0 "Death Tax"
- B54_death_tax_desc:0 "It is said that the only two things certain in life are Death and Taxes, but for Esthíl, it is either Death OR Taxes.\nIn Esthíl, undeath is the great equalizer, and one's corpse will be raised upon expiration to further the ambitions of the country... that is, unless, you can save enough money for the necromancers to leave your body alone."
- 
- B54_quiet_countryside_title:0 "Quiet Countryside"
- B54_quiet_countryside_desc:0 "Some would argue that it is ironic that crops be grown by undead, but the efficacy of their work cannot be denied.\n\nIn our realm there is no peasantry working their lives to the bone in order to produce crops for the nearest lord, instead, vast swathes of farmland are occupied and tended to by the mindless dead. The living instead can live their lives in towns and cities pursuing other crafts. Indeed, now every sheaf of grain can go to the living, rather then feed the workforce it comes from."
- 
- B54_feast_of_the_dead_title:0 "Feast of the Dead"
- B54_feast_of_the_dead_desc:0 "The bounty of the earth is reaped efficiently by armies of uncomplaining workers. Experiments in grafting and flesh stitching have lead to a never before seen abundance for our people."
-
- B54_many_silos_of_silvervord_title:0 "Silos of Silvervord"
- B54_many_silos_of_silvervord_desc:0 "With our 'innovations' in planting and harvesting, Esthíl is rapidly becoming the grain hub of Cannor. The other countries may complain that dead hands have touched their foods, but their people aren't, as the basic staple has become more avaliable than ever."
- 
- B54_necronomics_title:0 "Necronomic Theory"
- B54_necronomics_desc:0 "First penned by a priest of Ara-turned-necromancer, the Necronomic Theory attempts to prove that the proper harnessing of the undead has risen the quality of life in Esthíl to never before seen levels. With the use of undead for menial labor, the living can pursue other past times and even live a life without worries - if, of course, they are subservient to the state."
-
- B54_unholy_aliance_title:0 "Unholy Alliance"
- B54_unholy_aliance_desc:0 "While Esthíl must be able to stand alone, it is a reality that allies are needed against those too stuck in their ways to embrace a better way of living for their people. To that end, we should seek out an alliance with any other realm that embraces a shared ideology."
- 
- B54_resistance_is_futile_title:0 "Resistance is Futile"
- B54_resistance_is_futile_desc:0 "The Iron Sceptre, and by extension Esthíl, were both founded on the same principle: The retaking of Escanni land from the orcish invaders. Why then do we tolerate them living in our borders? The time has come to cleanse the land of the orcs."
-
- B54_army_of_the_dead_title:0 "Army of the Dead"
- B54_army_of_the_dead_desc:0 "During the Greentide our mages were an unwelcome but critical part of the fight. Others looked away from our tactics of raising both friend and foe from the dead to even the odds against the orcish threat, but none can deny that we did what we had to do and that without us Corin would have never have gotten close to Castonath to slay the orc Korgus Dookanson.\n\nWith the massacres of the Korgus Dookanson's people complete, our policy of "waste not" should take effect; after all, there is now plenty of material to work with to form the basis of our armies, after all - all the orcs were ever good for was fighting."
-
- B54_stitchworks_title:0 "The Stitchworks"
- B54_stitchworks_desc:0 "While necromancy traditionally involves the mere animating of the deceased, some experimental necromancers, with the state's blessing and aid, wish to create a Stitchworks: A place where flesh is reshaped to more useful forms before being animated."
-
- B54_the_foundation_title:0 "The Foundation"
- B54_the_foundation_desc:0 "The Tower of Esthíl stands defiant as the birthplace of true wizardry. But it was built for a different purpose than what we need. In days past, it was a solitary and dark tower, reserved for the exiled magisters of the Iron Scepter. They needed a place to do their magic secretly, away from the prying eyes of the Magisterium Nowadays the tower stands at the center of a great city, like a pale imitation of the Black Tower of Vertesk, and obviously that cannot stand!\nWe must renovate this great tower into a true palace for our mages."
-
- B54_palace_in_the_skies_title:0 "Palace in the Skies"
- B54_palace_in_the_skies_desc:0 "While the old imperial palace of Castonath has served us well to solidify our control, and the tower of Esthíl itself stands strong since the many years it was built, we must strive for something greater... something beyond the legacy of Castanor.\n\nIn the days of aeons past it is said that most powerful of the precursor elves lived atop magical cities that travelled across their vast empire. While the magics of the precursors are mostly forgotten, we can dare to achieve the same thing with our own necromantic powers. Named after Morgurax, the First Lich, we shall turn Esthíl tower and the palace that surrounds it into a vast palace-necropolis, lifted by thousands of ghosts bound by the will of our necromancers."
-
- B54_finishing_touches_title:0 "Finishing Touches"
- B54_finishing_touches_desc:0 "Floating with majestic dread, Morgurax now dominates the skyline for miles around. However, it remains empty beyond its builders, and before our enlightened ruler can truly call it a palace, it must of course be prepared on the inside with servants and comforts befitting them. Not only will these servants guard our ruler and the most powerful officials and mages of the realm, but they will also join the ranks of the spectres keeping this dread necropolis afloat when they eventually meet their end."
-
- B54_visit_from_above_title:0 "Visit from Above"
- B54_visit_from_above_desc:0 "With every room stocked, servants and courtiers moving about, and its imposing visage, Morgurax is now fully prepared to visit any location our enlightened ruler so chooses, to inspire the people or strike fear into the realm's enemies."
-
- #Mission Modifiers
- esthil_university_of_dark_arts:0 "University of Dark Arts"
- esthil_crown_of_the_damned:0 "§O(Crown of the Damned)§!"
- esthil_skull_keep:0 "Skull Keep"
- esthil_fortifications:0 "Esthíli Deadwardens"
- esthil_southgate_castle:0 "The Black Gate"
- esthil_gate_tolls:0 "Gate Tolls"
- esthil_regional_hub:0 "Regional Hub"
- esthil_deathguard:0 "Deathguard Post"
- esthil_land_consolidation:0 "Land Consolidation"
- esthil_deadmines_0:0 "Deadmines Preparations"
- esthil_deadmines_1:0 "Early Deadmines"
- esthil_deadmines_2:0 "Deadmines"
- esthil_deadmines_3:0 "Deadmines Complex"
- esthil_deadmines_4:0 "Labyrithine Deadmines"
- esthil_control_point:0 "The Control Point"
- esthil_a_city_of_the_dead:0 "City of the Dead"
- esthil_death_tax:0 "Death Tax"
- esthil_countryside_1:0 "Undead Countryside"
- esthil_countryside_2:0 "Extensive Undead Countryside"
- esthil_silvervord_grain:0 "Silvervord Grain Boom"
- # esthil_necronomics:0 "§VThe Necronomics§!"
- esthil_unholy_aliance:0 "Unholy Alliance"
- esthil_cleanse:0 "Cleanse"
- esthil_building_morgurax:0 "Building Morgurax"
- esthil_testing_runs:0 "Testing Morgurax"
- esthil_morgurax:0 "Morgurax"
- esthil_stitchworks:0 "Stitchworks"
- morgurax_recentely_moved:0 "Recently Moved Morgurax"
- esthil_morgurax_marrhold:0 "Morgurax Visits Marrhold"
- esthil_morgurax_bladeskeep:0 "Morgurax Visits Bladeskeep"
- esthil_morgurax_tranton:0 "Morgurax Visits Tranton"
- esthil_morgurax_khugsroad:0 "Morgurax Visits Khugsroad"
- esthil_morgurax_vernham:0 "Morgurax Visits Vernham"
- esthil_morgurax_silvervord:0 "Morgurax Visits Silvervord"
- esthil_tower:0 "Esthíl Tower"
- esthil_wood_exploit:0 "Exploiting the Woods"
-
- #Tooltips
- esthil_tt_1:0 "We have obtained the §O(Grimoire of the Defiler)§! and our ruler ascended to Lichdom."
- esthil_tt_2:0 "Our Ruler has been a Lich for 120 years."
- esthil_tt_4:0 "Provinces within Serpentsmarck, Steelhyl and Coalwoud areas change to §YIron§!, §YCopper§! or rarely §YGold§!.\n\nEach of the provinces has §Y-50% Production Efficiency§! and §Y+50% Development Cost§! for 5 years."
- esthil_tt_5:0 "Provinces within Nortmere and Southgate areas change to §YGrain§!, §YLivestock§! or rarely §YWine§! and §YTobacco§!\n\nEach of the provinces has §Y0.25 Goods Produced§!"
- esthil_tt_7:0 "Our §YMage Estate§! shall be replaced by a unique §VNecromancer Estate§!."
- esthil_tt_9:0 "Esthíl has Luciande as an ally or if Luciande does not exist, any other evil nation. This includes Witch-Kings, Liches and Vampires."
- esthil_tt_11:0 "Up to 10 provinces with Orc culture will become our primary Culture and Religion.\n\nEach of the provinces has §Y-10% Development Cost§! and §Y+0.1 Goods Produced§! for 10 years.\n\n§RThe Orcs will not go down without a fight!§!"
- esthil_tt_13:0 "Morgurax now gives an event with special temporary modifier once it arrives to specific provinces."
- esthil_tt_14:0 "Every non-monstrous nation in Cannor gains -150 relations with us."
- esthil_tt_15:0 "Varina has given her speech."
- unlock_merc_esthil_dread_legion_tt:0 "Unlock the mercenary company, the §YDread Legion§!, to recruit"
- has_unlocked_merc_esthil_dread_legion:0 "Has unlocked the §YDread Legion§! mercenary company."
- unlock_merc_esthil_wightknights_tt:0 "Unlock the mercenary company, the §YWightknights§!, to recruit"
- has_unlocked_merc_esthil_wightknights:0 "Has unlocked the §YWightknights§! mercenary company."
- unlock_merc_esthil_pale_legion_tt:0 "Unlock the mercenary company, the §YPale Legion§!, to recruit"
- has_unlocked_merc_esthil_pale_legion:0 "Has unlocked the §YPale Legion§! mercenary company."
- esthil_pale_legion_reward_tt:0 "\n\nThree provinces forming the Northern Wall will gain §Y+1 Hostile Attrition§!"
- esthil_tt_unlock_death_tax:0 "Unlocks the §YDeath Tax§! privilege for the §VNecromancer Estate§!."
- esthil_tt_has_necromancers_estate:0 "Available due to §YNecromancer Estate§!."
- esthil_the_deadmines_tt:0 "The same requirements must also be met by Alloysford, Coalwoud, Charwic, Shatterwood, Nortmarck, and Serpentswic"
-
- #Other
- B54_omod_fear_of_second_pestilence:0 "Fear of Another White Pestilence"
- B54_omod_blatant_necromancer:0 "Necromancer Ruler"
- southern_walls:0 "Southern White Walls of Castanor"
- northern_walls:0 "Northern White Walls of Castanor"
-
- #Mercs
- merc_esthil_dread_legion:0 "The Dread Legion"
- merc_esthil_wightknights:0 "Knights of the Black Eye"
- merc_esthil_pale_legion:0 "The Pale Host"
-
- #Estates
- esthil_estate_necromancers:0 "Lodge of Necromancers"
- estate_mages_necromancer_death_tax:0 "Death Tax"
- estate_mages_necromancer_death_tax_desc:0 "In Esthíl, undeath is the great equalizer, and one's corpse will be raised upon expiration to further the ambitions of the country... that is, unless, you can save enough money for the necromancers to leave your body alone."
+ B54_tt_move_morgurax:0 "Move §YMorgurax§!!"
