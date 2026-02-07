@@ -21442,24 +21442,45 @@ B54_se_disable_aid_construction = {
 
 # Country scope
 B54_se_enable_aid_development = {
-	if = { limit = { exactly_magic_project_level = { project = esthil_necronomics level = 3 } }
-		add_country_modifier = { name = B54_cmod_necronomics_aid_development_3 duration = -1 }
-	}
-	else_if = { limit = { exactly_magic_project_level = { project = esthil_necronomics level = 2 } }
-		add_country_modifier = { name = B54_cmod_necronomics_aid_development_2 duration = -1 }
+	if = { limit = { check_variable = { which = var_B54_total_gov_power value = 1000 } }
+		if = { limit = { exactly_magic_project_level = { project = esthil_necronomics level = 3 } }
+			custom_tooltip = B54_tt_enable_aid_development_all_provinces_tt
+			tooltip = { add_province_modifier = { name = B54_pmod_necronomics_aid_development_3 duration = -1 } }
+			hidden_effect = { every_owned_province = { add_province_modifier = { name = B54_pmod_necronomics_aid_development_3 duration = -1 } } }
+		}
+		else_if = { limit = { exactly_magic_project_level = { project = esthil_necronomics level = 2 } }
+			custom_tooltip = B54_tt_enable_aid_development_all_provinces_tt
+			tooltip = { add_province_modifier = { name = B54_pmod_necronomics_aid_development_2 duration = -1 } }
+			hidden_effect = { every_owned_province = { add_province_modifier = { name = B54_pmod_necronomics_aid_development_2 duration = -1 } } }
+		}
+		else = {
+			custom_tooltip = B54_tt_enable_aid_development_all_provinces_tt
+			tooltip = { add_province_modifier = { name = B54_pmod_necronomics_aid_development_1 duration = -1 } }
+			hidden_effect = { every_owned_province = { add_province_modifier = { name = B54_pmod_necronomics_aid_development_1 duration = -1 } } }
+		}
+		hidden_effect = { set_country_flag = B54_cflag_necronomics_aid_development_enabled }
 	}
 	else = {
-		add_country_modifier = { name = B54_cmod_necronomics_aid_development_1 duration = -1 }
+		custom_tooltip = B54_tt_not_enough_gov_power_for_aid_development
 	}
-	hidden_effect = { set_country_flag = B54_cflag_necronomics_aid_development_enabled }
 }
 
 # Country scope
 B54_se_disable_aid_development = {
-	remove_country_modifier = B54_cmod_necronomics_aid_development_1
-	remove_country_modifier = B54_cmod_necronomics_aid_development_2
-	remove_country_modifier = B54_cmod_necronomics_aid_development_3
-	hidden_effect = { clr_country_flag = B54_cflag_necronomics_aid_development_enabled }
+	custom_tooltip = B54_tt_disable_aid_development_all_provinces_tt
+	tooltip = {
+		remove_province_modifier = B54_pmod_necronomics_aid_development_1
+		remove_province_modifier = B54_pmod_necronomics_aid_development_2
+		remove_province_modifier = B54_pmod_necronomics_aid_development_3
+	}
+	hidden_effect = { 
+		clr_country_flag = B54_cflag_necronomics_aid_development_enabled
+		every_owned_province = {
+			remove_province_modifier = B54_pmod_necronomics_aid_development_1
+			remove_province_modifier = B54_pmod_necronomics_aid_development_2
+			remove_province_modifier = B54_pmod_necronomics_aid_development_3
+		}
+	}
 }
 
 # Country scope
@@ -21489,8 +21510,8 @@ B54_se_monthly_effect = {
 }
 
 # Country scope
-B54_se_calc_monthly_change = { # Esthil TODO, pulsing PTM or monthly event
-	set_variable = { which = var_B54_gov_power_monthly_change 	value = 0 }
+B54_se_calc_monthly_change = {
+	set_variable = { which = var_B54_gov_power_monthly_change value = 0 }
 	if = { limit = { has_country_flag = B54_cflag_esthil_necronomics_death_tax_upgrade }
 		export_to_variable = { which = var_B54_dev value = trigger_value:total_development }
 		change_variable = { which = var_B54_gov_power_monthly_change which = var_B54_dev }
@@ -21657,6 +21678,8 @@ B54_se_enable_all_deadmines_reapfields = {
 	}
 
 	custom_tooltip = B54_tt_enable_$type$
+
+	hidden_effect = { B54_se_calc_monthly_change = yes }
 }
 
 # Country scope
@@ -21702,6 +21725,8 @@ B54_se_disable_all_deadmines_reapfields = {
 	}
 
 	custom_tooltip = B54_tt_disable_$type$
+
+	hidden_effect = { B54_se_calc_monthly_change = yes }
 }
 
 # Country scope
@@ -21709,26 +21734,13 @@ B54_se_increment_decrement_deadmines_reapfields = {
 	[[increment]
 		change_variable = { which = var_B54_$type$_num value = 1 } 
 		change_variable = { which = var_B54_$type$_upkeep which = var_B54_$type$_cost }
+		subtract_variable = { which = var_B54_gov_power_monthly_change which = var_B54_$type$_cost }
 	]
 	[[decrement]
 		change_variable = { which = var_B54_$type$_num value = -1 } 
 		subtract_variable = { which = var_B54_$type$_upkeep which = var_B54_$type$_cost }
+		change_variable = { which = var_B54_gov_power_monthly_change which = var_B54_$type$_cost }
 	]
-}
-
-# Country scope
-B54_se_gov_power_monthly_change = {
-	hidden_effect = {
-		export_to_variable = { which = var_B54_dev value = trigger_value:total_development }
-		set_variable = { which = var_B54_temp which = var_B54_dev }
-		subtract_variable = { which = var_B54_temp which = var_B54_monthly_gov_power_upkeep }
-
-		change_variable = { which = var_B54_total_gov_power which = var_B54_temp }
-	}
-
-	if = { limit = { NOT = { check_variable = { which = var_B54_total_gov_power value = 0 } } }
-		country_event = { id = flavor_esthil.101 }
-	}
 }
 
 # Province scope
@@ -21741,7 +21753,6 @@ B54_se_subtract_construction_cost = {
 				has_country_modifier = B54_cmod_necronomics_aid_construction
 			} 
 		}
-		# Esthil TODO is all of this necessary, or can it be a single parameter pass in the buildings file?
 		[[cost_100] B54_se_subtract_construction_cost_effect = { gov_power_cost = 1000 } ]
 		[[cost_200] B54_se_subtract_construction_cost_effect = { gov_power_cost = 2000 } ]
 		[[cost_300] B54_se_subtract_construction_cost_effect = { gov_power_cost = 3000 } ]
@@ -21753,18 +21764,29 @@ B54_se_subtract_construction_cost = {
 }
 
 # Province scope
-# Esthil TODO tooltip with current gov power?
+# Yes, it needs to be if if-NOT rather than if else, otherwise the building is not cancelled, even after doing it via an event. Idk man.
 B54_se_subtract_construction_cost_effect = {
+	if = { limit = { owner = { NOT = { check_variable = { which = var_B54_total_gov_power value = $gov_power_cost$ } } } }
+		custom_tooltip = B54_tt_cost_unaffordable
+		cancel_construction = yes # Does not actually work, hence the hidden event, but is here for tooltip purposes.
+		hidden_effect = { province_event = { id = flavor_esthil.104 } }
+		FROM = { country_event = { id = flavor_esthil.102 } }
+	}
 	if = { limit = { owner = { check_variable = { which = var_B54_total_gov_power value = $gov_power_cost$ } } }
-		tooltip = { change_variable = { which = var_B54_total_gov_power value = -$gov_power_cost$ } }
+		custom_tooltip = B54_tt_aid_construction_cost_$gov_power_cost$
 		hidden_effect = { owner = { change_variable = { which = var_B54_total_gov_power value = -$gov_power_cost$ } } }
 	}
-	else = {
-		cancel_construction = yes
-		B54_se_disable_aid_construction = yes
-		hidden_effect = { 
-			FROM = { 
-				country_event = { id = flavor_esthil.102 }
+}
+
+B54_se_subtract_development_cost_effect = {
+	hidden_effect = { owner = { change_variable = { which = var_B54_total_gov_power value = -1000 } } }
+	custom_tooltip = B54_tt_aid_development_cost
+	if = { limit = { owner = { NOT = { check_variable = { which = var_B54_total_gov_power value = 1000 } } } }
+		custom_tooltip = B54_tt_cost_unaffordable
+		hidden_effect = {
+			owner = {
+				B54_se_disable_aid_development = yes
+				country_event = { id = flavor_esthil.106 }
 			}
 		}
 	}
@@ -22037,7 +22059,27 @@ B54_se_on_battle_won = {
 				country_event = { id = magic_spell.701 }
 			}
 		}
-		else_if = { limit = { all_war_enemy_countries = { OR = { has_country_modifier = orcish_administration has_country_modifier = goblin_administration } } }
+		else_if = { 
+			limit = {
+				OR = {
+					has_country_flag = B54_cflag_unrestricted_toiling_souls
+					all_war_enemy_countries = { 
+						OR = { 
+							has_country_modifier = orcish_administration 
+							has_country_modifier = goblin_administration 
+							AND = {
+								is_subject = yes
+								overlord = {
+									OR = { 
+										has_country_modifier = orcish_administration 
+										has_country_modifier = goblin_administration
+									}
+								}
+							}
+						} 
+					} 
+				}
+			}
 			if = { limit = { is_estate_necromancy_level_3 = yes } 
 				multiply_variable = { which = var_B54_raise_gov_power value = 50 }
 			} 

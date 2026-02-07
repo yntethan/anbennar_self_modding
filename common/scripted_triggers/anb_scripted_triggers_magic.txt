@@ -3261,6 +3261,7 @@ necromancy_3_undead_army_trigger = { # Undead Army
 	is_overall_necromancy_level_3 = yes
 	[[player] has_mana_to_cast_spell = { school = necromancy level = 3 id = undead_army } ]
 	has_not_cast_undead_army = yes
+	NOT = { has_country_flag = cannot_cast_undead_army }
 }
 
 has_cast_false_life = {

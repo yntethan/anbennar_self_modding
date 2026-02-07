@@ -8521,7 +8521,7 @@ country_event = {
 
 # Souls in pain when bound to animals
 country_event = {
-	id = magic_project_estohil_necronmics.2
+	id = magic_project_esthil_necronomics.2
 	title = magic_project_esthil_necronomics.2.t
 	desc = magic_project_esthil_necronomics.2.d
 	picture = DEATH_OF_HEIR_eventPicture

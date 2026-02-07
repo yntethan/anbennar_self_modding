@@ -40527,9 +40527,7 @@ B54_cmod_nobles_angry = { nobles_loyalty_modifier = -0.1 }
 B54_cmod_nobles_happy = { nobles_loyalty_modifier = 0.1 }
 
 # Given to enemies.
-B54_cmod_the_gleaming_blade = {
-	land_morale = 0.2
-}
+B54_cmod_the_gleaming_blade = { land_morale = 0.2 }
 
 ## Province modifiers
 # Permanent province rewards
@@ -40585,24 +40583,28 @@ B54_pmod_morgurax_dread = {
 	local_core_creation = -0.25
 }
 
-# Dummy Morgurax mods
+# Dummy mods
 B54_dummymod_morgurax_relocation_cooldown = { }
 B54_dummymod_morgurax_once_a_day = { }
-
+B54_dummymod_deadmines_reapfields_event_disabled = { }
+B54_dummymod_aid_construction_event_disabled = { }
+B54_dummymod_aid_development_event_disabled = { }
 ## Necronomics modifiers
 # Country modifiers
 B54_cmod_necronomics_aid_construction = {
 	build_cost = -0.25
 	build_time = -0.5
 }
-B54_cmod_necronomics_aid_development_1 = {
-	development_cost = -0.1
+
+# Province mods
+B54_pmod_necronomics_aid_development_1 = {
+	local_development_cost = -0.1
 }
-B54_cmod_necronomics_aid_development_2 = {
-	development_cost = -0.15
+B54_pmod_necronomics_aid_development_2 = {
+	local_development_cost = -0.15
 }
-B54_cmod_necronomics_aid_development_3 = {
-	development_cost = -0.2
+B54_pmod_necronomics_aid_development_3 = {
+	local_development_cost = -0.2
 }
 
 # Deadmines and Reapfields mods
@@ -40653,3 +40655,6 @@ B54_cmod_magic_project_mod_3_2 = { necromancy_experience_mod = 0.5 }
 B54_cmod_magic_project_mod_5_1 = { necromancy_experience_mod = 0.25 }
 B54_cmod_magic_project_mod_6_1 = { necromancy_experience_mod = 0.25 }
 B54_cmod_magic_project_mod_7_1 = { necromancy_experience_mod = 0.25 }
+
+# War of the Black Tower mods
+B54_cmod_magisterial_expedition = { land_forcelimit = 50 global_regiment_cost = -1 }

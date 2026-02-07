@@ -31,9 +31,15 @@ esthil_missions_a1 = {
 				AND = {
 					has_spy_network_in = {
 						who = A77
-						value = 50
+						value = 30
 					}
 					spymaster = 2
+				}
+				AND = {
+					has_spy_network_in = {
+						who = A77
+						value = 30
+					}
 					has_dip_advisor_3 = yes
 				}
 			}
@@ -64,13 +70,15 @@ esthil_missions_a1 = {
 		}
 		
 		effect = {
-			give_magical_infrastructure_perm_bypass = yes
-			unlock_estate_privilege = { estate_privilege = estate_mages_B54_mistress_of_the_lodge }
 			change_estate_land_share = { estate = estate_church share = -2.5 }	
 			change_estate_land_share = { estate = estate_nobles share = -2.5 }	
 			change_estate_land_share = { estate = estate_burghers share = -2.5 }	
 			change_estate_land_share = { estate = estate_adventurers share = -2.5 }	
 			change_estate_land_share = { estate = estate_mages share = 10 }	
+			give_magical_infrastructure_perm_bypass = yes
+			unlock_estate_privilege = { estate_privilege = estate_mages_B54_mistress_of_the_lodge }
+			custom_tooltip = B54_tt_lodge_of_necromancers_casualties_boost
+			custom_tooltip = B54_tt_lodge_of_necromancers_rename
 		}
 	}
 
@@ -102,14 +110,8 @@ esthil_missions_a1 = {
 		provinces_to_highlight = { }
 		
 		trigger = {
-			if = { limit = { has_country_flag = B54_floodborn_source_of_power_alt_condition }
-				OR = {
-					at_least_magical_infrastructure_level_3 = yes
-					custom_trigger_tooltip = {
-						tooltip = crimson_deluge_over_tooltip
-						has_global_flag = crimson_deluge_is_over
-					}
-				}
+			if = { limit = { has_country_flag = B54_cflag_floodborn_source_of_power_easier }
+				at_least_magical_infrastructure_level_2 = yes
 			}
 			else = {
 				at_least_magical_infrastructure_level_3 = yes
@@ -174,7 +176,7 @@ esthil_missions_b1 = {
 		
 		trigger = {
 			OR = {
-				check_variable = { which = var_B54_raise_gov_power value = 30000 }
+				check_variable = { which = var_B54_total_gov_power value = 30000 }
 				NOT = {
 					custom_trigger_tooltip = {
 						tooltip = B54_tt_the_invaders
@@ -199,12 +201,16 @@ esthil_missions_b1 = {
 		}
 		
 		effect = {
-			add_government_reform = B54_gov_reform_the_dead_toil
-			if = { limit = { NOT = { check_variable = { which = var_B54_raise_gov_power value = 10000 } } }
-				set_variable = { which = var_B54_total_gov_power value = 10000 }
-			}
+			custom_tooltip = B54_tt_faster_purging
 			set_country_flag = mission_faster_goblin_purging
 			set_country_flag = mission_faster_orcish_purging
+			add_government_reform = B54_gov_reform_the_dead_toil
+			complex_dynamic_effect = {
+				first_custom_tooltip = "B54_tt_min_10000_toiling_souls"
+				first_limit = "NOT = { check_variable = { which = var_B54_total_gov_power value = 10000 } }"
+				first_effect = "set_variable = { which = var_B54_total_gov_power value = 10000 }"
+			}
+
 			hidden_effect = { 
 				country_event = { id = flavor_esthil.11 days = 90 } 
 			}
@@ -394,7 +400,7 @@ esthil_missions_b1 = {
 			tooltip = {
 				add_province_modifier = { name = B54_pmod_esthil_manufactory_bonus duration = -1 }
 			}
-			custom_tooltip = B54_tt_reapfields_enabled
+			custom_tooltip = B54_tt_reapfields_enabled_1
 			hidden_effect = {
 				B54_se_upgrade_deadmines_reapfields = { type = reapfields }
 				every_owned_province = { limit = { has_building = farm_estate }
@@ -404,6 +410,7 @@ esthil_missions_b1 = {
 					}
 				}
 			}
+			custom_tooltip = B54_tt_reapfields_enabled_2
 		}
 	}
 }
@@ -568,6 +575,25 @@ esthil_missions_c1 = {
 		}
 		
 		effect = {
+			if = { limit = { innovativeness = 40 }
+
+			}
+			else_if = { limit = { innovativeness = 30 }
+				add_adm_power = -100
+			}
+			else_if = { limit = { innovativeness = 20 }
+				add_adm_power = -200
+			}
+			else_if = { limit = { innovativeness = 10 }
+				add_adm_power = -300
+			}
+			else = {
+				add_adm_power = -400
+			}
+			if = { limit = { NOT = { innovativeness = 40 } }
+				custom_tooltip = B54_tt_necronomic_theory_inno_discount
+
+			}
 			country_event = { id = flavor_esthil.16 }
 		}
 	}
@@ -645,29 +671,6 @@ esthil_missions_c1 = {
 						area = humacvord_area
 						area = medirleigh_area
 						area = themin_area
-					}
-				}
-				AND = {
-					owned_by = ROOT
-					OR = {
-						AND = {
-							OR = {
-								trade_goods = iron
-								trade_goods = copper
-								trade_goods = mithril
-							}
-							NOT = { B54_st_has_any_deadmines = yes }
-						}
-						AND = {
-							OR = {
-								trade_goods = grain
-								trade_goods = livestock
-								trade_goods = wine
-								trade_goods = fungi
-								trade_goods = serpentbloom
-							}
-							NOT = { B54_st_has_any_reapfields = yes }
-						}
 					}
 				}
 			}
@@ -774,6 +777,7 @@ esthil_missions_d1 = {
 				add_province_modifier = { name = divination_1_deposit_divination_local_mod duration = 1825 }
 			}
 			custom_tooltip = B54_tt_deadmines_established_2
+			custom_tooltip = B54_tt_deadmines_established_3
 			hidden_effect = {
 				B54_se_upgrade_deadmines_reapfields = { type = deadmines }
 				coalwoud_area = { 

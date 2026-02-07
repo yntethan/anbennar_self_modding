@@ -6878,6 +6878,18 @@ on_adm_development = {
 			}
 		}
 	}
+
+	if = { 
+		limit = { 
+			owner = { is_or_was_tag = { tag = B54 } } 
+			OR = {
+				has_province_modifier = B54_pmod_necronomics_aid_development_3
+				has_province_modifier = B54_pmod_necronomics_aid_development_2
+				has_province_modifier = B54_pmod_necronomics_aid_development_1
+			}
+		}
+		B54_se_subtract_development_cost_effect = yes
+	}
 }
 
 # province
@@ -6931,6 +6943,18 @@ on_dip_development = {
 			}
 		}
 	}
+
+	if = { 
+		limit = { 
+			owner = { is_or_was_tag = { tag = B54 } } 
+			OR = {
+				has_province_modifier = B54_pmod_necronomics_aid_development_3
+				has_province_modifier = B54_pmod_necronomics_aid_development_2
+				has_province_modifier = B54_pmod_necronomics_aid_development_1
+			}
+		}
+		B54_se_subtract_development_cost_effect = yes
+	}
 }
 
 # province
@@ -6972,6 +6996,18 @@ on_mil_development = {
 				modifier = developed_subject_z88
 			}
 		}
+	}
+
+	if = { 
+		limit = { 
+			owner = { is_or_was_tag = { tag = B54 } } 
+			OR = {
+				has_province_modifier = B54_pmod_necronomics_aid_development_3
+				has_province_modifier = B54_pmod_necronomics_aid_development_2
+				has_province_modifier = B54_pmod_necronomics_aid_development_1
+			}
+		}
+		B54_se_subtract_development_cost_effect = yes
 	}
 }
 
@@ -7059,7 +7095,6 @@ on_monthly_pulse = {
 		oren_nayiru.4 #The Calsithara Revolt
 		holohana_events.100 #Holohana Migration
 		insyaa_flavour.100 #Mechanim Over Forcelimit event
-		flavor_esthil.100 # Esthil monthly faux gov bar calcs
 	}
 	
 	monthly_magic_upkeep_pulse = yes
@@ -8318,6 +8353,10 @@ on_monthly_pulse = {
 		ashhana_blood_curse_monthly_control = yes
 		# Check the Control thresholds
 		ashhana_blood_curse_control_check_thresholds = yes
+	}
+
+	if = { limit = { is_or_was_tag = { tag = B54 } has_reform = B54_gov_reform_the_dead_toil }
+		B54_se_monthly_effect = yes
 	}
 
 	#Monthly check to remove excommunication ravelian modifier

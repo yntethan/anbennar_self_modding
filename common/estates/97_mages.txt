@@ -449,6 +449,11 @@ estate_mages = {
 		trigger = { religion = yudunyovi }
 	}
 
+	custom_name = {
+		desc = estate_lodge_of_necromancers
+		trigger = { is_or_was_tag = { tag = B54 } mission_completed = B54_mission_lodge_of_necromancers }
+	}
+
 	color = { 153 217 234 }
 
 	privileges = {

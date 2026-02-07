@@ -271,7 +271,12 @@ country_event = { #make ruler into war wizard
 					has_estate_privilege = artifice_invention_korashi_tuners
 				}
 			}
-			define_type_to_war_wizard_effect = { type = ruler }
+			if = { limit = { is_or_was_tag = { tag = B54 } has_ruler_flag = esthil_varina has_country_flag = B54_cflag_zaamalot_reanimated }
+				define_varina_to_war_wizard_esthil_effect = yes
+			}
+			else = {
+				define_type_to_war_wizard_effect = { type = ruler }
+			}
 			clr_ruler_flag = allow_war_wizard_after_exile
 			hidden_effect = { add_ruler_modifier = { name = magic_ruler_exile_checker duration = 1 hidden = yes } }
 		}

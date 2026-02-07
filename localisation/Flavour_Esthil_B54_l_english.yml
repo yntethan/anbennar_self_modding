@@ -194,7 +194,9 @@
 
  flavor_esthil.21.t:0 "Zaamalot Rising"
  flavor_esthil.21.d:0 "Raising Zaamalot as a skeleton dragon, by having thousands of skeletons dig him out of the hole he fell in, and then sacrificing their souls to reanimate him. He's big and scary and knocks over a bunch of stuff when reanimated."
- flavor_esthil.21.a:0 ""
+ flavor_esthil.21.a:0 "I shall ride him into battle!"
+ flavor_esthil.21.b:0 "I shall ride him into battle!"
+ flavor_esthil.21.c:0 "Maybe at a later point."
 
  flavor_esthil.22.t:0 "Lich-Queen of Escann"
  flavor_esthil.22.d:0 "Varina ruling all of Escann with a skeletal, iron fist."
@@ -244,7 +246,7 @@
 
  flavor_esthil.37.t:0 "The War of the Black Tower"
  flavor_esthil.37.d:0 "Varina PoV. Declarations of war coming in from all of Escann, with demands for Varina and her necromancers to surrender themselves for justice. Varina being decried as a would-be Sorcerer-Queen."
- flavor_esthil.37.a:0 "If they label me such, I shall act as one."
+ flavor_esthil.37.a:0 "It begins."
 
  flavor_esthil.38.t:0 "Magisterial Intervention"
  flavor_esthil.38.d:0 "Magisterium sending mages to help against Esthil."
@@ -273,6 +275,27 @@
  flavor_esthil.45.t:0 "Let There be Light"
  flavor_esthil.45.d:0 "Someone emerging with a reforged Calindal, greatly increasing the morale of the anti-Esthil coalition."
  flavor_esthil.45.a:0 "Even more curses!"
+
+ # Necronomics events
+ flavor_esthil.101.t:0 "Toiling Souls Depleted"
+ flavor_esthil.101.d:0 "You ran out of souls to work Deadmines and Reapfields, RIP. Well, you don't allow souls to rest in peace, that's the whole point!"
+ flavor_esthil.101.a:0 "Duly noted."
+ flavor_esthil.101.a:0 "Do not bother me with this in the near future."
+ flavor_esthil.101.a:0 "Never bother me about this again."
+
+ flavor_esthil.102.t:0 "Toiling Souls Depleted"
+
+ flavor_esthil.103.t:0 "Toiling Souls Depleted"
+ flavor_esthil.103.d:0 "You tried to spend more soils than you had, so Aid Construction has been disabled."
+ flavor_esthil.103.a:0 "Duly noted."
+ flavor_esthil.103.a:0 "Do not bother me with this in the near future."
+ flavor_esthil.103.a:0 "Never bother me about this again."
+
+ flavor_esthil.106.t:0 "Toiling Souls Depleted"
+ flavor_esthil.106.d:0 "You tried to spend more soils than you had, so Aid Development has been disabled."
+ flavor_esthil.106.a:0 "Duly noted."
+ flavor_esthil.106.a:0 "Do not bother me with this in the near future."
+ flavor_esthil.106.a:0 "Never bother me about this again."
 
  # Magic Project events
  magic_project_esthil_necronomics.0.t:0 ""
@@ -317,13 +340,13 @@
 
  magic_project_esthil_necronomics.9.t:0 "A Curious Discovery"
  magic_project_esthil_necronomics.9.d:0 "By accident, a necromancer had left a zombie inside of a death ward from the prior experiment ever since... well, ever since that was carried out. However, the zombie actually still had some flesh left on it, despite it having been years, where for most zombies it rots away within months. Necromancers want to experiment with this, since zombies are stronger than skeletons, owing to their flesh. However, due to that flesh they are a liability for field work, but if unrotting zombies can be made, that will likely make much farmwork significantly easier."
- magic_project_esthil_necronomics.9.a:0 "Gotcha."
+ magic_project_esthil_necronomics.9.a:0 "Sorry, haven't thought of options here yet. :("
  magic_project_esthil_necronomics.10.t:0 "Initial successes"
  magic_project_esthil_necronomics.10.d:0 "Multiple Zones of Death set up based on discarded designs from the prior project. After numerous tests, the accidental discovery has been replicated, with zombies left in them decaying much slower than they otherwise would."
- magic_project_esthil_necronomics.10.a:0 "Gotcha."
+ magic_project_esthil_necronomics.10.a:0 "Sorry, haven't thought of options here yet. :("
  magic_project_esthil_necronomics.11.t:0 "Deader than Dead"
  magic_project_esthil_necronomics.11.d:0 "Zombies are already dead, of course. However, something on their bodies seems to still be living and causing their decay. To fix this, a variant of the animate dead spell has been pioneered, which also emits a weak aura of death around the zombie. While the aura could theoretically be used for combat purposes, doing such would result in the soul powering the zombie being consumed almost instantly. However, by leaving the strength of this aura at a very low level, the fraying increase is minimal, while slowing zombie decay to a crawl, and potentially rendering them safe for fieldwork."
- magic_project_esthil_necronomics.11.a:0 "Alright."
+ magic_project_esthil_necronomics.11.a:0 "Sorry, haven't thought of options here yet. :("
  magic_project_esthil_necronomics.12.t:0 "Undecaying Zombies"
  magic_project_esthil_necronomics.12.d:0 "Researchers proudly presenting a zombified - i.e. with fless infact - animal corpse that have been animated with the new spell variant. Under Varina's gaze, they test the undecaying zombified ox against a skeletal variant, with the zombified ox performing better. The strength should be useful in the fields, and now the undecaying nature means that these zombies can be put there without rotting the crops."
  magic_project_esthil_necronomics.12.a:0 "Better fieldwork, yay."
@@ -352,12 +375,12 @@
 
  B54_cmod_necronomics_aid_construction:0 "Aid Construction"
  desc_B54_cmod_necronomics_aid_construction:0 ""
- B54_cmod_necronomics_aid_development_1:0 "Aid Development"
- desc_B54_cmod_necronomics_aid_development_1:0 ""
- B54_cmod_necronomics_aid_development_2:0 "Aid Development"
- desc_B54_cmod_necronomics_aid_development_2:0 ""
- B54_cmod_necronomics_aid_development_3:0 "Aid Development"
- desc_B54_cmod_necronomics_aid_development_3:0 ""
+ B54_pmod_necronomics_aid_development_1:0 "Aid Development"
+ desc_B54_pmod_necronomics_aid_development_1:0 ""
+ B54_pmod_necronomics_aid_development_2:0 "Aid Development"
+ desc_B54_pmod_necronomics_aid_development_2:0 ""
+ B54_pmod_necronomics_aid_development_3:0 "Aid Development"
+ desc_B54_pmod_necronomics_aid_development_3:0 ""
 
  B54_rmod_lichqueen_of_escann_1:0 "Lich Queen of Escann"
  desc_B54_rmod_lichqueen_of_escann_1:0 ""
@@ -434,19 +457,30 @@
  desc_B54_dummymod_morgurax_once_a_day:0 ""
 
  # Custom tooltips
+ B54_tt_varina_1:0 "\n§YVarina§! becomes the ruler of §Y[Root.GetName]§!, and will live to at least the age of §Y100§! unless turned into a general.\n"
+ B54_tt_varina_2:0 "§YPrevents§! Army of the Dead from being cast.\n"
+ B54_tt_varina_3:0 "§Y20%§! of casualties in won battles against non-rebels while solely at war with §YOrcs§! or §YGoblins§! will be turned into §PToiling Souls§!, which can be leveraged after completing the mission §YThe Invaders§!. Purging Orc or Goblin majorities will give §Y15000§! §PToiling Souls§!, while minorities give §Y5000§!."
+
+ B54_tt_lodge_of_necromancers_casualties_boost:0 "\nEach §YLodge of Necromancers§! level of Necromancy will increase the proportion of casualties turned into §PToiling Souls§! by §Y10§!."
+ B54_tt_lodge_of_necromancers_rename:0 "\nThe §YMages§! will now be known as the §YLodge of Necromancers§!."
+
  B54_tt_reduced_research_regulations_augmentation:0 "§YReduced Research Regulations§! will provide §G+10%§! Estate Experience Modifier."
 
  B54_tt_the_invaders:0 "The Orcs and Goblins have been driven beyond the §YWhite Walls§!."
+ B54_tt_min_10000_toiling_souls:0 "\nIf we have less than §Y10000§! (Currently: §Y[Root.var_B54_total_gov_power.GetValue]§!) §PToiling Souls§!:"
 
  unlock_privilege_estate_mages_B54_mistress_of_the_lodge_tt:0 "§YUnlock§! the §YMistress of the Lodge§! privilege for the §Y[Root.GetMagesName]§!.\n"
  unlock_privilege_estate_mages_B54_necrocratic_administration_tt:0 "§YUnlock§! the §YNecrocratic Administration§! privilege for the §Y[Root.GetMagesName]§!.\n"
 
- B54_tt_necronomics_unlock:0 "Enables the §YNecronomics§! Magical Project.\n"
+ B54_tt_faster_purging:0 "§YOrcs§! and §YGoblins§! will be purged twice as fast."
+
+ B54_tt_necronomics_unlock:0 "Unlocks the §YNecronomics§! Magical Project.\n"
 
  B54_tt_magic_project_stage_1_done:0 "Has completed the §Yfirst stage§! of the §YNecronomics§! magic project." # Esthil TODO, final name
  B54_tt_farm_estates_bonus:0 "Every current and future province with §YFarm Estate§! gains the following bonus:"
- B54_tt_reapfields_enabled:0 "Every current and future provinces with both §YFarm Estates§! and a §YMage Tower§! will gain the §YReapfields§! modifier if not already present, costing §R-[Root.var_B54_deadmines_cost.GetValue]§! §PToiling Souls§! per month."
+ B54_tt_reapfields_enabled_1:0 "Every current and future provinces with both §YFarm Estates§! and a §YMage Tower§! will gain the §YReapfields§! modifier if not already present, costing §R-[Root.var_B54_deadmines_cost.GetValue]§! §PToiling Souls§! per month."
  B54_tt_no_gold_flip:0 "Any province producing §YGold§! is exempt from this effect."
+ B54_tt_reapfields_enabled_2:0 "\n\nUnlock the ability to toggle §YReapfields§! modifiers."
 
  B54_tt_weapons_bonus:0 "\nEvery current and future province with a §YWeapons Manufactory§! gains the following bonus:"
  B54_tt_deadmines_enabled:0 "Every current and future provinces with both a §YWeapons Manufactory§! and a §YMage Tower§! will gain the §YDeadmines§! modifier if not already present, costing §R-[Root.var_B54_deadmines_cost.GetValue]§! §PToiling Souls§! per month.\n"
@@ -457,11 +491,14 @@
  B54_tt_a_source_of_power_later:0 "\nThese effects can be achieved at a later point, once the requisite Estate Spell Levels have been achieved."
 
  B54_tt_deadmines_established_1:0 "Every required province gains the following modifiers:"
- B54_tt_deadmines_established_2:0 "Furthermore, required provinces that do not produce a mineable good will change its trade good to either §YIron§! or §YCopper§!."
+ B54_tt_deadmines_established_2:0 "Furthermore, required provinces that do not produce a mineable good will change its trade good to either §YIron§! or §YCopper§!.\n\nEach §YDeadmines§! will cost §R-5§! §PToiling Souls§! per month.\n"
+ B54_tt_deadmines_established_3:0 "Unlock the ability to toggle §YDeadmines§! modifiers."
 
  B54_tt_owns_land_within_white_walls:0 "Own the entirety of the §YWhite Walls§! and the lands they enclose."
  B54_tt_apply_within_white_walls_sans_castanor:0 "The following modifier will be applied to §Yall§! provinces within the §YWhite Walls§!, except for §Y[840.GetName]§! and the §Y[832.GetAreaName]§! area."
  B54_tt_necronomics_death_tax_get:0 "We will now passively gain §Y1§! §PToiling Soul§! per development per month."
+
+ B54_tt_necronomic_theory_inno_discount:0 "Every §Y10§! points of §YInnovativeness§! discounts this cost by §Y100§ Administrative Power."
 
  B54_tt_the_practice_of_necronomics_claims:0 "Own all provinces in the areas of §YBurnoll§!, §YEscerfork§!, §YHumacvord§!, §YMedirleigh§!, and §YThemin§!."
  B54_tt_num_of_deadmines:0 " owned provinces have §YDeadmines§!."
@@ -492,16 +529,28 @@
 
  B54_tt_food_scarcity_project:0 "Once this stage of the magical project has been completed, §YFood Scarcity§! will decrease."
 
+ B54_tt_has_happened:0 "The following has happened:"
+ B54_tt_nobles_revolt:0 "The nobles have revolted!"
+ B54_tt_toiling_souls_unrestricted:0 "§PToiling Souls§! are now gained from §Yall§! won battles against non-rebels."
+ B54_tt_magisterial_expedition_spawned:0 "The §YMagisterial Expedition§! has arrived in §Y[820.GetName]§!."
+
+ B54_tt_floodborn_source_of_power_easier:0 "The level of §YMagical Infrastructure§! required for §YA Source of Power§! has been reduced to §Y2§!."
+
+ B54_tt_rider_of_zaamalot:0 "Turning §YVarina§! into a War Wizard will give her a trait giving §G+20%§! Morale Damage, as well as providing 1 additional point of Shock and Siege."
+
  # Privileges
  estate_mages_B54_mistress_of_the_lodge:0 "Mistress of the Lodge"
  estate_mages_B54_mistress_of_the_lodge_desc:0 "" # ESTHIL TODO
+ estate_mages_B54_mistress_of_the_lodge_tt:0 "So long as §Y[Root.GetMagesName]§! have at least §Y30%§! land share, penalties to Max Absolutism, Global Autonomy, Liberty Desire from Subject Development, and Global Tax Modifier from having low crownland will be offset."
 
  estate_mages_B54_necrocratic_administration_rt:0 "The modifier '§YNecrocratic Administration§!' is removed from all provinces with a §YMage Tower§!."
  estate_mages_B54_necrocratic_administration:0 "Necrocratic Administration"
  estate_mages_B54_necrocratic_administration_desc:0 "" # ESTHIL TODO
 
  # Necronomics gov mechanic
+ B54_gov_reform_the_dead_toil_tt:0 "Enable the §YNecronomics§! government mechanic!
  B54_tt_necronomics_btn_aid_build:0 "Toggle §YAid Construction§!"
+ B54_tt_necronomics_btn_aid_build_effect:0 "While §YAid Construction§! is enabled, subtract §Y1000§! §PToiling Souls§! per 100¤ base cost of constructed buildings."
  B54_tt_necronomics_btn_aid_deadmines:0 "Toggle §YDeadmines§!"
  B54_tt_necronomics_btn_aid_reapfields:0 "Toggle §YReapfields§!"
  B54_tt_necronomics_btn_aid_dev:0 "Toggle §YAid Development§!"
@@ -513,7 +562,20 @@
 
  B54_gui_necronomics_gov_power:0 "[Root.var_B54_total_gov_power.GetValue]"
 
- B54_tt_gov_power:0 "Current §PToiling Souls§! available: §Y[Root.var_B54_total_gov_power.GetValue]§!\nMonthly Change in §PToiling Souls§!: [dyn_loc_B54_gov_power_monthly_change]\n\nMonthly Change Breakdown:[dyn_loc_B54_dev][dyn_loc_B54_deadmines][dyn_loc_B54_reapfields]"
+ B54_tt_gov_power:0 "Current §PToiling Souls§! available: §Y[Root.var_B54_total_gov_power.GetValue]§!\n\n§PToiling Souls§! are gained by purging Orc or Goblins, with majorities providing §Y15000§! and minorities provide §Y5000§!, or by winning battles against non-rebels[dyn_loc_B54_permitted_enemies], where [dyn_loc_B54_up_to][dyn_loc_B54_casualty_proportion] of casualties are turned into §PToiling Souls§!.\n\n[dyn_loc_B54_gov_power]"
+
+ dyn_loc_B54_permitted_enemies_orcs_goblins:0 " while solely at war with §YOrcs§! or §YGoblins§!"
+ dyn_loc_B54_permitted_enemies_free:0 ""
+
+ dyn_loc_B54_up_to_active:0 "up to "
+ dyn_loc_B54_up_to_inactive:0 ""
+
+ dyn_loc_B54_casualty_proportion_50:0 "§Y50%§!"
+ dyn_loc_B54_casualty_proportion_40:0 "§Y40%§!"
+ dyn_loc_B54_casualty_proportion_30:0 "§Y30%§!"
+
+ dyn_loc_B54_gov_power_static:0 "Monthly Change in §PToiling Souls§!: §Y0§!"
+ dyn_loc_B54_gov_power_dynamic:0 "Monthly Change in §PToiling Souls§!: [dyn_loc_B54_gov_power_monthly_change]\n\nMonthly Change Breakdown:[dyn_loc_B54_dev][dyn_loc_B54_deadmines][dyn_loc_B54_reapfields]"
 
  dyn_loc_B54_gov_power_monthly_change_positive:0 "§G+[Root.var_B54_gov_power_monthly_change.GetValue]§!"
  dyn_loc_B54_gov_power_monthly_change_negative:0 "§R[Root.var_B54_gov_power_monthly_change.GetValue]§!"
@@ -535,6 +597,27 @@
  B54_tt_necronomics_btn_more_workers:0 "Direct our Necromancers to raise more slain enemies as workers, increasing the proportion of casualties in won battles going to §PToiling Souls§! by §Y5%§!. (Currently: §Y[Root.var_B54_raise_fraction_gov_power.GetValue]%§!/§Y50%§!)"
  B54_tt_necronomics_btn_more_soldiers:0 "Direct our Necromancers to raise more slain enemies as soldiers, increasing the proportion of casualties in won battles being turned to soldiers by §Y5%§!. (Currently: §Y[Root.var_B54_raise_fraction_manpower.GetValue]%§!/§Y50%§!)"
 
+ B54_tt_aid_construction_cost_1000:0 "§R-1000§! §PToiling Souls§!. (Currently: §Y[From.var_B54_total_gov_power.GetValue]§!)"
+ B54_tt_aid_construction_cost_2000:0 "§R-2000§! §PToiling Souls§!. (Currently: §Y[From.var_B54_total_gov_power.GetValue]§!)"
+ B54_tt_aid_construction_cost_3000:0 "§R-3000§! §PToiling Souls§!. (Currently: §Y[From.var_B54_total_gov_power.GetValue]§!)"
+ B54_tt_aid_construction_cost_4000:0 "§R-4000§! §PToiling Souls§!. (Currently: §Y[From.var_B54_total_gov_power.GetValue]§!)"
+ B54_tt_aid_construction_cost_5000:0 "§R-5000§! §PToiling Souls§!. (Currently: §Y[From.var_B54_total_gov_power.GetValue]§!)"
+ B54_tt_aid_construction_cost_6000:0 "§R-6000§! §PToiling Souls§!. (Currently: §Y[From.var_B54_total_gov_power.GetValue]§!)"
+ B54_tt_aid_construction_cost_8000:0 "§R-8000§! §PToiling Souls§!. (Currently: §Y[From.var_B54_total_gov_power.GetValue]§!)"
+ B54_tt_cost_unaffordable:0 "§RInsufficient§! §PToiling Souls§!. (Currently: §Y[From.var_B54_total_gov_power.GetValue]§!)"
+
+ B54_tt_aid_development_cost:0 "§R-1000§! §PToiling Souls§!. (Currently: §Y[From.Owner.var_B54_total_gov_power.GetValue]§!)"
+
+ B54_tt_enable_aid_development_all_provinces_tt:0 "§YAid Development§! will be applied to all owned provinces."
+ B54_tt_disable_aid_development_all_provinces_tt:0 "§YAid Development§! will be disabled in all owned provinces."
+ B54_tt_not_enough_gov_power_for_aid_development:0 "To enable §YAid Development§!, we need at least §Y1000§! §PToiling Souls§!. (Currently: §Y[From.Owner.var_B54_total_gov_power.GetValue]§!)"
+
+ B54_tt_deadmines_reapfields_disabled_notification:0 "We ran out of §PToiling Souls§!, so all §YDeadmines§! and §YReapfields§! modifiers have been disabled."
+ B54_tt_aid_construction_disabled_notification:0 "We did not have enough §PToiling Souls§! to support §YAid Construction§!, so it has been disabled and the latest construction cancelled."
+ B54_tt_aid_development_disabled_notification:0 "We did not have enough §PToiling Souls§! to support §YAid Development§!, so the saved Monarch Power will be subtracted."
+ B54_tt_disabled_notification_fuck_off_for_10_years:0 "This notification will be disabled for the next §Y10§! years."
+ B54_tt_disabled_notification_fuck_off_forever:0 "This notification will be disabled §Rforever§!."
+
  # Magical Projects
 
  # Variables
@@ -544,9 +627,9 @@
  B54_MAGISTERIAL_EXPEDITION:0 "Magisterial Expedition"
  B54_MAGISTERIAL_EXPEDITION_ADJ:0 "Expeditionary"
 
+ estate_lodge_of_necromancers:0 "Lodge of Necromancers"
 
-
-
+ cb_war_of_the_black_tower:0 "War of the Black Tower"
 
  # OLD
  

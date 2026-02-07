@@ -1704,7 +1704,12 @@ custom_window = {
 
 custom_icon = {
 	name = B54_gui_necronomics_sign_indicator 
-	potential = { always = yes }
+	potential = { 
+		OR = {
+			check_variable = { which = var_B54_gov_power_monthly_change value = 1 }
+			NOT = { check_variable = { which = var_B54_gov_power_monthly_change value = 0 } }
+		}
+	}
 
 	frame = {
 		number = 1
@@ -1736,6 +1741,7 @@ custom_button = {
 		else = {
 			B54_se_enable_aid_construction = yes
 		}
+		custom_tooltip = B54_tt_necronomics_btn_aid_build_effect
 	}
 	
 	tooltip = B54_tt_necronomics_btn_aid_build
@@ -1856,7 +1862,7 @@ custom_window = {
 	name = B54_gui_necronomics_window_soldiers_vs_workers_main
 	potential = {
 		is_or_was_tag = { tag = B54 }
-		# has_cast_undead_army = yes
+		has_cast_undead_army = yes
 	}
 }
 custom_button = {
@@ -1864,7 +1870,7 @@ custom_button = {
 
 	potential = { always = yes }
 
-	trigger = { hidden_trigger = { NOT = { check_variable = { which = var_B54_raise_fraction_gov_power value = 50 } } } }
+	trigger = { hidden_trigger = { check_variable = { which = var_B54_raise_fraction_manpower value = 5 } } }
 
 	effect = {
 		hidden_effect = {
@@ -1880,7 +1886,7 @@ custom_button = {
 
 	potential = { always = yes }
 
-	trigger = { hidden_trigger = { NOT = { check_variable = { which = var_B54_raise_fraction_manpower value = 50 } } } }
+	trigger = { hidden_trigger = { check_variable = { which = var_B54_raise_fraction_gov_power value = 5 } } }
 
 	effect = {
 		hidden_effect = {
@@ -2007,7 +2013,7 @@ custom_window = {
 	name = B54_gui_necronomics_window_soldiers_vs_workers_10_skulls
 	potential = {
 		is_or_was_tag = { tag = B54 }
-		#is_estate_necromancy_level_3 = yes
+		is_estate_necromancy_level_3 = yes
 	}
 }
 custom_icon = {

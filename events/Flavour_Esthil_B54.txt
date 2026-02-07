@@ -486,25 +486,26 @@ country_event = {
 			factor = 100
 		}
 
-		exile_ruler_as = { name = not_gonna_be_used }
-		add_country_modifier = {
-			name = exceptional_willpower_100
-			duration = -1
-		}
 		hidden_effect = {
+			exile_ruler_as = { name = not_gonna_be_used }
+			add_ruler_modifier = {
+				name = exceptional_willpower_100
+				duration = -1
+			}
 			define_powerful_mage = {
 				type = ruler
 				necromancy = 2
 				enchantment = 1
 			}
 			set_ruler_flag = esthil_varina
+			set_country_flag = cannot_cast_undead_army
 		}
 
 		add_stability_or_adm_power = yes
 
-		custom_tooltip = "Explainer for gov power being prepared, and how it depends on estate necromancy levels. Also picks up on purges" # ESTHIL TODO
-
-		# Esthil TODO preventing AotD from being cast, tooltip explaining such.
+		custom_tooltip = B54_tt_varina_1
+		custom_tooltip = B54_tt_varina_2
+		custom_tooltip = B54_tt_varina_3
 	}
 }
 
@@ -613,30 +614,6 @@ country_event = {
 			factor = 100
 		}
 		B54_se_increase_food_scarcity = yes
-		event_target:B54_fleeing_peasant_province_1 = {
-			if = { limit = { base_tax = 2 } add_base_tax = -1 }
-			if = { limit = { base_production = 2 } add_base_production = -1 }
-			if = { limit = { base_manpower = 2 } add_base_manpower = -1 }
-		}
-		event_target:B54_fleeing_peasant_province_2 = {
-			if = { limit = { base_tax = 2 } add_base_tax = -1 }
-			if = { limit = { base_production = 2 } add_base_production = -1 }
-			if = { limit = { base_manpower = 2 } add_base_manpower = -1 }
-		}
-		event_target:B54_fleeing_peasant_province_3 = {
-			if = { limit = { base_tax = 2 } add_base_tax = -1 }
-			if = { limit = { base_production = 2 } add_base_production = -1 }
-			if = { limit = { base_manpower = 2 } add_base_manpower = -1 }
-		}
-		random_known_country = { limit = { has_country_modifier = human_administration capital_scope = { province_group = escann_proper } } 
-			random_owned_province = { add_base_tax = 1 add_base_production = 1 add_base_manpower = 1 }
-		}
-		random_known_country = { limit = { has_country_modifier = human_administration capital_scope = { province_group = escann_proper } } 
-			random_owned_province = { add_base_tax = 1 add_base_production = 1 add_base_manpower = 1 }
-		}
-		random_known_country = { limit = { has_country_modifier = human_administration capital_scope = { province_group = escann_proper } } 
-			random_owned_province = { add_base_tax = 1 add_base_production = 1 add_base_manpower = 1 }
-		}
 	}
 }
 
@@ -824,6 +801,7 @@ country_event = {
 		custom_tooltip = B54_tt_necronomics_death_tax_get
 		hidden_effect = { 
 			set_country_flag = B54_cflag_esthil_necronomics_death_tax_upgrade
+			B54_se_calc_monthly_change = yes
 			country_event = { id = flavor_esthil.18 days = 30 } 
 		}
 	}
@@ -917,7 +895,6 @@ country_event = {
 }
 
 # Zaamalot Rising
-# needs to use allow_war_wizard_after_exile?
 country_event = {
 	id = flavor_esthil.21
 	title = flavor_esthil.21.t
@@ -926,9 +903,11 @@ country_event = {
 	
 	is_triggered_only = yes
 	fire_only_once = yes
+
+	immediate = { hidden_effect = { set_country_flag = B54_cflag_zaamalot_reanimated } }
 	
-	# TODO Esthil tooltip, also wait for balance re: ruler trait
 	option = {
+		trigger = { is_monarch_leader = yes }
 		name = "flavor_esthil.21.a"
 		ai_chance = {
 			factor = 100
@@ -936,6 +915,32 @@ country_event = {
 		castonath_area = {
 			add_devastation = 50
 		}
+		custom_tooltip = B54_tt_rider_of_zaamalot
+		exile_ruler_as = { name = varina_exiled }
+		set_ruler = varina_exiled
+		define_varina_to_war_wizard_esthil_effect = yes
+	}
+	option = {
+		trigger = { NOT = { is_monarch_leader = yes } }
+		name = "flavor_esthil.21.b"
+		ai_chance = {
+			factor = 100
+		}
+		castonath_area = {
+			add_devastation = 50
+		}
+		custom_tooltip = B54_tt_rider_of_zaamalot
+		define_varina_to_war_wizard_esthil_effect = yes
+	}
+	option = {
+		name = "flavor_esthil.21.c"
+		ai_chance = {
+			factor = 100
+		}
+		castonath_area = {
+			add_devastation = 50
+		}
+		custom_tooltip = B54_tt_rider_of_zaamalot
 	}
 }
 
@@ -1100,10 +1105,30 @@ country_event = {
 				}
 				add_treasury = 2500
 				add_manpower = 50
+				set_capital = 826
+				create_unit_forcelimit_percentage = { type = infantry force_limit_percentage  = 0.8 }
+				create_unit_forcelimit_percentage = { type = cavalry force_limit_percentage  = 0.2 }
 			}
-			create_unit_forcelimit_percentage = { type = infantry force_limit_percentage  = 0.8 }
-			create_unit_forcelimit_percentage = { type = cavalry force_limit_percentage  = 0.2 }
-			# Esthil TODO, add forts if not present?
+			823 = {
+				if = { limit = { NOT = { has_fort_building_trigger = yes } }
+					add_latest_building = { builder = B54 fort = yes }
+				}
+			}
+			824 = {
+				if = { limit = { NOT = { has_fort_building_trigger = yes } }
+					add_latest_building = { builder = B54 fort = yes }
+				}
+			}
+			827 = {
+				if = { limit = { NOT = { has_fort_building_trigger = yes } }
+					add_latest_building = { builder = B54 fort = yes }
+				}
+			}
+			875 = {
+				if = { limit = { NOT = { has_fort_building_trigger = yes } }
+					add_latest_building = { builder = B54 fort = yes }
+				}
+			}
 		}
 	}
 }
@@ -1117,6 +1142,30 @@ country_event = {
 	
 	is_triggered_only = yes
 	fire_only_once = yes
+
+	immediate = {
+		if = { 
+			limit = {
+				B37 = {
+					ai = yes
+					NOT = { any_war_enemy_country = { ai = no } }
+					NOT = { any_ally = { ai = no } }
+				}
+
+			}
+			B37 = { 
+				every_war_enemy_country = { white_peace = B37 }
+				join_all_defensive_wars_of = B02
+			}
+		}
+		else = {
+			B02 = {
+				add_manpower = 25
+				create_unit_forcelimit_percentage = { type = infantry force_limit_percentage  = 0.4 }
+				create_unit_forcelimit_percentage = { type = cavalry force_limit_percentage  = 0.1 }
+			}
+		}
+	}
 
 	trigger = {
 	}
@@ -1133,13 +1182,17 @@ country_event = {
 		ai_chance = {
 			factor = 100
 		}
-		B37 = { 
-			every_war_enemy_country = { white_peace = B37 }
-			join_all_defensive_wars_of = B02
+		custom_tooltip = B54_tt_has_happened
+		tooltip = {
+			B37 = { 
+				every_war_enemy_country = { white_peace = B37 }
+				join_all_defensive_wars_of = B02
+			}
 		}
 	}
 
 	option = {
+		name = "flavor_esthil.34.b"
 		trigger = {
 			NOT = {
 				B37 = {
@@ -1149,10 +1202,16 @@ country_event = {
 				}
 			}
 		}
-		B02 = {
-			add_manpower = 25
-			create_unit_forcelimit_percentage = { type = infantry force_limit_percentage  = 0.4 }
-			create_unit_forcelimit_percentage = { type = cavalry force_limit_percentage  = 0.1 }
+		ai_chance = {
+			factor = 100
+		}
+		custom_tooltip = B54_tt_has_happened
+		tooltip = {
+			B02 = {
+				add_manpower = 25
+				create_unit_forcelimit_percentage = { type = infantry force_limit_percentage  = 0.4 }
+				create_unit_forcelimit_percentage = { type = cavalry force_limit_percentage  = 0.1 }
+			}
 		}
 	}
 }
@@ -1166,54 +1225,70 @@ country_event = {
 	
 	is_triggered_only = yes
 	fire_only_once = yes
+
+	immediate = {
+		hidden_effect = { 
+			country_event = { id = flavor_esthil.36 days = 15 } 
+
+			834 = { 
+				if = { limit = { NOT = { has_fort_building_trigger = yes } }
+					add_latest_building = { builder = B54 fort = yes }
+				}
+				change_controller = REB
+				spawn_rebels = { type = noble_rebels size = 3 }
+			}
+
+			if = { limit = { has_country_modifier = B54_cmod_nobles_happy } # Gave the nobles considerable autonomy, so they're stronger.
+				remove_country_modifier = B54_cmod_nobles_happy
+				every_owned_province = { remove_province_modifier = B54_pmod_noble_autonomy_2 } 
+				842 = { spawn_rebels = { type = noble_rebels size = 3 } }
+				844 = { spawn_rebels = { type = noble_rebels size = 3 } }
+				849 = { spawn_rebels = { type = noble_rebels size = 3 } }
+				864 = { spawn_rebels = { type = noble_rebels size = 3 } }
+				858 = { spawn_rebels = { type = noble_rebels size = 3 } }
+			}
+			else_if = { limit = { has_country_modifier = B54_cmod_nobles_angry } # Nobles were angry, but have less power now.
+				remove_country_modifier = B54_cmod_nobles_angry
+				842 = { spawn_rebels = { type = noble_rebels size = 2 } }
+				849 = { spawn_rebels = { type = noble_rebels size = 2 } }
+				858 = { spawn_rebels = { type = noble_rebels size = 2 } }
+			}
+			else = { # Compromise
+				every_owned_province = { remove_province_modifier = B54_pmod_noble_autonomy_1 } 
+				842 = { spawn_rebels = { type = noble_rebels size = 2 } }
+				844 = { spawn_rebels = { type = noble_rebels size = 2 } }
+				849 = { spawn_rebels = { type = noble_rebels size = 2 } }
+				864 = { spawn_rebels = { type = noble_rebels size = 2 } }
+				858 = { spawn_rebels = { type = noble_rebels size = 2 } }
+			}
+
+			868 = { spawn_rebels = { type = noble_rebels size = 2 } }
+			871 = { spawn_rebels = { type = noble_rebels size = 2 } }
+			881 = { spawn_rebels = { type = noble_rebels size = 2 } }
+
+			# Cleanup of noble autonomy flags
+			burnoll_area = { 		clr_province_flag = B54_pflag_invited_claimants_0 clr_province_flag = B54_pflag_invited_claimants_1 clr_province_flag = B54_pflag_invited_claimants_2 }
+			escerfork_area = { 		clr_province_flag = B54_pflag_invited_claimants_0 clr_province_flag = B54_pflag_invited_claimants_1 clr_province_flag = B54_pflag_invited_claimants_2 }
+			humacvord_area = { 		clr_province_flag = B54_pflag_invited_claimants_0 clr_province_flag = B54_pflag_invited_claimants_1 clr_province_flag = B54_pflag_invited_claimants_2 }
+			medirleigh_area = { 	clr_province_flag = B54_pflag_invited_claimants_0 clr_province_flag = B54_pflag_invited_claimants_1 clr_province_flag = B54_pflag_invited_claimants_2 }
+			themin_area = { 		clr_province_flag = B54_pflag_invited_claimants_0 clr_province_flag = B54_pflag_invited_claimants_1 clr_province_flag = B54_pflag_invited_claimants_2 }
+			esshyl_area = { 		clr_province_flag = B54_pflag_invited_claimants_0 clr_province_flag = B54_pflag_invited_claimants_1 clr_province_flag = B54_pflag_invited_claimants_2 }
+			sarwood_area = { 		clr_province_flag = B54_pflag_invited_claimants_0 clr_province_flag = B54_pflag_invited_claimants_1 clr_province_flag = B54_pflag_invited_claimants_2 }
+			clouded_wood_area = { 	clr_province_flag = B54_pflag_invited_claimants_0 clr_province_flag = B54_pflag_invited_claimants_1 clr_province_flag = B54_pflag_invited_claimants_2 }
+			nortessord_area = { 	clr_province_flag = B54_pflag_invited_claimants_0 clr_province_flag = B54_pflag_invited_claimants_1 clr_province_flag = B54_pflag_invited_claimants_2 }
+			861 = { 				clr_province_flag = B54_pflag_invited_claimants_0 clr_province_flag = B54_pflag_invited_claimants_1 clr_province_flag = B54_pflag_invited_claimants_2 }
+		}
+
+	}
 	
 	option = {
 		name = "flavor_esthil.35.a"
 		ai_chance = {
 			factor = 100
 		}
-		# Esthil TODO
-		hidden_effect = { 
-			country_event = { id = flavor_esthil.36 days = 15 } 
+		custom_tooltip = B54_tt_nobles_revolt
 
-			# Still need to remove noble autonomy modifiers, plus them strenghtening rebels.
-
-			# Cleanup of noble autonomy flags
-			burnoll_area = { clr_province_flag = B54_pflag_invited_claimants_0 }
-			escerfork_area = { clr_province_flag = B54_pflag_invited_claimants_0 }
-			humacvord_area = { clr_province_flag = B54_pflag_invited_claimants_0 }
-			medirleigh_area = { clr_province_flag = B54_pflag_invited_claimants_0 }
-			themin_area = { clr_province_flag = B54_pflag_invited_claimants_0 }
-			esshyl_area = { clr_province_flag = B54_pflag_invited_claimants_0 }
-			sarwood_area = { clr_province_flag = B54_pflag_invited_claimants_0 }
-			clouded_wood_area = { clr_province_flag = B54_pflag_invited_claimants_0 }
-			nortessord_area = { clr_province_flag = B54_pflag_invited_claimants_0 }
-			861 = { clr_province_flag = B54_pflag_invited_claimants_0 }
-
-			burnoll_area = { clr_province_flag = B54_pflag_invited_claimants_1 }
-			escerfork_area = { clr_province_flag = B54_pflag_invited_claimants_1 }
-			humacvord_area = { clr_province_flag = B54_pflag_invited_claimants_1 }
-			medirleigh_area = { clr_province_flag = B54_pflag_invited_claimants_1 }
-			themin_area = { clr_province_flag = B54_pflag_invited_claimants_1 }
-			esshyl_area = { clr_province_flag = B54_pflag_invited_claimants_1 }
-			sarwood_area = { clr_province_flag = B54_pflag_invited_claimants_1 }
-			clouded_wood_area = { clr_province_flag = B54_pflag_invited_claimants_1 }
-			nortessord_area = { clr_province_flag = B54_pflag_invited_claimants_1 }
-			861 = { clr_province_flag = B54_pflag_invited_claimants_1 }
-
-			burnoll_area = { clr_province_flag = B54_pflag_invited_claimants_2 }
-			escerfork_area = { clr_province_flag = B54_pflag_invited_claimants_2 }
-			humacvord_area = { clr_province_flag = B54_pflag_invited_claimants_2 }
-			medirleigh_area = { clr_province_flag = B54_pflag_invited_claimants_2 }
-			themin_area = { clr_province_flag = B54_pflag_invited_claimants_2 }
-			esshyl_area = { clr_province_flag = B54_pflag_invited_claimants_2 }
-			sarwood_area = { clr_province_flag = B54_pflag_invited_claimants_2 }
-			clouded_wood_area = { clr_province_flag = B54_pflag_invited_claimants_2 }
-			nortessord_area = { clr_province_flag = B54_pflag_invited_claimants_2 }
-			861 = { clr_province_flag = B54_pflag_invited_claimants_2 }
-		}
-
-
+		add_estate_loyalty = { estate = estate_nobles loyalty = -100 }
 	}
 }
 
@@ -1238,6 +1313,11 @@ country_event = {
 		increase_witch_king_points_large = yes
 		increase_witch_king_points_large = yes
 
+		865 = { 
+			change_controller = REB 
+			spawn_rebels = { type = noble_rebels size = 2 }
+		}
+
 		hidden_effect = { country_event = { id = flavor_esthil.37 days = 7 } }
 	}
 }
@@ -1251,16 +1331,35 @@ country_event = {
 	
 	is_triggered_only = yes
 	fire_only_once = yes
+
+	immediate = {
+		every_known_country = { limit = { capital_scope = { province_group = escann_proper } }
+			if = { limit = { ai = yes NOT = { war_with = ROOT } is_subject = no }
+				every_war_enemy_country = { white_peace = PREV }
+				declare_war_with_cb = {
+					who = ROOT
+					casus_belli = cb_war_of_the_black_tower
+				}
+			}
+			else = {
+				add_casus_belli = { target = B54 type = cb_war_of_the_black_tower months = 240 }
+			}
+		}
+	}
 	
 	option = {
 		name = "flavor_esthil.37.a"
 		ai_chance = {
 			factor = 100
 		}
-		# Esthil TODO
+
+		custom_tooltip = B54_tt_toiling_souls_unrestricted
+		hidden_effect = { set_country_flag = B54_cflag_unrestricted_toiling_souls }
+
 		hidden_effect = {
 			country_event = { id = flavor_esthil.38 days = 30 }
 			country_event = { id = flavor_esthil.40 days = 60 }
+			country_event = { id = flavor_esthil.45 days = 120 }
 		}
 	}
 }
@@ -1341,7 +1440,26 @@ country_event = {
 	fire_only_once = yes
 	
 	immediate = {
-		hidden_effect = { B20 = { override_country_name = B54_MAGISTERIAL_EXPEDITION } }
+		hidden_effect = { 
+			820 = { 
+				cede_province = B20 
+				if = { limit = { NOT = { has_fort_building_trigger = yes } }
+					add_latest_building = { builder = B54 fort = yes }
+				}
+			}
+			B20 = { 
+				override_country_name = B54_MAGISTERIAL_EXPEDITION 
+				create_unit_forcelimit_percentage = { type = infantry force_limit_percentage  = 0.8 }
+				create_unit_forcelimit_percentage = { type = cavalry force_limit_percentage  = 0.2 }
+				define_war_wizard = { level = 3 }
+				while = { limit = { NOT = { mil_tech = ROOT } }
+					add_mil_tech = 1
+				}
+				add_country_modifier = { name = B54_cmod_magisterial_expedition duration = -1 }
+				add_treasury = 2500
+				add_manpower = 50				
+			} 
+		}
 	}
 
 	option = {
@@ -1349,12 +1467,7 @@ country_event = {
 		ai_chance = {
 			factor = 100
 		}
-		# Esthil TODO, revive Iron Scepter and use it as a dummy province
-		B20 = {
-			create_unit_forcelimit_percentage = { type = infantry force_limit_percentage  = 0.8 }
-			create_unit_forcelimit_percentage = { type = cavalry force_limit_percentage  = 0.2 }
-			define_war_wizard = { level = 3 }
-		}
+		custom_tooltip = B54_tt_magisterial_expedition_spawned
 	}
 }
 
@@ -1531,10 +1644,9 @@ country_event = {
 					grant_independence = yes 
 					declare_war_with_cb = {
 						who = ROOT
-						casus_belli = cb_evil_ruler
+						casus_belli = cb_war_of_the_black_tower
 					}
 				}
-
 			}
 		}
 		else_if = { limit = { 817 = { owner = { OR = { tag = ROOT ai = no } } } }
@@ -1548,12 +1660,12 @@ country_event = {
 				}
 				declare_war_with_cb = {
 					who = ROOT
-					casus_belli = cb_evil_ruler
+					casus_belli = cb_war_of_the_black_tower
 				}
 			}
 		}
 		every_enemy_country = { 
-			add_country_modifier = { name = B54_cmod_the_gleaming_blade duration = 3650 }
+			add_country_modifier = { name = B54_cmod_the_gleaming_blade duration = 7300 }
 		}
 		swap_non_generic_missions = yes
 		hidden_effect = {
@@ -1578,34 +1690,12 @@ country_event = {
 		ai_chance = {
 			factor = 100
 		}
-		# Esthil TODO
+		custom_tooltip = B54_tt_floodborn_source_of_power_easier
+		hidden_effect = { set_country_flag = B54_cflag_floodborn_source_of_power_easier }
 	}
 }
 
 ## Necronomics events
-# Hidden monthly pulse event.
-country_event = {
-	id = flavor_esthil.100
-	title = flavor_esthil.100.t
-	desc = flavor_esthil.100.d
-	picture = BIG_BOOK_eventPicture
-	
-	is_triggered_only = yes
-	hidden = yes
-
-	trigger = {
-		is_or_was_tag = { tag = B54 }
-		has_reform = B54_gov_reform_the_dead_toil
-	}
-	
-	option = {
-		name = "flavor_esthil.100.a"
-		ai_chance = {
-			factor = 100
-		}
-		B54_se_monthly_effect = yes
-	}
-}
 
 # Ran out of gov power, turn off Deadmines and Reapfields.
 country_event = {
@@ -1615,18 +1705,40 @@ country_event = {
 	picture = BIG_BOOK_eventPicture
 	
 	is_triggered_only = yes
+
+	trigger = { NOT = { has_country_modifier = B54_dummymod_deadmines_reapfields_event_disabled } }
 	
-	# Notification. "Alright", "Don't tell me again for X years" (10?), or "Never tell me again".
 	option = {
 		name = "flavor_esthil.101.a"
 		ai_chance = {
 			factor = 100
 		}
-		custom_tooltip = "All Reapfields and Deadmines have been deactivated." # ESTHIL TODO
+		custom_tooltip = B54_tt_deadmines_reapfields_disabled_notification
+	}
+
+	option = {
+		name = "flavor_esthil.101.a"
+		ai_chance = {
+			factor = 100
+		}
+		custom_tooltip = B54_tt_deadmines_reapfields_disabled_notification
+		custom_tooltip = B54_tt_disabled_notification_fuck_off_for_10_years
+		hidden_effect = { add_country_modifier = { name = B54_dummymod_deadmines_reapfields_event_disabled duration = 3650 } }
+	}
+
+	option = {
+		name = "flavor_esthil.101.a"
+		ai_chance = {
+			factor = 100
+		}
+		custom_tooltip = B54_tt_deadmines_reapfields_disabled_notification
+		custom_tooltip = B54_tt_disabled_notification_fuck_off_forever
+		hidden_effect = { add_country_modifier = { name = B54_dummymod_deadmines_reapfields_event_disabled duration = -1 } }
+
 	}
 }
 
-# Tried Aid Construction, had too little gov power.
+# Aid Construction
 country_event = {
 	id = flavor_esthil.102
 	title = flavor_esthil.102.t
@@ -1634,10 +1746,11 @@ country_event = {
 	picture = BIG_BOOK_eventPicture
 	
 	is_triggered_only = yes
-	
+	hidden = yes
+
 	immediate = {
 		hidden_effect = {
-			# ESTHIL TODO, turn off everything
+			hidden_effect = { B54_se_disable_aid_construction = yes }
 		}
 	}
 
@@ -1646,6 +1759,100 @@ country_event = {
 		ai_chance = {
 			factor = 100
 		}
-		custom_tooltip = "Not enough gov power for that." # ESTHIL TODO
+		country_event = { id = flavor_esthil.103 }
+	}
+}
+country_event = {
+	id = flavor_esthil.103
+	title = flavor_esthil.103.t
+	desc = flavor_esthil.103.d
+	picture = BIG_BOOK_eventPicture
+	
+	is_triggered_only = yes
+	trigger = { NOT = { has_country_modifier = B54_dummymod_aid_construction_event_disabled } }
+	
+	option = {
+		name = "flavor_esthil.103.a"
+		ai_chance = {
+			factor = 100
+		}
+		custom_tooltip = B54_tt_aid_construction_disabled_notification
+	}
+
+	option = {
+		name = "flavor_esthil.103.a"
+		ai_chance = {
+			factor = 100
+		}
+		custom_tooltip = B54_tt_aid_construction_disabled_notification
+		custom_tooltip = B54_tt_disabled_notification_fuck_off_for_10_years
+		hidden_effect = { add_country_modifier = { name = B54_dummymod_aid_construction_event_disabled duration = 3650 } }
+	}
+
+	option = {
+		name = "flavor_esthil.103.a"
+		ai_chance = {
+			factor = 100
+		}
+		custom_tooltip = B54_tt_aid_construction_disabled_notification
+		custom_tooltip = B54_tt_disabled_notification_fuck_off_forever
+		hidden_effect = { add_country_modifier = { name = B54_dummymod_aid_construction_event_disabled duration = -1 } }
+
+	}
+}
+province_event = {
+	id = flavor_esthil.104
+	title = flavor_esthil.104.t
+	desc = flavor_esthil.104.d
+	picture = BIG_BOOK_eventPicture
+	
+	is_triggered_only = yes
+	hidden = yes
+	
+	option = {
+		name = "flavor_esthil.104.a"
+		ai_chance = {
+			factor = 100
+		}
+		cancel_construction = yes
+	}
+}
+
+# Aid Development
+country_event = {
+	id = flavor_esthil.106
+	title = flavor_esthil.106.t
+	desc = flavor_esthil.106.d
+	picture = BIG_BOOK_eventPicture
+	
+	is_triggered_only = yes
+	trigger = { NOT = { has_country_modifier = B54_dummymod_aid_development_event_disabled } }
+	
+	option = {
+		name = "flavor_esthil.106.a"
+		ai_chance = {
+			factor = 100
+		}
+		custom_tooltip = B54_tt_aid_development_disabled_notification
+	}
+
+	option = {
+		name = "flavor_esthil.106.a"
+		ai_chance = {
+			factor = 100
+		}
+		custom_tooltip = B54_tt_aid_development_disabled_notification
+		custom_tooltip = B54_tt_disabled_notification_fuck_off_for_10_years
+		hidden_effect = { add_country_modifier = { name = B54_dummymod_aid_development_event_disabled duration = 3650 } }
+	}
+
+	option = {
+		name = "flavor_esthil.106.a"
+		ai_chance = {
+			factor = 100
+		}
+		custom_tooltip = B54_tt_aid_development_disabled_notification
+		custom_tooltip = B54_tt_disabled_notification_fuck_off_forever
+		hidden_effect = { add_country_modifier = { name = B54_dummymod_aid_development_event_disabled duration = -1 } }
 	}
 }

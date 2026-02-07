@@ -525,10 +525,7 @@ estate_mages_magocratic_administration = {
 	# might be better to use a flag-based approach. 
 	is_valid = {
 		NOT = { religion = gods_of_the_taychend religion = oren_nayiru }
-		NOT = {
-			is_or_was_tag = { tag = B54 }
-			mission_completed = B54_mission_breaking_new_ground
-		}
+		NOT = { AND = { is_or_was_tag = { tag = B54 } mission_completed = B54_mission_necrocrats } }
 	}
 	benefits = { governing_capacity = 100 }
 	penalties = { nobles_loyalty_modifier = -0.05 uppercastes_loyalty_modifier = -0.05 }
@@ -685,10 +682,7 @@ estate_mages_development_of_mage_towers = {
 	# disable the privilege future, then it might be better to check for a country flag rather than tags. 
 	is_valid = { 
 		NOT = { tag = I02 } 
-		NOT = {
-			is_or_was_tag = { tag = B54 }
-			mission_completed = B54_mission_breaking_new_ground
-		}
+		NOT = { AND = { is_or_was_tag = { tag = B54 } mission_completed = B54_mission_necrocrats } }
 	}
 
 	on_granted = {
@@ -1751,6 +1745,10 @@ estate_mages_B54_mistress_of_the_lodge = {
 				NOT = { is_estate_necromancy_level_1_minimum = yes }
 			}
 		}
+	}
+
+	on_granted = {
+		custom_tooltip = estate_mages_B54_mistress_of_the_lodge_tt
 	}
 
 	conditional_modifier = {
