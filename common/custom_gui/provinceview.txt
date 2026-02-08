@@ -2911,3 +2911,22 @@ custom_button = {
 		}
 	}
 }
+
+custom_button = {
+	name = L40_expand_gacha_button
+	tooltip = EXPAND_GACHA_TT
+	potential = {
+		owned_by = FROM
+		FROM = { at_least_magic_project_level = { project = gacha_project_1 level = 2 } }
+		has_unlocked_gacha_region = no
+	}
+	trigger = {
+		has_building = mage_tower
+		development = 20
+		FROM = { has_mana = { amount = 10 } }
+	}
+	effect = {
+		FROM = { change_mana = { amount = -10 } }
+		#unlock gacha region
+	}
+}

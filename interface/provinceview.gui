@@ -2897,6 +2897,12 @@ guiTypes = {
 					position = { x = 22 y = 221 }
 					scripted = yes
 				}
+				guiButtonType = {
+					name = "L40_expand_gacha_button"
+					quadTextureSprite = "ward_conduit_button"
+					position = { x = 22 y = 221 }
+					scripted = yes
+				}
 			}
 			### END Province UI
 
@@ -3421,6 +3427,12 @@ guiTypes = {
 					position = { x = 214 y = 26 }
 					scripted = yes
 				}
+				guiButtonType = {
+					name = "L40_expand_gacha_button"
+					quadTextureSprite = "ward_conduit_button"
+					position = { x = 214 y = 26 }
+					scripted = yes
+				}
 			}
 
 			#### GREAT PROJECTS WINDOW
@@ -3643,6 +3655,12 @@ guiTypes = {
 					}
 					guiButtonType = {
 						name = "mechanim_ward_conduit_button"
+						quadTextureSprite = "ward_conduit_button"
+						position = { x = 214 y = 26 }
+						scripted = yes
+					}
+					guiButtonType = {
+						name = "L40_expand_gacha_button"
 						quadTextureSprite = "ward_conduit_button"
 						position = { x = 214 y = 26 }
 						scripted = yes

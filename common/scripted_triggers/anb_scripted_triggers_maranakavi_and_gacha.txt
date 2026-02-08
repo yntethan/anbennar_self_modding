@@ -13,3 +13,7 @@ in_nakavi = {
 		has_government_attribute = part_of_the_nakavi
 	}
 }
+
+has_unlocked_gacha_region = {
+	#has unlocked gacha region check
+}

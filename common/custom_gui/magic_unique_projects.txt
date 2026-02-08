@@ -1144,11 +1144,20 @@ custom_button = {
 	# potential = { } # Optional
 	trigger = { 
 		can_upgrade_project = { 
-			project = gacha_project_1 
+			project = gacha_project_1
+			school = divination
 		} 
 		tag = L40
 	}
-	effect = { start_magic_project = { project = gacha_project_1 } }
+	effect = { 
+		start_magic_project = { 
+			project = gacha_project_1
+			school = divination
+			event_1 = flavour_maranakavi.77711
+			event_2 = flavour_maranakavi.77721
+			event_3 = flavour_maranakavi.77731
+		} 
+	}
 	tooltip = gacha_project_1.desc
 }
 # Progressbar 1

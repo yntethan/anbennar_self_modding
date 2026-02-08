@@ -524,6 +524,9 @@ magic_advancement_abort_all_effect = { #Indiscriminate. Assumes nothing about yo
 
 		#Black Herd
 		clr_country_flag = black_herd_project_1_project
+
+		#Maranakavi
+		clr_country_flag = gacha_project_1_project
 	}
 }
 magic_advancement_clr_type_flags = {
@@ -780,6 +783,9 @@ calc_completed_magic_projects = { #Non-unique
 		change_variable = { magic_projects_completed = 1 }
 	}
 	if = { limit = { at_least_magic_project_level = { project = great_storm_project_1 level = 3 } } #Great Storm
+		change_variable = { magic_projects_completed = 1 }
+	}
+	if = { limit = { at_least_magic_project_level = { project = gacha_project_1 level = 3 } } #Maranakavi
 		change_variable = { magic_projects_completed = 1 }
 	}
 }

@@ -8728,3 +8728,78 @@ country_event = {
 		}
 	}
 }
+
+#MARANAKAVI GACHA PROJECT
+
+namespace = magic_project_gacha_project_1
+
+country_event = { 
+	id = magic_project_gacha_project_1.0
+	title = magic_project_gacha_project_1.0.t
+	desc = magic_project_gacha_project_1.0.d
+	picture = SPY_eventPicture
+	is_triggered_only = yes
+	hidden = yes
+	
+	option = {
+		name = magic_project_gacha_project_1.0.a
+
+		if = {
+			limit = { has_country_flag = magic_project_completed_flag }
+			country_event = {
+				id = magic_project_gacha_project_1.1
+			}
+		}
+		else_if = {
+			limit = { check_variable = { current_experience_percent = 33 } NOT = { has_country_flag = magic_project_first_event_happened } }
+			set_country_flag = magic_project_first_event_happened
+			if = { 
+				limit = { exactly_magic_project_level = { project = gacha_project_1 level = 0 } }
+				country_event = { id = flavour_maranakavi.77712 }
+			}
+			else_if = {
+				limit = { exactly_magic_project_level = { project = gacha_project_1 level = 1 } }
+				country_event = { id = flavour_maranakavi.77722 }
+			}
+			else = { country_event = { id = flavour_maranakavi.77732 } }
+		}
+		else_if = {
+			limit = { check_variable = { current_experience_percent = 66 } NOT = { has_country_flag = magic_project_second_event_happened } }
+			set_country_flag = magic_project_second_event_happened
+			if = {
+				limit = { exactly_magic_project_level = { project = gacha_project_1 level = 0 } }
+				country_event = { id = flavour_maranakavi.77713 }
+			}
+			else_if = {
+				limit = { exactly_magic_project_level = { project = gacha_project_1 level = 1 } }
+				country_event = { id = flavour_maranakavi.77723 }
+			}
+			else = { country_event = { id = flavour_maranakavi.77733 } }
+		}
+	}
+}
+
+country_event = {
+	id = magic_project_gacha_project_1.1
+	title = magic_project_gacha_project_1.1.t
+	desc = magic_project_gacha_project_1.1.d
+	picture = SPY_eventPicture
+	is_triggered_only = yes
+	hidden = yes
+	
+	option = {
+		name = magic_project_gacha_project_1.1.a
+		if = {
+			limit = { at_least_magic_project_level = { project = gacha_project_1 level = 3 } }
+			country_event = { id = flavour_gacha.77734 }
+		}
+		else_if = {
+			limit = { at_least_magic_project_level = { project = gacha_project_1 level = 2 } }
+			country_event = { id = flavour_gacha.77724 }
+		}
+		else_if = {
+			limit = { at_least_magic_project_level = { project = gacha_project_1 level = 1 } }
+			country_event = { id = flavour_gacha.77714 }
+		}
+	}
+}

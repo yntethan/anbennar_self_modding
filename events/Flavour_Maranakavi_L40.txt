@@ -949,3 +949,185 @@ country_event = {
 		#REVOLUTION
 	}
 }
+
+#GACHA STUFF BELOW
+
+#Begin planning!
+country_event = {
+	id = flavour_maranakavi.77711
+	title = flavour_maranakavi.77711.t
+	desc = flavour_maranakavi.77711.d
+	picture = CROSSROAD_eventPicture
+	
+	is_triggered_only = yes
+
+	option = {
+		name = flavour_maranakavi.77711.a
+
+	}
+}
+
+#Choose a construction spot!
+country_event = {
+	id = flavour_maranakavi.77712
+	title = flavour_maranakavi.77712.t
+	desc = flavour_maranakavi.77712.d
+	picture = CROSSROAD_eventPicture
+	
+	is_triggered_only = yes
+
+	option = {
+		name = flavour_maranakavi.77712.a
+
+	}
+}
+
+#What do we do with the bodies?
+country_event = {
+	id = flavour_maranakavi.77713
+	title = flavour_maranakavi.77713.t
+	desc = flavour_maranakavi.77713.d
+	picture = CROSSROAD_eventPicture
+	
+	is_triggered_only = yes
+
+	option = {
+		name = flavour_maranakavi.77713.a
+
+	}
+}
+
+#Done! Stage 1!
+country_event = {
+	id = flavour_maranakavi.77714
+	title = flavour_maranakavi.77714.t
+	desc = flavour_maranakavi.77714.d
+	picture = CROSSROAD_eventPicture
+	
+	is_triggered_only = yes
+
+	option = {
+		name = flavour_maranakavi.77714.a
+
+	}
+}
+
+#Safety first, or maximum power?!
+country_event = {
+	id = flavour_maranakavi.77721
+	title = flavour_maranakavi.77721.t
+	desc = flavour_maranakavi.77721.d
+	picture = CROSSROAD_eventPicture
+	
+	is_triggered_only = yes
+
+	option = {
+		name = flavour_maranakavi.77721.a
+
+	}
+}
+
+#Other Kizynakavi aren't as into this as we thought!
+country_event = {
+	id = flavour_maranakavi.77722
+	title = flavour_maranakavi.77722.t
+	desc = flavour_maranakavi.77722.d
+	picture = CROSSROAD_eventPicture
+	
+	is_triggered_only = yes
+
+	option = {
+		name = flavour_maranakavi.77722.a
+
+	}
+}
+
+#Fuck! Too much power!
+country_event = {
+	id = flavour_maranakavi.77723
+	title = flavour_maranakavi.77723.t
+	desc = flavour_maranakavi.77723.d
+	picture = CROSSROAD_eventPicture
+	
+	is_triggered_only = yes
+
+	option = {
+		name = flavour_maranakavi.77723.a
+
+	}
+}
+
+#Done! Stage 2!
+country_event = {
+	id = flavour_maranakavi.77724
+	title = flavour_maranakavi.77724.t
+	desc = flavour_maranakavi.77724.d
+	picture = CROSSROAD_eventPicture
+	
+	is_triggered_only = yes
+
+	option = {
+		name = flavour_maranakavi.77724.a
+
+	}
+}
+
+#Begin stormwatching!
+country_event = {
+	id = flavour_maranakavi.77731
+	title = flavour_maranakavi.77731.t
+	desc = flavour_maranakavi.77731.d
+	picture = CROSSROAD_eventPicture
+	
+	is_triggered_only = yes
+
+	option = {
+		name = flavour_maranakavi.77731.a
+
+	}
+}
+
+#Initial success in harvesting the storms!
+country_event = {
+	id = flavour_maranakavi.77732
+	title = flavour_maranakavi.77732.t
+	desc = flavour_maranakavi.77732.d
+	picture = CROSSROAD_eventPicture
+	
+	is_triggered_only = yes
+
+	option = {
+		name = flavour_maranakavi.77732.a
+
+	}
+}
+
+#Invest in storm harvesting! Give lightning rods to our workshops, our ships, or our armies! Now that group can use luck magic more safely!
+country_event = {
+	id = flavour_maranakavi.77733
+	title = flavour_maranakavi.77733.t
+	desc = flavour_maranakavi.77733.d
+	picture = CROSSROAD_eventPicture
+	
+	is_triggered_only = yes
+
+	option = {
+		name = flavour_maranakavi.77733.a
+
+	}
+}
+
+#Done! Stage 3!
+country_event = {
+	id = flavour_maranakavi.77734
+	title = flavour_maranakavi.77734.t
+	desc = flavour_maranakavi.77734.d
+	picture = CROSSROAD_eventPicture
+	
+	is_triggered_only = yes
+
+	option = {
+		name = flavour_maranakavi.77734.a
+
+	}
+}
