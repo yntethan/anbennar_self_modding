@@ -1332,3 +1332,10 @@ black_herd_project_1_lookahead: "We will search for our elders lost knowledge an
 black_herd_project_1.name: "Markhentakruan"
 black_herd_project_1_level: "Markhentakruan Progress"
 advancing_black_herd_project_1_tt: "The [This.GetMagesName] are progressing the §YMarkhentakruan§! Magical Project"
+
+ #Gacha Loc
+ gacha_project_1.desc:0 "§YThe Wheel§!\n§gWho we are is who we are to other people.\n\nNothing can be brought beyond the grave - all that remains are what others remember. In that sense, once we are gone, we lose all control over the person we used to be. This is terrifying, but brings with it untold opportunity. If memories equate to personhood, could the person not be reconstructed from memory alone, preserving their abilities and knowledge for generations to come?\n\nWould they still, truly, be dead? Is this not just some gross perversion of necromantic power, gleaned through a different lens?\n\nUseless philosophising, I say! The ethics can be discussed later! This doer shall not be outdone!§!"
+ gacha_project_1:0 "The Wheel"
+ gacha_project_1_lookahead:0 "Come on... come on... spin spin spin... damn it! Again!"
+ gacha_project_1.name: "The Wheel"
+ gacha_project_1_level: "The Wheel Progress"
