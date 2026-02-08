@@ -993,3 +993,102 @@ grant_legend = {
 	}
 	play_sound = become_papal_controller
 }
+
+unlock_gacha_region = {
+	if = {
+		limit = { superregion = fangaula_superregion }
+		owner = { set_country_flag = unlocked_fangaula_gacha }
+	}
+	else_if = {
+		limit = { region = horashesh_region }
+		owner = { set_country_flag = unlocked_horashesh_gacha }
+	}
+	else_if = {
+		limit = { superregion = taneyas_superregion }
+		owner = { set_country_flag = unlocked_taneyas_gacha }
+	}
+	else_if = {
+		limit = { region = shadow_swamp_region }
+		owner = { set_country_flag = unlocked_shadowswamp_gacha }
+	}
+	else_if = {
+		limit = { superregion = north_salahad_superregion }
+		owner = { set_country_flag = unlocked_northsalahad_gacha }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				region = denibari_region
+				region = yetefesefi_region
+				region = telekenid_region
+				region = dreksaret_region
+			}
+		}
+		owner = { set_country_flag = unlocked_mengi_gacha }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				region = gol_region
+				region = khetapera_region
+			}
+		}
+		owner = { set_country_flag = unlocked_uppersorrow_gacha }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				region = gazraak_region
+				region = far_salahad_region
+				region = far_bulwar_region
+			}
+		}
+		owner = { set_country_flag = unlocked_eastsalahad_gacha }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				region = bulwar_proper_region
+				region = harpy_hills_region
+				region = bahar_region
+				region = ourdia_region
+			}
+		}
+		owner = { set_country_flag = unlocked_bulwar_gacha }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				AND = {
+					superregion = escann_superregion
+					NOT = { region = ourdia_region }
+				}
+				region = forlorn_vale_region
+			}
+		}
+		owner = { set_country_flag = unlocked_escann_gacha }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				superregion = djinnakah_superregion 
+				region = ishyamtumu_region
+				region = bamaliwuni_region
+			}
+		}
+		owner = { set_country_flag = unlocked_djinnwarosa_gacha }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				AND = {
+					superregion = western_cannor_superregion
+					NOT = { region = dragon_coast_region }
+					NOT = { region = forlorn_vale_region }
+					NOT = { region = alenic_frontier_region }
+				}
+			}
+		}
+		owner = { set_country_flag = unlocked_anbennar_gacha }
+	}
+}

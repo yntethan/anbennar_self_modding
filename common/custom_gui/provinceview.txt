@@ -2927,6 +2927,7 @@ custom_button = {
 	}
 	effect = {
 		FROM = { change_mana = { amount = -10 } }
-		#unlock gacha region
+		custom_tooltip = unlock_gacha_region_tt
+		hidden_effect = { unlock_gacha_region = yes }
 	}
 }
