@@ -1246,13 +1246,14 @@ country_event = {
 	immediate = {
 		hidden_effect = { 
 			country_event = { id = flavor_esthil.36 days = 15 } 
-
+			
 			834 = { 
 				if = { limit = { NOT = { has_fort_building_trigger = yes } }
 					add_latest_building = { builder = B54 fort = yes }
 				}
 				change_controller = REB
 				spawn_rebels = { type = noble_rebels size = 3 }
+				remove_province_modifier = B54_pmod_sapphire_eye_hq
 			}
 
 			if = { limit = { has_country_modifier = B54_cmod_nobles_happy } # Gave the nobles considerable autonomy, so they're stronger.
@@ -1306,6 +1307,7 @@ country_event = {
 		custom_tooltip = B54_tt_nobles_revolt
 
 		add_estate_loyalty = { estate = estate_nobles loyalty = -100 }
+		tooltip = { 834 = { remove_province_modifier = B54_pmod_sapphire_eye_hq } }
 	}
 }
 
