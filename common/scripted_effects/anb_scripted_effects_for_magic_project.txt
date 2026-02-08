@@ -266,6 +266,10 @@ kill_a_lich_effect = {
 		change_dip = -6
 		change_mil = -6
 
+		if = { limit = { tag = B54 has_country_flag = esthil_varina_lich }
+			B54_se_brick_MT = yes			
+		}
+
 		hidden_effect = { 
 			country_event = { id = magic_project_lichdom.13 days = 1 } 
 			if = {

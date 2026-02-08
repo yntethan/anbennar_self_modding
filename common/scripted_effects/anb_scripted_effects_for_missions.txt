@@ -22108,3 +22108,44 @@ B54_se_on_battle_won = {
 		}
 	}
 }
+
+# Country scope, brick the MT
+B54_se_brick_MT = {
+	custom_tooltip = B54_tt_brick_MT
+	hidden_effect = {
+		complete_mission = B54_mission_gather_canrecs_texts
+		complete_mission = B54_mission_lodge_of_necromancers
+		complete_mission = B54_mission_in_morgurax_footsteps
+		complete_mission = B54_mission_a_source_of_power
+		complete_mission = B54_mission_the_invaders
+		complete_mission = B54_mission_breaking_new_ground
+		complete_mission = B54_mission_necrocrats
+		complete_mission = B54_mission_reapfields
+		complete_mission = B54_mission_the_eastern_tower
+		complete_mission = B54_mission_the_esthil_academy_of_magic
+		complete_mission = B54_mission_the_castonath_academy
+		complete_mission = B54_mission_castonath_restored
+		complete_mission = B54_mission_necronomic_theory
+		complete_mission = B54_mission_from_souls_to_steel
+		complete_mission = B54_mission_the_practice_of_necronomics
+		complete_mission = B54_mission_the_deadmines
+		complete_mission = B54_mission_dealing_with_saboteurs
+		complete_mission = B54_mission_legitimize_our_rule
+		complete_mission = B54_mission_within_white_walls
+		complete_mission = B54_mission_order_of_the_sapphire_eye
+		complete_mission = B54_mission_inviting_claimants
+		complete_mission = B54_mission_needs_must
+		if = { limit = { }
+
+		}
+		complete_mission = B54_mission_gleam_no_more
+		complete_mission = B54_mission_putting_down_zealots
+		complete_mission = B54_mission_zaamalot
+		complete_mission = B54_mission_rule_from_the_skies
+		complete_mission = B54_mission_the_traitors_due
+		complete_mission = B54_mission_morgurax
+		complete_mission = B54_mission_black_empire_rising
+		complete_mission = B54_mission_let_the_drowned_serve
+		complete_mission = B54_mission_inner_circle_everliving	
+	}
+}

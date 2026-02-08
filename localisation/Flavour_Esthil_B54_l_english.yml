@@ -458,7 +458,7 @@
  desc_B54_dummymod_morgurax_once_a_day:0 ""
 
  # Custom tooltips
- B54_tt_varina_1:0 "\n§YVarina§! becomes the ruler of §Y[Root.GetName]§!, and will live to at least the age of §Y100§! unless turned into a general.\n"
+ B54_tt_varina_1:0 "\n§YVarina§! becomes the ruler of §Y[Root.GetName]§!, and will live to at least the age of §Y100§! unless turned into a general. However, should she die permanently, §Revery mission will be completed without granting any rewards§!.\n"
  B54_tt_varina_2:0 "§YPrevents§! Army of the Dead from being cast.\n"
  B54_tt_varina_3:0 "§Y20%§! of casualties in won battles against non-rebels while solely at war with §YOrcs§! or §YGoblins§! will be turned into §PToiling Souls§!, which can be leveraged after completing the mission §YThe Invaders§!. Purging Orc or Goblin majorities will give §Y15000§! §PToiling Souls§!, while minorities give §Y5000§!."
 
@@ -660,3 +660,5 @@
  cannot_cast_undead_army:0 "Will not cast §YArmy of the Dead§!."
 
  racial_pop_events_flee_from_B54:0 "Kill as many as you can before they escape!"
+
+ B54_tt_brick_MT:0 "Every mission will be completed without granting any rewards."

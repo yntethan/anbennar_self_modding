@@ -271,7 +271,7 @@ country_event = { #make ruler into war wizard
 					has_estate_privilege = artifice_invention_korashi_tuners
 				}
 			}
-			if = { limit = { is_or_was_tag = { tag = B54 } has_ruler_flag = esthil_varina_lich has_country_flag = B54_cflag_zaamalot_reanimated }
+			if = { limit = { is_or_was_tag = { tag = B54 } has_country_flag = esthil_varina_lich has_country_flag = B54_cflag_zaamalot_reanimated }
 				define_varina_to_war_wizard_esthil_effect = yes
 			}
 			else = {

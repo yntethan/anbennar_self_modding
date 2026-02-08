@@ -4912,6 +4912,11 @@ on_new_monarch = {
 			id = tsukqiao.500
 		}
 	}
+
+	# Brick Esthil MT if Varina dies (without being a Lich)
+	if = { limit = { tag = B54 NOT = { ruler_is_lich = yes } } 
+		B54_se_brick_MT = yes
+	}
 }
 
 on_new_consort = {

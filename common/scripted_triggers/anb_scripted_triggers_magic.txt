@@ -1857,7 +1857,7 @@ slow_study_ruler = {
 			has_ruler_flag = B54_rflag_varina_slow_study_exemption
 			OR = {
 				has_ruler_flag = esthil_varina
-				has_ruler_flag = esthil_varina_lich
+				has_country_flag = esthil_varina_lich
 			}
 			NOT = { ruler_age = 100 }
 		}

@@ -1246,7 +1246,6 @@ country_event = {
 	immediate = {
 		hidden_effect = { 
 			country_event = { id = flavor_esthil.36 days = 15 } 
-			
 			834 = { 
 				if = { limit = { NOT = { has_fort_building_trigger = yes } }
 					add_latest_building = { builder = B54 fort = yes }
