@@ -127,7 +127,7 @@ maranakavi_missions_1 = {
 		}
 
 		trigger = {
-			
+			always = yes
 		}
 
 		effect = {
@@ -322,7 +322,7 @@ maranakavi_missions_2 = {
 		}
 
 		trigger = {
-			
+			always = yes
 		}
 
 		effect = {
@@ -344,7 +344,7 @@ maranakavi_missions_2 = {
 		}
 
 		trigger = {
-			
+			always = yes
 		}
 
 		effect = {
@@ -589,8 +589,11 @@ maranakavi_missions_3 = {
 				owned_by = ROOT
 				is_state_core = ROOT
 			}
-			every_country = {
-				limit = { OR = { primary_culture = mboala primary_culture = fomarati } }
+			any_country = {
+				OR = { 
+					primary_culture = mboala
+					primary_culture = fomarati 
+				}
 				has_been_insulted_by_root = yes
 			}
 		}
@@ -620,7 +623,7 @@ maranakavi_missions_3 = {
 		}
 
 		trigger = {
-			
+			always = yes
 		}
 
 		effect = {
@@ -641,7 +644,7 @@ maranakavi_missions_3 = {
 		}
 
 		trigger = {
-			
+			always = yes
 		}
 
 		effect = {
@@ -720,7 +723,7 @@ maranakavi_missions_4 = {
 		}
 
 		trigger = {
-			
+			always = yes
 		}
 
 		effect = {

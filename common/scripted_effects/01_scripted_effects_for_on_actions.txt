@@ -6998,10 +6998,10 @@ on_war_declaration_effect = {
 		limit = { 
 			FROM = { is_in_war = { casus_belli = cb_adoption_war } }
 			OR = {
-				FROM = { NOT = { development = 150 } }
+				FROM = { NOT = { total_development = 150 } }
 				AND = {
 					L40 = { has_country_flag = L40_better_adoption_flag }
-					FROM = { NOT = { development = 300 } }
+					FROM = { NOT = { total_development = 300 } }
 				}
 			}
 		}
@@ -8997,11 +8997,11 @@ on_development_effect = {
 			OR = {
 				AND = {
 					L40 = { NOT = { has_country_flag = L40_better_adoption_flag } }
-					owner = { development = 150 }
+					owner = { total_development = 150 }
 				}
 				AND = {
 					L40 = { has_country_flag = L40_better_adoption_flag }
-					owner = { development = 300 }
+					owner = { total_development = 300 }
 				}
 			}
 			owner = { NOT = { has_country_flag = L40_manual_adoption_flag } }
@@ -14931,10 +14931,10 @@ on_province_owner_change_effect = {
 				}
 			}
 			OR = {
-				NOT = { owner = { development = 150 } }
+				NOT = { owner = { total_development = 150 } }
 				AND = {
 					L40 = { has_country_flag = L40_better_adoption_flag }
-					NOT = { owner = { development = 300 } }
+					NOT = { owner = { total_development = 300 } }
 				}
 			}
 		}
@@ -14959,11 +14959,11 @@ on_province_owner_change_effect = {
 			OR = {
 				AND = {
 					L40 = { NOT = { has_country_flag = L40_better_adoption_flag } }
-					owner = { development = 150 }
+					owner = { total_development = 150 }
 				}
 				AND = {
 					L40 = { has_country_flag = L40_better_adoption_flag }
-					owner = { development = 300 }
+					owner = { total_development = 300 }
 				}
 			}
 			owner = { NOT = { has_country_flag = L40_manual_adoption_flag } }

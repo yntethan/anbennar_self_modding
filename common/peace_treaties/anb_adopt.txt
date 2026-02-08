@@ -45,9 +45,9 @@ po_adopt = {
 		OR = {
 			AND = {
 				has_country_flag = L40_better_adoption_flag
-				FROM = { NOT = { development = 300 } }
+				FROM = { NOT = { total_development = 300 } }
 			}
-			FROM = { NOT = { development = 150 } }
+			FROM = { NOT = { total_development = 150 } }
 			FROM = { has_country_flag = adoption_war_primary_target }
 		}
 	}

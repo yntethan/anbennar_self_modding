@@ -85,6 +85,8 @@ country_event = {
 				duration = -1
 			}
 		}
+		set_country_flag = L40_adoption_war_unlocked
+		set_country_flag = gacha_project_unlock
 	}
 }
 
@@ -844,11 +846,11 @@ country_event = {
 		OR = {
 			AND = {
 				L40 = { NOT = { has_country_flag = L40_better_adoption_flag } }
-				development = 150
+				total_development = 150
 			}
 			AND = {
 				L40 = { has_country_flag = L40_better_adoption_flag }
-				development = 300
+				total_development = 300
 			}
 		}
 		NOT = { has_country_flag = L40_manual_adoption_flag }
@@ -875,7 +877,9 @@ country_event = {
 		any_neighbor_country = {
 			OR = {
 				tag = L40
-				overlord = L40
+				overlord = {
+					tag = L40
+				}
 			}
 		}
 		NOT = {
@@ -887,10 +891,10 @@ country_event = {
 			}
 		}
 		OR = {
-			NOT = { development = 150 }
+			NOT = { total_development = 150 }
 			AND = {
 				L40 = { has_country_flag = L40_better_adoption_flag }
-				NOT = { development = 300 }
+				NOT = { total_development = 300 }
 			}
 		}
 	}

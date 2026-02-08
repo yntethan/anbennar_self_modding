@@ -4,9 +4,9 @@ defined_text = {
 	text = {
 		localisation_key = L40_all_or_nothing_desc
 		trigger = {
-			mission_completed = L40_maranakavi_bull_run
+			mission_completed = L40_maranakavi_dodo_run
 			mission_completed = L40_maranakavi_dead_fossa_bounce
-			mission_completed = L40_maranakavi_bear_trap
+			mission_completed = L40_maranakavi_bird_trap
 		}
 	}
 	text = {

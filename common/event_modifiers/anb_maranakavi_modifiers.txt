@@ -1,6 +1,6 @@
 #Maranakavi! Awoooooooooooo! - Jelly
 L40_four_weeks_to_live = {
-	divination_experience_mod = 0.75
+	divination_experience_mod = 60
 	mages_estate_experience_mod = -0.5
 }
 L40_ananena_absent = {

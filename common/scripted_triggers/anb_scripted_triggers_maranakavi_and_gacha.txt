@@ -112,3 +112,35 @@ has_unlocked_gacha_region = { #province
 		owner = { has_country_flag = unlocked_anbennar_gacha }
 	}
 }
+
+has_potential_gacha_region = { #just copy pasting from above
+	OR = {
+		superregion = fangaula_superregion
+		region = horashesh_region
+		superregion = taneyas_superregion
+		region = shadow_swamp_region
+		superregion = north_salahad_superregion
+		region = denibari_region
+		region = yetefesefi_region
+		region = telekenid_region
+		region = dreksaret_region
+		region = gol_region
+		region = khetapera_region
+		region = gazraak_region
+		region = far_salahad_region
+		region = far_bulwar_region
+		region = bulwar_proper_region
+		region = harpy_hills_region
+		region = bahar_region
+		region = ourdia_region
+		superregion = escann_superregion
+		superregion = djinnakah_superregion 
+		region = ishyamtumu_region
+		region = bamaliwuni_region
+		AND = {
+			superregion = western_cannor_superregion
+			NOT = { region = dragon_coast_region }
+			NOT = { region = alenic_frontier_region }
+		}
+	}
+}

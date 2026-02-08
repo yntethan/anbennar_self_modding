@@ -2899,7 +2899,7 @@ guiTypes = {
 				}
 				guiButtonType = {
 					name = "L40_expand_gacha_button"
-					quadTextureSprite = "ward_conduit_button"
+					quadTextureSprite = "random_button"
 					position = { x = 22 y = 221 }
 					scripted = yes
 				}
@@ -3429,7 +3429,7 @@ guiTypes = {
 				}
 				guiButtonType = {
 					name = "L40_expand_gacha_button"
-					quadTextureSprite = "ward_conduit_button"
+					quadTextureSprite = "random_button"
 					position = { x = 214 y = 26 }
 					scripted = yes
 				}
@@ -3661,7 +3661,7 @@ guiTypes = {
 					}
 					guiButtonType = {
 						name = "L40_expand_gacha_button"
-						quadTextureSprite = "ward_conduit_button"
+						quadTextureSprite = "random_button"
 						position = { x = 214 y = 26 }
 						scripted = yes
 					}

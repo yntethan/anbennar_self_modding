@@ -82,7 +82,7 @@ po_permit_safe_passage = {
 			change_mana = { amount = 50 }
 		}
 		else = { change_mana = { amount = 5 } }
-		FROM = { remove_fow = { months = 60 } }
+		FROM = { remove_fow = 60 }
 	}
 	ai_weight = { # Defaults to always evaluate to 0
 		export_to_variable = {

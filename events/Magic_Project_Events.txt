@@ -8791,15 +8791,15 @@ country_event = {
 		name = magic_project_gacha_project_1.1.a
 		if = {
 			limit = { at_least_magic_project_level = { project = gacha_project_1 level = 3 } }
-			country_event = { id = flavour_gacha.77734 }
+			country_event = { id = flavour_maranakavi.77734 }
 		}
 		else_if = {
 			limit = { at_least_magic_project_level = { project = gacha_project_1 level = 2 } }
-			country_event = { id = flavour_gacha.77724 }
+			country_event = { id = flavour_maranakavi.77724 }
 		}
 		else_if = {
 			limit = { at_least_magic_project_level = { project = gacha_project_1 level = 1 } }
-			country_event = { id = flavour_gacha.77714 }
+			country_event = { id = flavour_maranakavi.77714 }
 		}
 	}
 }

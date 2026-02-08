@@ -156,6 +156,7 @@
  n_L40_diplo_header: "\nMaranakavi"
  L40_claim_cb_action: "§TEnforce Adoption§!"
  L40_claim_cb_action_tt: "Justify our intent to invite §Y[Root.GetName]§! to our ever-growing family!"
+ L40_not_have_cb_tt:0 "§YMaranakavi§! does not already have the §YAdoption§! casus belli against §Y[Root.GetName]§!"
 
 
 ### AI Acceptance custom loc

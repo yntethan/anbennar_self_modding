@@ -1947,4 +1947,8 @@ spriteTypes = {
 		name = "ward_conduit_button"
 		texturefile = "gfx//interface//custom_gui//province_UI//ward_conduit_button.dds"
 	}
+	spriteType = {
+		name = "random_button"
+		texturefile = "gfx//interface//custom_gui//province_UI//random_button.dds"
+	}
 }

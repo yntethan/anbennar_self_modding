@@ -2811,10 +2811,13 @@ custom_button = { # L40_claim_cb_action
 	potential = { }
 	trigger = {
 		FROM = {
-			NOT = {
-				has_casus_belli = {
-					type = cb_adoption_war
-					target = ROOT
+			custom_trigger_tooltip = {
+				tooltip = L40_not_have_cb_tt
+				NOT = {
+					has_casus_belli = {
+						type = cb_adoption_war
+						target = ROOT
+					}
 				}
 			}
 			OR = {
