@@ -6845,7 +6845,6 @@ adoption_war = {
 			po_release_annexed
 			po_return_cores
 			po_permit_safe_passage
-			po_redraw_familial_influence
 			po_gold
 			po_annul_treaties
 			po_concede_defeat
