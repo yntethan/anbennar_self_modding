@@ -1474,7 +1474,7 @@ country_event = {
 			}
 			B20 = { 
 				override_country_name = B54_MAGISTERIAL_EXPEDITION 
-				change_country_color = { 222  222  222 }
+				change_country_color = { color = { 222  222  222 } }
 				create_unit_forcelimit_percentage = { type = infantry force_limit_percentage  = 0.8 }
 				create_unit_forcelimit_percentage = { type = cavalry force_limit_percentage  = 0.2 }
 				define_war_wizard = { level = 3 }
