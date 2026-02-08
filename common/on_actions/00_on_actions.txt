@@ -4914,7 +4914,7 @@ on_new_monarch = {
 	}
 
 	# Brick Esthil MT if Varina dies (without being a Lich)
-	if = { limit = { tag = B54 NOT = { ruler_is_lich = yes } } 
+	if = { limit = { tag = B54 NOT = { ruler_is_lich = yes } has_country_flag = B54_cflag_varina_was_made_ruler } 
 		B54_se_brick_MT = yes
 	}
 }
