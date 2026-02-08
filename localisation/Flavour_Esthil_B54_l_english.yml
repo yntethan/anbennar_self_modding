@@ -230,11 +230,12 @@
 
  flavor_esthil.33.t:0 "The Preacher"
  flavor_esthil.33.d:0 "That old man was Dominic of Gallowspeak, now ancient but moving like a younger man. He and an aged Lothane Bluetusk are meeting to discuss their efforts to bring down Esthil to carry out Corin's mission of fighting evil, despite both of them being far too old for this."
- flavor_esthil.33.a:0 "Gotcha."
+ flavor_esthil.33.a:0 "The Corintar rise against us!"
 
  flavor_esthil.34.t:0 "Silmuna Solidarity"
  flavor_esthil.34.d:0 "Rogieria or remnants of it attacking Esthil, due to Lothane's words."
- flavor_esthil.34.a:0 "Let them try."
+ flavor_esthil.34.a:0 "Let them come."
+ flavor_esthil.34.b:0 "Let them come."
 
  flavor_esthil.35.t:0 "Chivalric Resistance"
  flavor_esthil.35.d:0 "Order of Sapphire Eye rallying many of the nobles of the realm against the 'evil' Varina."
@@ -461,8 +462,8 @@
  B54_tt_varina_2:0 "§YPrevents§! Army of the Dead from being cast.\n"
  B54_tt_varina_3:0 "§Y20%§! of casualties in won battles against non-rebels while solely at war with §YOrcs§! or §YGoblins§! will be turned into §PToiling Souls§!, which can be leveraged after completing the mission §YThe Invaders§!. Purging Orc or Goblin majorities will give §Y15000§! §PToiling Souls§!, while minorities give §Y5000§!."
 
- B54_tt_lodge_of_necromancers_rename:0 "The §YMages§! will now be known as the §YLodge of Necromancers§!.\n"
- B54_tt_lodge_of_necromancers_casualties_boost:0 "Each §YLodge of Necromancers§! level of Necromancy will increase the proportion of casualties turned into §PToiling Souls§! by §Y10%§!."
+ B54_tt_lodge_of_necromancers_rename:0 "The §YMages§! will now be known as the §YNecromancers§!.\n"
+ B54_tt_lodge_of_necromancers_casualties_boost:0 "Each §YNecromancers§! level of Necromancy will increase the proportion of casualties turned into §PToiling Souls§! by §Y10%§!."
 
  B54_tt_reduced_research_regulations_augmentation:0 "§YReduced Research Regulations§! will provide §G+10%§! Estate Experience Modifier."
 
@@ -480,15 +481,15 @@
  B54_tt_farm_estates_bonus:0 "Every current and future province with §YFarm Estate§! gains the following bonus:"
  B54_tt_reapfields_enabled_1:0 "Every current and future provinces with both §YFarm Estates§! and a §YMage Tower§! will gain the §YReapfields§! modifier if not already present, costing §R-[Root.var_B54_deadmines_cost.GetValue]§! §PToiling Souls§! per month."
  B54_tt_no_gold_flip:0 "Any province producing §YGold§! is exempt from this effect."
- B54_tt_reapfields_enabled_2:0 "\n\nUnlock the ability to toggle §YReapfields§! modifiers."
+ B54_tt_reapfields_enabled_2:0 "\nUnlock the ability to toggle §YReapfields§! modifiers."
 
  B54_tt_weapons_bonus:0 "\nEvery current and future province with a §YWeapons Manufactory§! gains the following bonus:"
  B54_tt_deadmines_enabled:0 "Every current and future provinces with both a §YWeapons Manufactory§! and a §YMage Tower§! will gain the §YDeadmines§! modifier if not already present, costing §R-[Root.var_B54_deadmines_cost.GetValue]§! §PToiling Souls§! per month.\n"
 
  B54_tt_necrocrats_disable_privileges:0 "§YDisable§! the §YMagocratic Administration§! and §YCaretakers of Mage Towers§! privileges."
  B54_tt_a_source_of_power_divination:0 "If or when the §Y[Root.GetMagesName]§! are §ZProficient§! in Divination:"
- B54_tt_a_source_of_power_transmutation:0 "\nIf or when the §Y[Root.GetMagesName]§! are §ZProficient§! in Transmutation:" 
- B54_tt_a_source_of_power_later:0 "\nThese effects can be achieved at a later point, once the requisite Estate Spell Levels have been achieved."
+ B54_tt_a_source_of_power_transmutation:0 "If or when the §Y[Root.GetMagesName]§! are §ZProficient§! in Transmutation:" 
+ B54_tt_a_source_of_power_later:0 "These effects can be achieved at a later point, once the requisite Estate Spell Levels have been achieved."
 
  B54_tt_deadmines_established_1:0 "Every required province gains the following modifiers:"
  B54_tt_deadmines_established_2:0 "Furthermore, required provinces that do not produce a mineable good will change its trade good to either §YIron§! or §YCopper§!.\n\nEach §YDeadmines§! will cost §R-5§! §PToiling Souls§! per month.\n"
@@ -498,11 +499,11 @@
  B54_tt_apply_within_white_walls_sans_castanor:0 "The following modifier will be applied to §Yall§! provinces within the §YWhite Walls§!, except for §Y[840.GetName]§! and the §Y[832.GetAreaName]§! area."
  B54_tt_necronomics_death_tax_get:0 "We will now passively gain §Y1§! §PToiling Soul§! per development per month."
 
- B54_tt_necronomic_theory_inno_discount:0 "Every §Y10§! points of §YInnovativeness§! discounts this cost by §Y100§ Administrative Power."
+ B54_tt_necronomic_theory_inno_discount:0 "Every §Y10§! points of §YInnovativeness§! discounts this cost by §G100§! Administrative Power."
 
  B54_tt_the_practice_of_necronomics_claims:0 "Own all provinces in the areas of §YBurnoll§!, §YEscerfork§!, §YHumacvord§!, §YMedirleigh§!, and §YThemin§!."
- B54_tt_num_of_deadmines:0 " owned provinces have §YDeadmines§!."
  B54_tt_num_of_reapfields:0 " owned provinces have §YReapfields§!."
+ B54_tt_new_mission_eventually:0 "This will eventually lead to new missions."
 
  B54_tt_castanor_heartland_claims:0 "\nWe will gain claims on the entirety of the §YWhite Walls§! and the lands they enclose."
  
@@ -510,8 +511,8 @@
 
  B54_tt_claimants_claims:0 "We will gain claims on §Y[861.GetName]§!, as well as the areas of §YBurnoll§!, §YEscerfork§!, §YHumacvord§!, §YMedirleigh§!, §YThemin§!, §YEsshyl§!, §YSarwood§!, §YClouded Wood§!, and §YNortessord§!."
  B54_tt_claimants_claims_conditions:0 "\nWhen these claims are pressed, the following will happen in the province:"
- B54_tt_claimants_claims_conditions_improve_both:0 "To entirely mitigate this modifier, cast the spell '§YEnchanting Embassy II§!' and have §Y6§! Diplomatic Ruler Skill. Doing so will ensure that pressing these claims only results in a temporary §R+25%§! Local Autonomy when conquered."
- B54_tt_claimants_claims_conditions_improve_either:0 "To partially mitigate this modifier, cast the spell '§YEnchanting Embassy II§!' or have §Y6§! Diplomatic Ruler Skill. To entirely mitigate it, ensure that both are true."
+ B54_tt_claimants_claims_conditions_improve_both:0 "To entirely mitigate this modifier, cast the spell '§YEnchanting Embassy§!' and have §Y6§! Diplomatic Ruler Skill. Doing so will ensure that pressing these claims only results in a temporary §R+25%§! Local Autonomy when conquered."
+ B54_tt_claimants_claims_conditions_improve_either:0 "To partially mitigate this modifier, cast the spell '§YEnchanting Embassy§!' or have §Y6§! Diplomatic Ruler Skill. To entirely mitigate it, ensure that both are true."
 
  B54_tt_necrocratic_administration_augmentation:0 "§YNecrocratic Administration§! will provide §G+3§! Maximum Estate Spell Levels."
  B54_tt_immortal_BD_acolytes:0 "If we form §YBlack Desmesne§!, our Acolytes will be §YImmortal§!, unless slain in battle."
@@ -530,9 +531,14 @@
  B54_tt_food_scarcity_project:0 "Once this stage of the magical project has been completed, §YFood Scarcity§! will decrease."
 
  B54_tt_has_happened:0 "The following has happened:"
- B54_tt_nobles_revolt:0 "The nobles have revolted!"
- B54_tt_toiling_souls_unrestricted:0 "§PToiling Souls§! are now gained from §Yall§! won battles against non-rebels."
- B54_tt_magisterial_expedition_spawned:0 "The §YMagisterial Expedition§! has arrived in §Y[820.GetName]§!."
+ B54_tt_corintar_rising:0 "§RThe Corintar have rallied our provinces in South Castanor against us!§!"
+ B54_tt_silmuna_soldiers:0 "§RThe Corintar have been reinforced by Silmuna loyalists!§!"
+ B54_tt_nobles_revolt:0 "§RThe nobles have revolted!§!\n"
+ B54_tt_war_of_black_tower_start:0 "§REscann unites against us!§!\n"
+ B54_tt_toiling_souls_unrestricted:0 "§PToiling Souls§! are now gained from §Yall§! won battles against non-rebels.\n"
+ B54_tt_magisterial_expedition_spawned:0 "§RThe Magisterial Expedition has arrived in [820.GetName]!§!"
+ B54_tt_gleaming_blade_effect:0 "§RAll of our enemies will also gain this modifier!§!"
+ B54_tt_aotd:0 "Rounding up the rebel Floodborn and Patricians will allow Army of the Dead to be cast instantly!"
 
  B54_tt_floodborn_source_of_power_easier:0 "The level of §YMagical Infrastructure§! required for §YA Source of Power§! has been reduced to §Y2§!."
 
@@ -594,11 +600,11 @@
  B54_tt_enable_reapfields:0 "Enable §Y[Root.var_B54_reapfields_num.GetValue]§! Reapfields, costing §R-[Root.var_B54_reapfields_upkeep.GetValue]§! §PToiling Souls§! per month."
  B54_tt_disable_reapfields:0 "Disable §Y[Root.var_B54_reapfields_num.GetValue]§! Reapfields, saving §G[Root.var_B54_reapfields_upkeep.GetValue]§! §PToiling Souls§! per month."
 
- B54_tt_necronomics_upgrade_deadmines:0 "Upgrade all current and future §YDeadmines§!, increasing their monthly §PToiling Souls§! cost by 10."
- B54_tt_necronomics_upgrade_reapfields:0 "Upgrade all current and future §YReapfields§!, increasing their monthly §PToiling Souls§! cost by 10."
+ B54_tt_necronomics_upgrade_deadmines:0 "Upgrade all current and future §YDeadmines§!, providing an additional §G+0.2§! Local Goods Produced and §G+20%§! Local Goods Produced Modifier, but increasing their monthly §PToiling Souls§! cost by §Y10§!.\n"
+ B54_tt_necronomics_upgrade_reapfields:0 "Upgrade all current and future §YReapfields§!, providing an additional §G+0.2§! Local Goods Produced and §G+30%§! Local Goods Produced Modifier, but increasing their monthly §PToiling Souls§! cost by §Y10§!.\n"
 
- B54_tt_necronomics_btn_more_workers:0 "Direct our Necromancers to raise more slain enemies as workers, increasing the proportion of casualties in won battles going to §PToiling Souls§! by §Y5%§!. (Currently: §Y[Root.var_B54_raise_fraction_gov_power.GetValue]%§!/§Y50%§!)"
- B54_tt_necronomics_btn_more_soldiers:0 "Direct our Necromancers to raise more slain enemies as soldiers, increasing the proportion of casualties in won battles being turned to soldiers by §Y5%§!. (Currently: §Y[Root.var_B54_raise_fraction_manpower.GetValue]%§!/§Y50%§!)"
+ B54_tt_necronomics_btn_more_workers:0 "Direct our Necromancers to raise more slain enemies as workers, increasing the proportion of casualties in won battles going to §PToiling Souls§! by §Y5%§!. (Currently: §Y[Root.var_B54_raise_fraction_gov_power.GetValue]%§!/[dyn_loc_B54_casualty_proportion])"
+ B54_tt_necronomics_btn_more_soldiers:0 "Direct our Necromancers to raise more slain enemies as soldiers, increasing the proportion of casualties in won battles being turned to soldiers by §Y5%§!. (Currently: §Y[Root.var_B54_raise_fraction_manpower.GetValue]%§!/[dyn_loc_B54_casualty_proportion])"
 
  B54_tt_aid_construction_cost_1000:0 "§R-1000§! §PToiling Souls§!. (Currently: §Y[From.var_B54_total_gov_power.GetValue]§!)"
  B54_tt_aid_construction_cost_2000:0 "§R-2000§! §PToiling Souls§!. (Currently: §Y[From.var_B54_total_gov_power.GetValue]§!)"
@@ -621,20 +627,22 @@
  B54_tt_disabled_notification_fuck_off_for_10_years:0 "This notification will be disabled for the next §Y10§! years."
  B54_tt_disabled_notification_fuck_off_forever:0 "This notification will be disabled §Rforever§!."
 
+ B54_tt_necronomics_distribution:0 "We can now decide how to distribute battlefield casualties between §YManpower§! and §PToiling Souls§! via the §!Necronomics Government Mechanic§!!"
+
  # Magical Projects
 
  # Variables
  var_B54_total_gov_power:0 "§PToiling Souls§!"
 
  # Other
- B54_tt_newline:0 "\n"
+ B54_tt_newline:0 ""
  B54_gov_reform_the_dead_toil:0 "The Dead Toil"
- B54_gov_reform_the_dead_toil_desc:0 "§YSpecial Mechanics:§!\nEnables the §YNecronomics§! Government Mechanic." # Esthil TODO
+ B54_gov_reform_the_dead_toil_desc:0 "§YSpecial Mechanics:§!\nEnables the §YNecronomics§! Government Mechanic." # Esthil TODO, add flavor description.
 
  B54_MAGISTERIAL_EXPEDITION:0 "Magisterial Expedition"
  B54_MAGISTERIAL_EXPEDITION_ADJ:0 "Expeditionary"
 
- estate_lodge_of_necromancers:0 "Lodge of Necromancers"
+ estate_lodge_of_necromancers:0 "Necromancers"
 
  cb_war_of_the_black_tower:0 "War of the Black Tower"
  
@@ -648,3 +656,7 @@
  B54_tt_move_morgurax:0 "Move §YMorgurax§!!"
 
  B54_rider_of_zaamalot:0 "Rider of Zaamalot"
+
+ cannot_cast_undead_army:0 "Will not cast §YArmy of the Dead§!."
+
+ racial_pop_events_flee_from_B54:0 "Kill as many as you can before they escape!"

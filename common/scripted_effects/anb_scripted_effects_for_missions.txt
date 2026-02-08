@@ -21827,12 +21827,14 @@ B54_se_add_manufactory_province_modifiers = {
 					B54_se_apply_current_deadmines_reapfields = { type = reapfields }
 				}
 
-				if = { limit = { has_estate_privilege = estate_mages_B54_necrocratic_administration }
-					add_province_modifier = { name = B54_pmod_necrocratic_administration duration = -1 }
-					add_province_modifier = { name = B54_pmod_esthil_manufactory_bonus duration = -1 }
-				}
 			]
 		}
+		[[mage_tower] 
+			if = { limit = { owner = { has_estate_privilege = estate_mages_B54_necrocratic_administration } }
+				add_province_modifier = { name = B54_pmod_necrocratic_administration duration = -1 }
+				add_province_modifier = { name = B54_pmod_esthil_manufactory_bonus duration = -1 }
+			}		
+		]
 	}
 }
 

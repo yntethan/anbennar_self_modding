@@ -3257,8 +3257,20 @@ country_event = {
 		
 		medium_decrease_of_orcish_tolerance_effect = yes
 	}
-	
-	
+
+	option = {
+		name = racial_pop_events_flee_from_B54
+		trigger = { is_or_was_tag = { tag = B54 } }
+		B54_se_purge_effect = { gov_power_gained = 2500 }		
+
+		#Remove Minority from Origin Province
+		event_target:racial_pop_province_origin = {
+			remove_orcish_minority_size_effect = yes
+			add_devastation = 20
+		}
+		
+		large_decrease_of_orcish_tolerance_effect = yes
+	}
 }
 
 
@@ -3587,7 +3599,34 @@ country_event = {
 		medium_decrease_of_orcish_tolerance_effect = yes
 	}
 	
-	
+	option = {
+		name = racial_pop_events_flee_from_B54
+		trigger = { is_or_was_tag = { tag = B54 } }
+		B54_se_purge_effect = { gov_power_gained = 7500 }		
+
+		#Remove majority from Origin Province
+		event_target:racial_pop_province_origin = {
+
+			hidden_effect = { remove_racial_majority = { race = orcish } } # delete immediately so no minority left
+
+			add_devastation = 30
+			change_culture = ROOT
+			change_religion = ROOT
+			random_list = {
+				1 = {
+					add_base_tax = -1
+				}
+				1 = {
+					add_base_production = -1
+				}
+				1 = {
+					add_base_manpower = -1
+				}
+			}
+			
+		}
+		large_decrease_of_orcish_tolerance_effect = yes
+	}	
 }
 
 

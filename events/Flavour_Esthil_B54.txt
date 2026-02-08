@@ -981,6 +981,8 @@ country_event = {
 		}
 		necromancy_3_undead_army_effect = yes
 		hidden_effect = { country_event = { id = flavor_esthil.24 days = 30 } }
+
+		custom_tooltip = B54_tt_necronomics_distribution
 	}
 }
 
@@ -1021,7 +1023,7 @@ country_event = {
 		ai_chance = {
 			factor = 100
 		}
-		hidden_effect = { country_event = { id = flavor_esthil.31 days = 30 } }
+		hidden_effect = { country_event = { id = flavor_esthil.31 days = 45 } }
 	}
 }
 
@@ -1046,7 +1048,7 @@ country_event = {
 			effect = "random_owned_province = { limit = { OR = { trade_goods = grain trade_goods = livestock } } add_unrest = 10 }"
 		}
 
-		hidden_effect = { country_event = { id = flavor_esthil.32 days = 30 } }
+		hidden_effect = { country_event = { id = flavor_esthil.32 days = 75 } }
 	}
 }
 
@@ -1078,28 +1080,18 @@ country_event = {
 	
 	is_triggered_only = yes
 	fire_only_once = yes
-	
-	option = {
-		name = "flavor_esthil.33.a"
-		ai_chance = {
-			factor = 100
-		}
 
-		burnoll_area = { cede_province = B02 add_core = B02 }
-		escerfork_area = { cede_province = B02 add_core = B02 }
-		humacvord_area = { cede_province = B02 add_core = B02 }
-		medirleigh_area = { cede_province = B02 add_core = B02 }
-		themin_area = { cede_province = B02 add_core = B02 }
-
-		declare_war_with_cb = {
-			who = B02
-			casus_belli = cb_core
-		}
-
+	immediate = {
 		hidden_effect = { 
+			south_castanor_region = { limit = { owned_by = ROOT }
+				cede_province = B02 
+				add_core = B02
+			}
+
 			country_event = { id = flavor_esthil.34 days = 15 } 
 			country_event = { id = flavor_esthil.35 days = 30 }
 			B02 = {
+				add_country_modifier = { name = B54_cmod_anti_esthil duration = -1 }
 				while = { limit = { NOT = { mil_tech = ROOT } }
 					add_mil_tech = 1
 				}
@@ -1108,6 +1100,27 @@ country_event = {
 				set_capital = 826
 				create_unit_forcelimit_percentage = { type = infantry force_limit_percentage  = 0.8 }
 				create_unit_forcelimit_percentage = { type = cavalry force_limit_percentage  = 0.2 }
+				declare_war_with_cb = {
+					who = ROOT
+					casus_belli = cb_war_of_the_black_tower
+				}
+				define_heir = {
+					name = "Lothane 'Bluetusk'"
+					dynasty = "Silmuna"
+					culture = half_orc
+					birth_date = 1425.3.3
+					adm = 4
+					dip = 3
+					mil = 6
+				}
+				set_ruler_flag = immortal_ruler # Don't want Lothane dying immediately.
+				exile_ruler_as = { name = not_gonna_be_used }
+				add_stability_or_adm_power = yes
+
+				create_general = { tradition = 100 }
+				create_general = { tradition = 100 }
+				create_general = { tradition = 100 }
+				create_general = { tradition = 100 }
 			}
 			823 = {
 				if = { limit = { NOT = { has_fort_building_trigger = yes } }
@@ -1115,6 +1128,11 @@ country_event = {
 				}
 			}
 			824 = {
+				if = { limit = { NOT = { has_fort_building_trigger = yes } }
+					add_latest_building = { builder = B54 fort = yes }
+				}
+			}
+			826 = {
 				if = { limit = { NOT = { has_fort_building_trigger = yes } }
 					add_latest_building = { builder = B54 fort = yes }
 				}
@@ -1131,6 +1149,17 @@ country_event = {
 			}
 		}
 	}
+	
+	option = {
+		name = "flavor_esthil.33.a"
+		ai_chance = {
+			factor = 100
+		}
+		custom_tooltip = B54_tt_corintar_rising
+		
+		hidden_effect = { set_country_flag = B54_cflag_unlock_mission_putting_down_zealots }
+		swap_non_generic_missions = yes
+	}
 }
 
 # Silmuna Solidarity
@@ -1144,75 +1173,63 @@ country_event = {
 	fire_only_once = yes
 
 	immediate = {
-		if = { 
-			limit = {
-				B37 = {
-					ai = yes
-					NOT = { any_war_enemy_country = { ai = no } }
-					NOT = { any_ally = { ai = no } }
+		hidden_effect = {
+			if = { 
+				limit = {
+					B37 = {
+						exists = yes
+						ai = yes
+						NOT = { any_war_enemy_country = { ai = no } }
+						NOT = { any_ally = { ai = no } }
+					}
+
 				}
-
+				B37 = { 
+					every_war_enemy_country = { limit = { ai = yes }
+						white_peace = B37 
+					}
+					declare_war_with_cb = {
+						who = ROOT
+						casus_belli = cb_war_of_the_black_tower
+					}
+				}
+				set_country_flag = B54_cflag_34_a
 			}
-			B37 = { 
-				every_war_enemy_country = { white_peace = B37 }
-				join_all_defensive_wars_of = B02
-			}
-		}
-		else = {
-			B02 = {
-				add_manpower = 25
-				create_unit_forcelimit_percentage = { type = infantry force_limit_percentage  = 0.4 }
-				create_unit_forcelimit_percentage = { type = cavalry force_limit_percentage  = 0.1 }
+			else = {
+				B02 = {
+					add_manpower = 25
+					create_unit_forcelimit_percentage = { type = infantry force_limit_percentage  = 0.4 }
+					create_unit_forcelimit_percentage = { type = cavalry force_limit_percentage  = 0.1 }
+				}
+				set_country_flag = B54_cflag_34_b
 			}
 		}
 	}
 
-	trigger = {
+	after = {
+		hidden_effect = {
+			clr_country_flag = B54_cflag_34_a
+			clr_country_flag = B54_cflag_34_b
+		}
 	}
+
+	trigger = { }
 	
 	option = {
 		name = "flavor_esthil.34.a"
-		trigger = {
-			B37 = {
-				ai = yes
-				NOT = { any_war_enemy_country = { ai = no } }
-				NOT = { any_ally = { ai = no } }
-			}
-		}
+		trigger = { has_country_flag = B54_cflag_34_a }
 		ai_chance = {
 			factor = 100
-		}
-		custom_tooltip = B54_tt_has_happened
-		tooltip = {
-			B37 = { 
-				every_war_enemy_country = { white_peace = B37 }
-				join_all_defensive_wars_of = B02
-			}
 		}
 	}
 
 	option = {
 		name = "flavor_esthil.34.b"
-		trigger = {
-			NOT = {
-				B37 = {
-					ai = yes
-					NOT = { any_war_enemy_country = { ai = no } }
-					NOT = { any_ally = { ai = no } }
-				}
-			}
-		}
+		trigger = { has_country_flag = B54_cflag_34_b }
 		ai_chance = {
 			factor = 100
 		}
-		custom_tooltip = B54_tt_has_happened
-		tooltip = {
-			B02 = {
-				add_manpower = 25
-				create_unit_forcelimit_percentage = { type = infantry force_limit_percentage  = 0.4 }
-				create_unit_forcelimit_percentage = { type = cavalry force_limit_percentage  = 0.1 }
-			}
-		}
+		custom_tooltip = B54_tt_silmuna_soldiers
 	}
 }
 
@@ -1333,15 +1350,15 @@ country_event = {
 	fire_only_once = yes
 
 	immediate = {
-		every_known_country = { limit = { capital_scope = { province_group = escann_proper } }
-			if = { limit = { ai = yes NOT = { war_with = ROOT } is_subject = no }
-				every_war_enemy_country = { white_peace = PREV }
-				declare_war_with_cb = {
-					who = ROOT
-					casus_belli = cb_war_of_the_black_tower
+		hidden_effect = {
+			every_known_country = { limit = { capital_scope = { province_group = escann_proper } }
+				if = { limit = { ai = yes NOT = { war_with = ROOT } is_subject = no }
+					every_war_enemy_country = { white_peace = PREV }
+					declare_war_with_cb = {
+						who = ROOT
+						casus_belli = cb_war_of_the_black_tower
+					}
 				}
-			}
-			else = {
 				add_casus_belli = { target = B54 type = cb_war_of_the_black_tower months = 240 }
 			}
 		}
@@ -1353,8 +1370,14 @@ country_event = {
 			factor = 100
 		}
 
+		custom_tooltip = B54_tt_war_of_black_tower_start
 		custom_tooltip = B54_tt_toiling_souls_unrestricted
-		hidden_effect = { set_country_flag = B54_cflag_unrestricted_toiling_souls }
+		hidden_effect = { 
+			set_country_flag = B54_cflag_unrestricted_toiling_souls 
+			set_country_flag = B54_cflag_unlock_mission_part_two
+		}
+		swap_non_generic_missions = yes
+		clr_country_flag = cannot_cast_undead_army
 
 		hidden_effect = {
 			country_event = { id = flavor_esthil.38 days = 30 }
@@ -1449,6 +1472,7 @@ country_event = {
 			}
 			B20 = { 
 				override_country_name = B54_MAGISTERIAL_EXPEDITION 
+				change_country_color = { 222  222  222 }
 				create_unit_forcelimit_percentage = { type = infantry force_limit_percentage  = 0.8 }
 				create_unit_forcelimit_percentage = { type = cavalry force_limit_percentage  = 0.2 }
 				define_war_wizard = { level = 3 }
@@ -1457,7 +1481,11 @@ country_event = {
 				}
 				add_country_modifier = { name = B54_cmod_magisterial_expedition duration = -1 }
 				add_treasury = 2500
-				add_manpower = 50				
+				add_manpower = 50
+				declare_war_with_cb = {
+					who = ROOT
+					casus_belli = cb_war_of_the_black_tower
+				}
 			} 
 		}
 	}
@@ -1538,29 +1566,55 @@ country_event = {
 	
 	is_triggered_only = yes
 	fire_only_once = yes
+
+	immediate = {
+		hidden_effect = {
+			831 = {
+				change_controller = REB
+				if = { limit = { NOT = { has_fort_building_trigger = yes } }
+					add_building = fort_16th
+				}
+				spawn_rebels = { type = castonath_patrician_rebel size = 2 }
+				spawn_rebels = { type = castonath_patrician_rebel size = 2 }
+			}
+			833 = {
+				change_controller = REB
+				if = { limit = { NOT = { has_fort_building_trigger = yes } }
+					add_building = fort_16th
+				}
+				spawn_rebels = { type = castonath_patrician_rebel size = 2 }
+				spawn_rebels = { type = castonath_patrician_rebel size = 2 }			
+			}
+		}
+	}
 	
 	option = {
 		name = "flavor_esthil.42.a"
 		ai_chance = {
 			factor = 100
 		}
-		831 = {
-			change_controller = REB
-			if = { limit = { NOT = { has_fort_building_trigger = yes } }
-				add_building = fort_16th
+		custom_tooltip = B54_tt_has_happened
+		tooltip = {
+			831 = {
+				change_controller = REB
+				if = { limit = { NOT = { has_fort_building_trigger = yes } }
+					add_building = fort_16th
+				}
+				spawn_rebels = { type = castonath_patrician_rebel size = 2 }
+				spawn_rebels = { type = castonath_patrician_rebel size = 2 }
 			}
-			spawn_rebels = { type = castonath_patrician_rebel size = 2 }
-			spawn_rebels = { type = castonath_patrician_rebel size = 2 }
-		}
-		833 = {
-			change_controller = REB
-			if = { limit = { NOT = { has_fort_building_trigger = yes } }
-				add_building = fort_16th
+			833 = {
+				change_controller = REB
+				if = { limit = { NOT = { has_fort_building_trigger = yes } }
+					add_building = fort_16th
+				}
+				spawn_rebels = { type = castonath_patrician_rebel size = 2 }
+				spawn_rebels = { type = castonath_patrician_rebel size = 2 }			
 			}
-			spawn_rebels = { type = castonath_patrician_rebel size = 2 }
-			spawn_rebels = { type = castonath_patrician_rebel size = 2 }			
 		}
+		hidden_effect = { set_country_flag = B54_cflag_unlock_mission_part_two }
 		swap_non_generic_missions = yes
+		custom_tooltip = B54_tt_aotd
 	}
 }
 
@@ -1596,22 +1650,41 @@ country_event = {
 	
 	is_triggered_only = yes
 	fire_only_once = yes
+
+	immediate = {
+		hidden_effect = {
+			set_capital = 840
+			castonath_area = {
+				change_controller = REB
+				if = { limit = { NOT = { has_fort_building_trigger = yes } }
+					add_building = fort_16th
+				}
+				spawn_rebels = { type = castonath_patrician_rebel size = 3 }
+				spawn_rebels = { type = castonath_patrician_rebel size = 3 }
+			}
+		}
+	}
 	
 	option = {
 		name = "flavor_esthil.44.a"
 		ai_chance = {
 			factor = 100
 		}
-		set_capital = 840
-		castonath_area = {
-			change_controller = REB
-			if = { limit = { NOT = { has_fort_building_trigger = yes } }
-				add_building = fort_16th
+		custom_tooltip = B54_tt_has_happened
+		tooltip = {
+			set_capital = 840
+			castonath_area = {
+				change_controller = REB
+				if = { limit = { NOT = { has_fort_building_trigger = yes } }
+					add_building = fort_16th
+				}
+				spawn_rebels = { type = castonath_patrician_rebel size = 3 }
+				spawn_rebels = { type = castonath_patrician_rebel size = 3 }
 			}
-			spawn_rebels = { type = castonath_patrician_rebel size = 3 }
-			spawn_rebels = { type = castonath_patrician_rebel size = 3 }
 		}
+		hidden_effect = { set_country_flag = B54_cflag_unlock_mission_part_two }
 		swap_non_generic_missions = yes
+		custom_tooltip = B54_tt_aotd
 	}
 }
 
@@ -1624,53 +1697,71 @@ country_event = {
 	
 	is_triggered_only = yes
 	fire_only_once = yes
+
+	immediate = {
+		hidden_effect = {
+			if = { limit = { B33 = { exists = yes } }
+				B33 = {
+					define_general = {
+						fire = 6
+						shock = 6
+						manuever = 4
+						siege = 4
+					}
+				}
+				if = { limit = { B33 = { is_subject_of = ROOT } }
+					B33 = { 
+						grant_independence = yes 
+						declare_war_with_cb = {
+							who = ROOT
+							casus_belli = cb_war_of_the_black_tower
+						}
+					}
+				}
+				add_treasury = 2500
+				add_manpower = 25
+				add_country_modifier = { name = B54_cmod_anti_esthil duration = -1 }
+			}
+			else = {
+				817 = { cede_province = B33 }
+				B33 = {
+					define_general = {
+						fire = 6
+						shock = 6
+						manuever = 4
+						siege = 4
+					}
+					declare_war_with_cb = {
+						who = ROOT
+						casus_belli = cb_war_of_the_black_tower
+					}
+					add_treasury = 2500
+					add_manpower = 25
+					add_country_modifier = { name = B54_cmod_anti_esthil duration = -1 }
+				}
+			}
+			817 = {
+				add_building = ramparts
+				if = { limit = { NOT = { has_fort_building_trigger = yes } }
+					add_building = fort_16th
+				}
+			}
+			every_enemy_country = { 
+				add_country_modifier = { name = B54_cmod_the_gleaming_blade duration = 7300 }
+			}
+		}
+	}
 	
 	option = {
 		name = "flavor_esthil.45.a"
 		ai_chance = {
 			factor = 100
 		}
-		if = { limit = { B33 = { exists = yes } }
-			B33 = {
-				define_general = {
-					fire = 6
-					shock = 6
-					manuever = 4
-					siege = 4
-				}
-			}
-			if = { limit = { B33 = { is_subject_of = ROOT } }
-				B33 = { 
-					grant_independence = yes 
-					declare_war_with_cb = {
-						who = ROOT
-						casus_belli = cb_war_of_the_black_tower
-					}
-				}
-			}
-		}
-		else_if = { limit = { 817 = { owner = { OR = { tag = ROOT ai = no } } } }
-			817 = { cede_province = B33 }
-			B33 = {
-				define_general = {
-					fire = 6
-					shock = 6
-					manuever = 4
-					siege = 4
-				}
-				declare_war_with_cb = {
-					who = ROOT
-					casus_belli = cb_war_of_the_black_tower
-				}
-			}
-		}
-		every_enemy_country = { 
-			add_country_modifier = { name = B54_cmod_the_gleaming_blade duration = 7300 }
-		}
+		hidden_effect = { set_country_flag = B54_cflag_unlock_mission_gleam_no_more }
 		swap_non_generic_missions = yes
-		hidden_effect = {
-			set_country_flag = B54_cflag_unlock_mission_gleam_no_more
-		}
+		
+		B33 = { add_country_modifier = { name = B54_cmod_the_gleaming_blade duration = 7300 } }
+		custom_tooltip = B54_tt_gleaming_blade_effect
 	}
 }
 

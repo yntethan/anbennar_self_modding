@@ -8765,7 +8765,6 @@ country_event = {
 		ai_chance = { factor = 50 }
 
 		custom_tooltip = B54_tt_enable_aid_development
-		hidden_effect = { set_country_flag = B54_cflag_necronomics_aid_development_enabled }
 	}
 }
 

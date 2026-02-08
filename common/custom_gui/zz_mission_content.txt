@@ -1816,11 +1816,11 @@ custom_button = {
 	}
 	frame = {
 		number = 2
-		trigger = { mission_completed = B54_mission_reapfields has_country_flag = B54_cflag_reapfields_disabled }
+		trigger = { mission_completed = B54_mission_reapfields NOT = { has_country_flag = B54_cflag_reapfields_disabled } }
 	}
 	frame = {
 		number = 3
-		trigger = { mission_completed = B54_mission_reapfields NOT = { has_country_flag = B54_cflag_reapfields_disabled } }
+		trigger = { mission_completed = B54_mission_reapfields has_country_flag = B54_cflag_reapfields_disabled }
 	}
 }
 custom_button = {

@@ -305,7 +305,7 @@ esthil_missions_b1 = {
 		trigger = {
 			custom_trigger_tooltip = {
 				tooltip = B54_tt_magic_project_stage_1_done
-				has_country_flag = B54_cflag_esthil_necronomics_1
+				at_least_magic_project_level = { project = esthil_necronomics level = 1 }
 			}
 			nortmere_area = {
 				type = all
@@ -688,13 +688,6 @@ esthil_missions_c1 = {
 			is_estate_necromancy_level_2_minimum = yes 
 			calc_true_if = {
 				all_owned_province = { 
-					B54_st_has_any_deadmines = yes
-				}
-				amount = 10
-				desc = B54_tt_num_of_deadmines
-			}
-			calc_true_if = {
-				all_owned_province = { 
 					B54_st_has_any_reapfields = yes
 				}
 				amount = 10
@@ -710,6 +703,7 @@ esthil_missions_c1 = {
 		
 		effect = {
 			country_event = { id = flavor_esthil.30 }
+			custom_tooltip = B54_tt_new_mission_eventually
 		}
 	}
 
@@ -821,7 +815,7 @@ esthil_missions_d1_hidden = {
 	has_country_shield = yes
 	potential = {
 		tag = B54
-		# has_country_flag = B54_cflag_unlock_mission_dealing_with_saboteurs
+		has_country_flag = B54_cflag_unlock_mission_dealing_with_saboteurs
 	}
 
 	B54_mission_dealing_with_saboteurs = {
@@ -837,6 +831,7 @@ esthil_missions_d1_hidden = {
 			865 = {
 				has_building = ramparts
 				has_courthouse_building_trigger = yes
+				has_fort_building_trigger = yes
 			}
 		}
 		
@@ -1232,7 +1227,7 @@ esthil_missions_e1 = {
 					}
 					B54_se_apply_current_deadmines_reapfields = { type = deadmines }
 				}
-				coalwoud_area = { 
+				clouded_wood_area = { 
 					if = { limit = { NOT = { province_with_mineable_goods = yes } }
 						random_list = {
 							1 = { change_trade_goods = iron }
@@ -1272,6 +1267,7 @@ esthil_missions_a2 = {
 	has_country_shield = yes
 	potential = {
 		tag = B54
+		has_country_flag = B54_cflag_unlock_mission_gleam_no_more
 	}
 
 	B54_mission_gleam_no_more = {
@@ -1310,6 +1306,7 @@ esthil_missions_b2 = {
 	has_country_shield = yes
 	potential = {
 		tag = B54
+		has_country_flag = B54_cflag_unlock_mission_putting_down_zealots
 	}
 
 	B54_mission_putting_down_zealots = {
@@ -1376,6 +1373,7 @@ esthil_missions_b4 = {
 	has_country_shield = yes
 	potential = {
 		tag = B54
+		has_country_flag = B54_cflag_unlock_mission_part_two
 	}
 
 	B54_mission_rule_from_the_skies = {
@@ -1410,6 +1408,7 @@ esthil_missions_c2 = {
 	has_country_shield = yes
 	potential = {
 		tag = B54
+		has_country_flag = B54_cflag_unlock_mission_part_two
 	}
 
 	B54_mission_the_traitors_due = {
@@ -1492,6 +1491,7 @@ esthil_missions_d2 = {
 	has_country_shield = yes
 	potential = {
 		tag = B54
+		has_country_flag = B54_cflag_unlock_mission_part_two
 	}
 
 	B54_mission_let_the_drowned_serve = {
@@ -1518,7 +1518,9 @@ esthil_missions_d2 = {
 		}
 		
 		effect = {
-			add_country_modifier = { name = B54_cmod_want_not duration = -1 }
+			if = { limit = { NOT = { has_country_modifier = B54_cmod_want_not } }
+				add_country_modifier = { name = B54_cmod_want_not duration = -1 }
+			}
 			add_country_modifier = { name = B54_cmod_well_of_souls duration = -1 }
 		}
 	}

@@ -56,7 +56,7 @@ defined_text = {
 }
 
 defined_text = {
-	name = dyn_loc_B54_up_to
+	name = dyn_loc_B54_casualty_proportion
 	random = no
 
 	text = {

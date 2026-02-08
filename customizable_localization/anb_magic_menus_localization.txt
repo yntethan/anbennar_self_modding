@@ -3254,6 +3254,12 @@ defined_text = {
 		}
 	}
 	text = { #Great Storm
+		localisation_key = esthil_necronomics.name
+		trigger = {
+			has_country_flag = esthil_necronomics_project
+		}
+	}
+	text = { #Great Storm
 		localisation_key = great_storm_project_1.name
 		trigger = {
 			has_country_flag = great_storm_project_1_project
