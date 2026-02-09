@@ -1282,15 +1282,20 @@ esthil_missions_a2 = {
 		}
 		
 		provinces_to_highlight = { 
-			province_id = 817
+			owned_by = B33
+			NOT = { controlled_by = ROOT }
 		}
 		
 		trigger = {
-			owns = 817
+			OR = {
+				NOT = { exists = B33 }
+				B33 = { all_owned_province = { controlled_by = ROOT } }
+			}
 		}
 		
 		effect = {
 			custom_tooltip = B54_tt_gleam_no_more_effect
+			hidden_effect = { B33 = { every_owned_province = { cede_province = ROOT } } }
 			hidden_effect = { every_known_country = { remove_country_modifier = B54_cmod_the_gleaming_blade } }
 			817 = { 
 				destroy_great_project = { type = bladeskeep_monument } 
@@ -1322,6 +1327,7 @@ esthil_missions_b2 = {
 		
 		provinces_to_highlight = { 
 			owned_by = B02
+			NOT = { controlled_by = ROOT }
 		}
 		
 		trigger = {
