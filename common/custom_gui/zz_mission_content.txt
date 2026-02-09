@@ -1730,6 +1730,11 @@ custom_button = {
     }
 	trigger = {
 		if = {
+			limit = { has_country_flag = LegendYtraiActive }
+			treasury = 50
+			has_mana = { amount = 15 }
+		}
+		else_if = {
 			limit = { has_country_flag = L40_money_spinner_flag }
 			OR = {
 				AND = {
@@ -1761,6 +1766,12 @@ custom_button = {
 	}
 	effect = {
 		if = {
+			limit = { has_country_flag = LegendYtraiActive }
+			add_treasury = -50
+			change_mana = { amount = -15 }
+			country_event = { id = flavour_maranakavi.67771 }
+		}
+		else_if = {
 			limit = {
 				check_variable = {
 					which = FreeSpins
@@ -1782,54 +1793,57 @@ custom_button = {
 			change_mana = { amount = -3 }
 		}
 		hidden_effect = {
-			change_variable = {
-				which = CurrentGachaPulls
-				value = 1
-			}
-			change_variable = {
-				which = CurrentPity
-				value = 1
-			}
 			if = {
-				limit = {
-					NOT = {
-						check_variable = {
-							which = CurrentGachaPulls
-							which = NaturalGachaPulls
-						}
-					}
-					NOT = {
-						check_variable = {
-							which = CurrentPity
-							value = 90
-						}
-					}
+				limit = { NOT = { has_country_flag = LegendYtraiActive } }
+				change_variable = {
+					which = CurrentGachaPulls
+					value = 1
 				}
-				grant_gacha_reward = yes
-			}
-			else = { grant_legend = yes }
-			if = {
-				limit = { has_country_flag = the_wheel_fangaula_flag }
-				subtract_variable = {
-					which = FangaulaSpinTracker
+				change_variable = {
+					which = CurrentPity
 					value = 1
 				}
 				if = {
 					limit = {
 						NOT = {
 							check_variable = {
-								which = FangaulaSpinTracker
-								value = 1
+								which = CurrentGachaPulls
+								which = NaturalGachaPulls
+							}
+						}
+						NOT = {
+							check_variable = {
+								which = CurrentPity
+								value = 90
 							}
 						}
 					}
-					set_variable = {
+					grant_gacha_reward = yes
+				}
+				else = { grant_legend = yes }
+				if = {
+					limit = { has_country_flag = the_wheel_fangaula_flag }
+					subtract_variable = {
 						which = FangaulaSpinTracker
-						value = 9
-					}
-					change_variable = {
-						which = FreeSpins
 						value = 1
+					}
+					if = {
+						limit = {
+							NOT = {
+								check_variable = {
+									which = FangaulaSpinTracker
+									value = 1
+								}
+							}
+						}
+						set_variable = {
+							which = FangaulaSpinTracker
+							value = 9
+						}
+						change_variable = {
+							which = FreeSpins
+							value = 1
+						}
 					}
 				}
 			}

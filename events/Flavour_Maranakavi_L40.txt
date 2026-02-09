@@ -85,8 +85,8 @@ country_event = {
 				duration = -1
 			}
 		}
-		set_country_flag = L40_adoption_war_unlocked
-		set_country_flag = gacha_project_unlock
+		set_country_flag = L40_adoption_war_unlocked #MOVE THIS
+		set_country_flag = gacha_project_unlock #MOVE THIS
 	}
 }
 
@@ -1156,5 +1156,25 @@ country_event = {
 	option = {
 		name = flavour_maranakavi.77734.a
 
+	}
+}
+
+#GACHA REWARDS BELOW!!
+#Ytrai
+country_event = {
+	id = flavour_maranakavi.67771
+	title = flavour_maranakavi.67771.t
+	desc = flavour_maranakavi.67771.d
+	picture = CROSSROAD_eventPicture
+	
+	is_triggered_only = yes
+	
+	immediate = {
+		hidden_effect = { country_event = { id = flavour_maranakavi.69 } }
+	}
+
+	option = {
+		name = flavour_maranakavi.67771.a
+		set_country_flag = LegendYtrai
 	}
 }
