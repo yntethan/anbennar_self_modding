@@ -1361,6 +1361,13 @@ country_event = {
 						casus_belli = cb_war_of_the_black_tower
 					}
 				}
+				if = { limit = { ai = yes is_subject_of = ROOT }
+					grant_independence = yes
+					declare_war_with_cb = {
+						who = ROOT
+						casus_belli = cb_war_of_the_black_tower
+					}
+				}
 				add_casus_belli = { target = B54 type = cb_war_of_the_black_tower months = 240 }
 			}
 		}
@@ -1751,6 +1758,18 @@ country_event = {
 			every_enemy_country = { 
 				add_country_modifier = { name = B54_cmod_the_gleaming_blade duration = 7300 }
 			}
+			# Take some areas if they're owned by Corintar.
+			blademarch_area = { 	limit = { owned_by = B02 } cede_province = B33 add_core = B33 }
+			banesfork_area = { 		limit = { owned_by = B02 } cede_province = B33 add_core = B33 }
+			clovenwood_area = { 	limit = { owned_by = B02 } cede_province = B33 add_core = B33 }
+			beastgrave_area = { 	limit = { owned_by = B02 } cede_province = B33 add_core = B33 }
+			dostans_way_area = { 	limit = { owned_by = B02 } cede_province = B33 add_core = B33 }
+			vernham_area = { 		limit = { owned_by = B02 } cede_province = B33 add_core = B33 }
+			oudeben_area = { 		limit = { owned_by = B02 } cede_province = B33 add_core = B33 }
+			devaced_area = { 		limit = { owned_by = B02 } cede_province = B33 add_core = B33 }
+			catelsvord_area = { 	limit = { owned_by = B02 } cede_province = B33 add_core = B33 }
+			oudmerewood_area = { 	limit = { owned_by = B02 } cede_province = B33 add_core = B33 }
+
 		}
 	}
 	
