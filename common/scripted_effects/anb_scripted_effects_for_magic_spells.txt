@@ -1392,13 +1392,11 @@ enchantment_2_mass_charm_2_effect = { # Mass Charm 2
 	}
 	else = { add_country_modifier = { name = enchantment_2_mass_charm_2_mod duration = 3650 } }
 	hidden_effect = { country_event = { id = magic_spell.400 days = 3650 random = 3650 } }
-	else = { add_country_modifier = { name = enchantment_2_mass_charm_2_mod duration = 1825 } }
-	hidden_effect = { country_event = { id = magic_spell.400 days = 1825 random = 3650 } }
 	if = {
 		limit = { has_estate_privilege = artifice_invention_sonic_amplifiers }
 		add_country_modifier = {
 			name = mechanim_sonic_amplifiers_modifier_country
-			duration = 1825
+			duration = 3650
 		}
 	}
 }
