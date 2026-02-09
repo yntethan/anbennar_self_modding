@@ -282,21 +282,33 @@ custom_text_box = {
 }
 custom_text_box = {
 	name = mechanim_title_menu
-	potential = {
-		has_country_flag = artifice_invention_menu_open_insyaa_biological
-	}
+	
 }
 custom_text_box = {
 	name = gene_title_menu
-	potential = {
-		has_country_flag = artifice_invention_menu_open_insyaa_biological
-	}
+	
 }
 custom_text_box = {
 	name = precursor_title_menu
-	potential = {
-		has_country_flag = artifice_invention_menu_open_insyaa_biological
-	}
+	
+}
+custom_text_box = {
+	name = tier4_title_menu
+}
+custom_text_box = {
+	name = head_title_menu
+}
+custom_text_box = {
+	name = torso_title_menu
+}
+custom_text_box = {
+	name = chassis_title_menu
+}
+custom_text_box = {
+	name = arms_title_menu
+}
+custom_text_box = {
+	name = legs_title_menu
 }
 
 custom_text_box = {
@@ -12118,12 +12130,16 @@ custom_button = {
 # }
 ##### INSYYYYYYYYYYYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA #### ehm #### Insyaa ####
 #Mechanim
-custom_button = {
-	name = insyaa_invention_mechanim_1_1
-	tooltip = artifice_invention_reverse_mechanim
+custom_window = {
+	name = insyaa_artificery_window_bio
 	potential = {
 		has_country_flag = artifice_invention_menu_open_insyaa_biological
 	}
+}
+custom_button = {
+	name = insyaa_invention_mechanim_1_1
+	tooltip = artifice_invention_reverse_mechanim
+	
 	frame = {
 		number = 1
 		trigger = {
@@ -12185,9 +12201,7 @@ custom_button = {
 custom_button = {
 	name = insyaa_invention_mechanim_2_1
 	tooltip = artifice_invention_industrial_automatories
-	potential = {
-		has_country_flag = artifice_invention_menu_open_insyaa_biological
-	}
+	
 	frame = {
 		number = 1
 		trigger = {
@@ -12249,9 +12263,7 @@ custom_button = {
 custom_button = {
 	name = insyaa_invention_mechanim_1_2
 	tooltip = insyaa_invention_mechanim_1_2_tt
-	potential = {
-		has_country_flag = artifice_invention_menu_open_insyaa_biological
-	}
+	
 	frame = {
 		number = 1
 		trigger = {
@@ -12379,9 +12391,7 @@ custom_button = {
 custom_button = {
 	name = insyaa_invention_mechanim_2_2
 	tooltip = insyaa_invention_mechanim_2_2_tt
-	potential = {
-		has_country_flag = artifice_invention_menu_open_insyaa_biological
-	}
+	
 	frame = {
 		number = 1
 		trigger = {
@@ -12509,9 +12519,7 @@ custom_button = {
 custom_button = {
 	name = insyaa_invention_mechanim_1_3
 	tooltip = insyaa_invention_mechanim_1_3_tt
-	potential = {
-		has_country_flag = artifice_invention_menu_open_insyaa_biological
-	}
+	
 	frame = {
 		number = 1
 		trigger = {
@@ -12639,9 +12647,7 @@ custom_button = {
 custom_button = {
 	name = insyaa_invention_mechanim_2_3
 	tooltip = insyaa_invention_mechanim_2_3_tt
-	potential = {
-		has_country_flag = artifice_invention_menu_open_insyaa_biological
-	}
+	
 	frame = {
 		number = 1
 		trigger = {
@@ -12769,9 +12775,7 @@ custom_button = {
 custom_button = {
 	name = insyaa_invention_mechanim_1_4
 	tooltip = insyaa_invention_mechanim_1_4_tt
-	potential = {
-		has_country_flag = artifice_invention_menu_open_insyaa_biological
-	}
+	
 	frame = {
 		number = 1
 		trigger = {
@@ -12802,9 +12806,7 @@ custom_button = {
 custom_button = {
 	name = insyaa_invention_mechanim_2_4
 	tooltip = insyaa_invention_mechanim_2_4_tt
-	potential = {
-		has_country_flag = artifice_invention_menu_open_insyaa_biological
-	}
+	
 	frame = {
 		number = 1
 		trigger = {
@@ -12836,9 +12838,7 @@ custom_button = {
 custom_button = {
 	name = insyaa_invention_gene_1_1
 	tooltip = insyaa_invention_gene_1_1_tt
-	potential = {
-		has_country_flag = artifice_invention_menu_open_insyaa_biological
-	}
+	
 	frame = {
 		number = 1
 		trigger = {
@@ -12958,9 +12958,7 @@ custom_button = {
 custom_button = {
 	name = insyaa_invention_gene_2_1
 	tooltip = insyaa_invention_gene_2_1_tt
-	potential = {
-		has_country_flag = artifice_invention_menu_open_insyaa_biological
-	}
+	
 	frame = {
 		number = 1
 		trigger = {
@@ -13088,9 +13086,7 @@ custom_button = {
 custom_button = {
 	name = insyaa_invention_gene_1_2
 	tooltip = artifice_invention_titano_thorns
-	potential = {
-		has_country_flag = artifice_invention_menu_open_insyaa_biological
-	}
+	
 	frame = {
 		number = 1
 		trigger = {
@@ -13152,9 +13148,7 @@ custom_button = {
 custom_button = {
 	name = insyaa_invention_gene_2_2
 	tooltip = insyaa_invention_gene_2_2_tt
-	potential = {
-		has_country_flag = artifice_invention_menu_open_insyaa_biological
-	}
+	
 	frame = {
 		number = 1
 		trigger = {
@@ -13282,9 +13276,7 @@ custom_button = {
 custom_button = {
 	name = insyaa_invention_gene_1_3
 	tooltip = insyaa_invention_gene_1_3_tt
-	potential = {
-		has_country_flag = artifice_invention_menu_open_insyaa_biological
-	}
+	
 	frame = {
 		number = 1
 		trigger = {
@@ -13412,9 +13404,7 @@ custom_button = {
 custom_button = {
 	name = insyaa_invention_gene_2_3
 	tooltip = insyaa_invention_gene_2_3_tt
-	potential = {
-		has_country_flag = artifice_invention_menu_open_insyaa_biological
-	}
+	
 	frame = {
 		number = 1
 		trigger = {
@@ -13514,9 +13504,7 @@ custom_button = {
 custom_button = {
 	name = insyaa_invention_gene_1_4
 	tooltip = insyaa_invention_gene_1_4_tt
-	potential = {
-		has_country_flag = artifice_invention_menu_open_insyaa_biological
-	}
+	
 	frame = {
 		number = 1
 		trigger = {
@@ -13547,9 +13535,7 @@ custom_button = {
 custom_button = {
 	name = insyaa_invention_gene_2_4
 	tooltip = insyaa_invention_gene_2_4_tt
-	potential = {
-		has_country_flag = artifice_invention_menu_open_insyaa_biological
-	}
+	
 	frame = {
 		number = 1
 		trigger = {
@@ -13581,9 +13567,7 @@ custom_button = {
 custom_button = {
 	name = insyaa_invention_precursor_1_1
 	tooltip = artifice_invention_flak_cannons
-	potential = {
-		has_country_flag = artifice_invention_menu_open_insyaa_biological
-	}
+	
 	frame = {
 		number = 1
 		trigger = {
@@ -13645,9 +13629,7 @@ custom_button = {
 custom_button = {
 	name = insyaa_invention_precursor_2_1
 	tooltip = artifice_invention_steel_tracking
-	potential = {
-		has_country_flag = artifice_invention_menu_open_insyaa_biological
-	}
+	
 	frame = {
 		number = 1
 		trigger = {
@@ -13709,9 +13691,7 @@ custom_button = {
 custom_button = {
 	name = insyaa_invention_precursor_1_2
 	tooltip = artifice_invention_terrain_shaper
-	potential = {
-		has_country_flag = artifice_invention_menu_open_insyaa_biological
-	}
+	
 	frame = {
 		number = 1
 		trigger = {
@@ -13773,9 +13753,7 @@ custom_button = {
 custom_button = {
 	name = insyaa_invention_precursor_2_2
 	tooltip = insyaa_invention_precursor_2_2_tt
-	potential = {
-		has_country_flag = artifice_invention_menu_open_insyaa_biological
-	}
+	
 	frame = {
 		number = 1
 		trigger = {
@@ -13895,9 +13873,7 @@ custom_button = {
 custom_button = {
 	name = insyaa_invention_precursor_1_3
 	tooltip = insyaa_invention_precursor_1_3_tt
-	potential = {
-		has_country_flag = artifice_invention_menu_open_insyaa_biological
-	}
+	
 	frame = {
 		number = 1
 		trigger = {
@@ -14025,9 +14001,7 @@ custom_button = {
 custom_button = {
 	name = insyaa_invention_precursor_2_3
 	tooltip = insyaa_invention_precursor_2_3_tt
-	potential = {
-		has_country_flag = artifice_invention_menu_open_insyaa_biological
-	}
+	
 	frame = {
 		number = 1
 		trigger = {
@@ -14058,9 +14032,7 @@ custom_button = {
 custom_button = {
 	name = insyaa_invention_precursor_1_4
 	tooltip = insyaa_invention_precursor_1_4_tt
-	potential = {
-		has_country_flag = artifice_invention_menu_open_insyaa_biological
-	}
+	
 	frame = {
 		number = 1
 		trigger = {
@@ -14091,9 +14063,7 @@ custom_button = {
 custom_button = {
 	name = insyaa_invention_precursor_2_4
 	tooltip = insyaa_invention_precursor_2_4_tt
-	potential = {
-		has_country_flag = artifice_invention_menu_open_insyaa_biological
-	}
+	
 	frame = {
 		number = 1
 		trigger = {
@@ -14125,73 +14095,7 @@ custom_button = {
 custom_button = {
 	name = insyaa_invention_mechanim_tier4_bio
 	tooltip = artifice_invention_kraken_galleons
-	potential = {
-		has_country_flag = artifice_invention_menu_open_insyaa_biological
-	}
-	frame = {
-		number = 1
-		trigger = {
-			NOT = {
-				has_country_flag = unlocked_artifice_invention_kraken_galleons
-			}
-		}
-	}
-	frame = {
-		number = 2
-		trigger = {
-			NOT = {
-				has_estate_privilege = artifice_invention_kraken_galleons
-			}
-			has_country_flag = unlocked_artifice_invention_kraken_galleons
-		}
-	}
-	frame = {
-		number = 3
-		trigger = {
-			has_estate_privilege = artifice_invention_kraken_galleons
-		}
-	}
-	trigger = {
-		hidden_trigger = {
-			has_country_flag = unlocked_artifice_invention_kraken_galleons
-		}
-	}
-	effect = {
-		if = {
-			limit = {
-				artifice_can_select_invention_10 = yes
-				NOT = {
-					has_estate_privilege = artifice_invention_kraken_galleons
-				}
-			}
-			set_estate_privilege = artifice_invention_kraken_galleons
-		}
-		else_if = {
-			limit = {
-				artifice_can_select_invention_10 = no
-				NOT = {
-					has_estate_privilege = artifice_invention_kraken_galleons
-				}
-			}
-			custom_tooltip = artifice_cannot_afford_invention
-			tooltip = {
-				set_estate_privilege = artifice_invention_kraken_galleons
-			}
-		}
-		else_if = {
-			limit = {
-				has_estate_privilege = artifice_invention_kraken_galleons
-			}
-			remove_estate_privilege = artifice_invention_kraken_galleons
-		}
-	}
-}
-custom_button = {
-	name = insyaa_invention_mechanim_tier4_mech
-	tooltip = artifice_invention_kraken_galleons
-	potential = {
-		has_country_flag = artifice_invention_menu_open_insyaa_mechanim
-	}
+	
 	frame = {
 		number = 1
 		trigger = {
@@ -14253,73 +14157,7 @@ custom_button = {
 custom_button = {
 	name = insyaa_invention_gene_tier4_bio
 	tooltip = artifice_invention_bio_amalgamat
-	potential = {
-		has_country_flag = artifice_invention_menu_open_insyaa_biological
-	}
-	frame = {
-		number = 1
-		trigger = {
-			NOT = {
-				has_country_flag = unlocked_artifice_invention_bio_amalgamat
-			}
-		}
-	}
-	frame = {
-		number = 2
-		trigger = {
-			NOT = {
-				has_estate_privilege = artifice_invention_bio_amalgamat
-			}
-			has_country_flag = unlocked_artifice_invention_bio_amalgamat
-		}
-	}
-	frame = {
-		number = 3
-		trigger = {
-			has_estate_privilege = artifice_invention_bio_amalgamat
-		}
-	}
-	trigger = {
-		hidden_trigger = {
-			has_country_flag = unlocked_artifice_invention_bio_amalgamat
-		}
-	}
-	effect = {
-		if = {
-			limit = {
-				artifice_can_select_invention_10 = yes
-				NOT = {
-					has_estate_privilege = artifice_invention_bio_amalgamat
-				}
-			}
-			set_estate_privilege = artifice_invention_bio_amalgamat
-		}
-		else_if = {
-			limit = {
-				artifice_can_select_invention_10 = no
-				NOT = {
-					has_estate_privilege = artifice_invention_bio_amalgamat
-				}
-			}
-			custom_tooltip = artifice_cannot_afford_invention
-			tooltip = {
-				set_estate_privilege = artifice_invention_bio_amalgamat
-			}
-		}
-		else_if = {
-			limit = {
-				has_estate_privilege = artifice_invention_bio_amalgamat
-			}
-			remove_estate_privilege = artifice_invention_bio_amalgamat
-		}
-	}
-}
-custom_button = {
-	name = insyaa_invention_gene_tier4_mech
-	tooltip = artifice_invention_bio_amalgamat
-	potential = {
-		has_country_flag = artifice_invention_menu_open_insyaa_mechanim
-	}
+	
 	frame = {
 		number = 1
 		trigger = {
@@ -14381,9 +14219,7 @@ custom_button = {
 custom_button = {
 	name = insyaa_invention_precursor_tier4_bio
 	tooltip = artifice_invention_spirit_munition
-	potential = {
-		has_country_flag = artifice_invention_menu_open_insyaa_biological
-	}
+	
 	frame = {
 		number = 1
 		trigger = {
@@ -14442,12 +14278,63 @@ custom_button = {
 		}
 	}
 }
-custom_button = {
-	name = insyaa_invention_precursor_tier4_mech
-	tooltip = artifice_invention_spirit_munition
+
+#### Mechanim WORKSHOP inventions ####
+	#Head
+custom_window = {
+	name = insyaa_artificery_window_mech
 	potential = {
 		has_country_flag = artifice_invention_menu_open_insyaa_mechanim
 	}
+}
+custom_window = {
+	name = insyaa_artificery_window_tier4
+	potential = {
+		has_country_flag = insyaa_invention_tier4_menu_open
+	}
+}
+custom_button = {
+	name = insyaa_invention_tier4_menu
+	tooltip = insyaa_invention_tier4_menu_tt
+	
+	frame = {
+		number = 2
+		trigger = {
+			NOT = { has_country_flag = insyaa_invention_tier4_menu_open }
+		}
+	}
+	frame = {
+		number = 3
+		trigger = {
+			has_country_flag = insyaa_invention_tier4_menu_open
+		}
+	}
+	trigger = {
+		hidden_trigger = {
+			always = yes
+		}
+	}
+	effect = {
+		if = {
+			limit = { has_country_flag = insyaa_invention_tier4_menu_open }
+			clr_country_flag = insyaa_invention_tier4_menu_open
+		}
+		else = {
+			hidden_effect = {
+				set_country_flag = insyaa_invention_tier4_menu_open
+				clr_country_flag = insyaa_invention_head_menu_open
+				clr_country_flag = insyaa_invention_torso_menu_open
+				clr_country_flag = insyaa_invention_chassis_menu_open
+				clr_country_flag = insyaa_invention_arms_menu_open
+				clr_country_flag = insyaa_invention_legs_menu_open
+			}
+		}
+	}
+}
+custom_button = {
+	name = insyaa_invention_precursor_tier4_mech
+	tooltip = artifice_invention_spirit_munition
+	
 	frame = {
 		number = 1
 		trigger = {
@@ -14506,15 +14393,139 @@ custom_button = {
 		}
 	}
 }
-
-#### Mechanim WORKSHOP inventions ####
-	#Head
+custom_button = {
+	name = insyaa_invention_gene_tier4_mech
+	tooltip = artifice_invention_bio_amalgamat
+	
+	frame = {
+		number = 1
+		trigger = {
+			NOT = {
+				has_country_flag = unlocked_artifice_invention_bio_amalgamat
+			}
+		}
+	}
+	frame = {
+		number = 2
+		trigger = {
+			NOT = {
+				has_estate_privilege = artifice_invention_bio_amalgamat
+			}
+			has_country_flag = unlocked_artifice_invention_bio_amalgamat
+		}
+	}
+	frame = {
+		number = 3
+		trigger = {
+			has_estate_privilege = artifice_invention_bio_amalgamat
+		}
+	}
+	trigger = {
+		hidden_trigger = {
+			has_country_flag = unlocked_artifice_invention_bio_amalgamat
+		}
+	}
+	effect = {
+		if = {
+			limit = {
+				artifice_can_select_invention_10 = yes
+				NOT = {
+					has_estate_privilege = artifice_invention_bio_amalgamat
+				}
+			}
+			set_estate_privilege = artifice_invention_bio_amalgamat
+		}
+		else_if = {
+			limit = {
+				artifice_can_select_invention_10 = no
+				NOT = {
+					has_estate_privilege = artifice_invention_bio_amalgamat
+				}
+			}
+			custom_tooltip = artifice_cannot_afford_invention
+			tooltip = {
+				set_estate_privilege = artifice_invention_bio_amalgamat
+			}
+		}
+		else_if = {
+			limit = {
+				has_estate_privilege = artifice_invention_bio_amalgamat
+			}
+			remove_estate_privilege = artifice_invention_bio_amalgamat
+		}
+	}
+}
+custom_button = {
+	name = insyaa_invention_mechanim_tier4_mech
+	tooltip = artifice_invention_kraken_galleons
+	frame = {
+		number = 1
+		trigger = {
+			NOT = {
+				has_country_flag = unlocked_artifice_invention_kraken_galleons
+			}
+		}
+	}
+	frame = {
+		number = 2
+		trigger = {
+			NOT = {
+				has_estate_privilege = artifice_invention_kraken_galleons
+			}
+			has_country_flag = unlocked_artifice_invention_kraken_galleons
+		}
+	}
+	frame = {
+		number = 3
+		trigger = {
+			has_estate_privilege = artifice_invention_kraken_galleons
+		}
+	}
+	trigger = {
+		hidden_trigger = {
+			has_country_flag = unlocked_artifice_invention_kraken_galleons
+		}
+	}
+	effect = {
+		if = {
+			limit = {
+				artifice_can_select_invention_10 = yes
+				NOT = {
+					has_estate_privilege = artifice_invention_kraken_galleons
+				}
+			}
+			set_estate_privilege = artifice_invention_kraken_galleons
+		}
+		else_if = {
+			limit = {
+				artifice_can_select_invention_10 = no
+				NOT = {
+					has_estate_privilege = artifice_invention_kraken_galleons
+				}
+			}
+			custom_tooltip = artifice_cannot_afford_invention
+			tooltip = {
+				set_estate_privilege = artifice_invention_kraken_galleons
+			}
+		}
+		else_if = {
+			limit = {
+				has_estate_privilege = artifice_invention_kraken_galleons
+			}
+			remove_estate_privilege = artifice_invention_kraken_galleons
+		}
+	}
+}
+custom_window = {
+	name = insyaa_artificery_window_head
+	potential = {
+		has_country_flag = insyaa_invention_head_menu_open
+	}
+}
 custom_button = {
 	name = insyaa_invention_head_menu
 	tooltip = insyaa_invention_head_menu_tt
-	potential = {
-		has_country_flag = artifice_invention_menu_open_insyaa_mechanim
-	}
+	
 	frame = {
 		number = 1
 		trigger = {
@@ -14547,6 +14558,11 @@ custom_button = {
 		else = {
 			hidden_effect = {
 				set_country_flag = insyaa_invention_head_menu_open
+				clr_country_flag = insyaa_invention_tier4_menu_open
+				clr_country_flag = insyaa_invention_torso_menu_open
+				clr_country_flag = insyaa_invention_chassis_menu_open
+				clr_country_flag = insyaa_invention_arms_menu_open
+				clr_country_flag = insyaa_invention_legs_menu_open
 			}
 			if = {
 				limit = {
@@ -14584,14 +14600,9 @@ custom_button = {
 	}
 }
 custom_button = {
-	name = insyaa_invention_head_1_1
+	name = insyaa_invention_head_1
 	tooltip = artifice_invention_head_long_range
-	potential = {
-		AND = {
-			has_country_flag = artifice_invention_menu_open_insyaa_mechanim
-			has_country_flag = insyaa_invention_head_menu_open
-		}
-	}
+	
 	frame = {
 		number = 1
 		trigger = {
@@ -14643,14 +14654,9 @@ custom_button = {
 	}
 }
 custom_button = {
-	name = insyaa_invention_head_2_1
+	name = insyaa_invention_head_4
 	tooltip = artifice_invention_head_war_craved
-	potential = {
-		AND = {
-			has_country_flag = artifice_invention_menu_open_insyaa_mechanim
-			has_country_flag = insyaa_invention_head_menu_open
-		}
-	}
+	
 	frame = {
 		number = 1
 		trigger = {
@@ -14702,14 +14708,9 @@ custom_button = {
 	}
 }
 custom_button = {
-	name = insyaa_invention_head_1_2
+	name = insyaa_invention_head_2
 	tooltip = artifice_invention_head_human_like
-	potential = {
-		AND = {
-			has_country_flag = artifice_invention_menu_open_insyaa_mechanim
-			has_country_flag = insyaa_invention_head_menu_open
-		}
-	}
+	
 	frame = {
 		number = 1
 		trigger = {
@@ -14761,14 +14762,9 @@ custom_button = {
 	}
 }
 custom_button = {
-	name = insyaa_invention_head_2_2
+	name = insyaa_invention_head_5
 	tooltip = artifice_invention_head_adm_oversight
-	potential = {
-		AND = {
-			has_country_flag = artifice_invention_menu_open_insyaa_mechanim
-			has_country_flag = insyaa_invention_head_menu_open
-		}
-	}
+	
 	frame = {
 		number = 1
 		trigger = {
@@ -14820,50 +14816,9 @@ custom_button = {
 	}
 }
 custom_button = {
-	name = insyaa_invention_head_1_3
-	tooltip = insyaa_invention_head_1_3_tt
-	potential = {
-		AND = {
-			has_country_flag = artifice_invention_menu_open_insyaa_mechanim
-			has_country_flag = insyaa_invention_head_menu_open
-		}
-	}
-	frame = {
-		number = 1
-		trigger = {
-			always = yes
-		}
-	}
-	frame = {
-		number = 2
-		trigger = {
-			always = no
-		}
-	}
-	frame = {
-		number = 3
-		trigger = {
-			always = no
-		}
-	}
-	trigger = {
-		hidden_trigger = {
-			always = no
-		}
-	}
-	effect = {
-		
-	}
-}
-custom_button = {
-	name = insyaa_invention_head_2_3
-	tooltip = insyaa_invention_head_2_3_tt
-	potential = {
-		AND = {
-			has_country_flag = artifice_invention_menu_open_insyaa_mechanim
-			has_country_flag = insyaa_invention_head_menu_open
-		}
-	}
+	name = insyaa_invention_head_3
+	tooltip = insyaa_invention_head_3_tt
+	
 	frame = {
 		number = 1
 		trigger = {
@@ -14892,12 +14847,16 @@ custom_button = {
 	}
 }
 #Torso
+custom_window = {
+	name = insyaa_artificery_window_torso
+	potential = {
+		has_country_flag = insyaa_invention_torso_menu_open
+	}
+}
 custom_button = {
 	name = insyaa_invention_torso_menu
 	tooltip = insyaa_invention_torso_menu_tt
-	potential = {
-		has_country_flag = artifice_invention_menu_open_insyaa_mechanim
-	}
+	
 	frame = {
 		number = 1
 		trigger = {
@@ -14930,6 +14889,11 @@ custom_button = {
 		else = {
 			hidden_effect = {
 				set_country_flag = insyaa_invention_torso_menu_open
+				clr_country_flag = insyaa_invention_tier4_menu_open
+				clr_country_flag = insyaa_invention_head_menu_open
+				clr_country_flag = insyaa_invention_chassis_menu_open
+				clr_country_flag = insyaa_invention_arms_menu_open
+				clr_country_flag = insyaa_invention_legs_menu_open
 			}
 			if = {
 				limit = {
@@ -14967,14 +14931,9 @@ custom_button = {
 	}
 }
 custom_button = {
-	name = insyaa_invention_torso_1_1
+	name = insyaa_invention_torso_1
 	tooltip = artifice_invention_torso_self_repair
-	potential = {
-		AND = {
-			has_country_flag = artifice_invention_menu_open_insyaa_mechanim
-			has_country_flag = insyaa_invention_torso_menu_open
-		}
-	}
+	
 	frame = {
 		number = 1
 		trigger = {
@@ -15026,14 +14985,9 @@ custom_button = {
 	}
 }
 custom_button = {
-	name = insyaa_invention_torso_2_1
+	name = insyaa_inventiontorso_4
 	tooltip = artifice_invention_torso_war_craved
-	potential = {
-		AND = {
-			has_country_flag = artifice_invention_menu_open_insyaa_mechanim
-			has_country_flag = insyaa_invention_torso_menu_open
-		}
-	}
+	
 	frame = {
 		number = 1
 		trigger = {
@@ -15085,14 +15039,9 @@ custom_button = {
 	}
 }
 custom_button = {
-	name = insyaa_invention_torso_1_2
+	name = insyaa_invention_torso_2
 	tooltip = artifice_invention_torso_container_part
-	potential = {
-		AND = {
-			has_country_flag = artifice_invention_menu_open_insyaa_mechanim
-			has_country_flag = insyaa_invention_torso_menu_open
-		}
-	}
+	
 	frame = {
 		number = 1
 		trigger = {
@@ -15144,14 +15093,9 @@ custom_button = {
 	}
 }
 custom_button = {
-	name = insyaa_invention_torso_2_2
+	name = insyaa_invention_torso_5
 	tooltip = artifice_invention_torso_war_machine
-	potential = {
-		AND = {
-			has_country_flag = artifice_invention_menu_open_insyaa_mechanim
-			has_country_flag = insyaa_invention_torso_menu_open
-		}
-	}
+	
 	frame = {
 		number = 1
 		trigger = {
@@ -15203,50 +15147,9 @@ custom_button = {
 	}
 }
 custom_button = {
-	name = insyaa_invention_torso_1_3
-	tooltip = insyaa_invention_torso_1_3_tt
-	potential = {
-		AND = {
-			has_country_flag = artifice_invention_menu_open_insyaa_mechanim
-			has_country_flag = insyaa_invention_torso_menu_open
-		}
-	}
-	frame = {
-		number = 1
-		trigger = {
-			always = yes
-		}
-	}
-	frame = {
-		number = 2
-		trigger = {
-			always = no
-		}
-	}
-	frame = {
-		number = 3
-		trigger = {
-			always = no
-		}
-	}
-	trigger = {
-		hidden_trigger = {
-			always = no
-		}
-	}
-	effect = {
-		
-	}
-}
-custom_button = {
-	name = insyaa_invention_torso_2_3
-	tooltip = insyaa_invention_torso_2_3_tt
-	potential = {
-		AND = {
-			has_country_flag = artifice_invention_menu_open_insyaa_mechanim
-			has_country_flag = insyaa_invention_torso_menu_open
-		}
-	}
+	name = insyaa_invention_torso_3
+	tooltip = insyaa_invention_torso_3_tt
+	
 	frame = {
 		number = 1
 		trigger = {
@@ -15275,12 +15178,16 @@ custom_button = {
 	}
 }
 #Chassis
+custom_window = {
+	name = insyaa_artificery_window_chassis
+	potential = {
+		has_country_flag = insyaa_invention_chassis_menu_open
+	}
+}
 custom_button = {
 	name = insyaa_invention_chassis_menu
 	tooltip = insyaa_invention_chassis_menu_tt
-	potential = {
-		has_country_flag = artifice_invention_menu_open_insyaa_mechanim
-	}
+	
 	frame = {
 		number = 1
 		trigger = {
@@ -15313,6 +15220,11 @@ custom_button = {
 		else = {
 			hidden_effect = {
 				set_country_flag = insyaa_invention_chassis_menu_open
+				clr_country_flag = insyaa_invention_tier4_menu_open
+				clr_country_flag = insyaa_invention_head_menu_open
+				clr_country_flag = insyaa_invention_torso_menu_open
+				clr_country_flag = insyaa_invention_arms_menu_open
+				clr_country_flag = insyaa_invention_legs_menu_open
 			}
 			if = {
 				limit = {
@@ -15350,14 +15262,9 @@ custom_button = {
 	}
 }
 custom_button = {
-	name = insyaa_invention_chassis_1_1
+	name = insyaa_invention_chassis_1
 	tooltip = artifice_invention_chassis_heavy
-	potential = {
-		AND = {
-			has_country_flag = artifice_invention_menu_open_insyaa_mechanim
-			has_country_flag = insyaa_invention_chassis_menu_open
-		}
-	}
+	
 	frame = {
 		number = 1
 		trigger = {
@@ -15409,14 +15316,9 @@ custom_button = {
 	}
 }
 custom_button = {
-	name = insyaa_invention_chassis_2_1
+	name = insyaa_invention_chassis_4
 	tooltip = artifice_invention_chassis_light
-	potential = {
-		AND = {
-			has_country_flag = artifice_invention_menu_open_insyaa_mechanim
-			has_country_flag = insyaa_invention_chassis_menu_open
-		}
-	}
+	
 	frame = {
 		number = 1
 		trigger = {
@@ -15468,14 +15370,9 @@ custom_button = {
 	}
 }
 custom_button = {
-	name = insyaa_invention_chassis_1_2
+	name = insyaa_invention_chassis_2
 	tooltip = artifice_invention_chassis_waterproof
-	potential = {
-		AND = {
-			has_country_flag = artifice_invention_menu_open_insyaa_mechanim
-			has_country_flag = insyaa_invention_chassis_menu_open
-		}
-	}
+	
 	frame = {
 		number = 1
 		trigger = {
@@ -15527,14 +15424,9 @@ custom_button = {
 	}
 }
 custom_button = {
-	name = insyaa_invention_chassis_2_2
+	name = insyaa_invention_chassis_5
 	tooltip = artifice_invention_chassis_soarer_struts
-	potential = {
-		AND = {
-			has_country_flag = artifice_invention_menu_open_insyaa_mechanim
-			has_country_flag = insyaa_invention_chassis_menu_open
-		}
-	}
+	
 	frame = {
 		number = 1
 		trigger = {
@@ -15586,50 +15478,9 @@ custom_button = {
 	}
 }
 custom_button = {
-	name = insyaa_invention_chassis_1_3
-	tooltip = insyaa_invention_chassis_1_3_tt
-	potential = {
-		AND = {
-			has_country_flag = artifice_invention_menu_open_insyaa_mechanim
-			has_country_flag = insyaa_invention_chassis_menu_open
-		}
-	}
-	frame = {
-		number = 1
-		trigger = {
-			always = yes
-		}
-	}
-	frame = {
-		number = 2
-		trigger = {
-			always = no
-		}
-	}
-	frame = {
-		number = 3
-		trigger = {
-			always = no
-		}
-	}
-	trigger = {
-		hidden_trigger = {
-			always = no
-		}
-	}
-	effect = {
-		
-	}
-}
-custom_button = {
-	name = insyaa_invention_chassis_2_3
-	tooltip = insyaa_invention_chassis_2_3_tt
-	potential = {
-		AND = {
-			has_country_flag = artifice_invention_menu_open_insyaa_mechanim
-			has_country_flag = insyaa_invention_chassis_menu_open
-		}
-	}
+	name = insyaa_invention_chassis_3
+	tooltip = insyaa_invention_chassis_3_tt
+	
 	frame = {
 		number = 1
 		trigger = {
@@ -15658,12 +15509,16 @@ custom_button = {
 	}
 }
 #Arms
+custom_window = {
+	name = insyaa_artificery_window_arms
+	potential = {
+		has_country_flag = insyaa_invention_arms_menu_open
+	}
+}
 custom_button = {
 	name = insyaa_invention_arms_menu
 	tooltip = insyaa_invention_arms_menu_tt
-	potential = {
-		has_country_flag = artifice_invention_menu_open_insyaa_mechanim
-	}
+	
 	frame = {
 		number = 1
 		trigger = {
@@ -15696,6 +15551,11 @@ custom_button = {
 		else = {
 			hidden_effect = {
 				set_country_flag = insyaa_invention_arms_menu_open
+				clr_country_flag = insyaa_invention_tier4_menu_open
+				clr_country_flag = insyaa_invention_head_menu_open
+				clr_country_flag = insyaa_invention_torso_menu_open
+				clr_country_flag = insyaa_invention_chassis_menu_open
+				clr_country_flag = insyaa_invention_legs_menu_open
 			}
 			if = {
 				limit = {
@@ -15733,14 +15593,9 @@ custom_button = {
 	}
 }
 custom_button = {
-	name = insyaa_invention_arms_1_1
+	name = insyaa_invention_arms_1
 	tooltip = artifice_invention_arms_dual_pair
-	potential = {
-		AND = {
-			has_country_flag = artifice_invention_menu_open_insyaa_mechanim
-			has_country_flag = insyaa_invention_arms_menu_open
-		}
-	}
+	
 	frame = {
 		number = 1
 		trigger = {
@@ -15792,14 +15647,9 @@ custom_button = {
 	}
 }
 custom_button = {
-	name = insyaa_invention_arms_1_2
+	name = insyaa_invention_arms_2
 	tooltip = artifice_invention_arms_stabilizer
-	potential = {
-		AND = {
-			has_country_flag = artifice_invention_menu_open_insyaa_mechanim
-			has_country_flag = insyaa_invention_arms_menu_open
-		}
-	}
+	
 	frame = {
 		number = 1
 		trigger = {
@@ -15851,14 +15701,9 @@ custom_button = {
 	}
 }
 custom_button = {
-	name = insyaa_invention_arms_2_1
+	name = insyaa_invention_arms_3
 	tooltip = artifice_invention_arms_construction
-	potential = {
-		AND = {
-			has_country_flag = artifice_invention_menu_open_insyaa_mechanim
-			has_country_flag = insyaa_invention_arms_menu_open
-		}
-	}
+	
 	frame = {
 		number = 1
 		trigger = {
@@ -15910,14 +15755,9 @@ custom_button = {
 	}
 }
 custom_button = {
-	name = insyaa_invention_arms_2_2
+	name = insyaa_invention_arms_4
 	tooltip = artifice_invention_arms_sonic_firearm
-	potential = {
-		AND = {
-			has_country_flag = artifice_invention_menu_open_insyaa_mechanim
-			has_country_flag = insyaa_invention_arms_menu_open
-		}
-	}
+	
 	frame = {
 		number = 1
 		trigger = {
@@ -15969,50 +15809,9 @@ custom_button = {
 	}
 }
 custom_button = {
-	name = insyaa_invention_arms_3_1
-	tooltip = insyaa_invention_arms_3_1_tt
-	potential = {
-		AND = {
-			has_country_flag = artifice_invention_menu_open_insyaa_mechanim
-			has_country_flag = insyaa_invention_arms_menu_open
-		}
-	}
-	frame = {
-		number = 1
-		trigger = {
-			always = yes
-		}
-	}
-	frame = {
-		number = 2
-		trigger = {
-			always = no
-		}
-	}
-	frame = {
-		number = 3
-		trigger = {
-			always = no
-		}
-	}
-	trigger = {
-		hidden_trigger = {
-			always = no
-		}
-	}
-	effect = {
-		
-	}
-}
-custom_button = {
-	name = insyaa_invention_arms_3_2
-	tooltip = insyaa_invention_arms_3_2_tt
-	potential = {
-		AND = {
-			has_country_flag = artifice_invention_menu_open_insyaa_mechanim
-			has_country_flag = insyaa_invention_arms_menu_open
-		}
-	}
+	name = insyaa_invention_arms_5
+	tooltip = insyaa_invention_arms_5_tt
+	
 	frame = {
 		number = 1
 		trigger = {
@@ -16041,12 +15840,16 @@ custom_button = {
 	}
 }
 #Legs
+custom_window = {
+	name = insyaa_artificery_window_legs
+	potential = {
+		has_country_flag = insyaa_invention_legs_menu_open
+	}
+}
 custom_button = {
 	name = insyaa_invention_legs_menu
 	tooltip = insyaa_invention_legs_menu_tt
-	potential = {
-		has_country_flag = artifice_invention_menu_open_insyaa_mechanim
-	}
+	
 	frame = {
 		number = 1
 		trigger = {
@@ -16079,6 +15882,11 @@ custom_button = {
 		else = {
 			hidden_effect = {
 				set_country_flag = insyaa_invention_legs_menu_open
+				clr_country_flag = insyaa_invention_tier4_menu_open
+				clr_country_flag = insyaa_invention_head_menu_open
+				clr_country_flag = insyaa_invention_torso_menu_open
+				clr_country_flag = insyaa_invention_chassis_menu_open
+				clr_country_flag = insyaa_invention_arms_menu_open
 			}
 			if = {
 				limit = {
@@ -16116,14 +15924,9 @@ custom_button = {
 	}
 }
 custom_button = {
-	name = insyaa_invention_legs_1_1
+	name = insyaa_invention_legs_1
 	tooltip = artifice_invention_legs_quadripedal
-	potential = {
-		AND = {
-			has_country_flag = artifice_invention_menu_open_insyaa_mechanim
-			has_country_flag = insyaa_invention_legs_menu_open
-		}
-	}
+	
 	frame = {
 		number = 1
 		trigger = {
@@ -16175,14 +15978,9 @@ custom_button = {
 	}
 }
 custom_button = {
-	name = insyaa_invention_legs_2_1
+	name = insyaa_invention_legs_4
 	tooltip = artifice_invention_legs_bipedal
-	potential = {
-		AND = {
-			has_country_flag = artifice_invention_menu_open_insyaa_mechanim
-			has_country_flag = insyaa_invention_legs_menu_open
-		}
-	}
+	
 	frame = {
 		number = 1
 		trigger = {
@@ -16235,14 +16033,9 @@ custom_button = {
 }
 
 custom_button = {
-	name = insyaa_invention_legs_1_2
+	name = insyaa_invention_legs_2
 	tooltip = artifice_invention_legs_octipedal
-	potential = {
-		AND = {
-			has_country_flag = artifice_invention_menu_open_insyaa_mechanim
-			has_country_flag = insyaa_invention_legs_menu_open
-		}
-	}
+	
 	frame = {
 		number = 1
 		trigger = {
@@ -16295,14 +16088,9 @@ custom_button = {
 }
 
 custom_button = {
-	name = insyaa_invention_legs_2_2
+	name = insyaa_invention_legs_5
 	tooltip = artifice_invention_legs_trailblazer
-	potential = {
-		AND = {
-			has_country_flag = artifice_invention_menu_open_insyaa_mechanim
-			has_country_flag = insyaa_invention_legs_menu_open
-		}
-	}
+	
 	frame = {
 		number = 1
 		trigger = {
@@ -16354,50 +16142,9 @@ custom_button = {
 	}
 }
 custom_button = {
-	name = insyaa_invention_legs_1_3
-	tooltip = insyaa_invention_legs_1_3_tt
-	potential = {
-		AND = {
-			has_country_flag = artifice_invention_menu_open_insyaa_mechanim
-			has_country_flag = insyaa_invention_legs_menu_open
-		}
-	}
-	frame = {
-		number = 1
-		trigger = {
-			always = yes
-		}
-	}
-	frame = {
-		number = 2
-		trigger = {
-			always = no
-		}
-	}
-	frame = {
-		number = 3
-		trigger = {
-			always = no
-		}
-	}
-	trigger = {
-		hidden_trigger = {
-			always = no
-		}
-	}
-	effect = {
-		
-	}
-}
-custom_button = {
-	name = insyaa_invention_legs_2_3
-	tooltip = insyaa_invention_legs_2_3_tt
-	potential = {
-		AND = {
-			has_country_flag = artifice_invention_menu_open_insyaa_mechanim
-			has_country_flag = insyaa_invention_legs_menu_open
-		}
-	}
+	name = insyaa_invention_legs_3
+	tooltip = insyaa_invention_legs_3_tt
+	
 	frame = {
 		number = 1
 		trigger = {

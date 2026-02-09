@@ -2409,7 +2409,7 @@ defined_text = {
 		}
 	}
 	text = {
-		localisation_key = insyaa_invention_head_legs_loc_empty
+		localisation_key = insyaa_invention_legs_menu_loc_empty
 		trigger = {
 		}
 	}
