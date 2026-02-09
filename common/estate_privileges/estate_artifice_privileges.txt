@@ -1277,9 +1277,7 @@ estate_artificers_monopoly_of_damestear = {
 	loyalty = 0.05
 	is_valid = {
 		has_dlc = "Emperor"
-		any_owned_province = {
-			trade_goods = damestear
-		}
+		damestear = 1
 	}
 	can_select = {
 		if = {
@@ -1301,6 +1299,7 @@ estate_artificers_monopoly_of_damestear = {
 			tooltip = JY_LF_not_trading #Anbennar
 			NOT = { has_country_modifier = JY_LF_recent_trade }
 		}
+		NOT = { has_estate_privilege = estate_mages_monopoly_of_damestear }
 	}
 	on_granted = {
 		add_mercantilism = 1
