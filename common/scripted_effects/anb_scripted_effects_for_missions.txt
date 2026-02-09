@@ -21424,8 +21424,13 @@ B54_on_estate_study_effect = {
 			B54_se_upgrade_deadmines_reapfields = { type = reapfields }
 		}
 		if = { limit = { has_country_flag = necromancy_advancement is_estate_necromancy_level_2 = yes }
-			change_variable = { which = var_B54_raise_fraction_gov_power 	value = 5 }
-			change_variable = { which = var_B54_raise_fraction_manpower 	value = 5 }
+			if = { limit = { is_at_war = yes } # Dedicate everything manpower if at war.
+				change_variable = { which = var_B54_raise_fraction_manpower 	value = 10 }
+			}
+			else = {
+				change_variable = { which = var_B54_raise_fraction_gov_power 	value = 5 }
+				change_variable = { which = var_B54_raise_fraction_manpower 	value = 5 }
+			}
 		}
 	}
 }
@@ -21494,8 +21499,8 @@ B54_se_initialize_necronomics_vars = {
 	set_variable = { which = var_B54_reapfields_num 			value = 0 }
 	set_variable = { which = var_B54_reapfields_cost 			value = @necronomics_level_1_cost }
 	set_variable = { which = var_B54_dev 						value = 0 }	
-	set_variable = { which = var_B54_raise_fraction_gov_power 	value = 20 }
-	set_variable = { which = var_B54_raise_fraction_manpower 	value = 20 }
+	set_variable = { which = var_B54_raise_fraction_gov_power 	value = 0 }
+	set_variable = { which = var_B54_raise_fraction_manpower 	value = 40 } # Start at all manpower, since it is unlocked during the war.
 }
 
 # Country scope
