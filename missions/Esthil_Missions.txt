@@ -693,8 +693,11 @@ esthil_missions_c1 = {
 				amount = 10
 				desc = B54_tt_num_of_reapfields
 			}
-			is_month = 7
-			NOT = { is_month = 9 }
+			custom_trigger_tooltip = {
+				tooltip = B54_tt_month_8_or_9
+				is_month = 7
+				NOT = { is_month = 9 }
+			}
 			OR = {
 				has_cast_plant_growth = yes
 				has_cast_deposit_divination = yes
