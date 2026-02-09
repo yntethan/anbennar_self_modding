@@ -26,6 +26,21 @@ defined_text = {
 }
 
 defined_text = {
+	name = dyn_loc_B54_total_gov_power
+	random = no
+
+	text = {
+		localisation_key = dyn_loc_B54_total_gov_power_thousands
+		trigger = { check_variable = { which = var_B54_total_gov_power value = 100000 } }
+	}
+
+	text = {
+		localisation_key = dyn_loc_B54_total_gov_power_raw
+		trigger = { always = yes }
+	}
+}
+
+defined_text = {
 	name = dyn_loc_B54_permitted_enemies
 	random = no
 

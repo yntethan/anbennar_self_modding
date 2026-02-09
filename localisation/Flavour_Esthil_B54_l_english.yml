@@ -479,12 +479,12 @@
 
  B54_tt_magic_project_stage_1_done: "Has completed the §Yfirst stage§! of the §YNecronomics§! magic project." # Esthil TODO, final name
  B54_tt_farm_estates_bonus: "Every current and future province with §YFarm Estate§! gains the following bonus:"
- B54_tt_reapfields_enabled_1: "Every current and future provinces with both §YFarm Estates§! and a §YMage Tower§! will gain the §YReapfields§! modifier if not already present, costing §R-[Root.var_B54_deadmines_cost.GetValue]§! §PToiling Souls§! per month."
+ B54_tt_reapfields_enabled_1: "Every current and future provinces with both §YFarm Estates§! and a §YMage Tower§! will gain the §YReapfields§! modifier if not already present, costing §R-10§! §PToiling Souls§! per month."
  B54_tt_no_gold_flip: "Any province producing §YGold§! is exempt from this effect."
  B54_tt_reapfields_enabled_2: "\nUnlock the ability to toggle §YReapfields§! modifiers."
 
  B54_tt_weapons_bonus: "\nEvery current and future province with a §YWeapons Manufactory§! gains the following bonus:"
- B54_tt_deadmines_enabled: "Every current and future provinces with both a §YWeapons Manufactory§! and a §YMage Tower§! will gain the §YDeadmines§! modifier if not already present, costing §R-[Root.var_B54_deadmines_cost.GetValue]§! §PToiling Souls§! per month.\n"
+ B54_tt_deadmines_enabled: "Every current and future provinces with both a §YWeapons Manufactory§! and a §YMage Tower§! will gain the §YDeadmines§! modifier if not already present, costing §R-10§! §PToiling Souls§! per month.\n"
 
  B54_tt_necrocrats_disable_privileges: "§YDisable§! the §YMagocratic Administration§! and §YCaretakers of Mage Towers§! privileges."
  B54_tt_a_source_of_power_divination: "If or when the §Y[Root.GetMagesName]§! are §ZProficient§! in Divination:"
@@ -492,7 +492,7 @@
  B54_tt_a_source_of_power_later: "These effects can be achieved at a later point, once the requisite Estate Spell Levels have been achieved."
 
  B54_tt_deadmines_established_1: "Every required province gains the following modifiers:"
- B54_tt_deadmines_established_2: "Furthermore, required provinces that do not produce a mineable good will change its trade good to either §YIron§! or §YCopper§!.\n\nEach §YDeadmines§! will cost §R-5§! §PToiling Souls§! per month.\n"
+ B54_tt_deadmines_established_2: "Furthermore, required provinces that do not produce a mineable good will change its trade good to either §YIron§! or §YCopper§!.\n\nEach §YDeadmines§! will cost §R-[Root.var_B54_deadmines_cost.GetValue]§! §PToiling Souls§! per month.\n"
  B54_tt_deadmines_established_3: "Unlock the ability to toggle §YDeadmines§! modifiers."
 
  B54_tt_owns_land_within_white_walls: "Own the entirety of the §YWhite Walls§! and the lands they enclose."
@@ -560,7 +560,7 @@
  # Necronomics gov mechanic
  B54_tt_gov_reform_enabled: "Enable the §YNecronomics§! government mechanic!
  B54_tt_necronomics_btn_aid_build: "Toggle §YAid Construction§!"
- B54_tt_necronomics_btn_aid_build_effect: "While §YAid Construction§! is enabled, subtract §Y1000§! §PToiling Souls§! per 100¤ base cost of constructed buildings."
+ B54_tt_necronomics_btn_aid_build_effect: "While §YAid Construction§! is enabled, subtract §Y2500§! §PToiling Souls§! per 100¤ base cost of constructed buildings."
  B54_tt_necronomics_btn_aid_deadmines: "Toggle §YDeadmines§!"
  B54_tt_necronomics_btn_aid_reapfields: "Toggle §YReapfields§!"
  B54_tt_necronomics_btn_aid_dev: "Toggle §YAid Development§!"
@@ -570,9 +570,12 @@
  B54_tt_enable_aid_development: "Enable the §YAid Development§! ability."
  B54_tt_upgrade_aid_development: "§YAid Development§! now provides an additional §G-5%§! Development Cost."
 
- B54_gui_necronomics_gov_power: "[Root.var_B54_total_gov_power.GetValue]"
+ B54_gui_necronomics_gov_power: "[dyn_loc_B54_total_gov_power]"
 
- B54_tt_gov_power: "Current §PToiling Souls§! available: §Y[Root.var_B54_total_gov_power.GetValue]§!\n\n§PToiling Souls§! are gained by purging Orc or Goblins, with majorities providing §Y15000§! and minorities provide §Y5000§!, or by winning battles against non-rebels[dyn_loc_B54_permitted_enemies], where [dyn_loc_B54_up_to][dyn_loc_B54_casualty_proportion] of casualties are turned into §PToiling Souls§!.\n\n[dyn_loc_B54_gov_power]"
+ B54_tt_gov_power: "Current §PToiling Souls§! available: §Y[dyn_loc_B54_total_gov_power]§!\n\n§PToiling Souls§! are gained by purging Orc or Goblins, with majorities providing §Y15000§! and minorities provide §Y5000§!, or by winning battles against non-rebels[dyn_loc_B54_permitted_enemies], where [dyn_loc_B54_up_to][dyn_loc_B54_casualty_proportion] of casualties are turned into §PToiling Souls§!.\n\n[dyn_loc_B54_gov_power]"
+
+ dyn_loc_B54_total_gov_power_raw: "[Root.var_B54_total_gov_power.GetValue]"
+ dyn_loc_B54_total_gov_power_thousands: "[Root.var_B54_total_gov_power_thousands.GetValue]k"
 
  dyn_loc_B54_permitted_enemies_orcs_goblins: " while solely at war with §YOrcs§! or §YGoblins§!"
  dyn_loc_B54_permitted_enemies_free: ""
@@ -601,26 +604,26 @@
  B54_tt_enable_reapfields: "Enable §Y[Root.var_B54_reapfields_num.GetValue]§! Reapfields, costing §R-[Root.var_B54_reapfields_upkeep.GetValue]§! §PToiling Souls§! per month."
  B54_tt_disable_reapfields: "Disable §Y[Root.var_B54_reapfields_num.GetValue]§! Reapfields, saving §G[Root.var_B54_reapfields_upkeep.GetValue]§! §PToiling Souls§! per month."
 
- B54_tt_necronomics_upgrade_deadmines: "Upgrade all current and future §YDeadmines§!, providing an additional §G+0.2§! Local Goods Produced and §G+20%§! Local Goods Produced Modifier, but increasing their monthly §PToiling Souls§! cost by §Y10§!.\n"
- B54_tt_necronomics_upgrade_reapfields: "Upgrade all current and future §YReapfields§!, providing an additional §G+0.2§! Local Goods Produced and §G+30%§! Local Goods Produced Modifier, but increasing their monthly §PToiling Souls§! cost by §Y10§!.\n"
+ B54_tt_necronomics_upgrade_deadmines: "Upgrade all current and future §YDeadmines§!, providing an additional §G+0.2§! Local Goods Produced and §G+20%§! Local Goods Produced Modifier, but increasing their monthly §PToiling Souls§! cost by §Y20§!.\n"
+ B54_tt_necronomics_upgrade_reapfields: "Upgrade all current and future §YReapfields§!, providing an additional §G+0.2§! Local Goods Produced and §G+30%§! Local Goods Produced Modifier, but increasing their monthly §PToiling Souls§! cost by §Y20§!.\n"
 
  B54_tt_necronomics_btn_more_workers: "Direct our Necromancers to raise more slain enemies as workers, increasing the proportion of casualties in won battles going to §PToiling Souls§! by §Y5%§!. (Currently: §Y[Root.var_B54_raise_fraction_gov_power.GetValue]%§!/[dyn_loc_B54_casualty_proportion])"
  B54_tt_necronomics_btn_more_soldiers: "Direct our Necromancers to raise more slain enemies as soldiers, increasing the proportion of casualties in won battles being turned to soldiers by §Y5%§!. (Currently: §Y[Root.var_B54_raise_fraction_manpower.GetValue]%§!/[dyn_loc_B54_casualty_proportion])"
 
- B54_tt_aid_construction_cost_1000: "§R-1000§! §PToiling Souls§!. (Currently: §Y[From.var_B54_total_gov_power.GetValue]§!)"
- B54_tt_aid_construction_cost_2000: "§R-2000§! §PToiling Souls§!. (Currently: §Y[From.var_B54_total_gov_power.GetValue]§!)"
- B54_tt_aid_construction_cost_3000: "§R-3000§! §PToiling Souls§!. (Currently: §Y[From.var_B54_total_gov_power.GetValue]§!)"
- B54_tt_aid_construction_cost_4000: "§R-4000§! §PToiling Souls§!. (Currently: §Y[From.var_B54_total_gov_power.GetValue]§!)"
- B54_tt_aid_construction_cost_5000: "§R-5000§! §PToiling Souls§!. (Currently: §Y[From.var_B54_total_gov_power.GetValue]§!)"
- B54_tt_aid_construction_cost_6000: "§R-6000§! §PToiling Souls§!. (Currently: §Y[From.var_B54_total_gov_power.GetValue]§!)"
- B54_tt_aid_construction_cost_8000: "§R-8000§! §PToiling Souls§!. (Currently: §Y[From.var_B54_total_gov_power.GetValue]§!)"
+ B54_tt_aid_construction_cost_1000: "§R-2500§! §PToiling Souls§!. (Currently: §Y[From.var_B54_total_gov_power.GetValue]§!)"
+ B54_tt_aid_construction_cost_2000: "§R-5000§! §PToiling Souls§!. (Currently: §Y[From.var_B54_total_gov_power.GetValue]§!)"
+ B54_tt_aid_construction_cost_3000: "§R-7500§! §PToiling Souls§!. (Currently: §Y[From.var_B54_total_gov_power.GetValue]§!)"
+ B54_tt_aid_construction_cost_4000: "§R-10000§! §PToiling Souls§!. (Currently: §Y[From.var_B54_total_gov_power.GetValue]§!)"
+ B54_tt_aid_construction_cost_5000: "§R-12500§! §PToiling Souls§!. (Currently: §Y[From.var_B54_total_gov_power.GetValue]§!)"
+ B54_tt_aid_construction_cost_6000: "§R-15000§! §PToiling Souls§!. (Currently: §Y[From.var_B54_total_gov_power.GetValue]§!)"
+ B54_tt_aid_construction_cost_8000: "§R-20000§! §PToiling Souls§!. (Currently: §Y[From.var_B54_total_gov_power.GetValue]§!)"
  B54_tt_cost_unaffordable: "§RInsufficient§! §PToiling Souls§!. (Currently: §Y[From.var_B54_total_gov_power.GetValue]§!)"
 
- B54_tt_aid_development_cost: "§R-1000§! §PToiling Souls§!. (Currently: §Y[From.Owner.var_B54_total_gov_power.GetValue]§!)"
+ B54_tt_aid_development_cost: "§R-2500§! §PToiling Souls§!. (Currently: §Y[From.Owner.var_B54_total_gov_power.GetValue]§!)"
 
- B54_tt_enable_aid_development_all_provinces_tt: "§YAid Development§! will be applied to all owned provinces."
+ B54_tt_enable_aid_development_all_provinces_tt: "§YAid Development§! will be applied to all owned provinces. While this modifier is active, developing an owned province will cost §R2500§! §PToiling Souls§!."
  B54_tt_disable_aid_development_all_provinces_tt: "§YAid Development§! will be disabled in all owned provinces."
- B54_tt_not_enough_gov_power_for_aid_development: "To enable §YAid Development§!, we need at least §Y1000§! §PToiling Souls§!. (Currently: §Y[From.Owner.var_B54_total_gov_power.GetValue]§!)"
+ B54_tt_not_enough_gov_power_for_aid_development: "To enable §YAid Development§!, we need at least §Y2500§! §PToiling Souls§!. (Currently: §Y[From.Owner.var_B54_total_gov_power.GetValue]§!)"
 
  B54_tt_deadmines_reapfields_disabled_notification: "We ran out of §PToiling Souls§!, so all §YDeadmines§! and §YReapfields§! modifiers have been disabled."
  B54_tt_aid_construction_disabled_notification: "We did not have enough §PToiling Souls§! to support §YAid Construction§!, so it has been disabled and the latest construction cancelled."

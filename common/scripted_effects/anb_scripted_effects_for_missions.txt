@@ -21370,9 +21370,9 @@ S61_upgrade_ways_of_war = {
 ## Esthil
 # Constants
 # Change the loc if these are changed.
-@necronomics_level_1_cost = 5
-@necronomics_level_2_cost = 15
-@necronomics_level_3_cost = 25
+@necronomics_level_1_cost = 10
+@necronomics_level_2_cost = 30
+@necronomics_level_3_cost = 50
 
 # Country scope
 B54_se_increase_food_scarcity = {
@@ -21512,6 +21512,9 @@ B54_se_monthly_effect = {
 		B54_se_disable_all_deadmines_reapfields = { type = reapfields }
 		country_event = { id = flavor_esthil.101 }
 	}
+	set_variable = { which = var_B54_total_gov_power_thousands which = var_B54_total_gov_power }
+	divide_variable = { which = var_B54_total_gov_power_thousands value = 1000 }
+	round_variable = { which = var_B54_total_gov_power_thousands value = -1 }
 }
 
 # Country scope
@@ -21758,13 +21761,13 @@ B54_se_subtract_construction_cost = {
 				has_country_modifier = B54_cmod_necronomics_aid_construction
 			} 
 		}
-		[[cost_100] B54_se_subtract_construction_cost_effect = { gov_power_cost = 1000 } ]
-		[[cost_200] B54_se_subtract_construction_cost_effect = { gov_power_cost = 2000 } ]
-		[[cost_300] B54_se_subtract_construction_cost_effect = { gov_power_cost = 3000 } ]
-		[[cost_400] B54_se_subtract_construction_cost_effect = { gov_power_cost = 4000 } ]
-		[[cost_500] B54_se_subtract_construction_cost_effect = { gov_power_cost = 5000 } ]
-		[[cost_600] B54_se_subtract_construction_cost_effect = { gov_power_cost = 6000 } ]
-		[[cost_800] B54_se_subtract_construction_cost_effect = { gov_power_cost = 8000 } ]
+		[[cost_100] B54_se_subtract_construction_cost_effect = { gov_power_cost = 2500 } ]
+		[[cost_200] B54_se_subtract_construction_cost_effect = { gov_power_cost = 5000 } ]
+		[[cost_300] B54_se_subtract_construction_cost_effect = { gov_power_cost = 7500 } ]
+		[[cost_400] B54_se_subtract_construction_cost_effect = { gov_power_cost = 10000 } ]
+		[[cost_500] B54_se_subtract_construction_cost_effect = { gov_power_cost = 12500 } ]
+		[[cost_600] B54_se_subtract_construction_cost_effect = { gov_power_cost = 15000 } ]
+		[[cost_800] B54_se_subtract_construction_cost_effect = { gov_power_cost = 20000 } ]
 	}
 }
 
@@ -21784,9 +21787,9 @@ B54_se_subtract_construction_cost_effect = {
 }
 
 B54_se_subtract_development_cost_effect = {
-	hidden_effect = { owner = { change_variable = { which = var_B54_total_gov_power value = -1000 } } }
+	hidden_effect = { owner = { change_variable = { which = var_B54_total_gov_power value = -2500 } } }
 	custom_tooltip = B54_tt_aid_development_cost
-	if = { limit = { owner = { NOT = { check_variable = { which = var_B54_total_gov_power value = 1000 } } } }
+	if = { limit = { owner = { NOT = { check_variable = { which = var_B54_total_gov_power value = 2500 } } } }
 		custom_tooltip = B54_tt_cost_unaffordable
 		hidden_effect = {
 			owner = {
