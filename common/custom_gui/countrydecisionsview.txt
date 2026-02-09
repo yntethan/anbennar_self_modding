@@ -408,14 +408,6 @@ custom_button = {
 		
 	}
 	effect = {
-		hidden_effect = {
-			random = {
-				chance = 0.01
-				random_owned_province = {
-					add_kobold_minority_size_effect = yes
-				}
-			}
-		}
 	}
 }
 
@@ -552,7 +544,7 @@ custom_button = {
 #Unique Tab
 custom_button = {
 	name = artificery_unique_tab
-	tooltip = artificery_unique_tab_tt
+	tooltip = artificery_unique_selection_tt
 	potential = { artifice_invention_has_any_menu_open = yes }
 	frame = {
 		number = 1 
@@ -593,7 +585,7 @@ custom_button = {
 #Insyya Tab
 custom_button = {
 	name = artificery_insyaa_tab
-	tooltip = artificery_unique_selection_tt
+	tooltip = artificery_insyaa_tab_tt
 	potential = { artifice_invention_has_any_menu_open = yes }
 	frame = {
 		number = 1 
@@ -6810,15 +6802,8 @@ custom_button = {
 	}
 	trigger = {
 		hidden_trigger = {
-			OR = {
-				AND = {
-					has_country_flag = unlocked_artifice_invention_eplusplus_compound
-					has_country_modifier = goblin_military
-				}
-				AND = {
-					has_country_flag = unlocked_artifice_invention_mech_pillar_scouts
-					has_country_modifier = mechanim_military
-				}
+				has_country_flag = unlocked_artifice_invention_eplusplus_compound
+				has_country_flag = unlocked_artifice_invention_mech_pillar_scouts
 			}
 		}
 	}
@@ -7836,7 +7821,9 @@ custom_button = {
 		}
 	}
 	trigger = {
-		has_country_flag = unlocked_artifice_invention_mech_terrain_specialization
+		hidden_trigger = {
+			has_country_flag = unlocked_artifice_invention_mech_terrain_specialization
+		}
 	}
  	effect = { 
 		if = {
@@ -14529,7 +14516,7 @@ custom_button = {
 		has_country_flag = artifice_invention_menu_open_insyaa_mechanim
 	}
 	frame = {
-		number = 2
+		number = 1
 		trigger = {
 			NOT = { has_country_flag = insyaa_invention_head_menu_unlocked }
 		}

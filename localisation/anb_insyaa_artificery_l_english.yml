@@ -247,3 +247,8 @@
  mechanim_advancement_scripted_effect_level4.tt: "Gain access to changing body parts in Mechanim Chassis Menu"
  mechanim_advancement_scripted_effect_level5.tt: "Gain access to changing body parts in Mechanim Head Menu"
  artifice_no_base_privileges.tt: "I HATE YOU AND YOU CANT USE THIS! sorry :C"
+ #Other Modifiers
+ artifice_new_slave_mechanims: "Children of Molten Scrap"
+ artifice_new_tolerant_mechanims_gen_1: "Wobbly Steps"
+ artifice_new_tolerant_mechanims_gen_2: "Uncertain Steps"
+ artifice_new_tolerant_mechanims_gen_3: "Firm Steps"

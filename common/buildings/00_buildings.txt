@@ -4971,54 +4971,18 @@ automatory = {
 					if = {
 						limit = { NOT = { has_country_flag = first_automatory_build } }
 						set_country_flag = first_automatory_build
-						if = {
-							limit = {
-								high_tolerance_mechanim_race_trigger = yes
-							}
-							country_event = {
-								id = insyaa_flavour.50
-							}
-						}
-						else = {
-							country_event = {
-								id = insyaa_flavour.51
-							}
-						}
 					}
 					else_if = {
 						limit = {
 							NOT = { has_country_flag = second_automatory_build }
 						}
 						set_country_flag = second_automatory_build
-						if = {
-							limit = {
-								high_tolerance_mechanim_race_trigger = yes
-							}
-							country_event = {
-								id = insyaa_flavour.50
-							}
-						}
-						else = {
-							country_event = {
-								id = insyaa_flavour.51
-							}
-						}
 					}
 					else = {
 						set_country_flag = third_automatory_build
-						if = {
-							limit = {
-								high_tolerance_mechanim_race_trigger = yes
-							}
-							country_event = {
-								id = insyaa_flavour.50
-							}
-						}
-						else = {
-							country_event = {
-								id = insyaa_flavour.51
-							}
-						}
+					}
+					country_event = {
+						id = insyaa_flavour.50
 					}
 				}
 			}
@@ -5052,7 +5016,6 @@ automatory = {
 			clr_province_flag = latest_manufactory_built_is_mills
 			clr_province_flag = latest_manufactory_built_is_furnace
 			clr_province_flag = latest_manufactory_built_is_mage_tower
-			clr_province_flag = latest_manufactory_built_is_automatory
 		}
 		#Anbennar - Thangoya Tier 2 Reform Mechanic, Feel Free To Reuse
 		if = {

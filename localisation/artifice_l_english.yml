@@ -361,7 +361,7 @@
  artificery_tier_3_selection_tt:0 "Show Tier III Inventions"
  artificery_cultural_selection_tt:0 "Show Cultural/Religious/Racial Inventions"
  artificery_unique_selection_tt:0 "Show Unique Inventions"
- artificery_unique_tab_tt:0 "Show Precursor Inventions"
+ artificery_insyaa_tab_tt:0 "Show Precursor Inventions"
  x:0 ""
  has_cultural_special_invention_tt:0 "Your Culture/Religion/Racial Military/Capital Location has access to special inventions."
  

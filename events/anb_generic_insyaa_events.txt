@@ -408,10 +408,22 @@ country_event = { # Golodh, Wandering
 	}
 }
 
-country_event = { #Automatory event Tolerant
+country_event = { #Automatory event
 	id = insyaa_flavour.50
 	title = insyaa_flavour.50.t
-	desc = insyaa_flavour.50.d
+	desc = {
+		desc = insyaa_flavour.50.da
+		trigger = {
+			high_tolerance_mechanim_race_trigger = yes
+		}
+	}
+	desc = {
+		desc = insyaa_flavour.50.db
+		trigger = {
+			NOT = { high_tolerance_mechanim_race_trigger = yes }
+		}
+	}
+	
 	picture = KOBOLD_HOARD_eventPicture
 	
 	is_triggered_only = yes
@@ -469,70 +481,38 @@ country_event = { #Automatory event Tolerant
 				add_mechanim_minority_size_effect = yes
 			}
 		}
-		ai_chance = { factor = 1 }
-	}
-}
-country_event = { #Automatory event NOT Tolerant
-	id = insyaa_flavour.51
-	title = insyaa_flavour.51.t
-	desc = insyaa_flavour.51.d
-	picture = KOBOLD_HOARD_eventPicture
-	
-	is_triggered_only = yes
-	trigger = {
-		any_owned_province = {
-			NOT = {
-				fast_has_pop_of_race = { race = mechanim }
-			}
-		}
-	}
-
-	immediate = {
-		random_owned_province = {
-			limit = {
-				development = 25
-				NOT = { fast_has_pop_of_race = { race = mechanim } }
-			}
-			save_event_target_as = event_province
-		}
 		if = {
-			limit = {
-				NOT = {
-					has_saved_event_target = event_province
-				}
-			}
-			random_owned_province = {
-				limit = {
-					development = 15
-					NOT = { fast_has_pop_of_race = { race = mechanim } }
-				}
-				save_event_target_as = event_province
-			}
+			limit = { high_tolerance_mechanim_race_trigger = yes }
 			if = {
-				limit = {
-					NOT = {
-						has_saved_event_target = event_province
-					}
+				limit = { has_country_flag = third_automatory_build }
+				add_country_modifier = {
+					name = artifice_new_tolerant_mechanims_gen_3
+					duration = 1825
 				}
-				random_owned_province = {
-					limit = {
-						NOT = { fast_has_pop_of_race = { race = mechanim } }
-					}
-					save_event_target_as = event_province
+			}
+			else_if = {
+				limit = { has_country_flag = second_automatory_build }
+				add_country_modifier = {
+					name = artifice_new_tolerant_mechanims_gen_2
+					duration = 1825
+				}
+			}
+			else = {
+				add_country_modifier = {
+					name = artifice_new_tolerant_mechanims_gen_1
+					duration = 1825
 				}
 			}
 		}
-	}
-	
-	option = {
-		name = insyaa_flavour.51.a
-		goto = event_province
-		event_target:event_province = {
-			add_mechanim_minority_size_effect = yes
-			hidden_effect = {
-				add_mechanim_minority_size_effect = yes
+		else = {
+			event_target:event_province = {
+				add_province_modifier = {
+					name = artifice_new_slave_mechanims
+					duration = 1825
+				}
 			}
 		}
+		
 		ai_chance = { factor = 1 }
 	}
 }

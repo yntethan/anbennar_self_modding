@@ -2472,3 +2472,35 @@ defined_text = {
 		}
 	}
 }
+defined_text = {
+	name = automatory_event_title
+	random = no
+	text = {
+		localisation_key = insyaa_flavour.50.ta
+		trigger = {
+			high_tolerance_mechanim_race_trigger = yes
+		}
+	}
+	text = {
+		localisation_key = insyaa_flavour.50.tb
+		trigger = {
+			always = yes
+		}
+	}
+}
+defined_text = {
+	name = Root.automatory_event_option_a
+	random = no
+	text = {
+		localisation_key = insyaa_flavour.50.aa
+		trigger = {
+			high_tolerance_mechanim_race_trigger = yes
+		}
+	}
+	text = {
+		localisation_key = insyaa_flavour.50.ab
+		trigger = {
+			always = yes
+		}
+	}
+}
