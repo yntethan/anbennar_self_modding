@@ -8571,64 +8571,53 @@ country_event = { #Esthil necronomics event handler
 		name = magic_project_esthil_necronomics.0.a
 		ai_chance = { factor = 1 }
 
-
-		if = { limit = { has_country_flag = B54_cflag_esthil_necronomics_2 }
+		if = {
+			limit = { has_country_flag = magic_project_completed_flag }
 			if = {
 				limit = { at_least_magic_project_level = { project = esthil_necronomics level = 3 } }
 				country_event = { id = magic_project_esthil_necronomics.12 }
 			}
 			else_if = {
-				limit = {
-					check_variable = { current_experience_percent = 33 }
-					NOT = { has_ruler_modifier = studying_lichdom_prep has_ruler_modifier = studying_lichdom_circle }
-				}
-				country_event = { id = magic_project_esthil_necronomics.10 }
-			}
-			else_if = {
-				limit = {
-					check_variable = { current_experience_percent = 67 }
-					NOT = { has_ruler_modifier = studying_lichdom_cleansing has_ruler_modifier = studying_lichdom_cleansinger }
-				}
-				country_event = { id = magic_project_esthil_necronomics.11 }
-			}
-		}
-		else_if = { limit = { has_country_flag = B54_cflag_esthil_necronomics_1 }
-			if = {
 				limit = { at_least_magic_project_level = { project = esthil_necronomics level = 2 } }
 				country_event = { id = magic_project_esthil_necronomics.8 }
 			}
-			else_if = {
-				limit = {
-					check_variable = { current_experience_percent = 33 }
-					NOT = { has_ruler_modifier = studying_lichdom_roots has_ruler_modifier = studying_lichdom_bowls has_ruler_modifier = studying_lichdom_blooms }
-				}
-				country_event = { id = magic_project_esthil_necronomics.6 }
-			}
-			else_if = {
-				limit = {
-					check_variable = { current_experience_percent = 67 }
-					NOT = { has_ruler_modifier = studying_lichdom_korashi has_ruler_modifier = studying_lichdom_venom has_ruler_modifier = studying_lichdom_wyvern }
-				}
-				country_event = { id = magic_project_esthil_necronomics.7 }
-			}
-		}
-		else = {
-			if = {
-				limit = { at_least_magic_project_level = { project = esthil_necronomics level = 1 } }
+			else = {
 				country_event = { id = magic_project_esthil_necronomics.4 }
 			}
-			else_if = {
-				limit = {
-					check_variable = { current_experience_percent = 33 }
-					NOT = { has_ruler_modifier = studying_lichdom_amulet has_ruler_modifier = studying_lichdom_box }
-				}
-				country_event = { id = magic_project_esthil_necronomics.2 }
+		}
+		else_if = {
+			limit = {
+				check_variable = { current_experience_percent = 33 }
+				NOT = { has_country_flag = magic_project_first_event_happened }
+			}
+			set_country_flag = magic_project_first_event_happened
+			if = {
+				limit = { at_least_magic_project_level = { project = esthil_necronomics level = 2 } }
+				country_event = { id = magic_project_esthil_necronomics.10 }
 			}
 			else_if = {
-				limit = {
-					check_variable = { current_experience_percent = 67 }
-					NOT = { has_ruler_modifier = studying_lichdom_parchment has_ruler_modifier = studying_lichdom_runes has_ruler_modifier = studying_lichdom_blood }
-				}
+				limit = { at_least_magic_project_level = { project = esthil_necronomics level = 1 } }
+				country_event = { id = magic_project_esthil_necronomics.6 }
+			}
+			else = {
+				country_event = { id = magic_project_esthil_necronomics.2 }
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { current_experience_percent = 67 }
+				NOT = { has_country_flag = magic_project_second_event_happened }
+			}
+			set_country_flag = magic_project_second_event_happened
+			if = {
+				limit = { at_least_magic_project_level = { project = esthil_necronomics level = 2 } }
+				country_event = { id = magic_project_esthil_necronomics.11 }
+			}
+			else_if = {
+				limit = { at_least_magic_project_level = { project = esthil_necronomics level = 1 } }
+				country_event = { id = magic_project_esthil_necronomics.7 }
+			}
+			else = {
 				country_event = { id = magic_project_esthil_necronomics.3 }
 			}
 		}
@@ -8825,13 +8814,13 @@ country_event = {
 		name = magic_project_esthil_necronomics.6.b
 		ai_chance = { factor = 50 }
 		change_variable = { which = var_B54_total_gov_power value = -10000 }
-	}
-
-	option = {
-		name = magic_project_esthil_necronomics.6.c
-		ai_chance = { factor = 50 }
 		add_country_modifier = { name = B54_cmod_magic_project_mod_6_1 duration = -1 }
 	}
+
+# 	option = {
+# 		name = magic_project_esthil_necronomics.6.c
+# 		ai_chance = { factor = 50 }
+# 	}
 }
 
 # Maximizing pain
