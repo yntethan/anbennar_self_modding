@@ -1392,7 +1392,7 @@ esthil_missions_b4 = {
 		provinces_to_highlight = { }
 		
 		trigger = {
-			817 = { has_great_project = { type = bladeskeep_shaded_monument tier = 3 } }
+			817 = { has_great_project = { type = bladeskeep_shaded_monument tier = 1 } }
 			any_owned_province = { has_great_project = { type = the_north_citadel_morgurax_monument tier = 3 } }
 			always = yes
 		}
