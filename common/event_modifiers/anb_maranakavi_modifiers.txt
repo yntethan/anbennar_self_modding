@@ -69,3 +69,6 @@ L40_bribed = {
 L40_national_razor = {
 	church_loyalty_modifier = -0.15
 }
+L40_broken_ceiling = {
+	trade_goods_size = 1
+}

@@ -83,6 +83,10 @@
  flavour_maranakavi.9.d:0 "Who Will Not Be Slaves Again!"
  flavour_maranakavi.9.a:0 "Who Will Not Be Slaves Again!"
  flavour_maranakavi.9.b:0 "Who Will Not Be Slaves Again!"
+ flavour_maranakavi.10.t:0 "A World We Long To See"
+ flavour_maranakavi.10.d:0 "A World We Long To See"
+ flavour_maranakavi.10.a:0 "We are greater together!"
+ flavour_maranakavi.10.b:0 "We shall be together forevermore!"
 
  flavour_maranakavi.1500.t:0 "The Room Where It Happens"
  flavour_maranakavi.1500.d:0 "The Room Where It Happens"
@@ -131,6 +135,8 @@
  desc_L40_bribed:0 "Blatant Bribery"
  L40_national_razor:0 "National Razor"
  desc_L40_national_razor:0 ""When they campaigned on cutting our heads off, I didn't think they meant my head!" -Solo Grasschewer, former Mihitaraby Shrinekeeper."
+ L40_broken_ceiling:0 "Shattered Ceiling"
+ desc_L40_broken_ceiling:0 "Shattered Ceiling"
 
  #Government and Estates
  NASCENT_DEMOCRACY:0 "Nascent Democracy"
@@ -245,3 +251,4 @@
  PEACE_po_permit_safe_passage:0 "Permit Safe Passage"
  PEACE_po_permit_safe_passage_desc:0 "§YMaranakavi§! will accept the target country's exiles, prisoners, academics, and other undesirables, gaining §G5§! Mana per §Y50§! of the target's §Ytotal development§! and §Ylifting the fog of war§! for §Y5§! years."
  CB_ALLOWED_po_permit_safe_passage:0 "Permit Safe Passage"
+ AFAKONAKAVI:0 "Afakonakavi"

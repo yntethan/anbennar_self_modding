@@ -127,11 +127,39 @@ maranakavi_missions_1 = {
 		}
 
 		trigger = {
-			always = yes
+			L33 = {
+				owns_all_provinces = {
+					region = fahvanosy_region
+					culture = amezatany
+					is_empty = no
+				}
+				has_opinion = {
+					who = ROOT
+					value = 200
+				}
+				NOT = { has_country_modifier = L40_angry_men }
+			}
 		}
 
 		effect = {
-			
+			add_trust = {
+				who = L33
+				value = 50
+				mutual = yes
+			}
+			6615 = { 
+				remove_province_modifier = L40_the_ceiling
+				add_province_modifier = {
+					name = L40_broken_ceiling
+					duration = -1
+				}
+			}
+			hidden_effect = {
+				country_event = {
+					id = flavour_maranakavi.10
+					days = 3650
+				}
+			}
 		}
 	}
 }

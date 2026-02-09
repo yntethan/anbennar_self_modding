@@ -778,6 +778,29 @@ country_event = {
 }
 
 country_event = {
+	id = flavour_maranakavi.10
+	title = flavour_maranakavi.10.t
+	desc = flavour_maranakavi.10.d
+	picture = CROSSROAD_eventPicture
+	
+	is_triggered_only = yes
+
+	option = {
+		name = flavour_maranakavi.10.a
+		trigger = { L33 = { ai = yes } }
+		inherit = L33
+		anb_add_accepted_culture_or_dip_power = { culture = amezatany free = yes }
+	}
+
+	option = {
+		name = flavour_maranakavi.10.b
+		trigger = { L33 = { ai = no } }
+		L33 = { override_country_name = AFAKONAKAVI }
+		anb_add_accepted_culture_or_dip_power = { culture = amezatany free = yes }
+	}
+}
+
+country_event = {
 	id = flavour_maranakavi.69
 	title = flavour_maranakavi.69.t
 	desc = flavour_maranakavi.69.d
