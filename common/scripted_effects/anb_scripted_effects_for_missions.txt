@@ -21928,7 +21928,7 @@ B54_se_apply_lich_queen_modifiers = {
 		remove_country_modifier = B54_rmod_lichqueen_of_escann_7
 		remove_country_modifier = B54_rmod_lichqueen_of_escann_8
 	}
-	if = { limit = { has_ruler_flag = esthil_varina_lich }
+	if = { limit = { has_country_flag = esthil_varina_lich }
 		if = { limit = { is_ruler_all_schools_level_3 = yes }
 			add_ruler_modifier = { name = B54_rmod_lichqueen_of_escann_8 duration = -1 }
 		}
