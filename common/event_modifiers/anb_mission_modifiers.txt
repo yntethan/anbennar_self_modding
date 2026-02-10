@@ -40526,14 +40526,14 @@ B54_cmod_canrecs_texts = { necromancy_experience_mod = 0.5 }
 B54_cmod_want_not = { mages_estate_experience_mod = 0.25 }
 B54_cmod_well_of_souls = { mages_mana_regen = 0.25 }
 B54_cmod_everliving_lieutenants = { drill_gain_modifier = 0.5 }
-B54_rmod_lichqueen_of_escann_1 = { discipline = 0.0125 max_absolutism_effect = 0.025 }
-B54_rmod_lichqueen_of_escann_2 = { discipline = 0.0250 max_absolutism_effect = 0.050 }
-B54_rmod_lichqueen_of_escann_3 = { discipline = 0.0375 max_absolutism_effect = 0.075 }
-B54_rmod_lichqueen_of_escann_4 = { discipline = 0.0500 max_absolutism_effect = 0.100 }
-B54_rmod_lichqueen_of_escann_5 = { discipline = 0.0625 max_absolutism_effect = 0.125 }
-B54_rmod_lichqueen_of_escann_6 = { discipline = 0.0750 max_absolutism_effect = 0.150 }
-B54_rmod_lichqueen_of_escann_7 = { discipline = 0.0875 max_absolutism_effect = 0.175 }
-B54_rmod_lichqueen_of_escann_8 = { discipline = 0.1000 max_absolutism_effect = 0.200 }
+B54_rmod_lichqueen_of_escann_1 = { infantry_power = 0.0125 max_absolutism_effect = 0.025 }
+B54_rmod_lichqueen_of_escann_2 = { infantry_power = 0.0250 max_absolutism_effect = 0.050 }
+B54_rmod_lichqueen_of_escann_3 = { infantry_power = 0.0375 max_absolutism_effect = 0.075 }
+B54_rmod_lichqueen_of_escann_4 = { infantry_power = 0.0500 max_absolutism_effect = 0.100 }
+B54_rmod_lichqueen_of_escann_5 = { infantry_power = 0.0625 max_absolutism_effect = 0.125 }
+B54_rmod_lichqueen_of_escann_6 = { infantry_power = 0.0750 max_absolutism_effect = 0.150 }
+B54_rmod_lichqueen_of_escann_7 = { infantry_power = 0.0875 max_absolutism_effect = 0.175 }
+B54_rmod_lichqueen_of_escann_8 = { infantry_power = 0.1000 max_absolutism_effect = 0.200 }
 
 # Food scarcity mods
 B54_cmod_food_scarcity_1 = {
