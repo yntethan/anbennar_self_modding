@@ -548,7 +548,7 @@
  
  B54_tt_rider_of_zaamalot: "Turning §YVarina§! into a War Wizard will give her a trait giving §G+20%§! Morale Damage, as well as providing 1 additional point of Shock and Siege."
 
- B54_tt_no_castanor: "Completing this mission will §Rprevent§! us from Reviving Castan's Empire."
+ B54_tt_no_castanor: "\nCompleting this mission will §Rprevent§! us from §YReviving Castan's Empire§!."
 
  # Privileges
  estate_mages_B54_mistress_of_the_lodge: "Mistress of the Lodge"
