@@ -41,15 +41,10 @@ estate_artificers_organization_international_gommo = {
 		}
 		NOT = { has_artificers_special_organization_privilege = yes }
 		NOT = { has_country_flag = artificers_regular_organization_locked }
+		NOT = { has_country_flag = artifice_no_base_privileges }
 	}
 	can_select = {
-		if = {
-			limit = { has_country_flag = artifice_no_base_privileges }
-			custom_trigger_tooltip = {
-				tooltip = artifice_no_base_privileges.tt
-				always = no
-			}
-		}
+		
 		if = {
 			limit = { has_artificers_organization_privilege = yes }
 			
@@ -166,15 +161,10 @@ estate_artificers_organization_state = {
 		}
 		NOT = { has_artificers_special_organization_privilege = yes }
 		NOT = { has_country_flag = artificers_regular_organization_locked }
+		NOT = { has_country_flag = artifice_no_base_privileges }
 	}
 	can_select = {
-		if = {
-			limit = { has_country_flag = artifice_no_base_privileges }
-			custom_trigger_tooltip = {
-				tooltip = artifice_no_base_privileges.tt
-				always = no
-			}
-		}
+		
 		if = {
 			limit = { has_artificers_organization_privilege = yes }
 			
@@ -300,15 +290,10 @@ estate_artificers_organization_independent_unions = {
 		}
 		NOT = { has_artificers_special_organization_privilege = yes }
 		NOT = { has_country_flag = artificers_regular_organization_locked }
+		NOT = { has_country_flag = artifice_no_base_privileges }
 	}
 	can_select = {
-		if = {
-			limit = { has_country_flag = artifice_no_base_privileges }
-			custom_trigger_tooltip = {
-				tooltip = artifice_no_base_privileges.tt
-				always = no
-			}
-		}
+		
 		if = {
 			limit = { has_artificers_organization_privilege = yes }
 			NOT = {
@@ -406,15 +391,10 @@ estate_artificers_organization_ravelian_control = {
 	is_valid = {
 		religion = ravelian
 		NOT = { has_artificers_special_organization_privilege = yes }
+		NOT = { has_country_flag = artifice_no_base_privileges }
 	}
 	can_select = {
-		if = {
-			limit = { has_country_flag = artifice_no_base_privileges }
-			custom_trigger_tooltip = {
-				tooltip = artifice_no_base_privileges.tt
-				always = no
-			}
-		}
+		
 		if = {
 			limit = { has_artificers_organization_privilege = yes }
 			NOT = {
@@ -527,7 +507,6 @@ estate_artificers_organization_pillar_expedition = { #Fake organization not allo
 	}
 	on_granted = {
 		custom_tooltip = no_artifice_research_but_inventions_yes_tt
-		custom_tooltip = artificer_points_hover_over_me_tt
 		if = {
 			limit = {
 				has_artificers_organization_privilege = yes
@@ -553,6 +532,7 @@ estate_artificers_organization_pillar_expedition = { #Fake organization not allo
 		}
 		hidden_effect = {
 			set_country_flag = artifice_no_research_yes_inventions
+			set_country_flag = artifice_no_base_privileges
 		}
 	}
 	on_revoked = {
@@ -560,6 +540,7 @@ estate_artificers_organization_pillar_expedition = { #Fake organization not allo
 		custom_tooltip = artificer_points_hover_over_me_tt
 		hidden_effect = {
 			clr_country_flag = artifice_no_research_yes_inventions
+			clr_country_flag = artifice_no_base_privileges
 		}
 	}
 	on_invalid = { 
@@ -567,6 +548,81 @@ estate_artificers_organization_pillar_expedition = { #Fake organization not allo
 		custom_tooltip = artificer_points_hover_over_me_tt
 		hidden_effect = {
 			clr_country_flag = artifice_no_research_yes_inventions
+			clr_country_flag = artifice_no_base_privileges
+		}
+	}
+	mechanics = {
+        enables_rajput_regiments
+    }
+	penalties = {
+	}
+	benefits = {
+	}
+	ai_will_do = {
+		factor = 0
+	}
+}
+estate_artificers_organization_mechanim_base = { #Starting organization for mechanims not allowing for reaserch and other privileges
+	icon = privilege_promote_maratha_nobility
+	max_absolutism = 0
+	loyalty = 0
+	influence = -0.5
+	is_valid = {
+		NOT = { has_artificers_base_organization_privilege = yes }
+		NOT = { has_artificers_special_organization_privilege = yes }
+		NOT = { has_estate_privilege = estate_artificers_organization_pillar_expedition }
+		has_estate_privilege = estate_artificers_organization_mechanim_base #Dont ever show up unwanted
+	}
+	can_select = {
+		#???? no?
+	}
+	can_revoke = {
+		always = no
+	}
+	on_granted = {
+		custom_tooltip = no_artifice_research_but_inventions_yes_tt
+		if = {
+			limit = {
+				has_artificers_organization_privilege = yes
+				NOT = { has_estate_privilege = estate_artificers_organization_mechanim_base }
+			}
+			if = {
+				limit = {
+					estate_loyalty = {
+						estate = estate_artificers
+						loyalty = 60
+					}
+				}
+				add_dip_power = -100
+				add_stability = -1
+			}
+			else = {
+				add_stability = -2
+				add_dip_power = -200
+			}
+			custom_tooltip = estate_artificers_organization_cost_tooltip
+			custom_tooltip = estate_artificers_organization_revoke_tooltip
+			clear_artificers_organization_effect = yes
+		}
+		hidden_effect = {
+			set_country_flag = artifice_no_research_yes_inventions
+			set_country_flag = artifice_no_base_privileges
+		}
+	}
+	on_revoked = {
+		custom_tooltip = no_artifice_research_but_inventions_yes_tt
+		custom_tooltip = artificer_points_hover_over_me_tt
+		hidden_effect = {
+			clr_country_flag = artifice_no_research_yes_inventions
+			clr_country_flag = artifice_no_base_privileges
+		}
+	}
+	on_invalid = { 
+		custom_tooltip = no_artifice_research_but_inventions_yes_tt
+		custom_tooltip = artificer_points_hover_over_me_tt
+		hidden_effect = {
+			clr_country_flag = artifice_no_research_yes_inventions
+			clr_country_flag = artifice_no_base_privileges
 		}
 	}
 	mechanics = {
@@ -1278,15 +1334,10 @@ estate_artificers_monopoly_of_damestear = {
 	is_valid = {
 		has_dlc = "Emperor"
 		damestear = 1
+		NOT = { has_country_flag = artifice_no_base_privileges }
 	}
 	can_select = {
-		if = {
-			limit = { has_country_flag = artifice_no_base_privileges }
-			custom_trigger_tooltip = {
-				tooltip = artifice_no_base_privileges.tt
-				always = no
-			}
-		}
+		
 		custom_trigger_tooltip = {
 			tooltip = unavailable_during_revolution_disaster
 			NOT = { has_disaster = revolution }
@@ -1380,18 +1431,14 @@ estate_artificers_monopoly_of_relics = {
 	loyalty = 0.05
 	is_valid = {
 		has_dlc = "Emperor"
+		NOT = { has_country_flag = artifice_no_base_privileges }
+		NOT = { has_country_flag = artifice_no_base_privileges }
 		any_owned_province = {
 			trade_goods = precursor_relics
 		}
 	}
 	can_select = {
-		if = {
-			limit = { has_country_flag = artifice_no_base_privileges }
-			custom_trigger_tooltip = {
-				tooltip = artifice_no_base_privileges.tt
-				always = no
-			}
-		}
+		
 		custom_trigger_tooltip = {
 			tooltip = unavailable_during_revolution_disaster
 			NOT = { has_disaster = revolution }
@@ -1477,16 +1524,10 @@ estate_artificers_artificer_generals = {
 	conditional_modifier = { trigger = { has_absolutism_reduction_for_estate_privileges = yes } modifier = { max_absolutism = 1 } }
 	loyalty = -0.05
 	is_valid = {
-		
+		NOT = { has_country_flag = artifice_no_base_privileges }
 	}
 	can_select = {
-		if = {
-			limit = { has_country_flag = artifice_no_base_privileges }
-			custom_trigger_tooltip = {
-				tooltip = artifice_no_base_privileges.tt
-				always = no
-			}
-		}
+		
 	}
 	on_granted = {
 		enable_estate_action = {
@@ -1539,6 +1580,7 @@ estate_artificers_relic_fueled_artificery = {
 	loyalty = 0
 	influence = 0.1
 	is_valid = {
+		NOT = { has_country_flag = artifice_no_base_privileges }
 		OR = {
 			num_of_provinces_owned_or_owned_by_subjects_with = {
 				value = 2
@@ -1552,13 +1594,7 @@ estate_artificers_relic_fueled_artificery = {
 		NOT = { has_country_flag = gor_vazumbrog_limited_artificery_privileges }
 	}
 	can_select = {
-		if = {
-			limit = { has_country_flag = artifice_no_base_privileges }
-			custom_trigger_tooltip = {
-				tooltip = artifice_no_base_privileges.tt
-				always = no
-			}
-		}
+		
 		custom_trigger_tooltip = {
 			tooltip = artifice_requires_artificery_only_mode_tt
 			has_country_flag = magic_artificery_artificery_only
@@ -1601,16 +1637,11 @@ estate_artificers_focus_on_quantity = {
 	loyalty = 0
 	influence = 0.1
 	is_valid = {
+		NOT = { has_country_flag = artifice_no_base_privileges }
 		NOT = { has_country_flag = gor_vazumbrog_limited_artificery_privileges }
 	}
 	can_select = {
-		if = {
-			limit = { has_country_flag = artifice_no_base_privileges }
-			custom_trigger_tooltip = {
-				tooltip = artifice_no_base_privileges.tt
-				always = no
-			}
-		}
+		
 	}
 	can_revoke = {
 
@@ -1656,16 +1687,11 @@ estate_artificers_gnommo_diplomacy = { #this one is a bit weird, probably needs 
 	loyalty = 0
 	influence = 0.1
 	is_valid = {
+		NOT = { has_country_flag = artifice_no_base_privileges }
 		NOT = { has_country_flag = gor_vazumbrog_limited_artificery_privileges }
 	}
 	can_select = {
-		if = {
-			limit = { has_country_flag = artifice_no_base_privileges }
-			custom_trigger_tooltip = {
-				tooltip = artifice_no_base_privileges.tt
-				always = no
-			}
-		}
+		
 	}
 	can_revoke = {
 
@@ -1717,15 +1743,10 @@ estate_artificers_ravelian_emissaries = {
 	influence = 0.05
 	is_valid = {
 		religion = ravelian
+		NOT = { has_country_flag = artifice_no_base_privileges }
 	}
 	can_select = {
-		if = {
-			limit = { has_country_flag = artifice_no_base_privileges }
-			custom_trigger_tooltip = {
-				tooltip = artifice_no_base_privileges.tt
-				always = no
-			}
-		}
+		
 		papal_influence = 20
 		num_of_cardinals = 1
 	}
@@ -1762,15 +1783,10 @@ estate_artificers_development_tools = {
 	loyalty = 0
 	influence = 0.1
 	is_valid = {
+		NOT = { has_country_flag = artifice_no_base_privileges }
 	}
 	can_select = {
-		if = {
-			limit = { has_country_flag = artifice_no_base_privileges }
-			custom_trigger_tooltip = {
-				tooltip = artifice_no_base_privileges.tt
-				always = no
-			}
-		}
+		
 		if = {
 			limit = {
 				has_country_flag = gor_vazumbrog_artificers_development_tools_available # unlocked by MT
@@ -1822,17 +1838,11 @@ estate_artificers_precursor_weapons = { #Not sure how you want this implemented
 	loyalty = 0.05
 	influence = 0.05
 	is_valid = {
-
+		NOT = { has_country_flag = artifice_no_base_privileges }
 	}
 
 	can_select = {
-		if = {
-			limit = { has_country_flag = artifice_no_base_privileges }
-			custom_trigger_tooltip = {
-				tooltip = artifice_no_base_privileges.tt
-				always = no
-			}
-		}
+		
 		custom_trigger_tooltip = {
 			tooltip = artifice_requires_artificery_only_mode_tt
 			has_country_flag = magic_artificery_artificery_only
@@ -2053,16 +2063,10 @@ estate_artificers_ivory_tools = {
 	loyalty = 0.05
 	influence = 0.05
 	is_valid = {
-		
+		NOT = { has_country_flag = artifice_no_base_privileges }
 	}
 	can_select = {
-		if = {
-			limit = { has_country_flag = artifice_no_base_privileges }
-			custom_trigger_tooltip = {
-				tooltip = artifice_no_base_privileges.tt
-				always = no
-			}
-		}
+		
 		num_of_owned_provinces_with = {
 			value = 2
 			trade_goods = ivory
@@ -2136,15 +2140,10 @@ estate_artificers_grant_production_rights = {
 		hidden_trigger = {
 			ai = yes
 		}
+		NOT = { has_country_flag = artifice_no_base_privileges }
 	}
 	can_select = {
-		if = {
-			limit = { has_country_flag = artifice_no_base_privileges }
-			custom_trigger_tooltip = {
-				tooltip = artifice_no_base_privileges.tt
-				always = no
-			}
-		}
+		
 	}
 	# can_revoke = {
 
@@ -2184,16 +2183,10 @@ estate_artificers_grand_exhibition_hall = {
 	loyalty = 0.1
 	influence = 0.05
 	is_valid = {
-
+		NOT = { has_country_flag = artifice_no_base_privileges }
 	}
 	can_select = {
-		if = {
-			limit = { has_country_flag = artifice_no_base_privileges }
-			custom_trigger_tooltip = {
-				tooltip = artifice_no_base_privileges.tt
-				always = no
-			}
-		}
+		
 	}
 	can_revoke = {
 
@@ -2235,16 +2228,10 @@ estate_artificery_gov_cap = {
 	loyalty = 0.05
 	influence = 0.05
 	is_valid = {
-
+		NOT = { has_country_flag = artifice_no_base_privileges }
 	}
 	can_select = {
-		if = {
-			limit = { has_country_flag = artifice_no_base_privileges }
-			custom_trigger_tooltip = {
-				tooltip = artifice_no_base_privileges.tt
-				always = no
-			}
-		}
+		
 	}
 	can_revoke = {
 
@@ -2282,15 +2269,12 @@ estate_artificers_trained_mage_hunters = {
 	max_absolutism = 0
 	loyalty = 0.1
 	influence = 0.1
-	is_valid = { ruler_is_not_witch_king = yes }
+	is_valid = {
+		ruler_is_not_witch_king = yes
+		NOT = { has_country_flag = artifice_no_base_privileges }
+	}
 	can_select = {
-		if = {
-			limit = { has_country_flag = artifice_no_base_privileges }
-			custom_trigger_tooltip = {
-				tooltip = artifice_no_base_privileges.tt
-				always = no
-			}
-		}
+		
 	}
 	can_revoke = {
 
@@ -2354,16 +2338,11 @@ estate_artificers_focus_on_artificer_units = {
 		NOT = {
 			has_country_modifier = gnomish_military
 		}
+		NOT = { has_country_flag = artifice_no_base_privileges }
 	}
 
 	can_select = {
-		if = {
-			limit = { has_country_flag = artifice_no_base_privileges }
-			custom_trigger_tooltip = {
-				tooltip = artifice_no_base_privileges.tt
-				always = no
-			}
-		}
+		
 		custom_trigger_tooltip = {
 			tooltip = artifice_requires_artificery_only_mode_tt
 			has_country_flag = magic_artificery_artificery_only
@@ -2413,17 +2392,11 @@ estate_artificers_draft_artificers = {
 	influence = 0.05
 	is_valid = {
 		NOT = { has_estate_privilege = estate_artificers_organization_strict_state_supervision }
-
+		NOT = { has_country_flag = artifice_no_base_privileges }
 		NOT = { has_country_flag = gor_vazumbrog_limited_artificery_privileges }
 	}
 	can_select = {
-		if = {
-			limit = { has_country_flag = artifice_no_base_privileges }
-			custom_trigger_tooltip = {
-				tooltip = artifice_no_base_privileges.tt
-				always = no
-			}
-		}
+		
 	}
 	can_revoke = {
 
@@ -15858,7 +15831,7 @@ artifice_invention_kraken_galleons = {
 
 	can_revoke = {
 		hidden_trigger = {
-			always = no
+			ai = yes
 		}
 	}
 
@@ -15912,7 +15885,7 @@ artifice_invention_spirit_munition = {
 
 	can_revoke = {
 		hidden_trigger = {
-			always = no
+			ai = yes
 		}
 	}
 
@@ -15967,7 +15940,7 @@ artifice_invention_bio_amalgamat = {
 
 	can_revoke = {
 		hidden_trigger = {
-			always = no
+			ai = yes
 		}
 	}
 
@@ -16029,7 +16002,7 @@ artifice_invention_reverse_mechanim = {
 
 	can_revoke = {
 		hidden_trigger = {
-			always = no
+			ai = yes
 		}
 	}
 
@@ -16040,6 +16013,7 @@ artifice_invention_reverse_mechanim = {
 				which = mechanim_spread_count
 				value = 0
 			}
+			set_country_flag = mechanim_automatory_building_allowed
 			artifice_inventions_currently_used_increase = yes
 		}
 		artifice_granted_10 = yes
@@ -16048,6 +16022,7 @@ artifice_invention_reverse_mechanim = {
 	on_revoked = {
 		hidden_effect = {
 			artifice_inventions_currently_used_decrease = yes
+			clr_country_flag = mechanim_automatory_building_allowed
 		}
 		artifice_remove_10 = yes
 	}
@@ -16055,6 +16030,7 @@ artifice_invention_reverse_mechanim = {
 	on_invalid = {
 		hidden_effect = {
 			artifice_inventions_currently_used_decrease = yes
+			clr_country_flag = mechanim_automatory_building_allowed
 		}
 		artifice_remove_10 = yes
 	}
@@ -16063,10 +16039,15 @@ artifice_invention_reverse_mechanim = {
 	
 	benefits = {
 		artificers_privilege_slots = 1
+		tec_mechanists_influence = 0.02
 	}
 
 	ai_will_do = {
-		factor = 5
+		factor = 15
+		modifier = {
+			factor = 10
+			has_country_modifier = human_administration 
+		}
 		modifier = {
 			factor = 0
 			over_artifice_capacity = yes
@@ -16093,7 +16074,7 @@ artifice_invention_industrial_automatories = {
 
 	can_revoke = {
 		hidden_trigger = {
-			always = no
+			ai = yes
 		}
 	}
 
@@ -16105,6 +16086,7 @@ artifice_invention_industrial_automatories = {
 				which = mechanim_spread_count
 				value = 0
 			}
+			set_country_flag = mechanim_automatory_building_allowed
 		}
 		artifice_granted_10 = yes
 	}
@@ -16112,6 +16094,7 @@ artifice_invention_industrial_automatories = {
 	on_revoked = {
 		hidden_effect = {
 			artifice_inventions_currently_used_decrease = yes
+			clr_country_flag = mechanim_automatory_building_allowed
 		}
 		artifice_remove_10 = yes
 	}
@@ -16119,6 +16102,7 @@ artifice_invention_industrial_automatories = {
 	on_invalid = {
 		hidden_effect = {
 			artifice_inventions_currently_used_decrease = yes
+			clr_country_flag = mechanim_automatory_building_allowed
 		}
 		artifice_remove_10 = yes
 	}
@@ -16127,10 +16111,15 @@ artifice_invention_industrial_automatories = {
 	
 	benefits = {
 		artificers_privilege_slots = 1
+		tec_mechanists_influence = 0.02
 	}
 
 	ai_will_do = {
-		factor = 5
+		factor = 30
+		modifier = {
+			factor = 10
+			has_country_modifier = human_administration 
+		}
 		modifier = {
 			factor = 0
 			over_artifice_capacity = yes
@@ -16160,7 +16149,7 @@ artifice_invention_memory_module = {
 
 	can_revoke = {
 		hidden_trigger = {
-			always = no
+			ai = yes
 		}
 	}
 
@@ -16214,13 +16203,22 @@ artifice_invention_memory_module = {
 	
 	benefits = {
 		artificers_privilege_slots = 1
+		tec_mechanists_influence = 0.02
 	}
 
 	ai_will_do = {
-		factor = 5
+		factor = 60
+		
 		modifier = {
 			factor = 0
-			over_artifice_capacity = yes
+			OR = {
+				over_artifice_capacity = yes
+				NOT = {
+					any_owned_province = {
+						has_building = automatory
+					}
+				}
+			}
 		}
 	}
 }
@@ -16247,7 +16245,7 @@ artifice_invention_fireproof_plating = {
 
 	can_revoke = {
 		hidden_trigger = {
-			always = no
+			ai = yes
 		}
 	}
 
@@ -16282,6 +16280,7 @@ artifice_invention_fireproof_plating = {
 	
 	benefits = {
 		artificers_privilege_slots = 1
+		tec_mechanists_influence = 0.02
 	}
 
 	ai_will_do = {
@@ -16315,7 +16314,7 @@ artifice_invention_okalu_scanners = {
 
 	can_revoke = {
 		hidden_trigger = {
-			always = no
+			ai = yes
 		}
 	}
 
@@ -16344,6 +16343,7 @@ artifice_invention_okalu_scanners = {
 	
 	benefits = {
 		artificers_privilege_slots = 1
+		tec_mechanists_influence = 0.02
 		advisor_cost = -0.1
 		advisor_pool = 2
 	}
@@ -16379,7 +16379,7 @@ artifice_invention_pillar_scouts = {
 
 	can_revoke = {
 		hidden_trigger = {
-			always = no
+			ai = yes
 		}
 	}
 
@@ -16388,6 +16388,7 @@ artifice_invention_pillar_scouts = {
 			artifice_inventions_currently_used_increase = yes
 		}
 		artifice_granted_10 = yes
+		custom_tooltip = artifice_invention_pillar_scouts.tt
 	}
 
 	on_revoked = {
@@ -16408,14 +16409,11 @@ artifice_invention_pillar_scouts = {
 	
 	benefits = {
 		artificers_privilege_slots = 1
+		tec_mechanists_influence = 0.02
 	}
 
 	ai_will_do = {
-		factor = 5
-		modifier = {
-			factor = 0
-			over_artifice_capacity = yes
-		}
+		factor = 0
 	}
 }
 artifice_invention_behavioral_chip = {
@@ -16441,7 +16439,7 @@ artifice_invention_behavioral_chip = {
 
 	can_revoke = {
 		hidden_trigger = {
-			always = no
+			ai = yes
 		}
 	}
 
@@ -16487,13 +16485,22 @@ artifice_invention_behavioral_chip = {
 	
 	benefits = {
 		artificers_privilege_slots = 1
+		tec_mechanists_influence = 0.04
 	}
 
 	ai_will_do = {
-		factor = 5
+		factor = 60
+		
 		modifier = {
 			factor = 0
-			over_artifice_capacity = yes
+			OR = {
+				over_artifice_capacity = yes
+				NOT = {
+					any_owned_province = {
+						has_building = automatory
+					}
+				}
+			}
 		}
 	}
 }
@@ -16520,7 +16527,7 @@ artifice_invention_construction_bots = {
 
 	can_revoke = {
 		hidden_trigger = {
-			always = no
+			ai = yes
 		}
 	}
 
@@ -16550,11 +16557,12 @@ artifice_invention_construction_bots = {
 	
 	benefits = {
 		artificers_privilege_slots = 1
+		tec_mechanists_influence = 0.02
 		build_cost = -0.15
 	}
 
 	ai_will_do = {
-		factor = 5
+		factor = 10
 		modifier = {
 			factor = 0
 			over_artifice_capacity = yes
@@ -16584,7 +16592,7 @@ artifice_invention_mechanim_regiments = {
 
 	can_revoke = {
 		hidden_trigger = {
-			always = no
+			ai = yes
 		}
 	}
 
@@ -16619,13 +16627,23 @@ artifice_invention_mechanim_regiments = {
 	
 	benefits = {
 		artificers_privilege_slots = 1
+		tec_mechanists_influence = 0.02
 	}
 
 	ai_will_do = {
-		factor = 5
+		factor = 20
+		modifier = {
+			factor = 3
+			num_of_rajput = 60
+		}
 		modifier = {
 			factor = 0
-			over_artifice_capacity = yes
+			OR = {
+				over_artifice_capacity = yes
+				NOT = {
+					num_of_rajput = 10
+				}
+			}
 		}
 	}
 }
@@ -16652,7 +16670,7 @@ artifice_invention_auto_scribes = {
 
 	can_revoke = {
 		hidden_trigger = {
-			always = no
+			ai = yes
 		}
 	}
 
@@ -16682,14 +16700,22 @@ artifice_invention_auto_scribes = {
 	
 	benefits = {
 		artificers_privilege_slots = 1
+		tec_mechanists_influence = 0.02
 		state_maintenance_modifier = -0.1
 	}
 
 	ai_will_do = {
-		factor = 5
+		factor = 10
 		modifier = {
 			factor = 0
-			over_artifice_capacity = yes
+			OR = {
+				over_artifice_capacity = yes
+				NOT = {
+					any_owned_province = {
+						has_building = automatory
+					}
+				}
+			}
 		}
 	}
 }
@@ -16715,7 +16741,7 @@ artifice_invention_crop_enlarge = {
 
 	can_revoke = {
 		hidden_trigger = {
-			always = no
+			ai = yes
 		}
 	}
 
@@ -16742,6 +16768,9 @@ artifice_invention_crop_enlarge = {
 				name = artifice_crop_enlarge_modifier
 				duration = -1
 			}
+		}
+		else = {
+			remove_province_modifier = artifice_crop_enlarge_modifier
 		}
 	}
 
@@ -16777,11 +16806,24 @@ artifice_invention_crop_enlarge = {
 	
 	benefits = {
 		artificers_privilege_slots = 1
+		tec_brilliance_influence = 0.02
 		supply_limit_modifier = 0.15
 	}
 
 	ai_will_do = {
-		factor = 5
+		factor = 1
+		modifier = {
+			factor = 60
+			num_of_owned_provinces_with = {
+				value = 7
+				OR = {
+					trade_goods = fungi
+					trade_goods = grain
+					trade_goods = serpentbloom
+					trade_goods = wine
+				}
+			}
+		}
 		modifier = {
 			factor = 0
 			over_artifice_capacity = yes
@@ -16809,7 +16851,7 @@ artifice_invention_assisted_growth = {
 
 	can_revoke = {
 		hidden_trigger = {
-			always = no
+			ai = yes
 		}
 	}
 
@@ -16847,10 +16889,11 @@ artifice_invention_assisted_growth = {
 	
 	benefits = {
 		artificers_privilege_slots = 1
+		tec_technomancy_influence = 0.02
 	}
 
 	ai_will_do = {
-		factor = 5
+		factor = 0
 		modifier = {
 			factor = 0
 			over_artifice_capacity = yes
@@ -16877,7 +16920,7 @@ artifice_invention_animal_gene = {
 
 	can_revoke = {
 		hidden_trigger = {
-			always = no
+			ai = yes
 		}
 	}
 
@@ -16893,14 +16936,19 @@ artifice_invention_animal_gene = {
 	on_granted_province = {
 		if = {
 			limit = {
-				trade_goods = livestock
-				trade_goods = fish
-				trade_goods = fur
+				OR = {
+					trade_goods = livestock
+					trade_goods = fish
+					trade_goods = fur
+				}
 			}
 			add_province_modifier = {
 				name = artifice_animal_gene_modifier
 				duration = -1
 			}
+		}
+		else = {
+			remove_province_modifier = artifice_animal_gene_modifier
 		}
 	}
 
@@ -16930,10 +16978,22 @@ artifice_invention_animal_gene = {
 	
 	benefits = {
 		artificers_privilege_slots = 1
+		tec_technomancy_influence = 0.02
 	}
 
 	ai_will_do = {
-		factor = 5
+		factor = 1
+		modifier = {
+			factor = 60
+			num_of_owned_provinces_with = {
+				value = 7
+				OR = {
+					trade_goods = livestock
+					trade_goods = fish
+					trade_goods = fur
+				}
+			}
+		}
 		modifier = {
 			factor = 0
 			over_artifice_capacity = yes
@@ -16960,7 +17020,7 @@ artifice_invention_titano_thorns = {
 
 	can_revoke = {
 		hidden_trigger = {
-			always = no
+			ai = yes
 		}
 	}
 
@@ -16989,12 +17049,13 @@ artifice_invention_titano_thorns = {
 	
 	benefits = {
 		artificers_privilege_slots = 1
+		tec_technomancy_influence = 0.02
 		hostile_attrition = 1
 		garrison_damage = 0.25
 	}
 
 	ai_will_do = {
-		factor = 5
+		factor = 10
 		modifier = {
 			factor = 0
 			over_artifice_capacity = yes
@@ -17024,7 +17085,7 @@ artifice_invention_titano_weed = {
 
 	can_revoke = {
 		hidden_trigger = {
-			always = no
+			ai = yes
 		}
 	}
 
@@ -17053,12 +17114,20 @@ artifice_invention_titano_weed = {
 	
 	benefits = {
 		artificers_privilege_slots = 1
+		tec_technomancy_influence = 0.02
 		own_coast_naval_combat_bonus = 1
 		hostile_fleet_attrition = 1
 	}
 
 	ai_will_do = {
-		factor = 5
+		factor = 1
+		modifier = {
+			factor = 30
+			num_of_owned_provinces_with = {
+				value = 12
+				has_port = yes
+			}
+		}
 		modifier = {
 			factor = 0
 			over_artifice_capacity = yes
@@ -17088,7 +17157,7 @@ artifice_invention_seed_siege = {
 
 	can_revoke = {
 		hidden_trigger = {
-			always = no
+			ai = yes
 		}
 	}
 
@@ -17118,6 +17187,7 @@ artifice_invention_seed_siege = {
 	
 	benefits = {
 		artificers_privilege_slots = 1
+		tec_brilliance_influence = 0.02
 		assault_fort_ability = 0.15
 	}
 
@@ -17152,7 +17222,7 @@ artifice_invention_tgs_farmland = {
 
 	can_revoke = {
 		hidden_trigger = {
-			always = no
+			ai = yes
 		}
 	}
 
@@ -17184,6 +17254,10 @@ artifice_invention_tgs_farmland = {
 				}
 			}
 		}
+		else = {
+			remove_province_modifier = artifice_tgs_farmland2_modifier
+			remove_province_modifier = artifice_tgs_farmland_modifier
+		}
 	}
 
 	on_revoked = {
@@ -17214,10 +17288,18 @@ artifice_invention_tgs_farmland = {
 	
 	benefits = {
 		artificers_privilege_slots = 1
+		tec_brilliance_influence = 0.02
 	}
 
 	ai_will_do = {
-		factor = 5
+		factor = 1
+		modifier = {
+			factor = 60
+			num_of_owned_provinces_with = {
+				value = 7
+				province_with_arable_goods = yes
+			}
+		}
 		modifier = {
 			factor = 0
 			over_artifice_capacity = yes
@@ -17247,7 +17329,7 @@ artifice_invention_tgs_livestock = {
 
 	can_revoke = {
 		hidden_trigger = {
-			always = no
+			ai = yes
 		}
 	}
 
@@ -17273,6 +17355,9 @@ artifice_invention_tgs_livestock = {
 				name = artifice_tgs_livestock_modifier
 				duration = -1
 			}
+		}
+		else = {
+			remove_province_modifier = artifice_tgs_livestock_modifier
 		}
 	}
 
@@ -17302,10 +17387,22 @@ artifice_invention_tgs_livestock = {
 	
 	benefits = {
 		artificers_privilege_slots = 1
+		tec_brilliance_influence = 0.02
 	}
 
 	ai_will_do = {
-		factor = 5
+		factor = 1
+		modifier = {
+			factor = 60
+			num_of_owned_provinces_with = {
+				value = 7
+				OR = {
+					trade_goods = livestock
+					trade_goods = fur
+					trade_goods = fish
+				}
+			}
+		}
 		modifier = {
 			factor = 0
 			over_artifice_capacity = yes
@@ -17335,7 +17432,7 @@ artifice_invention_titano_artif = {
 
 	can_revoke = {
 		hidden_trigger = {
-			always = no
+			ai = yes
 		}
 	}
 
@@ -17370,13 +17467,23 @@ artifice_invention_titano_artif = {
 	
 	benefits = {
 		artificers_privilege_slots = 1
+		tec_brilliance_influence = 0.02
 	}
 
 	ai_will_do = {
 		factor = 5
 		modifier = {
+			factor = 5
+			num_of_rajput = 60
+		}
+		modifier = {
 			factor = 0
-			over_artifice_capacity = yes
+			OR = {
+				over_artifice_capacity = yes
+				NOT = {
+					num_of_rajput = 10
+				}
+			}
 		}
 	}
 }
@@ -17403,17 +17510,13 @@ artifice_invention_titano_cav = {
 
 	can_revoke = {
 		hidden_trigger = {
-			always = no
+			ai = yes
 		}
 	}
 
 	on_granted = {
 		hidden_effect = {
 			artifice_inventions_currently_used_increase = yes
-		}
-		add_country_modifier = {
-			name = artifice_titano_cav_modifier
-			duration = -1
 		}
 		artifice_granted_10 = yes
 	}
@@ -17422,7 +17525,6 @@ artifice_invention_titano_cav = {
 		hidden_effect = {
 			artifice_inventions_currently_used_decrease = yes
 		}
-		remove_country_modifier = artifice_titano_cav_modifier
 		artifice_remove_10 = yes
 	}
 
@@ -17430,7 +17532,6 @@ artifice_invention_titano_cav = {
 		hidden_effect = {
 			artifice_inventions_currently_used_decrease = yes
 		}
-		remove_country_modifier = artifice_titano_cav_modifier
 		artifice_remove_10 = yes
 	}
 
@@ -17438,13 +17539,26 @@ artifice_invention_titano_cav = {
 	
 	benefits = {
 		artificers_privilege_slots = 1
+		tec_brilliance_influence = 0.02
+		cavalry_shock = 2
+		cavalry_flanking = 0.25
+		land_morale = -0.05
 	}
 
 	ai_will_do = {
 		factor = 5
 		modifier = {
+			factor = 3
+			num_of_cavalry = 30
+		}
+		modifier = {
 			factor = 0
-			over_artifice_capacity = yes
+			OR = {
+				over_artifice_capacity = yes
+				NOT = {
+					num_of_cavalry = 5
+				}
+			}
 		}
 	}
 }
@@ -17469,7 +17583,7 @@ artifice_invention_sonic_amplifiers = {
 
 	can_revoke = {
 		hidden_trigger = {
-			always = no
+			ai = yes
 		}
 	}
 
@@ -17499,10 +17613,11 @@ artifice_invention_sonic_amplifiers = {
 	
 	benefits = {
 		artificers_privilege_slots = 1
+		tec_technomancy_influence = 0.02
 	}
 
 	ai_will_do = {
-		factor = 5
+		factor = 9
 		modifier = {
 			factor = 0
 			over_artifice_capacity = yes
@@ -17529,7 +17644,7 @@ artifice_invention_sonic_weaponary = {
 
 	can_revoke = {
 		hidden_trigger = {
-			always = no
+			ai = yes
 		}
 	}
 
@@ -17564,13 +17679,23 @@ artifice_invention_sonic_weaponary = {
 	
 	benefits = {
 		artificers_privilege_slots = 1
+		tec_mechanists_influence = 0.02
 	}
 
 	ai_will_do = {
 		factor = 5
 		modifier = {
+			factor = 5
+			num_of_rajput = 60
+		}
+		modifier = {
 			factor = 0
-			over_artifice_capacity = yes
+			OR = {
+				over_artifice_capacity = yes
+				NOT = {
+					num_of_rajput = 10
+				}
+			}
 		}
 	}
 }
@@ -17594,7 +17719,7 @@ artifice_invention_flak_cannons = {
 
 	can_revoke = {
 		hidden_trigger = {
-			always = no
+			ai = yes
 		}
 	}
 
@@ -17623,12 +17748,13 @@ artifice_invention_flak_cannons = {
 	
 	benefits = {
 		artificers_privilege_slots = 1
+		tec_mechanists_influence = 0.02
 		artillery_levels_available_vs_fort = 2
 		backrow_artillery_damage = 0.1
 	}
 
 	ai_will_do = {
-		factor = 5
+		factor = 30
 		modifier = {
 			factor = 0
 			over_artifice_capacity = yes
@@ -17655,7 +17781,7 @@ artifice_invention_terrain_shaper = {
 
 	can_revoke = {
 		hidden_trigger = {
-			always = no
+			ai = yes
 		}
 	}
 
@@ -17685,11 +17811,12 @@ artifice_invention_terrain_shaper = {
 	
 	benefits = {
 		artificers_privilege_slots = 1
+		tec_technomancy_influence = 0.02
 		development_cost = -0.15
 	}
 
 	ai_will_do = {
-		factor = 5
+		factor = 50
 		modifier = {
 			factor = 0
 			over_artifice_capacity = yes
@@ -17716,7 +17843,7 @@ artifice_invention_steel_tracking = {
 
 	can_revoke = {
 		hidden_trigger = {
-			always = no
+			ai = yes
 		}
 	}
 
@@ -17746,10 +17873,11 @@ artifice_invention_steel_tracking = {
 	
 	benefits = {
 		artificers_privilege_slots = 1
+		tec_technomancy_influence = 0.02
 	}
 
 	ai_will_do = {
-		factor = 5
+		factor = 0
 		modifier = {
 			factor = 0
 			over_artifice_capacity = yes
@@ -17779,7 +17907,7 @@ artifice_invention_memory_storage = {
 
 	can_revoke = {
 		hidden_trigger = {
-			always = no
+			ai = yes
 		}
 	}
 
@@ -17808,11 +17936,12 @@ artifice_invention_memory_storage = {
 	
 	benefits = {
 		artificers_privilege_slots = 1
+		tec_mechanists_influence = 0.02
 		artificers_research_time = -0.2
 	}
 
 	ai_will_do = {
-		factor = 5
+		factor = 0
 		modifier = {
 			factor = 0
 			over_artifice_capacity = yes
@@ -17842,7 +17971,7 @@ artifice_invention_mechanim_deconstructor = {
 
 	can_revoke = {
 		hidden_trigger = {
-			always = no
+			ai = yes
 		}
 	}
 
@@ -17872,14 +18001,26 @@ artifice_invention_mechanim_deconstructor = {
 	
 	benefits = {
 		artificers_privilege_slots = 1
+		tec_mechanists_influence = 0.02
 		artificers_research_time = -0.30
 	}
 
 	ai_will_do = {
 		factor = 5
 		modifier = {
+			factor = 10
+			low_tolerance_mechanim_race_trigger = yes
+		}
+		modifier = {
 			factor = 0
-			over_artifice_capacity = yes
+			OR = {
+				over_artifice_capacity = yes
+				NOT = {
+					any_owned_province = {
+						fast_has_pop_of_race = { race = mechanim }
+					}
+				}
+			}
 		}
 	}
 }
@@ -17902,7 +18043,7 @@ artifice_invention_head_long_range = {
 
 	can_revoke = {
 		hidden_trigger = {
-			always = no
+			ai = yes
 		}
 	}
 
@@ -17953,7 +18094,7 @@ artifice_invention_head_war_craved = {
 
 	can_revoke = {
 		hidden_trigger = {
-			always = no
+			ai = yes
 		}
 	}
 
@@ -18004,7 +18145,7 @@ artifice_invention_head_human_like = {
 
 	can_revoke = {
 		hidden_trigger = {
-			always = no
+			ai = yes
 		}
 	}
 
@@ -18055,7 +18196,7 @@ artifice_invention_head_adm_oversight = {
 
 	can_revoke = {
 		hidden_trigger = {
-			always = no
+			ai = yes
 		}
 	}
 
@@ -18107,7 +18248,7 @@ artifice_invention_torso_self_repair = {
 
 	can_revoke = {
 		hidden_trigger = {
-			always = no
+			ai = yes
 		}
 	}
 
@@ -18159,7 +18300,7 @@ artifice_invention_torso_war_craved = {
 
 	can_revoke = {
 		hidden_trigger = {
-			always = no
+			ai = yes
 		}
 	}
 
@@ -18210,7 +18351,7 @@ artifice_invention_torso_container_part = {
 
 	can_revoke = {
 		hidden_trigger = {
-			always = no
+			ai = yes
 		}
 	}
 
@@ -18261,7 +18402,7 @@ artifice_invention_torso_war_machine = {
 
 	can_revoke = {
 		hidden_trigger = {
-			always = no
+			ai = yes
 		}
 	}
 
@@ -18313,7 +18454,7 @@ artifice_invention_chassis_heavy = {
 
 	can_revoke = {
 		hidden_trigger = {
-			always = no
+			ai = yes
 		}
 	}
 
@@ -18364,7 +18505,7 @@ artifice_invention_chassis_light = {
 
 	can_revoke = {
 		hidden_trigger = {
-			always = no
+			ai = yes
 		}
 	}
 
@@ -18415,7 +18556,7 @@ artifice_invention_chassis_waterproof = {
 
 	can_revoke = {
 		hidden_trigger = {
-			always = no
+			ai = yes
 		}
 	}
 
@@ -18470,7 +18611,7 @@ artifice_invention_chassis_soarer_struts = {
 
 	can_revoke = {
 		hidden_trigger = {
-			always = no
+			ai = yes
 		}
 	}
 
@@ -18523,7 +18664,7 @@ artifice_invention_arms_dual_pair = {
 
 	can_revoke = {
 		hidden_trigger = {
-			always = no
+			ai = yes
 		}
 	}
 
@@ -18574,7 +18715,7 @@ artifice_invention_arms_stabilizer = {
 
 	can_revoke = {
 		hidden_trigger = {
-			always = no
+			ai = yes
 		}
 	}
 
@@ -18625,7 +18766,7 @@ artifice_invention_arms_construction = {
 
 	can_revoke = {
 		hidden_trigger = {
-			always = no
+			ai = yes
 		}
 	}
 
@@ -18676,7 +18817,7 @@ artifice_invention_arms_sonic_firearm = {
 
 	can_revoke = {
 		hidden_trigger = {
-			always = no
+			ai = yes
 		}
 	}
 
@@ -18728,7 +18869,7 @@ artifice_invention_legs_quadripedal = {
 
 	can_revoke = {
 		hidden_trigger = {
-			always = no
+			ai = yes
 		}
 	}
 
@@ -18779,7 +18920,7 @@ artifice_invention_legs_bipedal = {
 
 	can_revoke = {
 		hidden_trigger = {
-			always = no
+			ai = yes
 		}
 	}
 
@@ -18830,7 +18971,7 @@ artifice_invention_legs_octipedal = {
 
 	can_revoke = {
 		hidden_trigger = {
-			always = no
+			ai = yes
 		}
 	}
 
@@ -18881,7 +19022,7 @@ artifice_invention_legs_trailblazer = {
 
 	can_revoke = {
 		hidden_trigger = {
-			always = no
+			ai = yes
 		}
 	}
 
@@ -18936,7 +19077,7 @@ artifice_invention_mech_steel_detector = {
 
 	can_revoke = {
 		hidden_trigger = {
-			always = no
+			ai = yes
 		}
 	}
 
@@ -18966,13 +19107,17 @@ artifice_invention_mech_steel_detector = {
 	
 	benefits = {
 		artificers_privilege_slots = 1
+		tec_mechanists_influence = 0.02
 	}
 
 	ai_will_do = {
-		factor = 5
+		factor = 50
 		modifier = {
 			factor = 0
-			over_artifice_capacity = yes
+			OR = {
+				over_artifice_capacity = yes
+				NOT = { num_of_colonists = 2 }
+			}
 		}
 	}
 }
@@ -18994,7 +19139,7 @@ artifice_invention_mech_reawakening_procedure = {
 
 	can_revoke = {
 		hidden_trigger = {
-			always = no
+			ai = yes
 		}
 	}
 
@@ -19023,12 +19168,13 @@ artifice_invention_mech_reawakening_procedure = {
 	
 	benefits = {
 		artificers_privilege_slots = 1
+		tec_mechanists_influence = 0.02
 		colonist_placement_chance = 0.1
 		colony_development_boost = 1
 	}
 
 	ai_will_do = {
-		factor = 5
+		factor = 50
 		modifier = {
 			factor = 0
 			over_artifice_capacity = yes
@@ -19053,7 +19199,7 @@ artifice_invention_mech_building_plates = {
 
 	can_revoke = {
 		hidden_trigger = {
-			always = no
+			ai = yes
 		}
 	}
 
@@ -19082,6 +19228,7 @@ artifice_invention_mech_building_plates = {
 	
 	benefits = {
 		artificers_privilege_slots = 1
+		tec_mechanists_influence = 0.02
 		fort_maintenance_modifier = -0.15
 	}
 
@@ -19111,7 +19258,7 @@ artifice_invention_mech_terrain_specialization = {
 
 	can_revoke = {
 		hidden_trigger = {
-			always = no
+			ai = yes
 		}
 	}
 
@@ -19156,6 +19303,7 @@ artifice_invention_mech_terrain_specialization = {
 	
 	benefits = {
 		artificers_privilege_slots = 1
+		tec_mechanists_influence = 0.02
 	}
 
 	ai_will_do = {
@@ -19184,7 +19332,7 @@ artifice_invention_mech_lava_cell = {
 
 	can_revoke = {
 		hidden_trigger = {
-			always = no
+			ai = yes
 		}
 	}
 
@@ -19213,6 +19361,7 @@ artifice_invention_mech_lava_cell = {
 	
 	benefits = {
 		artificers_privilege_slots = 1
+		tec_mechanists_influence = 0.02
 		artillery_levels_available_vs_fort = 2
 	}
 
@@ -19242,7 +19391,7 @@ artifice_invention_mech_fireproof_plating = {
 
 	can_revoke = {
 		hidden_trigger = {
-			always = no
+			ai = yes
 		}
 	}
 
@@ -19271,11 +19420,12 @@ artifice_invention_mech_fireproof_plating = {
 	
 	benefits = {
 		artificers_privilege_slots = 1
+		tec_mechanists_influence = 0.02
 		attrition = -0.2
 	}
 
 	ai_will_do = {
-		factor = 5
+		factor = 10
 		modifier = {
 			factor = 0
 			over_artifice_capacity = yes
@@ -19300,7 +19450,7 @@ artifice_invention_mech_pillar_scouts = {
 
 	can_revoke = {
 		hidden_trigger = {
-			always = no
+			ai = yes
 		}
 	}
 
@@ -19309,6 +19459,7 @@ artifice_invention_mech_pillar_scouts = {
 			artifice_inventions_currently_used_increase = yes
 		}
 		artifice_granted_10 = yes
+		custom_tooltip = artifice_invention_mech_pillar_scouts.tt
 	}
 
 	on_revoked = {
@@ -19329,10 +19480,11 @@ artifice_invention_mech_pillar_scouts = {
 	
 	benefits = {
 		artificers_privilege_slots = 1
+		tec_mechanists_influence = 0.02
 	}
 
 	ai_will_do = {
-		factor = 5
+		factor = 0
 		modifier = {
 			factor = 0
 			over_artifice_capacity = yes

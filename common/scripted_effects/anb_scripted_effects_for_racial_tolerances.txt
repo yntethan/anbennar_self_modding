@@ -2668,8 +2668,12 @@ add_mechanim_minority_size_effect = { #Please use this instead
 remove_mechanim_minority_size_effect = {
 	generic_remove_race_minority_size_effect = { race = mechanim }
 	if = {
-		limit = { has_estate_privilege = artifice_invention_memory_module }
+		limit = { 
+			NOT = { fast_has_pop_of_race = { race = mechanim } }
+			owner = { has_estate_privilege = artifice_invention_memory_module }
+		}
 		remove_province_modifier = artifice_memory_module_modifier
+		remove_province_modifier = artifice_behavioral_chip_modifier
 	}
 }
 

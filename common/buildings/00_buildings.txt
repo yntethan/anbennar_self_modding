@@ -4926,17 +4926,11 @@ automatory = {
 	}
 	build_trigger = {
 		FROM = {
-			OR = { 
-				has_estate_privilege = artifice_invention_reverse_mechanim
-				has_estate_privilege = artifice_invention_industrial_automatories
-				AND = {
-					has_country_modifier = mechanim_administration
-					custom_trigger_tooltip = {
-						tooltip = automatory_trigger_tt
-						has_country_flag = mechanim_automatory_building_allowed
-					}
-				}
-			} 
+			is_not_in_mage_mode = yes
+			custom_trigger_tooltip = {
+				tooltip = automatory_trigger_tt
+				has_country_flag = mechanim_automatory_building_allowed
+			}
 		}
 	}
 

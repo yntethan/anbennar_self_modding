@@ -107,6 +107,10 @@ l_english:
  insyaa_flavour.50.tb: "Prototypes Manufactured!"
  insyaa_flavour.50.db: "      The fabrication of automatons is no easy endeavor. The fever of industry demands sacrifice and diligence. Everything from raw ore to kitchen spoons found their way into our smelters, and the roaring clang of hammers resounded against the delicate “tinks” of finesmiths until, at last, the fruits of our labor grew ripe.\n     From our factories sputter forth the first experimental frames– children of molten scrap and salvage, with tong-hands and gutter-brows. The first cogs of an indefatigable industrial machine, but far from the last."
  insyaa_flavour.50.ab: "Continue iterating. They’ll now help build the next generation."
+
+ insyaa_flavour.51.t: "Setup Mechanims"
+ insyaa_flavour.51.d: "Blue"
+ insyaa_flavour.51.a: "Deep"
  
  insyaa_flavour.52.t: "TODO"
  insyaa_flavour.52.d: "TO DO?"
@@ -354,6 +358,27 @@ l_english:
 
  insyaa_flavour.153.t: "TODO"
  insyaa_flavour.153.d: "TO DO?"
+
+ insyaa_flavour.195.t: "Head TODO"
+ insyaa_flavour.195.d: "TO DO?"
+ insyaa_flavour.195.a: "TODO"
+
+ insyaa_flavour.196.t: "Torso TODO"
+ insyaa_flavour.196.d: "TO DO?"
+ insyaa_flavour.196.a: "TODO"
+
+ insyaa_flavour.197.t: "Chassis TODO"
+ insyaa_flavour.197.d: "TO DO?"
+ insyaa_flavour.197.a: "TODO"
+
+ insyaa_flavour.198.t: "Arms TODO"
+ insyaa_flavour.198.d: "TO DO?"
+ insyaa_flavour.198.a: "TODO"
+
+ insyaa_flavour.199.t: "Legs TODO"
+ insyaa_flavour.199.d: "TO DO?"
+ insyaa_flavour.199.a: "TODO"
+
 
  #Mechanim Over Forcelimit
  insyaa_flavour.1000.t:0 "Over Capacity"

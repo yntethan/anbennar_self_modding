@@ -760,7 +760,10 @@ set_up_artifice_system = {
 	}
 	else_if = {
 		limit = {
-			has_estate_privilege = estate_artificers_organization_pillar_expedition
+			OR = {
+				has_estate_privilege = estate_artificers_organization_pillar_expedition
+				has_estate_privilege = estate_artificers_organization_mechanim_base
+			}
 			has_institution = manufactories
 			NOT = { has_country_flag = artificery_choice }
 		}

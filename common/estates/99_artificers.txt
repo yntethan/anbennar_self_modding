@@ -295,6 +295,10 @@ estate_artificers = {
 		estate_artificers_organization_giberd_magisterium_oversight
 		estate_artificers_organization_giberd_ravelian_guilds
 		estate_artificers_organization_giberd_beacon_of_harmony
+
+		#Insyaa Organizations
+		estate_artificers_organization_pillar_expedition
+		estate_artificers_organization_mechanim_base
 		
 		# Non-Inventions Privileges
 		estate_artificers_feiten_invest_engineering_workshop

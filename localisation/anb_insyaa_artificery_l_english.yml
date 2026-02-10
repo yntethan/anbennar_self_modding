@@ -8,11 +8,13 @@
  building_automatory_desc: "§TThis building will spread §YMechanim§! from this province and other provinces with §YMechanim§! present§!.[artifice_automatory_mechanim]"
  artifice_automatory_mechanim.a: "\n§TOwning at least §Y1§! Mechanim Automatory will give us a §YColonist§!.\nEach successive Mechanim Automatory will grant you §G+15§! Global Settler Growth, up to a cap of §G+150§!.§!\n"
  artifice_automatory_mechanim.b: ""
- automatory_trigger_tt: "Has unlocked Mechanim Automatory building"
+ automatory_trigger_tt: "One of the following must be true:\n   Has invention active: §YReverse-Engineered Mechanim§!.\n   Has invention active: §YIndustrialised Automatories§!.\n   Is settled Mechanim Tribe."
 
  #Organization
  estate_artificers_organization_pillar_expedition: "Gene Pillar Expeditionaries"
  estate_artificers_organization_pillar_expedition_desc: ""
+ estate_artificers_organization_mechanim_base: "Mechanim"
+ estate_artificers_organization_mechanim_base_desc: ""
 
  #Inventions
  #Tier 4
@@ -51,6 +53,7 @@
 
  artifice_invention_pillar_scouts: "Gene-Pillar Scouts"
  artifice_invention_pillar_scouts_desc: ""
+ artifice_invention_pillar_scouts.tt: "§RFor now it has no effect§!"
 
  artifice_invention_behavioral_chip: "Mechanim Behavioral Chip"
  artifice_invention_behavioral_chip_desc: ""
@@ -114,7 +117,6 @@
 
  artifice_invention_titano_cav: "Titano-Growth Cavalry Augmentation"
  artifice_invention_titano_cav_desc: ""
- artifice_titano_cav_modifier: "Titano-Growth Cavalry Augmentation"
 
  #Precursor
  artifice_invention_sonic_amplifiers: "Sonic Amplifers"
@@ -233,6 +235,7 @@
 
  artifice_invention_mech_pillar_scouts: "Gene-Pillar Scouts"
  artifice_invention_mech_pillar_scouts_desc: ""
+ artifice_invention_mech_pillar_scouts.tt: "§RFor now it has no effect§!"
 
  #Tooltips
  artifice_has_any_other_mechanim_invention.tt: "Has any other Mechanim invention active"
@@ -246,7 +249,6 @@
  mechanim_advancement_scripted_effect_level3.tt: "Gain access to changing body parts in Mechanim Torso Menu"
  mechanim_advancement_scripted_effect_level4.tt: "Gain access to changing body parts in Mechanim Chassis Menu"
  mechanim_advancement_scripted_effect_level5.tt: "Gain access to changing body parts in Mechanim Head Menu"
- artifice_no_base_privileges.tt: "I HATE YOU AND YOU CANT USE THIS! sorry :C"
  #Other Modifiers
  artifice_new_slave_mechanims: "Children of Molten Scrap"
  artifice_new_tolerant_mechanims_gen_1: "Wobbly Steps"

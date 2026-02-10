@@ -359,11 +359,6 @@ artifice_titano_artif_modifier = {
 	infantry_shock = 2
 	land_morale = -0.05
 }
-artifice_titano_cav_modifier = {
-	cavalry_shock = 2
-	cavalry_flanking = 0.25
-	land_morale = -0.05
-}
 artifice_sonic_weaponary_modifier = {
 	is_rajput_modifier = yes
 	morale_damage = 0.10

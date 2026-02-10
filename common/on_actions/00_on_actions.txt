@@ -4551,7 +4551,6 @@ on_siege_lost_province =  {
 # root = location, from = country that abandons colony
 # Fired right before the colony is abandoned.
 on_abandon_colony = {
-	remove_province_flag = precursor_steel_tracking
 }
 
 # province
@@ -12811,8 +12810,17 @@ on_four_year_pulse_4 = {
 			limit = {
 				fast_has_pop_of_race = { race = mechanim }
 			}
-			remove_mechanim_minority_size_effect = yes
-			medium_decrease_of_mechanim_tolerance_effect = yes
+			if = {
+				limit = {
+					culture_group = mechanim
+				}
+				change_culture = owner
+				medium_decrease_of_mechanim_tolerance_effect = yes
+			}
+			else = {
+				remove_mechanim_minority_size_effect = yes
+				medium_decrease_of_mechanim_tolerance_effect = yes
+			}
 		}
 	}
 }
@@ -22222,11 +22230,6 @@ on_trade_good_changed = {
 				has_province_modifier = copperlord_copper
 				has_province_modifier = gov_vg_efficiency
 				has_province_modifier = bloodwine_temple_wine
-				has_province_modifier = artifice_crop_enlarge_modifier
-				has_province_modifier = artifice_animal_gene_modifier
-				has_province_modifier = artifice_tgs_farmland2_modifier
-				has_province_modifier = artifice_tgs_farmland_modifier
-				has_province_modifier = artifice_tgs_livestock_modifier
 			}
 		}
 		remove_province_modifier = wine_bonus_prod
@@ -22252,11 +22255,6 @@ on_trade_good_changed = {
 		remove_province_modifier = copperlord_copper
 		remove_province_modifier = gov_vg_efficiency
 		remove_province_modifier = bloodwine_temple_wine
-		remove_province_modifier = artifice_crop_enlarge_modifier
-		remove_province_modifier = artifice_animal_gene_modifier
-		remove_province_modifier = artifice_tgs_farmland2_modifier
-		remove_province_modifier = artifice_tgs_farmland_modifier
-		remove_province_modifier = artifice_tgs_livestock_modifier
 	}
 	if = {
 		limit = {
@@ -22382,76 +22380,6 @@ on_trade_good_changed = {
 				name = artifice_growth_beans
 				duration = -1
 				hidden = yes
-			}
-		}
-		if = {
-			limit = {
-				owner = {
-					has_estate_privilege = artifice_invention_crop_enlarge
-				}
-				OR = {
-					trade_goods = fungi
-					trade_goods = grain
-					trade_goods = serpentbloom
-					trade_goods = wine
-				}
-			}
-			add_province_modifier = {
-				name = artifice_crop_enlarge_modifier
-				duration = -1
-			}
-		}
-		if = {
-			limit = {
-				owner = {
-					has_estate_privilege = artifice_invention_animal_gene
-				}
-				OR = {
-					trade_goods = livestock
-					trade_goods = fur
-					trade_goods = fish
-				}
-			}
-			add_province_modifier = {
-				name = artifice_animal_gene_modifier
-				duration = -1
-			}
-		}
-		if = {
-			limit = {
-				owner = {
-					has_estate_privilege = artifice_invention_tgs_livestock
-				}
-				OR = {
-					trade_goods = livestock
-					trade_goods = fur
-					trade_goods = fish
-				}
-			}
-			add_province_modifier = {
-				name = artifice_tgs_livestock_modifier
-				duration = -1
-			}
-		}
-		if = {
-			limit = {
-				owner = {
-					has_estate_privilege = artifice_invention_tgs_farmland
-				}
-				province_with_arable_goods = yes
-			}
-			if = {
-				limit = { has_manufactory_no_custom_tooltip_trigger = yes }
-				add_province_modifier = {
-					name = artifice_tgs_farmland2_modifier
-					duration = -1
-				}
-			}
-			else = {
-				add_province_modifier = {
-					name = artifice_tgs_farmland_modifier
-					duration = -1
-				}
 			}
 		}
 		if = {
@@ -25251,7 +25179,7 @@ on_expanded_infrastructure = {
 	}
 	if = {
 		limit = {
-			has_estate_privilege = artifice_invention_terrain_shaper
+			FROM = { has_estate_privilege = artifice_invention_terrain_shaper }
 		}
 		add_random_development = 1
 	}
@@ -25344,7 +25272,7 @@ on_expanded_infrastructure_removed = {
 	}
 	if = {
 		limit = {
-			has_estate_privilege = artifice_invention_terrain_shaper
+			FROM = { has_estate_privilege = artifice_invention_terrain_shaper }
 		}
 		remove_random_development = yes
 	}
