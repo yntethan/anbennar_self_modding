@@ -1,4 +1,4 @@
-﻿l_english:
+l_english:
  # Designed and implemented by Magnive.
  # Region review by Crist, TheForsaken, and AvaterOfKhaine.
  # UI review by Jothell
@@ -547,6 +547,8 @@
  B54_tt_gleam_no_more_effect: "Annex all provinces owned by [B33.GetName] and break §OCalindal, The Gleaming Blade§!, removing the morale boost enjoyed by our enemies.\n"
  
  B54_tt_rider_of_zaamalot: "Turning §YVarina§! into a War Wizard will give her a trait giving §G+20%§! Morale Damage, as well as providing 1 additional point of Shock and Siege."
+
+ B54_tt_no_castanor: "Completing this mission will §Rprevent§! us from Reviving Castan's Empire."
 
  # Privileges
  estate_mages_B54_mistress_of_the_lodge: "Mistress of the Lodge"
