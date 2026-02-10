@@ -481,7 +481,7 @@
  B54_tt_farm_estates_bonus: "Every current and future province with §YFarm Estate§! gains the following bonus:"
  B54_tt_reapfields_enabled_1: "Every current and future provinces with both §YFarm Estates§! and a §YMage Tower§! will gain the §YReapfields§! modifier if not already present, costing §R-10§! §PToiling Souls§! per month."
  B54_tt_no_gold_flip: "Any province producing §YGold§! is exempt from this effect."
- B54_tt_reapfields_enabled_2: "\nUnlock the ability to toggle §YReapfields§! modifiers."
+ B54_tt_reapfields_enabled_2: "\n§GUnlock§! the Necronomics Government Ability §YToggle Reapfields§!."
 
  B54_tt_weapons_bonus: "\nEvery current and future province with a §YWeapons Manufactory§! gains the following bonus:"
  B54_tt_deadmines_enabled: "Every current and future provinces with both a §YWeapons Manufactory§! and a §YMage Tower§! will gain the §YDeadmines§! modifier if not already present, costing §R-10§! §PToiling Souls§! per month.\n"
@@ -493,7 +493,7 @@
 
  B54_tt_deadmines_established_1: "Every required province gains the following modifiers:"
  B54_tt_deadmines_established_2: "Furthermore, required provinces that do not produce a mineable good will change its trade good to either §YIron§! or §YCopper§!.\n\nEach §YDeadmines§! will cost §R-[Root.var_B54_deadmines_cost.GetValue]§! §PToiling Souls§! per month.\n"
- B54_tt_deadmines_established_3: "Unlock the ability to toggle §YDeadmines§! modifiers."
+ B54_tt_deadmines_established_3: "§GUnlock§! the Necronomics Government Ability §YToggle Deadmines§!."
 
  B54_tt_owns_land_within_white_walls: "Own the entirety of the §YWhite Walls§! and the lands they enclose."
  B54_tt_apply_within_white_walls_sans_castanor: "The following modifier will be applied to §Yall§! provinces within the §YWhite Walls§!, except for §Y[840.GetName]§! and the §Y[832.GetAreaName]§! area."
