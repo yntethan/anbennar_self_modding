@@ -4188,7 +4188,6 @@ the_north_citadel_morgurax_monument = {
 		cost_to_upgrade = { factor = 1000 }
 
 		province_modifiers = { 
-			fort_level = 1
 		}
 		area_modifier = { }
 
@@ -4207,7 +4206,7 @@ the_north_citadel_morgurax_monument = {
 		cost_to_upgrade = { factor = 2500 }
 
 		province_modifiers = { 
-			fort_level = 2
+			fort_level = 1
 			local_defensiveness = 0.5
 		}
 		area_modifier = { }
@@ -4227,7 +4226,7 @@ the_north_citadel_morgurax_monument = {
 		cost_to_upgrade = { factor = 5000 }
 
 		province_modifiers = { 
-			fort_level = 3
+			fort_level = 2
 			local_defensiveness = 1
 			local_defender_dice_roll_bonus = 1
 		}
