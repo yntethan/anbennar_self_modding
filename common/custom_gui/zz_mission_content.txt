@@ -1698,7 +1698,7 @@ custom_window = {
 	name = B54_gui_necronomics_window_main
 	potential = {
 		is_or_was_tag = { tag = B54 }
-		has_reform = B54_gov_reform_the_dead_toil
+		has_government_attribute = B54_custom_attribute_esthil_necronomics
 	}
 }
 

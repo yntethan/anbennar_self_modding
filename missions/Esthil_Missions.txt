@@ -205,7 +205,6 @@ esthil_missions_b1 = {
 			set_country_flag = mission_faster_goblin_purging
 			set_country_flag = mission_faster_orcish_purging
 			add_government_reform = B54_gov_reform_the_dead_toil
-			custom_tooltip = B54_gov_reform_the_dead_toil_desc
 			complex_dynamic_effect = {
 				first_custom_tooltip = "B54_tt_min_10000_toiling_souls"
 				first_limit = "NOT = { check_variable = { which = var_B54_total_gov_power value = 10000 } }"

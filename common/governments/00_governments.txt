@@ -2210,6 +2210,7 @@ theocracy = {
 				dwarovar_remnants_of_old
 				secret_societies_inf
 				the_black_blueprint_reform
+				the_black_blueprint_reform_esthil_variant
 				shamanistic_prosletysm
 				earthly_mission
 				cultic_tolerance

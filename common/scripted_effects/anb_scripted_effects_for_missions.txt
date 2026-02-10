@@ -21757,7 +21757,7 @@ B54_se_subtract_construction_cost = {
 		limit = { 
 			FROM = { 
 				is_or_was_tag = { tag = B54 } 
-				has_reform = B54_gov_reform_the_dead_toil
+				has_government_attribute = B54_custom_attribute_esthil_necronomics
 				has_country_modifier = B54_cmod_necronomics_aid_construction
 			} 
 		}
@@ -21809,7 +21809,7 @@ B54_se_purge_effect = {
 # Province scope
 B54_se_add_manufactory_province_modifiers = {
 	hidden_effect = {
-		if = { limit = { owner = { is_or_was_tag = { tag = B54 } has_reform = B54_gov_reform_the_dead_toil }  }
+		if = { limit = { owner = { is_or_was_tag = { tag = B54 } has_government_attribute = B54_custom_attribute_esthil_necronomics }  }
 
 			[[weapons]
 				if = { limit = { owner = { mission_completed = B54_mission_from_souls_to_steel } }
@@ -22155,5 +22155,30 @@ B54_se_brick_MT = {
 		complete_mission = B54_mission_black_empire_rising
 		complete_mission = B54_mission_let_the_drowned_serve
 		complete_mission = B54_mission_inner_circle_everliving	
+	}
+}
+
+B54_se_remove_necronomics_mods = {
+	if = { limit = { NOT = { has_government_attribute = B54_custom_attribute_esthil_necronomics } }
+		hidden_effect = {
+			remove_country_modifier = B54_cmod_necronomics_aid_construction
+			every_owned_province = {
+				remove_province_modifier = B54_pmod_necronomics_aid_development_2
+				remove_province_modifier = B54_pmod_necronomics_aid_development_1
+				remove_province_modifier = B54_pmod_necronomics_aid_development_3
+				remove_province_modifier = B54_pmod_deadmines_active_1
+				remove_province_modifier = B54_pmod_reapfields_active_1
+				remove_province_modifier = B54_pmod_deadmines_active_2
+				remove_province_modifier = B54_pmod_reapfields_active_2
+				remove_province_modifier = B54_pmod_deadmines_active_3
+				remove_province_modifier = B54_pmod_reapfields_active_3
+				remove_province_modifier = B54_pmod_deadmines_inactive_1
+				remove_province_modifier = B54_pmod_reapfields_inactive_1
+				remove_province_modifier = B54_pmod_deadmines_inactive_2
+				remove_province_modifier = B54_pmod_reapfields_inactive_2
+				remove_province_modifier = B54_pmod_deadmines_inactive_3
+				remove_province_modifier = B54_pmod_reapfields_inactive_3
+			}
+		}
 	}
 }

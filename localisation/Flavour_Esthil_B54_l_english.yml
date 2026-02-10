@@ -1,4 +1,4 @@
-l_english:
+﻿l_english:
  # Designed and implemented by Magnive.
  # Region review by Crist, TheForsaken, and AvaterOfKhaine.
  # UI review by Jothell
@@ -462,7 +462,7 @@ l_english:
  B54_tt_varina_2: "§YPrevents§! Army of the Dead from being cast.\n"
  B54_tt_varina_3: "§Y20%§! of casualties in won battles against non-rebels while solely at war with §YOrcs§! or §YGoblins§! will be turned into §PToiling Souls§!, which can be leveraged after completing the mission §YThe Invaders§!. Purging Orc or Goblin majorities will give §Y15000§! §PToiling Souls§!, while minorities give §Y5000§!."
 
- B54_tt_lodge_of_necromancers_rename: "The §YMages§! will now be known as the §YNecromancers§!.\n"
+ B54_tt_lodge_of_necromancers_rename: "\nThe §YMages§! will now be known as the §YNecromancers§!."
  B54_tt_lodge_of_necromancers_casualties_boost: "Each §YNecromancers§! level of Necromancy will increase the proportion of casualties turned into §PToiling Souls§! by §Y10%§!."
 
  B54_tt_reduced_research_regulations_augmentation: "§YReduced Research Regulations§! will provide §G+10%§! Estate Experience Modifier."
@@ -560,7 +560,6 @@ l_english:
  estate_mages_B54_necrocratic_administration_desc: "" # ESTHIL TODO
 
  # Necronomics gov mechanic
- B54_tt_gov_reform_enabled: "Enable the §YNecronomics§! government mechanic!
  B54_tt_necronomics_btn_aid_build: "Toggle §YAid Construction§!"
  B54_tt_necronomics_btn_aid_build_effect: "While §YAid Construction§! is enabled, subtract §Y2500§! §PToiling Souls§! per 100¤ base cost of constructed buildings."
  B54_tt_necronomics_btn_aid_deadmines: "Toggle §YDeadmines§!"
@@ -643,7 +642,7 @@ l_english:
  # Other
  B54_tt_newline: ""
  B54_gov_reform_the_dead_toil: "The Dead Toil"
- B54_gov_reform_the_dead_toil_desc: "§YSpecial Mechanics:§!\nEnables the §YNecronomics§! Government Mechanic." # Esthil TODO, add flavor description.
+ B54_gov_reform_the_dead_toil_desc: "" # Esthil TODO, add flavor description.
 
  B54_MAGISTERIAL_EXPEDITION: "Magisterial Expedition"
  B54_MAGISTERIAL_EXPEDITION_ADJ: "Expeditionary"

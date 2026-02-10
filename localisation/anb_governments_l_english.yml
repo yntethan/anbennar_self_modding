@@ -1340,3 +1340,6 @@ mechanic_cannot_sell_land:0 "Disabled §YSale of Titles§!"
 mechanic_disable_strengthen_government_yes:0 "Disables §YStrengthen Government§!"
 mechanic_expensive_strengthen_government_yes:0 "Doubles the cost of using the §YStrengthen Government§! interaction"
 custom_strengthen_government_tt:0 "Strengthen Government"
+
+ # Esthil
+ mechanic_B54_custom_attribute_esthil_necronomics_yes: "Enables the Necronomics Government Mechanic."

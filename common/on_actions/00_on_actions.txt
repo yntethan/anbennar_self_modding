@@ -8475,7 +8475,11 @@ on_monthly_pulse = {
 		ashhana_blood_curse_control_check_thresholds = yes
 	}
 
-	if = { limit = { is_or_was_tag = { tag = B54 } has_reform = B54_gov_reform_the_dead_toil }
+	if = { 
+		limit = { 
+			is_or_was_tag = { tag = B54 } 
+			has_government_attribute = B54_custom_attribute_esthil_necronomics 
+		}
 		B54_se_monthly_effect = yes
 	}
 
