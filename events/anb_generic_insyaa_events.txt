@@ -2381,8 +2381,31 @@ country_event = { #Switching Head
 	is_triggered_only = yes
 	option = {
 		name = insyaa_flavour.195.a
-		
-		custom_tooltip = new_artifice_legs_part_tooltip
+		if = {
+			limit = { has_country_flag = switching_to_artifice_invention_head_long_range }
+			set_estate_privilege = artifice_invention_head_long_range
+		}
+		else_if = {
+			limit = { has_country_flag = switching_to_artifice_invention_head_war_craved }
+			set_estate_privilege = artifice_invention_head_war_craved
+		}
+		else_if = {
+			limit = { has_country_flag = switching_to_artifice_invention_head_human_like }
+			set_estate_privilege = artifice_invention_head_human_like
+		}
+		else_if = {
+			limit = { has_country_flag = switching_to_artifice_invention_head_adm_oversight }
+			set_estate_privilege = artifice_invention_head_adm_oversight
+		}
+	}
+	after = {
+		hidden_effect = {
+			clr_country_flag = switching_to_artifice_invention_head_long_range
+			clr_country_flag = switching_to_artifice_invention_head_war_craved
+			clr_country_flag = switching_to_artifice_invention_head_human_like
+			clr_country_flag = switching_to_artifice_invention_head_adm_oversight
+			clr_country_flag = mechanim_waiting_for_head_event
+		}
 	}
 }
 country_event = { #Switching Torso
@@ -2393,8 +2416,31 @@ country_event = { #Switching Torso
 	is_triggered_only = yes
 	option = {
 		name = insyaa_flavour.196.a
-		
-		custom_tooltip = new_artifice_legs_part_tooltip
+		if = {
+			limit = { has_country_flag = switching_to_artifice_invention_torso_self_repair }
+			set_estate_privilege = artifice_invention_torso_self_repair
+		}
+		else_if = {
+			limit = { has_country_flag = switching_to_artifice_invention_torso_war_craved }
+			set_estate_privilege = artifice_invention_torso_war_craved
+		}
+		else_if = {
+			limit = { has_country_flag = switching_to_artifice_invention_torso_container_part }
+			set_estate_privilege = artifice_invention_torso_container_part
+		}
+		else_if = {
+			limit = { has_country_flag = switching_to_artifice_invention_torso_war_machine }
+			set_estate_privilege = artifice_invention_torso_war_machine
+		}
+	}
+	after = {
+		hidden_effect = {
+			clr_country_flag = switching_to_artifice_invention_torso_self_repair
+			clr_country_flag = switching_to_artifice_invention_torso_war_craved
+			clr_country_flag = switching_to_artifice_invention_torso_container_part
+			clr_country_flag = switching_to_artifice_invention_torso_war_machine
+			clr_country_flag = mechanim_waiting_for_torso_event
+		}
 	}
 }
 country_event = { #Switching Chassis
@@ -2405,8 +2451,31 @@ country_event = { #Switching Chassis
 	is_triggered_only = yes
 	option = {
 		name = insyaa_flavour.197.a
-		
-		custom_tooltip = new_artifice_legs_part_tooltip
+		if = {
+			limit = { has_country_flag = switching_to_artifice_invention_chassis_heavy }
+			set_estate_privilege = artifice_invention_chassis_heavy
+		}
+		else_if = {
+			limit = { has_country_flag = switching_to_artifice_invention_chassis_light }
+			set_estate_privilege = artifice_invention_chassis_light
+		}
+		else_if = {
+			limit = { has_country_flag = switching_to_artifice_invention_chassis_waterproof }
+			set_estate_privilege = artifice_invention_chassis_waterproof
+		}
+		else_if = {
+			limit = { has_country_flag = switching_to_artifice_invention_chassis_soarer_struts }
+			set_estate_privilege = artifice_invention_chassis_soarer_struts
+		}
+	}
+	after = {
+		hidden_effect = {
+			clr_country_flag = switching_to_artifice_invention_chassis_heavy
+			clr_country_flag = switching_to_artifice_invention_chassis_light
+			clr_country_flag = switching_to_artifice_invention_chassis_waterproof
+			clr_country_flag = switching_to_artifice_invention_chassis_soarer_struts
+			clr_country_flag = mechanim_waiting_for_chassis_event
+		}
 	}
 }
 country_event = { #Switching Arms
@@ -2417,8 +2486,31 @@ country_event = { #Switching Arms
 	is_triggered_only = yes
 	option = {
 		name = insyaa_flavour.198.a
-		
-		custom_tooltip = new_artifice_legs_part_tooltip
+		if = {
+			limit = { has_country_flag = switching_to_artifice_invention_arms_dual_pair }
+			set_estate_privilege = artifice_invention_arms_dual_pair
+		}
+		else_if = {
+			limit = { has_country_flag = switching_to_artifice_invention_arms_stabilizer }
+			set_estate_privilege = artifice_invention_arms_stabilizer
+		}
+		else_if = {
+			limit = { has_country_flag = switching_to_artifice_invention_arms_construction }
+			set_estate_privilege = artifice_invention_arms_construction
+		}
+		else_if = {
+			limit = { has_country_flag = switching_to_artifice_invention_arms_sonic_firearm }
+			set_estate_privilege = artifice_invention_arms_sonic_firearm
+		}
+	}
+	after = {
+		hidden_effect = {
+			clr_country_flag = switching_to_artifice_invention_arms_dual_pair
+			clr_country_flag = switching_to_artifice_invention_arms_stabilizer
+			clr_country_flag = switching_to_artifice_invention_arms_construction
+			clr_country_flag = switching_to_artifice_invention_arms_sonic_firearm
+			clr_country_flag = mechanim_waiting_for_arms_event
+		}
 	}
 }
 country_event = { #Switching Legs
@@ -2429,8 +2521,31 @@ country_event = { #Switching Legs
 	is_triggered_only = yes
 	option = {
 		name = insyaa_flavour.199.a
-		
-		custom_tooltip = new_artifice_legs_part_tooltip
+		if = {
+			limit = { has_country_flag = switching_to_artifice_invention_legs_quadripedal }
+			set_estate_privilege = artifice_invention_legs_quadripedal
+		}
+		else_if = {
+			limit = { has_country_flag = switching_to_artifice_invention_legs_bipedal }
+			set_estate_privilege = artifice_invention_legs_bipedal
+		}
+		else_if = {
+			limit = { has_country_flag = switching_to_artifice_invention_legs_octipedal }
+			set_estate_privilege = artifice_invention_legs_octipedal
+		}
+		else_if = {
+			limit = { has_country_flag = switching_to_artifice_invention_legs_trailblazer }
+			set_estate_privilege = artifice_invention_legs_trailblazer
+		}
+	}
+	after = {
+		hidden_effect = {
+			clr_country_flag = switching_to_artifice_invention_legs_quadripedal
+			clr_country_flag = switching_to_artifice_invention_legs_bipedal
+			clr_country_flag = switching_to_artifice_invention_legs_octipedal
+			clr_country_flag = switching_to_artifice_invention_legs_trailblazer
+			clr_country_flag = mechanim_waiting_for_legs_event
+		}
 	}
 }
 

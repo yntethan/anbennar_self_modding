@@ -15827,18 +15827,18 @@ custom_button = {
 				remove_estate_privilege = artifice_invention_arms_stabilizer
 				remove_estate_privilege = artifice_invention_arms_construction
 				remove_estate_privilege = artifice_invention_arms_sonic_firearm
-				clr_country_flag = switching_to_artifice_invention_chassis_heavy
-				clr_country_flag = switching_to_artifice_invention_chassis_light
-				clr_country_flag = switching_to_artifice_invention_chassis_waterproof
-				set_country_flag = switching_to_artifice_invention_chassis_soarer_struts
-				set_country_flag = mechanim_waiting_for_chassis_event
+				clr_country_flag = switching_to_artifice_invention_arms_stabilizer
+				clr_country_flag = switching_to_artifice_invention_arms_construction
+				clr_country_flag = switching_to_artifice_invention_arms_sonic_firearm
+				set_country_flag = switching_to_artifice_invention_arms_dual_pair
+				set_country_flag = mechanim_waiting_for_arms_event
 			}
 			if = {
 				limit = {
 					NOT = { has_country_flag = mechanim_waiting_for_arms_event }
 				}
 				country_event = {
-					id = insyaa_flavour.197
+					id = insyaa_flavour.198
 					days = 730
 				}
 			}
@@ -15897,8 +15897,24 @@ custom_button = {
 				remove_estate_privilege = artifice_invention_arms_dual_pair
 				remove_estate_privilege = artifice_invention_arms_construction
 				remove_estate_privilege = artifice_invention_arms_sonic_firearm
+				clr_country_flag = switching_to_artifice_invention_arms_dual_pair
+				clr_country_flag = switching_to_artifice_invention_arms_construction
+				clr_country_flag = switching_to_artifice_invention_arms_sonic_firearm
+				set_country_flag = switching_to_artifice_invention_arms_stabilizer
+				set_country_flag = mechanim_waiting_for_arms_event
 			}
-			set_estate_privilege = artifice_invention_arms_stabilizer
+			if = {
+				limit = {
+					NOT = { has_country_flag = mechanim_waiting_for_arms_event }
+				}
+				country_event = {
+					id = insyaa_flavour.198
+					days = 730
+				}
+			}
+			tooltip = {
+				set_estate_privilege = artifice_invention_arms_stabilizer
+			}
 		}
 		else_if = {
 			limit = {
@@ -15951,8 +15967,24 @@ custom_button = {
 				remove_estate_privilege = artifice_invention_arms_dual_pair
 				remove_estate_privilege = artifice_invention_arms_stabilizer
 				remove_estate_privilege = artifice_invention_arms_sonic_firearm
+				clr_country_flag = switching_to_artifice_invention_arms_dual_pair
+				clr_country_flag = switching_to_artifice_invention_arms_stabilizer
+				clr_country_flag = switching_to_artifice_invention_arms_sonic_firearm
+				set_country_flag = switching_to_artifice_invention_arms_construction
+				set_country_flag = mechanim_waiting_for_arms_event
 			}
-			set_estate_privilege = artifice_invention_arms_construction
+			if = {
+				limit = {
+					NOT = { has_country_flag = mechanim_waiting_for_arms_event }
+				}
+				country_event = {
+					id = insyaa_flavour.198
+					days = 730
+				}
+			}
+			tooltip = {
+				set_estate_privilege = artifice_invention_arms_construction
+			}
 		}
 		else_if = {
 			limit = {
@@ -16005,8 +16037,24 @@ custom_button = {
 				remove_estate_privilege = artifice_invention_arms_dual_pair
 				remove_estate_privilege = artifice_invention_arms_stabilizer
 				remove_estate_privilege = artifice_invention_arms_construction
+				clr_country_flag = switching_to_artifice_invention_arms_dual_pair
+				clr_country_flag = switching_to_artifice_invention_arms_stabilizer
+				clr_country_flag = switching_to_artifice_invention_arms_construction
+				set_country_flag = switching_to_artifice_invention_arms_sonic_firearm
+				set_country_flag = mechanim_waiting_for_arms_event
 			}
-			set_estate_privilege = artifice_invention_arms_sonic_firearm
+			if = {
+				limit = {
+					NOT = { has_country_flag = mechanim_waiting_for_arms_event }
+				}
+				country_event = {
+					id = insyaa_flavour.198
+					days = 730
+				}
+			}
+			tooltip = {
+				set_estate_privilege = artifice_invention_arms_sonic_firearm
+			}
 		}
 		else_if = {
 			limit = {
@@ -16174,8 +16222,24 @@ custom_button = {
 				remove_estate_privilege = artifice_invention_legs_bipedal
 				remove_estate_privilege = artifice_invention_legs_octipedal
 				remove_estate_privilege = artifice_invention_legs_trailblazer
+				clr_country_flag = switching_to_artifice_invention_legs_bipedal
+				clr_country_flag = switching_to_artifice_invention_legs_octipedal
+				clr_country_flag = switching_to_artifice_invention_legs_trailblazer
+				set_country_flag = switching_to_artifice_invention_legs_quadripedal
+				set_country_flag = mechanim_waiting_for_legs_event
 			}
-			set_estate_privilege = artifice_invention_legs_quadripedal
+			if = {
+				limit = {
+					NOT = { has_country_flag = mechanim_waiting_for_legs_event }
+				}
+				country_event = {
+					id = insyaa_flavour.199
+					days = 730
+				}
+			}
+			tooltip = {
+				set_estate_privilege = artifice_invention_legs_quadripedal
+			}
 		}
 		else_if = {
 			limit = {
@@ -16228,8 +16292,24 @@ custom_button = {
 				remove_estate_privilege = artifice_invention_legs_quadripedal
 				remove_estate_privilege = artifice_invention_legs_octipedal
 				remove_estate_privilege = artifice_invention_legs_trailblazer
+				clr_country_flag = switching_to_artifice_invention_legs_quadripedal
+				clr_country_flag = switching_to_artifice_invention_legs_octipedal
+				clr_country_flag = switching_to_artifice_invention_legs_trailblazer
+				set_country_flag = switching_to_artifice_invention_legs_bipedal
+				set_country_flag = mechanim_waiting_for_legs_event
 			}
-			set_estate_privilege = artifice_invention_legs_bipedal
+			if = {
+				limit = {
+					NOT = { has_country_flag = mechanim_waiting_for_legs_event }
+				}
+				country_event = {
+					id = insyaa_flavour.199
+					days = 730
+				}
+			}
+			tooltip = {
+				set_estate_privilege = artifice_invention_legs_bipedal
+			}
 		}
 		else_if = {
 			limit = {
@@ -16283,8 +16363,24 @@ custom_button = {
 				remove_estate_privilege = artifice_invention_legs_quadripedal
 				remove_estate_privilege = artifice_invention_legs_bipedal
 				remove_estate_privilege = artifice_invention_legs_trailblazer
+				clr_country_flag = switching_to_artifice_invention_legs_quadripedal
+				clr_country_flag = switching_to_artifice_invention_legs_bipedal
+				clr_country_flag = switching_to_artifice_invention_legs_trailblazer
+				set_country_flag = switching_to_artifice_invention_legs_octipedal
+				set_country_flag = mechanim_waiting_for_legs_event
 			}
-			set_estate_privilege = artifice_invention_legs_octipedal
+			if = {
+				limit = {
+					NOT = { has_country_flag = mechanim_waiting_for_legs_event }
+				}
+				country_event = {
+					id = insyaa_flavour.199
+					days = 730
+				}
+			}
+			tooltip = {
+				set_estate_privilege = artifice_invention_legs_octipedal
+			}
 		}
 		else_if = {
 			limit = {
@@ -16338,8 +16434,24 @@ custom_button = {
 				remove_estate_privilege = artifice_invention_legs_quadripedal
 				remove_estate_privilege = artifice_invention_legs_bipedal
 				remove_estate_privilege = artifice_invention_legs_octipedal
+				clr_country_flag = switching_to_artifice_invention_legs_quadripedal
+				clr_country_flag = switching_to_artifice_invention_legs_bipedal
+				clr_country_flag = switching_to_artifice_invention_legs_octipedal
+				set_country_flag = switching_to_artifice_invention_legs_trailblazer
+				set_country_flag = mechanim_waiting_for_legs_event
 			}
-			set_estate_privilege = artifice_invention_legs_trailblazer
+			if = {
+				limit = {
+					NOT = { has_country_flag = mechanim_waiting_for_legs_event }
+				}
+				country_event = {
+					id = insyaa_flavour.199
+					days = 730
+				}
+			}
+			tooltip = {
+				set_estate_privilege = artifice_invention_legs_trailblazer
+			}
 		}
 		else_if = {
 			limit = {
