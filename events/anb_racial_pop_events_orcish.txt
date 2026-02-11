@@ -3568,7 +3568,7 @@ country_event = {
 	option = {		
 		name = racial_pop_events_orcish.17.a
 		trigger = {
-			NOT = { is_or_was_tag = { tag = B54 } } }
+			NOT = { is_or_was_tag = { tag = B54 } }
 		}
 		ai_chance = {
 			factor = 50
