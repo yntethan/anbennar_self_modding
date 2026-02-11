@@ -456,10 +456,13 @@ esthil_missions_c1 = {
 		
 		trigger = {
 			OR = {
-				check_variable = { which = var_B54_total_gov_power value = 30000 }
+				custom_trigger_tooltip = {
+					tooltip = B54_tt_the_invaders_1
+					check_variable = { which = var_B54_total_gov_power value = 30000 }
+				}
 				NOT = {
 					custom_trigger_tooltip = {
-						tooltip = B54_tt_the_invaders
+						tooltip = B54_tt_the_invaders_2
 						inner_castanor_region = {
 							type = any
 							owner = {

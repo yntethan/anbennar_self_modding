@@ -459,15 +459,16 @@
 
  # Custom tooltips
  B54_tt_varina_1: "\n§YVarina§! becomes the ruler of §Y[Root.GetName]§!, and will live to at least the age of §Y100§! unless turned into a general. However, should she die permanently, §Revery mission will be completed without granting any rewards§!.\n"
- B54_tt_varina_2: "§YPrevents§! Army of the Dead from being cast.\n"
+ B54_tt_varina_2: "§YPrevents Army of the Dead from being cast.§!\n"
  B54_tt_varina_3: "§Y20%§! of casualties in won battles against non-rebels while solely at war with §YOrcs§! or §YGoblins§! will be turned into §PToiling Souls§!, which can be leveraged after completing the mission §YThe Invaders§!. Purging Orc or Goblin majorities will give §Y15000§! §PToiling Souls§!, while minorities give §Y5000§!."
 
  B54_tt_lodge_of_necromancers_rename: "\nThe §YMages§! will now be known as the §YNecromancers§!."
- B54_tt_lodge_of_necromancers_casualties_boost: "Each level of §YEstate Necromancy§! will increase the proportion of casualties turned into §PToiling Souls§! by §Y10%§!."
+ B54_tt_lodge_of_necromancers_casualties_boost: "Each level of §YEstate Necromancy§! will increase the proportion of casualties turned into §PToiling Souls§! by §Y10%§!. (Currently: [dyn_loc_B54_casualty_proportion].)"
 
  B54_tt_reduced_research_regulations_augmentation: "§YReduced Research Regulations§! will provide §G+10%§! Estate Experience Modifier."
 
- B54_tt_the_invaders: "The Orcs and Goblins have been driven beyond the §YWhite Walls§!."
+ B54_tt_the_invaders_1: "Amass §Y30000§! §PToiling Souls§! (currently: §Y[Root.var_B54_total_gov_power.GetValue]§!), by purging Orcs and Goblins or by winning battles against non-rebels while solely at war with §YOrcs§! or §YGoblins§!."
+ B54_tt_the_invaders_2: "The Orcs and Goblins have been driven beyond the §YWhite Walls§!."
  B54_tt_min_10000_toiling_souls: "\nIf we have less than §Y10000§! (Currently: §Y[Root.var_B54_total_gov_power.GetValue]§!) §PToiling Souls§!:"
 
  unlock_privilege_estate_mages_B54_mistress_of_the_lodge_tt: "§YUnlock§! the §YMistress of the Lodge§! privilege for the §Y[Root.GetMagesName]§!.\n"
@@ -589,6 +590,7 @@
  dyn_loc_B54_casualty_proportion_50: "§Y50%§!"
  dyn_loc_B54_casualty_proportion_40: "§Y40%§!"
  dyn_loc_B54_casualty_proportion_30: "§Y30%§!"
+ dyn_loc_B54_casualty_proportion_20: "§Y20%§!"
 
  dyn_loc_B54_gov_power_static: "Monthly Change in §PToiling Souls§!: §Y0§!"
  dyn_loc_B54_gov_power_dynamic: "Monthly Change in §PToiling Souls§!: [dyn_loc_B54_gov_power_monthly_change]\n\nMonthly Change Breakdown:[dyn_loc_B54_dev][dyn_loc_B54_deadmines][dyn_loc_B54_reapfields]"

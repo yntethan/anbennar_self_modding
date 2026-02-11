@@ -88,6 +88,11 @@ defined_text = {
 		localisation_key = dyn_loc_B54_casualty_proportion_30
 		trigger = { is_estate_necromancy_level_1 = yes }
 	}
+
+	text = {
+		localisation_key = dyn_loc_B54_casualty_proportion_20
+		trigger = { always = yes }
+	}
 }
 
 defined_text = {
