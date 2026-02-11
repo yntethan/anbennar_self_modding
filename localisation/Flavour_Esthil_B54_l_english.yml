@@ -463,7 +463,7 @@
  B54_tt_varina_3: "§Y20%§! of casualties in won battles against non-rebels while solely at war with §YOrcs§! or §YGoblins§! will be turned into §PToiling Souls§!, which can be leveraged after completing the mission §YThe Invaders§!. Purging Orc or Goblin majorities will give §Y15000§! §PToiling Souls§!, while minorities give §Y5000§!."
 
  B54_tt_lodge_of_necromancers_rename: "\nThe §YMages§! will now be known as the §YNecromancers§!."
- B54_tt_lodge_of_necromancers_casualties_boost: "Each §YNecromancers§! level of Necromancy will increase the proportion of casualties turned into §PToiling Souls§! by §Y10%§!."
+ B54_tt_lodge_of_necromancers_casualties_boost: "Each level of §YEstate Necromancy§! will increase the proportion of casualties turned into §PToiling Souls§! by §Y10%§!."
 
  B54_tt_reduced_research_regulations_augmentation: "§YReduced Research Regulations§! will provide §G+10%§! Estate Experience Modifier."
 
@@ -487,6 +487,8 @@
  B54_tt_deadmines_enabled: "Every current and future provinces with both a §YWeapons Manufactory§! and a §YMage Tower§! will gain the §YDeadmines§! modifier if not already present, costing §R-10§! §PToiling Souls§! per month.\n"
 
  B54_tt_necrocrats_disable_privileges: "§YDisable§! the §YMagocratic Administration§! and §YCaretakers of Mage Towers§! privileges."
+
+ B54_tt_a_source_of_power_easier: "If we had access to a deluge of power, we would need less infrastructure for this..."
  B54_tt_a_source_of_power_divination: "If or when the §Y[Root.GetMagesName]§! are §ZProficient§! in Divination:"
  B54_tt_a_source_of_power_transmutation: "If or when the §Y[Root.GetMagesName]§! are §ZProficient§! in Transmutation:" 
  B54_tt_a_source_of_power_later: "These effects can be achieved at a later point, once the requisite Estate Spell Levels have been achieved."

@@ -40605,6 +40605,11 @@ B54_pmod_sapphire_eye_hq = {
 	min_local_autonomy = 50
 }
 
+# Temp mods
+B54_pmod_subsidizing_grain_prices = {
+	trade_goods_size_modifier = -0.5
+}
+
 # Morgurax mod
 B54_pmod_morgurax_dread = {
 	local_unrest = -5
