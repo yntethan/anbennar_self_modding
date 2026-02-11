@@ -10753,6 +10753,7 @@ feeling_lucky = {
 
 	modifiers = {
 		candidate_random_bonus = 1
+		max_estate_spell_levels = 1
 	}
 
 	government_abilities = { 

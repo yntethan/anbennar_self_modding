@@ -17,23 +17,23 @@ in_nakavi = {
 has_unlocked_gacha_region = { #province
 	if = {
 		limit = { superregion = fangaula_superregion }
-		owner = { has_country_flag = unlocked_fangaula_gacha }
+		owner = { has_country_modifier = unlocked_fangaula_gacha }
 	}
 	else_if = {
 		limit = { region = horashesh_region }
-		owner = { has_country_flag = unlocked_horashesh_gacha }
+		owner = { has_country_modifier = unlocked_horashesh_gacha }
 	}
 	else_if = {
 		limit = { superregion = taneyas_superregion }
-		owner = { has_country_flag = unlocked_taneyas_gacha }
+		owner = { has_country_modifier = unlocked_taneyas_gacha }
 	}
 	else_if = {
 		limit = { region = shadow_swamp_region }
-		owner = { has_country_flag = unlocked_shadowswamp_gacha }
+		owner = { has_country_modifier = unlocked_shadowswamp_gacha }
 	}
 	else_if = {
 		limit = { superregion = north_salahad_superregion }
-		owner = { has_country_flag = unlocked_northsalahad_gacha }
+		owner = { has_country_modifier = unlocked_northsalahad_gacha }
 	}
 	else_if = {
 		limit = {
@@ -44,7 +44,7 @@ has_unlocked_gacha_region = { #province
 				region = dreksaret_region
 			}
 		}
-		owner = { has_country_flag = unlocked_mengi_gacha }
+		owner = { has_country_modifier = unlocked_mengi_gacha }
 	}
 	else_if = {
 		limit = {
@@ -53,7 +53,7 @@ has_unlocked_gacha_region = { #province
 				region = khetapera_region
 			}
 		}
-		owner = { has_country_flag = unlocked_uppersorrow_gacha }
+		owner = { has_country_modifier = unlocked_uppersorrow_gacha }
 	}
 	else_if = {
 		limit = {
@@ -63,7 +63,7 @@ has_unlocked_gacha_region = { #province
 				region = far_bulwar_region
 			}
 		}
-		owner = { has_country_flag = unlocked_eastsalahad_gacha }
+		owner = { has_country_modifier = unlocked_eastsalahad_gacha }
 	}
 	else_if = {
 		limit = {
@@ -74,7 +74,7 @@ has_unlocked_gacha_region = { #province
 				region = ourdia_region
 			}
 		}
-		owner = { has_country_flag = unlocked_bulwar_gacha }
+		owner = { has_country_modifier = unlocked_bulwar_gacha }
 	}
 	else_if = {
 		limit = {
@@ -86,7 +86,7 @@ has_unlocked_gacha_region = { #province
 				region = forlorn_vale_region
 			}
 		}
-		owner = { has_country_flag = unlocked_escann_gacha }
+		owner = { has_country_modifier = unlocked_escann_gacha }
 	}
 	else_if = {
 		limit = {
@@ -96,7 +96,7 @@ has_unlocked_gacha_region = { #province
 				region = bamaliwuni_region
 			}
 		}
-		owner = { has_country_flag = unlocked_djinnwarosa_gacha }
+		owner = { has_country_modifier = unlocked_djinnwarosa_gacha }
 	}
 	else_if = {
 		limit = {
@@ -109,7 +109,7 @@ has_unlocked_gacha_region = { #province
 				}
 			}
 		}
-		owner = { has_country_flag = unlocked_anbennar_gacha }
+		owner = { has_country_modifier = unlocked_anbennar_gacha }
 	}
 }
 

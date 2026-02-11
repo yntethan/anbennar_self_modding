@@ -72,3 +72,51 @@ L40_national_razor = {
 L40_broken_ceiling = {
 	trade_goods_size = 1
 }
+L40_magical_expertise = {
+	mages_mana_regen = 0.5
+}
+unlocked_horashesh_gacha = { #5 mana every election
+	max_estate_spell_levels = 1
+}
+unlocked_fangaula_gacha = { #free spin every 10
+	max_estate_spell_levels = 1
+}
+unlocked_taneyas_gacha = { #institution growth in mage towers
+	max_estate_spell_levels = 1
+}
+unlocked_northsalahad_gacha = {
+	max_estate_spell_levels = 1
+	land_attrition = -0.2
+	naval_attrition = -0.2
+}
+unlocked_shadowswamp_gacha = { #get komina
+	max_estate_spell_levels = 1
+}
+unlocked_uppersorrow_gacha = {
+	max_estate_spell_levels = 1
+	global_monthly_devastation = -0.2
+}
+unlocked_djinnwarosa_gacha = {
+	max_estate_spell_levels = 1
+	mages_mana_regen = 0.3
+}
+unlocked_mengi_gacha = {
+	max_estate_spell_levels = 1
+	vassal_forcelimit_bonus = 0.5
+}
+unlocked_eastsalahad_gacha = {
+	max_estate_spell_levels = 1
+	global_foreign_trade_power = 0.25
+}
+unlocked_bulwar_gacha = {
+	max_estate_spell_levels = 1
+	trade_steering = 0.2
+}
+unlocked_anbennar_gacha = {
+	max_estate_spell_levels = 1
+	monthly_favor_modifier = 0.1
+}
+unlocked_escann_gacha = {
+	max_estate_spell_levels = 1
+	discipline = 0.05
+}

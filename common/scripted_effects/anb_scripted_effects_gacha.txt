@@ -74,6 +74,7 @@ gacha_setup_reward_table = {
 		}
 	}
 	gacha_setup_main_reward_table = yes
+	gacha_setup_next_legend = yes
 }
 
 gacha_setup_main_reward_table = { #sigh
@@ -987,8 +988,6 @@ clear_all_prepped_gacha_flags = { #have to do it this way, can't just include it
 	clr_country_flag = LegendYtraiActive
 	clr_country_flag = LegendAzalyActive
 	clr_country_flag = LegendHaingoActive
-	clr_country_flag = LegendTvaraActive
-	clr_country_flag = LegendYuyeActive
 	clr_country_flag = LegendHeimirActive
 	clr_country_flag = LegendNyokyoraActive
 	clr_country_flag = LegendKuiActive
@@ -1028,29 +1027,235 @@ grant_legend = {
 		which = CurrentPity
 		value = 0
 	}
-	play_sound = become_papal_controller
+	#play_sound = become_papal_controller
+	change_variable = {
+		which = NumObtainedLegends
+		value = 1
+	}
+	if = {
+		limit = { has_country_flag = LegendAzalyActive }
+		country_event = { id = flavour_maranakavi.67772 }
+	}
+	else_if = {
+		limit = { has_country_flag = LegendHaingoActive }
+		country_event = { id = flavour_maranakavi.67773 }
+	}
+	else_if = {
+		limit = { has_country_flag = LegendHeimirActive }
+		country_event = { id = flavour_maranakavi.67774 }
+	}
+	else_if = {
+		limit = { has_country_flag = LegendNyokyoraActive }
+		country_event = { id = flavour_maranakavi.67775 }
+	}
+	else_if = {
+		limit = { has_country_flag = LegendKuiActive }
+		country_event = { id = flavour_maranakavi.67776 }
+	}
+	else_if = {
+		limit = { has_country_flag = LegendIkhaniActive }
+		country_event = { id = flavour_maranakavi.67777 }
+	}
+	else_if = {
+		limit = { has_country_flag = LegendBanniDiakaridaActive }
+		country_event = { id = flavour_maranakavi.67778 }
+	}
+	else_if = {
+		limit = { has_country_flag = LegendDazaActive }
+		country_event = { id = flavour_maranakavi.67779 }
+	}
+	else_if = {
+		limit = { has_country_flag = LegendAguntatActive }
+		country_event = { id = flavour_maranakavi.677710 }
+	}
+	else_if = {
+		limit = { has_country_flag = LegendSykarActive }
+		country_event = { id = flavour_maranakavi.677711 }
+	}
+	else_if = {
+		limit = { has_country_flag = LegendAethronActive }
+		country_event = { id = flavour_maranakavi.677712 }
+	}
+	else_if = {
+		limit = { has_country_flag = LegendMenkaunswtActive }
+		country_event = { id = flavour_maranakavi.677713 }
+	}
+	else_if = {
+		limit = { has_country_flag = LegendZelariaActive }
+		country_event = { id = flavour_maranakavi.677714 }
+	}
+	else_if = {
+		limit = { has_country_flag = LegendXhazobineActive }
+		country_event = { id = flavour_maranakavi.677715 }
+	}
+	else_if = {
+		limit = { has_country_flag = LegendElikhetActive }
+		country_event = { id = flavour_maranakavi.677716 }
+	}
+	else_if = {
+		limit = { has_country_flag = LegendKabilActive }
+		country_event = { id = flavour_maranakavi.677717 }
+	}
+	else_if = {
+		limit = { has_country_flag = LegendVileQueenActive }
+		country_event = { id = flavour_maranakavi.677718 }
+	}
+	else_if = {
+		limit = { has_country_flag = LegendAviweActive }
+		country_event = { id = flavour_maranakavi.677719 }
+	}
+	else_if = {
+		limit = { has_country_flag = LegendKamnielActive }
+		country_event = { id = flavour_maranakavi.677720 }
+	}
+	else_if = {
+		limit = { has_country_flag = LegendZenidirActive }
+		country_event = { id = flavour_maranakavi.677721 }
+	}
+	else_if = {
+		limit = { has_country_flag = LegendZokkaJaddarActive }
+		country_event = { id = flavour_maranakavi.677722 }
+	}
+	else_if = {
+		limit = { has_country_flag = LegendEledasActive }
+		country_event = { id = flavour_maranakavi.677723 }
+	}
+	else_if = {
+		limit = { has_country_flag = LegendMaxotaActive }
+		country_event = { id = flavour_maranakavi.677724 }
+	}
+	else_if = {
+		limit = { has_country_flag = LegendTaelariosActive }
+		country_event = { id = flavour_maranakavi.677725 }
+	}
+	else_if = {
+		limit = { has_country_flag = LegendIshtaraActive }
+		country_event = { id = flavour_maranakavi.677726 }
+	}
+	else_if = {
+		limit = { has_country_flag = LegendZirruActive }
+		country_event = { id = flavour_maranakavi.677727 }
+	}
+	else_if = {
+		limit = { has_country_flag = LegendLothaneActive }
+		country_event = { id = flavour_maranakavi.677728 }
+	}
+	else_if = {
+		limit = { has_country_flag = LegendAlecesActive }
+		country_event = { id = flavour_maranakavi.677729 }
+	}
+	else_if = {
+		limit = { has_country_flag = LegendNathalyneActive }
+		country_event = { id = flavour_maranakavi.677730 }
+	}
+	else_if = {
+		limit = { has_country_flag = LegendCorinKorgusActive }
+		country_event = { id = flavour_maranakavi.677731 }
+	}
+	else_if = {
+		limit = { has_country_flag = LegendRogierTrystanActive }
+		country_event = { id = flavour_maranakavi.677732 }
+	}
+	else_if = {
+		limit = { has_country_flag = LegendDustinActive }
+		country_event = { id = flavour_maranakavi.677733 }
+	}
+	else_if = {
+		limit = { has_country_flag = LegendAakhetActive }
+		country_event = { id = flavour_maranakavi.677734 }
+	}
+	if = {
+		limit = {
+			is_variable_equal = {
+				which = NumObtainedLegends
+				value = 3
+			}
+		}
+		country_event = { id = flavour_maranakavi.677735 days = 2 }
+	}
+	if = {
+		limit = {
+			is_variable_equal = {
+				which = NumObtainedLegends
+				value = 5
+			}
+		}
+		country_event = { id = flavour_maranakavi.677736 days = 2 }
+	}
+	if = {
+		limit = {
+			has_country_flag = LegendNyokyora
+			has_country_flag = LegendKamniel
+			has_country_flag = LegendMenkaunswt
+		}
+		country_event = { id = flavour_maranakavi.6777341 days = 2 }
+	}
+	if = {
+		limit = {
+			calc_true_if = {
+				amount = 4
+				has_country_flag = LegendHaingo
+				has_country_flag = LegendKomina
+				has_country_flag = LegendElikhet
+				has_country_flag = LegendVileQueen
+				has_country_flag = LegendAviwe
+				has_country_flag = LegendLothane
+				has_country_flag = LegendZenidir
+			}
+			NOT = { has_country_modifier = L40_magical_expertise }
+		}
+		add_country_modifier = {
+			name = L40_magical_expertise
+			duration = -1
+		}
+	}
 }
 
 unlock_gacha_region = {
 	if = {
 		limit = { superregion = fangaula_superregion }
-		owner = { set_country_flag = unlocked_fangaula_gacha }
+		owner = {
+			add_country_modifier = {
+				name = unlocked_fangaula_gacha
+				duration = -1
+			}
+		}
 	}
 	else_if = {
 		limit = { region = horashesh_region }
-		owner = { set_country_flag = unlocked_horashesh_gacha }
+		owner = {
+			add_country_modifier = {
+				name = unlocked_horashesh_gacha
+				duration = -1
+			}
+		}
 	}
 	else_if = {
 		limit = { superregion = taneyas_superregion }
-		owner = { set_country_flag = unlocked_taneyas_gacha }
+		owner = {
+			add_country_modifier = {
+				name = unlocked_taneyas_gacha
+				duration = -1
+			}
+		}
 	}
 	else_if = {
 		limit = { region = shadow_swamp_region }
-		owner = { set_country_flag = unlocked_shadowswamp_gacha }
+		owner = {
+			add_country_modifier = {
+				name = unlocked_shadowswamp_gacha
+				duration = -1
+			}
+		}
 	}
 	else_if = {
 		limit = { superregion = north_salahad_superregion }
-		owner = { set_country_flag = unlocked_northsalahad_gacha }
+		owner = {
+			add_country_modifier = {
+				name = unlocked_northsalahad_gacha
+				duration = -1
+			}
+		}
 	}
 	else_if = {
 		limit = {
@@ -1061,7 +1266,12 @@ unlock_gacha_region = {
 				region = dreksaret_region
 			}
 		}
-		owner = { set_country_flag = unlocked_mengi_gacha }
+		owner = {
+			add_country_modifier = {
+				name = unlocked_mengi_gacha
+				duration = -1
+			}
+		}
 	}
 	else_if = {
 		limit = {
@@ -1070,7 +1280,12 @@ unlock_gacha_region = {
 				region = khetapera_region
 			}
 		}
-		owner = { set_country_flag = unlocked_uppersorrow_gacha }
+		owner = {
+			add_country_modifier = {
+				name = unlocked_uppersorrow_gacha
+				duration = -1
+			}
+		}
 	}
 	else_if = {
 		limit = {
@@ -1080,7 +1295,12 @@ unlock_gacha_region = {
 				region = far_bulwar_region
 			}
 		}
-		owner = { set_country_flag = unlocked_eastsalahad_gacha }
+		owner = {
+			add_country_modifier = {
+				name = unlocked_eastsalahad_gacha
+				duration = -1
+			}
+		}
 	}
 	else_if = {
 		limit = {
@@ -1091,7 +1311,12 @@ unlock_gacha_region = {
 				region = ourdia_region
 			}
 		}
-		owner = { set_country_flag = unlocked_bulwar_gacha }
+		owner = {
+			add_country_modifier = {
+				name = unlocked_bulwar_gacha
+				duration = -1
+			}
+		}
 	}
 	else_if = {
 		limit = {
@@ -1103,7 +1328,12 @@ unlock_gacha_region = {
 				region = forlorn_vale_region
 			}
 		}
-		owner = { set_country_flag = unlocked_escann_gacha }
+		owner = {
+			add_country_modifier = {
+				name = unlocked_escann_gacha
+				duration = -1
+			}
+		}
 	}
 	else_if = {
 		limit = {
@@ -1113,7 +1343,12 @@ unlock_gacha_region = {
 				region = bamaliwuni_region
 			}
 		}
-		owner = { set_country_flag = unlocked_djinnwarosa_gacha }
+		owner = {
+			add_country_modifier = {
+				name = unlocked_djinnwarosa_gacha
+				duration = -1
+			}
+		}
 	}
 	else_if = {
 		limit = {
@@ -1126,6 +1361,455 @@ unlock_gacha_region = {
 				}
 			}
 		}
-		owner = { set_country_flag = unlocked_anbennar_gacha }
+		owner = {
+			add_country_modifier = {
+				name = unlocked_anbennar_gacha
+				duration = -1
+			}
+		}
+	}
+}
+
+gacha_setup_next_legend = {
+	if = {
+		limit = { has_country_flag = LegendAzalyNext }
+		clr_country_flag = LegendAzalyNext
+		set_country_flag = LegendAzalyActive
+	}
+	else_if = {
+		limit = { has_country_flag = LegendHaingoNext }
+		clr_country_flag = LegendHaingoNext
+		set_country_flag = LegendHaingoActive
+	}
+	else_if = {
+		limit = { has_country_flag = LegendHeimirNext }
+		clr_country_flag = LegendHeimirNext
+		set_country_flag = LegendHeimirActive
+	}
+	else_if = {
+		limit = { has_country_flag = LegendNyokyoraNext }
+		clr_country_flag = LegendNyokyoraNext
+		set_country_flag = LegendNyokyoraActive
+	}
+	else_if = {
+		limit = { has_country_flag = LegendKuiNext }
+		clr_country_flag = LegendKuiNext
+		set_country_flag = LegendKuiActive
+	}
+	else_if = {
+		limit = { has_country_flag = LegendIkhaniNext }
+		clr_country_flag = LegendIkhaniNext
+		set_country_flag = LegendIkhaniActive
+	}
+	else_if = {
+		limit = { has_country_flag = LegendBanniDiakaridaNext }
+		clr_country_flag = LegendBanniDiakaridaNext
+		set_country_flag = LegendBanniDiakaridaActive
+	}
+	else_if = {
+		limit = { has_country_flag = LegendDazaNext }
+		clr_country_flag = LegendDazaNext
+		set_country_flag = LegendDazaActive
+	}
+	else_if = {
+		limit = { has_country_flag = LegendAguntatNext }
+		clr_country_flag = LegendAguntatNext
+		set_country_flag = LegendAguntatActive
+	}
+	else_if = {
+		limit = { has_country_flag = LegendSykarNext }
+		clr_country_flag = LegendSykarNext
+		set_country_flag = LegendSykarActive
+	}
+	else_if = {
+		limit = { has_country_flag = LegendAethronNext }
+		clr_country_flag = LegendAethronNext
+		set_country_flag = LegendAethronActive
+	}
+	else_if = {
+		limit = { has_country_flag = LegendMenkaunswtNext }
+		clr_country_flag = LegendMenkaunswtNext
+		set_country_flag = LegendMenkaunswtActive
+	}
+	else_if = {
+		limit = { has_country_flag = LegendZelariaNext }
+		clr_country_flag = LegendZelariaNext
+		set_country_flag = LegendZelariaActive
+	}
+	else_if = {
+		limit = { has_country_flag = LegendXhazobineNext }
+		clr_country_flag = LegendXhazobineNext
+		set_country_flag = LegendXhazobineActive
+	}
+	else_if = {
+		limit = { has_country_flag = LegendElikhetNext }
+		clr_country_flag = LegendElikhetNext
+		set_country_flag = LegendElikhetActive
+	}
+	else_if = {
+		limit = { has_country_flag = LegendKabilNext }
+		clr_country_flag = LegendKabilNext
+		set_country_flag = LegendKabilActive
+	}
+	else_if = {
+		limit = { has_country_flag = LegendVileQueenNext }
+		clr_country_flag = LegendVileQueenNext
+		set_country_flag = LegendVileQueenActive
+	}
+	else_if = {
+		limit = { has_country_flag = LegendAviweNext }
+		clr_country_flag = LegendAviweNext
+		set_country_flag = LegendAviweActive
+	}
+	else_if = {
+		limit = { has_country_flag = LegendAmilakNext }
+		clr_country_flag = LegendAmilakNext
+		set_country_flag = LegendAmilakActive
+	}
+	else_if = {
+		limit = { has_country_flag = LegendKamnielNext }
+		clr_country_flag = LegendKamnielNext
+		set_country_flag = LegendKamnielActive
+	}
+	else_if = {
+		limit = { has_country_flag = LegendZenidirNext }
+		clr_country_flag = LegendZenidirNext
+		set_country_flag = LegendZenidirActive
+	}
+	else_if = {
+		limit = { has_country_flag = LegendZokkaJaddarNext }
+		clr_country_flag = LegendZokkaJaddarNext
+		set_country_flag = LegendZokkaJaddarActive
+	}
+	else_if = {
+		limit = { has_country_flag = LegendEledasNext }
+		clr_country_flag = LegendEledasNext
+		set_country_flag = LegendEledasActive
+	}
+	else_if = {
+		limit = { has_country_flag = LegendMaxotaNext }
+		clr_country_flag = LegendMaxotaNext
+		set_country_flag = LegendMaxotaActive
+	}
+	else_if = {
+		limit = { has_country_flag = LegendTaelariosNext }
+		clr_country_flag = LegendTaelariosNext
+		set_country_flag = LegendTaelariosActive
+	}
+	else_if = {
+		limit = { has_country_flag = LegendIshtaraNext }
+		clr_country_flag = LegendIshtaraNext
+		set_country_flag = LegendIshtaraActive
+	}
+	else_if = {
+		limit = { has_country_flag = LegendZirruNext }
+		clr_country_flag = LegendZirruNext
+		set_country_flag = LegendZirruActive
+	}
+	else_if = {
+		limit = { has_country_flag = LegendLothaneNext }
+		clr_country_flag = LegendLothaneNext
+		set_country_flag = LegendLothaneActive
+	}
+	else_if = {
+		limit = { has_country_flag = LegendAlecesNext }
+		clr_country_flag = LegendAlecesNext
+		set_country_flag = LegendAlecesActive
+	}
+	else_if = {
+		limit = { has_country_flag = LegendNathalyneAraNext }
+		clr_country_flag = LegendNathalyneAraNext
+		set_country_flag = LegendNathalyneAraActive
+	}
+	else_if = {
+		limit = { has_country_flag = LegendCorinKorgusNext }
+		clr_country_flag = LegendCorinKorgusNext
+		set_country_flag = LegendCorinKorgusActive
+	}
+	else_if = {
+		limit = { has_country_flag = LegendRogierTrystanNext }
+		clr_country_flag = LegendRogierTrystanNext
+		set_country_flag = LegendRogierTrystanActive
+	}
+	else_if = {
+		limit = { has_country_flag = LegendDustinNext }
+		clr_country_flag = LegendDustinNext
+		set_country_flag = LegendDustinActive
+	}
+	else_if = {
+		limit = { has_country_flag = LegendAakhetNext }
+		clr_country_flag = LegendAakhetNext
+		set_country_flag = LegendAakhetActive
+	}
+	random_list = {
+		1 = {
+			trigger = { 
+				NOT = { has_country_flag = LegendAzaly }
+				NOT = { has_country_flag = LegendAzalyActive } 
+			}
+			set_country_flag = LegendAzalyNext
+		}
+		1 = {
+			trigger = { 
+				NOT = { has_country_flag = LegendHaingo }
+				NOT = { has_country_flag = LegendHaingoActive } 
+			}
+			set_country_flag = LegendHaingoNext
+		}
+		1 = {
+			trigger = { 
+				NOT = { has_country_flag = LegendHeimir }
+				NOT = { has_country_flag = LegendHeimirActive } 
+			}
+			set_country_flag = LegendHeimirNext
+		}
+		1 = {
+			trigger = { 
+				NOT = { has_country_flag = LegendNyokyora }
+				NOT = { has_country_flag = LegendNyokyoraActive }
+				has_country_modifier = unlocked_horashesh_gacha
+			}
+			set_country_flag = LegendNyokyoraNext
+		}
+		1 = {
+			trigger = { 
+				NOT = { has_country_flag = LegendKui }
+				NOT = { has_country_flag = LegendKuiActive }
+				has_country_modifier = unlocked_horashesh_gacha
+			}
+			set_country_flag = LegendKuiNext
+		}
+		1 = {
+			trigger = { 
+				NOT = { has_country_flag = LegendIkhani }
+				NOT = { has_country_flag = LegendIkhaniActive }
+				has_country_modifier = unlocked_horashesh_gacha
+			}
+			set_country_flag = LegendIkhaniNext
+		}
+		1 = {
+			trigger = { 
+				NOT = { has_country_flag = LegendBanniDiakarida }
+				NOT = { has_country_flag = LegendBanniDiakaridaActive }
+				has_country_modifier = unlocked_fangaula_gacha
+			}
+			set_country_flag = LegendBanniDiakaridaNext
+		}
+		1 = {
+			trigger = { 
+				NOT = { has_country_flag = LegendDaza }
+				NOT = { has_country_flag = LegendDazaActive }
+				has_country_modifier = unlocked_fangaula_gacha
+			}
+			set_country_flag = LegendDazaNext
+		}
+		1 = {
+			trigger = { 
+				NOT = { has_country_flag = LegendAguntat }
+				NOT = { has_country_flag = LegendAguntatActive }
+				has_country_modifier = unlocked_taneyas_gacha
+			}
+			set_country_flag = LegendAguntatNext
+		}
+		1 = {
+			trigger = { 
+				NOT = { has_country_flag = LegendSykar }
+				NOT = { has_country_flag = LegendSykarActive }
+				has_country_modifier = unlocked_taneyas_gacha
+			}
+			set_country_flag = LegendSykarNext
+		}
+		1 = {
+			trigger = { 
+				NOT = { has_country_flag = LegendAethron }
+				NOT = { has_country_flag = LegendAethronActive }
+				has_country_modifier = unlocked_taneyas_gacha
+			}
+			set_country_flag = LegendAethronNext
+		}
+		1 = {
+			trigger = { 
+				NOT = { has_country_flag = LegendMenkaunswt }
+				NOT = { has_country_flag = LegendMenkaunswtActive }
+				has_country_modifier = unlocked_northsalahad_gacha
+			}
+			set_country_flag = LegendMenkaunswtNext
+		}
+		1 = {
+			trigger = { 
+				NOT = { has_country_flag = LegendZelaria }
+				NOT = { has_country_flag = LegendZelariaActive }
+				has_country_modifier = unlocked_northsalahad_gacha
+			}
+			set_country_flag = LegendZelariaNext
+		}
+		1 = {
+			trigger = { 
+				NOT = { has_country_flag = LegendXhazobine }
+				NOT = { has_country_flag = LegendXhazobineActive }
+				has_country_modifier = unlocked_uppersorrow_gacha
+			}
+			set_country_flag = LegendXhazobineNext
+		}
+		1 = {
+			trigger = { 
+				NOT = { has_country_flag = LegendElikhet }
+				NOT = { has_country_flag = LegendElikhetActive }
+				has_country_modifier = unlocked_uppersorrow_gacha
+			}
+			set_country_flag = LegendElikhetNext
+		}
+		1 = {
+			trigger = { 
+				NOT = { has_country_flag = LegendKabil }
+				NOT = { has_country_flag = LegendKabilActive }
+				has_country_modifier = unlocked_djinnwarosa_gacha
+			}
+			set_country_flag = LegendKabilNext
+		}
+		1 = {
+			trigger = { 
+				NOT = { has_country_flag = LegendVileQueen }
+				NOT = { has_country_flag = LegendVileQueenActive }
+				has_country_modifier = unlocked_djinnwarosa_gacha
+			}
+			set_country_flag = LegendVileQueenNext
+		}
+		1 = {
+			trigger = { 
+				NOT = { has_country_flag = LegendAviwe }
+				NOT = { has_country_flag = LegendAviweActive }
+				has_country_modifier = unlocked_djinnwarosa_gacha
+			}
+			set_country_flag = LegendAviweNext
+		}
+		1 = {
+			trigger = { 
+				NOT = { has_country_flag = LegendAmilak }
+				NOT = { has_country_flag = LegendAmilakActive }
+				has_country_modifier = unlocked_mengi_gacha
+			}
+			set_country_flag = LegendAmilakNext
+		}
+		1 = {
+			trigger = { 
+				NOT = { has_country_flag = LegendKamniel }
+				NOT = { has_country_flag = LegendKamnielActive }
+				has_country_modifier = unlocked_mengi_gacha
+			}
+			set_country_flag = LegendKamnielNext
+		}
+		1 = {
+			trigger = { 
+				NOT = { has_country_flag = LegendZenidir }
+				NOT = { has_country_flag = LegendZenidirActive }
+				has_country_modifier = unlocked_mengi_gacha
+			}
+			set_country_flag = LegendZenidirNext
+		}
+		1 = {
+			trigger = { 
+				NOT = { has_country_flag = LegendZokkaJaddar }
+				NOT = { has_country_flag = LegendZokkaJaddarActive }
+				has_country_modifier = unlocked_eastsalahad_gacha
+			}
+			set_country_flag = LegendZokkaJaddarNext
+		}
+		1 = {
+			trigger = { 
+				NOT = { has_country_flag = LegendEledas }
+				NOT = { has_country_flag = LegendEledasActive }
+				has_country_modifier = unlocked_eastsalahad_gacha
+			}
+			set_country_flag = LegendEledasNext
+		}
+		1 = {
+			trigger = { 
+				NOT = { has_country_flag = LegendMaxota }
+				NOT = { has_country_flag = LegendMaxotaActive }
+				has_country_modifier = unlocked_eastsalahad_gacha
+			}
+			set_country_flag = LegendMaxotaNext
+		}
+		1 = {
+			trigger = { 
+				NOT = { has_country_flag = LegendTaelarios }
+				NOT = { has_country_flag = LegendTaelariosActive }
+				has_country_modifier = unlocked_bulwar_gacha
+			}
+			set_country_flag = LegendTaelariosNext
+		}
+		1 = {
+			trigger = { 
+				NOT = { has_country_flag = LegendIshtara }
+				NOT = { has_country_flag = LegendIshtaraActive }
+				has_country_modifier = unlocked_bulwar_gacha
+			}
+			set_country_flag = LegendIshtaraNext
+		}
+		1 = {
+			trigger = { 
+				NOT = { has_country_flag = LegendZirru }
+				NOT = { has_country_flag = LegendZirruActive }
+				has_country_modifier = unlocked_bulwar_gacha
+			}
+			set_country_flag = LegendZirruNext
+		}
+		1 = {
+			trigger = { 
+				NOT = { has_country_flag = LegendLothane }
+				NOT = { has_country_flag = LegendLothaneActive }
+				has_country_modifier = unlocked_anbennar_gacha
+			}
+			set_country_flag = LegendLothaneNext
+		}
+		1 = {
+			trigger = { 
+				NOT = { has_country_flag = LegendAleces }
+				NOT = { has_country_flag = LegendAlecesActive }
+				has_country_modifier = unlocked_anbennar_gacha
+			}
+			set_country_flag = LegendAlecesNext
+		}
+		1 = {
+			trigger = { 
+				NOT = { has_country_flag = LegendNathalyneAra }
+				NOT = { has_country_flag = LegendNathalyneAraActive }
+				has_country_modifier = unlocked_anbennar_gacha
+			}
+			set_country_flag = LegendNathalyneAraNext
+		}
+		1 = {
+			trigger = { 
+				NOT = { has_country_flag = LegendCorinKorgus }
+				NOT = { has_country_flag = LegendCorinKorgusActive }
+				has_country_modifier = unlocked_escann_gacha
+			}
+			set_country_flag = LegendCorinKorgusNext
+		}
+		1 = {
+			trigger = { 
+				NOT = { has_country_flag = LegendRogierTrystan }
+				NOT = { has_country_flag = LegendRogierTrystanActive }
+				has_country_modifier = unlocked_escann_gacha
+			}
+			set_country_flag = LegendRogierTrystanNext
+		}
+		1 = {
+			trigger = { 
+				NOT = { has_country_flag = LegendDustin }
+				NOT = { has_country_flag = LegendDustinActive }
+				has_country_modifier = unlocked_escann_gacha
+			}
+			set_country_flag = LegendDustinNext
+		}
+		1 = {
+			trigger = { 
+				NOT = { has_country_flag = LegendAakhet }
+				NOT = { has_country_flag = LegendAakhetActive }
+				has_country_flag = unlocked_aakhet_gacha_flag
+			}
+			set_country_flag = LegendAakhetNext
+		}
 	}
 }

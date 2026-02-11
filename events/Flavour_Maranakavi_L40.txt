@@ -29,7 +29,7 @@ country_event = {
 				which = CurrentPity
 				value = 0
 			}
-			set_variable = {
+			set_variable = { #I could do this when constructing the gacha but this is honestly easier since no other country is gonna get it
 				which = WheelTotalAdmin
 				value = 0
 			}
@@ -71,6 +71,10 @@ country_event = {
 			}
 			set_variable = {
 				which = LandOfTheFreeCount
+				value = 0
+			}
+			set_variable = {
+				which = NumObtainedLegends
 				value = 0
 			}
 		}

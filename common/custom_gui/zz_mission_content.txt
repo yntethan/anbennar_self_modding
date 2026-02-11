@@ -1822,7 +1822,7 @@ custom_button = {
 				}
 				else = { grant_legend = yes }
 				if = {
-					limit = { has_country_flag = the_wheel_fangaula_flag }
+					limit = { has_country_modifier = unlocked_fangaula_gacha }
 					subtract_variable = {
 						which = FangaulaSpinTracker
 						value = 1
