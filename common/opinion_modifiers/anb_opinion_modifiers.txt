@@ -3754,6 +3754,19 @@ Z60_first_grand_marshal = {
 Z60_the_broken_stones = {
 	opinion = -50
 }
+#an issue in communication
+insyaa_communication_apologize = {
+	opinion = 30
+	yearly_decay = 3
+}
+insyaa_communication_neutral = {
+	opinion = -30
+	yearly_decay = 3
+}
+insyaa_communication_insult = {
+	opinion = -60
+	yearly_decay = 3
+}
 
 #Maranakavi
 emigrant_enmity = {
