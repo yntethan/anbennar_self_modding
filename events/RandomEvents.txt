@@ -12599,7 +12599,17 @@ province_event = {
 	}
 
 	option = {
+		name = "random_event.EVTOPTGacha23" # Maranakavi unique option!
+		trigger = { has_country_flag = LegendDaza }
+		highlight = yes
+		add_province_modifier = {
+			name = "quarantined_influenza"
+			duration = 1825
+		}
+	}
+	option = {
 		name = "random_event.EVTOPTA23" # Quarantine the port and let them die!
+		trigger = { NOT = { has_country_flag = LegendDaza } }
 		ai_chance = {
 			factor = 50
 		}

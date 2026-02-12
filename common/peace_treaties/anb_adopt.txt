@@ -65,6 +65,7 @@ po_adopt = {
 			limit = { FROM = { NOT = { religion = nakavy_avo } } }
 			set_country_flag = force_converted
 			FROM = { change_religion = nakavy_avo }
+			FROM = { force_converted = yes }
 		}
 		if = {
 			limit = {

@@ -241,3 +241,28 @@ gacha_dustin = {
 gacha_aakhet = {
 	military_tactics = 0.1
 }
+gacha_aguntat_fort1 = {
+	local_development_cost = -0.05
+	local_tax_modifier = 0.1
+	local_hostile_movement_speed = -0.1
+}
+gacha_aguntat_fort2 = {
+	local_development_cost = -0.1
+	local_tax_modifier = 0.2
+	local_hostile_movement_speed = -0.2
+}
+gacha_aguntat_fort3 = {
+	local_development_cost = -0.15
+	local_tax_modifier = 0.3
+	local_hostile_movement_speed = -0.3
+}
+gacha_aguntat_fort4 = {
+	local_development_cost = -0.2
+	local_tax_modifier = 0.4
+	local_hostile_movement_speed = -0.4
+}
+LegendXhazobinePenalty = {
+	global_missionary_strength = -0.05
+	tolerance_own = -5
+	religion = yes
+}

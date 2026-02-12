@@ -4064,6 +4064,17 @@ insultaction = {
 				}
 			}
 		}
+		if = {
+			limit = { 
+				has_country_flag = LegendDaza
+				NOT = { has_country_modifier = LegendDazaCD }
+			}
+			add_country_modifier = {
+				name = LegendDazaCD
+				duration = 3650
+			}
+			FROM = { country_event = { id = random_event.23 } }
+		}
 	}
 }
 

@@ -1244,15 +1244,7 @@ country_event = {
 			name = gacha_azaly
 			duration = -1
 		}
-		custom_tooltip = azaly_subject_tt
-		hidden_effect = {
-			every_subject_country = {
-				add_country_modifier = {
-					name = gacha_azaly_subject
-					duration = -1
-				}
-			}
-		}
+		custom_tooltip = LegendAzaly_tt
 	}
 }
 
@@ -1273,7 +1265,18 @@ country_event = {
 
 	option = {
 		name = flavour_maranakavi.67773.a
-		
+		add_country_modifier = {
+			name = gacha_haingo
+			duration = -1
+		}
+		define_general = {
+			shock = 8
+			fire = 3
+			manuever = 5
+			siege = 2
+			name = "Haingo Mouthersbane"
+			trait = goal_oriented_personality
+		}
 	}
 }
 
@@ -1294,7 +1297,10 @@ country_event = {
 
 	option = {
 		name = flavour_maranakavi.67774.a
-		
+		add_country_modifier = {
+			name = gacha_heimir
+			duration = -1
+		}
 	}
 }
 
@@ -1315,7 +1321,10 @@ country_event = {
 
 	option = {
 		name = flavour_maranakavi.67775.a
-		
+		add_country_modifier = {
+			name = gacha_nyokyora
+			duration = -1
+		}
 	}
 }
 
@@ -1336,7 +1345,108 @@ country_event = {
 
 	option = {
 		name = flavour_maranakavi.67776.a
-		
+		add_country_modifier = {
+			name = gacha_kui
+			duration = -1
+		}
+		hidden_effect = {
+			zuvaziva_area = {
+				owner = { set_country_flag = L40_stole_kuikka }
+				if = {
+					limit = { is_capital = yes }
+					owner = { set_country_flag = L40_super_stole_kuikka }
+				}
+			}
+		}
+		hidden_effect = {
+			zuvaziva_area = {
+				cede_province = ROOT
+				add_territorial_core = ROOT
+				add_permanent_province_modifier = {
+					name = L40_ananena_howls
+					duration = -1
+				}
+			}
+		}
+		custom_tooltip = LegendKui_tt
+		hidden_effect = {
+			every_country = {
+				limit = { has_country_flag = L40_stole_kuikka }
+				country_event = { id = flavour_maranakavi.677761 }
+			}
+		}
+	}
+}
+
+#Kui Response
+country_event = {
+	id = flavour_maranakavi.677761
+	title = flavour_maranakavi.677761.t
+	desc = flavour_maranakavi.677761.d
+	picture = CROSSROAD_eventPicture
+	
+	is_triggered_only = yes
+	
+	after = {
+		hidden_effect = {
+			clr_country_flag = L40_stole_kuikka
+			clr_country_flag = L40_super_stole_kuikka
+		}
+	}
+
+	option = {
+		name = flavour_maranakavi.677761.a
+		ai_chance = {
+			factor = 1
+			modifier = {
+				factor = 100
+				has_country_flag = L40_super_stole_kuikka
+			}
+			modifier = {
+				factor = 100
+				stability = 1
+				total_development = L40
+				NOT = { war_exhaustion = 3 }
+			}
+			modifier = {
+				factor = 75
+				army_strength = {
+					who = L40
+					value = 1
+				}
+			}
+			modifier = {
+				factor = 50
+				army_strength = {
+					who = L40
+					value = 0.5
+				}
+			}
+			modifier = {
+				factor = 25
+				army_strength = {
+					who = L40
+					value = 0.25
+				}
+			}
+		}
+		declare_war_with_cb = {
+			who = L40
+			casus_belli = cb_core
+			war_goal_province = 5863
+		}
+	}
+
+	option = {
+		name = flavour_maranakavi.677761.b
+		ai_chance = {
+			factor = 99
+			modifier = {
+				factor = 99
+				war_exhaustion = 5
+			}
+		}
+		add_prestige = -5
 	}
 }
 
@@ -1357,7 +1467,10 @@ country_event = {
 
 	option = {
 		name = flavour_maranakavi.67777.a
-		
+		add_country_modifier = {
+			name = gacha_ikhani
+			duration = -1
+		}
 	}
 }
 
@@ -1378,7 +1491,7 @@ country_event = {
 
 	option = {
 		name = flavour_maranakavi.67778.a
-		
+		custom_tooltip = LegendBanniDiakarida_tt
 	}
 }
 
@@ -1399,7 +1512,11 @@ country_event = {
 
 	option = {
 		name = flavour_maranakavi.67779.a
-		
+		add_country_modifier = {
+			name = gacha_daza
+			duration = -1
+		}
+		custom_tooltip = LegendDaza_tt
 	}
 }
 
@@ -1420,7 +1537,11 @@ country_event = {
 
 	option = {
 		name = flavour_maranakavi.677710.a
-		
+		add_country_modifier = {
+			name = gacha_aguntat
+			duration = -1
+		}
+		custom_tooltip = LegendAguntat_tt
 	}
 }
 
@@ -1441,7 +1562,11 @@ country_event = {
 
 	option = {
 		name = flavour_maranakavi.677711.a
-		
+		add_country_modifier = {
+			name = gacha_sykar
+			duration = -1
+		}
+		set_estate_privilege = estate_church_L40_chosen_naga
 	}
 }
 
@@ -1462,7 +1587,17 @@ country_event = {
 
 	option = {
 		name = flavour_maranakavi.677712.a
-		
+		add_country_modifier = {
+			name = gacha_aethron
+			duration = -1
+		}
+		define_advisor = {
+			type = statesman
+			name = "Aethron the Avaricious"
+			skill = 5
+			culture = mashkay_lizardfolk
+			cost_multiplier = 0.1
+		}
 	}
 }
 
@@ -1483,7 +1618,19 @@ country_event = {
 
 	option = {
 		name = flavour_maranakavi.677713.a
-		
+		add_country_modifier = {
+			name = gacha_menkaunswt
+			duration = -1
+		}
+		add_army_tradition = 10
+		define_general = {
+			shock = 6
+			fire = 6
+			manuever = 4
+			siege = 4
+			name = "Menkaunswt"
+			trait = cruel_tactician_personality
+		}
 	}
 }
 
@@ -1504,7 +1651,10 @@ country_event = {
 
 	option = {
 		name = flavour_maranakavi.677714.a
-		
+		add_country_modifier = {
+			name = gacha_zelaria
+			duration = -1
+		}
 	}
 }
 
@@ -1525,7 +1675,49 @@ country_event = {
 
 	option = {
 		name = flavour_maranakavi.677715.a
-		
+		add_country_modifier = {
+			name = gacha_xhazobine
+			duration = -1
+		}
+		custom_tooltip = LegendXhazobine_tt
+		hidden_effect = {
+			set_country_flag = force_converted
+			every_country = {
+				limit = { religion = xhazobkult }
+				if = {
+					limit = { ai = no }
+					country_event = { id = flavour_maranakavi.6777151 }
+				}
+				else = {
+					change_religion = nakavy_avo
+					force_converted = yes
+				}
+			}
+		}
+	}
+}
+
+#Xhazobine Conversion
+country_event = {
+	id = flavour_maranakavi.6777151
+	title = flavour_maranakavi.6777151.t
+	desc = flavour_maranakavi.6777151.d
+	picture = CROSSROAD_eventPicture
+	
+	is_triggered_only = yes
+
+	option = {
+		name = flavour_maranakavi.6777151.a
+		change_religion = nakavy_avo
+		force_converted = yes
+	}
+
+	option = {
+		name = flavour_maranakavi.6777151.b
+		add_country_modifier = {
+			name = LegendXhazobinePenalty
+			duration = -1
+		}
 	}
 }
 
@@ -1546,7 +1738,10 @@ country_event = {
 
 	option = {
 		name = flavour_maranakavi.677716.a
-		
+		add_country_modifier = {
+			name = gacha_elikhet
+			duration = -1
+		}
 	}
 }
 
@@ -1567,7 +1762,10 @@ country_event = {
 
 	option = {
 		name = flavour_maranakavi.677717.a
-		
+		add_country_modifier = {
+			name = gacha_kabil
+			duration = -1
+		}
 	}
 }
 
@@ -1588,7 +1786,7 @@ country_event = {
 
 	option = {
 		name = flavour_maranakavi.677718.a
-		
+
 	}
 }
 
@@ -1633,7 +1831,10 @@ country_event = {
 
 	option = {
 		name = flavour_maranakavi.677720.a
-		
+		add_country_modifier = {
+			name = gacha_kamniel
+			duration = -1
+		}
 	}
 }
 
@@ -1658,6 +1859,10 @@ country_event = {
 			which = evocation_2_tearfall_spell_half
 			duration = -1
 		}
+		add_country_modifier = {
+			name = gacha_zenidir
+			duration = -1
+		}
 	}
 }
 
@@ -1678,7 +1883,10 @@ country_event = {
 
 	option = {
 		name = flavour_maranakavi.677722.a
-		
+		add_country_modifier = {
+			name = gacha_zokkajaddar
+			duration = -1
+		}
 	}
 }
 
@@ -1699,7 +1907,10 @@ country_event = {
 
 	option = {
 		name = flavour_maranakavi.677723.a
-		
+		add_country_modifier = {
+			name = gacha_eledas
+			duration = -1
+		}
 	}
 }
 
@@ -1741,7 +1952,10 @@ country_event = {
 
 	option = {
 		name = flavour_maranakavi.677725.a
-		
+		add_country_modifier = {
+			name = gacha_taelarios
+			duration = -1
+		}
 	}
 }
 
@@ -1762,7 +1976,10 @@ country_event = {
 
 	option = {
 		name = flavour_maranakavi.677726.a
-		
+		add_country_modifier = {
+			name = gacha_ishtara
+			duration = -1
+		}
 	}
 }
 
@@ -1783,7 +2000,10 @@ country_event = {
 
 	option = {
 		name = flavour_maranakavi.677727.a
-		
+		add_country_modifier = {
+			name = gacha_zirru
+			duration = -1
+		}
 	}
 }
 
@@ -1804,7 +2024,10 @@ country_event = {
 
 	option = {
 		name = flavour_maranakavi.677728.a
-		
+		add_country_modifier = {
+			name = gacha_lothane
+			duration = -1
+		}
 	}
 }
 
@@ -1825,7 +2048,10 @@ country_event = {
 
 	option = {
 		name = flavour_maranakavi.677729.a
-		
+		add_country_modifier = {
+			name = gacha_aleces
+			duration = -1
+		}
 	}
 }
 
@@ -1846,7 +2072,10 @@ country_event = {
 
 	option = {
 		name = flavour_maranakavi.677730.a
-		
+		add_country_modifier = {
+			name = gacha_nathalyneara
+			duration = -1
+		}
 	}
 }
 
@@ -1888,7 +2117,10 @@ country_event = {
 
 	option = {
 		name = flavour_maranakavi.677732.a
-		
+		add_country_modifier = {
+			name = gacha_rogiertrystan
+			duration = -1
+		}
 	}
 }
 
@@ -1909,7 +2141,10 @@ country_event = {
 
 	option = {
 		name = flavour_maranakavi.677733.a
-		
+		add_country_modifier = {
+			name = gacha_dustin
+			duration = -1
+		}
 	}
 }
 
@@ -1930,7 +2165,10 @@ country_event = {
 
 	option = {
 		name = flavour_maranakavi.677734.a
-		
+		add_country_modifier = {
+			name = gacha_aakhet
+			duration = -1
+		}
 	}
 }
 
@@ -1951,7 +2189,10 @@ country_event = {
 
 	option = {
 		name = flavour_maranakavi.677735.a
-		
+		add_country_modifier = {
+			name = gacha_tvara
+			duration = -1
+		}
 	}
 }
 
@@ -1972,7 +2213,10 @@ country_event = {
 
 	option = {
 		name = flavour_maranakavi.677736.a
-		
+		add_country_modifier = {
+			name = gacha_yuye
+			duration = -1
+		}
 	}
 }
 
@@ -1985,9 +2229,12 @@ country_event = {
 	
 	is_triggered_only = yes
 
+	immediate = {
+		hidden_effect = { set_country_flag = unlocked_aakhet_gacha_flag }
+	}
+
 	option = {
 		name = flavour_maranakavi.6777341.a
-		set_country_flag = unlocked_aakhet_gacha_flag
 		custom_tooltip = unlock_aakhet_tt
 	}
 }

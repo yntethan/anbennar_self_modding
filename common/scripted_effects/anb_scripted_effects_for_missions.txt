@@ -21380,5 +21380,6 @@ create_kizynakavi_subject = {
 	if = {
 		limit = { $country$ = { NOT = { religion = nakavy_avo } } }
 		$country$ = { change_religion = nakavy_avo }
+		$country$ = { force_converted = yes }
 	}
 }

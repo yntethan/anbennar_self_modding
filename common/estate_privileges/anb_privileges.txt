@@ -23019,3 +23019,111 @@ estate_burghers_wheel_subjects = {
 		candidate_random_bonus = 1
 	}
 }
+
+estate_church_L40_chosen_naga = {
+	icon = privilege_lizardfolk_mutation
+	is_valid = { has_estate_privilege = estate_church_L40_chosen_naga }
+	can_revoke = { always = no }
+	benefits = {
+		church_privilege_slots = 1
+	}
+	conditional_modifier = {
+		trigger = {
+			crown_land_share = 10
+			NOT = { crown_land_share = 20 }
+		}
+		modifier = {
+			min_autonomy_in_territories = -0.01
+			reduced_liberty_desire = -0.01
+		}
+	}
+	conditional_modifier = {
+		trigger = {
+			crown_land_share = 20
+			NOT = { crown_land_share = 30 }
+		}
+		modifier = {
+			min_autonomy_in_territories = -0.02
+			reduced_liberty_desire = -0.02
+		}
+	}
+	conditional_modifier = {
+		trigger = {
+			crown_land_share = 30
+			NOT = { crown_land_share = 40 }
+		}
+		modifier = {
+			min_autonomy_in_territories = -0.03
+			reduced_liberty_desire = -0.03
+		}
+	}
+	conditional_modifier = {
+		trigger = {
+			crown_land_share = 40
+			NOT = { crown_land_share = 50 }
+		}
+		modifier = {
+			min_autonomy_in_territories = -0.04
+			reduced_liberty_desire = -0.04
+		}
+	}
+	conditional_modifier = {
+		trigger = {
+			crown_land_share = 50
+			NOT = { crown_land_share = 60 }
+		}
+		modifier = {
+			min_autonomy_in_territories = -0.05
+			reduced_liberty_desire = -0.05
+		}
+	}
+	conditional_modifier = {
+		trigger = {
+			crown_land_share = 60
+			NOT = { crown_land_share = 70 }
+		}
+		modifier = {
+			min_autonomy_in_territories = -0.06
+			reduced_liberty_desire = -0.06
+		}
+	}
+	conditional_modifier = {
+		trigger = {
+			crown_land_share = 70
+			NOT = { crown_land_share = 80 }
+		}
+		modifier = {
+			min_autonomy_in_territories = -0.07
+			reduced_liberty_desire = -0.07
+		}
+	}
+	conditional_modifier = {
+		trigger = {
+			crown_land_share = 80
+			NOT = { crown_land_share = 90 }
+		}
+		modifier = {
+			min_autonomy_in_territories = -0.08
+			reduced_liberty_desire = -0.08
+		}
+	}
+	conditional_modifier = {
+		trigger = {
+			crown_land_share = 90
+			NOT = { crown_land_share = 99 }
+		}
+		modifier = {
+			min_autonomy_in_territories = -0.09
+			reduced_liberty_desire = -0.09
+		}
+	}
+	conditional_modifier = {
+		trigger = {
+			crown_land_share = 99
+		}
+		modifier = {
+			min_autonomy_in_territories = -0.1
+			reduced_liberty_desire = -0.1
+		}
+	}
+}

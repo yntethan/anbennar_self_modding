@@ -314,6 +314,142 @@
  gacha_dustin:0 "Dustin"
  desc_gacha_aakhet:0 "Aakhet"
  gacha_aakhet:0 "Aakhet"
+ flavour_maranakavi.67771.t:0 "UNLOCK GACHA" #Ytrai
+ flavour_maranakavi.67771.d:0 "UNLOCK GACHA"
+ flavour_maranakavi.67771.a:0 "UNLOCK GACHA"
+ LegendYtrai_tt:0 "The true potential of §OThe Wheel§! will be unleashed!"
+ flavour_maranakavi.67772.t:0 "UNLOCK GACHA" #Azaly
+ flavour_maranakavi.67772.d:0 "UNLOCK GACHA"
+ flavour_maranakavi.67772.a:0 "UNLOCK GACHA"
+ LegendAzaly_tt:0 "All subjects get §G+25§! Global Colonial Growth."
+ flavour_maranakavi.67773.t:0 "UNLOCK GACHA" #Haingo
+ flavour_maranakavi.67773.d:0 "UNLOCK GACHA"
+ flavour_maranakavi.67773.a:0 "UNLOCK GACHA"
+ flavour_maranakavi.67774.t:0 "UNLOCK GACHA" #Heimir
+ flavour_maranakavi.67774.d:0 "UNLOCK GACHA"
+ flavour_maranakavi.67774.a:0 "UNLOCK GACHA"
+ flavour_maranakavi.67775.t:0 "UNLOCK GACHA" #Nyokyora
+ flavour_maranakavi.67775.d:0 "UNLOCK GACHA"
+ flavour_maranakavi.67775.a:0 "UNLOCK GACHA"
+ flavour_maranakavi.67776.t:0 "UNLOCK GACHA" #Kui
+ flavour_maranakavi.67776.d:0 "UNLOCK GACHA"
+ flavour_maranakavi.67776.a:0 "UNLOCK GACHA"
+ LegendKui_tt:0 "All provinces in the §YZivaziva§! area will be seized by §YMaranakavi§! and get '§YAnãnena Howls!§!' until the end of the game.\n\nThe original owners of these provinces may §Rdeclare war§! in response!"
+ flavour_maranakavi.677761.t:0 "Those Bastards Stole Kuiika!"
+ flavour_maranakavi.677761.d:0 "What the fuck?"
+ flavour_maranakavi.677761.a:0 "This means war!"
+ flavour_maranakavi.677761.b:0 "Meh."
+ flavour_maranakavi.67777.t:0 "UNLOCK GACHA" #Ikhani
+ flavour_maranakavi.67777.d:0 "UNLOCK GACHA"
+ flavour_maranakavi.67777.a:0 "UNLOCK GACHA"
+ flavour_maranakavi.67778.t:0 "UNLOCK GACHA" #BanniDiakarida
+ flavour_maranakavi.67778.d:0 "UNLOCK GACHA"
+ flavour_maranakavi.67778.a:0 "UNLOCK GACHA"
+ LegendBanniDiakarida_tt:0 "Winning a war grants §YMaranakavi§! §G5§! Republican Tradition and §G5§! Revolutionary Zeal.\n\n§YMaranakavi§! unlocks the '§YPermit Safe Passage§!' peace offer in all wars. This peace offer costs §Y10.0%§! warscore and grants Maranakavi §M5§! Mana per §Y50§! total development of the target country, capped at §M50§! Mana. It also §Glifts the fog of war§! from the target country for §Y5§! years."
+ flavour_maranakavi.67779.t:0 "UNLOCK GACHA" #Daza
+ flavour_maranakavi.67779.d:0 "UNLOCK GACHA"
+ flavour_maranakavi.67779.a:0 "UNLOCK GACHA"
+ LegendDaza_tt:0 "The '§YInfluenza§!' event no longer reduces administrative power, and the '§YQuarantined Influenza§!' modifier lasts half as long.\n\nOnce every §Y10§! years, insulting a country will trigger the '§YInfluenza§!' event for them."
+ random_event.EVTOPTGacha23:0 "Daza's mastery over the plague shall aid us once again!"
+ LegendDazaCD:0 "Daza is resting!"
+ desc_LegendDazaCD:0 "Daza must recoup her material losses before inflicting another plague!"
+ flavour_maranakavi.677710.t:0 "UNLOCK GACHA" #Aguntat
+ flavour_maranakavi.677710.d:0 "UNLOCK GACHA"
+ flavour_maranakavi.677710.a:0 "UNLOCK GACHA"
+ LegendAguntat_tt:0 "All §YFort§! buildings grant §G-5.0%§! Local Development Cost, §G+10.0%§! Local Tax Efficiency, and §G-10.0%§! Hostile Movement Speed per building tier. This effect also applies to subjects with their capital in §YTaneyas§!."
+ gacha_aguntat_fort1:0 "Songs From The Walls"
+ desc_gacha_aguntat_fort1:0 "Can you hear the people sing?"
+ gacha_aguntat_fort2:0 "Songs From The Walls"
+ desc_gacha_aguntat_fort2:0 "Can you hear the people sing?"
+ gacha_aguntat_fort3:0 "Songs From The Walls"
+ desc_gacha_aguntat_fort3:0 "Can you hear the people sing?"
+ gacha_aguntat_fort4:0 "Songs From The Walls"
+ desc_gacha_aguntat_fort4:0 "Can you hear the people sing?"
+ flavour_maranakavi.677711.t:0 "UNLOCK GACHA" #Sykar
+ flavour_maranakavi.677711.d:0 "UNLOCK GACHA"
+ flavour_maranakavi.677711.a:0 "UNLOCK GACHA"
+ estate_church_L40_chosen_naga:0 "Chosen Of The Naga"
+ estate_church_L40_chosen_naga_desc:0 "Chosen Of The Naga"
+ flavour_maranakavi.677712.t:0 "UNLOCK GACHA" #Aethron
+ flavour_maranakavi.677712.d:0 "UNLOCK GACHA"
+ flavour_maranakavi.677712.a:0 "UNLOCK GACHA"
+ flavour_maranakavi.677713.t:0 "UNLOCK GACHA" #Menkaunswt
+ flavour_maranakavi.677713.d:0 "UNLOCK GACHA"
+ flavour_maranakavi.677713.a:0 "UNLOCK GACHA"
+ flavour_maranakavi.677714.t:0 "UNLOCK GACHA" #Zelaria
+ flavour_maranakavi.677714.d:0 "UNLOCK GACHA"
+ flavour_maranakavi.677714.a:0 "UNLOCK GACHA"
+ flavour_maranakavi.677715.t:0 "UNLOCK GACHA" #Xhazobine
+ flavour_maranakavi.677715.d:0 "UNLOCK GACHA"
+ flavour_maranakavi.677715.a:0 "UNLOCK GACHA"
+ LegendXhazobinePenalty:0 "The New Xhaz"
+ desc_LegendXhazobinePenalty:0 "The First Xhazobine, legendary founder of our faith, has decried its tenets and sworn to a new religion!"
+ flavour_maranakavi.677716.t:0 "UNLOCK GACHA" #Elikhet
+ flavour_maranakavi.677716.d:0 "UNLOCK GACHA"
+ flavour_maranakavi.677716.a:0 "UNLOCK GACHA"
+ flavour_maranakavi.677717.t:0 "UNLOCK GACHA" #Kabil
+ flavour_maranakavi.677717.d:0 "UNLOCK GACHA"
+ flavour_maranakavi.677717.a:0 "UNLOCK GACHA"
+ flavour_maranakavi.677718.t:0 "UNLOCK GACHA" #VileQueen
+ flavour_maranakavi.677718.d:0 "UNLOCK GACHA"
+ flavour_maranakavi.677718.a:0 "UNLOCK GACHA"
+ flavour_maranakavi.677719.t:0 "UNLOCK GACHA" #Aviwe
+ flavour_maranakavi.677719.d:0 "UNLOCK GACHA"
+ flavour_maranakavi.677719.a:0 "UNLOCK GACHA"
+ flavour_maranakavi.677720.t:0 "UNLOCK GACHA" #Kamniel
+ flavour_maranakavi.677720.d:0 "UNLOCK GACHA"
+ flavour_maranakavi.677720.a:0 "UNLOCK GACHA"
+ flavour_maranakavi.677721.t:0 "UNLOCK GACHA" #Zenidir
+ flavour_maranakavi.677721.d:0 "UNLOCK GACHA"
+ flavour_maranakavi.677721.a:0 "UNLOCK GACHA"
+ flavour_maranakavi.677722.t:0 "UNLOCK GACHA" #ZokkaJaddar
+ flavour_maranakavi.677722.d:0 "UNLOCK GACHA"
+ flavour_maranakavi.677722.a:0 "UNLOCK GACHA"
+ flavour_maranakavi.677723.t:0 "UNLOCK GACHA" #Eledas
+ flavour_maranakavi.677723.d:0 "UNLOCK GACHA"
+ flavour_maranakavi.677723.a:0 "UNLOCK GACHA"
+ flavour_maranakavi.677724.t:0 "UNLOCK GACHA" #Maxota
+ flavour_maranakavi.677724.d:0 "UNLOCK GACHA"
+ flavour_maranakavi.677724.a:0 "UNLOCK GACHA"
+ flavour_maranakavi.677725.t:0 "UNLOCK GACHA" #Taelarios
+ flavour_maranakavi.677725.d:0 "UNLOCK GACHA"
+ flavour_maranakavi.677725.a:0 "UNLOCK GACHA"
+ flavour_maranakavi.677726.t:0 "UNLOCK GACHA" #Ishtara
+ flavour_maranakavi.677726.d:0 "UNLOCK GACHA"
+ flavour_maranakavi.677726.a:0 "UNLOCK GACHA"
+ flavour_maranakavi.677727.t:0 "UNLOCK GACHA" #Zirru
+ flavour_maranakavi.677727.d:0 "UNLOCK GACHA"
+ flavour_maranakavi.677727.a:0 "UNLOCK GACHA"
+ flavour_maranakavi.677728.t:0 "UNLOCK GACHA" #Lothane
+ flavour_maranakavi.677728.d:0 "UNLOCK GACHA"
+ flavour_maranakavi.677728.a:0 "UNLOCK GACHA"
+ flavour_maranakavi.677729.t:0 "UNLOCK GACHA" #Aleces
+ flavour_maranakavi.677729.d:0 "UNLOCK GACHA"
+ flavour_maranakavi.677729.a:0 "UNLOCK GACHA"
+ flavour_maranakavi.677730.t:0 "UNLOCK GACHA" #NathalyneAra
+ flavour_maranakavi.677730.d:0 "UNLOCK GACHA"
+ flavour_maranakavi.677730.a:0 "UNLOCK GACHA"
+ flavour_maranakavi.677731.t:0 "UNLOCK GACHA" #CorinKorgus
+ flavour_maranakavi.677731.d:0 "UNLOCK GACHA"
+ flavour_maranakavi.677731.a:0 "UNLOCK GACHA"
+ flavour_maranakavi.677732.t:0 "UNLOCK GACHA" #RogierTrystan
+ flavour_maranakavi.677732.d:0 "UNLOCK GACHA"
+ flavour_maranakavi.677732.a:0 "UNLOCK GACHA"
+ flavour_maranakavi.677733.t:0 "UNLOCK GACHA" #Dustin
+ flavour_maranakavi.677733.d:0 "UNLOCK GACHA" 
+ flavour_maranakavi.677733.a:0 "UNLOCK GACHA"
+ flavour_maranakavi.677734.t:0 "UNLOCK GACHA" #Aakhet
+ flavour_maranakavi.677734.d:0 "UNLOCK GACHA"
+ flavour_maranakavi.677734.a:0 "UNLOCK GACHA"
+ flavour_maranakavi.677735.t:0 "UNLOCK GACHA" #Tvara
+ flavour_maranakavi.677735.d:0 "UNLOCK GACHA"
+ flavour_maranakavi.677735.a:0 "UNLOCK GACHA"
+ flavour_maranakavi.677736.t:0 "UNLOCK GACHA" #Yuye
+ flavour_maranakavi.677736.d:0 "UNLOCK GACHA"
+ flavour_maranakavi.677736.a:0 "UNLOCK GACHA"
+ flavour_maranakavi.6777341.t:0 "UNLOCK ACCESS TO AAKHET GACHA"
+ flavour_maranakavi.6777341.d:0 "UNLOCK ACCESS TO AAKHET GACHA"
+ flavour_maranakavi.6777341.a:0 "UNLOCK ACCESS TO AAKHET GACHA"
  
 
  #Misc

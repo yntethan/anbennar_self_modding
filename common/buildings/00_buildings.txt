@@ -775,6 +775,26 @@ fort_15th = {
 				}
 			}
 		}
+		
+		#Maranakavi
+		if = {
+			limit = {
+				OR = {
+					FROM = { has_country_flag = LegendAguntat }
+					AND = {
+						FROM = { overlord = { has_country_flag = LegendAguntat } }
+						FROM = { capital_scope = { superregion = taneyas_superregion } }
+					}
+				}
+			}
+			add_province_modifier = {
+				name = gacha_aguntat_fort1
+				duration = -1
+			}
+			remove_province_modifier = gacha_aguntat_fort2
+			remove_province_modifier = gacha_aguntat_fort3
+			remove_province_modifier = gacha_aguntat_fort4
+		}
 	}
 
 	# THIS = Province, FROM = Destroyer, Will not be called on buildings made obsolete!
@@ -824,6 +844,12 @@ fort_15th = {
 		if = {
 			limit = { has_province_modifier = spiked_log_spiky_traps }
 			remove_province_modifier = spiked_log_spiky_traps
+		}
+		
+		#Maranakavi
+		if = {
+			limit = { has_province_modifier = gacha_aguntat_fort1 }
+			remove_province_modifier = gacha_aguntat_fort1
 		}
 	}
 
@@ -1409,6 +1435,26 @@ fort_16th = {
 				}
 			}
 		}
+
+		#Maranakavi
+		if = {
+			limit = {
+				OR = {
+					FROM = { has_country_flag = LegendAguntat }
+					AND = {
+						FROM = { overlord = { has_country_flag = LegendAguntat } }
+						FROM = { capital_scope = { superregion = taneyas_superregion } }
+					}
+				}
+			}
+			add_province_modifier = {
+				name = gacha_aguntat_fort2
+				duration = -1
+			}
+			remove_province_modifier = gacha_aguntat_fort1
+			remove_province_modifier = gacha_aguntat_fort3
+			remove_province_modifier = gacha_aguntat_fort4
+		}
 	}
 
 	# THIS = Province, FROM = Destroyer, Will not be called on buildings made obsolete!
@@ -1452,7 +1498,11 @@ fort_16th = {
 		if = {
 			limit = { has_province_modifier = spiked_log_spiky_traps }
 			remove_province_modifier = spiked_log_spiky_traps
-		}		
+		}	
+		if = {
+			limit = { has_province_modifier = gacha_aguntat_fort2 }
+			remove_province_modifier = gacha_aguntat_fort2
+		}	
 	}
 
 	# THIS = Province, FROM = Destroyer, Will not be called on buildings destroyed!
@@ -2295,6 +2345,26 @@ fort_17th = {
 				}
 			}
 		}
+
+		#Maranakavi
+		if = {
+			limit = {
+				OR = {
+					FROM = { has_country_flag = LegendAguntat }
+					AND = {
+						FROM = { overlord = { has_country_flag = LegendAguntat } }
+						FROM = { capital_scope = { superregion = taneyas_superregion } }
+					}
+				}
+			}
+			add_province_modifier = {
+				name = gacha_aguntat_fort3
+				duration = -1
+			}
+			remove_province_modifier = gacha_aguntat_fort2
+			remove_province_modifier = gacha_aguntat_fort1
+			remove_province_modifier = gacha_aguntat_fort4
+		}
 	}
 
 	# THIS = Province, FROM = Destroyer, Will not be called on buildings made obsolete!
@@ -2344,6 +2414,10 @@ fort_17th = {
 		if = {
 			limit = { has_province_modifier = spiked_log_spiky_traps }
 			remove_province_modifier = spiked_log_spiky_traps
+		}
+		if = {
+			limit = { has_province_modifier = gacha_aguntat_fort3 }
+			remove_province_modifier = gacha_aguntat_fort3
 		}
 	}
 
@@ -2944,6 +3018,26 @@ fort_18th = {
 				}
 			}
 		}
+
+		#Maranakavi
+		if = {
+			limit = {
+				OR = {
+					FROM = { has_country_flag = LegendAguntat }
+					AND = {
+						FROM = { overlord = { has_country_flag = LegendAguntat } }
+						FROM = { capital_scope = { superregion = taneyas_superregion } }
+					}
+				}
+			}
+			add_province_modifier = {
+				name = gacha_aguntat_fort4
+				duration = -1
+			}
+			remove_province_modifier = gacha_aguntat_fort2
+			remove_province_modifier = gacha_aguntat_fort3
+			remove_province_modifier = gacha_aguntat_fort1
+		}
 	}
 
 	# THIS = Province, FROM = Destroyer, Will not be called on buildings made obsolete!
@@ -2992,6 +3086,10 @@ fort_18th = {
 		if = {
 			limit = { has_province_modifier = spiked_log_spiky_traps }
 			remove_province_modifier = spiked_log_spiky_traps
+		}
+		if = {
+			limit = { has_province_modifier = gacha_aguntat_fort4 }
+			remove_province_modifier = gacha_aguntat_fort4
 		}
 	}
 
