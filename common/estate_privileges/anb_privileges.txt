@@ -22970,6 +22970,7 @@ estate_burghers_ananena_calling = {
 
 	ai_will_do = { factor = 10 }
 }
+
 estate_adventurers_freedom_first = {
 	icon = privilege_artificers_gnommo_diplomacy
 	loyalty = 0.05
@@ -22985,5 +22986,36 @@ estate_adventurers_freedom_first = {
 		modifier = {
 			discipline = 0.05
 		}
+	}
+}
+
+estate_burghers_wheel_subjects = {
+	icon = privilege_ananena_calling
+	is_valid = { overlord = { has_government_attribute = heads_the_nakavi } }
+	can_revoke = { always = no }
+	benefits = {
+		burghers_privilege_slots = 1
+	}
+	conditional_modifier = {
+		trigger = { overlord = { has_country_flag = LegendAzaly } }
+		global_colonial_growth = 25
+	}
+	conditional_modifier = {
+		trigger = { 
+			overlord = { has_country_flag = LegendHeimir }
+			capital_scope = { superregion = tanib_dajek_superregion } 
+		}
+		hostile_attrition = 1
+		range = 0.5
+		trade_range_modifier = 0.5
+	}
+	conditional_modifier = {
+		trigger = { overlord = { has_country_flag = LegendKabil } }
+		tolerance_own = 2
+		global_missionary_strength = 0.02
+	}
+	conditional_modifier = {
+		trigger = { overlord = { has_country_flag = LegendTaelarios } }
+		candidate_random_bonus = 1
 	}
 }

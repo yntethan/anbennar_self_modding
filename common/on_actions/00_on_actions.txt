@@ -22148,6 +22148,7 @@ on_country_released = {
 		}
 		change_government_to_republic = yes
 		add_government_reform = kizynakavi_reform
+		set_estate_privilege = estate_burghers_wheel_subjects
 		if = {
 			limit = { NOT = { religion = nakavy_avo } }
 			FROM = { set_country_flag = force_converted }

@@ -29,6 +29,14 @@ country_event = {
 				which = CurrentPity
 				value = 0
 			}
+			set_variable = {
+				which = SRPity
+				value = 0
+			}
+			set_variable = {
+				which = FangaulaSpinTracker
+				value = 0
+			}
 			set_variable = { #I could do this when constructing the gacha but this is honestly easier since no other country is gonna get it
 				which = WheelTotalAdmin
 				value = 0
@@ -805,7 +813,7 @@ country_event = {
 }
 
 country_event = {
-	id = flavour_maranakavi.69
+	id = flavour_maranakavi.69 #Should not be called directly. Fire .71
 	title = flavour_maranakavi.69.t
 	desc = flavour_maranakavi.69.d
 	picture = CROSSROAD_eventPicture
@@ -817,11 +825,15 @@ country_event = {
 		name = flavour_maranakavi.69.a
 		clr_country_flag = gacha_cooldown
 		gacha_setup_reward_table = yes
+		country_event = {
+			id = flavour_maranakavi.70
+			days = 3650
+		}
 	}
 }
 
 country_event = {
-	id = flavour_maranakavi.70
+	id = flavour_maranakavi.70 #Resets with a year cooldown.
 	title = flavour_maranakavi.70.t
 	desc = flavour_maranakavi.70.d
 	picture = CROSSROAD_eventPicture
@@ -841,7 +853,7 @@ country_event = {
 }
 
 country_event = {
-	id = flavour_maranakavi.71
+	id = flavour_maranakavi.71 #Resets gacha
 	title = flavour_maranakavi.71.t
 	desc = flavour_maranakavi.71.d
 	picture = CROSSROAD_eventPicture
@@ -1039,7 +1051,19 @@ country_event = {
 
 	option = {
 		name = flavour_maranakavi.77714.a
-
+		set_country_flag = LegendYtraiActive
+		random_list = { #manually do this one
+			1 = {
+				set_country_flag = LegendAzalyNext
+			}
+			1 = {
+				set_country_flag = LegendHaingoNext
+			}
+			1 = {
+				set_country_flag = LegendHeimirNext
+			}
+		} 
+		add_government_reform = feeling_lucky
 	}
 }
 
@@ -1174,11 +1198,796 @@ country_event = {
 	is_triggered_only = yes
 	
 	immediate = {
-		hidden_effect = { country_event = { id = flavour_maranakavi.69 } }
+		hidden_effect = { 
+			set_country_flag = LegendYtrai
+			set_country_flag = gacha_cooldown
+			set_variable = { #Needed to reset gacha
+				which = CurrentGachaPulls
+				value = 0
+			}
+		}
 	}
 
 	option = {
 		name = flavour_maranakavi.67771.a
-		set_country_flag = LegendYtrai
+		custom_tooltip = LegendYtrai_tt
+		hidden_effect = { country_event = { id = flavour_maranakavi.71 } } #Reset gacha without cd - UNIQUE TO YTRAI
+	}
+}
+
+#Azaly
+country_event = {
+	id = flavour_maranakavi.67772
+	title = flavour_maranakavi.67772.t
+	desc = flavour_maranakavi.67772.d
+	picture = CROSSROAD_eventPicture
+	
+	is_triggered_only = yes
+	
+	immediate = {
+		hidden_effect = { 
+			set_country_flag = LegendAzaly
+		}
+	}
+
+	option = {
+		name = flavour_maranakavi.67772.a
+		define_admiral = {
+			name = "Azaly Seaseeker"
+			shock = 2
+			fire = 5
+			manuever = 5
+			siege = 3
+			trait = cunning_navigator_personality
+		}
+		add_country_modifier = {
+			name = gacha_azaly
+			duration = -1
+		}
+		custom_tooltip = azaly_subject_tt
+		hidden_effect = {
+			every_subject_country = {
+				add_country_modifier = {
+					name = gacha_azaly_subject
+					duration = -1
+				}
+			}
+		}
+	}
+}
+
+#Haingo
+country_event = {
+	id = flavour_maranakavi.67773
+	title = flavour_maranakavi.67773.t
+	desc = flavour_maranakavi.67773.d
+	picture = CROSSROAD_eventPicture
+	
+	is_triggered_only = yes
+	
+	immediate = {
+		hidden_effect = { 
+			set_country_flag = LegendHaingo
+		}
+	}
+
+	option = {
+		name = flavour_maranakavi.67773.a
+		
+	}
+}
+
+#Heimir
+country_event = {
+	id = flavour_maranakavi.67774
+	title = flavour_maranakavi.67774.t
+	desc = flavour_maranakavi.67774.d
+	picture = CROSSROAD_eventPicture
+	
+	is_triggered_only = yes
+	
+	immediate = {
+		hidden_effect = { 
+			set_country_flag = LegendHeimir
+		}
+	}
+
+	option = {
+		name = flavour_maranakavi.67774.a
+		
+	}
+}
+
+#Nyokyora
+country_event = {
+	id = flavour_maranakavi.67775
+	title = flavour_maranakavi.67775.t
+	desc = flavour_maranakavi.67775.d
+	picture = CROSSROAD_eventPicture
+	
+	is_triggered_only = yes
+	
+	immediate = {
+		hidden_effect = { 
+			set_country_flag = LegendNyokyora
+		}
+	}
+
+	option = {
+		name = flavour_maranakavi.67775.a
+		
+	}
+}
+
+#Kui
+country_event = {
+	id = flavour_maranakavi.67776
+	title = flavour_maranakavi.67776.t
+	desc = flavour_maranakavi.67776.d
+	picture = CROSSROAD_eventPicture
+	
+	is_triggered_only = yes
+	
+	immediate = {
+		hidden_effect = { 
+			set_country_flag = LegendKui
+		}
+	}
+
+	option = {
+		name = flavour_maranakavi.67776.a
+		
+	}
+}
+
+#Ikhani
+country_event = {
+	id = flavour_maranakavi.67777
+	title = flavour_maranakavi.67777.t
+	desc = flavour_maranakavi.67777.d
+	picture = CROSSROAD_eventPicture
+	
+	is_triggered_only = yes
+	
+	immediate = {
+		hidden_effect = { 
+			set_country_flag = LegendIkhani
+		}
+	}
+
+	option = {
+		name = flavour_maranakavi.67777.a
+		
+	}
+}
+
+#BanniDiakarida
+country_event = {
+	id = flavour_maranakavi.67778
+	title = flavour_maranakavi.67778.t
+	desc = flavour_maranakavi.67778.d
+	picture = CROSSROAD_eventPicture
+	
+	is_triggered_only = yes
+	
+	immediate = {
+		hidden_effect = { 
+			set_country_flag = LegendBanniDiakarida
+		}
+	}
+
+	option = {
+		name = flavour_maranakavi.67778.a
+		
+	}
+}
+
+#Daza
+country_event = {
+	id = flavour_maranakavi.67779
+	title = flavour_maranakavi.67779.t
+	desc = flavour_maranakavi.67779.d
+	picture = CROSSROAD_eventPicture
+	
+	is_triggered_only = yes
+	
+	immediate = {
+		hidden_effect = { 
+			set_country_flag = LegendDaza
+		}
+	}
+
+	option = {
+		name = flavour_maranakavi.67779.a
+		
+	}
+}
+
+#Aguntat
+country_event = {
+	id = flavour_maranakavi.677710
+	title = flavour_maranakavi.677710.t
+	desc = flavour_maranakavi.677710.d
+	picture = CROSSROAD_eventPicture
+	
+	is_triggered_only = yes
+	
+	immediate = {
+		hidden_effect = { 
+			set_country_flag = LegendAguntat
+		}
+	}
+
+	option = {
+		name = flavour_maranakavi.677710.a
+		
+	}
+}
+
+#Sykar
+country_event = {
+	id = flavour_maranakavi.677711
+	title = flavour_maranakavi.677711.t
+	desc = flavour_maranakavi.677711.d
+	picture = CROSSROAD_eventPicture
+	
+	is_triggered_only = yes
+	
+	immediate = {
+		hidden_effect = { 
+			set_country_flag = LegendSykar
+		}
+	}
+
+	option = {
+		name = flavour_maranakavi.677711.a
+		
+	}
+}
+
+#Aethron
+country_event = {
+	id = flavour_maranakavi.677712
+	title = flavour_maranakavi.677712.t
+	desc = flavour_maranakavi.677712.d
+	picture = CROSSROAD_eventPicture
+	
+	is_triggered_only = yes
+	
+	immediate = {
+		hidden_effect = { 
+			set_country_flag = LegendAethron
+		}
+	}
+
+	option = {
+		name = flavour_maranakavi.677712.a
+		
+	}
+}
+
+#Menkaunswt
+country_event = {
+	id = flavour_maranakavi.677713
+	title = flavour_maranakavi.677713.t
+	desc = flavour_maranakavi.677713.d
+	picture = CROSSROAD_eventPicture
+	
+	is_triggered_only = yes
+	
+	immediate = {
+		hidden_effect = { 
+			set_country_flag = LegendMenkaunswt
+		}
+	}
+
+	option = {
+		name = flavour_maranakavi.677713.a
+		
+	}
+}
+
+#Zelaria
+country_event = {
+	id = flavour_maranakavi.677714
+	title = flavour_maranakavi.677714.t
+	desc = flavour_maranakavi.677714.d
+	picture = CROSSROAD_eventPicture
+	
+	is_triggered_only = yes
+	
+	immediate = {
+		hidden_effect = { 
+			set_country_flag = LegendZelaria
+		}
+	}
+
+	option = {
+		name = flavour_maranakavi.677714.a
+		
+	}
+}
+
+#Xhazobine
+country_event = {
+	id = flavour_maranakavi.677715
+	title = flavour_maranakavi.677715.t
+	desc = flavour_maranakavi.677715.d
+	picture = CROSSROAD_eventPicture
+	
+	is_triggered_only = yes
+	
+	immediate = {
+		hidden_effect = { 
+			set_country_flag = LegendXhazobine
+		}
+	}
+
+	option = {
+		name = flavour_maranakavi.677715.a
+		
+	}
+}
+
+#Elikhet
+country_event = {
+	id = flavour_maranakavi.677716
+	title = flavour_maranakavi.677716.t
+	desc = flavour_maranakavi.677716.d
+	picture = CROSSROAD_eventPicture
+	
+	is_triggered_only = yes
+	
+	immediate = {
+		hidden_effect = { 
+			set_country_flag = LegendElikhet
+		}
+	}
+
+	option = {
+		name = flavour_maranakavi.677716.a
+		
+	}
+}
+
+#Kabil
+country_event = {
+	id = flavour_maranakavi.677717
+	title = flavour_maranakavi.677717.t
+	desc = flavour_maranakavi.677717.d
+	picture = CROSSROAD_eventPicture
+	
+	is_triggered_only = yes
+	
+	immediate = {
+		hidden_effect = { 
+			set_country_flag = LegendKabil
+		}
+	}
+
+	option = {
+		name = flavour_maranakavi.677717.a
+		
+	}
+}
+
+#VileQueen
+country_event = {
+	id = flavour_maranakavi.677718
+	title = flavour_maranakavi.677718.t
+	desc = flavour_maranakavi.677718.d
+	picture = CROSSROAD_eventPicture
+	
+	is_triggered_only = yes
+	
+	immediate = {
+		hidden_effect = { 
+			set_country_flag = LegendVileQueen
+		}
+	}
+
+	option = {
+		name = flavour_maranakavi.677718.a
+		
+	}
+}
+
+#Aviwe
+country_event = {
+	id = flavour_maranakavi.677719
+	title = flavour_maranakavi.677719.t
+	desc = flavour_maranakavi.677719.d
+	picture = CROSSROAD_eventPicture
+	
+	is_triggered_only = yes
+	
+	immediate = {
+		hidden_effect = { 
+			set_country_flag = LegendAviwe
+		}
+	}
+
+	option = {
+		name = flavour_maranakavi.677719.a
+		add_country_modifier = {
+			which = divination_spell_three_quarter
+			duration = -1
+		}
+	}
+}
+
+#Kamniel
+country_event = {
+	id = flavour_maranakavi.677720
+	title = flavour_maranakavi.677720.t
+	desc = flavour_maranakavi.677720.d
+	picture = CROSSROAD_eventPicture
+	
+	is_triggered_only = yes
+	
+	immediate = {
+		hidden_effect = { 
+			set_country_flag = LegendKamniel
+		}
+	}
+
+	option = {
+		name = flavour_maranakavi.677720.a
+		
+	}
+}
+
+#Zenidir
+country_event = {
+	id = flavour_maranakavi.677721
+	title = flavour_maranakavi.677721.t
+	desc = flavour_maranakavi.677721.d
+	picture = CROSSROAD_eventPicture
+	
+	is_triggered_only = yes
+	
+	immediate = {
+		hidden_effect = { 
+			set_country_flag = LegendZenidir
+		}
+	}
+
+	option = {
+		name = flavour_maranakavi.677721.a
+		add_country_modifier = {
+			which = evocation_2_tearfall_spell_half
+			duration = -1
+		}
+	}
+}
+
+#ZokkaJaddar
+country_event = {
+	id = flavour_maranakavi.677722
+	title = flavour_maranakavi.677722.t
+	desc = flavour_maranakavi.677722.d
+	picture = CROSSROAD_eventPicture
+	
+	is_triggered_only = yes
+	
+	immediate = {
+		hidden_effect = { 
+			set_country_flag = LegendZokkaJaddar
+		}
+	}
+
+	option = {
+		name = flavour_maranakavi.677722.a
+		
+	}
+}
+
+#Eledas
+country_event = {
+	id = flavour_maranakavi.677723
+	title = flavour_maranakavi.677723.t
+	desc = flavour_maranakavi.677723.d
+	picture = CROSSROAD_eventPicture
+	
+	is_triggered_only = yes
+	
+	immediate = {
+		hidden_effect = { 
+			set_country_flag = LegendEledas
+		}
+	}
+
+	option = {
+		name = flavour_maranakavi.677723.a
+		
+	}
+}
+
+#Maxota
+country_event = {
+	id = flavour_maranakavi.677724
+	title = flavour_maranakavi.677724.t
+	desc = flavour_maranakavi.677724.d
+	picture = CROSSROAD_eventPicture
+	
+	is_triggered_only = yes
+	
+	immediate = {
+		hidden_effect = { 
+			set_country_flag = LegendMaxota
+		}
+	}
+
+	option = {
+		name = flavour_maranakavi.677724.a
+		
+	}
+}
+
+#Taelarios
+country_event = {
+	id = flavour_maranakavi.677725
+	title = flavour_maranakavi.677725.t
+	desc = flavour_maranakavi.677725.d
+	picture = CROSSROAD_eventPicture
+	
+	is_triggered_only = yes
+	
+	immediate = {
+		hidden_effect = { 
+			set_country_flag = LegendTaelarios
+		}
+	}
+
+	option = {
+		name = flavour_maranakavi.677725.a
+		
+	}
+}
+
+#Ishtara
+country_event = {
+	id = flavour_maranakavi.677726
+	title = flavour_maranakavi.677726.t
+	desc = flavour_maranakavi.677726.d
+	picture = CROSSROAD_eventPicture
+	
+	is_triggered_only = yes
+	
+	immediate = {
+		hidden_effect = { 
+			set_country_flag = LegendIshtara
+		}
+	}
+
+	option = {
+		name = flavour_maranakavi.677726.a
+		
+	}
+}
+
+#Zirru
+country_event = {
+	id = flavour_maranakavi.677727
+	title = flavour_maranakavi.677727.t
+	desc = flavour_maranakavi.677727.d
+	picture = CROSSROAD_eventPicture
+	
+	is_triggered_only = yes
+	
+	immediate = {
+		hidden_effect = { 
+			set_country_flag = LegendZirru
+		}
+	}
+
+	option = {
+		name = flavour_maranakavi.677727.a
+		
+	}
+}
+
+#Lothane
+country_event = {
+	id = flavour_maranakavi.677728
+	title = flavour_maranakavi.677728.t
+	desc = flavour_maranakavi.677728.d
+	picture = CROSSROAD_eventPicture
+	
+	is_triggered_only = yes
+	
+	immediate = {
+		hidden_effect = { 
+			set_country_flag = LegendLothane
+		}
+	}
+
+	option = {
+		name = flavour_maranakavi.677728.a
+		
+	}
+}
+
+#Aleces
+country_event = {
+	id = flavour_maranakavi.677729
+	title = flavour_maranakavi.677729.t
+	desc = flavour_maranakavi.677729.d
+	picture = CROSSROAD_eventPicture
+	
+	is_triggered_only = yes
+	
+	immediate = {
+		hidden_effect = { 
+			set_country_flag = LegendAleces
+		}
+	}
+
+	option = {
+		name = flavour_maranakavi.677729.a
+		
+	}
+}
+
+#NathalyneAra
+country_event = {
+	id = flavour_maranakavi.677730
+	title = flavour_maranakavi.677730.t
+	desc = flavour_maranakavi.677730.d
+	picture = CROSSROAD_eventPicture
+	
+	is_triggered_only = yes
+	
+	immediate = {
+		hidden_effect = { 
+			set_country_flag = LegendNathalyneAra
+		}
+	}
+
+	option = {
+		name = flavour_maranakavi.677730.a
+		
+	}
+}
+
+#CorinKorgus
+country_event = {
+	id = flavour_maranakavi.677731
+	title = flavour_maranakavi.677731.t
+	desc = flavour_maranakavi.677731.d
+	picture = CROSSROAD_eventPicture
+	
+	is_triggered_only = yes
+	
+	immediate = {
+		hidden_effect = { 
+			set_country_flag = LegendCorinKorgus
+		}
+	}
+
+	option = {
+		name = flavour_maranakavi.677731.a
+		
+	}
+}
+
+#RogierTrystan
+country_event = {
+	id = flavour_maranakavi.677732
+	title = flavour_maranakavi.677732.t
+	desc = flavour_maranakavi.677732.d
+	picture = CROSSROAD_eventPicture
+	
+	is_triggered_only = yes
+	
+	immediate = {
+		hidden_effect = { 
+			set_country_flag = LegendRogierTrystan
+		}
+	}
+
+	option = {
+		name = flavour_maranakavi.677732.a
+		
+	}
+}
+
+#Dustin
+country_event = {
+	id = flavour_maranakavi.677733
+	title = flavour_maranakavi.677733.t
+	desc = flavour_maranakavi.677733.d
+	picture = CROSSROAD_eventPicture
+	
+	is_triggered_only = yes
+	
+	immediate = {
+		hidden_effect = { 
+			set_country_flag = LegendDustin
+		}
+	}
+
+	option = {
+		name = flavour_maranakavi.677733.a
+		
+	}
+}
+
+#Aakhet
+country_event = {
+	id = flavour_maranakavi.677734
+	title = flavour_maranakavi.677734.t
+	desc = flavour_maranakavi.677734.d
+	picture = CROSSROAD_eventPicture
+	
+	is_triggered_only = yes
+	
+	immediate = {
+		hidden_effect = { 
+			set_country_flag = LegendAakhet
+		}
+	}
+
+	option = {
+		name = flavour_maranakavi.677734.a
+		
+	}
+}
+
+#Tvara
+country_event = {
+	id = flavour_maranakavi.677735
+	title = flavour_maranakavi.677735.t
+	desc = flavour_maranakavi.677735.d
+	picture = CROSSROAD_eventPicture
+	
+	is_triggered_only = yes
+	
+	immediate = {
+		hidden_effect = { 
+			set_country_flag = LegendTvara
+		}
+	}
+
+	option = {
+		name = flavour_maranakavi.677735.a
+		
+	}
+}
+
+#Yuye
+country_event = {
+	id = flavour_maranakavi.677736
+	title = flavour_maranakavi.677736.t
+	desc = flavour_maranakavi.677736.d
+	picture = CROSSROAD_eventPicture
+	
+	is_triggered_only = yes
+	
+	immediate = {
+		hidden_effect = { 
+			set_country_flag = LegendYuye
+		}
+	}
+
+	option = {
+		name = flavour_maranakavi.677736.a
+		
+	}
+}
+
+#Unlock Aakhet
+country_event = {
+	id = flavour_maranakavi.6777341
+	title = flavour_maranakavi.6777341.t
+	desc = flavour_maranakavi.6777341.d
+	picture = CROSSROAD_eventPicture
+	
+	is_triggered_only = yes
+
+	option = {
+		name = flavour_maranakavi.6777341.a
+		set_country_flag = unlocked_aakhet_gacha_flag
+		custom_tooltip = unlock_aakhet_tt
 	}
 }

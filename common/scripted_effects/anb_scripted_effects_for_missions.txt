@@ -21375,6 +21375,7 @@ create_kizynakavi_subject = {
 	$country$ = {
 		change_government_to_republic = yes
 		add_government_reform = kizynakavi_reform
+		set_estate_privilege = estate_burghers_wheel_subjects
 	}
 	if = {
 		limit = { $country$ = { NOT = { religion = nakavy_avo } } }

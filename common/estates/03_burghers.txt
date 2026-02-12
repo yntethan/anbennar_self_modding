@@ -707,6 +707,7 @@ estate_burghers = {
 		estate_burghers_league_of_xiongxiap
 
 		estate_burghers_ananena_calling #Maranakavi
+		estate_burghers_wheel_subjects
 	}
 
 	agendas = {
