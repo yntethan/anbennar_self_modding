@@ -382,6 +382,7 @@
  flavour_maranakavi.677715.t:0 "UNLOCK GACHA" #Xhazobine
  flavour_maranakavi.677715.d:0 "UNLOCK GACHA"
  flavour_maranakavi.677715.a:0 "UNLOCK GACHA"
+ LegendXhazobine_tt:0 "Every Xhazobkult country must convert to Nakavy Avo. Those that refuse get §R-5.0%§! Missionary Strength and §R-5§! Tolerance Of The True Faith until their religion changes."
  LegendXhazobinePenalty:0 "The New Xhaz"
  desc_LegendXhazobinePenalty:0 "The First Xhazobine, legendary founder of our faith, has decried its tenets and sworn to a new religion!"
  flavour_maranakavi.677716.t:0 "UNLOCK GACHA" #Elikhet
@@ -393,15 +394,24 @@
  flavour_maranakavi.677718.t:0 "UNLOCK GACHA" #VileQueen
  flavour_maranakavi.677718.d:0 "UNLOCK GACHA"
  flavour_maranakavi.677718.a:0 "UNLOCK GACHA"
+ LegendVileQueen_tt:0 "Developing a province owned by §YMaranakavi§! has a §Y25.0%§! chance to grant §M1§! Mana."
  flavour_maranakavi.677719.t:0 "UNLOCK GACHA" #Aviwe
  flavour_maranakavi.677719.d:0 "UNLOCK GACHA"
  flavour_maranakavi.677719.a:0 "UNLOCK GACHA"
+ LegendAviwe_tt:0 "The costs of §YMerfolk§! agendas are §Ghalved§!."
  flavour_maranakavi.677720.t:0 "UNLOCK GACHA" #Kamniel
  flavour_maranakavi.677720.d:0 "UNLOCK GACHA"
  flavour_maranakavi.677720.a:0 "UNLOCK GACHA"
+ LegendKamniel_tt:0 "Every §Y4§! years, §OKamniel§! will hold a sports festival, granting §YMaranakavi§! half a year of income and §G4§! Power Projection, §G4§! Prestige, or §G40§! Splendor."
+ flavour_maranakavi.6777201.t:0 "Kamniel Olympics!"
+ flavour_maranakavi.6777201.d:0 "Woah so cool!"
+ flavour_maranakavi.6777201.a:0 "So sexy..."
  flavour_maranakavi.677721.t:0 "UNLOCK GACHA" #Zenidir
  flavour_maranakavi.677721.d:0 "UNLOCK GACHA"
  flavour_maranakavi.677721.a:0 "UNLOCK GACHA"
+ LegendZenidir_tt:0 "All Damestear-producing provinces owned by Maranakavi and their subjects gets §G-25.0%§! Local Development Cost."
+ gacha_zenidir_prov:0 "The Damestear Dragon"
+ desc_gacha_zenidir_prov:0 "The Damestear Dragon"
  flavour_maranakavi.677722.t:0 "UNLOCK GACHA" #ZokkaJaddar
  flavour_maranakavi.677722.d:0 "UNLOCK GACHA"
  flavour_maranakavi.677722.a:0 "UNLOCK GACHA"

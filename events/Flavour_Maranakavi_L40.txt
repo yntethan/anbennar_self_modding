@@ -1786,7 +1786,7 @@ country_event = {
 
 	option = {
 		name = flavour_maranakavi.677718.a
-
+		custom_tooltip = LegendVileQueen_tt
 	}
 }
 
@@ -1811,6 +1811,7 @@ country_event = {
 			which = divination_spell_three_quarter
 			duration = -1
 		}
+		custom_tooltip = LegendAviwe_tt
 	}
 }
 
@@ -1835,6 +1836,31 @@ country_event = {
 			name = gacha_kamniel
 			duration = -1
 		}
+	}
+}
+
+#Kamniel olympic games
+country_event = {
+	id = flavour_maranakavi.6777201
+	title = flavour_maranakavi.6777201.t
+	desc = flavour_maranakavi.6777201.d
+	picture = CROSSROAD_eventPicture
+	
+	is_triggered_only = yes
+	trigger = { has_country_flag = LegendKamniel }
+
+	option = {
+		name = flavour_maranakavi.6777201.a
+		add_years_of_income = 0.5
+		if = {
+			limit = { power_projection = 96 NOT = { prestige = 96 } }
+			add_prestige = 4
+		}
+		else_if = {
+			limit = { power_projection = 96 prestige = 96 }
+			add_splendor = 40
+		}
+		else = { add_power_projection = 4 }
 	}
 }
 
@@ -1863,6 +1889,16 @@ country_event = {
 			name = gacha_zenidir
 			duration = -1
 		}
+		hidden_effect = {
+			every_owned_or_subject_province = {
+				limit = { trade_goods = damestear }
+				add_province_modifier = {
+					name = gacha_zenidir_prov
+					duration = -1
+				}
+			}
+		}
+		custom_tooltip = LegendZenidir_tt
 	}
 }
 

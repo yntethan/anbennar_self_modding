@@ -12192,6 +12192,8 @@ on_four_year_pulse_2 = {
 		empire_333.249 #333 ai event
 
 		flavour_gor_vazumbrog.791
+
+		flavour_maranakavi.6777201 #Maranakavi Kamniel Olympics
 	}
 }
 
@@ -23149,6 +23151,27 @@ on_trade_good_changed = {
 				hidden = yes
 			}
 		}
+	}
+
+	if = {
+		limit = {
+			OR = {
+				owner = { has_country_flag = LegendZenidir }
+				overlord = { has_country_flag = LegendZenidir }
+			}
+			trade_goods = damestear
+		}
+		add_province_modifier = {
+			name = gacha_zenidir_prov
+			duration = -1
+		}
+	}
+	if = {
+		limit = {
+			has_province_modifier = gacha_zenidir_prov
+			NOT = { trade_goods = damestear }
+		}
+		remove_province_modifier = gacha_zenidir_prov
 	}
 }
 

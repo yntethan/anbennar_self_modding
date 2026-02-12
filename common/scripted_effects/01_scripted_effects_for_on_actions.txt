@@ -9018,6 +9018,16 @@ on_development_effect = {
 			}
 		}
 	}
+	if = {
+		limit = {
+			owner = { tag = L40 }
+			owner = { has_country_flag = LegendVileQueen }
+		}
+		random_list = {
+			1 = { owner = { change_mana = { amount = 1 } } }
+			3 = {}
+		}
+	}
 }
 
 # THIS = Province, FROM = Country, ROOT = Merc Unit
@@ -14987,6 +14997,58 @@ on_province_owner_change_effect = {
 			L33 = { is_subject_of = L40 }
 		}
 		cede_province = L33
+	}
+	if = {
+		limit = {
+			OR = {
+				owner = { has_country_flag = LegendAguntat }
+				AND = {
+					owner = { overlord = { has_country_flag = LegendAguntat } }
+					owner = { capital_scope = { superregion = taneyas_superregion } }
+				}
+			}
+			has_fort_building_trigger = yes 
+		}
+		if = {
+			limit = { has_building = fort_15th }
+			add_province_modifier = {
+				name = gacha_aguntat_fort1
+				duration = -1
+			}
+		}
+		else_if = {
+			limit = { has_building = fort_16th }
+			add_province_modifier = {
+				name = gacha_aguntat_fort2
+				duration = -1
+			}
+		}
+		else_if = {
+			limit = { has_building = fort_17th }
+			add_province_modifier = {
+				name = gacha_aguntat_fort3
+				duration = -1
+			}
+		}
+		else = {
+			add_province_modifier = {
+				name = gacha_aguntat_fort4
+				duration = -1
+			}
+		}
+	}
+	if = {
+		limit = {
+			OR = {
+				owner = { has_country_flag = LegendZenidir }
+				overlord = { has_country_flag = LegendZenidir }
+			}
+			trade_goods = damestear
+		}
+		add_province_modifier = {
+			name = gacha_zenidir_prov
+			duration = -1
+		}
 	}
 }
 
