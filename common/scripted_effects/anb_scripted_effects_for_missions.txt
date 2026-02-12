@@ -21810,7 +21810,6 @@ B54_se_purge_effect = {
 B54_se_add_manufactory_province_modifiers = {
 	hidden_effect = {
 		if = { limit = { owner = { is_or_was_tag = { tag = B54 } has_government_attribute = B54_custom_attribute_esthil_necronomics }  }
-
 			[[weapons]
 				if = { limit = { owner = { mission_completed = B54_mission_from_souls_to_steel } }
 					if = { limit = { has_building = mage_tower }
@@ -21828,10 +21827,10 @@ B54_se_add_manufactory_province_modifiers = {
 				}
 			]
 			[[mage_tower]
-				if = { limit = { has_building = weapons }
+				if = { limit = { has_building = weapons owner = { mission_completed = B54_mission_from_souls_to_steel } }
 					B54_se_apply_current_deadmines_reapfields = { type = deadmines }
 				}
-				else_if = { limit = { has_building = farm_estate }
+				else_if = { limit = { has_building = farm_estate owner = { mission_completed = B54_mission_reapfields } }
 					B54_se_apply_current_deadmines_reapfields = { type = reapfields }
 				}
 
