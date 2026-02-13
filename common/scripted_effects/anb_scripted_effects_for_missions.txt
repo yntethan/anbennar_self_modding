@@ -21613,32 +21613,34 @@ B54_se_upgrade_deadmines_reapfields = {
 
 # Province scope
 B54_se_apply_current_deadmines_reapfields = {
-	if = { limit = { owner = { has_country_flag = B54_cflag_$type$_disabled } }
-		if = { limit = { owner = { has_country_flag = B54_cflag_$type$_level_3 } }
-			add_province_modifier = { name = B54_pmod_$type$_inactive_3 duration = -1 }
-		}
-		else_if = { limit = { owner = { has_country_flag = B54_cflag_$type$_level_2 } }
-			add_province_modifier = { name = B54_pmod_$type$_inactive_2 duration = -1 }
-		}
-		else = {
-			add_province_modifier = { name = B54_pmod_$type$_inactive_1 duration = -1 }
-		}
-	}
-	else = {
-		if = { limit = { owner = { has_country_flag = B54_cflag_$type$_level_3 } }
-			add_province_modifier = { name = B54_pmod_$type$_active_3 duration = -1 }
-		}
-		else_if = { limit = { owner = { has_country_flag = B54_cflag_$type$_level_2 } }
-			add_province_modifier = { name = B54_pmod_$type$_active_2 duration = -1 }
+	if = { limit = { has_province_flag = B54_pflag_$type$_province }
+		if = { limit = { owner = { has_country_flag = B54_cflag_$type$_disabled } }
+			if = { limit = { owner = { has_country_flag = B54_cflag_$type$_level_3 } }
+				add_province_modifier = { name = B54_pmod_$type$_inactive_3 duration = -1 }
+			}
+			else_if = { limit = { owner = { has_country_flag = B54_cflag_$type$_level_2 } }
+				add_province_modifier = { name = B54_pmod_$type$_inactive_2 duration = -1 }
+			}
+			else = {
+				add_province_modifier = { name = B54_pmod_$type$_inactive_1 duration = -1 }
+			}
 		}
 		else = {
-			add_province_modifier = { name = B54_pmod_$type$_active_1 duration = -1 }
+			if = { limit = { owner = { has_country_flag = B54_cflag_$type$_level_3 } }
+				add_province_modifier = { name = B54_pmod_$type$_active_3 duration = -1 }
+			}
+			else_if = { limit = { owner = { has_country_flag = B54_cflag_$type$_level_2 } }
+				add_province_modifier = { name = B54_pmod_$type$_active_2 duration = -1 }
+			}
+			else = {
+				add_province_modifier = { name = B54_pmod_$type$_active_1 duration = -1 }
+			}
 		}
-	}
-	hidden_effect = { 
-		set_province_flag = B54_pflag_$type$_province 
-		owner = { 
-			B54_se_increment_decrement_deadmines_reapfields = { type = $type$ increment = yes }
+		hidden_effect = {
+			set_province_flag = B54_pflag_$type$_province 
+			owner = { 
+				B54_se_increment_decrement_deadmines_reapfields = { type = $type$ increment = yes }
+			}
 		}
 	}
 }
