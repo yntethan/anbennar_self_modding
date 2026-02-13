@@ -60,6 +60,7 @@ po_adopt = {
 			change_government_to_republic = yes
 			add_government_reform = kizynakavi_reform
 			set_estate_privilege = estate_burghers_wheel_subjects
+			apply_subject_gacha_effects = yes
 		}
 		if = {
 			limit = { FROM = { NOT = { religion = nakavy_avo } } }

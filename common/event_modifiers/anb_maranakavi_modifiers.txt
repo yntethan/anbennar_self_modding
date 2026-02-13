@@ -274,3 +274,25 @@ LegendXhazobinePenalty = {
 	tolerance_own = -5
 	religion = yes
 }
+maxota_benefit = {
+	local_production_efficiency = 0.1
+}
+maxota_perma_benefit = {
+	production_efficiency = 0.2
+}
+maxota_penalty = {
+	trade_goods_size_modifier = -0.5
+}
+wex_is_ruling_gacha = {
+	global_unrest = 3
+}
+gacha_aleces_penalty = {
+	legitimacy = -0.5
+	devotion = -0.5
+	horde_unity = -0.5
+	meritocracy = -0.5	
+}
+gacha_aleces_penalty_war = {
+	morale_damage_received = 0.05
+	war_exhaustion = 0.03
+}

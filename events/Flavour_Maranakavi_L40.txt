@@ -1549,6 +1549,44 @@ country_event = {
 			duration = -1
 		}
 		custom_tooltip = LegendAguntat_tt
+		hidden_effect = {
+			every_owned_or_subject_province = {
+				limit = {
+					OR = {
+						owner = { capital_scope = { superregion = taneyas_superregion } }
+						owned_by = ROOT
+					}
+					has_fort_building_trigger = yes 
+				}
+				if = {
+					limit = { has_building = fort_15th }
+					add_province_modifier = {
+						name = gacha_aguntat_fort1
+						duration = -1
+					}
+				}
+				else_if = {
+					limit = { has_building = fort_16th }
+					add_province_modifier = {
+						name = gacha_aguntat_fort2
+						duration = -1
+					}
+				}
+				else_if = {
+					limit = { has_building = fort_17th }
+					add_province_modifier = {
+						name = gacha_aguntat_fort3
+						duration = -1
+					}
+				}
+				else = {
+					add_province_modifier = {
+						name = gacha_aguntat_fort4
+						duration = -1
+					}
+				}
+			}
+		}
 	}
 }
 
@@ -2161,7 +2199,69 @@ country_event = {
 
 	option = {
 		name = flavour_maranakavi.677724.a
-		
+		custom_tooltip = LegendMaxota_tt
+	}
+}
+
+#Maxota Events!
+country_event = {
+	id = flavour_maranakavi.6777241
+	title = flavour_maranakavi.6777241.t
+	desc = flavour_maranakavi.6777241.d
+	picture = CROSSROAD_eventPicture
+	
+	is_triggered_only = yes
+	trigger = {
+		has_country_flag = LegendMaxota
+		NOT = { has_country_modifier = maxota_perma_benefit }
+	}
+	hidden = yes
+
+	option = {
+		name = flavour_maranakavi.6777241.a
+		if = {
+			limit = { any_province = { trade_goods = slaves } }
+			random_province = {
+				limit = { trade_goods = slaves }
+				province_event = { id = flavour_maranakavi.6777242 }
+			}
+			random_owned_province = {
+				add_base_tax = 1
+				add_base_production = 1
+				add_base_manpower = 1
+				add_province_modifier = {
+					name = maxota_benefit
+					duration = 3650
+				}
+			}
+		}
+		else = {
+			add_country_modifier = {
+				name = maxota_perma_benefit
+				duration = -1
+			}
+		}
+	}
+}
+
+province_event = {
+	id = flavour_maranakavi.6777242
+	title = flavour_maranakavi.6777242.t
+	desc = flavour_maranakavi.6777242.d
+	picture = CROSSROAD_eventPicture
+	
+	is_triggered_only = yes
+	hidden = yes
+
+	option = {
+		name = flavour_maranakavi.6777242.a
+		add_base_tax = -2
+		add_base_production = -2
+		add_base_manpower = -2
+		add_province_modifier = {
+			name = maxota_penalty
+			duration = 3650
+		}
 	}
 }
 
@@ -2234,6 +2334,7 @@ country_event = {
 			name = gacha_zirru
 			duration = -1
 		}
+		custom_tooltip = LegendZirru_tt
 	}
 }
 
@@ -2249,6 +2350,7 @@ country_event = {
 	immediate = {
 		hidden_effect = { 
 			set_country_flag = LegendLothane
+			set_global_flag = LegendLothaneGlobal
 		}
 	}
 
@@ -2258,8 +2360,76 @@ country_event = {
 			name = gacha_lothane
 			duration = -1
 		}
-
+		add_power_projection = {
+			type = 25_permanent_power_projection
+			amount = 25
+		}
+		custom_tooltip = LegendLothane_tt
 		check_magical_expertise_L40 = yes
+	}
+}
+
+#Wex Must Rule!
+country_event = {
+	id = flavour_maranakavi.6777281
+	title = flavour_maranakavi.6777281.t
+	desc = flavour_maranakavi.6777281.d
+	picture = CROSSROAD_eventPicture
+	
+	trigger = {
+		has_global_flag = LegendLothaneGlobal
+		NOT = { government = republic }
+		is_revolutionary = no
+		NOT = { dynasty = "síl Wex" }
+	}
+
+	mean_time_to_happen = {
+		months = 3000 #250 years
+		modifier = {
+			factor = 0.33
+			any_country = {
+				dynasty = "síl Wex"
+				has_opinion_modifier = {
+					who = ROOT
+					modifier = royal_marriage
+				}
+			}
+		}
+	}
+
+	immediate = {
+		hidden_effect = {
+			set_saved_name = {
+				key = wex_name
+				type = advisor
+				scope = A30
+			}
+		}
+	}
+
+	after = {
+		hidden_effect = {
+			clear_saved_name = wex_name
+		}
+	}
+
+	option = {
+		name = flavour_maranakavi.6777281.a
+		add_stability = -2
+		define_ruler = {
+			name = wex_name
+			dynasty = "síl Wex"
+			culture = wexonard
+		}
+		if = {
+			limit = {
+				NOT = { primary_culture = wexonard }
+			}
+			add_country_modifier = {
+				name = wex_is_ruling_gacha
+				duration = -1
+			}
+		}
 	}
 }
 
@@ -2280,10 +2450,28 @@ country_event = {
 
 	option = {
 		name = flavour_maranakavi.677729.a
-		add_country_modifier = {
-			name = gacha_aleces
-			duration = -1
+		
+		custom_tooltip = LegendAleces_tt
+		hidden_effect = {
+			every_country = {
+				limit = { government = republic }
+				add_country_modifier = {
+					name = gacha_aleces
+					duration = -1
+				}
+			}
+			every_country = {
+				limit = {
+					NOT = { government = republic }
+					is_revolutionary = no
+				}
+				add_country_modifier = {
+					name = gacha_aleces_penalty
+					duration = -1
+				}
+			}
 		}
+
 	}
 }
 
@@ -2461,6 +2649,31 @@ country_event = {
 			name = gacha_yuye
 			duration = -1
 		}
+	}
+}
+
+#Amilak (he's down here because I accidentally skipped him haha)
+country_event = {
+	id = flavour_maranakavi.677737
+	title = flavour_maranakavi.677737.t
+	desc = flavour_maranakavi.677737.d
+	picture = CROSSROAD_eventPicture
+	
+	is_triggered_only = yes
+	
+	immediate = {
+		hidden_effect = { 
+			set_country_flag = LegendAmilak
+		}
+	}
+
+	option = {
+		name = flavour_maranakavi.677737.a
+		add_country_modifier = {
+			name = gacha_amilak
+			duration = -1
+		}
+		custom_tooltip = LegendAmilak_tt
 	}
 }
 

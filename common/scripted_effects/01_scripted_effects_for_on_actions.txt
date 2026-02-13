@@ -1778,6 +1778,14 @@ on_new_monarch_effect = { #1.35
 		limit = { has_ruler_flag = irrliam_first_heir }
 		country_event = { id = irrliam.13 days = 10 }
 	}
+	#Maranakavi
+	if = {
+		limit = { 
+			has_country_modifier = wex_is_ruling_gacha
+			NOT = { dynasty = "síl Wex" }
+		}
+		remove_country_modifier = wex_is_ruling_gacha
+	}
 }
 
 anb_scripted_effects_for_ruler_death  = {
@@ -7018,6 +7026,16 @@ on_war_declaration_effect = {
 			FROM = { has_country_flag = L40_manual_adoption_flag }
 		}
 		clr_country_flag = L40_manual_adoption_flag
+	}
+	if = {
+		limit = {
+			FROM = { has_country_modifier = gacha_aleces_penalty }
+			has_country_flag = LegendAleces
+		}
+		add_or_extend_country_modifier = {
+			name = gacha_aleces_penalty_war
+			duration = 3650
+		}
 	}
 }
 
@@ -15151,6 +15169,14 @@ on_primary_culture_changed_effect = {
 			}
 		}
 		remove_country_modifier = z22_election_cycle_modifier
+	}
+	#Maranakavi
+	if = {
+		limit = {
+			has_country_modifier = wex_is_ruling_gacha
+			primary_culture = wexonard
+		}
+		remove_country_modifier = wex_is_ruling_gacha
 	}
 }
 

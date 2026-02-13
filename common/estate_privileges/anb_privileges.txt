@@ -23011,8 +23011,8 @@ estate_burghers_wheel_subjects = {
 	}
 	conditional_modifier = {
 		trigger = { overlord = { has_country_flag = LegendKabil } }
-		tolerance_own = 2
-		global_missionary_strength = 0.02
+		tolerance_own = 3
+		global_missionary_strength = 0.03
 	}
 	conditional_modifier = {
 		trigger = { overlord = { has_country_flag = LegendTaelarios } }

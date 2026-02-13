@@ -434,6 +434,16 @@
  flavour_maranakavi.677724.t:0 "UNLOCK GACHA" #Maxota
  flavour_maranakavi.677724.d:0 "UNLOCK GACHA"
  flavour_maranakavi.677724.a:0 "UNLOCK GACHA"
+ LegendMaxota_tt:0 "Every §Y3§! years, a random province producing §YSlaves§! will lose §R2§! of each development and get §R-50.0%§! Local Goods Produced for §Y10§! years. At the same time, a random province owned by §YMaranakavi§! will get §G1§! of each development and §G+10.0%§! Local Production Efficiency for §Y10§! years.\n\nIf no provinces producing §YSlaves§! exist when this effect would otherwise occur, §YMaranakavi§! gets §G+20.0%§! Global Production Efficiency until the end of the game."
+ flavour_maranakavi.6777242.t:0 "Maxota Attacks!"
+ flavour_maranakavi.6777242.d:0 "No! Our slaves!"
+ flavour_maranakavi.6777242.a:0 "Damnation..."
+ maxota_benefit:0 "The Road To A New Life"
+ desc_maxota_benefit:0 "The Road To A New Life"
+ maxota_penalty:0 "The Road To A New Life"
+ desc_maxota_penalty:0 "The Road To A New Life"
+ maxota_perma_benefit:0 "The Roads We Walk Are Winding"
+ desc_maxota_perma_benefit:0 "But a-marchin' we shall go!"
  flavour_maranakavi.677725.t:0 "UNLOCK GACHA" #Taelarios
  flavour_maranakavi.677725.d:0 "UNLOCK GACHA"
  flavour_maranakavi.677725.a:0 "UNLOCK GACHA"
@@ -443,12 +453,24 @@
  flavour_maranakavi.677727.t:0 "UNLOCK GACHA" #Zirru
  flavour_maranakavi.677727.d:0 "UNLOCK GACHA"
  flavour_maranakavi.677727.a:0 "UNLOCK GACHA"
+ LegendZirru_tt:0 "§YMaranakavi's§! provinces cannot be sacked.\n\n§YMaranakavi§! may sack provinces regardless of their current army professionalism."
  flavour_maranakavi.677728.t:0 "UNLOCK GACHA" #Lothane
  flavour_maranakavi.677728.d:0 "UNLOCK GACHA"
  flavour_maranakavi.677728.a:0 "UNLOCK GACHA"
+ LegendLothane_tt:0 "Rarely, undemocratic states will have the '§YWho Must Rule?§!' event happen. They will lose §R2§! Stability and their ruling dynasty will be §Rusurped§! by a §YWexonard§! belonging to the §Ysíl Wex§! dynasty. Lothane himself will usurp a random valid country upon unlocking him as a Legend. Countries with a §Yroyal marriage§! connection to a nation ruled by a §Ysíl Wex§! have a significantly increased chance of getting this event.\n\nAll countries ruled by a §Ysíl Wex§! that do not have §YWexonard§! as their primary culture get §R+3§! Global Unrest and §G+100.0%§! Chance Of New Heir until their primary culture or ruling dynasty changes."
+ flavour_maranakavi.6777281.t:0 "Who Must Rule?" #Lothane
+ flavour_maranakavi.6777281.d:0 "It's daddy Lothane!!"
+ flavour_maranakavi.6777281.a:0 "Wex Must Rule!"
+ wex_is_ruling_gacha:0 "Wex Is Ruling"
+ desc_wex_is_ruling_gacha:0 "Wex Is Ruling"
  flavour_maranakavi.677729.t:0 "UNLOCK GACHA" #Aleces
  flavour_maranakavi.677729.d:0 "UNLOCK GACHA"
  flavour_maranakavi.677729.a:0 "UNLOCK GACHA"
+ LegendAleces_tt:0 "All republics get §G+0.1§! Republican Tradition until the end of the game. All undemocratic states get §R-0.5§! Legitimacy or equivalent until the end of the game. When §YMaranakavi§! declares war on one of these countries, they get §R+5.0%§! Morale Damage Taken and §R+0.03§! Monthly War Exhausation for §Y10§! years."
+ gacha_aleces_penalty:0 "Fear Of Veridis"
+ desc_gacha_aleces_penalty:0 "Fear Of Veridis"
+ gacha_aleces_penalty_war:0 "Here He Comes!"
+ desc_gacha_aleces_penalty_war:0 "Here He Comes!"
  flavour_maranakavi.677730.t:0 "UNLOCK GACHA" #NathalyneAra
  flavour_maranakavi.677730.d:0 "UNLOCK GACHA"
  flavour_maranakavi.677730.a:0 "UNLOCK GACHA"
@@ -470,6 +492,10 @@
  flavour_maranakavi.677736.t:0 "UNLOCK GACHA" #Yuye
  flavour_maranakavi.677736.d:0 "UNLOCK GACHA"
  flavour_maranakavi.677736.a:0 "UNLOCK GACHA"
+ flavour_maranakavi.677737.t:0 "UNLOCK GACHA" #Amilak
+ flavour_maranakavi.677737.d:0 "UNLOCK GACHA"
+ flavour_maranakavi.677737.a:0 "UNLOCK GACHA"
+ LegendAmilak_tt:0 "Barraging a province will give it §R20§! devastation and increase the siege progress by §G2§!.\n\nAll §YMaranakavi§!-specific events involving lightning will grant §G25§! of each monarch point and §M10§! Mana."
  flavour_maranakavi.6777341.t:0 "UNLOCK ACCESS TO AAKHET GACHA"
  flavour_maranakavi.6777341.d:0 "UNLOCK ACCESS TO AAKHET GACHA"
  flavour_maranakavi.6777341.a:0 "UNLOCK ACCESS TO AAKHET GACHA"

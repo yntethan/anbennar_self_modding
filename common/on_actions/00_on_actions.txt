@@ -10886,6 +10886,7 @@ on_thri_yearly_pulse = {
 		goblinic_shamanism_flavor.0 #Goblinic shamanism spread from owned prov
 		infinite_self.4 #Infinite Self Colonizer Check
 		tsukqiao.200 #Tsukqiao High Philosophy Opinion
+		flavour_maranakavi.6777241 #Maranakavi Maxota
 	}
 }
 
@@ -22156,11 +22157,32 @@ on_country_released = {
 		change_government_to_republic = yes
 		add_government_reform = kizynakavi_reform
 		set_estate_privilege = estate_burghers_wheel_subjects
+		apply_subject_gacha_effects = yes
 		if = {
 			limit = { NOT = { religion = nakavy_avo } }
 			FROM = { set_country_flag = force_converted }
 		 	change_religion = nakavy_avo
 			force_converted = yes
+		}
+	}
+	if = {
+		limit = { 
+			L40 = { has_country_flag = LegendAleces }
+			NOT = { government = republic }
+		}
+		add_country_modifier = {
+			name = gacha_aleces_penalty
+			duration = -1
+		}
+	}
+	else_if = {
+		limit = { 
+			L40 = { has_country_flag = LegendAleces }
+			government = republic
+		}
+		add_country_modifier = {
+			name = gacha_aleces
+			duration = -1
 		}
 	}
 }
@@ -26795,6 +26817,15 @@ on_barrage = { #ROOT - barraging country, FROM - barraged province
 		limit = { has_estate_privilege = artifice_invention_scream_beamers }
 		FROM = { change_siege = 2 }
 	}
+
+	#Maranakavi
+	if = {
+		limit = { has_country_flag = LegendAmilak }
+		FROM = {
+			add_devastation = 20
+			change_siege = 2
+		}
+	}
 }
 
 on_naval_barrage = { #ROOT - barraging country, FROM - barraged province
@@ -26818,6 +26849,15 @@ on_naval_barrage = { #ROOT - barraging country, FROM - barraged province
 	if = {
 		limit = { has_naval_doctrine = bulwar_kamelyan_tactics }
 		FROM = { change_siege = 3 }
+	}
+
+	#Maranakavi
+	if = {
+		limit = { has_country_flag = LegendAmilak }
+		FROM = {
+			add_devastation = 20
+			change_siege = 2
+		}
 	}
 }
 

@@ -365,6 +365,10 @@ grant_legend = {
 		limit = { has_country_flag = LegendAakhetActive }
 		country_event = { id = flavour_maranakavi.677734 }
 	}
+	else_if = {
+		limit = { has_country_flag = LegendAmilakActive }
+		country_event = { id = flavour_maranakavi.677737 }
+	}
 	if = {
 		limit = {
 			is_variable_equal = {

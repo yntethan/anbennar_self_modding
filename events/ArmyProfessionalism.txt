@@ -24,6 +24,7 @@ country_event = {
 				}
 			}
 			NOT = { army_professionalism = 0.50 }
+			has_country_flag = LegendZirru #Maranakavi
 		}
 		NOT = {
 			has_country_modifier = enemies_sacked_city
@@ -47,6 +48,7 @@ country_event = {
 				NOT = { tag = ROOT }
 				#Anbennar
 				NOT = { has_country_flag = anb_cant_be_sacked }
+				NOT = { has_country_flag = LegendZirru }
 			}
 		}
 	}
