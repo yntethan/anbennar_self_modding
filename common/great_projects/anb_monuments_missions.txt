@@ -4124,7 +4124,7 @@ bladeskeep_shaded_monument = {
 		country_modifiers = {
 			yearly_absolutism = 1
 			mages_ruler_experience_mod = 0.25
-			all_power_cost = 0.025
+			all_power_cost = -0.025
 		}
 
 		on_upgraded = { }
@@ -4140,7 +4140,7 @@ bladeskeep_shaded_monument = {
 		country_modifiers = {
 			yearly_absolutism = 1.5
 			mages_ruler_experience_mod = 0.25
-			all_power_cost = 0.05
+			all_power_cost = -0.05
 		}
 
 		on_upgraded = { }
