@@ -3682,7 +3682,6 @@ rinta_path_refusal = {
 }
 
 #S90 umbral covenant
-
 S90_spireshatter = {
 	opinion = -200
 	yearly_decay = 1
@@ -3766,6 +3765,10 @@ insyaa_communication_neutral = {
 insyaa_communication_insult = {
 	opinion = -60
 	yearly_decay = 3
+}
+hyti_open_roost = {
+	opinion = 35
+	years = 20
 }
 
 #Maranakavi
