@@ -1324,6 +1324,10 @@ esthil_missions_a2 = {
 				NOT = { exists = B33 }
 				B33 = { all_owned_province = { controlled_by = ROOT } }
 			}
+			OR = {
+				owns = 817
+				controls = 817
+			}
 		}
 		
 		effect = {
@@ -1472,6 +1476,7 @@ esthil_missions_c2 = {
 		
 		effect = {
 			country_event = { id = flavor_esthil.23 }
+			custom_tooltip = flavor_esthil.23.insight
 		}
 	}
 

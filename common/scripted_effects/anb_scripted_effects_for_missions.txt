@@ -21424,13 +21424,7 @@ B54_on_estate_study_effect = {
 			B54_se_upgrade_deadmines_reapfields = { type = reapfields }
 		}
 		if = { limit = { has_country_flag = necromancy_advancement is_estate_necromancy_level_2 = yes }
-			if = { limit = { is_at_war = yes } # Dedicate everything manpower if at war.
-				change_variable = { which = var_B54_raise_fraction_manpower 	value = 10 }
-			}
-			else = {
-				change_variable = { which = var_B54_raise_fraction_gov_power 	value = 5 }
-				change_variable = { which = var_B54_raise_fraction_manpower 	value = 5 }
-			}
+			change_variable = { which = var_B54_raise_fraction_gov_power 	value = 10 }
 		}
 	}
 }
@@ -21499,8 +21493,8 @@ B54_se_initialize_necronomics_vars = {
 	set_variable = { which = var_B54_reapfields_num 			value = 0 }
 	set_variable = { which = var_B54_reapfields_cost 			value = @necronomics_level_1_cost }
 	set_variable = { which = var_B54_dev 						value = 0 }	
-	set_variable = { which = var_B54_raise_fraction_gov_power 	value = 0 }
-	set_variable = { which = var_B54_raise_fraction_manpower 	value = 40 } # Start at all manpower, since it is unlocked during the war.
+	set_variable = { which = var_B54_raise_fraction_gov_power 	value = 15 }
+	set_variable = { which = var_B54_raise_fraction_manpower 	value = 25 } # Start at 25% manpower.
 }
 
 # Country scope
@@ -22063,8 +22057,8 @@ B54_se_on_battle_won = {
 
 		set_variable = { which = var_B54_raise_gov_power which = raise_undead }
 
-		# Check whether AotD has been cast.
-		if = { limit = { has_cast_undead_army = yes }
+		# Check whether Undead Army is cast.
+		if = { limit = { has_country_modifier = undead_military }
 			# Multiply by fraction assigned to raising undead.
 			multiply_variable = { which = var_B54_raise_gov_power which = var_B54_raise_fraction_gov_power }
 
@@ -22076,7 +22070,7 @@ B54_se_on_battle_won = {
 				var_effect_granular = { effect = add_manpower var = raise_undead sign = + }
 			}
 			else = {
-				country_event = { id = magic_spell.701 }
+				country_event = { id = magic_project_army_of_the_dead.21 }
 			}
 		}
 		else_if = { 
@@ -22144,9 +22138,6 @@ B54_se_brick_MT = {
 		complete_mission = B54_mission_order_of_the_sapphire_eye
 		complete_mission = B54_mission_inviting_claimants
 		complete_mission = B54_mission_needs_must
-		if = { limit = { }
-
-		}
 		complete_mission = B54_mission_gleam_no_more
 		complete_mission = B54_mission_putting_down_zealots
 		complete_mission = B54_mission_zaamalot
@@ -22155,7 +22146,10 @@ B54_se_brick_MT = {
 		complete_mission = B54_mission_morgurax
 		complete_mission = B54_mission_black_empire_rising
 		complete_mission = B54_mission_let_the_drowned_serve
-		complete_mission = B54_mission_inner_circle_everliving	
+		complete_mission = B54_mission_inner_circle_everliving
+
+		# Let player go AotD if they want.
+		clr_country_flag = B54_cflag_no_undead_army
 	}
 }
 

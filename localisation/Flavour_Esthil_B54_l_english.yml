@@ -91,6 +91,7 @@
 
  B54_mission_the_traitors_due_title: "The Traitor's Due"
  B54_mission_the_traitors_due_desc: "Start the massacre, yay!"
+ flavor_esthil.23.insight: "§GEvent Insight:§!\nThe soul of a singular Mage is strong. Hundreds of Floodborn souls? With that sort of power... the dead may turn back our enemies."
 
  B54_mission_morgurax_title: "Morgurax"
  B54_mission_morgurax_desc: "Making a flying fortress powered by the despair of the dead."
@@ -204,7 +205,8 @@
 
  flavor_esthil.23.t: "The Traitor's Due"
  flavor_esthil.23.d: "Using the traitor Floodborn as a source of power to cast army of the dead, and using traitor Patricians as a link to the lands within the White Walls."
- flavor_esthil.23.a: "Rise!"
+ flavor_esthil.23.a: "Rise, zombies!"
+ flavor_esthil.23.b: "Rise, skeletons!"
 
  flavor_esthil.24.t: "A Tribute of Knowledge"
  flavor_esthil.24.d: "The loyal patricians are quite scary and would prefer not to be killed, so they made themselves useful by digging through ancient books and figuring out where the black dragon Zaamalot is buried, deep within Castonath."
@@ -587,10 +589,12 @@
  dyn_loc_B54_reapfields_benefits_and_costs_3: "§g+0.1§!/§g+0.3§!/§G+0.5§! Local Goods Produced and §g+15%§!/§g+45%§!/§G+75%§! Local Goods Produced Modifier at the cost of §g-10§!/§g-30§!/§R-50§! §PToiling Souls§! per month."
  dyn_loc_B54_reapfields_benefits_and_costs_2: "§g+0.1§!/§G+0.3§!/§g+0.5§! Local Goods Produced and §g+15%§!/§G+45%§!/§g+75%§! Local Goods Produced Modifier at the cost of §g-10§!/§R-30§!/§g-50§! §PToiling Souls§! per month.\n\nTo upgrade Reapfields:"
  dyn_loc_B54_reapfields_benefits_and_costs_1: "§G+0.1§!/§g+0.3§!/§g+0.5§! Local Goods Produced and §G+15%§!/§g+45%§!/§g+75%§! Local Goods Produced Modifier at the cost of §R-10§!/§g-30§!/§g-50§! §PToiling Souls§! per month.\n\nTo upgrade Reapfields:"
- dyn_loc_B54_reapfields_souls_to_steel_status_complete: ""
- dyn_loc_B54_reapfields_souls_to_steel_status_incomplete: "\n- Complete the §YNecronomics§! Unique Magic Project."
+ dyn_loc_B54_reapfields_magic_project_status_complete: ""
+ dyn_loc_B54_reapfields_magic_project_status_incomplete: "\n- Complete the §YNecronomics§! Unique Magic Project."
  dyn_loc_B54_reapfields_a_source_of_power_status_complete: ""
  dyn_loc_B54_reapfields_a_source_of_power_status_incomplete: "\n- Complete the mission §YA Source of Power§! and have the §Y[Root.GetMagesName]§! be §ZProficient§! in Transmutation."
+
+
 
  B54_gui_necronomics_gov_power: "[dyn_loc_B54_total_gov_power]"
 
@@ -631,7 +635,9 @@
  B54_tt_necronomics_upgrade_reapfields: "Upgrade all current and future §YReapfields§!, providing an additional §G+0.2§! Local Goods Produced and §G+30%§! Local Goods Produced Modifier, but increasing their monthly §PToiling Souls§! cost by §Y20§!.\n"
 
  B54_tt_necronomics_btn_more_workers: "Direct our Necromancers to raise more slain enemies as workers, increasing the proportion of casualties in won battles going to §PToiling Souls§! by §Y5%§!. (Currently: §Y[Root.var_B54_raise_fraction_gov_power.GetValue]%§!/[dyn_loc_B54_casualty_proportion])"
- B54_tt_necronomics_btn_more_soldiers: "Direct our Necromancers to raise more slain enemies as soldiers, increasing the proportion of casualties in won battles being turned to soldiers by §Y5%§!. (Currently: §Y[Root.var_B54_raise_fraction_manpower.GetValue]%§!/[dyn_loc_B54_casualty_proportion])"
+ B54_tt_necronomics_btn_more_soldiers: "Direct our Necromancers to raise more slain enemies as soldiers, increasing the proportion of casualties in won battles being raised as undead warriors by §Y5%§!. (Currently: §Y[Root.var_B54_raise_fraction_manpower.GetValue]%§!/[dyn_loc_B54_casualty_proportion])[dyn_loc_B54_necronomics_cap]"
+
+ dyn_loc_B54_necronomics_cap_active: "\n\nUntil the final stage of the §YArmy of the Dead§! project has been completed, §Rat most§! §Y25%§! of casualties can be turned into §YManpower§!."
 
  B54_tt_aid_construction_cost_1000: "§R-2500§! §PToiling Souls§!. (Currently: §Y[From.var_B54_total_gov_power.GetValue]§!)"
  B54_tt_aid_construction_cost_2000: "§R-5000§! §PToiling Souls§!. (Currently: §Y[From.var_B54_total_gov_power.GetValue]§!)"
@@ -654,7 +660,8 @@
  B54_tt_disabled_notification_fuck_off_for_10_years: "This notification will be disabled for the next §Y10§! years."
  B54_tt_disabled_notification_fuck_off_forever: "This notification will be disabled §Rforever§!."
 
- B54_tt_necronomics_distribution: "We can now decide how to distribute battlefield casualties between §YManpower§! and §PToiling Souls§! via the §!Necronomics Government Mechanic§!, gaining [dyn_loc_B54_casualty_proportion] instead of the standard §Y33§!. §YAll§! raised casualties will be turned into §YManpower§! until manually adjusted."
+ B54_tt_skip_aotd_stages: "§YInstantly§! complete the first §Y2§! stages of the §YArmy of the Dead§! Project, and lift the restriction upon the project."
+ B54_tt_necronomics_distribution: "\nWe can now decide how to distribute battlefield casualties between §YManpower§! and §PToiling Souls§! via the §YNecronomics Government Mechanic§!. Until the final stage of the §YArmy of the Dead§! Project has been completed, §Rat most§! §Y25%§! raised casualties can be turned into §YManpower§!."
 
  # Magical Projects
 
@@ -684,7 +691,7 @@
 
  B54_rider_of_zaamalot: "Rider of Zaamalot"
 
- cannot_cast_undead_army: "Will not cast §YArmy of the Dead§!."
+ B54_tt_no_undead_army: "Varina does not condone the raising of humans."
 
  racial_pop_events_flee_from_B54: "Kill as many as you can before they escape!"
 

@@ -161,7 +161,7 @@ defined_text = {
 
 	text = {
 		localisation_key = dyn_loc_B54_up_to_active
-		trigger = { has_cast_undead_army = yes }
+		trigger = { has_country_modifier = undead_military }
 	}
 
 	text = {
@@ -257,6 +257,21 @@ defined_text = {
 
 	text = {
 		localisation_key = dyn_loc_B54_reapfields_disabled
+		trigger = { always = yes }
+	}
+}
+
+defined_text = {
+	name = dyn_loc_B54_necronomics_cap
+	random = no
+
+	text = {
+		localisation_key = dyn_loc_B54_necronomics_cap_active
+		trigger = { NOT = { exactly_magic_project_level = { project = army_of_the_dead level = 3 } } }
+	}
+
+	text = {
+		localisation_key = ""
 		trigger = { always = yes }
 	}
 }

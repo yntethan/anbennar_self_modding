@@ -1866,7 +1866,7 @@ custom_window = {
 	name = B54_gui_necronomics_window_soldiers_vs_workers_main
 	potential = {
 		is_or_was_tag = { tag = B54 }
-		has_cast_undead_army = yes
+		has_country_modifier = undead_military
 	}
 }
 custom_button = {
@@ -1890,7 +1890,15 @@ custom_button = {
 
 	potential = { always = yes }
 
-	trigger = { hidden_trigger = { check_variable = { which = var_B54_raise_fraction_gov_power value = 5 } } }
+	trigger = { 
+		hidden_trigger = { 
+			check_variable = { which = var_B54_raise_fraction_gov_power value = 5 }
+			OR = {
+				exactly_magic_project_level = { project = army_of_the_dead level = 3 }
+				NOT = { check_variable = { which = var_B54_raise_fraction_manpower value = 25 } }
+			}
+		} 
+	}
 
 	effect = {
 		hidden_effect = {

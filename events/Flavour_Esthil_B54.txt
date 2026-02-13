@@ -498,7 +498,7 @@ country_event = {
 				enchantment = 1
 			}
 			set_ruler_flag = esthil_varina
-			set_country_flag = cannot_cast_undead_army
+			set_country_flag = B54_cflag_no_undead_army
 			set_country_flag = B54_cflag_varina_was_made_ruler
 		}
 
@@ -975,12 +975,36 @@ country_event = {
 	is_triggered_only = yes
 	fire_only_once = yes
 	
-	option = {
+	option = { # Zombies
 		name = "flavor_esthil.23.a"
 		ai_chance = {
 			factor = 100
 		}
-		necromancy_3_undead_army_effect = yes
+		undead_mil_enable = yes
+		clr_country_flag = B54_cflag_no_undead_army
+		set_country_flag = disable_default_undead_manpower_gain
+		undead_mil_zombies = yes
+
+		custom_tooltip = B54_tt_skip_aotd_stages
+
+		hidden_effect = { set_variable = { which = army_of_the_dead_level value = 2 } }
+		hidden_effect = { country_event = { id = flavor_esthil.24 days = 30 } }
+
+		custom_tooltip = B54_tt_necronomics_distribution
+	}
+	option = { # Skeletons
+		name = "flavor_esthil.23.b"
+		ai_chance = {
+			factor = 100
+		}
+		undead_mil_enable = yes
+		clr_country_flag = B54_cflag_no_undead_army
+		set_country_flag = disable_default_undead_manpower_gain
+		undead_mil_skeletons = yes
+
+		custom_tooltip = B54_tt_skip_aotd_stages
+
+		hidden_effect = { set_variable = { which = army_of_the_dead_level value = 2 } }
 		hidden_effect = { country_event = { id = flavor_esthil.24 days = 30 } }
 
 		custom_tooltip = B54_tt_necronomics_distribution
@@ -1386,7 +1410,7 @@ country_event = {
 			set_country_flag = B54_cflag_unlock_mission_part_two
 		}
 		swap_non_generic_missions = yes
-		clr_country_flag = cannot_cast_undead_army
+		clr_country_flag = B54_cflag_no_undead_army
 
 		hidden_effect = {
 			country_event = { id = flavor_esthil.38 days = 30 }
