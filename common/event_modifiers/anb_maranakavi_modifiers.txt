@@ -75,6 +75,9 @@ L40_broken_ceiling = {
 L40_magical_expertise = {
 	mages_mana_regen = 0.5
 }
+L40_true_love = {
+	max_flagships = 1
+}
 unlocked_horashesh_gacha = { #5 mana every election
 	max_estate_spell_levels = 1
 }

@@ -10762,3 +10762,43 @@ feeling_lucky = {
 
 	lock_level_when_selected = yes
 }
+
+gacha_kizynakavi_reform = {
+	icon = "fist_in_air"
+	potential = {
+		has_reform = gacha_kizynakavi_reform
+		is_subject_of = L40
+	}
+
+	disallowed_trade_goods = { slaves }
+
+	valid_for_nation_designer = yes
+	lock_level_when_selected = yes
+
+	modifiers = {
+		global_institution_spread = 0.33
+		republican_tradition = 0.5
+		max_absolutism = -120
+	}
+
+	duration = 15
+	rulers_can_be_generals = no
+	#Done in blocks to try and preserve some kind of order
+	custom_attributes = {
+		part_of_the_nakavi = yes
+	}
+	custom_attributes = {
+		cannot_ally_non_republics_or_non_rev = yes
+		disabled_purging = yes
+	}
+	custom_attributes = {
+		cannot_become_dictatorship = yes
+		is_peasants_republic = yes
+		disables_estate_nobles = yes
+	}
+	custom_attributes = {
+		anb_special_elections = yes
+		locked_T1_reform = yes
+		locked_government_type = yes
+	}
+}

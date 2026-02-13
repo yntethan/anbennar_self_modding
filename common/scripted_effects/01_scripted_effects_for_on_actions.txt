@@ -15041,7 +15041,7 @@ on_province_owner_change_effect = {
 		limit = {
 			OR = {
 				owner = { has_country_flag = LegendZenidir }
-				overlord = { has_country_flag = LegendZenidir }
+				owner = { overlord = { has_country_flag = LegendZenidir } }
 			}
 			trade_goods = damestear
 		}
@@ -15049,6 +15049,21 @@ on_province_owner_change_effect = {
 			name = gacha_zenidir_prov
 			duration = -1
 		}
+	}
+	if = {
+		limit = {
+			has_saved_global_event_target = overlord_consolidate_L40
+			OR = {
+				region = gazraek_region
+				region = far_salahad_region
+				region = far_bulwar_region
+			}
+			OR = {
+				owner = { has_country_flag = overlord_consolidate_zokkajaddar_L40_flag }
+				owner = { overlord = { has_country_flag = overlord_consolidate_zokkajaddar_L40_flag } }
+			}
+		}
+		cede_provice = event_target:overlord_consolidate_L40
 	}
 }
 

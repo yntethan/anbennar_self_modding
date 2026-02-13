@@ -1162,6 +1162,7 @@ republic = {
 				fledgling_democracy
 				raynakavi
 				kizynakavi_reform
+				gacha_kizynakavi_reform
 			}
 		}
 		republican_virtues = { #Tier 2

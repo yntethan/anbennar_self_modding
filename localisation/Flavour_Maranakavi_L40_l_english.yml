@@ -139,6 +139,8 @@
  desc_L40_broken_ceiling:0 "Shattered Ceiling"
  L40_magical_expertise:0 "Magical Expertise"
  desc_L40_magical_expertise:0 "Magical Expertise"
+ L40_true_love:0 "True Love"
+ desc_L40_true_love:0 "It takes many forms, yet always finds a way."
 
  #Government and Estates
  NASCENT_DEMOCRACY:0 "Nascent Democracy"
@@ -147,7 +149,7 @@
  VANGUARD:0 "Vanguard"
  CITIZEN:0 "Citizen"
  TRIBUNE:0 "Tribune"
- LUMINARY:0 "Luminary"
+ PARAMOUNT:0 "Paramount"
  mechanic_heads_the_nakavi:0 "Heads the §YNakavi§!"
  mechanic_part_of_the_nakavi:0 "Part of the §YNakavi§!"
  mechanic_heads_the_nakavi_yes:0 "Heads the §YNakavi§!"
@@ -163,6 +165,8 @@
  raynakavi_desc:0 "Raynakavi"
  kizynakavi_reform:0 "Kizynakavi"
  kizynakavi_reform_desc:0 "Kizynakavi"
+ gacha_kizynakavi_reform:0 "Legendary Kizynakavi"
+ gacha_kizynakavi_reform_desc:0 "Legendary Kizynakavi"
  feeling_lucky:0 "I'm Feeling Lucky!"
  feeling_lucky_desc:0 "I'm Feeling Lucky!"
  democratic_fidelity:0 "Democratic Fidelity"
@@ -189,6 +193,9 @@
  EXPAND_GACHA_TT:0 "Establish an adjunct to §OThe Wheel§!, expanding its reach."
  estate_burghers_wheel_subjects:0 "The Wheel Spins..."
  estate_burghers_wheel_subjects_desc:0 "§gWho we are is who we are to other people.\n\nNothing can be brought beyond the grave - all that remains are what others remember. In that sense, once we are gone, we lose all control over the person we used to be. This is terrifying, but brings with it untold opportunity. If memories equate to personhood, could the person not be reconstructed from memory alone, preserving their abilities and knowledge for generations to come?\n\nWould they still, truly, be dead? Is this not just some gross perversion of necromantic power, gleaned through a different lens?\n\nUseless philosophising, I say! The ethics can be discussed later! This doer shall not be outdone!§!" #arguably temp loc but really doesn't matter at all tbh
+ L40_aakhet_about_unlock_tt:0 "§OAn ancient Legend approaches Anãnena...§!"
+ L40_magical_expertise_tt:0 "§ONever before have so many Legendary magicians gathered in one place!§!"
+ L40_true_love_tt:0 "§OLegendary love permeates the air!§!"
  flavour_maranakavi.77711.t:0 "GACHA STAGE ONE START"
  flavour_maranakavi.77711.d:0 "GACHA STAGE ONE START"
  flavour_maranakavi.77711.a:0 "GACHA STAGE ONE START"
@@ -415,6 +422,12 @@
  flavour_maranakavi.677722.t:0 "UNLOCK GACHA" #ZokkaJaddar
  flavour_maranakavi.677722.d:0 "UNLOCK GACHA"
  flavour_maranakavi.677722.a:0 "UNLOCK GACHA"
+ LegendZokkaJaddar_tt_1:0 "If neither §YZokka§! nor §YJaddari§! exist, this heated rivalry may §Ofind itself cooling...§!"
+ flavour_maranakavi.6777221.t:0 "Felflame Supernova"
+ flavour_maranakavi.6777221.d:0 "They're sat together whilst their people meet, grateful to finally put an end to the fighting. Uncharacteristically, Zokka feels... not fear, but nervousness. Where does he even begin?\n\n"I killed you, and your wife, and most of your children." The words slip from his lips, unbidden. Jaddar, surprisingly, chuckles.\n\n"You did. But, also, you didn't. It's complicated."\n\n"It is?" Zokka asks, incredulous.\n\n"Mm. Did you ever ask how the Wheel works?" The gnoll shakes his head, thankful that his fur hides his rising flush. He'd been a little occupied at the time. "We're something new, Zokka. Both of us are still dead. Both of us are still alive, forged anew from what people remember about us." Jaddar pauses, looking thoughtful. "But we were...  ill-remembered, I think. Myself amongst gnolls - yourself amongst the Bulwari."\n\n"What are you saying?"\n\n"That we're not the same people we used to be. We don't need to fight anymore. Neither of us needs to be some Ruler of the Eastern Sands, or a Commander, or a Devourer-of-Suns. That time, those people... it's all behind us."\n\nZokka watches the elf for a moment. The dimming light catches the curve of Jaddar's jaw. He summons his courage, letting it fill the gaps left by the hunger he once thought unassailable.\n\n"Alright, then." Jaddar smiles softly. The gnoll's heart stutters.\n\nZokka could say it. He could say it right now. But forever unspools in front of them, new and bright and oh-so-inviting."
+ flavour_maranakavi.6777221.a:0 "So he doesn't. He'll wait."
+ LegendZokkaJaddar_tt_2:0 "The nation of §YZokkadari§! shall consolidate all current and future expansion of our sphere of influence in the §OEast Salahad§! Wheel region. Jaddar and Zokka will serve as this Kizynakavi's figureheads!\n\n§YZokkadari§! gets §G-50.0%§! Liberty Desire until the end of the game."
+ ZOKKADARI:0 "Zokkadari"
  flavour_maranakavi.677723.t:0 "UNLOCK GACHA" #Eledas
  flavour_maranakavi.677723.d:0 "UNLOCK GACHA"
  flavour_maranakavi.677723.a:0 "UNLOCK GACHA"

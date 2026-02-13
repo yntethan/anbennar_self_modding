@@ -5445,12 +5445,12 @@ maranakavi_democracy = {
 	ruler_male = {
 		1 = CITIZEN
 		2 = TRIBUNE
-		3 = LUMINARY
+		3 = PARAMOUNT
 	}
 	ruler_female = {
 		1 = CITIZEN
 		2 = TRIBUNE
-		3 = LUMINARY
+		3 = PARAMOUNT
 	}
 
 	trigger = {
@@ -5458,3 +5458,24 @@ maranakavi_democracy = {
 	}
 }
 
+kizynakavi_democracy = { 
+	rank = {
+		1 = NASCENT_DEMOCRACY
+		2 = QUIXOTIC_DEMOCRACY
+		3 = RESPLENDENT_DEMOCRACY
+	}
+	ruler_male = {
+		1 = CITIZEN
+		2 = TRIBUNE
+		3 = TRIBUNE
+	}
+	ruler_female = {
+		1 = CITIZEN
+		2 = TRIBUNE
+		3 = TRIBUNE
+	}
+
+	trigger = {
+		in_nakavi = yes
+	}
+}

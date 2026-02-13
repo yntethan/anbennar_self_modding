@@ -383,14 +383,23 @@ grant_legend = {
 		}
 		country_event = { id = flavour_maranakavi.677736 days = 2 }
 	}
+	country_event = { id = flavour_maranakavi.70 }
+}
+
+check_aakhet_L40 = {
 	if = {
 		limit = {
 			has_country_flag = LegendNyokyora
 			has_country_flag = LegendKamniel
 			has_country_flag = LegendMenkaunswt
+			NOT = { has_country_flag = unlocked_aakhet_gacha_flag }
 		}
-		country_event = { id = flavour_maranakavi.6777341 days = 2 }
+		custom_tooltip = L40_aakhet_about_unlock_tt
+		hidden_effect = { country_event = { id = flavour_maranakavi.6777341 days = 2 } }
 	}
+}
+
+check_magical_expertise_L40 = {
 	if = {
 		limit = {
 			calc_true_if = {
@@ -405,12 +414,29 @@ grant_legend = {
 			}
 			NOT = { has_country_modifier = L40_magical_expertise }
 		}
+		custom_tooltip = L40_magical_expertise_tt
 		add_country_modifier = {
 			name = L40_magical_expertise
 			duration = -1
 		}
 	}
-	country_event = { id = flavour_maranakavi.70 }
+}
+
+check_true_love_L40 = {
+	if = {
+		limit = {
+			has_country_flag = LegendBanniDiakarida
+			has_country_flag = LegendZokkaJaddar
+			has_country_flag = LegendRogierTrystan
+			has_country_flag = LegendNathalyneAra
+			NOT = { has_country_modifier = L40_true_love }
+		}
+		custom_tooltip = L40_true_love_tt
+		add_country_modifier = {
+			name = L40_true_love
+			duration = -1
+		}
+	}
 }
 
 unlock_gacha_region = {

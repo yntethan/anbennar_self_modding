@@ -1205,6 +1205,10 @@ country_event = {
 				which = CurrentGachaPulls
 				value = 0
 			}
+			change_variable = {
+				which = NumObtainedLegends
+				value = 1
+			}
 		}
 	}
 
@@ -1277,6 +1281,7 @@ country_event = {
 			name = "Haingo Mouthersbane"
 			trait = goal_oriented_personality
 		}
+		check_magical_expertise_L40 = yes
 	}
 }
 
@@ -1325,6 +1330,7 @@ country_event = {
 			name = gacha_nyokyora
 			duration = -1
 		}
+		check_aakhet_L40 = yes
 	}
 }
 
@@ -1492,6 +1498,7 @@ country_event = {
 	option = {
 		name = flavour_maranakavi.67778.a
 		custom_tooltip = LegendBanniDiakarida_tt
+		check_true_love_L40 = yes
 	}
 }
 
@@ -1631,6 +1638,7 @@ country_event = {
 			name = "Menkaunswt"
 			trait = cruel_tactician_personality
 		}
+		check_aakhet_L40 = yes
 	}
 }
 
@@ -1742,6 +1750,7 @@ country_event = {
 			name = gacha_elikhet
 			duration = -1
 		}
+		check_magical_expertise_L40 = yes
 	}
 }
 
@@ -1787,6 +1796,7 @@ country_event = {
 	option = {
 		name = flavour_maranakavi.677718.a
 		custom_tooltip = LegendVileQueen_tt
+		check_magical_expertise_L40 = yes
 	}
 }
 
@@ -1812,6 +1822,7 @@ country_event = {
 			duration = -1
 		}
 		custom_tooltip = LegendAviwe_tt
+		check_magical_expertise_L40 = yes
 	}
 }
 
@@ -1836,6 +1847,7 @@ country_event = {
 			name = gacha_kamniel
 			duration = -1
 		}
+		check_aakhet_L40 = yes
 	}
 }
 
@@ -1899,6 +1911,7 @@ country_event = {
 			}
 		}
 		custom_tooltip = LegendZenidir_tt
+		check_magical_expertise_L40 = yes
 	}
 }
 
@@ -1921,6 +1934,187 @@ country_event = {
 		name = flavour_maranakavi.677722.a
 		add_country_modifier = {
 			name = gacha_zokkajaddar
+			duration = -1
+		}
+		custom_tooltip = LegendZokkaJaddar_tt_1
+	}
+}
+
+#Zokka Jaddar happy :)
+country_event = {
+	id = flavour_maranakavi.6777221
+	title = flavour_maranakavi.6777221.t
+	desc = flavour_maranakavi.6777221.d
+	picture = BIG_STAR_IN_SKY_eventPicture
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	trigger = {
+		has_country_flag = LegendZokkaJaddar
+		OR = {
+			NOT = { exists = F29 }
+			F29 = { is_subject_of = ROOT }
+		}
+		OR = {
+			NOT = { exists = F46 }
+			F46 = { is_subject_of = ROOT }
+		}
+	}
+
+	option = {
+		name = flavour_maranakavi.6777221.a
+		custom_tooltip = LegendZokkaJaddar_tt_2
+		hidden_effect = {
+			set_country_flag = overlord_consolidate_zokkajaddar_L40_flag
+			if = {
+				limit = { NOT = { exists = F46 } }
+				random_owned_or_subject_province = {
+					limit = {
+						OR = {
+							region = gazraak_region
+							region = far_salahad_region
+							region = far_bulwar_region
+						} 
+					}
+					add_core = F46
+					cede_province = F46
+				}
+			}
+			every_owned_or_subject_province = {
+				limit = { 
+					OR = {
+						region = gazraak_region
+						region = far_salahad_region
+						region = far_bulwar_region
+					} 
+				}
+				add_core = F46
+				cede_province = F46
+			}
+			create_kizynakavi_subject = { country = F46 }
+			F46 = { add_government_reform = gacha_kizynakavi_reform }
+			F46 = {
+				define_ruler = {
+					name = "Jaddar"
+					dynasty = "Jexiszuir"
+					culture = desert_elf
+					religion = nakavy_avo
+					adm = 3
+					dip = 6
+					mil = 5
+					age = 285
+					female = no
+				}
+				add_ruler_personality = zealot_personality
+				add_ruler_personality = conqueror_personality
+				add_ruler_personality = righteous_personality
+				set_ai_personality = {
+					personality = ai_militarist
+					locked = yes
+				}
+				save_global_event_target_as = overlord_consolidate_L40
+				set_country_flag = zokkadari_flag
+				override_country_name = ZOKKADARI
+				change_country_color = { color = { 204 230 26 } }
+			}
+		}
+		check_true_love_L40 = yes
+	}
+}
+
+#Jaddar ruler
+country_event = {
+	id = flavour_maranakavi.6777222
+	title = flavour_maranakavi.6777222.t
+	desc = flavour_maranakavi.6777222.d
+	picture = CROSSROAD_eventPicture
+	
+	is_triggered_only = yes
+	hidden = yes
+	trigger = { 
+		NOT = { has_ruler_flag = long_lived_ruler } 
+		has_country_flag = zokkadari_flag
+	}
+
+	option = {
+		name = flavour_maranakavi.6777222.a
+		define_ruler = {
+			name = "Jaddar"
+			dynasty = "Jexiszuir"
+			culture = desert_elf
+			religion = nakavy_avo
+			adm = 3
+			dip = 6
+			mil = 5
+			age = 285
+			female = no
+		}
+		add_ruler_personality = zealot_personality
+		add_ruler_personality = conqueror_personality
+		add_ruler_personality = righteous_personality
+		set_ruler_flag = long_lived_ruler
+		set_ai_personality = {
+			personality = ai_militarist
+			locked = yes
+		}
+	}
+}
+
+#Zokka ruler
+country_event = {
+	id = flavour_maranakavi.6777223
+	title = flavour_maranakavi.6777223.t
+	desc = flavour_maranakavi.6777223.d
+	picture = CROSSROAD_eventPicture
+	
+	is_triggered_only = yes
+	hidden = yes
+	trigger = { 
+		has_ruler_flag = long_lived_ruler
+		has_country_flag = zokkadari_flag
+	}
+
+	option = {
+		name = flavour_maranakavi.6777223.a
+		define_consort = {
+			name = "Zokka"
+			dynasty = "Devourer-of-Suns"
+			culture = sandfang_gnoll
+			religion = nakavy_avo
+			adm = 1
+			dip = 3
+			mil = 5
+			age = 38
+			female = no
+		}
+		add_ruler_personality = bold_fighter_personality
+		set_ai_personality = {
+			personality = ai_militarist
+			locked = yes
+		}
+	}
+}
+
+#Eledas
+country_event = {
+	id = flavour_maranakavi.677723
+	title = flavour_maranakavi.677723.t
+	desc = flavour_maranakavi.677723.d
+	picture = CROSSROAD_eventPicture
+	
+	is_triggered_only = yes
+	
+	immediate = {
+		hidden_effect = { 
+			set_country_flag = LegendEledas
+		}
+	}
+
+	option = {
+		name = flavour_maranakavi.677723.a
+		add_country_modifier = {
+			name = gacha_eledas
 			duration = -1
 		}
 	}
@@ -2064,6 +2258,8 @@ country_event = {
 			name = gacha_lothane
 			duration = -1
 		}
+
+		check_magical_expertise_L40 = yes
 	}
 }
 
@@ -2112,6 +2308,8 @@ country_event = {
 			name = gacha_nathalyneara
 			duration = -1
 		}
+		
+		check_true_love_L40 = yes
 	}
 }
 
@@ -2157,6 +2355,8 @@ country_event = {
 			name = gacha_rogiertrystan
 			duration = -1
 		}
+		
+		check_true_love_L40 = yes
 	}
 }
 
@@ -2220,6 +2420,10 @@ country_event = {
 	immediate = {
 		hidden_effect = { 
 			set_country_flag = LegendTvara
+			change_variable = {
+				which = NumObtainedLegends
+				value = 1
+			}
 		}
 	}
 
@@ -2244,6 +2448,10 @@ country_event = {
 	immediate = {
 		hidden_effect = { 
 			set_country_flag = LegendYuye
+			change_variable = {
+				which = NumObtainedLegends
+				value = 1
+			}
 		}
 	}
 
