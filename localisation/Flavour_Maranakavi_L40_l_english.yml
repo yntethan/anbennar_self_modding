@@ -141,6 +141,8 @@
  desc_L40_magical_expertise:0 "Magical Expertise"
  L40_true_love:0 "True Love"
  desc_L40_true_love:0 "It takes many forms, yet always finds a way."
+ L40_tiny_overlords:0 "Tiny Overlords"
+ desc_L40_tiny_overlords:0 "Nathalaire, on the whole, is having some teething problems."
 
  #Government and Estates
  NASCENT_DEMOCRACY:0 "Nascent Democracy"
@@ -422,7 +424,7 @@
  flavour_maranakavi.677722.t:0 "UNLOCK GACHA" #ZokkaJaddar
  flavour_maranakavi.677722.d:0 "UNLOCK GACHA"
  flavour_maranakavi.677722.a:0 "UNLOCK GACHA"
- LegendZokkaJaddar_tt_1:0 "If neither §YZokka§! nor §YJaddari§! exist, this heated rivalry may §Ofind itself cooling...§!"
+ LegendZokkaJaddar_tt_1:0 "If §YZokka§! and §YJaddari§! are subjects of §YMaranakavi§! or do not exist, this heated rivalry may §Ofind itself cooling...§!"
  flavour_maranakavi.6777221.t:0 "Felflame Supernova"
  flavour_maranakavi.6777221.d:0 "They're sat together whilst their people meet, grateful to finally put an end to the fighting. Uncharacteristically, Zokka feels... not fear, but nervousness. Where does he even begin?\n\n"I killed you, and your wife, and most of your children." The words slip from his lips, unbidden. Jaddar, surprisingly, chuckles.\n\n"You did. But, also, you didn't. It's complicated."\n\n"It is?" Zokka asks, incredulous.\n\n"Mm. Did you ever ask how the Wheel works?" The gnoll shakes his head, thankful that his fur hides his rising flush. He'd been a little occupied at the time. "We're something new, Zokka. Both of us are still dead. Both of us are still alive, forged anew from what people remember about us." Jaddar pauses, looking thoughtful. "But we were...  ill-remembered, I think. Myself amongst gnolls - yourself amongst the Bulwari."\n\n"What are you saying?"\n\n"That we're not the same people we used to be. We don't need to fight anymore. Neither of us needs to be some Ruler of the Eastern Sands, or a Commander, or a Devourer-of-Suns. That time, those people... it's all behind us."\n\nZokka watches the elf for a moment. The dimming light catches the curve of Jaddar's jaw. He summons his courage, letting it fill the gaps left by the hunger he once thought unassailable.\n\n"Alright, then." Jaddar smiles softly. The gnoll's heart stutters.\n\nZokka could say it. He could say it right now. But forever unspools in front of them, new and bright and oh-so-inviting."
  flavour_maranakavi.6777221.a:0 "So he doesn't. He'll wait."
@@ -474,24 +476,47 @@
  flavour_maranakavi.677730.t:0 "UNLOCK GACHA" #NathalyneAra
  flavour_maranakavi.677730.d:0 "UNLOCK GACHA"
  flavour_maranakavi.677730.a:0 "UNLOCK GACHA"
+ LegendNathalyneAra_tt:0 "Every §Y5§! years, §ONathalyne and Ara§! will arrive with new plunder!\n\nThis plunder will grant between §Ghalf a year§! and §Gtwo years of income§!. It will also cause a random province producing a §Ylow value trade good§! to begin producing §YSilk§!, §YDyes§!, §YGems§!, or §YPrecursor Relics§!."
+ flavour_maranakavi.6777301.t:0 "Lesbian Pirates!"
+ flavour_maranakavi.6777301.d:0 "Arrr me hearties!"
+ flavour_maranakavi.6777301.a:0 "Lovely jubbly!"
  flavour_maranakavi.677731.t:0 "UNLOCK GACHA" #CorinKorgus
  flavour_maranakavi.677731.d:0 "UNLOCK GACHA"
  flavour_maranakavi.677731.a:0 "UNLOCK GACHA"
  flavour_maranakavi.677732.t:0 "UNLOCK GACHA" #RogierTrystan
  flavour_maranakavi.677732.d:0 "UNLOCK GACHA"
  flavour_maranakavi.677732.a:0 "UNLOCK GACHA"
+ LegendRogierTrystan_tt:0 "If §YRogieria§! is a subject of §YMaranakavi§! or does not exist, §ORogier and Trystan§! will forge §Oa new future together!§!"
+ flavour_maranakavi.6777321.t:0 "The Dame's Watchful Eye"
+ flavour_maranakavi.6777321.d:0 "Dameria rules again!"
+ flavour_maranakavi.6777321.a:0 "Lothane won't be happy..."
+ DAMENAKAVI:0 "Damenakavi"
  flavour_maranakavi.677733.t:0 "UNLOCK GACHA" #Dustin
  flavour_maranakavi.677733.d:0 "UNLOCK GACHA" 
  flavour_maranakavi.677733.a:0 "UNLOCK GACHA"
+ merc_smallknights:0 "Smallknights"
+ unlock_smallknights_tt:0 "The §YSmallknights§! elite mercenary company will become available for hire!"
  flavour_maranakavi.677734.t:0 "UNLOCK GACHA" #Aakhet
  flavour_maranakavi.677734.d:0 "UNLOCK GACHA"
  flavour_maranakavi.677734.a:0 "UNLOCK GACHA"
  flavour_maranakavi.677735.t:0 "UNLOCK GACHA" #Tvara
  flavour_maranakavi.677735.d:0 "UNLOCK GACHA"
  flavour_maranakavi.677735.a:0 "UNLOCK GACHA"
+ tvara_shrine:0 "Shrine of Tvara"
+ tvara_shrine_province:0 "Shrine of Tvara"
+ tvara_shrine_province_desc:0 "This place has a shrine, a place of religious significance for anyone following Nakavy Avo.\n\n§TIf we follow the deity of Tvara, we will also gain §!§Y+5.0% Stability Cost Modifier§!§T if we own this province.§!"
+ tvara_shrine_province_active:0 "Shrine of Tvara"
+ tvara_shrine_province_active_desc:0 "This place has a shrine, a place of religious significance for anyone following Nakavy Avo.\n\n§TIf we follow the deity of Tvara, we will also gain §!§Y+5.0% Stability Cost Modifier§!§T if we own this province.§!"
+ the_nakazy_weakened:0 "The Nakazy"
+ the_nakazy_weakened_desc:0 "Nakazy! The wings upon which our weary souls come to rest! Daughters of Lel and Kolo, winds that shake the trees, singing birds and colorful feathers, we call upon your wisdom!\n\n§TOwning the Shrine in §YLelajik§! will grant us§!\nStability Cost Modifier: §G-10.0%§!"
+ tvara:0 "Tvara"
+ tvara_desc:0 "Tvara!\n\n§TOwning the Shrine in §YAnãnena§! will grant us§!\nFire Damage: §G+5.0%§!"
  flavour_maranakavi.677736.t:0 "UNLOCK GACHA" #Yuye
  flavour_maranakavi.677736.d:0 "UNLOCK GACHA"
  flavour_maranakavi.677736.a:0 "UNLOCK GACHA"
+ LegendYuye_tt:0 "All coastal provinces in the §YSea Of Lel§! and §YClovesight§! trade nodes §Ycan no longer be raided§! and get §G-20.0%§! Hostile Disembark Speed until the end of the game."
+ gacha_yuye_prov:0 "Fossa's Wrath"
+ desc_gacha_yuye_prov:0 "The Lord of Lightning protects!"
  flavour_maranakavi.677737.t:0 "UNLOCK GACHA" #Amilak
  flavour_maranakavi.677737.d:0 "UNLOCK GACHA"
  flavour_maranakavi.677737.a:0 "UNLOCK GACHA"
@@ -503,6 +528,7 @@
 
  #Misc
  emigrant_enmity:0 "Emigrant Enmity"
+ eventide_glory:0 "Eventide Glory"
  EVTOPTGACHA5060:0 "Shut your eyes and make a wish!"
  merc_wardens_of_the_weak_mt:0 "Wardens of the Weak"
  unlock_merc_wardens_of_the_weak_mt_tt:0 "The §YWardens of the Weak§! mercenary company will be cheaper to hire and will not count towards force limit."

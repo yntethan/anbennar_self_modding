@@ -13476,6 +13476,14 @@ on_province_owner_change_effect = {
 				owner = { add_ruler_modifier = { name = nakinta_shrine } }
 				nakavy_avo_shrines_activate_specific_deity_province_effect = { deity = nakinta }
 			}
+			else_if = {
+				limit = {
+					has_province_modifier = tvara_shrine_province
+					owner = { has_personal_deity = tvara }
+				}
+				owner = { add_ruler_modifier = { name = tvara_shrine } }
+				nakavy_avo_shrines_activate_specific_deity_province_effect = { deity = tvara }
+			}
 		}
 	}
 	

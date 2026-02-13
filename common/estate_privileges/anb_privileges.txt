@@ -23018,6 +23018,13 @@ estate_burghers_wheel_subjects = {
 		trigger = { overlord = { has_country_flag = LegendTaelarios } }
 		candidate_random_bonus = 1
 	}
+	conditional_modifier = {
+		trigger = { 
+			overlord = { has_country_flag = LegendTvara } 
+			has_divert_trade = yes 
+		}
+		liberty_desire = -15
+	}
 }
 
 estate_church_L40_chosen_naga = {

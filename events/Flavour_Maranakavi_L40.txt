@@ -2496,8 +2496,67 @@ country_event = {
 			name = gacha_nathalyneara
 			duration = -1
 		}
-		
+		custom_tooltip = LegendNathalyneAra_tt
 		check_true_love_L40 = yes
+		if = {
+			limit = {
+				451 = {
+					owned_by = ROOT
+					has_province_modifier = L40_tiny_overlords
+				}
+			}
+			451 = { remove_province_modifier = L40_tiny_overlords }
+		}
+	}
+}
+
+#NathalyneAra
+country_event = {
+	id = flavour_maranakavi.6777301
+	title = flavour_maranakavi.6777301.t
+	desc = flavour_maranakavi.6777301.d
+	picture = CROSSROAD_eventPicture
+	
+	is_triggered_only = yes
+	trigger = { has_country_flag = LegendNathalyneAra }
+
+	option = {
+		name = flavour_maranakavi.6777301.a
+		random_list = {
+			1 = { add_years_of_income = 0.5 }
+			1 = { add_years_of_income = 1 }
+			1 = { add_years_of_income = 1.5 }
+			1 = { add_years_of_income = 2 }
+		}
+		if = {
+			limit = {
+				any_owned_province = {
+					OR = {
+						trade_goods = livestock
+						trade_goods = grain
+						trade_goods = fish
+						trade_goods = wool
+					}
+				}
+			}
+			custom_tooltip = L40_plunder_tt
+			hidden_effect = {
+				random_owned_province = {
+					limit = {
+						trade_goods = livestock
+						trade_goods = grain
+						trade_goods = fish
+						trade_goods = wool
+					}
+					random_list = {
+						1 = { change_trade_goods = silk }
+						1 = { change_trade_goods = dyes }
+						1 = { change_trade_goods = gems }
+						1 = { change_trade_goods = precursor_relics }
+					}
+				}
+			}
+		}
 	}
 }
 
@@ -2518,7 +2577,7 @@ country_event = {
 
 	option = {
 		name = flavour_maranakavi.677731.a
-		
+		set_defender_of_the_faith = { who = ROOT religion = nakavy_avo }
 	}
 }
 
@@ -2543,8 +2602,155 @@ country_event = {
 			name = gacha_rogiertrystan
 			duration = -1
 		}
-		
+		custom_tooltip = LegendRogierTrystan_tt
+		hidden_effect = {
+			every_province = {
+				limit = { culture = anbenncoster }
+				change_culture = east_damerian
+			}
+			every_country = {
+				limit = { has_country_flag = lilac_wars_moon_party }
+				add_opinion = {
+					who = ROOT
+					modifier = eventide_glory
+				}
+			}
+			8 = {
+				add_province_modifier = {
+					name = L40_damerian_blue
+					duration = -1
+				}
+			}
+			6615 = {
+				add_province_modifier = {
+					name = L40_damerian_blue
+					duration = -1
+				}
+			}
+		}
+		anb_add_accepted_culture_or_dip_power = { culture = east_damerian free = yes }
 		check_true_love_L40 = yes
+	}
+}
+
+#Rogier Trystan happy :)
+country_event = {
+	id = flavour_maranakavi.6777321
+	title = flavour_maranakavi.6777321.t
+	desc = flavour_maranakavi.6777321.d
+	picture = BIG_STAR_IN_SKY_eventPicture
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	trigger = {
+		has_country_flag = LegendRogierTrystan
+		OR = {
+			NOT = { exists = B37 }
+			B37 = { is_subject_of = ROOT }
+		}
+	}
+
+	option = {
+		name = flavour_maranakavi.6777321.a
+		custom_tooltip = LegendRogierTrystan_tt_2
+		hidden_effect = {
+			set_country_flag = overlord_consolidate_rogiertrystan_L40_flag
+			if = {
+				limit = { NOT = { exists = B37 } }
+				random_owned_or_subject_province = {
+					limit = { region = west_castanor_region }
+					add_core = B37
+					cede_province = B37
+				}
+			}
+			every_owned_or_subject_province = {
+				limit = { region = west_castanor_region }
+				add_core = B37
+				cede_province = B37
+			}
+			create_kizynakavi_subject = { country = B37 }
+			B37 = { add_government_reform = gacha_kizynakavi_reform }
+			B37 = {
+				define_ruler = {
+					name = "Rogier"
+					dynasty = "Silmuna"
+					age = 40
+					adm = 3
+					dip = 1
+					mil = 5
+					culture = east_damerian
+				}
+				add_ruler_personality = infertile_personality
+				add_ruler_personality = inspiring_leader_personality
+				set_ruler_flag = damenakavi_election_switch
+				save_global_event_target_as = overlord_consolidate_L40_2
+				set_country_flag = damenakavi_flag
+				override_country_name = DAMENAKAVI
+			}
+		}
+		check_true_love_L40 = yes
+	}
+}
+
+#Rogier ruler
+country_event = {
+	id = flavour_maranakavi.6777322
+	title = flavour_maranakavi.6777322.t
+	desc = flavour_maranakavi.6777322.d
+	picture = CROSSROAD_eventPicture
+	
+	is_triggered_only = yes
+	hidden = yes
+	trigger = { 
+		NOT = { has_ruler_flag = damenakavi_election_switch } 
+		has_country_flag = damenakavi_flag
+	}
+
+	option = {
+		name = flavour_maranakavi.6777322.a
+		define_ruler = {
+			name = "Rogier"
+			dynasty = "Silmuna"
+			age = 40
+			adm = 3
+			dip = 1
+			mil = 5
+			culture = east_damerian
+		}
+		add_ruler_personality = infertile_personality
+		add_ruler_personality = inspiring_leader_personality
+		set_ruler_flag = damenakavi_election_switch
+	}
+}
+
+#Trystan ruler
+country_event = {
+	id = flavour_maranakavi.6777323
+	title = flavour_maranakavi.6777323.t
+	desc = flavour_maranakavi.6777323.d
+	picture = CROSSROAD_eventPicture
+	
+	is_triggered_only = yes
+	hidden = yes
+	trigger = { 
+		has_ruler_flag = damenakavi_election_switch
+		has_country_flag = damenakavi_flag
+	}
+
+	option = {
+		name = flavour_maranakavi.6777323.a
+		define_ruler = {
+			name = "Trystan"
+			dynasty = "sína Redcoast"
+			age = 40
+			adm = 3
+			dip = 3
+			mil = 4
+			culture = vernman
+		}
+		add_ruler_personality = infertile_personality
+		add_ruler_personality = silver_tongue_personality
 	}
 }
 
@@ -2569,6 +2775,7 @@ country_event = {
 			name = gacha_dustin
 			duration = -1
 		}
+		unlock_merc_company = { merc_company = merc_smallknights }
 	}
 }
 
@@ -2621,6 +2828,7 @@ country_event = {
 			name = gacha_tvara
 			duration = -1
 		}
+		hidden_effect = { set_global_flag = LegendTvaraGlobal }
 	}
 }
 
@@ -2648,6 +2856,21 @@ country_event = {
 		add_country_modifier = {
 			name = gacha_yuye
 			duration = -1
+		}
+		custom_tooltip = LegendYuye_tt
+		hidden_effect = {
+			every_province = {
+				limit = {
+					OR = {
+						trade_node = { trade_node_sea_of_lel = yes }
+						trade_node = { trade_node_clovesight = yes }
+					}
+				}
+				add_permanent_province_modifier = {
+					name = gacha_yuye_prov
+					duration = -1
+				}
+			}
 		}
 	}
 }

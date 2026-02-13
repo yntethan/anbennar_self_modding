@@ -296,3 +296,23 @@ gacha_aleces_penalty_war = {
 	morale_damage_received = 0.05
 	war_exhaustion = 0.03
 }
+L40_tiny_overlords = {
+	local_unrest = 10
+}
+gacha_yuye_prov = {
+	block_slave_raid = yes
+	hostile_disembark_speed = -0.2
+}
+tvara_shrine = {
+	fire_damage = 0.05
+	religion = yes
+	picture = "shrine_icon"
+}
+tvara_shrine_province = {
+	province_trade_power_modifier = 0.01
+	picture = "shrine_icon_gray"
+}
+tvara_shrine_province_active = {
+	province_trade_power_modifier = 0.01
+	picture = "shrine_icon"
+}

@@ -3779,3 +3779,7 @@ is_kizynakavi_overlord = {
 is_kizynakavi_subject = {
 	opinion = 15
 }
+eventide_glory = {
+	opinion = 200
+	yearly_decay = 10
+}

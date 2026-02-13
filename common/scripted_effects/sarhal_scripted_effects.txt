@@ -680,6 +680,12 @@ nakavy_avo_shrines_deactivate_all_province_effect = {
 		remove_province_modifier = nakinta_shrine_province_active
 		add_permanent_province_modifier = { name = nakinta_shrine_province duration = -1 }
 	}
+
+	if = {
+		limit = { has_province_modifier = tvara_shrine_province_active }
+		remove_province_modifier = tvara_shrine_province_active
+		add_permanent_province_modifier = { name = tvara_province duration = -1 }
+	}
 }
 nakavy_avo_shrines_activate_owned_deity_shrine_effect = { # $deity$
 	hidden_effect = {

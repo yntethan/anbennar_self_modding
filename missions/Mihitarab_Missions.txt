@@ -90,6 +90,7 @@ mihitarab_missions_2 = {
 							has_province_modifier = elinao_shrine_province_active
 							has_province_modifier = begga2_shrine_province_active
 							has_province_modifier = nakinta_shrine_province_active
+							has_province_modifier = tvara_shrine_province_active
 						}
 						owned_by = ROOT
 					}
