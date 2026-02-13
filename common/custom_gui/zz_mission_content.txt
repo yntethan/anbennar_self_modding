@@ -1767,9 +1767,11 @@ custom_button = {
 			custom_tooltip = B54_tt_necronomics_btn_locked
 		}
 		else_if = { limit = { has_country_flag = B54_cflag_deadmines_disabled }
+			custom_tooltip = B54_tt_deadmines_upgrades
 			B54_se_enable_all_deadmines_reapfields = { type = deadmines }
 		}
 		else = {
+			custom_tooltip = B54_tt_deadmines_upgrades
 			B54_se_disable_all_deadmines_reapfields = { type = deadmines }
 		}
 	}
@@ -1801,9 +1803,11 @@ custom_button = {
 			custom_tooltip = B54_tt_necronomics_btn_locked
 		}
 		else_if = { limit = { has_country_flag = B54_cflag_reapfields_disabled }
+			custom_tooltip = B54_tt_reapfields_upgrades
 			B54_se_enable_all_deadmines_reapfields = { type = reapfields }
 		}
 		else = {
+			custom_tooltip = B54_tt_reapfields_upgrades
 			B54_se_disable_all_deadmines_reapfields = { type = reapfields }
 		}
 	}

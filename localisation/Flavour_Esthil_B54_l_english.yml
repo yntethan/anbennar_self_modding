@@ -574,6 +574,24 @@
  B54_tt_enable_aid_development: "Enable the §YAid Development§! ability."
  B54_tt_upgrade_aid_development: "§YAid Development§! now provides an additional §G-5%§! Development Cost."
 
+ B54_tt_deadmines_upgrades: "Deadmines provide [dyn_loc_B54_deadmines_benefits_and_costs][dyn_loc_B54_deadmines_souls_to_steel_status][dyn_loc_B54_deadmines_a_source_of_power_status]\n"
+ dyn_loc_B54_deadmines_benefits_and_costs_3: "§g+0.1§!/§g+0.3§!/§G+0.5§! Local Goods Produced and §g+10%§!/§g+30%§!/§G+50%§! Local Goods Produced Modifier at the cost of §g-10§!/§g-30§!/§R-50§! §PToiling Souls§! per month."
+ dyn_loc_B54_deadmines_benefits_and_costs_2: "§g+0.1§!/§G+0.3§!/§g+0.5§! Local Goods Produced and §g+10%§!/§G+30%§!/§g+50%§! Local Goods Produced Modifier at the cost of §g-10§!/§R-30§!/§g-50§! §PToiling Souls§! per month.\n\nTo upgrade Deadmines:"
+ dyn_loc_B54_deadmines_benefits_and_costs_1: "§G+0.1§!/§g+0.3§!/§g+0.5§! Local Goods Produced and §G+10%§!/§g+30%§!/§g+50%§! Local Goods Produced Modifier at the cost of §R-10§!/§g-30§!/§g-50§! §PToiling Souls§! per month.\n\nTo upgrade Deadmines:"
+ dyn_loc_B54_deadmines_souls_to_steel_status_complete: ""
+ dyn_loc_B54_deadmines_souls_to_steel_status_incomplete: "\n- Complete the mission §YFrom Souls to Steel§!."
+ dyn_loc_B54_deadmines_a_source_of_power_status_complete: ""
+ dyn_loc_B54_deadmines_a_source_of_power_status_incomplete: "\n- Complete the mission §YA Source of Power§! and have the §Y[Root.GetMagesName]§! be §ZProficient§! in Divination."
+
+ B54_tt_reapfields_upgrades: "Reapfields provide [dyn_loc_B54_reapfields_benefits_and_costs][dyn_loc_B54_reapfields_souls_to_steel_status][dyn_loc_B54_reapfields_a_source_of_power_status]\n"
+ dyn_loc_B54_reapfields_benefits_and_costs_3: "§g+0.1§!/§g+0.3§!/§G+0.5§! Local Goods Produced and §g+15%§!/§g+45%§!/§G+75%§! Local Goods Produced Modifier at the cost of §g-10§!/§g-30§!/§R-50§! §PToiling Souls§! per month."
+ dyn_loc_B54_reapfields_benefits_and_costs_2: "§g+0.1§!/§G+0.3§!/§g+0.5§! Local Goods Produced and §g+15%§!/§G+45%§!/§g+75%§! Local Goods Produced Modifier at the cost of §g-10§!/§R-30§!/§g-50§! §PToiling Souls§! per month.\n\nTo upgrade Reapfields:"
+ dyn_loc_B54_reapfields_benefits_and_costs_1: "§G+0.1§!/§g+0.3§!/§g+0.5§! Local Goods Produced and §G+15%§!/§g+45%§!/§g+75%§! Local Goods Produced Modifier at the cost of §R-10§!/§g-30§!/§g-50§! §PToiling Souls§! per month.\n\nTo upgrade Reapfields:"
+ dyn_loc_B54_reapfields_souls_to_steel_status_complete: ""
+ dyn_loc_B54_reapfields_souls_to_steel_status_incomplete: "\n- Complete the §YNecronomics§! Unique Magic Project."
+ dyn_loc_B54_reapfields_a_source_of_power_status_complete: ""
+ dyn_loc_B54_reapfields_a_source_of_power_status_incomplete: "\n- Complete the mission §YA Source of Power§! and have the §Y[Root.GetMagesName]§! be §ZProficient§! in Transmutation."
+
  B54_gui_necronomics_gov_power: "[dyn_loc_B54_total_gov_power]"
 
  B54_tt_gov_power: "Current §PToiling Souls§! available: §Y[dyn_loc_B54_total_gov_power]§!\n\n§PToiling Souls§! are gained by purging Orc or Goblins, with majorities providing §Y15000§! and minorities provide §Y5000§!, or by winning battles against non-rebels[dyn_loc_B54_permitted_enemies], where [dyn_loc_B54_up_to][dyn_loc_B54_casualty_proportion] of casualties are turned into §PToiling Souls§!.\n\n[dyn_loc_B54_gov_power]"

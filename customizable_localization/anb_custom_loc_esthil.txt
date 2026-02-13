@@ -1,4 +1,104 @@
 defined_text = {
+	name = dyn_loc_B54_deadmines_benefits_and_costs
+	random = no
+
+	text = {
+		localisation_key = dyn_loc_B54_deadmines_benefits_and_costs_3
+		trigger = { has_country_flag = B54_cflag_deadmines_level_3 }
+	}
+
+	text = {
+		localisation_key = dyn_loc_B54_deadmines_benefits_and_costs_2
+		trigger = { has_country_flag = B54_cflag_deadmines_level_2 }
+	}
+
+	text = {
+		localisation_key = dyn_loc_B54_deadmines_benefits_and_costs_1
+		trigger = { always = yes }
+	}
+}
+
+defined_text = {
+	name = dyn_loc_B54_deadmines_souls_to_steel_status
+	random = no
+
+	text = {
+		localisation_key = dyn_loc_B54_deadmines_souls_to_steel_status_complete
+		trigger = { mission_completed = B54_mission_from_souls_to_steel }
+	}
+
+	text = {
+		localisation_key = dyn_loc_B54_deadmines_souls_to_steel_status_incomplete
+		trigger = { always = yes }
+	}
+}
+
+defined_text = {
+	name = dyn_loc_B54_deadmines_a_source_of_power_status
+	random = no
+
+	text = {
+		localisation_key = dyn_loc_B54_deadmines_a_source_of_power_status_complete
+		trigger = { mission_completed = B54_mission_a_source_of_power is_estate_divination_level_1_minimum = yes }
+	}
+
+	text = {
+		localisation_key = dyn_loc_B54_deadmines_a_source_of_power_status_incomplete
+		trigger = { always = yes }
+	}
+}
+
+defined_text = {
+	name = dyn_loc_B54_reapfields_benefits_and_costs
+	random = no
+
+	text = {
+		localisation_key = dyn_loc_B54_reapfields_benefits_and_costs_3
+		trigger = { has_country_flag = B54_cflag_reapfields_level_3 }
+	}
+
+	text = {
+		localisation_key = dyn_loc_B54_reapfields_benefits_and_costs_2
+		trigger = { has_country_flag = B54_cflag_reapfields_level_2 }
+	}
+
+	text = {
+		localisation_key = dyn_loc_B54_reapfields_benefits_and_costs_1
+		trigger = { always = yes }
+	}
+}
+
+defined_text = {
+	name = dyn_loc_B54_reapfields_magic_project_status
+	random = no
+
+	text = {
+		localisation_key = dyn_loc_B54_reapfields_magic_project_status_complete
+		trigger = { exactly_magic_project_level = { project = esthil_necronomics level = 3 } }
+	}
+
+	text = {
+		localisation_key = dyn_loc_B54_reapfields_magic_project_status_incomplete
+		trigger = { always = yes }
+	}
+}
+
+defined_text = {
+	name = dyn_loc_B54_reapfields_a_source_of_power_status
+	random = no
+
+	text = {
+		localisation_key = dyn_loc_B54_reapfields_a_source_of_power_status_complete
+		trigger = { mission_completed = B54_mission_a_source_of_power is_estate_transmutation_level_1_minimum = yes }
+	}
+
+	text = {
+		localisation_key = dyn_loc_B54_reapfields_a_source_of_power_status_incomplete
+		trigger = { always = yes }
+	}
+}
+
+defined_text = {
 	name = dyn_loc_B54_gov_power
 	random = no
 
