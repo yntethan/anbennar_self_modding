@@ -1109,6 +1109,9 @@ country_event = {
 	immediate = {
 		hidden_effect = { 
 			south_castanor_region = { limit = { owned_by = ROOT }
+				if = { limit = { is_territorial_core = ROOT }
+					set_province_flag = B54_pflag_south_castanor_territorial_core
+				}
 				cede_province = B02 
 				add_core = B02
 			}

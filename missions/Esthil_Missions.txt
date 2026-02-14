@@ -892,10 +892,16 @@ esthil_missions_d1 = {
 				innovativeness = 20
 				innovativeness_ideas = 3
 			}
+			832 = { NOT = { has_construction = any } }
+			treasury = 500
 		}
 		
 		effect = {
-			832 = { add_province_modifier = { name = B54_pmod_castonath_academy duration = -1 } }
+			add_treasury = -500
+			832 = { 
+				add_province_modifier = { name = B54_pmod_castonath_academy duration = -1 } 
+				add_building_construction = { building = mage_tower speed = 0.5 cost = 0 } 
+			}
 		}
 	}
 
@@ -1332,7 +1338,17 @@ esthil_missions_a2 = {
 		
 		effect = {
 			custom_tooltip = B54_tt_gleam_no_more_effect
-			hidden_effect = { B33 = { every_owned_province = { cede_province = ROOT } } }
+			hidden_effect = { 
+				B33 = {
+					every_owned_province = { 
+						cede_province = ROOT 
+						if = { limit = { has_province_flag = B54_pflag_south_castanor_territorial_core }
+							clr_province_flag = B54_pflag_south_castanor_territorial_core
+							add_territorial_core = ROOT
+						}
+					}
+				} 
+			}
 			hidden_effect = { every_known_country = { remove_country_modifier = B54_cmod_the_gleaming_blade } }
 			817 = { 
 				destroy_great_project = { type = bladeskeep_monument } 
@@ -1380,7 +1396,17 @@ esthil_missions_b2 = {
 		
 		effect = {
 			custom_tooltip = B54_tt_annex_corintar
-			hidden_effect = { B02 = { every_owned_province = { cede_province = ROOT } } }
+			hidden_effect = { 
+				B02 = { 
+					every_owned_province = { 
+						cede_province = ROOT 
+						if = { limit = { has_province_flag = B54_pflag_south_castanor_territorial_core }
+							clr_province_flag = B54_pflag_south_castanor_territorial_core
+							add_territorial_core = ROOT
+						}
+					} 
+				} 
+			}
 		}
 	}
 }
