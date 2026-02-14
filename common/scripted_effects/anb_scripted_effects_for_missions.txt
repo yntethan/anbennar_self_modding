@@ -21607,7 +21607,7 @@ B54_se_upgrade_deadmines_reapfields = {
 
 # Province scope
 B54_se_apply_current_deadmines_reapfields = {
-	if = { limit = { has_province_flag = B54_pflag_$type$_province }
+	if = { limit = { NOT = { has_province_flag = B54_pflag_$type$_province } }
 		if = { limit = { owner = { has_country_flag = B54_cflag_$type$_disabled } }
 			if = { limit = { owner = { has_country_flag = B54_cflag_$type$_level_3 } }
 				add_province_modifier = { name = B54_pmod_$type$_inactive_3 duration = -1 }
