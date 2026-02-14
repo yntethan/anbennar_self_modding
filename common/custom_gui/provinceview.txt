@@ -2219,10 +2219,35 @@ custom_button = { # Esthil move Morgurax
 			continent = africa
 			continent = asia
 		}
+		event_target:B54_global_et_morgurax_location = { has_great_project = { type = the_north_citadel_morgurax_monument tier = 1 } }
 	}
 	trigger = {
 		FROM = { NOT = { has_country_modifier = B54_dummymod_morgurax_relocation_cooldown } }
 		NOT = { province_distance = { who = event_target:B54_global_et_morgurax_location distance = 200 } }
+		if = { limit = { NOT = { province_distance = { who = event_target:B54_global_et_morgurax_location distance = 25 } } }
+			has_mana = { amount = 5 }
+		}
+		else_if = { limit = { NOT = { province_distance = { who = event_target:B54_global_et_morgurax_location distance = 50 } } }
+			has_mana = { amount = 10 }
+		}
+		else_if = { limit = { NOT = { province_distance = { who = event_target:B54_global_et_morgurax_location distance = 75 } } }
+			has_mana = { amount = 15 }
+		}
+		else_if = { limit = { NOT = { province_distance = { who = event_target:B54_global_et_morgurax_location distance = 100 } } }
+			has_mana = { amount = 20 }
+		}
+		else_if = { limit = { NOT = { province_distance = { who = event_target:B54_global_et_morgurax_location distance = 125 } } }
+			has_mana = { amount = 25 }
+		}
+		else_if = { limit = { NOT = { province_distance = { who = event_target:B54_global_et_morgurax_location distance = 150 } } }
+			has_mana = { amount = 30 }
+		}
+		else_if = { limit = { NOT = { province_distance = { who = event_target:B54_global_et_morgurax_location distance = 175 } } }
+			has_mana = { amount = 35 }
+		}
+		else_if = { limit = { NOT = { province_distance = { who = event_target:B54_global_et_morgurax_location distance = 200 } } }
+			has_mana = { amount = 40 }
+		}
 	}
 
 	effect = {

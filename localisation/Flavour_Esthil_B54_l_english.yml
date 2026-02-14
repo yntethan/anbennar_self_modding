@@ -555,6 +555,8 @@
 
  B54_tt_no_castanor: "\nCompleting this mission will §Rprevent§! us from §YReviving Castan's Empire§!."
 
+ B54_tt_shaded_keep_name: "Shaded Keep"
+
  # Privileges
  estate_mages_B54_mistress_of_the_lodge: "Mistress of the Lodge"
  estate_mages_B54_mistress_of_the_lodge_desc: "" # ESTHIL TODO
@@ -683,6 +685,7 @@
  bladeskeep_shaded_monument: "The Shaded Keep"
  the_north_citadel_morgurax_monument: "Morgurax, the Flying Citadel"
 
+ B54_tt_morgurax_relocation_cost: "Relocating §YMorgurax§! costs 5 mana per 25 units of distance to the target location, and can only be moved to provinces within 200 units of distance."
  B54_tt_morgurax_range_1: "This modifier will also be applied to all owned provinces adjacent to [Root.GetName]."
  B54_tt_morgurax_range_2: "This modifier will also be applied to all owned provinces within two provinces of [Root.GetName]."
  B54_tt_morgurax_range_3: "This modifier will also be applied to all owned provinces within three provinces of [Root.GetName]."
