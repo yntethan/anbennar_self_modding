@@ -7407,7 +7407,27 @@ L40_mouthersbane_war_randomiser = {
 			chance = 50
 			change_controller = L40
 		}
-		remove_province_triggered_modifier = gacha_randomiser
+		remove_province_triggered_modifier = L40_mouthersbane_war_randomiser
+	}
+
+	on_deactivation = {
+	}
+}
+
+tychomancy_randomiser = {
+	hidden = yes
+
+	potential = {
+		always = yes
+	}
+
+	trigger = {
+		always = yes
+	}
+
+	on_activation = {
+		owner = { country_event = { id = flavour_maranakavi.332 } }
+		remove_province_triggered_modifier = tychomancy_randomiser
 	}
 
 	on_deactivation = {

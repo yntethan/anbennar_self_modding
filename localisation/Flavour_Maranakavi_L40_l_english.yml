@@ -491,6 +491,8 @@
  flavour_maranakavi.6777321.d:0 "Dameria rules again!"
  flavour_maranakavi.6777321.a:0 "Lothane won't be happy..."
  DAMENAKAVI:0 "Damenakavi"
+ L40_damerian_blue:0 "Damerian Red"
+ desc_L40_damerian_blue:0 "The people's flag is deepest red..."
  flavour_maranakavi.677733.t:0 "UNLOCK GACHA" #Dustin
  flavour_maranakavi.677733.d:0 "UNLOCK GACHA" 
  flavour_maranakavi.677733.a:0 "UNLOCK GACHA"
@@ -557,3 +559,9 @@
  PEACE_po_permit_safe_passage_desc:0 "§YMaranakavi§! will accept the target country's exiles, prisoners, academics, and other undesirables, gaining §G5§! Mana per §Y50§! of the target's §Ytotal development§! and §Ylifting the fog of war§! for §Y5§! years."
  CB_ALLOWED_po_permit_safe_passage:0 "Permit Safe Passage"
  AFAKONAKAVI:0 "Afakonakavi"
+ luckily_stole_from_us:0 "Got Lucky"
+ subject_luckily_stole_from_us:0 "Got Lucky"
+ L40_mysterious_blight:0 "Mysterious Blight"
+ desc_L40_mysterious_blight:0 "Unfortunate disasters have befallen provinces producing this trade good. It will take some time for them to recover!"
+ L40_sudden_boon:0 "A Sudden Boon"
+ desc_L40_sudden_boon:0 "Where other provinces failed to produce, this one flourished! How lucky!"

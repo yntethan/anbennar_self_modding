@@ -3786,3 +3786,7 @@ eventide_glory = {
 	opinion = 200
 	yearly_decay = 10
 }
+luckily_stole_from_us = {
+	opinion = -30
+	years = 30
+}

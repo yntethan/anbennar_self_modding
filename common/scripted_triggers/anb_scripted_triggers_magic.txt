@@ -4722,3 +4722,19 @@ transmutation_2_bulwar_default_4_trigger = {
 		}
 	}
 }
+
+#Maranakavi
+custom_spell_vyzemby_maranakavi_5_trigger = {
+	divination_2_vyzemby_maranakavi_5_trigger = { [[player] player = $player$ ] }
+}
+
+divination_2_vyzemby_maranakavi_5_trigger = {
+	is_overall_divination_level_2_minimum = yes
+	[[player]
+		has_mana_to_cast_magical_tradition_spell = {
+			school = divination
+			level = 2
+			id = vyzemby_maranakavi_5
+		}
+	]
+}

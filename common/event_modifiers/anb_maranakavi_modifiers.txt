@@ -324,3 +324,12 @@ LegendDazaCD = {
 L40_damerian_blue = {
 	local_development_cost = -0.25
 }
+L40_mysterious_blight = {
+	trade_goods_size_modifier = -0.5
+}
+L40_sudden_boon = {
+	trade_goods_size_modifier = 0.1
+}
+subject_luckily_stole_from_us = {
+	liberty_desire = -10
+}

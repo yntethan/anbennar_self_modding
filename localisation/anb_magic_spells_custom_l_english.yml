@@ -179,3 +179,10 @@ I55_markhentakruan_2_mod: "War Magic: Markhentakruan"
  magic_spell.806.e: "A Ring of Unity to link all of us together."
  transmutation_2_bulwar_event_tt: "We will be able to choose one of the following artifacts to inscribe, granting a bonus for the next §Y25 years§!:\n§YA Crown of Wisdom§! that grants Advisor Costs §G-10.0%§! and Idea Cost §G-10.0%§!\nA §YVessel of Heavens§! that grants Monthy Splendor §G+2.00§! and Improve Relations §G+10.0%§!\nA §YHammer of Shaping§! that grants Construction Cost §G-5.0%§! and Goods Produced Modifier §G+5.0%§!\nA §YRing of Unity§! that grants National Unrest §G-2.00§! and Core Creation Cost §G-10.0%§!"
  transmutation_2_bulwar_artifact_check_tt: "We have no active inscribed artifacts"
+
+ #Maranakavi
+ gain_magic_list_vyzemby_maranakavi: "The '§YTychomancy§!' spell has been recorded!"
+ magic_list_vyzemby_maranakavi: "@L40 Maranakavi" #@I55     Black Herd          
+ magic_list_vyzemby_spell_5_maranakavi: "Tychomancy"
+ magic_list_vyzemby_spell_5_maranakavi_subtitle: "Divination"
+ magic_list_vyzemby_spell_5_maranakavi_desc: "§gTychomancy description.§!"

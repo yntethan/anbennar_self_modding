@@ -469,3 +469,29 @@ custom_button = {
 	tooltip = magic_list_bulwar_spell_4_default_desc
 }
 
+#Maranakavi
+custom_window = { #template tag_specific_example
+	name = magic_list_vyzemby_maranakavi
+	potential = { has_custom_spell_list_of_group_with_subgroup = { group = vyzemby subgroup = maranakavi } }
+}
+custom_text_box = { name = magic_list_vyzemby_5_button_maranakavi }
+custom_button = {
+	name = magic_list_vyzemby_5_button_maranakavi
+	trigger = {
+		magical_traditions_spell_trigger = {
+			group = vyzemby
+			subgroup = maranakavi
+			slot = 5
+			player = yes
+		}
+	}
+	effect = {
+		magical_traditions_cast_spell = {
+			school = divination
+			level = 2
+			id = vyzemby_maranakavi_5
+		}
+		magical_traditions_on_spell_cast_effect = { group = vyzemby }
+	}
+	tooltip = magic_list_vyzemby_spell_5_maranakavi_desc
+}
