@@ -1042,13 +1042,16 @@ country_event = {
 	
 	is_triggered_only = yes
 	fire_only_once = yes
+
+	immediate = {
+		hidden_effect = { country_event = { id = flavor_esthil.31 days = 45 } }
+	}
 	
 	option = {
 		name = "flavor_esthil.30.a"
 		ai_chance = {
 			factor = 100
 		}
-		hidden_effect = { country_event = { id = flavor_esthil.31 days = 45 } }
 	}
 }
 
@@ -1061,6 +1064,10 @@ country_event = {
 	
 	is_triggered_only = yes
 	fire_only_once = yes
+
+	immediate = {
+		hidden_effect = { country_event = { id = flavor_esthil.32 days = 75 } }
+	}
 	
 	option = {
 		name = "flavor_esthil.31.a"
@@ -1072,8 +1079,6 @@ country_event = {
 			amount = 10
 			effect = "random_owned_province = { limit = { OR = { trade_goods = grain trade_goods = livestock } } add_unrest = 10 }"
 		}
-
-		hidden_effect = { country_event = { id = flavor_esthil.32 days = 75 } }
 	}
 }
 
@@ -1086,13 +1091,16 @@ country_event = {
 	
 	is_triggered_only = yes
 	fire_only_once = yes
+
+	immediate = {
+		hidden_effect = { country_event = { id = flavor_esthil.33 days = 30 } }
+	}
 	
 	option = {
 		name = "flavor_esthil.32.a"
 		ai_chance = {
 			factor = 100
 		}
-		hidden_effect = { country_event = { id = flavor_esthil.33 days = 30 } }
 	}
 }
 
@@ -1347,6 +1355,10 @@ country_event = {
 	
 	is_triggered_only = yes
 	fire_only_once = yes
+
+	immediate = {
+		hidden_effect = { country_event = { id = flavor_esthil.37 days = 7 } }
+	}
 	
 	option = {
 		name = "flavor_esthil.36.a"
@@ -1363,8 +1375,6 @@ country_event = {
 			change_controller = REB 
 			spawn_rebels = { type = noble_rebels size = 2 }
 		}
-
-		hidden_effect = { country_event = { id = flavor_esthil.37 days = 7 } }
 	}
 }
 
@@ -1397,6 +1407,9 @@ country_event = {
 				}
 				add_casus_belli = { target = B54 type = cb_war_of_the_black_tower months = 240 }
 			}
+			country_event = { id = flavor_esthil.38 days = 30 }
+			country_event = { id = flavor_esthil.40 days = 60 }
+			country_event = { id = flavor_esthil.45 days = 120 }
 		}
 	}
 	
@@ -1414,12 +1427,6 @@ country_event = {
 		}
 		swap_non_generic_missions = yes
 		clr_country_flag = B54_cflag_no_undead_army
-
-		hidden_effect = {
-			country_event = { id = flavor_esthil.38 days = 30 }
-			country_event = { id = flavor_esthil.40 days = 60 }
-			country_event = { id = flavor_esthil.45 days = 120 }
-		}
 	}
 }
 
@@ -1434,35 +1441,39 @@ country_event = {
 	fire_only_once = yes
 	
 	immediate = {
-		if = { limit = { B02 = { exists = yes } }
-			B02 = {
-				save_event_target_as = B54_et_magisterium_mage_1
+		hidden_effect = {
+			country_event = { id = flavor_esthil.39 days = 60 }
+
+			if = { limit = { B02 = { exists = yes } }
+				B02 = {
+					save_event_target_as = B54_et_magisterium_mage_1
+					set_country_flag = B54_cflag_magisterium_help
+				}
+			}
+			else = {
+				random_known_country = { limit = { war_with = ROOT capital_scope = { province_group = escann_proper } }
+					save_event_target_as = B54_et_magisterium_mage_1
+					set_country_flag = B54_cflag_magisterium_help
+				}
+			}
+			random_known_country = { 
+				limit = { 
+					war_with = ROOT 
+					capital_scope = { province_group = escann_proper } 
+					NOT = { has_country_flag = B54_cflag_magisterium_help } 
+				}
+				save_event_target_as = B54_et_magisterium_mage_2
 				set_country_flag = B54_cflag_magisterium_help
 			}
-		}
-		else = {
-			random_known_country = { limit = { war_with = ROOT capital_scope = { province_group = escann_proper } }
-				save_event_target_as = B54_et_magisterium_mage_1
+			random_known_country = { 
+				limit = { 
+					war_with = ROOT 
+					capital_scope = { province_group = escann_proper } 
+					NOT = { has_country_flag = B54_cflag_magisterium_help } 
+				}
+				save_event_target_as = B54_et_magisterium_mage_3
 				set_country_flag = B54_cflag_magisterium_help
 			}
-		}
-		random_known_country = { 
-			limit = { 
-				war_with = ROOT 
-				capital_scope = { province_group = escann_proper } 
-				NOT = { has_country_flag = B54_cflag_magisterium_help } 
-			}
-			save_event_target_as = B54_et_magisterium_mage_2
-			set_country_flag = B54_cflag_magisterium_help
-		}
-		random_known_country = { 
-			limit = { 
-				war_with = ROOT 
-				capital_scope = { province_group = escann_proper } 
-				NOT = { has_country_flag = B54_cflag_magisterium_help } 
-			}
-			save_event_target_as = B54_et_magisterium_mage_3
-			set_country_flag = B54_cflag_magisterium_help
 		}
 	}
 
@@ -1483,8 +1494,6 @@ country_event = {
 		event_target:B54_et_magisterium_mage_1 = { define_war_wizard = { level = 3 } }
 		event_target:B54_et_magisterium_mage_2 = { define_war_wizard = { level = 3 } }
 		event_target:B54_et_magisterium_mage_3 = { define_war_wizard = { level = 3 } }
-		
-		hidden_effect = { country_event = { id = flavor_esthil.39 days = 60 } }
 	}
 }
 
