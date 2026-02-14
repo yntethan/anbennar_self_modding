@@ -9500,6 +9500,7 @@ country_event = {
 		B54_se_increase_food_scarcity = yes
 		custom_tooltip = B54_tt_food_scarcity_project
 		hidden_effect = { set_country_flag = B54_cflag_food_scarcity_from_magic_project }
+		add_country_modifier = { name = B54_cmod_magic_project_mod_5_2 duration = -1 }
 	}
 }
 

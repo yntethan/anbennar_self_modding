@@ -1758,19 +1758,22 @@ estate_mages_B54_mistress_of_the_lodge = {
 	}
 
 	can_select = {
-		OR = {
-			ruler_is_lich = yes
-			AND = {
-				is_ruler_necromancy_level_3 = yes
-				NOT = { is_estate_necromancy_level_3 = yes }
-			}
-			AND = {
-				is_ruler_necromancy_level_2 = yes
-				NOT = { is_estate_necromancy_level_2_minimum = yes }
-			}
-			AND = {
-				is_ruler_necromancy_level_1 = yes
-				NOT = { is_estate_necromancy_level_1_minimum = yes }
+		custom_trigger_tooltip = {
+			tooltip = estate_mages_B54_mistress_of_the_lodge_requirement_tt
+			OR = {
+				ruler_is_lich = yes
+				AND = {
+					is_ruler_necromancy_level_3 = yes
+					NOT = { is_estate_necromancy_level_3 = yes }
+				}
+				AND = {
+					is_ruler_necromancy_level_2 = yes
+					NOT = { is_estate_necromancy_level_2_minimum = yes }
+				}
+				AND = {
+					is_ruler_necromancy_level_1 = yes
+					NOT = { is_estate_necromancy_level_1_minimum = yes }
+				}
 			}
 		}
 	}

@@ -560,6 +560,7 @@
  # Privileges
  estate_mages_B54_mistress_of_the_lodge: "Mistress of the Lodge"
  estate_mages_B54_mistress_of_the_lodge_desc: "" # ESTHIL TODO
+ estate_mages_B54_mistress_of_the_lodge_requirement_tt: "The §Y[Root.Monarch.GetTitle]§! must be a §YLich§! or must be more skilled at Necromancy than the §Y[Root.GetMagesName]§! to select this privilege."
  estate_mages_B54_mistress_of_the_lodge_tt: "So long as §Y[Root.GetMagesName]§! have at least §Y30%§! land share, penalties to Max Absolutism, Global Autonomy, Liberty Desire from Subject Development, and Global Tax Modifier from having low crownland will be offset."
 
  estate_mages_B54_necrocratic_administration_rt: "The modifier '§YNecrocratic Administration§!' is removed from all provinces with a §YMage Tower§!."
