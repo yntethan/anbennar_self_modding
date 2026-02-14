@@ -1856,7 +1856,7 @@ country_event = {
 	option = {
 		name = flavour_maranakavi.677719.a
 		add_country_modifier = {
-			which = divination_spell_three_quarter
+			name = divination_spell_three_quarter
 			duration = -1
 		}
 		custom_tooltip = LegendAviwe_tt
@@ -1903,14 +1903,25 @@ country_event = {
 		name = flavour_maranakavi.6777201.a
 		add_years_of_income = 0.5
 		if = {
-			limit = { power_projection = 96 NOT = { prestige = 96 } }
+			limit = { 
+				power_projection = 96 
+				NOT = { prestige = 96 } 
+			}
 			add_prestige = 4
 		}
 		else_if = {
-			limit = { power_projection = 96 prestige = 96 }
+			limit = { 
+				power_projection = 96 
+				prestige = 96 
+			}
 			add_splendor = 40
 		}
-		else = { add_power_projection = 4 }
+		else = { 
+			add_power_projection = {
+				type = mission_rewards_power_projection
+				amount = 4
+			}
+		}
 	}
 }
 
@@ -1932,7 +1943,7 @@ country_event = {
 	option = {
 		name = flavour_maranakavi.677721.a
 		add_country_modifier = {
-			which = evocation_2_tearfall_spell_half
+			name = evocation_2_tearfall_spell_half
 			duration = -1
 		}
 		add_country_modifier = {
@@ -2130,30 +2141,6 @@ country_event = {
 		set_ai_personality = {
 			personality = ai_militarist
 			locked = yes
-		}
-	}
-}
-
-#Eledas
-country_event = {
-	id = flavour_maranakavi.677723
-	title = flavour_maranakavi.677723.t
-	desc = flavour_maranakavi.677723.d
-	picture = CROSSROAD_eventPicture
-	
-	is_triggered_only = yes
-	
-	immediate = {
-		hidden_effect = { 
-			set_country_flag = LegendEledas
-		}
-	}
-
-	option = {
-		name = flavour_maranakavi.677723.a
-		add_country_modifier = {
-			name = gacha_eledas
-			duration = -1
 		}
 	}
 }
@@ -2399,10 +2386,11 @@ country_event = {
 
 	immediate = {
 		hidden_effect = {
+			A30 = { save_event_target_as = wex_origin }
 			set_saved_name = {
 				key = wex_name
 				type = advisor
-				scope = A30
+				scope = event_target:wex_origin
 			}
 		}
 	}
@@ -2827,6 +2815,13 @@ country_event = {
 		add_country_modifier = {
 			name = gacha_tvara
 			duration = -1
+		}
+		custom_tooltip = LegendTvara_tt
+		6615 = {
+			add_permanent_province_modifier = {
+				name = tvara_shrine_province
+				duration = -1
+			}
 		}
 		hidden_effect = { set_global_flag = LegendTvaraGlobal }
 	}

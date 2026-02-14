@@ -206,6 +206,9 @@ gacha_kamniel = {
 gacha_zenidir = {
 	mages_mana_capacity = 25
 }
+gacha_zenidir_prov = {
+	local_development_cost = -0.25
+}
 gacha_zokkajaddar = {
 	infantry_power = 0.1
 	cavalry_power = 0.1
@@ -315,4 +318,9 @@ tvara_shrine_province = {
 tvara_shrine_province_active = {
 	province_trade_power_modifier = 0.01
 	picture = "shrine_icon"
+}
+LegendDazaCD = {
+}
+L40_damerian_blue = {
+	local_development_cost = -0.25
 }

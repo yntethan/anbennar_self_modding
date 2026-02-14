@@ -89,16 +89,16 @@ grant_gacha_reward = {
 	else = {
 		randnum_effect = {
 			max = 10
-			case_10 = "set_country_flag = next_is_sr"
-			case_9 = ""
-			case_8 = ""
-			case_7 = ""
-			case_6 = ""
-			case_5 = ""
-			case_4 = ""
-			case_3 = ""
-			case_2 = ""
-			case_1 = ""
+			case10 = " set_country_flag = next_is_sr "
+			case9 = ""
+			case8 = ""
+			case7 = ""
+			case6 = ""
+			case5 = ""
+			case4 = ""
+			case3 = ""
+			case2 = ""
+			case1 = ""
 		}
 	}
 	grant_gacha_reward_steptwo = yes

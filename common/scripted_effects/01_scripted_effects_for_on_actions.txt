@@ -15256,7 +15256,7 @@ on_province_owner_change_effect = {
 		limit = {
 			has_saved_global_event_target = overlord_consolidate_L40
 			OR = {
-				region = gazraek_region
+				region = gazraak_region
 				region = far_salahad_region
 				region = far_bulwar_region
 			}
@@ -15265,7 +15265,18 @@ on_province_owner_change_effect = {
 				owner = { overlord = { has_country_flag = overlord_consolidate_zokkajaddar_L40_flag } }
 			}
 		}
-		cede_provice = event_target:overlord_consolidate_L40
+		cede_province = event_target:overlord_consolidate_L40
+	}
+	if = {
+		limit = {
+			has_saved_global_event_target = overlord_consolidate_L40_2
+			region = west_castanor_region
+			OR = {
+				owner = { has_country_flag = overlord_consolidate_rogiertrystan_L40_flag }
+				owner = { overlord = { has_country_flag = overlord_consolidate_rogiertrystan_L40_flag } }
+			}
+		}
+		cede_province = event_target:overlord_consolidate_L40_2
 	}
 }
 
