@@ -477,6 +477,7 @@
  unlock_privilege_estate_mages_B54_necrocratic_administration_tt: "§YUnlock§! the §YNecrocratic Administration§! privilege for the §Y[Root.GetMagesName]§!.\n"
 
  B54_tt_faster_purging: "§YOrcs§! and §YGoblins§! will be purged twice as fast.\n"
+ B54_tt_aid_construction_unlock: "\n§GUnlock§! the Necronomics Government Ability §YAid Construction§!."
 
  B54_tt_necronomics_unlock: "Unlocks the §YNecronomics§! Magical Project.\n"
 
