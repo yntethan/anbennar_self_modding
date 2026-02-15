@@ -888,11 +888,15 @@ esthil_missions_d1 = {
 			is_ahead_of_time_in_technology = { tech = adm }
 			is_ahead_of_time_in_technology = { tech = dip }
 			is_ahead_of_time_in_technology = { tech = mil }
-			OR = {
-				innovativeness = 20
-				innovativeness_ideas = 3
+			832 = { 
+				NOT = { has_construction = any }
+				if = { limit = { has_dlc = "Leviathan" } 
+					num_of_times_expanded_infrastructure = 3
+				}
+				else = {
+					development = 40
+				}
 			}
-			832 = { NOT = { has_construction = any } }
 			treasury = 500
 		}
 		
