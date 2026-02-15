@@ -1659,7 +1659,6 @@ country_event = {
 		}
 		hidden_effect = { set_country_flag = B54_cflag_unlock_mission_part_two }
 		swap_non_generic_missions = yes
-		custom_tooltip = B54_tt_aotd
 	}
 }
 
@@ -1729,7 +1728,6 @@ country_event = {
 		}
 		hidden_effect = { set_country_flag = B54_cflag_unlock_mission_part_two }
 		swap_non_generic_missions = yes
-		custom_tooltip = B54_tt_aotd
 	}
 }
 

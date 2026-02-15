@@ -9673,6 +9673,9 @@ country_event = {
 				B54_se_enable_aid_development = yes
 			}
 		}
+		B54_se_upgrade_deadmines_reapfields = { type = reapfields }
+		custom_tooltip = tooltip_magic_project_complete
+		change_variable = { magic_projects_completed = 1 }
 	}
 }
 

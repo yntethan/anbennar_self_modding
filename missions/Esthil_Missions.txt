@@ -1352,10 +1352,12 @@ esthil_missions_a2 = {
 			hidden_effect = { every_known_country = { remove_country_modifier = B54_cmod_the_gleaming_blade } }
 			817 = { 
 				destroy_great_project = { type = bladeskeep_monument } 
-				change_province_name = B54_tt_shaded_keep_name
+				change_province_name = "Shaded Keep"
 				hidden_effect = { 
 					set_province_flag = B54_pflag_shaded_monument
-					rename_capital = B54_tt_shaded_keep_name 
+					rename_capital = "Shaded Keep"
+					remove_province_modifier = bladeskeep_monument_not_steward
+					remove_province_modifier = bladeskeep_monument_steward
 				}
 				custom_tooltip = B54_tt_newline
 				add_great_project = { type = bladeskeep_shaded_monument instant = yes }

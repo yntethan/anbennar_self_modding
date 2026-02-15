@@ -91,7 +91,7 @@
 
  B54_mission_the_traitors_due_title: "The Traitor's Due"
  B54_mission_the_traitors_due_desc: "Start the massacre, yay!"
- flavor_esthil.23.insight: "§GEvent Insight:§!\nThe soul of a singular Mage is strong. Hundreds of Floodborn souls? With that sort of power... the dead may turn back our enemies."
+ flavor_esthil.23.insight: "\n§GEvent Insight:§!\nThe soul of a singular Mage is strong. Hundreds of Floodborn souls? With that sort of power... the dead may turn back our enemies."
 
  B54_mission_morgurax_title: "Morgurax"
  B54_mission_morgurax_desc: "Making a flying fortress powered by the despair of the dead."
@@ -554,8 +554,6 @@
  B54_tt_rider_of_zaamalot: "Turning §YVarina§! into a War Wizard will give her a trait giving §G+20%§! Morale Damage, as well as providing 1 additional point of Shock and Siege."
 
  B54_tt_no_castanor: "\nCompleting this mission will §Rprevent§! us from §YReviving Castan's Empire§!."
-
- B54_tt_shaded_keep_name: "Shaded Keep"
 
  # Privileges
  estate_mages_B54_mistress_of_the_lodge: "Mistress of the Lodge"
