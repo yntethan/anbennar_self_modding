@@ -1,4 +1,4 @@
-l_english:
+﻿l_english:
  # Designed and implemented by Magnive.
  # Region review by Crist, TheForsaken, and AvaterOfKhaine.
  # UI review by Jothell
@@ -471,7 +471,7 @@ l_english:
 
  B54_tt_the_invaders_1: "Amass §Y30000§! §PToiling Souls§! (currently: §Y[Root.var_B54_total_gov_power.GetValue]§!), by purging Orcs and Goblins or by winning battles against non-rebels while solely at war with §YOrcs§! or §YGoblins§!."
  B54_tt_the_invaders_2: "The Orcs and Goblins have been driven beyond the §YWhite Walls§!."
- B54_tt_min_10000_toiling_souls: "\nIf we have less than §Y10000§! (Currently: §Y[Root.var_B54_total_gov_power.GetValue]§!) §PToiling Souls§!:"
+ B54_tt_min_30000_toiling_souls: "\nIf we have less than §Y30000§! (Currently: §Y[Root.var_B54_total_gov_power.GetValue]§!) §PToiling Souls§!:"
 
  unlock_privilege_estate_mages_B54_mistress_of_the_lodge_tt: "§YUnlock§! the §YMistress of the Lodge§! privilege for the §Y[Root.GetMagesName]§!.\n"
  unlock_privilege_estate_mages_B54_necrocratic_administration_tt: "§YUnlock§! the §YNecrocratic Administration§! privilege for the §Y[Root.GetMagesName]§!.\n"

@@ -490,9 +490,9 @@ esthil_missions_c1 = {
 			add_government_reform = B54_gov_reform_the_dead_toil
 			custom_tooltip = B54_tt_aid_construction_unlock
 			complex_dynamic_effect = {
-				first_custom_tooltip = "B54_tt_min_10000_toiling_souls"
-				first_limit = "NOT = { check_variable = { which = var_B54_total_gov_power value = 10000 } }"
-				first_effect = "set_variable = { which = var_B54_total_gov_power value = 10000 }"
+				first_custom_tooltip = "B54_tt_min_30000_toiling_souls"
+				first_limit = "NOT = { check_variable = { which = var_B54_total_gov_power value = 30000 } }"
+				first_effect = "set_variable = { which = var_B54_total_gov_power value = 30000 }"
 			}
 
 			hidden_effect = { 
