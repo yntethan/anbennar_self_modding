@@ -501,6 +501,8 @@ country_event = {
 			set_country_flag = B54_cflag_no_undead_army
 			set_country_flag = B54_cflag_varina_was_made_ruler
 		}
+		add_ruler_personality = scholar_personality
+		add_ruler_personality = reformist_personality
 
 		add_stability_or_adm_power = yes
 
@@ -723,6 +725,8 @@ country_event = {
 		hidden_effect = {
 			set_ruler_flag = B54_rflag_varina_slow_study_exemption
 		}
+		remove_ruler_personality = reformist_personality
+		add_ruler_personality = cruel_personality
 	}
 }
 
