@@ -21643,12 +21643,12 @@ B54_se_apply_current_deadmines_reapfields = {
 B54_se_enable_all_deadmines_reapfields = {
 	hidden_effect = { clr_country_flag = B54_cflag_$type$_disabled }
 
-	custom_tooltip = B54_tt_effect_for_$type$
+	# custom_tooltip = B54_tt_effect_for_$type$
 	if = { limit = { has_country_flag = B54_cflag_$type$_level_3 }
-		tooltip = {
-			remove_province_modifier = B54_pmod_$type$_inactive_3
-			add_province_modifier = { name = B54_pmod_$type$_active_3 duration = -1 }
-		}
+		# tooltip = {
+		# 	remove_province_modifier = B54_pmod_$type$_inactive_3
+		# 	add_province_modifier = { name = B54_pmod_$type$_active_3 duration = -1 }
+		# }
 		hidden_effect = {
 			every_owned_province = { limit = { has_province_modifier = B54_pmod_$type$_inactive_3 } 
 				remove_province_modifier = B54_pmod_$type$_inactive_3
@@ -21657,10 +21657,10 @@ B54_se_enable_all_deadmines_reapfields = {
 		}	
 	}
 	else_if = { limit = { has_country_flag = B54_cflag_$type$_level_2 }
-		tooltip = {
-			remove_province_modifier = B54_pmod_$type$_inactive_2
-			add_province_modifier = { name = B54_pmod_$type$_active_2 duration = -1 }
-		}
+		# tooltip = {
+		# 	remove_province_modifier = B54_pmod_$type$_inactive_2
+		# 	add_province_modifier = { name = B54_pmod_$type$_active_2 duration = -1 }
+		# }
 		hidden_effect = {
 			every_owned_province = { limit = { has_province_modifier = B54_pmod_$type$_inactive_2 } 
 				remove_province_modifier = B54_pmod_$type$_inactive_2
@@ -21669,10 +21669,10 @@ B54_se_enable_all_deadmines_reapfields = {
 		}	
 	}
 	else = {
-		tooltip = {
-			remove_province_modifier = B54_pmod_$type$_inactive_1
-			add_province_modifier = { name = B54_pmod_$type$_active_1 duration = -1 }
-		}
+		# tooltip = {
+		# 	remove_province_modifier = B54_pmod_$type$_inactive_1
+		# 	add_province_modifier = { name = B54_pmod_$type$_active_1 duration = -1 }
+		# }
 		hidden_effect = {
 			every_owned_province = { limit = { has_province_modifier = B54_pmod_$type$_inactive_1 } 
 				remove_province_modifier = B54_pmod_$type$_inactive_1
@@ -21690,12 +21690,12 @@ B54_se_enable_all_deadmines_reapfields = {
 B54_se_disable_all_deadmines_reapfields = {
 	hidden_effect = { set_country_flag = B54_cflag_$type$_disabled }
 
-	custom_tooltip = B54_tt_effect_for_$type$
+	# custom_tooltip = B54_tt_effect_for_$type$
 	if = { limit = { has_country_flag = B54_cflag_$type$_level_3 }
-		tooltip = { 
-			remove_province_modifier = B54_pmod_$type$_active_3
-			add_province_modifier = { name = B54_pmod_$type$_inactive_3 duration = -1 }
-		}
+		# tooltip = { 
+		# 	remove_province_modifier = B54_pmod_$type$_active_3
+		# 	add_province_modifier = { name = B54_pmod_$type$_inactive_3 duration = -1 }
+		# }
 		hidden_effect = {
 			every_owned_province = { limit = { has_province_modifier = B54_pmod_$type$_active_3 } 
 				remove_province_modifier = B54_pmod_$type$_active_3
@@ -21704,10 +21704,10 @@ B54_se_disable_all_deadmines_reapfields = {
 		}
 	}
 	else_if = { limit = { has_country_flag = B54_cflag_$type$_level_2 }
-		tooltip = { 
-			remove_province_modifier = B54_pmod_$type$_active_2
-			add_province_modifier = { name = B54_pmod_$type$_inactive_2 duration = -1 }
-		}
+		# tooltip = { 
+		# 	remove_province_modifier = B54_pmod_$type$_active_2
+		# 	add_province_modifier = { name = B54_pmod_$type$_inactive_2 duration = -1 }
+		# }
 		hidden_effect = {
 			every_owned_province = { limit = { has_province_modifier = B54_pmod_$type$_active_2 } 
 				remove_province_modifier = B54_pmod_$type$_active_2
@@ -21716,10 +21716,10 @@ B54_se_disable_all_deadmines_reapfields = {
 		}
 	}
 	else = {
-		tooltip = { 
-			remove_province_modifier = B54_pmod_$type$_active_1
-			add_province_modifier = { name = B54_pmod_$type$_inactive_1 duration = -1 }
-		}
+		# tooltip = { 
+		# 	remove_province_modifier = B54_pmod_$type$_active_1
+		# 	add_province_modifier = { name = B54_pmod_$type$_inactive_1 duration = -1 }
+		# }
 		hidden_effect = {
 			every_owned_province = { limit = { has_province_modifier = B54_pmod_$type$_active_1 } 
 				remove_province_modifier = B54_pmod_$type$_active_1
