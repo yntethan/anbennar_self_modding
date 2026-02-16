@@ -2428,7 +2428,7 @@ magical_tradition_on_template_spell_cast_effect = {}
 magical_tradition_on_harpy_spell_cast_effect = {}
 magical_tradition_on_centaur_spell_cast_effect = {}
 magical_tradition_on_bulwar_spell_cast_effect = {}
-magical_traditions_on_vyzemby_spell_cast_effect = {}
+magical_tradition_on_vyzemby_spell_cast_effect = {}
 
 
 

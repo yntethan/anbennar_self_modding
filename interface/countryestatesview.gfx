@@ -1726,8 +1726,4 @@ spriteTypes = {
 		texturefile = "gfx/interface/privileges/privilege_patrons_of_the_lodges.dds"
 	}
 
-	spriteType = {
-		name = "privilege_ananena_calling"
-		texturefile = "gfx/interface/privileges/privilege_ananena_calling.dds"
-	}
 }

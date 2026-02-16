@@ -3122,7 +3122,7 @@ country_event = {
 	}
 
 	option = {
-		name = flavour_maranakavi.333.d
+		name = flavour_maranakavi.333.e
 		trigger = { has_saved_event_target = tychomancy_target_0 }
 		highlight = yes
 		goto = tychomancy_target_0
@@ -3165,11 +3165,15 @@ country_event = {
 	after = {
 		hidden_effect = {
 			clr_country_flag = tychomancy_in_progress
+			clr_country_flag = tychomancy_picked_0
+			clr_country_flag = tychomancy_picked_1
+			clr_country_flag = tychomancy_picked_2
+			clr_country_flag = tychomancy_picked_3
 		}
 	}
 
 	option = {
-		name = flavour_maranakavi.334.d
+		name = flavour_maranakavi.334.e
 		trigger = { has_country_flag = tychomancy_picked_0 }
 		goto = tychomancy_target_0
 		hidden_effect = {
