@@ -1439,11 +1439,11 @@ esthil_missions_b3 = {
 		provinces_to_highlight = { }
 		
 		trigger = {
-			check_variable = { which = var_B54_total_gov_power value = 25000 }
+			check_variable = { which = var_B54_total_gov_power value = 100000 }
 		}
 		
 		effect = {
-			change_variable = { which = var_B54_total_gov_power value = -25000 }
+			change_variable = { which = var_B54_total_gov_power value = -100000 }
 			country_event = { id = flavor_esthil.21 days = 90 }
 		}
 	}
