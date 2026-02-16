@@ -23043,6 +23043,7 @@ estate_burghers_wheel_subjects = {
 		}
 		liberty_desire = -15
 	}
+	on_invalid = { clear_subject_gacha_effects = yes }
 }
 
 estate_church_L40_chosen_naga = {

@@ -21459,18 +21459,20 @@ create_kizynakavi_subject = {
 		subject_type = kizynakavi_subject
 		subject = $country$
 	}
-	$country$ = {
-		change_government_to_republic = yes
-		add_government_reform = kizynakavi_reform
-		set_estate_privilege = estate_burghers_wheel_subjects
-		largest_increase_of_halfling_tolerance_effect = yes
-		largest_increase_of_halfling_tolerance_effect = yes
-		apply_subject_gacha_effects = yes
-	}
-	if = {
-		limit = { $country$ = { NOT = { religion = nakavy_avo } } }
-		$country$ = { change_religion = nakavy_avo }
-		$country$ = { force_converted = yes }
+	hidden_effect = {
+		$country$ = {
+			change_government_to_republic = yes
+			add_government_reform = kizynakavi_reform
+			set_estate_privilege = estate_burghers_wheel_subjects
+			largest_increase_of_halfling_tolerance_effect = yes
+			largest_increase_of_halfling_tolerance_effect = yes
+			apply_subject_gacha_effects = yes
+		}
+		if = {
+			limit = { $country$ = { NOT = { religion = nakavy_avo } } }
+			$country$ = { change_religion = nakavy_avo }
+			$country$ = { force_converted = yes }
+		}
 	}
 }
 
@@ -21521,6 +21523,16 @@ apply_subject_gacha_effects = {
 				duration = -1
 			}
 		}
+	}
+}
+
+clear_subject_gacha_effects = {
+	every_owned_province = {
+		remove_province_modifier = gacha_zenidir_prov
+		remove_province_modifier = gacha_aguntat_fort1
+		remove_province_modifier = gacha_aguntat_fort2
+		remove_province_modifier = gacha_aguntat_fort3
+		remove_province_modifier = gacha_aguntat_fort4
 	}
 }
 

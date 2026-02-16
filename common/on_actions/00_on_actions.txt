@@ -21020,6 +21020,14 @@ on_dependency_gained = {
 			}
 		}
 	}
+
+	if = {
+		limit = {
+			has_estate_privilege = estate_mages_great_agenda
+			FROM = { NOT = { is_subject_of_type = kizynakavi_subject } }
+		}
+		FROM = { country_event = { id = flavour_maranakavi.676767 } }
+	}
 }
 # ROOT = Overlord, FROM = Minor
 on_dependency_lost = {

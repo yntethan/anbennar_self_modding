@@ -10765,7 +10765,7 @@ kizynakavi_reform = {
 	icon = "fist_in_air"
 	potential = {
 		has_reform = kizynakavi_reform
-		is_subject_of = L40
+		overlord = { has_government_attribute = heads_the_nakavi }
 	}
 
 	disallowed_trade_goods = { slaves }

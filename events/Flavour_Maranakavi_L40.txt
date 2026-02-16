@@ -692,6 +692,7 @@ country_event = {
 				add_territorial_core = L33
 			}
 		}
+		custom_tooltip = L40_amezatany_agreement_tt
 		set_country_flag = L40_amezatany_agreement_flag
 		add_government_reform = raynakavi
 		create_kizynakavi_subject = { country = L33 }
@@ -705,6 +706,10 @@ country_event = {
 					type = cb_adoption_war
 					months = 4800
 				}
+			}
+			every_subject_country = {
+				limit = { NOT = { is_subject_of_type = kizynakavi_subject } }
+				country_event = { id = flavour_maranakavi.676767 }
 			}
 		}
 	}
@@ -727,17 +732,20 @@ country_event = {
 				every_province = {
 					limit = { culture = amezatany region = fahvanosy_region }
 					add_permanent_claim = L33
-					if = {
-						limit = {
-							OR = {
-								owner = { tag = L40 }
-								owner = { is_subject_of = L40 }
+					hidden_effect = {
+						if = {
+							limit = {
+								OR = {
+									owner = { tag = L40 }
+									owner = { is_subject_of = L40 }
+								}
 							}
+							cede_province = L33
+							add_territorial_core = L33
 						}
-						cede_province = L33
-						add_territorial_core = L33
 					}
 				}
+				custom_tooltip = L40_amezatany_agreement_tt
 				set_country_flag = L40_amezatany_agreement_flag
 				add_government_reform = raynakavi
 				create_kizynakavi_subject = { country = L33 }
@@ -758,6 +766,7 @@ country_event = {
 	}
 }
 
+#Fuel to the Fire
 country_event = {
 	id = flavour_maranakavi.9
 	title = flavour_maranakavi.9.t
@@ -789,6 +798,7 @@ country_event = {
 	}
 }
 
+#A World we long to See
 country_event = {
 	id = flavour_maranakavi.10
 	title = flavour_maranakavi.10.t
@@ -809,6 +819,38 @@ country_event = {
 		trigger = { L33 = { ai = no } }
 		L33 = { override_country_name = AFAKONAKAVI }
 		anb_add_accepted_culture_or_dip_power = { culture = amezatany free = yes }
+	}
+}
+
+#The Family
+country_event = {
+	id = flavour_maranakavi.11
+	title = flavour_maranakavi.11.t
+	desc = flavour_maranakavi.11.d
+	picture = CROSSROAD_eventPicture
+	
+	is_triggered_only = yes
+
+	option = {
+		name = flavour_maranakavi.11.a
+		trigger = { ai = yes }
+		L40 = { 
+			create_kizynakavi_subject = { country = ROOT }
+			every_owned_or_subject_province = {
+				limit = { culture = mazava }
+				cede_province = ROOT
+			}
+		}
+		every_province = {
+			limit = { culture = mazava }
+			add_permanent_claim = ROOT
+		}
+	}
+
+	option = {
+		name = flavour_maranakavi.11.b
+		trigger = { ai = no }
+		break_alliance = L40
 	}
 }
 
@@ -3736,5 +3778,20 @@ province_event = {
 	option = {
 		name = flavour_maranakavi.336
 		remove_province_modifier = L40_sudden_boon
+	}
+}
+
+country_event = {
+	id = flavour_maranakavi.676767
+	title = flavour_maranakavi.676767.t
+	desc = flavour_maranakavi.676767.d
+	picture = CROSSROAD_eventPicture
+	
+	is_triggered_only = yes
+	hidden = yes
+
+	option = {
+		name = flavour_maranakavi.336
+		L40 = { create_kizynakavi_subject = { country = ROOT } }
 	}
 }

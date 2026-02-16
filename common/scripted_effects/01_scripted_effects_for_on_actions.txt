@@ -15288,6 +15288,14 @@ on_province_owner_change_effect = {
 		}
 		cede_province = event_target:overlord_consolidate_L40_2
 	}
+	if = {
+		limit = {
+			has_saved_global_event_target = mazava_consolidator
+			culture = mazava
+			OR = { owner = { tag = L40 } owner = { overlord = { tag = L40 } } }
+		}
+		cede_province = event_target:mazava_consolidator
+	}
 }
 
 on_primary_culture_changed_effect = {

@@ -346,15 +346,88 @@ maranakavi_missions_2 = {
 		position = 4
 
 		provinces_to_highlight = {
-			
+			is_capital = yes
+			owner = { primary_culture = mazava }
 		}
 
 		trigger = {
-			always = yes
+			if = {
+				limit = { any_country = { primary_culture = mazava NOT = { tag = L40 } } }
+				any_country = {
+					OR = {
+						alliance_with = ROOT
+						is_subject_of = ROOT
+					}
+					primary_culture = mazava
+				}
+			}
+			else = { any_owned_or_subject_province = { culture = mazava } }
+			if = {
+				limit = { has_dlc = "Golden Century" }
+				has_flagship = yes
+			}
+			else = {
+				navy_size_percentage = 0.9
+				num_of_heavy_ship = 5
+			}
+			NOT = { has_country_modifier = L40_angry_men }
 		}
 
 		effect = {
-			
+			custom_tooltip = L40_river_tt
+			if = {
+				limit = { any_country = { primary_culture = mazava } }
+				if = {
+					limit = { any_subject_country = { primary_culture = mazava } }
+					random_subject_country = {
+						limit = { primary_culture = mazava }
+						every_province = {
+							limit = { culture = mazava }
+							add_permanent_claim = PREV
+						}
+						hidden_effect = { 
+							save_global_event_target_as = mazava_consolidator
+							set_country_flag = mazava_consolidator_flag 
+						}
+					}
+					hidden_effect = {
+						every_owned_or_subject_province = {
+							limit = { 
+								culture = mazava
+								NOT = { owner = { has_country_flag = mazava_consolidator_flag } }
+							}
+							add_core = event_target:mazava_consolidator
+							cede_province = event_target:mazava_consolidator
+						}
+					}
+				}
+				else = {
+					random_ally = {
+						limit = { culture = mazava }
+						hidden_effect = { 
+							save_global_event_target_as = mazava_consolidator
+							set_country_flag = mazava_consolidator_flag 
+						}
+						country_event = {
+							id = flavour_maranakavi.11
+						}
+					}
+				}
+			}
+			else = {
+				every_owned_or_subject_province = {
+					limit = { culture = mazava }
+					add_core = S77
+					cede_province = S77
+				}
+				create_kizynakavi_subject = { country = S77 }
+				hidden_effect = {
+					S77 = {
+						save_global_event_target_as = mazava_consolidator
+						set_country_flag = mazava_consolidator_flag 
+					}
+				}
+			}
 		}
 	}
 
@@ -372,11 +445,21 @@ maranakavi_missions_2 = {
 		}
 
 		trigger = {
-			always = yes
+			has_cast_manipulated_fortune = yes
+			event_target:mazava_consolidator = {
+				owns_all_provinces = { culture = mazava }
+				has_opinion = {
+					who = ROOT
+					value = 200
+				}
+			}
 		}
 
 		effect = {
-			
+			add_country_modifier = {
+				name = L40_first_expedition
+				duration = 18250
+			}
 		}
 	}
 }
