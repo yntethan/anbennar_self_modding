@@ -4058,7 +4058,7 @@ bladeskeep_shaded_monument = {
 	start = 817		#Bladeskeep
 	date = 1821.1.1
 
-	time = { months = 120 }
+	time = { months = 12 }
 
 	build_cost = 0
 	can_be_moved = no
@@ -4151,7 +4151,7 @@ the_north_citadel_morgurax_monument = {
 	start = 840		#The North Citadel Morgurax
 	date = 1821.1.1
 
-	time = { months = 120 }
+	time = { months = 12 }
 
 	build_cost = 0
 	can_be_moved = yes
