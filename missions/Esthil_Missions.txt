@@ -14,7 +14,7 @@ esthil_missions_a1 = {
 		required_missions = { }
 
 		
-		provinces_to_highlight = { 
+		provinces_to_highlight = {
 			OR = {
 				province_id = 423
 				is_capital_of = A77
@@ -52,13 +52,13 @@ esthil_missions_a1 = {
 		
 		effect = {
 			# Yes, this is ugly, but it is easier to read than a single massive limit statement.
-			if = { limit = { controls = 423 } 
+			if = { limit = { controls = 423 }
 				# Nothing
 			}
-			else_if = { limit = { has_spy_network_in = { who = A77 value = 50 } } 
+			else_if = { limit = { has_spy_network_in = { who = A77 value = 50 } }
 				# Nothing
 			}
-			else_if = { limit = { has_spy_network_in = { who = A77 value = 30 } OR = { spymaster = 2 has_dip_advisor_3 = yes } } 
+			else_if = { limit = { has_spy_network_in = { who = A77 value = 30 } OR = { spymaster = 2 has_dip_advisor_3 = yes } }
 				# Nothing
 			}
 			else = {
@@ -115,7 +115,7 @@ esthil_missions_a1 = {
 		
 		effect = {
 			country_event = { id = flavor_esthil.13 }
-			# Esthil TODO just display reward here, and make the flavor event fire after completing Lichdom. 
+			# Esthil TODO just display reward here, and make the flavor event fire after completing Lichdom.
 		}
 	}
 
@@ -191,7 +191,7 @@ esthil_missions_b1 = {
 		trigger = {
 			865 = {
 				owned_by = ROOT
-				if = { limit = { has_dlc = "Leviathan" } 
+				if = { limit = { has_dlc = "Leviathan" }
 					num_of_times_expanded_infrastructure = 1
 				}
 				else = {
@@ -246,7 +246,7 @@ esthil_missions_b1 = {
 			B54_mission_necronomic_theory
 		}
 		
-		provinces_to_highlight = { 
+		provinces_to_highlight = {
 			region = inner_castanor_region
 			OR = {
 				area = nortmere_area
@@ -334,15 +334,15 @@ esthil_missions_b1 = {
 		}
 		
 		effect = {
-			lower_nath_area = { 
+			lower_nath_area = {
 				change_trade_goods = wine
 				B54_se_apply_current_deadmines_reapfields = { type = reapfields }
 			}
-			nortmere_area = { 
+			nortmere_area = {
 				change_trade_goods = grain
 				B54_se_apply_current_deadmines_reapfields = { type = reapfields }
 			}
-			if = { 
+			if = {
 				limit = {
 					OR = {
 						lower_nath_area = {
@@ -391,7 +391,7 @@ esthil_missions_c1 = {
 		position = 1
 		required_missions = { }
 		
-		provinces_to_highlight = { 
+		provinces_to_highlight = {
 			province_id = 840
 		}
 		
@@ -399,7 +399,7 @@ esthil_missions_c1 = {
 			840 = {
 				owned_by = ROOT
 				is_core = ROOT
-				if = { limit = { has_dlc = "Leviathan" } 
+				if = { limit = { has_dlc = "Leviathan" }
 					num_of_times_expanded_infrastructure = 1
 				}
 				else = {
@@ -419,8 +419,8 @@ esthil_missions_c1 = {
 		effect = {
 			if = { limit = { 840 = { NOT = { has_building = mage_tower } } }
 				add_treasury = -250
-				840 = { 
-					add_building_construction = { building = mage_tower speed = 0.5 cost = 0 } 
+				840 = {
+					add_building_construction = { building = mage_tower speed = 0.5 cost = 0 }
 					add_province_modifier = { name = B54_pmod_esthil duration = -1 }
 				}
 			}
@@ -438,7 +438,7 @@ esthil_missions_c1 = {
 			B54_mission_the_eastern_tower
 		}
 		
-		provinces_to_highlight = { 
+		provinces_to_highlight = {
 			region = inner_castanor_region
 			owner = {
 				OR = {
@@ -495,8 +495,8 @@ esthil_missions_c1 = {
 				first_effect = "set_variable = { which = var_B54_total_gov_power value = 30000 }"
 			}
 
-			hidden_effect = { 
-				country_event = { id = flavor_esthil.11 days = 90 } 
+			hidden_effect = {
+				country_event = { id = flavor_esthil.11 days = 90 }
 			}
 		}
 	}
@@ -509,7 +509,7 @@ esthil_missions_c1 = {
 			B54_mission_within_white_walls
 		}
 		
-		provinces_to_highlight = { 
+		provinces_to_highlight = {
 			OR = {
 				area = coalwoud_area
 				area = serpentsmarck_area
@@ -557,7 +557,7 @@ esthil_missions_c1 = {
 			custom_tooltip = B54_tt_deadmines_established_3
 			hidden_effect = {
 				B54_se_upgrade_deadmines_reapfields = { type = deadmines }
-				coalwoud_area = { 
+				coalwoud_area = {
 					if = { limit = { NOT = { province_with_mineable_goods = yes } }
 						random_list = {
 							1 = { change_trade_goods = iron }
@@ -567,7 +567,7 @@ esthil_missions_c1 = {
 					add_province_modifier = { name = divination_1_deposit_divination_local_mod duration = 1825 }
 					B54_se_apply_current_deadmines_reapfields = { type = deadmines }
 				}
-				serpentsmarck_area = { 
+				serpentsmarck_area = {
 					if = { limit = { NOT = { province_with_mineable_goods = yes } }
 						random_list = {
 							1 = { change_trade_goods = iron }
@@ -577,7 +577,7 @@ esthil_missions_c1 = {
 					add_province_modifier = { name = divination_1_deposit_divination_local_mod duration = 1825 }
 					B54_se_apply_current_deadmines_reapfields = { type = deadmines }
 				}
-				860 = { 
+				860 = {
 					if = { limit = { NOT = { province_with_mineable_goods = yes } }
 						random_list = {
 							1 = { change_trade_goods = iron }
@@ -733,9 +733,9 @@ esthil_missions_c1 = {
 				medirleigh_area = { type = all owned_by = ROOT }
 				themin_area = { type = all owned_by = ROOT }
 			}
-			is_estate_necromancy_level_2_minimum = yes 
+			is_estate_necromancy_level_2_minimum = yes
 			calc_true_if = {
-				all_owned_province = { 
+				all_owned_province = {
 					B54_st_has_any_reapfields = yes
 				}
 				amount = 10
@@ -889,9 +889,9 @@ esthil_missions_d1 = {
 			is_ahead_of_time_in_technology = { tech = adm }
 			is_ahead_of_time_in_technology = { tech = dip }
 			is_ahead_of_time_in_technology = { tech = mil }
-			832 = { 
+			832 = {
 				NOT = { has_construction = any }
-				if = { limit = { has_dlc = "Leviathan" } 
+				if = { limit = { has_dlc = "Leviathan" }
 					num_of_times_expanded_infrastructure = 3
 				}
 				else = {
@@ -903,9 +903,9 @@ esthil_missions_d1 = {
 		
 		effect = {
 			add_treasury = -500
-			832 = { 
-				add_province_modifier = { name = B54_pmod_castonath_academy duration = -1 } 
-				add_building_construction = { building = mage_tower speed = 0.5 cost = 0 } 
+			832 = {
+				add_province_modifier = { name = B54_pmod_castonath_academy duration = -1 }
+				add_building_construction = { building = mage_tower speed = 0.5 cost = 0 }
 			}
 		}
 	}
@@ -917,7 +917,7 @@ esthil_missions_d1 = {
 			B54_mission_the_castonath_academy
 		}
 		
-		provinces_to_highlight = { 
+		provinces_to_highlight = {
 			province_id = 832
 			NOT = { has_building = mage_tower }
 		}
@@ -983,7 +983,7 @@ esthil_missions_e1 = {
 			B54_mission_legitimize_our_rule
 		}
 		
-		provinces_to_highlight = { 
+		provinces_to_highlight = {
 			OR = {
 				AND = {
 					region = inner_castanor_region
@@ -1079,7 +1079,7 @@ esthil_missions_e1 = {
 			B54_mission_within_white_walls
 		}
 		
-		provinces_to_highlight = { 
+		provinces_to_highlight = {
 			province_id = 834
 		}
 		
@@ -1087,7 +1087,7 @@ esthil_missions_e1 = {
 			834 = {
 				owned_by = ROOT
 				is_core = ROOT
-				if = { limit = { has_dlc = "Leviathan" } 
+				if = { limit = { has_dlc = "Leviathan" }
 					num_of_times_expanded_infrastructure = 1
 				}
 				else = {
@@ -1201,7 +1201,7 @@ esthil_missions_e1 = {
 			B54_mission_inviting_claimants
 		}
 		
-		provinces_to_highlight = { 
+		provinces_to_highlight = {
 			OR = {
 				province_id = 861
 				area = clouded_wood_area
@@ -1261,7 +1261,7 @@ esthil_missions_e1 = {
 		
 		effect = {
 			custom_tooltip = B54_tt_deadmines_established_1
-			tooltip = { B54_se_apply_current_deadmines_reapfields = { type = deadmines } } 
+			tooltip = { B54_se_apply_current_deadmines_reapfields = { type = deadmines } }
 			custom_tooltip = B54_tt_deadmines_established_2
 			hidden_effect = {
 				861 = {
@@ -1273,7 +1273,7 @@ esthil_missions_e1 = {
 					}
 					B54_se_apply_current_deadmines_reapfields = { type = deadmines }
 				}
-				clouded_wood_area = { 
+				clouded_wood_area = {
 					if = { limit = { NOT = { province_with_mineable_goods = yes } }
 						random_list = {
 							1 = { change_trade_goods = iron }
@@ -1282,7 +1282,7 @@ esthil_missions_e1 = {
 					}
 					B54_se_apply_current_deadmines_reapfields = { type = deadmines }
 				}
-				nortessord_area = { 
+				nortessord_area = {
 					if = { limit = { NOT = { province_with_mineable_goods = yes } }
 						random_list = {
 							1 = { change_trade_goods = iron }
@@ -1321,11 +1321,11 @@ esthil_missions_a2 = {
 		icon = mission_burning_castle
 		position = 9
 
-		required_missions = { 
+		required_missions = {
 			B54_mission_putting_down_zealots
 		}
 		
-		provinces_to_highlight = { 
+		provinces_to_highlight = {
 			owned_by = B33
 			NOT = { OR = { controlled_by = ROOT controlled_by = REB } }
 		}
@@ -1343,22 +1343,22 @@ esthil_missions_a2 = {
 		
 		effect = {
 			custom_tooltip = B54_tt_gleam_no_more_effect
-			hidden_effect = { 
+			hidden_effect = {
 				B33 = {
-					every_owned_province = { 
-						cede_province = ROOT 
+					every_owned_province = {
+						cede_province = ROOT
 						if = { limit = { has_province_flag = B54_pflag_south_castanor_territorial_core }
 							clr_province_flag = B54_pflag_south_castanor_territorial_core
 							add_territorial_core = ROOT
 						}
 					}
-				} 
+				}
 			}
 			hidden_effect = { every_known_country = { remove_country_modifier = B54_cmod_the_gleaming_blade } }
-			817 = { 
-				destroy_great_project = { type = bladeskeep_monument } 
+			817 = {
+				destroy_great_project = { type = bladeskeep_monument }
 				change_province_name = "Shaded Keep"
-				hidden_effect = { 
+				hidden_effect = {
 					set_province_flag = B54_pflag_shaded_monument
 					rename_capital = "Shaded Keep"
 					remove_province_modifier = bladeskeep_monument_not_steward
@@ -1385,11 +1385,11 @@ esthil_missions_b2 = {
 		icon = mission_burning_man
 		position = 8
 
-		required_missions = { 
+		required_missions = {
 			B54_mission_the_practice_of_necronomics
 		}
 		
-		provinces_to_highlight = { 
+		provinces_to_highlight = {
 			owned_by = B02
 			NOT = { OR = { controlled_by = ROOT controlled_by = REB } }
 		}
@@ -1403,16 +1403,16 @@ esthil_missions_b2 = {
 		
 		effect = {
 			custom_tooltip = B54_tt_annex_corintar
-			hidden_effect = { 
-				B02 = { 
-					every_owned_province = { 
-						cede_province = ROOT 
+			hidden_effect = {
+				B02 = {
+					every_owned_province = {
+						cede_province = ROOT
 						if = { limit = { has_province_flag = B54_pflag_south_castanor_territorial_core }
 							clr_province_flag = B54_pflag_south_castanor_territorial_core
 							add_territorial_core = ROOT
 						}
-					} 
-				} 
+					}
+				}
 			}
 		}
 	}
@@ -1432,7 +1432,7 @@ esthil_missions_b3 = {
 		icon = mission_necromancy
 		position = 9
 
-		required_missions = { 
+		required_missions = {
 			B54_mission_the_traitors_due
 		}
 		
@@ -1463,7 +1463,7 @@ esthil_missions_b4 = {
 		icon = mission_burning_parthenon
 		position = 10
 
-		required_missions = { 
+		required_missions = {
 			B54_mission_gleam_no_more
 			B54_mission_zaamalot
 			B54_mission_morgurax
@@ -1498,7 +1498,7 @@ esthil_missions_c2 = {
 		icon = mission_murder
 		position = 8
 
-		required_missions = { 
+		required_missions = {
 			B54_mission_the_practice_of_necronomics
 		}
 		
@@ -1521,22 +1521,22 @@ esthil_missions_c2 = {
 		icon = mission_ghost_town
 		position = 9
 
-		required_missions = { 
+		required_missions = {
 			B54_mission_the_traitors_due
 		}
 		
 		provinces_to_highlight = { }
 		
 		trigger = {
-			840 = { 
-				development = 40 
+			840 = {
+				development = 40
 				has_great_project = { type = the_north_citadel tier = 3 }
 			}
 		}
 		
 		effect = {
-			840 = { 
-				destroy_great_project = { type = the_north_citadel } 
+			840 = {
+				destroy_great_project = { type = the_north_citadel }
 				hidden_effect = { set_province_flag = B54_pflag_morgurax_monument save_global_event_target_as = B54_global_et_morgurax_location }
 				custom_tooltip = B54_tt_newline	
 				add_great_project = { type = the_north_citadel_morgurax_monument instant = yes }
@@ -1550,12 +1550,12 @@ esthil_missions_c2 = {
 		icon = mission_destroyed_city
 		position = 11
 
-		required_missions = { 
+		required_missions = {
 			B54_mission_rule_from_the_skies
 			B54_mission_inner_circle_everliving
 		}
 		
-		provinces_to_highlight = { 
+		provinces_to_highlight = {
 			NOT = { owned_by = ROOT }
 			province_group = escann_proper
 		}
@@ -1584,18 +1584,18 @@ esthil_missions_d2 = {
 		icon = mission_well_of_majesty
 		position = 9
 
-		required_missions = { 
+		required_missions = {
 			B54_mission_the_traitors_due
 		}
 		
-		provinces_to_highlight = { 
+		provinces_to_highlight = {
 			owned_by = ROOT
 			NOT = { B54_st_has_or_is_adjacent_to_mage_tower = yes }
 		}
 		
 		trigger = {
 			calc_true_if = {
-				all_owned_province = { 
+				all_owned_province = {
 					B54_st_has_or_is_adjacent_to_mage_tower = yes
 				}
 				amount = 100
@@ -1615,11 +1615,11 @@ esthil_missions_d2 = {
 		icon = mission_magy
 		position = 10
 
-		required_missions = { 
+		required_missions = {
 			B54_mission_let_the_drowned_serve
 		}
 		
-		provinces_to_highlight = { 
+		provinces_to_highlight = {
 			province_id = 817
 		}
 		
