@@ -21957,28 +21957,28 @@ B54_se_move_morgurax_to_province = {
 	# Could be optimized, but will be called rarely enough that I'm not going to bother. :P
 	custom_tooltip = B54_tt_morgurax_relocation_cost
 	if = { limit = { NOT = { province_distance = { who = event_target:B54_global_et_morgurax_location distance = 25 } } }
-		change_mana = { amount = -5 }
+		FROM = { change_mana = { amount = -5 } }
 	}
 	else_if = { limit = { NOT = { province_distance = { who = event_target:B54_global_et_morgurax_location distance = 50 } } }
-		change_mana = { amount = -10 }
+		FROM = { change_mana = { amount = -10 } }
 	}
 	else_if = { limit = { NOT = { province_distance = { who = event_target:B54_global_et_morgurax_location distance = 75 } } }
-		change_mana = { amount = -15 }
+		FROM = { change_mana = { amount = -15 } }
 	}
 	else_if = { limit = { NOT = { province_distance = { who = event_target:B54_global_et_morgurax_location distance = 100 } } }
-		change_mana = { amount = -20 }
+		FROM = { change_mana = { amount = -20 } }
 	}
 	else_if = { limit = { NOT = { province_distance = { who = event_target:B54_global_et_morgurax_location distance = 125 } } }
-		change_mana = { amount = -25 }
+		FROM = { change_mana = { amount = -25 } }
 	}
 	else_if = { limit = { NOT = { province_distance = { who = event_target:B54_global_et_morgurax_location distance = 150 } } }
-		change_mana = { amount = -30 }
+		FROM = { change_mana = { amount = -30 } }
 	}
 	else_if = { limit = { NOT = { province_distance = { who = event_target:B54_global_et_morgurax_location distance = 175 } } }
-		change_mana = { amount = -35 }
+		FROM = { change_mana = { amount = -35 } }
 	}
 	else_if = { limit = { NOT = { province_distance = { who = event_target:B54_global_et_morgurax_location distance = 200 } } }
-		change_mana = { amount = -40 }
+		FROM = { change_mana = { amount = -40 } }
 	}
 
 	# Cooldown modifier.
