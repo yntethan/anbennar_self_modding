@@ -9,6 +9,7 @@ vyzemby_1 = {
 		has_unique_vyzemby_mt = no
 		NOT = { tag = S71 } #move this to the trigger once the MT is done
 		is_colonial_nation = no
+		NOT = { tag = S90 } #halfing umbral covenant
 	}
 	has_country_shield = yes
 	
@@ -295,6 +296,7 @@ vyzemby_2 = {
 		has_unique_vyzemby_mt = no
 		NOT = { tag = S71 } #move this to the trigger once the MT is done
 		is_colonial_nation = no
+		NOT = { tag = S90 } #halfing umbral covenant
 	}
 	has_country_shield = yes
 	
@@ -671,6 +673,7 @@ vyzemby_4 = {
 		has_unique_vyzemby_mt = no
 		NOT = { tag = S71 } #move this to the trigger once the MT is done
 		is_colonial_nation = no
+		NOT = { tag = S90 } #halfing umbral covenant
 	}
 	has_country_shield = yes
 	
@@ -824,6 +827,7 @@ vyzemby_5 = {
 		has_unique_vyzemby_mt = no
 		NOT = { tag = S71 } #move this to the trigger once the MT is done
 		is_colonial_nation = no
+		NOT = { tag = S90 } #halfing umbral covenant
 	}
 	has_country_shield = yes
 	
@@ -1132,6 +1136,7 @@ vyzemby_6 = {
 		has_unique_vyzemby_mt = no
 		NOT = { tag = S71 } #move this to the trigger once the MT is done
 		is_colonial_nation = no
+		NOT = { tag = S90 } #halfing umbral covenant
 	}
 	has_country_shield = yes
 	
@@ -1283,6 +1288,7 @@ vyzemby_7 = {
 		has_unique_vyzemby_mt = no
 		NOT = { tag = S71 } #move this to the trigger once the MT is done
 		is_colonial_nation = no
+		NOT = { tag = S90 } #halfing umbral covenant
 	}
 	has_country_shield = yes
 	
@@ -1335,6 +1341,7 @@ vyzemby_8 = {
 		has_unique_vyzemby_mt = no
 		NOT = { tag = S71 } #move this to the trigger once the MT is done
 		is_colonial_nation = no
+		NOT = { tag = S90 } #halfing umbral covenant
 	}
 	has_country_shield = yes
 	
@@ -1395,6 +1402,7 @@ vyzemby_9 = {
 		has_unique_vyzemby_mt = no
 		NOT = { tag = S71 } #move this to the trigger once the MT is done
 		is_colonial_nation = no
+		NOT = { tag = S90 } #halfing umbral covenant
 	}
 	has_country_shield = yes
 	
