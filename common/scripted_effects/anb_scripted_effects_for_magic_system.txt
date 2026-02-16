@@ -2507,7 +2507,10 @@ increase_heir_witch_king_points = {
 	increase_type_witch_king_points_$size$ = { type = heir }
 }
 increase_estate_witch_king_points = {
-	increase_type_witch_king_points_$size$ = { type = country }
+	if = {
+		limit = { NOT = { has_country_flag = cannot_change_estate_infamy_flag } }
+		increase_type_witch_king_points_$size$ = { type = country }
+	}
 }
 decrease_ruler_witch_king_points = {
 	decrease_type_witch_king_points_$size$ = { type = ruler }
@@ -2520,7 +2523,10 @@ decrease_heir_witch_king_points = {
 	decrease_type_witch_king_points_$size$ = { type = heir }
 }
 decrease_estate_witch_king_points = {
-	decrease_type_witch_king_points_$size$ = { type = country }
+	if = {
+		limit = { NOT = { has_country_flag = cannot_change_estate_infamy_flag } }
+		decrease_type_witch_king_points_$size$ = { type = country }
+	}
 }
 
 increase_witch_king_points_based_on_advancement = {

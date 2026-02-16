@@ -4730,6 +4730,17 @@ custom_spell_vyzemby_maranakavi_5_trigger = {
 
 divination_2_vyzemby_maranakavi_5_trigger = {
 	is_overall_divination_level_2_minimum = yes
+	custom_trigger_tooltip = {
+		tooltip = tychomancy_not_active_tt
+		NOT = { has_country_flag = tychomancy_in_progress }
+	}
+	custom_trigger_tooltip = {
+		tooltip = tychomancy_possible_tt
+		OR = {
+			any_subject_country = { NOT = { has_country_modifier = L40_tychomancy_cd } }
+			any_ally = { NOT = { has_country_modifier = L40_tychomancy_cd } }
+		}
+	}
 	[[player]
 		has_mana_to_cast_magical_tradition_spell = {
 			school = divination

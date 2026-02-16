@@ -478,6 +478,12 @@ unlock_gacha_region = {
 				name = unlocked_shadowswamp_gacha
 				duration = -1
 			}
+			custom_tooltip = komina_hint_tt
+			hidden_effect = {
+				country_event = {
+					id = flavour_maranakavi.677737
+				}
+			}
 		}
 	}
 	else_if = {

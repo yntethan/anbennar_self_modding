@@ -22977,7 +22977,7 @@ estate_church_disobedience_of_the_neoksamaji = {
 }
 
 estate_burghers_ananena_calling = {
-	icon = privilege_ananena_calling
+	icon = privilege_wolf
 	loyalty = 0.1
 	is_valid = { has_estate_privilege = estate_burghers_ananena_calling }
 	can_revoke = { NOT = { tag = L40 } }
@@ -23008,7 +23008,7 @@ estate_adventurers_freedom_first = {
 }
 
 estate_burghers_wheel_subjects = {
-	icon = privilege_ananena_calling
+	icon = privilege_wolf
 	is_valid = { overlord = { has_government_attribute = heads_the_nakavi } }
 	can_revoke = { always = no }
 	benefits = {
@@ -23149,6 +23149,77 @@ estate_church_L40_chosen_naga = {
 		modifier = {
 			min_autonomy_in_territories = -0.1
 			reduced_liberty_desire = -0.1
+		}
+	}
+}
+
+estate_mages_outsourced_necromancy = {
+	icon = privilege_patrons_of_the_lodges
+	is_valid = { has_estate_privilege = estate_mages_outsourced_necromancy }
+	can_revoke = { always = no }
+	benefits = {
+		mages_privilege_slots = 1
+	}
+	conditional_modifier = {
+		trigger = {
+			reverse_has_opinion = {
+				who = S70
+				value = 50
+			}
+			NOT = {
+				reverse_has_opinion = {
+					who = S70
+					value = 100
+				}
+			}
+		}
+		modifier = {
+			mages_estate_experience_mod = 0.05
+		}
+	}
+	conditional_modifier = {
+		trigger = {
+			reverse_has_opinion = {
+				who = S70
+				value = 100
+			}
+			NOT = {
+				reverse_has_opinion = {
+					who = S70
+					value = 150
+				}
+			}
+		}
+		modifier = {
+			mages_estate_experience_mod = 0.1
+		}
+	}
+	conditional_modifier = {
+		trigger = {
+			reverse_has_opinion = {
+				who = S70
+				value = 150
+			}
+			NOT = {
+				reverse_has_opinion = {
+					who = S70
+					value = 200
+				}
+			}
+		}
+		modifier = {
+			mages_estate_experience_mod = 0.15
+		}
+	}
+	conditional_modifier = {
+		trigger = {
+			reverse_has_opinion = {
+				who = S70
+				value = 200
+			}
+		}
+		modifier = {
+			mages_estate_experience_mod = 0.2
 		}
 	}
 }

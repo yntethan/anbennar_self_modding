@@ -3513,11 +3513,31 @@ tychomancy_blight = {
 			}
 		}
 		cede_province = ROOT
+		ROOT = { add_adm_power = -50 }
+		add_territorial_core = ROOT
 		random_list = {
 			3 = {
 				add_province_modifier = {
 					name = L40_sudden_boon
 					duration = -1
+				}
+				hidden_effect = {
+					random_list = {
+						3 = {
+							province_event = {
+								id = flavour_maranakavi.335
+								days = 1825
+								random = 16425
+							}
+						}
+						1 = {
+							province_event = {
+								id = flavour_maranakavi.336
+								days = 1825
+								random = 16425
+							}
+						}
+					}
 				}
 			}
 			1 = {

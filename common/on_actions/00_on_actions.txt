@@ -5495,6 +5495,7 @@ on_new_term_election = {
 		flavour_maranakavi.6777223
 		flavour_maranakavi.6777322 #RogierTrystan
 		flavour_maranakavi.6777323
+		flavour_maranakavi.6777381 #Komina
 	}
 }
 
@@ -5590,6 +5591,7 @@ on_death_election = {
 		flavour_maranakavi.6777223
 		flavour_maranakavi.6777322 #RogierTrystan
 		flavour_maranakavi.6777323
+		flavour_maranakavi.6777381 #Komina
 	}
 }
 

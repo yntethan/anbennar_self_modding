@@ -10835,6 +10835,7 @@ gacha_kizynakavi_reform = {
 
 	valid_for_nation_designer = yes
 	lock_level_when_selected = yes
+	republican_name = no 
 
 	modifiers = {
 		global_institution_spread = 0.33

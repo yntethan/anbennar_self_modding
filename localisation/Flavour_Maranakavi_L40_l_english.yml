@@ -524,6 +524,11 @@
  flavour_maranakavi.677737.d:0 "UNLOCK GACHA"
  flavour_maranakavi.677737.a:0 "UNLOCK GACHA"
  LegendAmilak_tt:0 "Barraging a province will give it §R20§! devastation and increase the siege progress by §G2§!.\n\nAll §YMaranakavi§!-specific events involving lightning will grant §G25§! of each monarch point and §M10§! Mana."
+ flavour_maranakavi.677738.t:0 "UNLOCK GACHA" #Komina
+ flavour_maranakavi.677738.d:0 "UNLOCK GACHA"
+ flavour_maranakavi.677738.a:0 "UNLOCK GACHA"
+ LegendKomina_tt:0 "§YShadow Swamp First§! will field candidates in §YMaranakavi§!'s elections. Occasionally, they'll even win!\n\n§YKomina§! will assist us in purifying the §YShadowroot Matriarch§!. In return, we will allow her and those loyal to her to resume §Ystewardship over the Shadow Swamp§!."
+ KOMINAKAVI:0 "Kominakavi"
  flavour_maranakavi.6777341.t:0 "UNLOCK ACCESS TO AAKHET GACHA"
  flavour_maranakavi.6777341.d:0 "UNLOCK ACCESS TO AAKHET GACHA"
  flavour_maranakavi.6777341.a:0 "UNLOCK ACCESS TO AAKHET GACHA"
@@ -563,5 +568,22 @@
  subject_luckily_stole_from_us:0 "Got Lucky"
  L40_mysterious_blight:0 "Mysterious Blight"
  desc_L40_mysterious_blight:0 "Unfortunate disasters have befallen provinces producing this trade good. It will take some time for them to recover!"
- L40_sudden_boon:0 "A Sudden Boon"
- desc_L40_sudden_boon:0 "Where other provinces failed to produce, this one flourished! How lucky!"
+ L40_sudden_boon:0 "A Sudden Boon!"
+ desc_L40_sudden_boon:0 "Where other provinces failed, this one flourished! How lucky!"
+ L40_tychomancy_cd:0 "Recently Scried"
+ desc_L40_tychomancy_cd:0 "A province formerly owned by this country has been recently scried by Maranakavi!"
+ tychomancy_not_active_tt:0 "Tychomancy is not in progress."
+ L40_permanent_boon:0 "Lasting Luck"
+ desc_L40_permanent_boon:0 "Fortune is on our side! This province has been blessed with unusually good conditions to continue producing its goods."
+ flavour_maranakavi.333.t:0 "Fortune Favours The Bold!" #Tychomancy pick province
+ flavour_maranakavi.333.d:0 "Fortune Favours The Bold!"
+ flavour_maranakavi.333.a:0 "Fortune Favours The Bold!"
+ flavour_maranakavi.334.t:0 "A Spell Of Bad Luck" #Tychomancy blight province
+ flavour_maranakavi.334.d:0 "A Spell Of Bad Luck"
+ flavour_maranakavi.334.a:0 "A Spell Of Bad Luck"
+ flavour_maranakavi.335.t:0 "Positive-Sum Game" #Tychomancy very successful!
+ flavour_maranakavi.335.d:0 "Positive-Sum Game"
+ flavour_maranakavi.335.a:0 "Positive-Sum Game"
+ flavour_maranakavi.336.t:0 "Zero-Sum Game" #Tychomancy over...
+ flavour_maranakavi.336.d:0 "Zero-Sum Game"
+ flavour_maranakavi.336.a:0 "Zero-Sum Game"
