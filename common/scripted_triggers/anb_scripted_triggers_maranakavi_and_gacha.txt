@@ -100,13 +100,11 @@ has_unlocked_gacha_region = { #province
 	}
 	else_if = {
 		limit = {
-			OR = {
-				AND = {
-					superregion = western_cannor_superregion
-					NOT = { region = dragon_coast_region }
-					NOT = { region = forlorn_vale_region }
-					NOT = { region = alenic_frontier_region }
-				}
+			AND = {
+				superregion = western_cannor_superregion
+				NOT = { region = dragon_coast_region }
+				NOT = { region = forlorn_vale_region }
+				NOT = { region = alenic_frontier_region }
 			}
 		}
 		owner = { has_country_modifier = unlocked_anbennar_gacha }

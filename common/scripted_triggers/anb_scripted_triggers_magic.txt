@@ -2036,6 +2036,10 @@ has_mana = { #faster to write
 	check_variable = { which = currentMana value = $amount$ }
 }
 
+has_max_mana = {
+	check_variable = { which = currentMana which = mages_mana_capacity_val }
+}
+
 #Keep in sync with 'has_mana_to_cast_magical_tradition_spell'
 has_mana_to_cast_spell = {
 

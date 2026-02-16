@@ -8748,11 +8748,13 @@ on_yearly_pulse = {
 		flavour_endhuvi.100 #Endhuvi yearly check
 		bulwar_flavour.158 #The death of Arantir Birzartanzuir
 
-		flavour_maranakavi.3
+		flavour_maranakavi.3 #Maranakavi
 		flavour_maranakavi.1000
 		flavour_maranakavi.1001
 		flavour_maranakavi.6777221
 		flavour_maranakavi.6777321
+		flavour_maranakavi.777311
+		flavour_maranakavi.777312
 	}
 	if = {
 		limit = { tag = R62 }
@@ -22406,6 +22408,8 @@ on_country_released = {
 		add_government_reform = kizynakavi_reform
 		set_estate_privilege = estate_burghers_wheel_subjects
 		apply_subject_gacha_effects = yes
+		largest_increase_of_halfling_tolerance_effect = yes
+		largest_increase_of_halfling_tolerance_effect = yes
 		if = {
 			limit = { NOT = { religion = nakavy_avo } }
 			FROM = { set_country_flag = force_converted }

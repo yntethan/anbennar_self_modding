@@ -55,10 +55,6 @@ L40_three_greats = {
 	liberty_desire_from_subject_development = -0.25
 	global_missionary_strength = 0.01
 }
-L40_freedom_first = {
-	liberty_desire_from_subject_development = -0.25
-	global_missionary_strength = 0.01
-}
 L40_angry_men = {
 	reform_progress_growth = -0.5
 }
@@ -332,10 +328,68 @@ L40_sudden_boon = {
 	trade_goods_size_modifier = 0.1
 }
 subject_luckily_stole_from_us = {
-	liberty_desire = -10
+	liberty_desire = 10
 }
 L40_tychomancy_cd = {
 }
 L40_permanent_boon = {
 	trade_goods_size_modifier = 0.15
+}
+L40_the_great_project = {
+	mages_influence_modifier = 0.1
+	mages_loyalty_modifier = 0.1
+}
+L40_clearing_old_infrastructure = {
+	build_cost = -0.1
+	development_cost = 0.05
+}
+L40_chopping_down_trees = {
+	development_cost = -0.1
+	build_cost = 0.05
+}
+L40_body_horror = {
+	global_unrest = 1
+	manpower_recovery_speed = -0.05
+	transmutation_experience_mod = 0.1
+	harsh_treatment_cost = -0.1
+}
+L40_puppetry = {
+	global_unrest = -1
+	transmutation_experience_mod = -0.05
+	global_tax_modifier = -0.1
+}
+L40_gambler_culture = {
+	global_unrest = 1
+	liberty_desire = 5
+}
+L40_constant_storms = {
+	local_monthly_devastation = 0.3
+}
+L40_mages_hated = {
+	mages_influence_modifier = -0.1
+}
+L40_mages_despised = {
+	mages_influence_modifier = -0.3
+}
+L40_halfling_stormwatcher_trade = {
+	province_trade_power_value = 2
+}
+L40_halfling_stormwatcher_unrest = {
+	local_unrest = -1
+}
+L40_amateur_storm_harvesting = {
+	mages_mana_regen = 0.2
+	manpower_recovery_speed = -0.05
+}
+L40_lightning_workshops = {
+	production_efficiency = 0.1
+}
+L40_lightning_ships = {
+	global_trade_power = 0.1
+}
+L40_lightning_armies = {
+	land_morale = 0.05
+}
+L40_extra_lucky = {
+	candidate_random_bonus = 1
 }

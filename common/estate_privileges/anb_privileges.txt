@@ -23223,3 +23223,24 @@ estate_mages_outsourced_necromancy = {
 		}
 	}
 }
+
+estate_mages_song_of_storms = {
+	icon = privilege_morale_damage
+	is_valid = { at_least_magic_project_level = { project = gacha_project_1 level = 3 } }
+	can_revoke = { always = no }
+	on_granted = { 
+		custom_tooltip = L40_song_of_storms_tt
+		hidden_effect = {
+			country_event = {
+				id = flavour_maranakavi.71
+			}
+			country_event = {
+				id = flavour_maranakavi.77735
+			}
+			country_event = {
+				id = flavour_maranakavi.777351
+				days = 3650
+			}
+		} 
+	}
+}

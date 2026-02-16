@@ -2927,11 +2927,22 @@ custom_button = {
 		owned_by = FROM
 		FROM = { at_least_magic_project_level = { project = gacha_project_1 level = 2 } }
 		has_unlocked_gacha_region = no
+		has_potential_gacha_region = yes
 	}
 	trigger = {
 		has_building = mage_tower
 		development = 20
 		FROM = { has_mana = { amount = 10 } }
+		if = {
+			limit = { 
+				superregion = western_cannor_superregion
+				NOT = { province_id = 8 }
+			}
+			custom_trigger_tooltip = {
+				tooltip = anbennar_gacha_must_be_anbenncost_tt
+				always = no
+			}
+		}
 	}
 	effect = {
 		FROM = { change_mana = { amount = -10 } }

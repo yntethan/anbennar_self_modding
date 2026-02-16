@@ -74,6 +74,7 @@ marketplace = {
 
 		gronstunad_building_authority_effect = { value = 1 }
 		sponsored_adventurers_building_reform_effect = { value = 5 type = trade }
+		gacha_halfling_stormwatchers_effect = yes
 	}
 	on_destroyed = {
 		remove_development_from_building = {
@@ -95,6 +96,8 @@ marketplace = {
 				remove_province_modifier = U10_affluent_reclaimation
 			}
 		}
+		remove_province_modifier = L40_halfling_stormwatcher_trade
+		remove_province_modifier = L40_halfling_stormwatcher_unrest
 	}
 
 	on_construction_started = {  #Fires when you start the construction,  ROOT - Province FROM - Country that started 1.35
@@ -1962,6 +1965,7 @@ trade_depot = {
 				}
 			}
 		}
+		gacha_halfling_stormwatchers_effect = yes
 	}
 	on_destroyed = {
 		remove_development_from_building = {
@@ -1983,6 +1987,8 @@ trade_depot = {
 				remove_province_modifier = U10_affluent_reclaimation
 			}
 		}
+		remove_province_modifier = L40_halfling_stormwatcher_trade
+		remove_province_modifier = L40_halfling_stormwatcher_unrest
 	}
 	on_obsolete = {
 		gronstunad_building_authority_effect = { value = -3 }
@@ -2512,6 +2518,7 @@ stock_exchange = {
 				}
 			}
 		}
+		gacha_halfling_stormwatchers_effect = yes
 	}
 	on_destroyed = {
 		remove_development_from_building = {
@@ -2533,6 +2540,8 @@ stock_exchange = {
 				remove_province_modifier = U10_affluent_reclaimation
 			}
 		}
+		remove_province_modifier = L40_halfling_stormwatcher_trade
+		remove_province_modifier = L40_halfling_stormwatcher_unrest
 	}
 	on_obsolete = {
 	}

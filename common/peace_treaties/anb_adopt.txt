@@ -60,6 +60,8 @@ po_adopt = {
 			change_government_to_republic = yes
 			add_government_reform = kizynakavi_reform
 			set_estate_privilege = estate_burghers_wheel_subjects
+			largest_increase_of_halfling_tolerance_effect = yes
+			largest_increase_of_halfling_tolerance_effect = yes
 			apply_subject_gacha_effects = yes
 		}
 		if = {
