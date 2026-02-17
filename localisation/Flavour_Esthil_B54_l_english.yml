@@ -554,6 +554,7 @@
 
  B54_tt_rider_of_zaamalot: "Turning §YVarina§! into a War Wizard will give her a trait giving §G+20%§! Morale Damage, as well as providing 1 additional point of Shock and Siege."
 
+ B54_tt_morgurax_moveable: "This monument can be moved using the §YRelocate Morgurax§! province button."
  B54_tt_no_castanor: "\nCompleting this mission will §Rprevent§! us from §YReviving Castan's Empire§!."
 
  # Privileges
@@ -689,8 +690,8 @@
 
  B54_tt_morgurax_relocation_cost: "Relocating §YMorgurax§! costs 5 mana per 25 units of distance to the target location, and can only be moved to provinces within 200 units of distance."
  B54_tt_morgurax_range_1: "This modifier will also be applied to all owned provinces adjacent to [Root.GetName]."
- B54_tt_morgurax_range_2: "This modifier will also be applied to all owned provinces within two provinces of [Root.GetName]."
- B54_tt_morgurax_range_3: "This modifier will also be applied to all owned provinces within three provinces of [Root.GetName]."
+ B54_tt_morgurax_range_2: "This modifier will also be applied to all owned provinces up to two provinces away from [Root.GetName]."
+ B54_tt_morgurax_range_3: "This modifier will also be applied to all owned provinces up to three provinces away from [Root.GetName]."
 
  B54_tt_move_morgurax: "Move §YMorgurax§!!"
 

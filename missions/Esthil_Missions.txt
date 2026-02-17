@@ -1541,6 +1541,7 @@ esthil_missions_c2 = {
 				custom_tooltip = B54_tt_newline	
 				add_great_project = { type = the_north_citadel_morgurax_monument instant = yes }
 			}
+			custom_tooltip = B54_tt_morgurax_moveable
 			set_country_flag = cannot_form_castanor
 			custom_tooltip = B54_tt_no_castanor
 		}
