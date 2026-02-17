@@ -1,0 +1,17 @@
+#Designed and coded by: Pivert08
+
+namespace = kooras_events
+
+country_event = {
+	id = kooras_events.1 #Resettling the Interior
+	title = kooras_events.1.t
+	desc = kooras_events.1.d
+	picture = SCOTTISH_MERCENARIES_eventPicture
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = kooras_events.1.a
+	}
+}

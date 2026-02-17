@@ -1,0 +1,492 @@
+#Designed and coded by: Pivert08
+
+kooras_1 = {
+	slot = 1
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = { 
+		OR = {
+			tag = G44
+			tag = U29
+			tag = G03
+			tag = U28
+		}
+	}
+
+	kooras_tag_specific_mission_2 = {
+		icon = per_sword_of_our_faith
+		position = 2
+		required_missions = {
+			kooras_tag_specific_mission_1
+		}
+
+		trigger = {
+	
+		}
+
+		effect = { 
+
+		}
+	}
+
+	kooras_upon_the_ruins = {
+		icon = per_sword_of_our_faith
+		position = 5
+		required_missions = {
+			kooras_unite_the_tribes
+		}
+
+		trigger = {
+			native_three_sisters_field = 1
+			tribal_development = 6
+			manpower = 2
+		}
+
+		effect = { 
+			country_event = {
+				id = kooras_events.1
+			}
+		}
+	}
+
+	kooras_settling_the_interior = {
+		icon = per_sword_of_our_faith
+		position = 6
+		required_missions = {
+			kooras_upon_the_ruins
+		}
+
+		trigger = {
+			tribal_development = 9
+			calc_true_if = {
+				all_owned_or_subject_province = {
+					has_building = native_irrigation
+				}
+				amount = 3
+			}
+		}
+
+		effect = { 
+
+		}
+	}
+}
+
+kooras_2 = {
+	slot = 2
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = { 
+		OR = {
+			tag = G44
+			tag = U29
+			tag = G03
+			tag = U28
+		}
+	}
+
+	kooras_tag_specific_mission_1 = {
+		icon = per_sword_of_our_faith
+		position = 1
+
+		trigger = {
+	
+		}
+
+		effect = { 
+
+		}
+	}
+
+	kooras_tag_specific_mission_3 = {
+		icon = per_sword_of_our_faith
+		position = 2
+		required_missions = {
+			kooras_tag_specific_mission_1
+		}
+
+		trigger = {
+	
+		}
+
+		effect = { 
+
+		}
+	}
+
+	kooras_tag_specific_mission_4 = {
+		icon = per_sword_of_our_faith
+		position = 3
+		required_missions = {
+			kooras_tag_specific_mission_2
+			kooras_tag_specific_mission_3
+		}
+
+		trigger = {
+	
+		}
+
+		effect = { 
+
+		}
+	}
+
+	kooras_our_former_brothers = {
+		icon = per_sword_of_our_faith
+		position = 7
+		required_missions = {
+			kooras_settling_the_interior
+			kooras_proclaim_the_federation
+		}
+
+		trigger = {
+	
+		}
+
+		effect = { 
+
+		}
+	}
+
+	kooras_largest_in_haraf = {
+		icon = per_sword_of_our_faith
+		position = 8
+		required_missions = {
+			kooras_our_former_brothers
+		}
+
+		trigger = {
+	
+		}
+
+		effect = { 
+
+		}
+	}
+
+	kooras_what_they_call_artifice = {
+		icon = per_sword_of_our_faith
+		position = 10
+		required_missions = {
+			kooras_the_arrival
+		}
+
+		trigger = {
+	
+		}
+
+		effect = { 
+
+		}
+	}
+}
+
+kooras_3 = {
+	slot = 3
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = { 
+		OR = {
+			tag = G44
+			tag = U29
+			tag = G03
+			tag = U28
+		}
+	}
+
+	kooras_unite_the_tribes = {
+		icon = per_sword_of_our_faith
+		position = 4
+		required_missions = {
+			kooras_tag_specific_mission_4
+			kooras_gather_the_tribe
+		}
+
+		trigger = {
+	
+		}
+
+		effect = { 
+
+		}
+	}
+
+	kooras_making_amends = {
+		icon = per_sword_of_our_faith
+		position = 5
+		required_missions = {
+			kooras_unite_the_tribes
+		}
+
+		trigger = {
+	
+		}
+
+		effect = { 
+
+		}
+	}
+
+	kooras_proclaim_the_federation = {
+		icon = per_sword_of_our_faith
+		position = 6
+		required_missions = {
+			kooras_upon_the_ruins
+			kooras_making_amends
+		}
+
+		trigger = {
+	
+		}
+
+		effect = { 
+
+		}
+	}
+
+	kooras_singers_of_the_grass = {
+		icon = per_sword_of_our_faith
+		position = 7
+		required_missions = {
+			kooras_proclaim_the_federation
+		}
+
+		trigger = {
+	
+		}
+
+		effect = { 
+
+		}
+	}
+
+	kooras_army_of_all_kooras = {
+		icon = per_sword_of_our_faith
+		position = 8
+		required_missions = {
+			kooras_singers_of_the_grass
+			kooras_city_of_brothers
+			kooras_in_honor_of_kseldos
+		}
+
+		trigger = {
+	
+		}
+
+		effect = { 
+
+		}
+	}
+
+	kooras_the_arrival = {
+		icon = per_sword_of_our_faith
+		position = 9
+		required_missions = {
+			kooras_largest_in_haraf
+			kooras_army_of_all_kooras
+			kooras_the_water_arts
+		}
+
+		trigger = {
+	
+		}
+
+		effect = { 
+
+		}
+	}
+
+	kooras_sister_cities = {
+		icon = per_sword_of_our_faith
+		position = 10
+		required_missions = {
+			kooras_the_arrival
+			kooras_the_torn_land
+		}
+
+		trigger = {
+	
+		}
+
+		effect = { 
+
+		}
+	}
+
+	kooras_age_of_jaakaiin = {
+		icon = per_sword_of_our_faith
+		position = 11
+		required_missions = {
+			kooras_what_they_call_artifice
+			kooras_sister_cities
+		}
+
+		trigger = {
+	
+		}
+
+		effect = { 
+
+		}
+	}
+}
+
+kooras_4 = {
+	slot = 4
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = { 
+		OR = {
+			tag = G44
+			tag = U29
+			tag = G03
+			tag = U28
+		}
+	}
+
+	kooras_blood_wars = {
+		icon = per_sword_of_our_faith
+		position = 1
+
+		trigger = {
+	
+		}
+
+		effect = { 
+
+		}
+	}
+
+	kooras_gather_the_tribe = {
+		icon = per_sword_of_our_faith
+		position = 3
+		required_missions = {
+			kooras_blood_wars
+		}
+
+		trigger = {
+	
+		}
+
+		effect = { 
+
+		}
+	}
+
+	kooras_city_of_brothers = {
+		icon = per_sword_of_our_faith
+		position = 7
+		required_missions = {
+			kooras_proclaim_the_federation
+		}
+
+		trigger = {
+	
+		}
+
+		effect = { 
+
+		}
+	}
+
+	kooras_the_water_arts = {
+		icon = per_sword_of_our_faith
+		position = 8
+		required_missions = {
+			kooras_city_of_brothers
+			kooras_in_honor_of_kseldos
+		}
+
+		trigger = {
+	
+		}
+
+		effect = { 
+
+		}
+	}
+
+	kooras_the_torn_land = {
+		icon = per_sword_of_our_faith
+		position = 9
+		required_missions = {
+			kooras_the_water_arts
+		}
+
+		trigger = {
+	
+		}
+
+		effect = { 
+
+		}
+	}
+}
+
+kooras_5 = {
+	slot = 5
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = { 
+		OR = {
+			tag = G44
+			tag = U29
+			tag = G03
+			tag = U28
+		}
+	}
+
+	kooras_across_the_waterworld = {
+		icon = per_sword_of_our_faith
+		position = 5
+		required_missions = {
+			kooras_unite_the_tribes
+		}
+
+		trigger = {
+	
+		}
+
+		effect = { 
+
+		}
+	}
+
+	kooras_blood_to_afar = {
+		icon = per_sword_of_our_faith
+		position = 6
+		required_missions = {
+			kooras_across_the_waterworld
+		}
+
+		trigger = {
+	
+		}
+
+		effect = { 
+
+		}
+	}
+
+	kooras_in_honor_of_kseldos = {
+		icon = per_sword_of_our_faith
+		position = 7
+		required_missions = {
+			kooras_proclaim_the_federation
+			kooras_blood_to_afar
+		}
+
+		trigger = {
+	
+		}
+
+		effect = { 
+
+		}
+	}
+}

@@ -1,0 +1,107 @@
+﻿l_english:
+
+ #Missions
+
+ kooras_tag_specific_mission_1:0 "TODO DYNAMIC LOC"
+ kooras_tag_specific_mission_1_desc:0 "TODO DYNAMIC LOC"
+
+ kooras_tag_specific_mission_2:0 "TODO DYNAMIC LOC"
+ kooras_tag_specific_mission_2_desc:0 "TODO DYNAMIC LOC"
+
+ kooras_tag_specific_mission_3:0 "TODO DYNAMIC LOC"
+ kooras_tag_specific_mission_3_desc:0 "TODO DYNAMIC LOC"
+
+ kooras_tag_specific_mission_4:0 "TODO DYNAMIC LOC"
+ kooras_tag_specific_mission_4_desc:0 "TODO DYNAMIC LOC"
+
+ kooras_upon_the_ruins:0 "Upon the Ruins"
+ kooras_upon_the_ruins_desc:0 "TODO"
+
+ kooras_settling_the_interior:0 "Settling the Interior"
+ kooras_settling_the_interior_desc:0 "TODO"
+
+ kooras_our_former_brothers:0 "Our Former Brothers"
+ kooras_our_former_brothers_desc:0 "TODO"
+
+ kooras_largest_in_haraf:0 "Largest in Haraf"
+ kooras_largest_in_haraf_desc:0 "TODO"
+
+ kooras_what_they_call_artifice:0 "What they Call Artifice"
+ kooras_what_they_call_artifice_desc:0 "TODO"
+
+ kooras_unite_the_tribes:0 "Unite the Tribes"
+ kooras_unite_the_tribes_desc:0 "TODO"
+
+ kooras_making_amends:0 "Making Amends"
+ kooras_making_amends_desc:0 "TODO"
+
+ kooras_proclaim_the_federation:0 "Proclaim the Federation"
+ kooras_proclaim_the_federation_desc:0 "TODO"
+
+ kooras_singers_of_the_grass:0 "Singers of the Grass"
+ kooras_singers_of_the_grass_desc:0 "TODO"
+
+ kooras_army_of_all_kooras:0 "Army of All Kooras"
+ kooras_army_of_all_kooras_desc:0 "TODO"
+
+ kooras_the_arrival:0 "The Arrival"
+ kooras_the_arrival_desc:0 "TODO"
+
+ kooras_sister_cities:0 "Sister Cities"
+ kooras_sister_cities_desc:0 "TODO"
+
+ kooras_age_of_jaakain:0 "Age of Ja'akaiin"
+ kooras_age_of_jaakain_desc:0 "TODO"
+
+ kooras_blood_wars:0 "Blood Wars"
+ kooras_blood_wars_desc:0 "TODO"
+
+ kooras_gather_the_tribe:0 "Gather the Tribe"
+ kooras_gather_the_tribe_desc:0 "TODO"
+
+ kooras_city_of_brothers:0 "City of Brothers"
+ kooras_city_of_brothers_desc:0 "TODO"
+
+ kooras_the_water_arts:0 "The Water-Arts"
+ kooras_the_water_arts_desc:0 "TODO"
+
+ kooras_the_torn_land:0 "The Torn Land"
+ kooras_the_torn_land_desc:0 "TODO"
+
+ kooras_across_the_waterworld:0 "Across the Waterworld"
+ kooras_across_the_waterworld_desc:0 "TODO"
+
+ kooras_blood_to_afar:0 "Blood to Afar"
+ kooras_blood_to_afar_desc:0 "TODO"
+
+ kooras_in_honor_of_kseldos:0 "In Honor of Kseldos"
+ kooras_in_honor_of_kseldos_desc:0 "TODO"
+
+ #Events
+
+ flavour_brelar.1.t:0 "Old Tales in the Ironhouses"
+ flavour_brelar.1.d:0 "Cold mountain air seeped in through the wooden walls and made the crew huddle together around the rough grey smelting kilns, though they took care not to get in the way of any elves still carrying around iron in glowing urns, clad in thickly-gloved hands or hefting cooling bars in huge tongs. On evenings like this, the older elves would share stories, tales of climbing mountains in their youth or of hunts or the wars of the Vitsars, sometimes even sharing tales of old brefineis like the Battle of the Wooden Bridge or the arrival of the Ride of Lukaus at the foot of the Argan range in days when Dolindha was yet empty. Tonight an old elf talks of a strange bridgebuilder he once worked for; he laughingly explains how the elf used to measure every plank and rock and then spend hours pondering over writings and drawings before letting people actually get to work, and then inexplicably stop their work to measure more and place some strange stick with water against the woodwork. What in the name of the River was going on with that engineer the old elf couldn’t say, but the bridges he had them build haven’t fallen once, not even in the roughest of the Great Ynn’s floods."
+ flavour_brelar.1.a:0 "What methods did this stange elf know, and where is that knowledge now?"
+
+ #Decisions
+
+ construct_riverway_decision_title:0 "Construct a Grand Riverway"
+ construct_riverway_decision_desc:0 "To transport goods and people across the vast lands of the North Ynnic Confluence we shall tame the rivers and construct clockwork powered regular high-capacity transport throughout them, thus allowing the people of Breluslad to travel and work freely across the nation."
+
+ #Modifiers
+
+ g27_tolerance:0 "Republican Tolerance"
+
+ #Goverment Reforms
+
+ brelar_ynnic_dynastic_republic:0 "Ynnic Dynastic Republic"
+ brelar_ynnic_dynastic_republic_desc:0 "A republic in which the ruler's office lasts for life and is elected from a group of prestigious noble families."
+
+ #Tooltips
+
+ g27_yrw_revolt_tt:0 "Ynn River Worship Rebels May Rise in Dolindha"
+
+ #Estate Privileges
+
+ estate_nobles_noble_acolytes:0 "Noble Acolytes"
+ estate_nobles_noble_acolytes_desc:0 "The Order of the Mountain eye must have acolytes of skill, both in martial matters and diplomatic ones. Among the Nobles of Dolindha we may find talented and willing elves to serve the command of the Mountain Eye."
