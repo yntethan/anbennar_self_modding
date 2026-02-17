@@ -21982,7 +21982,7 @@ B54_se_move_morgurax_to_province = {
 	}
 
 	# Cooldown modifier.
-	FROM = { add_country_modifier = { name = B54_dummymod_morgurax_relocation_cooldown duration = 365 } }
+	FROM = { add_country_modifier = { name = B54_cdummymod_morgurax_relocation_cooldown duration = 365 } }
 
 	hidden_effect = {
 		event_target:B54_global_et_morgurax_location = {

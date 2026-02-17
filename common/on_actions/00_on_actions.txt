@@ -17710,9 +17710,9 @@ on_province_owner_change = {
 		if = { 
 			limit = { 
 				has_saved_global_event_target = B54_global_et_morgurax_location 
-				NOT = { owner = { has_country_modifier = B54_dummymod_morgurax_once_a_day } } 
+				NOT = { owner = { has_country_modifier = B54_cdummymod_morgurax_once_a_day } } 
 			}
-			owner = { add_country_modifier = { name = B54_dummymod_morgurax_once_a_day duration = 1 hidden = yes } }
+			owner = { add_country_modifier = { name = B54_cdummymod_morgurax_once_a_day duration = 1 hidden = yes } }
 			event_target:B54_global_et_morgurax_location = {
 				B54_se_apply_morgurax_modifiers = yes
 			}

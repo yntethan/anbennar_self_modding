@@ -1856,7 +1856,7 @@ country_event = {
 	
 	is_triggered_only = yes
 
-	trigger = { NOT = { has_country_modifier = B54_dummymod_deadmines_reapfields_event_disabled } }
+	trigger = { NOT = { has_country_modifier = B54_cdummymod_deadmines_reapfields_event_disabled } }
 	
 	option = {
 		name = "flavor_esthil.101.a"
@@ -1873,7 +1873,7 @@ country_event = {
 		}
 		custom_tooltip = B54_tt_deadmines_reapfields_disabled_notification
 		custom_tooltip = B54_tt_disabled_notification_fuck_off_for_10_years
-		hidden_effect = { add_country_modifier = { name = B54_dummymod_deadmines_reapfields_event_disabled duration = 3650 } }
+		hidden_effect = { add_country_modifier = { name = B54_cdummymod_deadmines_reapfields_event_disabled duration = 3650 } }
 	}
 
 	option = {
@@ -1883,7 +1883,7 @@ country_event = {
 		}
 		custom_tooltip = B54_tt_deadmines_reapfields_disabled_notification
 		custom_tooltip = B54_tt_disabled_notification_fuck_off_forever
-		hidden_effect = { add_country_modifier = { name = B54_dummymod_deadmines_reapfields_event_disabled duration = -1 } }
+		hidden_effect = { add_country_modifier = { name = B54_cdummymod_deadmines_reapfields_event_disabled duration = -1 } }
 
 	}
 }
@@ -1919,7 +1919,7 @@ country_event = {
 	picture = BIG_BOOK_eventPicture
 	
 	is_triggered_only = yes
-	trigger = { NOT = { has_country_modifier = B54_dummymod_aid_construction_event_disabled } }
+	trigger = { NOT = { has_country_modifier = B54_cdummymod_aid_construction_event_disabled } }
 	
 	option = {
 		name = "flavor_esthil.103.a"
@@ -1936,7 +1936,7 @@ country_event = {
 		}
 		custom_tooltip = B54_tt_aid_construction_disabled_notification
 		custom_tooltip = B54_tt_disabled_notification_fuck_off_for_10_years
-		hidden_effect = { add_country_modifier = { name = B54_dummymod_aid_construction_event_disabled duration = 3650 } }
+		hidden_effect = { add_country_modifier = { name = B54_cdummymod_aid_construction_event_disabled duration = 3650 } }
 	}
 
 	option = {
@@ -1946,7 +1946,7 @@ country_event = {
 		}
 		custom_tooltip = B54_tt_aid_construction_disabled_notification
 		custom_tooltip = B54_tt_disabled_notification_fuck_off_forever
-		hidden_effect = { add_country_modifier = { name = B54_dummymod_aid_construction_event_disabled duration = -1 } }
+		hidden_effect = { add_country_modifier = { name = B54_cdummymod_aid_construction_event_disabled duration = -1 } }
 
 	}
 }
@@ -1976,7 +1976,7 @@ country_event = {
 	picture = BIG_BOOK_eventPicture
 	
 	is_triggered_only = yes
-	trigger = { NOT = { has_country_modifier = B54_dummymod_aid_development_event_disabled } }
+	trigger = { NOT = { has_country_modifier = B54_cdummymod_aid_development_event_disabled } }
 	
 	option = {
 		name = "flavor_esthil.106.a"
@@ -1993,7 +1993,7 @@ country_event = {
 		}
 		custom_tooltip = B54_tt_aid_development_disabled_notification
 		custom_tooltip = B54_tt_disabled_notification_fuck_off_for_10_years
-		hidden_effect = { add_country_modifier = { name = B54_dummymod_aid_development_event_disabled duration = 3650 } }
+		hidden_effect = { add_country_modifier = { name = B54_cdummymod_aid_development_event_disabled duration = 3650 } }
 	}
 
 	option = {
@@ -2003,6 +2003,6 @@ country_event = {
 		}
 		custom_tooltip = B54_tt_aid_development_disabled_notification
 		custom_tooltip = B54_tt_disabled_notification_fuck_off_forever
-		hidden_effect = { add_country_modifier = { name = B54_dummymod_aid_development_event_disabled duration = -1 } }
+		hidden_effect = { add_country_modifier = { name = B54_cdummymod_aid_development_event_disabled duration = -1 } }
 	}
 }

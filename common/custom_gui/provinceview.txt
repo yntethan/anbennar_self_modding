@@ -2222,7 +2222,7 @@ custom_button = { # Esthil move Morgurax
 		event_target:B54_global_et_morgurax_location = { has_great_project = { type = the_north_citadel_morgurax_monument tier = 1 } }
 	}
 	trigger = {
-		FROM = { NOT = { has_country_modifier = B54_dummymod_morgurax_relocation_cooldown } }
+		FROM = { NOT = { has_country_modifier = B54_cdummymod_morgurax_relocation_cooldown } }
 		NOT = { province_distance = { who = event_target:B54_global_et_morgurax_location distance = 200 } }
 		if = { limit = { NOT = { province_distance = { who = event_target:B54_global_et_morgurax_location distance = 25 } } }
 			FROM = { has_mana = { amount = 5 } }

@@ -40631,11 +40631,11 @@ B54_pmod_morgurax_dread = {
 }
 
 # Dummy mods
-B54_dummymod_morgurax_relocation_cooldown = { }
-B54_dummymod_morgurax_once_a_day = { }
-B54_dummymod_deadmines_reapfields_event_disabled = { }
-B54_dummymod_aid_construction_event_disabled = { }
-B54_dummymod_aid_development_event_disabled = { }
+B54_cdummymod_morgurax_relocation_cooldown = { }
+B54_cdummymod_morgurax_once_a_day = { }
+B54_cdummymod_deadmines_reapfields_event_disabled = { }
+B54_cdummymod_aid_construction_event_disabled = { }
+B54_cdummymod_aid_development_event_disabled = { }
 ## Necronomics modifiers
 # Country modifiers
 B54_cmod_necronomics_aid_construction = {

@@ -453,11 +453,11 @@
  B54_pmod_reapfields_inactive_3: "Extensive Reapfields (Inactive)"
  desc_B54_pmod_reapfields_inactive_3: ""
 
- B54_dummymod_morgurax_relocation_cooldown: "Morgurax moved recently"
- desc_B54_dummymod_morgurax_relocation_cooldown: ""
+ B54_cdummymod_morgurax_relocation_cooldown: "Morgurax moved recently"
+ desc_B54_cdummymod_morgurax_relocation_cooldown: ""
 
- B54_dummymod_morgurax_once_a_day: ""
- desc_B54_dummymod_morgurax_once_a_day: ""
+ B54_cdummymod_morgurax_once_a_day: ""
+ desc_B54_cdummymod_morgurax_once_a_day: ""
 
  # Custom tooltips
  B54_tt_varina_1: "\n§YVarina§! becomes the ruler of §Y[Root.GetName]§!, and will live to at least the age of §Y100§! unless turned into a general. However, should she die permanently, §Revery mission will be completed without granting any rewards§!.\n"
