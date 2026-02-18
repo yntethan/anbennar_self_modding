@@ -393,3 +393,6 @@ L40_lightning_armies = {
 L40_extra_lucky = {
 	candidate_random_bonus = 1
 }
+L40_first_expedition = {
+	colonists = 1
+}

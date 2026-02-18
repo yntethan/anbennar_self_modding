@@ -148,7 +148,9 @@
  L40_true_love:0 "True Love"
  desc_L40_true_love:0 "It takes many forms, yet always finds a way."
  L40_tiny_overlords:0 "Tiny Overlords"
- desc_L40_tiny_overlords:0 "Nathalaire, on the whole, is having some teething problems."
+ desc_L40_tiny_overlords:0 "Nathalaire, known by the locals as a city of shadows, is having some teething problems."
+ L40_first_expedition:0 "The First Expeditions"
+ desc_L40_first_expedition:0 "Adventure is out there!"
 
  #Government and Estates
  NASCENT_DEMOCRACY:0 "Nascent Democracy"
