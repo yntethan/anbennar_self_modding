@@ -41614,3 +41614,6 @@ kooras_reclaimed_city = {
 	local_tax_modifier = 0.1
 	local_manpower_modifier = 0.1
 }
+kooras_populating_the_land = {
+	tribal_development_growth = 0.2
+}

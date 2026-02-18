@@ -6676,6 +6676,34 @@ on_government_change = {
 
 # When a native changes government after filling all their advancement groups.
 on_native_change_government = {
+	if = {
+		limit = {
+			has_country_flag = {
+				kooras_native_building_conversion_flag
+			}
+		}
+		every_owned_province = {
+			limit = {
+				has_building = native_great_trail
+			}
+			add_building = barracks
+		}
+		every_owned_province = {
+			limit = {
+				has_building = native_storehouse
+			}
+			add_building = workshop
+		}
+		every_owned_province = {
+			limit = {
+				has_building = native_three_sisters_field
+				NOT = {
+					has_building = workshop
+				}
+			}
+			add_building = workshop
+		}
+	}
 }
 
 # Nation is integrated after being in union
@@ -16226,6 +16254,25 @@ on_province_owner_change = {
 		# check here instead of in the event trigger because the other place this event is fired
 		# doesnt have the province modifier yet (and giving it at the same time doesn't seem to work)
 		province_event = { id = insyaa_flavour.11 } # Golodh, A Meeting
+	}
+
+	#Kooras
+	if = {
+		limit = {
+			owner = {
+				has_country_flag = kooras_settling_buff
+				government = native
+			}
+			culture = kooras
+			NOT = {
+				has_province_flag = kooras_already_got_reclaimed_city
+			}
+		}
+		add_province_modifier = {
+			name = kooras_reclaimed_city
+			duration = 18250
+		}
+		set_province_flag = kooras_already_got_reclaimed_city
 	}
 
 	umbral_fog_update = yes

@@ -59,16 +59,77 @@ kooras_1 = {
 
 		trigger = {
 			tribal_development = 9
-			calc_true_if = {
-				all_owned_or_subject_province = {
-					has_building = native_irrigation
-				}
-				amount = 3
-			}
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+	            value = 3
+	            has_building = native_irrigation
+            }
 		}
 
 		effect = { 
-
+			if = {
+				limit = {
+					NOT = {
+						num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+	            			value = 4
+	           				has_building = native_irrigation
+            			}
+					}
+				}
+				add_country_modifier = {
+					name = kooras_populating_the_land
+					duration = 365
+				}
+			}
+			else_if = {
+				limit = {
+					NOT = {
+						num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+	            			value = 5
+	           				has_building = native_irrigation
+            			}
+					}
+				}
+				add_country_modifier = {
+					name = kooras_populating_the_land
+					duration = 730
+				}
+			}
+			else_if = {
+				limit = {
+					NOT = {
+						num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+	            			value = 6
+	           				has_building = native_irrigation
+            			}
+					}
+				}
+				add_country_modifier = {
+					name = kooras_populating_the_land
+					duration = 1095
+				}
+			}
+			else_if = {
+				limit = {
+					NOT = {
+						num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+	            			value = 7
+	           				has_building = native_irrigation
+            			}
+					}
+				}
+				add_country_modifier = {
+					name = kooras_populating_the_land
+					duration = 1460
+				}
+			}
+			else = {
+				add_country_modifier = {
+					name = kooras_populating_the_land
+					duration = 1825
+				}
+			}
+			custom_tooltip = kooras_irrigation_extends_modifier_tt
+			custom_tooltip = kooras_t4_reform_tt
 		}
 	}
 }

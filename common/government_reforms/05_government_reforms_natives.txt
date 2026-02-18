@@ -939,3 +939,29 @@ bloodgroves_law = {
 		}
 	}
 }
+
+law_of_change = {
+	icon = "bloodgroves_law"
+	potential = {
+		culture = kooras
+	}
+	trigger = {
+		mission_completed = kooras_settling_the_interior
+	}
+
+	modifiers = {
+		embracement_cost = -0.1
+	}
+	custom_attributes = {
+		kooras_native_building_conversion = yes
+	}
+	effect = {
+		hidden_effect = {
+			add_country_flag = kooras_native_building_conversion_flag
+		}
+	}
+
+	ai = {
+		factor = 100
+	}
+}

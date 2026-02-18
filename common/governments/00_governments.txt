@@ -2061,6 +2061,7 @@ native = {
 				native_trading_with_foreigners_reform
 				house_hoila_kosu
 				bloodgroves_law
+				law_of_change
 			}
 		}
 
