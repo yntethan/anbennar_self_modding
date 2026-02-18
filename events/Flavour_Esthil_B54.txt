@@ -491,6 +491,7 @@ country_event = {
 			add_ruler_modifier = {
 				name = exceptional_willpower_100
 				duration = -1
+				hidden = yes
 			}
 			define_powerful_mage = {
 				type = ruler

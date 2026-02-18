@@ -289,13 +289,13 @@
  flavor_esthil.102.t: "Toiling Souls Depleted"
 
  flavor_esthil.103.t: "Toiling Souls Depleted"
- flavor_esthil.103.d: "You tried to spend more soils than you had, so Aid Construction has been disabled."
+ flavor_esthil.103.d: "You tried to spend more soils than you had, so Support Construction has been disabled."
  flavor_esthil.103.a: "Duly noted."
  flavor_esthil.103.a: "Do not bother me with this in the near future."
  flavor_esthil.103.a: "Never bother me about this again."
 
  flavor_esthil.106.t: "Toiling Souls Depleted"
- flavor_esthil.106.d: "You tried to spend more soils than you had, so Aid Development has been disabled."
+ flavor_esthil.106.d: "You tried to spend more soils than you had, so Support Development has been disabled."
  flavor_esthil.106.a: "Duly noted."
  flavor_esthil.106.a: "Do not bother me with this in the near future."
  flavor_esthil.106.a: "Never bother me about this again."
@@ -376,13 +376,13 @@
  B54_cmod_the_gleaming_blade: "Following §OCalindal, The Gleaming Blade§!"
  desc_B54_cmod_the_gleaming_blade: ""
 
- B54_cmod_necronomics_aid_construction: "Aid Construction"
+ B54_cmod_necronomics_aid_construction: "Support Construction"
  desc_B54_cmod_necronomics_aid_construction: ""
- B54_pmod_necronomics_aid_development_1: "Aid Development"
+ B54_pmod_necronomics_aid_development_1: "Support Development"
  desc_B54_pmod_necronomics_aid_development_1: ""
- B54_pmod_necronomics_aid_development_2: "Aid Development"
+ B54_pmod_necronomics_aid_development_2: "Support Development"
  desc_B54_pmod_necronomics_aid_development_2: ""
- B54_pmod_necronomics_aid_development_3: "Aid Development"
+ B54_pmod_necronomics_aid_development_3: "Support Development"
  desc_B54_pmod_necronomics_aid_development_3: ""
 
  B54_rmod_lichqueen_of_escann_1: "Lich Queen of Escann"
@@ -461,7 +461,7 @@
 
  # Custom tooltips
  B54_tt_varina_1: "\n§YVarina§! becomes the ruler of §Y[Root.GetName]§!, and will live to at least the age of §Y100§! unless turned into a general. However, should she die permanently, §Revery mission will be completed without granting any rewards§!.\n"
- B54_tt_varina_2: "§YPrevents Army of the Dead from being cast.§!\n"
+ B54_tt_varina_2: "§YWe cannot advance the Army of the Dead Project.§!\n"
  B54_tt_varina_3: "§Y20%§! of casualties in won battles against non-rebels while solely at war with §YOrcs§! or §YGoblins§! will be turned into §PToiling Souls§!, which can be leveraged after completing the mission §YThe Invaders§!. Purging Orc or Goblin majorities will give §Y15000§! §PToiling Souls§!, while minorities give §Y5000§!."
 
  B54_tt_lodge_of_necromancers_rename: "\nThe §YMages§! will now be known as the §YNecromancers§!."
@@ -477,7 +477,7 @@
  unlock_privilege_estate_mages_B54_necrocratic_administration_tt: "§YUnlock§! the §YNecrocratic Administration§! privilege for the §Y[Root.GetMagesName]§!.\n"
 
  B54_tt_faster_purging: "§YOrcs§! and §YGoblins§! will be purged twice as fast.\n"
- B54_tt_aid_construction_unlock: "\n§GUnlock§! the Necronomics Government Ability §YAid Construction§!."
+ B54_tt_aid_construction_unlock: "\n§GUnlock§! the Necronomics Government Ability §YSupport Construction§!."
 
  B54_tt_necronomics_unlock: "Unlocks the §YNecronomics§! Magical Project.\n"
 
@@ -561,23 +561,39 @@
  estate_mages_B54_mistress_of_the_lodge: "Mistress of the Lodge"
  estate_mages_B54_mistress_of_the_lodge_desc: "" # ESTHIL TODO
  estate_mages_B54_mistress_of_the_lodge_requirement_tt: "The §Y[Root.Monarch.GetTitle]§! must be a §YLich§! or must be more skilled at Necromancy than the §Y[Root.GetMagesName]§! to select this privilege."
- estate_mages_B54_mistress_of_the_lodge_tt: "So long as §Y[Root.GetMagesName]§! have at least §Y30%§! land share, penalties to Max Absolutism, Global Autonomy, Liberty Desire from Subject Development, and Global Tax Modifier from having low crownland will be offset."
+ estate_mages_B54_mistress_of_the_lodge_tt: "So long as §Y[Root.GetMagesName]§! have at least §Y30%§! land share, penalties to Max Absolutism, Global Autonomy, Liberty Desire from Subject Development, and Global Tax Modifier from having low crownland will be fully offset."
 
  estate_mages_B54_necrocratic_administration_rt: "The modifier '§YNecrocratic Administration§!' is removed from all provinces with a §YMage Tower§!."
  estate_mages_B54_necrocratic_administration: "Necrocratic Administration"
  estate_mages_B54_necrocratic_administration_desc: "" # ESTHIL TODO
 
  # Necronomics gov mechanic
- B54_tt_necronomics_btn_aid_build: "Toggle §YAid Construction§!"
- B54_tt_necronomics_btn_aid_build_effect: "While §YAid Construction§! is enabled, subtract §Y2500§! §PToiling Souls§! per 100¤ base cost of constructed buildings."
- B54_tt_necronomics_btn_aid_deadmines: "Toggle §YDeadmines§!"
- B54_tt_necronomics_btn_aid_reapfields: "Toggle §YReapfields§!"
- B54_tt_necronomics_btn_aid_dev: "Toggle §YAid Development§!"
+ B54_tt_necronomics_btn_aid_build: "[dyn_loc_B54_necronomics_btn_aid_build]"
+ dyn_loc_B54_necronomics_btn_aid_build_disable: "Disable §YSupport Construction§!"
+ dyn_loc_B54_necronomics_btn_aid_build_enable: "Enable §YSupport Construction§!"
+ B54_tt_necronomics_btn_aid_build_effect: "While §YSupport Construction§! is enabled, subtract §R2500§! §PToiling Souls§! per 100¤ base cost of constructed buildings, but gain §G-25%§! Construction Cost and §G-50%§! Construction Time.\n\nCancelling construction while §YSupport Construction§! is enabled will not refund any §PToiling Souls§! spent.\n"
+ B54_tt_necronomics_btn_aid_deadmines: "[dyn_loc_B54_necronomics_btn_aid_deadmines]"
+ dyn_loc_B54_necronomics_btn_aid_deadmines_locked: "§YDeadmines§! have not yet been unlocked."
+ dyn_loc_B54_necronomics_btn_aid_deadmines_enable: "Enable §YDeadmines§!"
+ dyn_loc_B54_necronomics_btn_aid_deadmines_disable: "Disable §YDeadmines§!"
+ B54_tt_necronomics_btn_aid_reapfields: "[dyn_loc_B54_necronomics_btn_aid_reapfields]"
+ dyn_loc_B54_necronomics_btn_aid_reapfields_locked: "§YReapfields§! have not yet been unlocked."
+ dyn_loc_B54_necronomics_btn_aid_reapfields_enable: "Enable §YReapfields§!"
+ dyn_loc_B54_necronomics_btn_aid_reapfields_disable: "Disable §YReapfields§!"
+ B54_tt_necronomics_btn_aid_dev: "[dyn_loc_B54_necronomics_btn_aid_dev]"
+ dyn_loc_B54_necronomics_btn_aid_dev_locked: "§YSupport Development§! has not yet been unlocked."
+ dyn_loc_B54_necronomics_btn_aid_dev_disable: "Disable §YSupport Development§!"
+ dyn_loc_B54_necronomics_btn_aid_dev_enable: "Enable §YSupport Development§!"
+ B54_tt_necronomics_btn_aid_dev_effect: "While §YSupport Development§! is enabled, subtract §R2500§! §PToiling Souls§! when increasing development in owned provinces, but gain [dyn_loc_B54_aid_dev_discount] Local Development Cost in owned provinces.\n"
+
+ dyn_loc_B54_aid_dev_discount_20: "§G-20%§!"
+ dyn_loc_B54_aid_dev_discount_15: "§G-15%§!"
+ dyn_loc_B54_aid_dev_discount_10: "§G-10%§!"
 
  B54_tt_necronomics_btn_locked: "This ability has not yet been unlocked."
 
- B54_tt_enable_aid_development: "Enable the §YAid Development§! ability."
- B54_tt_upgrade_aid_development: "§YAid Development§! now provides an additional §G-5%§! Development Cost."
+ B54_tt_enable_aid_development: "Enable the §YSupport Development§! ability."
+ B54_tt_upgrade_aid_development: "§YSupport Development§! now provides an additional §G-5%§! Development Cost."
 
  B54_tt_deadmines_upgrades: "Deadmines provide [dyn_loc_B54_deadmines_benefits_and_costs][dyn_loc_B54_deadmines_souls_to_steel_status][dyn_loc_B54_deadmines_a_source_of_power_status]\n\n[dyn_loc_B54_deadmines_general]Deadmines can be established by building both a §YWeapons Manufactory§! and a §YMage Tower§! in the same province.\n"
  dyn_loc_B54_deadmines_benefits_and_costs_3: "§g+0.1§!/§g+0.3§!/§G+0.5§! Local Goods Produced and §g+10%§!/§g+30%§!/§G+50%§! Local Goods Produced Modifier at the cost of §g-10§!/§g-30§!/§R-50§! §PToiling Souls§! per month."
@@ -644,24 +660,24 @@
 
  dyn_loc_B54_necronomics_cap_active: "\n\nUntil the final stage of the §YArmy of the Dead§! project has been completed, §Rat most§! §Y25%§! of casualties can be turned into §YManpower§!."
 
- B54_tt_aid_construction_cost_1000: "§R-2500§! §PToiling Souls§!. (Currently: §Y[From.var_B54_total_gov_power.GetValue]§!)"
- B54_tt_aid_construction_cost_2000: "§R-5000§! §PToiling Souls§!. (Currently: §Y[From.var_B54_total_gov_power.GetValue]§!)"
- B54_tt_aid_construction_cost_3000: "§R-7500§! §PToiling Souls§!. (Currently: §Y[From.var_B54_total_gov_power.GetValue]§!)"
- B54_tt_aid_construction_cost_4000: "§R-10000§! §PToiling Souls§!. (Currently: §Y[From.var_B54_total_gov_power.GetValue]§!)"
- B54_tt_aid_construction_cost_5000: "§R-12500§! §PToiling Souls§!. (Currently: §Y[From.var_B54_total_gov_power.GetValue]§!)"
- B54_tt_aid_construction_cost_6000: "§R-15000§! §PToiling Souls§!. (Currently: §Y[From.var_B54_total_gov_power.GetValue]§!)"
- B54_tt_aid_construction_cost_8000: "§R-20000§! §PToiling Souls§!. (Currently: §Y[From.var_B54_total_gov_power.GetValue]§!)"
+ B54_tt_aid_construction_cost_2500: "§R-2500§! §PToiling Souls§!. (Currently: §Y[From.var_B54_total_gov_power.GetValue]§!)"
+ B54_tt_aid_construction_cost_5000: "§R-5000§! §PToiling Souls§!. (Currently: §Y[From.var_B54_total_gov_power.GetValue]§!)"
+ B54_tt_aid_construction_cost_7500: "§R-7500§! §PToiling Souls§!. (Currently: §Y[From.var_B54_total_gov_power.GetValue]§!)"
+ B54_tt_aid_construction_cost_10000: "§R-10000§! §PToiling Souls§!. (Currently: §Y[From.var_B54_total_gov_power.GetValue]§!)"
+ B54_tt_aid_construction_cost_12500: "§R-12500§! §PToiling Souls§!. (Currently: §Y[From.var_B54_total_gov_power.GetValue]§!)"
+ B54_tt_aid_construction_cost_15000: "§R-15000§! §PToiling Souls§!. (Currently: §Y[From.var_B54_total_gov_power.GetValue]§!)"
+ B54_tt_aid_construction_cost_20000: "§R-20000§! §PToiling Souls§!. (Currently: §Y[From.var_B54_total_gov_power.GetValue]§!)"
  B54_tt_cost_unaffordable: "§RInsufficient§! §PToiling Souls§!. (Currently: §Y[From.var_B54_total_gov_power.GetValue]§!)"
 
  B54_tt_aid_development_cost: "§R-2500§! §PToiling Souls§!. (Currently: §Y[From.Owner.var_B54_total_gov_power.GetValue]§!)"
 
- B54_tt_enable_aid_development_all_provinces_tt: "§YAid Development§! will be applied to all owned provinces. While this modifier is active, developing an owned province will cost §R2500§! §PToiling Souls§!."
- B54_tt_disable_aid_development_all_provinces_tt: "§YAid Development§! will be disabled in all owned provinces."
- B54_tt_not_enough_gov_power_for_aid_development: "To enable §YAid Development§!, we need at least §Y2500§! §PToiling Souls§!. (Currently: §Y[From.Owner.var_B54_total_gov_power.GetValue]§!)"
+ B54_tt_enable_aid_development_all_provinces_tt: "§YSupport Development§! will be applied to all owned provinces."
+ B54_tt_disable_aid_development_all_provinces_tt: "§YSupport Development§! will be disabled in all owned provinces."
+ B54_tt_not_enough_gov_power_for_aid_development: "To enable §YSupport Development§!, we need at least §Y2500§! §PToiling Souls§!. (Currently: §Y[From.Owner.var_B54_total_gov_power.GetValue]§!)"
 
  B54_tt_deadmines_reapfields_disabled_notification: "We ran out of §PToiling Souls§!, so all §YDeadmines§! and §YReapfields§! modifiers have been disabled."
- B54_tt_aid_construction_disabled_notification: "We did not have enough §PToiling Souls§! to support §YAid Construction§!, so it has been disabled and the latest construction cancelled."
- B54_tt_aid_development_disabled_notification: "We did not have enough §PToiling Souls§! to support §YAid Development§!, so the saved Monarch Power will be subtracted."
+ B54_tt_aid_construction_disabled_notification: "We did not have enough §PToiling Souls§! to support §YSupport Construction§!, so it has been disabled and the latest construction cancelled."
+ B54_tt_aid_development_disabled_notification: "We did not have enough §PToiling Souls§! to support §YSupport Development§!, so the saved Monarch Power will be subtracted."
  B54_tt_disabled_notification_fuck_off_for_10_years: "This notification will be disabled for the next §Y10§! years."
  B54_tt_disabled_notification_fuck_off_forever: "This notification will be disabled §Rforever§!."
 

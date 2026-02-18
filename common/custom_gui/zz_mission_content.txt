@@ -1735,13 +1735,13 @@ custom_button = {
 	trigger = { hidden_trigger = { always = yes } }
 
 	effect = {
+		custom_tooltip = B54_tt_necronomics_btn_aid_build_effect
 		if = { limit = { has_country_modifier = B54_cmod_necronomics_aid_construction }
 			B54_se_disable_aid_construction = yes
 		}
 		else = {
 			B54_se_enable_aid_construction = yes
 		}
-		custom_tooltip = B54_tt_necronomics_btn_aid_build_effect
 	}
 	
 	tooltip = B54_tt_necronomics_btn_aid_build
@@ -1839,9 +1839,11 @@ custom_button = {
 			custom_tooltip = B54_tt_necronomics_btn_locked
 		}
 		else_if = { limit = { has_country_flag = B54_cflag_necronomics_aid_development_enabled }
+			custom_tooltip = B54_tt_necronomics_btn_aid_dev_effect
 			B54_se_disable_aid_development = yes
 		}
 		else = {
+			custom_tooltip = B54_tt_necronomics_btn_aid_dev_effect
 			B54_se_enable_aid_development = yes
 		}
 	}

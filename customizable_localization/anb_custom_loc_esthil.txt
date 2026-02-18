@@ -1,4 +1,99 @@
 defined_text = {
+	name = dyn_loc_B54_necronomics_btn_aid_build
+	random = no
+
+	text = {
+		localisation_key = dyn_loc_B54_necronomics_btn_aid_build_disable
+		trigger = { has_country_modifier = B54_cmod_necronomics_aid_construction }
+	}
+
+	text = {
+		localisation_key = dyn_loc_B54_necronomics_btn_aid_build_enable
+		trigger = { always = yes }
+	}
+}
+
+defined_text = {
+	name = dyn_loc_B54_necronomics_btn_aid_deadmines
+	random = no
+
+	text = {
+		localisation_key = dyn_loc_B54_necronomics_btn_aid_deadmines_locked
+		trigger = { NOT = { mission_completed = B54_mission_the_deadmines } }
+	}
+
+	text = {
+		localisation_key = dyn_loc_B54_necronomics_btn_aid_deadmines_enable
+		trigger = { has_country_flag = B54_cflag_deadmines_disabled }
+	}
+
+	text = {
+		localisation_key = dyn_loc_B54_necronomics_btn_aid_deadmines_disable
+		trigger = { always = yes }
+	}
+}
+
+defined_text = {
+	name = dyn_loc_B54_necronomics_btn_aid_reapfields
+	random = no
+
+	text = {
+		localisation_key = dyn_loc_B54_necronomics_btn_aid_reapfields_locked
+		trigger = { NOT = { mission_completed = B54_mission_reapfields } }
+	}
+
+	text = {
+		localisation_key = dyn_loc_B54_necronomics_btn_aid_reapfields_enable
+		trigger = { has_country_flag = B54_cflag_reapfields_disabled }
+	}
+
+	text = {
+		localisation_key = dyn_loc_B54_necronomics_btn_aid_reapfields_disable
+		trigger = { always = yes }
+	}
+}
+
+defined_text = {
+	name = dyn_loc_B54_necronomics_btn_aid_dev
+	random = no
+
+	text = {
+		localisation_key = dyn_loc_B54_necronomics_btn_aid_dev_locked
+		trigger = { NOT = { at_least_magic_project_level = { project = esthil_necronomics level = 1 } } }
+	}
+
+	text = {
+		localisation_key = dyn_loc_B54_necronomics_btn_aid_dev_disable
+		trigger = { has_country_flag = B54_cflag_necronomics_aid_development_enabled }
+	}
+
+	text = {
+		localisation_key = dyn_loc_B54_necronomics_btn_aid_dev_enable
+		trigger = { always = yes }
+	}
+}
+
+defined_text = {
+	name = dyn_loc_B54_aid_dev_discount
+	random = no
+
+	text = {
+		localisation_key = dyn_loc_B54_aid_dev_discount_20
+		trigger = { exactly_magic_project_level = { project = esthil_necronomics level = 3 } }
+	}
+
+	text = {
+		localisation_key = dyn_loc_B54_aid_dev_discount_15
+		trigger = { exactly_magic_project_level = { project = esthil_necronomics level = 2 } }
+	}
+
+	text = {
+		localisation_key = dyn_loc_B54_aid_dev_discount_10
+		trigger = { always = yes }
+	}
+}
+
+defined_text = {
 	name = dyn_loc_B54_deadmines_benefits_and_costs
 	random = no
 
