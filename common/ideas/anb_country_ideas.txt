@@ -34395,6 +34395,8 @@ L40_ideas = {
 		devotion = 1
 		horde_unity = 1
 		yearly_corruption = -0.1
+		female_advisor_chance = 0.5
+		may_recruit_female_generals = yes
 	}
 	bonus = {
 		improve_relation_modifier = 0.2

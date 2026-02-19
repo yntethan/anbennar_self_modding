@@ -123,7 +123,10 @@ maranakavi_missions_1 = {
 		position = 4
 
 		provinces_to_highlight = {
-			
+			region = fahvanosy_region
+			culture = amezatany
+			is_city = yes
+			NOT = { owned_by = L33 }
 		}
 
 		trigger = {
@@ -131,7 +134,7 @@ maranakavi_missions_1 = {
 				owns_all_provinces = {
 					region = fahvanosy_region
 					culture = amezatany
-					is_empty = no
+					is_city = yes
 				}
 				has_opinion = {
 					who = ROOT
@@ -191,14 +194,6 @@ maranakavi_missions_2 = {
 					OR = {
 						NOT = {
 							owner = {
-								has_opinion_modifier = {
-									who = ROOT
-									modifier = scornfully_insulted
-								}
-							}
-						}
-						NOT = {
-							owner = {
 								has_spy_network_from = {
 									who = ROOT
 									value = 20
@@ -219,10 +214,6 @@ maranakavi_missions_2 = {
 		trigger = {
 			6615 = { development = 10 }
 			L37 = {
-				has_opinion_modifier = {
-					who = ROOT
-					modifier = scornfully_insulted
-				}
 				has_spy_network_from = {
 					who = ROOT
 					value = 20
@@ -448,11 +439,20 @@ maranakavi_missions_2 = {
 
 		trigger = {
 			has_cast_manipulated_fortune = yes
-			event_target:mazava_consolidator = {
-				owns_all_provinces = { culture = mazava }
-				has_opinion = {
-					who = ROOT
-					value = 200
+			if = {
+				limit = { has_saved_global_event_target = mazava_consolidator }
+				event_target:mazava_consolidator = {
+					owns_all_provinces = { culture = mazava }
+					has_opinion = {
+						who = ROOT
+						value = 200
+					}
+				}
+			}
+			else = {
+				custom_trigger_tooltip = {
+					tooltip = hidden_additional_reqs_tt
+					always = no
 				}
 			}
 		}
@@ -716,33 +716,47 @@ maranakavi_missions_3 = {
 		}
 
 		trigger = {
-			havoamihipha_area = {
-				type = all
-				owned_by = ROOT
-				is_state_core = ROOT
-			}
-			6616 = {
-				owned_by = ROOT
-				is_state_core = ROOT
-			}
-			5822 = {
-				owned_by = ROOT
-				is_state_core = ROOT
-			}
-			6611 = {
-				owned_by = ROOT
-				is_state_core = ROOT
-			}
-			6610 = {
-				owned_by = ROOT
-				is_state_core = ROOT
-			}
-			any_country = {
-				OR = { 
-					primary_culture = mboala
-					primary_culture = fomarati 
+			custom_trigger_tooltip = {
+				tooltip = all_mihitarab_starting_cores_tt
+				havoamihipha_area = {
+					type = all
+					owned_by = ROOT
+					is_state_core = ROOT
 				}
-				has_been_insulted_by_root = yes
+				6616 = {
+					owned_by = ROOT
+					is_state_core = ROOT
+				}
+				5822 = {
+					owned_by = ROOT
+					is_state_core = ROOT
+				}
+				6611 = {
+					owned_by = ROOT
+					is_state_core = ROOT
+				}
+				6610 = {
+					owned_by = ROOT
+					is_state_core = ROOT
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = all_mboala_fomarati_insulted_tt
+				all_country = {
+					OR = {
+						AND = {
+							OR = {
+								primary_culture = mboala
+								primary_culture = fomarati
+							}
+							has_been_insulted_by_root = yes
+						}
+						AND = {
+							NOT = { primary_culture = mboala }
+							NOT = { primary_culture = fomarati }
+						}
+					}
+				}
 			}
 		}
 
@@ -853,6 +867,7 @@ maranakavi_missions_3 = {
 					mission_completed = L40_maranakavi_take_the_gamble
 					mission_completed = L40_maranakavi_upping_the_ante
 				}
+				set_country_flag = L40_lets_go_gambling_flag
 				swap_non_generic_missions = yes
 			}
 		}
@@ -953,5 +968,693 @@ maranakavi_missions_5 = {
 	has_country_shield = yes
 	potential = {
 		tag = L40
+	}
+}
+
+maranakavi_missions_1b = {
+	slot = 1
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = {
+		tag = L40
+		has_country_flag = L40_lets_go_gambling_flag
+	}
+
+	L40_maranakavi_buy_the_dip = {
+		icon = mission_heliophage
+		required_missions = {
+			
+		}
+		position = 7
+
+		provinces_to_highlight = {
+			
+		}
+
+		trigger = {
+			
+		}
+
+		effect = {
+			
+		}
+	}
+
+	L40_maranakavi_feather_the_nest = {
+		icon = mission_heliophage
+		required_missions = {
+			L40_maranakavi_buy_the_dip
+		}
+		position = 9
+
+		provinces_to_highlight = {
+			
+		}
+
+		trigger = {
+			
+		}
+
+		effect = {
+			
+		}
+	}
+
+	L40_maranakavi_juice = {
+		icon = mission_heliophage
+		required_missions = {
+			L40_maranakavi_feather_the_nest
+		}
+		position = 10
+
+		provinces_to_highlight = {
+			
+		}
+
+		trigger = {
+			
+		}
+
+		effect = {
+			
+		}
+	}
+
+	L40_maranakavi_made_mans_game = {
+		icon = mission_heliophage
+		required_missions = {
+			L40_maranakavi_juice
+			L40_maranakavi_a_seat_at_the_table
+		}
+		position = 11
+
+		provinces_to_highlight = {
+			
+		}
+
+		trigger = {
+			
+		}
+
+		effect = {
+			
+		}
+	}
+
+	L40_maranakavi_the_racket = {
+		icon = mission_heliophage
+		required_missions = {
+			L40_maranakavi_made_mans_game
+		}
+		position = 13
+
+		provinces_to_highlight = {
+			
+		}
+
+		trigger = {
+			
+		}
+
+		effect = {
+			
+		}
+	}
+
+	L40_maranakavi_blood_money = {
+		icon = mission_heliophage
+		required_missions = {
+			L40_maranakavi_the_racket
+		}
+		position = 14
+
+		provinces_to_highlight = {
+			
+		}
+
+		trigger = {
+			
+		}
+
+		effect = {
+			
+		}
+	}
+}
+
+maranakavi_missions_2b = {
+	slot = 2
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = {
+		tag = L40
+		has_country_flag = L40_lets_go_gambling_flag
+	}
+
+	L40_maranakavi_a_seat_at_the_table = {
+		icon = mission_heliophage
+		required_missions = {
+			L40_maranakavi_feather_the_nest
+		}
+		position = 10
+
+		provinces_to_highlight = {
+			
+		}
+
+		trigger = {
+			
+		}
+
+		effect = {
+			
+		}
+	}
+
+	L40_maranakavi_all_bets_are_off = {
+		icon = mission_heliophage
+		required_missions = {
+			L40_maranakavi_a_seat_at_the_table
+		}
+		position = 11
+
+		provinces_to_highlight = {
+			
+		}
+
+		trigger = {
+			
+		}
+
+		effect = {
+			
+		}
+	}
+
+	L40_maranakavi_loaded_dice = {
+		icon = mission_heliophage
+		required_missions = {
+			L40_maranakavi_made_mans_game
+			L40_maranakavi_all_bets_are_off
+		}
+		position = 12
+
+		provinces_to_highlight = {
+			
+		}
+
+		trigger = {
+			
+		}
+
+		effect = {
+			
+		}
+	}
+
+	L40_maranakavi_casino_imperiale = {
+		icon = mission_heliophage
+		required_missions = {
+			L40_maranakavi_loaded_dice
+		}
+		position = 13
+
+		provinces_to_highlight = {
+			
+		}
+
+		trigger = {
+			
+		}
+
+		effect = {
+			
+		}
+	}
+
+	L40_maranakavi_in_the_black = {
+		icon = mission_heliophage
+		required_missions = {
+			L40_maranakavi_casino_imperiale
+		}
+		position = 14
+
+		provinces_to_highlight = {
+			
+		}
+
+		trigger = {
+			
+		}
+
+		effect = {
+			
+		}
+	}
+
+	L40_maranakavi_three_card_monte = {
+		icon = mission_heliophage
+		required_missions = {
+			L40_maranakavi_blood_money
+			L40_maranakavi_in_the_black
+			L40_maranakavi_laughing_all_the_way
+		}
+		position = 15
+
+		provinces_to_highlight = {
+			
+		}
+
+		trigger = {
+			
+		}
+
+		effect = {
+			
+		}
+	}
+}
+
+maranakavi_missions_3b = {
+	slot = 3
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = {
+		tag = L40
+		has_country_flag = L40_lets_go_gambling_flag
+	}
+
+	L40_maranakavi_the_die_is_cast = {
+		icon = mission_heliophage
+		required_missions = {
+			L40_maranakavi_place_your_bets
+		}
+		position = 7
+
+		provinces_to_highlight = {
+			
+		}
+
+		trigger = {
+			
+		}
+
+		effect = {
+			
+		}
+	}
+
+	L40_maranakavi_diamond_hands = {
+		icon = mission_heliophage
+		required_missions = {
+			L40_maranakavi_the_die_is_cast
+		}
+		position = 8
+
+		provinces_to_highlight = {
+			
+		}
+
+		trigger = {
+			
+		}
+
+		effect = {
+			
+		}
+	}
+
+	L40_maranakavi_pump_and_dump = {
+		icon = mission_heliophage
+		required_missions = {
+			L40_maranakavi_diamond_hands
+		}
+		position = 9
+
+		provinces_to_highlight = {
+			
+		}
+
+		trigger = {
+			
+		}
+
+		effect = {
+			
+		}
+	}
+
+	L40_maranakavi_sweetened_pot = {
+		icon = mission_heliophage
+		required_missions = {
+			L40_maranakavi_pump_and_dump
+		}
+		position = 10
+
+		provinces_to_highlight = {
+			
+		}
+
+		trigger = {
+			
+		}
+
+		effect = {
+			
+		}
+	}
+
+	L40_maranakavi_speculation = {
+		icon = mission_heliophage
+		required_missions = {
+			L40_maranakavi_a_seat_at_the_table
+			L40_maranakavi_sweetened_pot
+		}
+		position = 11
+
+		provinces_to_highlight = {
+			
+		}
+
+		trigger = {
+			
+		}
+
+		effect = {
+			
+		}
+	}
+
+	L40_maranakavi_paydirt = {
+		icon = mission_heliophage
+		required_missions = {
+			L40_maranakavi_speculation
+			L40_maranakavi_take_up_the_buck
+		}
+		position = 12
+
+		provinces_to_highlight = {
+			
+		}
+
+		trigger = {
+			
+		}
+
+		effect = {
+			
+		}
+	}
+
+	L40_maranakavi_for_keeps = {
+		icon = mission_heliophage
+		required_missions = {
+			L40_maranakavi_loaded_dice
+		}
+		position = 13
+
+		provinces_to_highlight = {
+			
+		}
+
+		trigger = {
+			
+		}
+
+		effect = {
+			
+		}
+	}
+
+	L40_maranakavi_laughing_all_the_way = {
+		icon = mission_heliophage
+		required_missions = {
+			L40_maranakavi_casino_imperiale
+			L40_maranakavi_for_keeps
+		}
+		position = 14
+
+		provinces_to_highlight = {
+			
+		}
+
+		trigger = {
+			
+		}
+
+		effect = {
+			
+		}
+	}
+
+	L40_maranakavi_riding_high = {
+		icon = mission_heliophage
+		required_missions = {
+			L40_maranakavi_laughing_all_the_way
+		}
+		position = 15
+
+		provinces_to_highlight = {
+			
+		}
+
+		trigger = {
+			
+		}
+
+		effect = {
+			
+		}
+	}
+
+	L40_maranakavi_the_house_always_wins = {
+		icon = mission_heliophage
+		required_missions = {
+			L40_maranakavi_three_card_monte
+			L40_maranakavi_riding_high
+			L40_maranakavi_money_spinner
+		}
+		position = 16
+
+		provinces_to_highlight = {
+			
+		}
+
+		trigger = {
+			
+		}
+
+		effect = {
+			
+		}
+	}
+}
+
+maranakavi_missions_4b = {
+	slot = 4
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = {
+		tag = L40
+		has_country_flag = L40_lets_go_gambling_flag
+	}
+
+	L40_maranakavi_quid_pro_quo = {
+		icon = mission_heliophage
+		required_missions = {
+			L40_maranakavi_diamond_hands
+		}
+		position = 9
+
+		provinces_to_highlight = {
+			
+		}
+
+		trigger = {
+			
+		}
+
+		effect = {
+			
+		}
+	}
+
+	L40_maranakavi_triple_down = {
+		icon = mission_heliophage
+		required_missions = {
+			L40_maranakavi_quid_pro_quo
+		}
+		position = 10
+
+		provinces_to_highlight = {
+			
+		}
+
+		trigger = {
+			
+		}
+
+		effect = {
+			
+		}
+	}
+
+	L40_maranakavi_take_up_the_buck = {
+		icon = mission_heliophage
+		required_missions = {
+			L40_maranakavi_sweetened_pot
+			L40_maranakavi_triple_down
+		}
+		position = 11
+
+		provinces_to_highlight = {
+			
+		}
+
+		trigger = {
+			
+		}
+
+		effect = {
+			
+		}
+	}
+
+	L40_maranakavi_golden_parachute = {
+		icon = mission_heliophage
+		required_missions = {
+			L40_maranakavi_paydirt
+			L40_maranakavi_the_killing
+		}
+		position = 13
+
+		provinces_to_highlight = {
+			
+		}
+
+		trigger = {
+			
+		}
+
+		effect = {
+			
+		}
+	}
+
+	L40_maranakavi_playing_ponies = {
+		icon = mission_heliophage
+		required_missions = {
+			L40_maranakavi_golden_parachute
+		}
+		position = 14
+
+		provinces_to_highlight = {
+			
+		}
+
+		trigger = {
+			
+		}
+
+		effect = {
+			
+		}
+	}
+
+	L40_maranakavi_money_spinner = {
+		icon = mission_heliophage
+		required_missions = {
+			L40_maranakavi_playing_ponies
+		}
+		position = 15
+
+		provinces_to_highlight = {
+			
+		}
+
+		trigger = {
+			
+		}
+
+		effect = {
+			
+		}
+	}
+}
+
+maranakavi_missions_5b = {
+	slot = 5
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = {
+		tag = L40
+		has_country_flag = L40_lets_go_gambling_flag
+	}
+
+	L40_maranakavi_sound_as_a_crown = {
+		icon = mission_heliophage
+		required_missions = {
+			L40_maranakavi_quid_pro_quo
+		}
+		position = 10
+
+		provinces_to_highlight = {
+			
+		}
+
+		trigger = {
+			
+		}
+
+		effect = {
+			
+		}
+	}
+
+	L40_maranakavi_deep_pockets = {
+		icon = mission_heliophage
+		required_missions = {
+			L40_maranakavi_triple_down
+			L40_maranakavi_sound_as_a_crown
+		}
+		position = 11
+
+		provinces_to_highlight = {
+			
+		}
+
+		trigger = {
+			
+		}
+
+		effect = {
+			
+		}
+	}
+
+	L40_maranakavi_the_killing = {
+		icon = mission_heliophage
+		required_missions = {
+			L40_maranakavi_take_up_the_buck
+			L40_maranakavi_deep_pockets
+		}
+		position = 12
+
+		provinces_to_highlight = {
+			
+		}
+
+		trigger = {
+			
+		}
+
+		effect = {
+			
+		}
 	}
 }

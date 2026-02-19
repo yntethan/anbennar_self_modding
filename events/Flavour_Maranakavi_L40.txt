@@ -100,8 +100,7 @@ country_event = {
 				duration = -1
 			}
 		}
-		set_country_flag = L40_adoption_war_unlocked #MOVE THIS
-		set_country_flag = gacha_project_unlock #MOVE THIS
+		#set_country_flag = L40_adoption_war_unlocked #MOVE THIS
 	}
 }
 
@@ -119,25 +118,14 @@ country_event = {
 			L37 = {
 				random_owned_or_subject_province = {
 					limit = {
-						NOT = { has_province_flag = land_of_the_free_picked }
+						NOT = { has_province_modifier = L40_ananenas_orbit }
 						development = 3
 						OR = {
 							culture = mboala
 							culture = fomarati
 						}
 					}
-					set_province_flag = selected_for_high_card_flag #This is done this way to make the tooltip cleaner RE getting Fomarati as a free culture
-				}
-			}
-		}
-	}
-	
-	after = {
-		hidden_effect = {
-			L37 = {
-				random_owned_or_subject_province = {
-					limit = { has_province_flag = selected_for_high_card_flag }
-					clr_province_flag = selected_for_high_card_flag
+					save_event_target_as = high_card_target
 				}
 			}
 		}
@@ -145,41 +133,38 @@ country_event = {
 
 	option = {
 		name = flavour_maranakavi.2.a
+		goto = high_card_target
 		set_country_flag = L40_land_of_the_free_active
-		L37 = {
-			random_owned_or_subject_province = {
-				limit = { has_province_flag = selected_for_high_card_flag }
-				custom_tooltip = L40_high_card_tt
-				hidden_effect = {
-					random_list = {
-						1 = {
-							trigger = { base_tax = 2 }
-							add_base_tax = -1
-							6615 = { add_base_tax = 1 }
-						}
-						1 = {
-							trigger = { base_production = 2 }
-							add_base_production = -1
-							6615 = { add_base_production = 1 }
-						}
-						1 = {
-							trigger = { base_manpower = 2 }
-							add_base_manpower = -1
-							6615 = { add_base_manpower = 1 }
-						}
+		event_target:high_card_target = {
+			custom_tooltip = L40_high_card_tt
+			hidden_effect = {
+				random_list = {
+					1 = {
+						trigger = { base_tax = 2 }
+						add_base_tax = -1
+						6615 = { add_base_tax = 1 }
 					}
-					owner = {
-						add_opinion = {
-							who = L40
-							modifier = emigrant_enmity
-						}
+					1 = {
+						trigger = { base_production = 2 }
+						add_base_production = -1
+						6615 = { add_base_production = 1 }
+					}
+					1 = {
+						trigger = { base_manpower = 2 }
+						add_base_manpower = -1
+						6615 = { add_base_manpower = 1 }
 					}
 				}
-				add_province_modifier = {
-					name = L40_ananenas_orbit
-					duration = -1
+				owner = {
+					add_opinion = {
+						who = L40
+						modifier = emigrant_enmity
+					}
 				}
-				set_province_flag = land_of_the_free_picked
+			}
+			add_province_modifier = {
+				name = L40_ananenas_orbit
+				duration = -1
 			}
 		}
 		add_prestige = 3
@@ -204,12 +189,7 @@ country_event = {
 		}
 		if = {
 			limit = { 
-				L37 = {
-					any_owned_or_subject_province = {
-						has_province_flag = selected_for_high_card_flag
-						culture = fomarati
-					}
-				}
+				event_target:high_card_target = { culture = fomarati }
 				NOT = { has_country_flag = L40_fomarati_free } 
 			}
 			anb_add_accepted_culture_or_dip_power = { culture = fomarati free = yes }
@@ -232,7 +212,7 @@ country_event = {
 		has_country_flag = L40_land_of_the_free_active
 		L37 = {
 			any_owned_or_subject_province = {
-				NOT = { has_province_flag = land_of_the_free_picked }
+				NOT = { has_province_modifier = L40_ananenas_orbit }
 				development = 3
 				OR = {
 					culture = mboala
@@ -247,25 +227,14 @@ country_event = {
 			L37 = {
 				random_owned_or_subject_province = {
 					limit = {
-						NOT = { has_province_flag = land_of_the_free_picked }
+						NOT = { has_province_modifier = L40_ananenas_orbit }
 						development = 3
 						OR = {
 							culture = mboala
 							culture = fomarati
 						}
 					}
-					set_province_flag = selected_for_high_card_flag #This is done this way to make the tooltip cleaner RE getting Fomarati as a free culture
-				}
-			}
-		}
-	}
-	
-	after = {
-		hidden_effect = {
-			L37 = {
-				random_owned_or_subject_province = {
-					limit = { has_province_flag = selected_for_high_card_flag }
-					clr_province_flag = selected_for_high_card_flag
+					save_event_target_as = high_card_target
 				}
 			}
 		}
@@ -273,40 +242,37 @@ country_event = {
 
 	option = {
 		name = flavour_maranakavi.3.a
-		L37 = {
-			random_owned_or_subject_province = {
-				limit = { has_province_flag = selected_for_high_card_flag }
-				custom_tooltip = L40_high_card_tt
-				hidden_effect = {
-					random_list = {
-						1 = {
-							trigger = { base_tax = 2 }
-							add_base_tax = -1
-							6615 = { add_base_tax = 1 }
-						}
-						1 = {
-							trigger = { base_production = 2 }
-							add_base_production = -1
-							6615 = { add_base_production = 1 }
-						}
-						1 = {
-							trigger = { base_manpower = 2 }
-							add_base_manpower = -1
-							6615 = { add_base_manpower = 1 }
-						}
+		goto = high_card_target
+		event_target:high_card_target = {
+			custom_tooltip = L40_high_card_tt
+			hidden_effect = {
+				random_list = {
+					1 = {
+						trigger = { base_tax = 2 }
+						add_base_tax = -1
+						6615 = { add_base_tax = 1 }
 					}
-					owner = {
-						add_opinion = {
-							who = L40
-							modifier = emigrant_enmity
-						}
+					1 = {
+						trigger = { base_production = 2 }
+						add_base_production = -1
+						6615 = { add_base_production = 1 }
+					}
+					1 = {
+						trigger = { base_manpower = 2 }
+						add_base_manpower = -1
+						6615 = { add_base_manpower = 1 }
 					}
 				}
-				add_province_modifier = {
-					name = L40_ananenas_orbit
-					duration = -1
+				owner = {
+					add_opinion = {
+						who = L40
+						modifier = emigrant_enmity
+					}
 				}
-				set_province_flag = land_of_the_free_picked
+			}
+			add_province_modifier = {
+				name = L40_ananenas_orbit
+				duration = -1
 			}
 		}
 		add_prestige = 3
@@ -331,12 +297,7 @@ country_event = {
 		}
 		if = {
 			limit = { 
-				L37 = {
-					any_owned_or_subject_province = {
-						has_province_flag = selected_for_high_card_flag
-						culture = fomarati
-					}
-				}
+				event_target:high_card_target = { culture = fomarati }
 				NOT = { has_country_flag = L40_fomarati_free } 
 			}
 			anb_add_accepted_culture_or_dip_power = { culture = fomarati free = yes }
@@ -347,7 +308,7 @@ country_event = {
 				L37 = {
 					all_owned_or_subject_province = {
 						OR = {
-							has_province_flag = land_of_the_free_picked
+							has_province_modifier = L40_ananenas_orbit
 							AND = {
 								NOT = { development = 3 }
 								OR = {
@@ -511,12 +472,12 @@ country_event = {
 					}
 				}
 				every_owned_province = {
-					limit = { has_province_flag = land_of_the_free_picked is_capital = no }
+					limit = { has_province_modifier = L40_ananenas_orbit is_capital = no }
 					add_province_triggered_modifier = L40_mouthersbane_war_randomiser
 				}
 				every_subject_country = {
 					every_owned_province = {
-						limit = { has_province_flag = land_of_the_free_picked is_capital = no }
+						limit = { has_province_modifier = L40_ananenas_orbit  is_capital = no }
 						add_province_triggered_modifier = L40_mouthersbane_war_randomiser
 					}
 				}
@@ -585,12 +546,12 @@ country_event = {
 					}
 				}
 				every_owned_province = {
-					limit = { has_province_flag = land_of_the_free_picked is_capital = no }
+					limit = { has_province_modifier = L40_ananenas_orbit is_capital = no }
 					add_province_triggered_modifier = L40_mouthersbane_war_randomiser
 				}
 				every_subject_country = {
 					every_owned_province = {
-						limit = { has_province_flag = land_of_the_free_picked is_capital = no }
+						limit = { has_province_modifier = L40_ananenas_orbit is_capital = no }
 						add_province_triggered_modifier = L40_mouthersbane_war_randomiser
 					}
 				}
@@ -790,7 +751,7 @@ country_event = {
 		name = flavour_maranakavi.9.b
 		add_stability = -1
 		every_owned_province = {
-			limit = { has_province_flag = land_of_the_free_picked }
+			limit = { has_province_modifier = L40_ananenas_orbit }
 			add_nationalism = -10
 		}
 		add_country_modifier = {
@@ -943,7 +904,7 @@ country_event = {
 		name = flavour_maranakavi.15.a
 		define_advisor = {
 			type = statesman
-			name = "Adrianary Coastwalker"
+			name = "Andrianjaka Coastwalker"
 			skill = 3
 			cost_multiplier = 0.25
 		}
@@ -963,7 +924,6 @@ country_event = {
 
 	option = {
 		name = flavour_maranakavi.16.a
-		set_country_flag = L40_lets_go_gambling_flag
 		change_variable = {
 			which = FreeSpins
 			value = 10
@@ -999,7 +959,13 @@ country_event = {
 
 	option = {
 		name = flavour_maranakavi.17.a
-		trigger = { exists = L06 L06 = { ai = no } }
+		trigger = { 
+			exists = L06 
+			OR = {
+				L06 = { ai = no }
+				alliance_with = L06
+			}
+		}
 		custom_tooltip = zena_kizynakavi_tt
 		hidden_effect = {
 			L06 = {
@@ -1016,7 +982,11 @@ country_event = {
 
 	option = {
 		name = flavour_maranakavi.17.b
-		trigger = { exists = L06 L06 = { ai = yes } }
+		trigger = { 
+			exists = L06 
+			L06 = { ai = yes }
+			NOT = { alliance_with = L06 }
+		}
 		declare_war_with_cb = {
 			who = L06
 			casus_belli = cb_adoption_war
@@ -1080,6 +1050,7 @@ country_event = {
 	
 	option = {
 		name = flavour_maranakavi.18.b
+		trigger = { ai = no }
 		set_country_flag = L40_manual_adoption_flag
 		reverse_add_casus_belli = {
 			target = L40
@@ -1158,6 +1129,7 @@ country_event = {
 	is_triggered_only = yes
 	hidden = yes
 	trigger = {
+		L40 = { has_country_flag = L40_adoption_war_unlocked }
 		L40 = {
 			has_casus_belli = {
 				type = cb_adoption_war
@@ -1195,6 +1167,7 @@ country_event = {
 	is_triggered_only = yes
 	hidden = yes
 	trigger = {
+		L40 = { has_country_flag = L40_adoption_war_unlocked }
 		any_neighbor_country = {
 			OR = {
 				tag = L40
@@ -3899,7 +3872,7 @@ country_event = {
 		name = flavour_maranakavi.333.e
 		trigger = { has_saved_event_target = tychomancy_target_0 }
 		highlight = yes
-		goto = event_target:tychomancy_target_0
+		goto = tychomancy_target_0
 		custom_tooltip = gacha_not_unlocked_here_tt
 		tychomancy_preparation = { targetnum = tychomancy_target_0 }
 		set_country_flag = tychomancy_picked_0
@@ -3907,21 +3880,21 @@ country_event = {
 
 	option = {
 		name = flavour_maranakavi.333.a
-		goto = event_target:tychomancy_target_1
+		goto = tychomancy_target_1
 		tychomancy_preparation = { targetnum = tychomancy_target_1 }
 		set_country_flag = tychomancy_picked_1
 	}
 	
 	option = {
 		name = flavour_maranakavi.333.b
-		goto = event_target:tychomancy_target_2
+		goto = tychomancy_target_2
 		tychomancy_preparation = { targetnum = tychomancy_target_2 }
 		set_country_flag = tychomancy_picked_2
 	}
 	
 	option = {
 		name = flavour_maranakavi.333.c
-		goto = event_target:tychomancy_target_3
+		goto = tychomancy_target_3
 		tychomancy_preparation = { targetnum = tychomancy_target_3 }
 		set_country_flag = tychomancy_picked_3
 	}
@@ -3949,7 +3922,7 @@ country_event = {
 	option = {
 		name = flavour_maranakavi.334.e
 		trigger = { has_country_flag = tychomancy_picked_0 }
-		goto = event_target:tychomancy_target_0
+		goto = tychomancy_target_0
 		hidden_effect = {
 			event_target:tychomancy_target_0 = {
 				owner = { 
@@ -3966,7 +3939,7 @@ country_event = {
 	option = {
 		name = flavour_maranakavi.334.a
 		trigger = { has_country_flag = tychomancy_picked_1 }
-		goto = event_target:tychomancy_target_1
+		goto = tychomancy_target_1
 		hidden_effect = {
 			event_target:tychomancy_target_1 = {
 				owner = { 
@@ -3983,7 +3956,7 @@ country_event = {
 	option = {
 		name = flavour_maranakavi.334.b
 		trigger = { has_country_flag = tychomancy_picked_2 }
-		goto = event_target:tychomancy_target_2
+		goto = tychomancy_target_2
 		hidden_effect = {
 			event_target:tychomancy_target_2 = {
 				owner = { 
@@ -4000,7 +3973,7 @@ country_event = {
 	option = {
 		name = flavour_maranakavi.334.c
 		trigger = { has_country_flag = tychomancy_picked_3 }
-		goto = event_target:tychomancy_target_3
+		goto = tychomancy_target_3
 		hidden_effect = {
 			event_target:tychomancy_target_3 = {
 				owner = { 
@@ -4588,6 +4561,7 @@ country_event = {
 			1 = {
 				trigger = {
 					NOT = { has_country_flag = nakavi_flag_39 }
+					has_country_flag = L40_adoption_war_unlocked
 				}
 				set_country_flag = nakavi_flag_39
 				country_event = {
@@ -6003,6 +5977,9 @@ country_event = {
 	option = {
 		name = flavour_maranakavi.53839.a
 		nakavi_ruler_effect = yes
+		hidden_effect = {
+			change_mil = 3
+		}
 		add_republican_tradition = -3
 		add_ruler_modifier = {
 			name = nakavi_war_hawk
@@ -6431,5 +6408,57 @@ country_event = {
 	option = {
 		name = flavour_maranakavi.53899.a
 		capital_scope = { add_province_triggered_modifier = nakavi_election_randomiser }
+	}
+}
+
+country_event = {
+	id = flavour_maranakavi.3740
+	title = flavour_maranakavi.3740.t
+	desc = flavour_maranakavi.3740.d
+	picture = CROSSROAD_eventPicture
+	
+	is_triggered_only = yes
+	hidden = yes
+
+	option = {
+		name = flavour_maranakavi.3740.a
+		set_variable = { which = totalLoserDev value = 0 }
+		multiply_variable = { which = totalLoserDev value = 5 }
+		while = { 
+			limit = { check_variable = { which = totalLoserDev value = 2 } }
+			add_treasury = 1
+			change_variable = { which = totalLoserDev value = -2 }
+		}
+		L37 = {
+			every_subject_country = { L40 = { vassalize = PREV } }
+			every_owned_province = { cede_province = L40 }
+		}
+		every_known_country = {
+			limit = {
+				capital_scope = { region = fahvanosy_region }
+			}
+			add_aggressive_expansion = {
+				who = L40
+				value = 20
+				apply_calc = yes
+			}
+		}
+		clr_country_flag = L40_in_mouthersbane_war
+	}
+}
+
+country_event = {
+	id = flavour_maranakavi.69696969
+	title = flavour_maranakavi.53899.t
+	desc = flavour_maranakavi.53899.d
+	picture = CROSSROAD_eventPicture
+	
+	is_triggered_only = yes
+	hidden = yes
+
+	option = {
+		name = flavour_maranakavi.53899.a
+		set_country_flag = L40_lets_go_gambling_flag
+		swap_non_generic_missions = yes
 	}
 }
