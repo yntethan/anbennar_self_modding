@@ -21783,16 +21783,131 @@ B54_se_subtract_construction_cost_effect = {
 }
 
 B54_se_subtract_development_cost_effect = {
-	hidden_effect = { owner = { change_variable = { which = var_B54_total_gov_power value = -2500 } } }
-	custom_tooltip = B54_tt_aid_development_cost
-	if = { limit = { owner = { NOT = { check_variable = { which = var_B54_total_gov_power value = 2500 } } } }
-		custom_tooltip = B54_tt_cost_unaffordable
-		hidden_effect = {
-			owner = {
+	hidden_effect = {
+		# Determine whether other sources of dev cost reductions are enough to reach the floor dev cost value, if so, scale the gov power cost accordingly.
+		owner = {
+			export_to_variable = {
+				which = var_B54_local_dev_cost
+				value = modifier:local_development_cost
+				who = PREV
+			}
+			# These calculations happen after local dev has been increased, meaning that local cost is slightly higher than it "should" be, which must be offset.
+			PREV = {
+				if = { limit = { development = 150 }
+					owner = { subtract_variable = { which = var_B54_local_dev_cost value = 0.45 } }
+				}
+				else_if = { limit = { development = 140 }
+					owner = { subtract_variable = { which = var_B54_local_dev_cost value = 0.42 } }
+				}
+				else_if = { limit = { development = 130 }
+					owner = { subtract_variable = { which = var_B54_local_dev_cost value = 0.39 } }
+				}
+				else_if = { limit = { development = 120 }
+					owner = { subtract_variable = { which = var_B54_local_dev_cost value = 0.36 } }
+				}
+				else_if = { limit = { development = 110 }
+					owner = { subtract_variable = { which = var_B54_local_dev_cost value = 0.33 } }
+				}
+				else_if = { limit = { development = 100 }
+					owner = { subtract_variable = { which = var_B54_local_dev_cost value = 0.30 } }
+				}
+				else_if = { limit = { development = 90 }
+					owner = { subtract_variable = { which = var_B54_local_dev_cost value = 0.27 } }
+				}
+				else_if = { limit = { development = 80 }
+					owner = { subtract_variable = { which = var_B54_local_dev_cost value = 0.24 } }
+				}
+				else_if = { limit = { development = 70 }
+					owner = { subtract_variable = { which = var_B54_local_dev_cost value = 0.21 } }
+				}
+				else_if = { limit = { development = 60 }
+					owner = { subtract_variable = { which = var_B54_local_dev_cost value = 0.18 } }
+				}
+				else_if = { limit = { development = 50 }
+					owner = { subtract_variable = { which = var_B54_local_dev_cost value = 0.15 } }
+				}
+				else_if = { limit = { development = 40 }
+					owner = { subtract_variable = { which = var_B54_local_dev_cost value = 0.12 } }
+				}
+				else_if = { limit = { development = 30 }
+					owner = { subtract_variable = { which = var_B54_local_dev_cost value = 0.09 } }
+				}
+				else_if = { limit = { development = 20 }
+					owner = { subtract_variable = { which = var_B54_local_dev_cost value = 0.06 } }
+				}
+				else_if = { limit = { development = 10 }
+					owner = { subtract_variable = { which = var_B54_local_dev_cost value = 0.03 } }
+				}
+			}
+			export_to_variable = {
+				which = var_B54_country_dev_cost
+				value = modifier:development_cost
+			}
+			export_to_variable = {
+				which = var_B54_country_apc_reduction
+				value = modifier:all_power_cost
+			}
+			set_variable = { which = var_B54_cumulative_dev_discount value = 0 }
+			change_variable = { which = var_B54_cumulative_dev_discount which = var_B54_local_dev_cost }
+			change_variable = { which = var_B54_cumulative_dev_discount which = var_B54_country_dev_cost }
+			change_variable = { which = var_B54_cumulative_dev_discount which = var_B54_country_apc_reduction }
+
+			# Special case: capital gets up to -50% dev cost discount based on total development, which is not counted as local dev cost for some reason.
+			if = { limit = { PREV = { is_capital = yes } }
+				# Yes, it needs to be done like this, because total_development does not work with export_to_variable, since it 
+				if = { limit = { total_development = 1000 } # Max discount.
+					set_variable = { which = var_B54_capital_total_dev_discount value = 0.5 }
+				}
+				if = { limit = { NOT = { total_development = 1000 } }
+					export_to_variable = { which = var_B54_capital_total_dev_discount value = total_development }
+					divide_variable = { which = var_B54_capital_total_dev_discount value = 2000 }
+				}
+				subtract_variable = { which = var_B54_cumulative_dev_discount which = var_B54_capital_total_dev_discount }
+			}
+
+			# Add 0.9 and flip sign of var_B54_cumulative_dev_discount to get the amount of "wasted" dev cost reduction
+			set_variable = { which = var_B54_dev_discount_wasted which = var_B54_cumulative_dev_discount }
+			change_variable = { which = var_B54_dev_discount_wasted value = 0.9 }
+			multiply_variable = { which = var_B54_dev_discount_wasted value = -100 } # Go from 0.0X to X, makes it work better.
+			if = { limit = { check_variable = { which = var_B54_dev_discount_wasted value = 0 } }
+				# There is wasted dev cost reduction.
+				# Figure out how much dev cost reduction if from the gov mechanic.
+				if = { limit = { PREV = { has_province_modifier = B54_pmod_necronomics_aid_development_3 } }
+					set_variable = { which = var_B54_gov_power_dev_discount value = 20 }
+				}
+				if = { limit = { PREV = { has_province_modifier = B54_pmod_necronomics_aid_development_2 } }
+					set_variable = { which = var_B54_gov_power_dev_discount value = 15 }
+				}
+				if = { limit = { PREV = { has_province_modifier = B54_pmod_necronomics_aid_development_1 } }
+					set_variable = { which = var_B54_gov_power_dev_discount value = 10 }
+				}
+
+				if = { limit = { check_variable = { which = var_B54_dev_discount_wasted which = var_B54_gov_power_dev_discount } }
+					# Gov power cost reduction was superfluous, no cost.
+					set_variable = { which = var_B54_gov_power_cost value = 0 }
+				}
+				if = { limit = { NOT = { check_variable = { which = var_B54_dev_discount_wasted which = var_B54_gov_power_dev_discount } } }
+					# Between 0% and 100% of the gov power discount actually made a difference.
+					# Also 100x'ing some variables here, otherwise it seems to round down.
+					set_variable = { which = var_B54_gov_power_share_wasted which = var_B54_dev_discount_wasted }
+					divide_variable = { which = var_B54_gov_power_share_wasted which = var_B54_gov_power_dev_discount }
+					multiply_variable = { which = var_B54_gov_power_share_wasted value = 100 }
+					set_variable = { which = var_B54_gov_power_cost value = 100 }
+					subtract_variable = { which = var_B54_gov_power_cost which = var_B54_gov_power_share_wasted }
+					multiply_variable = { which = var_B54_gov_power_cost value = 25 }
+				}
+			}
+			if = { limit = { NOT = { check_variable = { which = var_B54_dev_discount_wasted value = 0 } } }
+				# No wasted dev cost reduction, full cost.
+				set_variable = { which = var_B54_gov_power_cost value = 2500 }
+			}
+			subtract_variable = { which = var_B54_total_gov_power which = var_B54_gov_power_cost }
+			custom_tooltip = B54_tt_aid_development_cost
+			if = { limit = { NOT = { check_variable = { which = var_B54_total_gov_power value = 2500 } } }
 				B54_se_disable_aid_development = yes
 				country_event = { id = flavor_esthil.106 }
 			}
-		}
+		}	
 	}
 }
 
@@ -22159,8 +22274,8 @@ B54_se_remove_necronomics_mods = {
 		hidden_effect = {
 			remove_country_modifier = B54_cmod_necronomics_aid_construction
 			every_owned_province = {
-				remove_province_modifier = B54_pmod_necronomics_aid_development_2
 				remove_province_modifier = B54_pmod_necronomics_aid_development_1
+				remove_province_modifier = B54_pmod_necronomics_aid_development_2
 				remove_province_modifier = B54_pmod_necronomics_aid_development_3
 				remove_province_modifier = B54_pmod_deadmines_active_1
 				remove_province_modifier = B54_pmod_reapfields_active_1

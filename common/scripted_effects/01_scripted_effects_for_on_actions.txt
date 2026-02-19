@@ -9043,6 +9043,18 @@ on_development_effect = {
 			}
 		}
 	}
+	# Esthil
+	if = {
+		limit = { 
+			owner = { is_or_was_tag = { tag = B54 } } 
+			OR = {
+				has_province_modifier = B54_pmod_necronomics_aid_development_3
+				has_province_modifier = B54_pmod_necronomics_aid_development_2
+				has_province_modifier = B54_pmod_necronomics_aid_development_1
+			}
+		}
+		B54_se_subtract_development_cost_effect = yes
+	}
 }
 
 # THIS = Province, FROM = Country, ROOT = Merc Unit

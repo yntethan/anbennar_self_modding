@@ -7080,18 +7080,6 @@ on_adm_development = {
 			}
 		}
 	}
-
-	if = { 
-		limit = { 
-			owner = { is_or_was_tag = { tag = B54 } } 
-			OR = {
-				has_province_modifier = B54_pmod_necronomics_aid_development_3
-				has_province_modifier = B54_pmod_necronomics_aid_development_2
-				has_province_modifier = B54_pmod_necronomics_aid_development_1
-			}
-		}
-		B54_se_subtract_development_cost_effect = yes
-	}
 }
 
 # province
@@ -7145,18 +7133,6 @@ on_dip_development = {
 			}
 		}
 	}
-
-	if = { 
-		limit = { 
-			owner = { is_or_was_tag = { tag = B54 } } 
-			OR = {
-				has_province_modifier = B54_pmod_necronomics_aid_development_3
-				has_province_modifier = B54_pmod_necronomics_aid_development_2
-				has_province_modifier = B54_pmod_necronomics_aid_development_1
-			}
-		}
-		B54_se_subtract_development_cost_effect = yes
-	}
 }
 
 # province
@@ -7198,18 +7174,6 @@ on_mil_development = {
 				modifier = developed_subject_z88
 			}
 		}
-	}
-
-	if = { 
-		limit = { 
-			owner = { is_or_was_tag = { tag = B54 } } 
-			OR = {
-				has_province_modifier = B54_pmod_necronomics_aid_development_3
-				has_province_modifier = B54_pmod_necronomics_aid_development_2
-				has_province_modifier = B54_pmod_necronomics_aid_development_1
-			}
-		}
-		B54_se_subtract_development_cost_effect = yes
 	}
 }
 
