@@ -32,7 +32,7 @@ country_event = {
 
 		gov_power_var_effect_granular = { #Reduce Gov Power
 			mechanic = anzara_resurgence_mechanic
-			power = anzara_resurgence_power
+			power = anzara_power
 			var = zerat_noble_influence
 			sign = -
 		}
@@ -220,5 +220,43 @@ country_event = {
 		}
 		add_treasury = 250
 		anzara_add_gov_power = { amount = 10 }
+	}
+}
+
+country_event = {
+	id = flavour_zerat.6 #An Old Enemy
+	title = flavour_zerat.6.t
+	desc = flavour_zerat.6.d
+	picture = DIPLOMACY_eventPicture
+
+	is_triggered_only = yes
+
+	trigger = {
+	}
+	
+	option = {
+		name = flavour_zerat.6.a
+		#Insert anzara gov change
+		if = {
+			limit = {
+				any_known_country = {
+					capital_scope = {
+						region = horashesh_region
+					}
+				}
+			}
+			random_known_country = {
+				limit = {
+					capital_scope = {
+						region = horashesh_region
+					}
+				}
+			}
+		}
+		else = {
+			horashesh_region = {
+				add_claim = ROOT
+			}
+		}
 	}
 }

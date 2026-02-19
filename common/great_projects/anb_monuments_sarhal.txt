@@ -4194,7 +4194,12 @@ dummy_shalazar_spire = {
 		NOT = { has_global_flag = gate_of_earth_revealed }
 		owner = {
 			if = {
-				limit = { NOT = { mission_completed = khatalashya_approve_examination } }  
+				limit = { 
+					NOT = { 
+						mission_completed = khatalashya_approve_examination
+						has_country_flag = zerat_shalazar_spire_bypass
+					}
+				}  
 				culture_group = lizardfolk
 				custom_trigger_tooltip = {
 					tooltip = lizard_spires_dummy_shalazar_tt
@@ -4217,7 +4222,12 @@ dummy_shalazar_spire = {
 		owner = {
 			culture_group = lizardfolk
 			if = {
-				limit = { NOT = { mission_completed = khatalashya_approve_examination } }
+				limit = { 
+					NOT = { 
+						mission_completed = khatalashya_approve_examination
+						has_country_flag = zerat_shalazar_spire_bypass
+					}
+				}
 				custom_trigger_tooltip = {
 					tooltip = lizard_spires_dummy_shalazar_tt
 					OR = {
@@ -4239,7 +4249,12 @@ dummy_shalazar_spire = {
 		owner = {
 			culture_group = lizardfolk
 			if = {
-				limit = { NOT = { mission_completed = khatalashya_approve_examination } }
+				limit = { 
+					NOT = { 
+						mission_completed = khatalashya_approve_examination
+						has_country_flag = zerat_shalazar_spire_bypass
+					}
+				}
 				custom_trigger_tooltip = {
 					tooltip = lizard_spires_dummy_shalazar_tt
 					OR = {

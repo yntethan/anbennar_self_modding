@@ -354,7 +354,7 @@ zerat_2 = {
 			custom_tooltip = zerat_lake_reward_1_tt
 			tooltip = {
 				add_province_modifier = {
-					name = zerat_lake_revial
+					name = zerat_lake_revival
 					duration = -1
 				}
 				add_base_tax = 1
@@ -466,7 +466,7 @@ zerat_2 = {
 			porhonozy_area = {
 				add_siberian_construction = 0
 			}
-			biviri_area = {
+			bivirir_area = {
 				add_siberian_construction = 0
 			}
 			zuvaziva_area = {
@@ -494,11 +494,57 @@ zerat_2 = {
 			zerat_oust_the_dragon
 			zerat_towards_our_spire
 		}
-		provinces_to_highlight = {  } 
+		provinces_to_highlight = {  
+			OR = {
+				AND = {
+					area = zuvaziva_area
+					NOT = { owned_by = ROOT }
+				}
+				AND = {
+					province_id = 5863 #Gamyi
+					NOT = {
+						AND = {
+							has_fort_building_trigger = yes
+							has_production_building_trigger = yes
+							has_manpower_building_trigger = yes
+							has_great_project = {
+								type = kuiika_gamyi
+								tier = 2
+							}
+						}
+					}
+				}
+			}
+		} 
 
-		trigger = {  } 
+		trigger = {  
+			zuvaziva_area = {
+				type = all
+				owned_by = ROOT
+			}
+			5863 = { #Gamyi
+				has_fort_building_trigger = yes
+				has_production_building_trigger = yes
+				has_manpower_building_trigger = yes
+				has_great_project = {
+					type = kuiika_gamyi
+					tier = 2
+				}
+			}
+		} 
 
-		effect = {  } 
+		effect = {  
+			zuvaziva_area = {
+				change_religion = ROOT
+				change_culture = ROOT
+			}
+			5863 = { #Gamyi
+				add_province_modifier = {
+					name = zerat_reclaimed_the_spire
+					duration = -1
+				}
+			}
+		} 
 	}
 
 	zerat_the_highland_khets = {
@@ -815,9 +861,21 @@ zerat_3 = {
 		}
 		provinces_to_highlight = {  } 
 
-		trigger = {  } 
+		trigger = {  
+			num_of_owned_provinces_with = {
+				value = 100
+				superregion = taneyas_superregion
+			}
+			army_size = 75
+			legitimacy = 100
+			anzara_gov_power_check = { amount = 60 }
+		} 
 
-		effect = {  } 
+		effect = {  
+			override_country_name = ANZARA
+			set_country_flag = zerat_anzara_formed
+			country_event = { id = ideagroups.1 } #Swap Ideas
+		} 
 	}
 
 	zerat_establish_the_capitals = {
@@ -1151,22 +1209,141 @@ zerat_4 = {
 			zerat_the_city_of_the_south
 			zerat_avenge_the_shadowfang_invasion
 		}
-		provinces_to_highlight = {  } 
+		provinces_to_highlight = {  
+			OR = {
+				same_trade_node_as = 5921 #Zerat
+				same_trade_node_as = 1458 #Zerat
+			}
+			NOT = {
+				province_id = 5834 #Karyshyr
+				province_id = 5941 #Nazhni
+				province_id = 6033 #Razynkan
+				is_sea = yes
+				is_wasteland = yes
+			}
+			AND = {
+				province_has_center_of_trade_of_level = 1
+				NOT = { province_has_center_of_trade_of_level = 2 }
+			}
+			OR = {
+				NOT = { owned_by = ROOT }
+				NOT = { has_trade_building_trigger = yes }
+				NOT = { culture = ichiadza_lizardfolk }
+			}
+		} 
 
-		trigger = {  } 
+		trigger = {
+			custom_trigger_tooltip = {
+				tooltip = zerat_control_the_rivers_tt
+				1458 = { #Adzalaz Gulf
+					all_trade_node_member_province = {
+						OR = {
+							NOT = { province_has_center_of_trade_of_level = 1 }
+							province_id = 5834 #Karyshyr
+							province_id = 5941 #Nazhni
+							province_id = 6033 #Razynkan
+							is_sea = yes
+							is_wasteland = yes
+							AND = {
+								owned_by = ROOT
+								province_has_center_of_trade_of_level = 2
+								has_trade_building_trigger = yes
+								culture = ichiadza_lizardfolk
+							}
+						}
+					}
+				}
+				5921 = { #Zerat Node
+					all_trade_node_member_province = {
+						OR = {
+							NOT = { province_has_center_of_trade_of_level = 1 }
+							is_sea = yes
+							is_wasteland = yes
+							AND = {
+								owned_by = ROOT
+								province_has_center_of_trade_of_level = 2
+								has_trade_building_trigger = yes
+								culture = ichiadza_lizardfolk
+							}
+						}
+					}
+				}
+			}  
+		} 
 
-		effect = {  } 
+		effect = {  
+			add_country_modifier = {
+				name = zerat_river_roads
+				duration = -1
+			}
+			odu_kherass_region = {
+				add_permanent_claim = ROOT
+			}
+		} 
 	}
 
 	zerat_the_former_capital = {
 		icon = ned_dykes
 		position = 8
 		required_missions = { zerat_control_the_rivers } 
-		provinces_to_highlight = {  } 
+		provinces_to_highlight = {  
+			OR = {
+				AND = {
+					culture = rhada_lizardfolk
+					NOT = { owned_by = ROOT }
+				}
+				AND = {
+					province_id = 5650
+					NOT = {
+						has_great_project = {
+							type = dummy_shalazar_spire
+							tier = 1
+						}
+					}
+				}
+			}
+		} 
 
-		trigger = {  } 
+		trigger = {  
+			NOT = {
+				any_province = {
+					culture = rhada_lizardfolk
+					NOT = { owned_by = ROOT }
+				}
+			}
+			OR = {
+				5650 = { #Shalazar
+					has_great_project = {
+						type = dummy_shalazar_spire
+						tier = 1
+					}
+				}
+				estate_loyalty = {
+					estate = estate_mages
+					loyalty = 60
+				}
+			}
+		} 
 
-		effect = {  } 
+		effect = {  
+			5650 = { #Shalazar
+				add_province_modifier = {
+					name = zerat_centre_of_the_east
+					duration = -1
+				}
+			}
+			custom_tooltip = zerat_former_capital_tt
+			set_country_flag = zerat_shalazar_spire_bypass
+			set_country_flag = zerat_shalazar_revenge_button
+			tiki_shalazar_area = {
+				change_culture = ROOT
+				change_religion = ROOT
+			}
+			tiki_ra_shaga_area = {
+				change_culture = ROOT
+				change_religion = ROOT
+			}
+		} 
 	}
 
 	zerat_shalazars_prestige = {
@@ -1447,11 +1624,78 @@ zerat_5 = {
 		icon = ned_dykes
 		position = 7
 		required_missions = { zerat_avenge_the_shadowfang_invasion } 
-		provinces_to_highlight = {  } 
+		provinces_to_highlight = {  
+			OR = {
+				AND = {
+					has_province_modifier = zerat_prototype_ashana_compounds
+					OR = {
+						base_tax = 1
+						base_production = 1
+						NOT = { base_manpower = 3 }
+						NOT = { has_manpower_building_trigger = yes }
+						NOT = {
+							num_of_units_in_province = {
+								who = ROOT
+								type = infantry
+								amount = 5
+							}
+						}
+					}
+				}
+				culture = ashhana_lizardfolk
+			}
+		} 
 
-		trigger = {  } 
+		trigger = {
+			custom_trigger_tooltip = {
+				tooltip = zerat_improve_the_compounds_tt
+				all_owned_province = {
+					OR = {
+						NOT = { 
+							has_province_modifier = zerat_prototype_ashana_compounds
+						}
+						AND = {
+							base_tax = 1
+							base_production = 1
+							base_manpower = 3
+							has_manpower_building_trigger = yes
+							num_of_units_in_province = {
+								who = ROOT
+								type = infantry
+								amount = 5
+							}
+						}
+					}
+				}
+			}
+			NOT = {
+				any_province = {
+					culture = ashhana_lizardfolk
+				}
+			}
+		} 
 
-		effect = {  } 
+		effect = {
+			custom_tooltip = zerat_improve_the_compounds_reward_tt
+			hidden_effect = {  
+				every_owned_province = {
+					limit = {
+						has_province_modifier = zerat_prototype_ashana_compounds
+					}
+					add_base_manpower = 3
+					kill_units = {
+						who = ROOT
+						type = infantry
+						amount = 5
+					}
+					remove_province_modifier = zerat_prototype_ashana_compounds
+					add_province_modifier = {
+						name = zerat_prototype_ashana_compounds_upgraded
+						duration = -1
+					}
+				}
+			}
+		} 
 	}
 
 	zerat_the_northern_threat = {

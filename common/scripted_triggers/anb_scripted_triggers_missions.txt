@@ -2858,3 +2858,12 @@ deranne_ynnic_dam_upgrade_check = {
 		NOT = { has_province_flag = deranne_dam_construction_flag }
     }
 }
+
+#Zerat/Anzara
+anzara_gov_power_check = {
+	has_government_power = {
+		mechanic_type = anzara_resurgence_mechanic
+		power_type = anzara_power
+		value = $amount$
+	}
+}

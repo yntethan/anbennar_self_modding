@@ -21371,7 +21371,7 @@ S61_upgrade_ways_of_war = {
 anzara_add_gov_power = {
 	add_government_power = {
 		mechanic_type = anzara_resurgence_mechanic
-		power_type = anzara_resurgence_power
+		power_type = anzara_power
 		value = $amount$
 	}
 }
