@@ -101,6 +101,9 @@ country_event = {
 			months = 300
 		}
 		every_owned_province = {
+			limit = {
+				is_core = G43
+			}
 			remove_core = G43
 		}
 	}
@@ -122,9 +125,11 @@ country_event = {
 		}
 		eekinahi_area = {
 			change_tribal_land = ROOT
+			remove_claim = G43
 		}
 		tilsikabahn_area = {
 			change_tribal_land = ROOT
+			remove_claim = G43
 		}
 		add_treasury = -500
 	}
