@@ -18015,11 +18015,7 @@ artifice_invention_mechanim_deconstructor = {
 			factor = 0
 			OR = {
 				over_artifice_capacity = yes
-				NOT = {
-					any_owned_province = {
-						fast_has_pop_of_race = { race = mechanim }
-					}
-				}
+				fast_owns_num_pops_of_race = { race = mechanim amount = 1 }
 			}
 		}
 	}
