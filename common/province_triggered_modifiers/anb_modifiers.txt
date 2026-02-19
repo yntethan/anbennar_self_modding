@@ -7433,3 +7433,23 @@ tychomancy_randomiser = {
 	on_deactivation = {
 	}
 }
+
+nakavi_election_randomiser = {
+	hidden = yes
+
+	potential = {
+		always = yes
+	}
+
+	trigger = {
+		always = yes
+	}
+
+	on_activation = {
+		owner = { country_event = { id = flavour_maranakavi.538 } }
+		remove_province_triggered_modifier = nakavi_election_randomiser
+	}
+
+	on_deactivation = {
+	}
+}

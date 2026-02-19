@@ -3818,3 +3818,9 @@ luckily_stole_from_us = {
 	opinion = -30
 	years = 30
 }
+nationalist_elected = {
+	opinion = -25
+}
+shadow_swamp_first_elected = {
+	opinion = 50
+}

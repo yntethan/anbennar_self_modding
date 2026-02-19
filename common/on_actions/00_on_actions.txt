@@ -5042,6 +5042,24 @@ on_new_monarch = {
 			id = tsukqiao.500
 		}
 	}
+
+	if = {
+		limit = { has_country_flag = power_couple_flag }
+		clr_country_flag = power_couple_flag
+		if = {
+			limit = { employed_advisor = { category = ADM name = root_name } }
+			remove_advisor_by_category = ADM
+		}
+		else_if = {
+			limit = { employed_advisor = { category = DIP name = root_name } }
+			remove_advisor_by_category = DIP
+		}
+		else_if = {
+			limit = { employed_advisor = { category = MIL name = root_name } }
+			remove_advisor_by_category = MIL
+		}
+		clear_saved_name = root_name
+	}
 }
 
 on_new_consort = {
@@ -5566,6 +5584,13 @@ on_new_term_election = {
 		flavour_maranakavi.6777323
 		flavour_maranakavi.6777381 #Komina
 	}
+	if = { #Maranakavi and Kizynakavi
+		limit = {
+			in_nakavi = yes
+			NOT = { has_reform = gacha_kizynakavi_reform }
+		}
+		capital_scope = { add_province_triggered_modifier = nakavi_election_randomiser } 
+	}
 }
 
 # country
@@ -5602,6 +5627,13 @@ on_death_election = {
 		}
 		set_country_flag = allclan_death_election
 		country_event = { id = allclan.1000 }
+	}
+	if = { #Maranakavi and Kizynakavi
+		limit = {
+			in_nakavi = yes
+			NOT = { has_reform = gacha_kizynakavi_reform }
+		}
+		capital_scope = { add_province_triggered_modifier = nakavi_election_randomiser } 
 	}
 	events = {
 		701		# Election event
@@ -24655,6 +24687,22 @@ on_colony_established = {
 			}
 		}
 	}
+	if = {
+		limit = {
+			has_province_modifier = L40_fatherland_cometh_empty
+			owner = {
+				OR = {
+					tag = L40
+					overlord = { tag = L40 }
+				}
+			}
+		}
+		add_province_modifier = {
+			name = L40_fatherland_cometh
+			duration = -1
+		}
+		change_native_hostileness = -20
+	}
 }
 
 #scope = new country, FROM = parent country 1.35
@@ -26610,6 +26658,17 @@ on_colony_finished = { #ROOT - Province
 		}
 		dauvek_veker_secure_road_colony_finished = yes
 	}
+
+	if = {
+		limit = {
+			OR = {
+				has_province_modifier = L40_fatherland_cometh
+				has_province_modifier = L40_fatherland_cometh_empty
+			}
+		}
+		remove_province_modifier = L40_fatherland_cometh
+		remove_province_modifier = L40_fatherland_cometh_empty
+	}
 }
 
 on_advisor_hired = { #ROOT - Country
@@ -26990,6 +27049,18 @@ on_adm_tech_taken = { #ROOT - Country, executed after on_tech_taken!
 		limit = { has_country_modifier = L40_echo_adm }
 		remove_country_modifier = L40_echo_adm
 	}
+	if = {
+		limit = { has_country_modifier = nakavi_scientist_reward_adm }
+		remove_country_modifier = nakavi_scientist_reward_adm
+	}
+	if = {
+		limit = { has_ruler_flag = nakavi_scientist_flag }
+		clr_ruler_flag = nakavi_scientist_flag
+		add_country_modifier = {
+			name = nakavi_scientist_reward_adm
+			duration = -1
+		}
+	}
 }
 
 on_dip_tech_taken = { #ROOT - Country, executed after on_tech_taken!
@@ -27013,6 +27084,18 @@ on_dip_tech_taken = { #ROOT - Country, executed after on_tech_taken!
 	if = {
 		limit = { has_country_modifier = L40_echo_dip }
 		remove_country_modifier = L40_echo_dip
+	}
+	if = {
+		limit = { has_country_modifier = nakavi_scientist_reward_dip }
+		remove_country_modifier = nakavi_scientist_reward_dip
+	}
+	if = {
+		limit = { has_ruler_flag = nakavi_scientist_flag }
+		clr_ruler_flag = nakavi_scientist_flag
+		add_country_modifier = {
+			name = nakavi_scientist_reward_dip
+			duration = -1
+		}
 	}
 }
 
@@ -27040,6 +27123,18 @@ on_mil_tech_taken = { #ROOT - Country, executed after on_tech_taken!
 	if = {
 		limit = { has_country_modifier = L40_echo_mil }
 		remove_country_modifier = L40_echo_mil
+	}
+	if = {
+		limit = { has_country_modifier = nakavi_scientist_reward_mil }
+		remove_country_modifier = nakavi_scientist_reward_mil
+	}
+	if = {
+		limit = { has_ruler_flag = nakavi_scientist_flag }
+		clr_ruler_flag = nakavi_scientist_flag
+		add_country_modifier = {
+			name = nakavi_scientist_reward_mil
+			duration = -1
+		}
 	}
 }
 

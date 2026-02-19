@@ -15296,6 +15296,14 @@ on_province_owner_change_effect = {
 		}
 		cede_province = event_target:mazava_consolidator
 	}
+	if = {
+		limit = {
+			has_province_modifier = L40_fatherland_cometh_empty
+			NOT = { owner = { tag = L40 } }
+			NOT = { owner = { overlord = { tag = L40 } } }
+		}
+		change_native_hostileness = 10
+	}
 }
 
 on_primary_culture_changed_effect = {

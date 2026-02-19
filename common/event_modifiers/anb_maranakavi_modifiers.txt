@@ -1,7 +1,7 @@
 #Maranakavi! Awoooooooooooo! - Jelly
 L40_four_weeks_to_live = {
-	divination_experience_mod = 60
-	mages_estate_experience_mod = -0.5
+	divination_experience_mod = 2.25
+	mages_estate_experience_mod = -2
 }
 L40_ananena_absent = {
 	min_local_autonomy = 90
@@ -395,4 +395,178 @@ L40_extra_lucky = {
 }
 L40_first_expedition = {
 	colonists = 1
+}
+L40_fatherland_cometh_empty = {
+}
+L40_fatherland_cometh = {
+	local_colonist_placement_chance = 0.5
+}
+L40_no_song_unsung = {
+	divination_experience_mod = 0.1
+	mages_estate_experience_mod = 0.25
+}
+L40_except_that_one = {
+	necromancy_experience_mod = -2
+}
+L40_adventure_apace = {
+	regiment_disembark_speed = 0.25
+	land_morale = 0.1
+}
+L40_zena_riots = {
+	local_defensiveness = -0.5
+	local_unrest = 10
+	local_friendly_movement_speed = -0.5
+}
+L40_zena_minor_conflicts = {
+	global_unrest = 5
+	all_estate_loyalty_equilibrium = -0.1
+}
+
+#Election Stuff
+nakavi_centrist = {
+	stability_cost_modifier = -0.1
+}
+nakavi_technocrat = {
+	technology_cost = -0.1
+}
+nakavi_revolutionary = {
+	all_estate_loyalty_equilibrium = -0.05
+	idea_cost = -0.1
+	land_morale = 0.1
+}
+nakavi_worker = {
+	production_efficiency = 0.1
+	global_tax_modifier = -0.1
+}
+nakavi_trump = {
+	global_unrest = -10
+}
+nakavi_young = {
+	development_cost = -0.15
+	build_cost = -0.15
+	idea_cost = -0.15
+}
+nakavi_old = {
+	all_power_cost = -0.1
+}
+nakavi_nationalist = {
+	land_morale = 0.1
+	culture_conversion_cost = -0.25
+}
+nakavi_ecologist = {
+	all_power_cost = -0.2
+	development_cost = 0.25
+	technology_cost = 0.25
+	build_cost = 0.25
+}
+nakavi_fraud = {
+	global_unrest = 5
+}
+nakavi_fallen = {
+	production_efficiency = -0.5
+}
+nakavi_explorer = {
+	may_explore = yes
+	range = 0.5
+}
+nakavi_philosopher = {
+	idea_cost = -0.2
+}
+nakavi_scientist = {
+	technology_cost = 0.05
+}
+nakavi_scientist_reward_adm = {
+	adm_tech_cost_modifier = -0.2
+}
+nakavi_scientist_reward_dip = {
+	dip_tech_cost_modifier = -0.2
+}
+nakavi_scientist_reward_mil = {
+	mil_tech_cost_modifier = -0.2
+}
+nakavi_shadow_swamp_first = {
+	mages_estate_experience_mod = 0.25
+}
+nakavi_financer = {
+	inflation_reduction = 0.5
+	inflation_action_cost = -0.25
+	development_cost = 0.1
+	global_unrest = 2
+}
+nakavi_activist = {
+	yearly_corruption = -1.5
+}
+nakavi_aakhet = {
+	discipline = 0.05
+}
+nakavi_competent = {
+	all_estate_loyalty_equilibrium = 0.05
+}
+nakavi_cattishness = {
+	yearly_corruption = 0.2
+}
+khet_in_charge = {
+	local_unrest = -10
+}
+nakavi_magic = {
+	mages_estate_experience_mod = 0.1
+}
+nakavi_artificer_3 = {
+	artificers_research_time = -0.9
+}
+nakavi_artificer_2 = {
+	artificers_research_time = -0.8
+}
+nakavi_artificer_1 = {
+	artificers_research_time = -0.6
+}
+nakavi_reactionary = {
+	harsh_treatment_cost = -0.9
+}
+nakavi_prisoner = {
+	diplomatic_reputation = -2
+	global_unrest = 5
+}
+nakavi_war_hawk = {
+	stability_cost_to_declare_war = -1
+}
+nakavi_libertarian = {
+	global_tax_modifier = -0.5
+	global_unrest = -5
+	inflation_reduction = -1
+}
+nakavi_collectivist = {
+	global_tax_modifier = 0.5
+	global_unrest = 5
+}
+nakavi_public_serviceman = {
+	build_cost = -0.2
+	trade_company_investment_cost = -0.2
+}
+nakavi_ghost = {
+	global_spy_defence = 1
+}
+nakavi_extremist = {
+	global_unrest = 5
+}
+nakavi_tychomancers = {
+	mages_influence_modifier = -0.1
+}
+nakavi_tall_mouther = {
+	global_unrest = 10
+}
+nakavi_coughing_baby = {
+	diplomatic_reputation = -3
+}
+nakavi_rufaro = {
+	country_diplomatic_power = 1
+	stability_cost_modifier = -0.2
+}
+nakavi_tax_cutter = {
+	global_tax_modifier = -1
+	global_unrest = -15
+}
+nakavi_bucket = {
+	global_unrest = -2
+	diplomatic_reputation = -2
 }

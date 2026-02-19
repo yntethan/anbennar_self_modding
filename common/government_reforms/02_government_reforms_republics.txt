@@ -10636,6 +10636,7 @@ anarchic_democracy = {
 		global_institution_spread = 0.33
 		republican_tradition = -5
 		max_absolutism = -120
+		max_terms = 1
 	}
 
 	fixed_rank = 1
@@ -10685,6 +10686,7 @@ fledgling_democracy = {
 		global_institution_spread = 0.33
 		republican_tradition = -1
 		max_absolutism = -120
+		max_terms = 1
 	}
 
 	fixed_rank = 1
@@ -10730,6 +10732,7 @@ raynakavi = {
 		diplomatic_reputation = 1
 		candidate_random_bonus = 1
 		max_absolutism = -120
+		max_terms = 1
 	}
 
 	duration = 2
@@ -10777,6 +10780,7 @@ kizynakavi_reform = {
 		global_institution_spread = 0.33
 		republican_tradition = 0.5
 		max_absolutism = -120
+		max_terms = 1
 	}
 
 	duration = 2
