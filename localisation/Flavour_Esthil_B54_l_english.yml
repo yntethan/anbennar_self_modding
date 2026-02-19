@@ -462,7 +462,7 @@
  # Custom tooltips
  B54_tt_varina_1: "\n§YVarina§! becomes the ruler of §Y[Root.GetName]§!, and will live to at least the age of §Y100§! unless turned into a general. However, should she die permanently, §Revery mission will be completed without granting any rewards§!.\n"
  B54_tt_varina_2: "§YWe cannot advance the Army of the Dead Project.§!\n"
- B54_tt_varina_3: "§Y20%§! of casualties in won battles against non-rebels while solely at war with §YOrcs§! or §YGoblins§! will be turned into §PToiling Souls§!, which can be leveraged after completing the mission §YThe Invaders§!. Purging Orc or Goblin majorities will give §Y15000§! §PToiling Souls§!, while minorities give §Y5000§!."
+ B54_tt_varina_3: "§Y20%§! of casualties in won battles against non-rebels while solely at war with §YOrcs§! or §YGoblins§! will be turned into §PToiling Souls§!, which can be leveraged after completing the mission §YThe Invaders§!. Start purging Orcs and Goblins at no cost. Purged Orc or Goblin majorities will give §Y15000§! §PToiling Souls§!, while minorities give §Y5000§!."
 
  B54_tt_lodge_of_necromancers_rename: "\nThe §YMages§! will now be known as the §YNecromancers§!."
  B54_tt_lodge_of_necromancers_casualties_boost: "Each level of §YEstate Necromancy§! will increase the proportion of casualties turned into §PToiling Souls§! by §Y10%§!. (Currently: [dyn_loc_B54_casualty_proportion].)"

@@ -510,6 +510,11 @@ country_event = {
 		custom_tooltip = B54_tt_varina_1
 		custom_tooltip = B54_tt_varina_2
 		custom_tooltip = B54_tt_varina_3
+		
+		hidden_effect = {
+			generic_start_purge = { race = goblin free = yes }
+			generic_start_purge = { race = orcish free = yes }			
+		}
 	}
 }
 
