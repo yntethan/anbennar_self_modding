@@ -421,6 +421,9 @@ L40_zena_minor_conflicts = {
 	global_unrest = 5
 	all_estate_loyalty_equilibrium = -0.1
 }
+L40_soldiers_stretched = {
+	discipline = -0.025
+}
 
 #Election Stuff
 nakavi_centrist = {
@@ -441,7 +444,7 @@ nakavi_worker = {
 nakavi_trump = {
 	global_unrest = -10
 }
-nakavi_young = {
+nakavi_youth = {
 	development_cost = -0.15
 	build_cost = -0.15
 	idea_cost = -0.15

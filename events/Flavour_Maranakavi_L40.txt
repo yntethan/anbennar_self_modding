@@ -3790,11 +3790,13 @@ country_event = {
 				limit = {
 					at_least_magic_project_level = { project = gacha_project_1 level = 2 }
 					OR = {
-						any_subject_province = {
-							owner = { NOT = { has_country_modifier = L40_tychomancy_cd } }
-							has_potential_gacha_region = yes
-							has_unlocked_gacha_region = no 
-							NOT = { trade_goods = slaves }
+						any_subject_country = {
+							any_owned_province = {
+								has_potential_gacha_region = yes
+								has_unlocked_gacha_region = no 
+								NOT = { trade_goods = slaves }
+							}
+							NOT = { has_country_modifier = L40_tychomancy_cd }
 						}
 						any_ally = { 
 							NOT = { has_country_modifier = L40_tychomancy_cd }
@@ -3897,7 +3899,7 @@ country_event = {
 		name = flavour_maranakavi.333.e
 		trigger = { has_saved_event_target = tychomancy_target_0 }
 		highlight = yes
-		goto = tychomancy_target_0
+		goto = event_target:tychomancy_target_0
 		custom_tooltip = gacha_not_unlocked_here_tt
 		tychomancy_preparation = { targetnum = tychomancy_target_0 }
 		set_country_flag = tychomancy_picked_0
@@ -3905,21 +3907,21 @@ country_event = {
 
 	option = {
 		name = flavour_maranakavi.333.a
-		goto = tychomancy_target_1
+		goto = event_target:tychomancy_target_1
 		tychomancy_preparation = { targetnum = tychomancy_target_1 }
 		set_country_flag = tychomancy_picked_1
 	}
 	
 	option = {
 		name = flavour_maranakavi.333.b
-		goto = tychomancy_target_2
+		goto = event_target:tychomancy_target_2
 		tychomancy_preparation = { targetnum = tychomancy_target_2 }
 		set_country_flag = tychomancy_picked_2
 	}
 	
 	option = {
 		name = flavour_maranakavi.333.c
-		goto = tychomancy_target_3
+		goto = event_target:tychomancy_target_3
 		tychomancy_preparation = { targetnum = tychomancy_target_3 }
 		set_country_flag = tychomancy_picked_3
 	}
@@ -3947,10 +3949,15 @@ country_event = {
 	option = {
 		name = flavour_maranakavi.334.e
 		trigger = { has_country_flag = tychomancy_picked_0 }
-		goto = tychomancy_target_0
+		goto = event_target:tychomancy_target_0
 		hidden_effect = {
 			event_target:tychomancy_target_0 = {
-				owner = { add_country_modifier = L40_tychomancy_cd duration = 7300 }
+				owner = { 
+					add_country_modifier = {
+						name = L40_tychomancy_cd
+						duration = 7300
+					}
+				}
 			}
 		}
 		tychomancy_blight = { targetnum = tychomancy_target_0 }
@@ -3959,10 +3966,15 @@ country_event = {
 	option = {
 		name = flavour_maranakavi.334.a
 		trigger = { has_country_flag = tychomancy_picked_1 }
-		goto = tychomancy_target_1
+		goto = event_target:tychomancy_target_1
 		hidden_effect = {
 			event_target:tychomancy_target_1 = {
-				owner = { add_country_modifier = L40_tychomancy_cd duration = 7300 }
+				owner = { 
+					add_country_modifier = {
+						name = L40_tychomancy_cd
+						duration = 7300
+					}
+				}
 			}
 		}
 		tychomancy_blight = { targetnum = tychomancy_target_1 }
@@ -3971,10 +3983,15 @@ country_event = {
 	option = {
 		name = flavour_maranakavi.334.b
 		trigger = { has_country_flag = tychomancy_picked_2 }
-		goto = tychomancy_target_2
+		goto = event_target:tychomancy_target_2
 		hidden_effect = {
 			event_target:tychomancy_target_2 = {
-				owner = { add_country_modifier = L40_tychomancy_cd duration = 7300 }
+				owner = { 
+					add_country_modifier = {
+						name = L40_tychomancy_cd
+						duration = 7300
+					}
+				}
 			}
 		}
 		tychomancy_blight = { targetnum = tychomancy_target_2 }
@@ -3983,10 +4000,15 @@ country_event = {
 	option = {
 		name = flavour_maranakavi.334.c
 		trigger = { has_country_flag = tychomancy_picked_3 }
-		goto = tychomancy_target_3
+		goto = event_target:tychomancy_target_3
 		hidden_effect = {
 			event_target:tychomancy_target_3 = {
-				owner = { add_country_modifier = L40_tychomancy_cd duration = 7300 }
+				owner = { 
+					add_country_modifier = {
+						name = L40_tychomancy_cd
+						duration = 7300
+					}
+				}
 			}
 		}
 		tychomancy_blight = { targetnum = tychomancy_target_3 }
@@ -5479,7 +5501,7 @@ country_event = {
 		name = flavour_maranakavi.53820.a
 		nakavi_ruler_effect = yes
 		add_republican_tradition = 1
-		create_explorer = { tradition = 120 }
+		create_explorer = { tradition = 100 }
 		add_ruler_modifier = {
 			name = nakavi_explorer
 			duration = -1

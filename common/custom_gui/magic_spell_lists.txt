@@ -478,7 +478,7 @@ custom_text_box = { name = magic_list_vyzemby_5_button_maranakavi }
 custom_button = {
 	name = magic_list_vyzemby_5_button_maranakavi
 	trigger = {
-		magical_traditions_spell_trigger = {
+		magical_tradition_spell_trigger = {
 			group = vyzemby
 			subgroup = maranakavi
 			slot = 5
@@ -486,12 +486,12 @@ custom_button = {
 		}
 	}
 	effect = {
-		magical_traditions_cast_spell = {
+		magical_tradition_cast_spell = {
 			school = divination
 			level = 2
 			id = vyzemby_maranakavi_5
 		}
-		magical_traditions_on_spell_cast_effect = { group = vyzemby }
+		magical_tradition_on_spell_cast_effect = { group = vyzemby }
 	}
 	tooltip = magic_list_vyzemby_spell_5_maranakavi_desc
 }
