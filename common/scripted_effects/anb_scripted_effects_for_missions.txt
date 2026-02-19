@@ -22177,15 +22177,15 @@ B54_se_on_battle_won = {
 		if = { limit = { has_country_modifier = undead_military }
 			# Multiply by fraction assigned to raising undead.
 			multiply_variable = { which = var_B54_raise_gov_power which = var_B54_raise_fraction_gov_power }
+			change_variable = { which = var_B54_total_gov_power which = var_B54_raise_gov_power }
 
 			multiply_variable = { which = raise_undead which = var_B54_raise_fraction_manpower }
-
+			
 			if = { limit = { has_country_flag = hide_necromancy_on_battle }
-				change_variable = { which = var_B54_total_gov_power which = var_B54_raise_gov_power }
 				divide_variable = { raise_undead = 1000 }
 				var_effect_granular = { effect = add_manpower var = raise_undead sign = + }
 			}
-			else = {
+			if = { limit = { NOT = { has_country_flag = hide_necromancy_on_battle } }
 				country_event = { id = magic_project_army_of_the_dead.21 }
 			}
 		}
