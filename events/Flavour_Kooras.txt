@@ -29,3 +29,103 @@ country_event = {
 		}
 	}
 }
+
+country_event = {
+	id = kooras_events.2 #A Great Rival
+	title = kooras_events.2.t
+	desc = kooras_events.2.d
+	picture = SCOTTISH_MERCENARIES_eventPicture
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = kooras_events.2.a
+		add_historical_rival = G43
+		G43 = {
+			add_historical_rival = ROOT
+		}
+		add_country_modifier = {
+			name = kooras_jungle_warfare
+			duration = 3650
+		}
+		manguchtec_area = {
+			add_permanent_claim = ROOT
+		}
+		eekinahi_area = {
+			add_permanent_claim = ROOT
+		}
+		tilsikabahn_area = {
+			add_permanent_claim = ROOT
+		}
+	}
+}
+
+country_event = {
+	id = kooras_events.3 #Our Brothers
+	title = kooras_events.3.t
+	desc = kooras_events.3.d
+	picture = SCOTTISH_MERCENARIES_eventPicture
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = kooras_events.3.a
+		add_prestige = 10
+		add_country_modifier = {
+			name = kooras_harafic_trade
+			duration = 7300
+		}
+		add_trust = {
+			who = G43
+			value = 20
+		}
+	}
+}
+
+country_event = {
+	id = kooras_events.4 #Asserting Our Dominance
+	title = kooras_events.4.t
+	desc = kooras_events.4.d
+	picture = SCOTTISH_MERCENARIES_eventPicture
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = kooras_events.4.a
+		add_casus_belli = {
+			target = G43
+			type = cb_vassalize_mission
+			months = 300
+		}
+		every_owned_province = {
+			remove_core = G43
+		}
+	}
+}
+
+country_event = {
+	id = kooras_events.5 #Working Together
+	title = kooras_events.5.t
+	desc = kooras_events.5.d
+	picture = SCOTTISH_MERCENARIES_eventPicture
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = kooras_events.5.a
+		manguchtec_area = {
+			change_tribal_land = ROOT
+		}
+		eekinahi_area = {
+			change_tribal_land = ROOT
+		}
+		tilsikabahn_area = {
+			change_tribal_land = ROOT
+		}
+		add_treasury = -500
+	}
+}

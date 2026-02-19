@@ -41617,3 +41617,10 @@ kooras_reclaimed_city = {
 kooras_populating_the_land = {
 	tribal_development_growth = 0.2
 }
+kooras_jungle_warfare = {
+	shock_damage = 0.1
+	shock_damage_received = -0.1
+}
+kooras_harafic_trade = {
+	trade_efficiency = 0.1
+}
