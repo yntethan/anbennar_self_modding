@@ -584,7 +584,7 @@
  dyn_loc_B54_necronomics_btn_aid_dev_locked: "§YSupport Development§! has not yet been unlocked."
  dyn_loc_B54_necronomics_btn_aid_dev_disable: "Disable §YSupport Development§!"
  dyn_loc_B54_necronomics_btn_aid_dev_enable: "Enable §YSupport Development§!"
- B54_tt_necronomics_btn_aid_dev_effect: "While §YSupport Development§! is enabled, subtract §Yup to§! §R2500§! §PToiling Souls§! when increasing development in owned provinces, but gain [dyn_loc_B54_aid_dev_discount] Local Development Cost in owned provinces. Any superfluous Local Development Cost due to this modifier will lead to a proportional decrease in §PToiling Souls§! consumed.\n"
+ B54_tt_necronomics_btn_aid_dev_effect: "While §YSupport Development§! is enabled, subtract §Yup to§! §R2500§! §PToiling Souls§! when increasing development in owned provinces, but gain [dyn_loc_B54_aid_dev_discount] Local Development Cost in owned provinces. Any excess Local Development Cost provided by this ability will lead to a proportional decrease in §PToiling Souls§! consumed.\n"
 
  dyn_loc_B54_aid_dev_discount_20: "§G-20%§!"
  dyn_loc_B54_aid_dev_discount_15: "§G-15%§!"
