@@ -6753,27 +6753,24 @@ unlock_insyaa_invention = {
 }
 mechanim_automatory_start_effect = {
 	if = {
-		limit = { NOT = { has_country_modifier = racial_pop_mechanim_expulsion has_country_modifier = racial_pop_mechanim_purge } }
-		if = {
-			limit = {
-				OR = { 
-					has_estate_privilege = artifice_invention_reverse_mechanim
-					AND = {
-						has_country_modifier = mechanim_administration
-						custom_trigger_tooltip = {
-							tooltip = automatory_trigger_tt
-							has_country_flag = mechanim_automatory_building_allowed
-						}
-					}
-				}
+		limit = {
+			automatory = 1
+			NOT = {
+				has_country_modifier = racial_pop_mechanim_expulsion
+				has_country_modifier = racial_pop_mechanim_purge
 			}
-			mechanim_automatory_cooldown_count = { cooldown = 3650 }
 		}
-		else_if = {
+		if = {
 			limit = {
 				has_estate_privilege = artifice_invention_industrial_automatories
 			}
 			mechanim_automatory_cooldown_count = { cooldown = 1825 }
+		}
+		else_if = {
+			limit = {
+				has_country_flag = mechanim_automatory_building_allowed
+			}
+			mechanim_automatory_cooldown_count = { cooldown = 3650 }
 		}
 		if = {
 			limit = {

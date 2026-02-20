@@ -536,7 +536,7 @@ estate_artificers_organization_pillar_expedition = { #Fake organization not allo
 		}
 	}
 	on_revoked = {
-		custom_tooltip = no_artifice_research_but_inventions_yes_tt
+		custom_tooltip = no_artifice_research_but_inventions_yes_revoking_tt
 		custom_tooltip = artificer_points_hover_over_me_tt
 		hidden_effect = {
 			clr_country_flag = artifice_no_research_yes_inventions
@@ -544,7 +544,7 @@ estate_artificers_organization_pillar_expedition = { #Fake organization not allo
 		}
 	}
 	on_invalid = { 
-		custom_tooltip = no_artifice_research_but_inventions_yes_tt
+		custom_tooltip = no_artifice_research_but_inventions_yes_revoking_tt
 		custom_tooltip = artificer_points_hover_over_me_tt
 		hidden_effect = {
 			clr_country_flag = artifice_no_research_yes_inventions
@@ -610,7 +610,7 @@ estate_artificers_organization_mechanim_base = { #Starting organization for mech
 		}
 	}
 	on_revoked = {
-		custom_tooltip = no_artifice_research_but_inventions_yes_tt
+		custom_tooltip = no_artifice_research_but_inventions_yes_revoking_tt
 		custom_tooltip = artificer_points_hover_over_me_tt
 		hidden_effect = {
 			clr_country_flag = artifice_no_research_yes_inventions
@@ -618,7 +618,7 @@ estate_artificers_organization_mechanim_base = { #Starting organization for mech
 		}
 	}
 	on_invalid = { 
-		custom_tooltip = no_artifice_research_but_inventions_yes_tt
+		custom_tooltip = no_artifice_research_but_inventions_yes_revoking_tt
 		custom_tooltip = artificer_points_hover_over_me_tt
 		hidden_effect = {
 			clr_country_flag = artifice_no_research_yes_inventions
@@ -19056,7 +19056,7 @@ artifice_invention_mech_fireproof_plating = {
 	benefits = {
 		artificers_privilege_slots = 1
 		tec_mechanists_influence = 0.02
-		attrition = -0.2
+		land_attrition = -0.2
 	}
 
 	ai_will_do = {

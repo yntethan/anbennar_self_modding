@@ -1804,6 +1804,19 @@ is_not_researching_or_blocked_from_researching_invention = {
 			}
 		}
 	}
+	if = {
+		limit = {
+			has_country_flag = artifice_no_research_yes_inventions
+			OR = {
+				has_estate_privilege = estate_artificers_organization_pillar_expedition
+				has_estate_privilege = estate_artificers_organization_mechanim_base
+			}
+		}
+		NOT = {
+			has_estate_privilege = estate_artificers_organization_pillar_expedition
+			has_estate_privilege = estate_artificers_organization_mechanim_base
+		}
+	}
 }
 
 is_not_blocked_from_using_invention = {

@@ -3958,14 +3958,7 @@ country_event = {
 				id = flavour_celmaldor.1003
 			}
 		}
-		if = {
-			limit = { has_country_flag = researching_artifice_invention_sustaining_arks }
-			set_country_flag = unlocked_artifice_invention_sustaining_arks
-			clr_country_flag = researching_artifice_invention_sustaining_arks
-			country_event = {
-				id = flavour_celmaldor.1003
-			}
-		}
+		
 		#Insyaa
 		if = {
 			limit = { has_country_flag = researching_artifice_invention_reverse_mechanim }

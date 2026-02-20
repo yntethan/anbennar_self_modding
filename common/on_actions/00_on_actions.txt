@@ -12844,61 +12844,66 @@ on_four_year_pulse_4 = {
 			value = 100
 		}
 	}
-	random_list = {
-		2 = {
-			trigger = {
-				has_estate_privilege = artifice_invention_crop_enlarge
-			}
-			country_event = {
-				id = insyaa_flavour.52
-			}
-		}
-		2 = {
-			trigger = {
-				has_estate_privilege = artifice_invention_tgs_farmland
-			}
-			country_event = {
-				id = insyaa_flavour.52
-			}
-		}
-		1 = {
-			trigger = {
-				has_estate_privilege = artifice_invention_animal_gene
-			}
-			country_event = {
-				id = insyaa_flavour.53
-			}
-		}
-		2 = {
-			trigger = {
-				has_estate_privilege = artifice_invention_tgs_livestock
-			}
-			country_event = {
-				id = insyaa_flavour.53
-			}
-		}
-		10 = {
-
-		}
-	}
 	if = {
 		limit = {
-			has_estate_privilege = artifice_invention_mechanim_deconstructor
+			has_estate = estate_artificers
 		}
-		random_owned_province = {
-			limit = {
-				fast_has_pop_of_race = { race = mechanim }
-			}
-			if = {
-				limit = {
-					culture_group = mechanim
+		random_list = {
+			2 = {
+				trigger = {
+					has_estate_privilege = artifice_invention_crop_enlarge
 				}
-				change_culture = owner
-				medium_decrease_of_mechanim_tolerance_effect = yes
+				country_event = {
+					id = insyaa_flavour.52
+				}
 			}
-			else = {
-				remove_mechanim_minority_size_effect = yes
-				medium_decrease_of_mechanim_tolerance_effect = yes
+			2 = {
+				trigger = {
+					has_estate_privilege = artifice_invention_tgs_farmland
+				}
+				country_event = {
+					id = insyaa_flavour.52
+				}
+			}
+			1 = {
+				trigger = {
+					has_estate_privilege = artifice_invention_animal_gene
+				}
+				country_event = {
+					id = insyaa_flavour.53
+				}
+			}
+			2 = {
+				trigger = {
+					has_estate_privilege = artifice_invention_tgs_livestock
+				}
+				country_event = {
+					id = insyaa_flavour.53
+				}
+			}
+			10 = {
+
+			}
+		}
+		if = {
+			limit = {
+				has_estate_privilege = artifice_invention_mechanim_deconstructor
+			}
+			random_owned_province = {
+				limit = {
+					fast_has_pop_of_race = { race = mechanim }
+				}
+				if = {
+					limit = {
+						culture_group = mechanim
+					}
+					change_culture = owner
+					medium_decrease_of_mechanim_tolerance_effect = yes
+				}
+				else = {
+					remove_mechanim_minority_size_effect = yes
+					medium_decrease_of_mechanim_tolerance_effect = yes
+				}
 			}
 		}
 	}
@@ -27024,10 +27029,12 @@ on_barrage = { #ROOT - barraging country, FROM - barraged province
 		limit = {
 			has_estate_privilege = artifice_invention_seed_siege
 		}
-		add_devastation = 50
-		add_province_modifier = {
-			name = artifice_seed_siege_modifier
-			duration = 255
+		FROM = {
+			add_devastation = 50
+			add_province_modifier = {
+				name = artifice_seed_siege_modifier
+				duration = 255
+			}
 		}
 	}
 }

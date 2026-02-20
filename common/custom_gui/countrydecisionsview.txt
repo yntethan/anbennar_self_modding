@@ -13139,7 +13139,7 @@ custom_button = {
 				NOT = { has_country_flag = unlocked_artifice_invention_titano_weed }
 			}
 			else = {
-				NOT = { has_country_flag = unlocked_artifice_invention_tgs_farmlandh }
+				NOT = { has_country_flag = unlocked_artifice_invention_tgs_farmland }
 			}
 		}
 	}
@@ -14507,7 +14507,7 @@ custom_button = {
 		number = 1
 		trigger = {
 			NOT = {
-				has_country_flag = unlocked_artifice_invention_kraken_galleons
+				has_country_flag = unlocked_artifice_invention_spirit_munition
 			}
 		}
 	}
@@ -14515,20 +14515,20 @@ custom_button = {
 		number = 2
 		trigger = {
 			NOT = {
-				has_estate_privilege = artifice_invention_kraken_galleons
+				has_estate_privilege = artifice_invention_spirit_munition
 			}
-			has_country_flag = unlocked_artifice_invention_kraken_galleons
+			has_country_flag = unlocked_artifice_invention_spirit_munition
 		}
 	}
 	frame = {
 		number = 3
 		trigger = {
-			has_estate_privilege = artifice_invention_kraken_galleons
+			has_estate_privilege = artifice_invention_spirit_munition
 		}
 	}
 	trigger = {
 		hidden_trigger = {
-			has_country_flag = unlocked_artifice_invention_kraken_galleons
+			has_country_flag = unlocked_artifice_invention_spirit_munition
 		}
 	}
 	effect = {
@@ -14536,28 +14536,28 @@ custom_button = {
 			limit = {
 				artifice_can_select_invention_10 = yes
 				NOT = {
-					has_estate_privilege = artifice_invention_kraken_galleons
+					has_estate_privilege = artifice_invention_spirit_munition
 				}
 			}
-			set_estate_privilege = artifice_invention_kraken_galleons
+			set_estate_privilege = artifice_invention_spirit_munition
 		}
 		else_if = {
 			limit = {
 				artifice_can_select_invention_10 = no
 				NOT = {
-					has_estate_privilege = artifice_invention_kraken_galleons
+					has_estate_privilege = artifice_invention_spirit_munition
 				}
 			}
 			custom_tooltip = artifice_cannot_afford_invention
 			tooltip = {
-				set_estate_privilege = artifice_invention_kraken_galleons
+				set_estate_privilege = artifice_invention_spirit_munition
 			}
 		}
 		else_if = {
 			limit = {
-				has_estate_privilege = artifice_invention_kraken_galleons
+				has_estate_privilege = artifice_invention_spirit_munition
 			}
-			remove_estate_privilege = artifice_invention_kraken_galleons
+			remove_estate_privilege = artifice_invention_spirit_munition
 		}
 	}
 }

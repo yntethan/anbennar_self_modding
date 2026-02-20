@@ -1670,6 +1670,8 @@ clear_artificers_organization_effect = {
 		remove_estate_privilege = estate_artificers_organization_vaultwardens
 		remove_estate_privilege = estate_artificers_organization_vazhatun_enhanced_astronomy
 		remove_estate_privilege = estate_artificers_organization_strict_state_supervision #Pashaine
+		remove_estate_privilege = estate_artificers_organization_pillar_expedition
+		remove_estate_privilege = estate_artificers_organization_mechanim_base
 	}
 }
 
