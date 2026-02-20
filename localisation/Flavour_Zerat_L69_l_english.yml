@@ -182,6 +182,7 @@
  zerat_improve_the_compounds_reward_tt:0 "Every owned §YAshhana Compound§! provinces gains §G3§!£mil£ and removes the §Y5§! Infantry stationed.\nThe §YPrototype Ashhana Compounds§! modifier will be modified by §G+500§! Manpower"
  zerat_control_the_rivers_tt:0 "Every §YCenter Of Trade§! §g(Excluding Karyshr, Nazhni, Razynkan)§! in the §YAdzalaz Gulf§! and §YZerat§! Trade Node must fulfill the following:\n  Owned by §Y[Root.GetName]§!\n  §YCenter Of Trade§! of at least §Y2§!\n  Has a §YTrade§! Building\n  Culture is §YIchiadza Lizardfolk§!"
  zerat_former_capital_tt:0 "If the §YKhankatesh§! Great Project is at Level §Y1§!, gain §G1000§!¤ and §G100§!£adm££dip££mil£. Otherwise gain the ability to build it\n\nUnlock the §YShalazar's Revenge§! Government Button, which allows us to spend §Y10§! §YResurgence§! to convert §Y3§! random owned provinces to our Culture and Religion\n"
+ zerat_the_western_plains_tt:0 "Our §YSubject§! with the highest development in the §YHorashesh Region§! must have a §YLiberty Desire§! less than §Y0§!"
 
  #Gov Mechanic
  ability_anzara_resurgence_mechanic:0 "§YAnzara Resurgence§!"
@@ -226,3 +227,4 @@
  #Etc
  ANZARA:0 "Anzara"
  ANZARA_ADJ:0 "Anzara"
+ anzara_tribute_modifier:0 "Anzara Tribute"

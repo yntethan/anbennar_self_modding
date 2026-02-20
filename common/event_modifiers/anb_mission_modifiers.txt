@@ -40933,3 +40933,9 @@ zerat_centre_of_the_east = {
 	trade_goods_size = 1
 	local_development_cost = -0.2
 }
+
+anzara_tribute_modifier = {
+	can_not_build_missionaries = yes
+	culture_conversion_cost = 1000
+	culture_conversion_time = 1000
+}

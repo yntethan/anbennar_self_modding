@@ -208,11 +208,98 @@ zerat_1 = {
 		icon = ned_dykes
 		position = 10
 		required_missions = { zerat_the_empires_return } 
-		provinces_to_highlight = {  } 
+		provinces_to_highlight = {  
+			region = horashesh_region
+			OR = {
+				country_or_non_sovereign_subject_holds = no
+				AND = {
+					trade_goods = livestock
+					NOT = {
+						AND = {
+							base_production = 7
+							has_manpower_building_trigger = yes
+							has_forcelimit_building_trigger = yes
+						}
+					}
+				}
+			}
+		} 
 
-		trigger = {  } 
+		trigger = {  
+			horashesh_region = {
+				type = all
+				country_or_non_sovereign_subject_holds = yes
+				OR = {
+					NOT = { trade_goods = livestock }
+					AND = {
+						base_production = 7
+						has_manpower_building_trigger = yes
+						has_forcelimit_building_trigger = yes
+					}
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = zerat_the_western_plains_tt
+				any_subject_country = {
+					capital_scope = {
+						region = horashesh_region
+					}
+					NOT = { liberty_desire = 0 }
+					NOT = { #Is the highest dev subject
+						any_known_country = {
+							is_subject_of = ROOT
+							capital_scope = {
+								region = horashesh_region
+							}
+							total_development = PREV
+						}
+					}
+				}
+			}
+		} 
 
-		effect = {  } 
+		effect = {  
+			random_subject_country = {
+				limit = {
+					capital_scope = horashesh_region
+					NOT = { liberty_desire = 0 }
+					NOT = { #Is the highest dev subject
+						any_known_country = {
+							is_subject_of = ROOT
+							capital_scope = {
+								region = horashesh_region
+							}
+							total_development = PREV
+						}
+					}
+				}
+				anzara_make_subject = yes
+				horashesh_region = {
+					limit = { owned_by = ROOT }
+					cede_province = prev
+					add_core = PREV
+				}
+				samishesha_area = {
+					add_claim = PREV
+				}
+				kudhah_area = {
+					add_claim = PREV
+				}
+				narawan_jigin_area = {
+					add_claim = PREV
+				}
+				kunolo_area = {
+					add_claim = PREV
+				}
+			}
+			if = {
+				limit = {
+					NOT = { mission_completed = zerat_the_highland_khets }
+				}
+				#Todo
+				country_event = { id = flavour_zerat.7 }
+			}
+		} 
 	}
 
 	zerat_resparking_our_grudges = {

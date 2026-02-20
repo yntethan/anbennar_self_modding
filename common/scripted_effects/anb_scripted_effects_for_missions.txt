@@ -21375,3 +21375,19 @@ anzara_add_gov_power = {
 		value = $amount$
 	}
 }
+
+anzara_make_subject = {
+	change_culture = ROOT
+	change_religion = ROOT
+	ROOT = {
+		create_subject = {
+			subject = PREV
+			subject_type = anzara_tribute	
+		}
+	}
+	capital_scope = {
+		region = {
+			add_claim = ROOT
+		}
+	}
+}

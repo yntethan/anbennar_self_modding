@@ -251,6 +251,13 @@ country_event = {
 						region = horashesh_region
 					}
 				}
+				ROOT = {
+					add_casus_belli = {
+						type = cb_vassalize_mission
+						months = 240
+						target = PREV
+					}
+				}
 			}
 		}
 		else = {
@@ -258,5 +265,21 @@ country_event = {
 				add_claim = ROOT
 			}
 		}
+	}
+}
+
+country_event = {
+	id = flavour_zerat.7 #Anzara Tribute
+	title = flavour_zerat.7.t
+	desc = flavour_zerat.7.d
+	picture = DIPLOMACY_eventPicture
+
+	is_triggered_only = yes
+
+	trigger = {
+	}
+	
+	option = {
+		name = flavour_zerat.7.a
 	}
 }
