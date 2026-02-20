@@ -8,6 +8,7 @@ anzara_resurgence_mechanic = {
 
 	powers = {
 		anzara_power = {
+			gui = anzara_gui
 			max = 100
 			default = 50
 			base_monthly_growth = -0.05
@@ -101,6 +102,7 @@ anzara_resurgence_mechanic = {
 
 	interactions = {
 		anzara_zerat_button = {
+			gui = anzara_zerat_button
 			trigger = {
 				if = {
 					limit = {
@@ -155,6 +157,7 @@ anzara_resurgence_mechanic = {
 		}
 
 		anzara_karassk_button = {
+			gui = anzara_karassk_button
 			trigger = {
 				if = {
 					limit = { 
@@ -172,6 +175,7 @@ anzara_resurgence_mechanic = {
 		}
 
 		anzara_shalazar_button = {
+			gui = anzara_shalazar_button
 			trigger = {
 				if = {
 					limit = { 
