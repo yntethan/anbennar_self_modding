@@ -1951,4 +1951,10 @@ spriteTypes = {
 		name = "random_button"
 		texturefile = "gfx//interface//custom_gui//province_UI//random_button.dds"
 	}
+
+	# Kimanis
+	spriteType = {
+		name = "kimanis_wine_cup"
+		texturefile = "gfx//interface//custom_gui//province_UI//kimanis_wine_cup.dds"
+	}
 }
