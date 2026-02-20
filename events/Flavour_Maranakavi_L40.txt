@@ -6175,7 +6175,7 @@ country_event = {
 		define_ruler = {
 			name = "Coughing Baby"
 			dynasty = ""
-			age = 2
+			age = 4
 			adm = 0
 			dip = 0
 			mil = 1
@@ -6199,8 +6199,8 @@ country_event = {
 	option = {
 		name = flavour_maranakavi.53849.a
 		define_ruler = {
-			name = "Mr. Tallguy"
-			dynasty = ""
+			name = "Robert"
+			dynasty = "Tallguy"
 			adm = 6
 			dip = 0
 			mil = 0
@@ -6235,8 +6235,8 @@ country_event = {
 	option = {
 		name = flavour_maranakavi.538491.a
 		define_ruler = {
-			name = "Mr. Tallguy"
-			dynasty = ""
+			name = "Robert"
+			dynasty = "Tallguy"
 			adm = 0
 			dip = 6
 			mil = 0
@@ -6270,8 +6270,8 @@ country_event = {
 	option = {
 		name = flavour_maranakavi.538492.a
 		define_ruler = {
-			name = "Mr. Tallguy"
-			dynasty = ""
+			name = "Robert"
+			dynasty = "Tallguy"
 			adm = 0
 			dip = 0
 			mil = 6
@@ -6305,8 +6305,8 @@ country_event = {
 	option = {
 		name = flavour_maranakavi.538493.a
 		define_ruler = {
-			name = "Mr. Tallguy"
-			dynasty = ""
+			name = "Robert"
+			dynasty = "Tallguy"
 			adm = 6
 			dip = 6
 			mil = 6
@@ -6379,6 +6379,19 @@ country_event = {
 	picture = CROSSROAD_eventPicture
 	
 	is_triggered_only = yes
+
+	immediate = {
+		hidden_effect = {
+			random_owned_province = {
+				limit = { any_neighbor_province = { owned_by = ROOT } }
+				save_event_target_as = prov1
+				random_neighbor_province = {
+					limit = { owned_by = ROOT }
+					save_event_target_as = prov2
+				}
+			}
+		}
+	}
 
 	option = {
 		name = flavour_maranakavi.53852.a

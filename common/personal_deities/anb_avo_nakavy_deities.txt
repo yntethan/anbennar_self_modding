@@ -800,7 +800,7 @@ nakinta = {
 #Maranakavi
 tvara = {
 	colonist_placement_chance = 0.15
-	technology_cost = -0.05
+	mages_mana_regen_mult = 0.1
 	
 	potential = {
 		religion = nakavy_avo
