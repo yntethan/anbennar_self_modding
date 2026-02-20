@@ -6791,6 +6791,7 @@ mechanim_automatory_cooldown_count = {
 				flag = automatory_cooldown
 				days = $cooldown$
 			}
+			development = 4
 		}
 		clr_province_flag = automatory_cooldown
 		set_province_flag = automatory_cooldown

@@ -4958,7 +4958,64 @@ automatory = {
 	show_separate = yes # Means as a manufactory it will be shown according to the old way
 
 	ai_will_do = {
-		factor = 1
+		factor = 0.1
+		modifier = {
+			factor = 5
+			owner = {
+				NOT = { automatory = 6 }
+			}
+		}
+		modifier = {
+			factor = 5
+			owner = {
+				NOT = { automatory = 3 }
+			}
+		}
+		modifier = {
+			factor = 5
+			owner = {
+				NOT = { automatory = 1 }
+			}
+		}
+		modifier = {
+			factor = 0.1
+			NOT = {
+				trade_goods = grain
+				trade_goods = fish
+				trade_goods = livestock
+				trade_goods = naval_supplies
+				trade_goods = wool
+				trade_goods = slaves
+				trade_goods = tropical_wood
+			}
+		}
+		modifier = {
+			factor = 0.5
+			OR = {
+				has_local_modifier_value = {
+					which = local_production_efficiency
+					value = 1.2
+				}
+				has_local_modifier_value = {
+					which = trade_goods_size
+					value = 2.5
+				}
+			}
+		}
+		modifier = {
+			factor = 10
+			OR = {
+				trade_goods = iron
+				trade_goods = copper
+			}
+		}
+		modifier = {
+			factor = 0
+			OR = {
+				NOT = { development = 4 }
+				has_latent_trade_goods = coal
+			}
+		}
 	}
 	on_built = {
 		add_mechanim_minority_size_effect = yes
