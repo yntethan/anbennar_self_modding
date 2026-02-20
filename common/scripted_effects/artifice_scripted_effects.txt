@@ -6795,11 +6795,25 @@ mechanim_automatory_cooldown_count = {
 		clr_province_flag = automatory_cooldown
 		set_province_flag = automatory_cooldown
 		remove_random_development = yes
-		owner = {
-			change_variable = {
-				which = mechanim_spread_count
-				value = 1
+		if = {
+			limit = {
+				OR = {
+					culture_group = mechanim
+					has_large_mechanim_minority_trigger = yes
+				}
 			}
+			owner = {
+				change_variable = {
+					which = mechanim_spread_count
+					value = 1
+				}
+			}
+		}
+		else = {
+			mechanim_automatory_main_effect = yes
+			mechanim_automatory_additional_effects = yes
+		}
+		owner = {
 			if = {
 				limit = { has_estate_privilege = artifice_invention_behavioral_chip }
 				medium_decrease_of_mechanim_tolerance_effect = yes
@@ -6808,27 +6822,74 @@ mechanim_automatory_cooldown_count = {
 	}
 }
 mechanim_automatory_spread = {
-	while = {
-		limit =  {
-			check_variable = {
-				which = mechanim_spread_count
+	export_to_variable = {
+		which = automatory_number_of_provinces_without_mechanim
+		value = trigger_value:num_of_cities 
+	}
+	if = {
+		limit = {
+			check_variable = { #Checking if variable is set 
+				which = mechanim_count
 				value = 1
 			}
 		}
 		subtract_variable = {
-			which = mechanim_spread_count
-			value = 1
+			which = automatory_number_of_provinces_without_mechanim
+			which = mechanim_count
 		}
-		mechanim_automatory_spread_for_$who$ = yes
 	}
+	if = { #There is less mechanims provinces than without them / Or you are ai
+		limit = {
+			OR = {
+				ai = yes
+				check_variable = {
+					which = automatory_number_of_provinces_without_mechanim
+					which = mechanim_count
+				}
+			}
+		}
+		while = {
+			limit =  {
+				check_variable = {
+					which = mechanim_spread_count
+					value = 1
+				}
+			}
+			subtract_variable = {
+				which = mechanim_spread_count
+				value = 1
+			}
+			mechanim_automatory_spread_for_$who$ = yes
+		}
+	}
+	else = { #There is more mechanim provinces than provinces without them
+		while = {
+			limit =  {
+				check_variable = {
+					which = mechanim_spread_count
+					value = 1
+				}
+			}
+			subtract_variable = {
+				which = mechanim_spread_count
+				value = 1
+			}
+			reverse_mechanim_automatory_spread_for_$who$ = yes
+		}
+	}
+	clr_country_flag = mechanim_automatory_spread_else
 }
 mechanim_automatory_spread_for_ai = {
 	if = {
 		limit = {
-			any_owned_province = {
-				NOT = {
-					culture_group = mechanim
-					has_large_mechanim_minority_trigger = yes
+			NOT = { has_country_flag = mechanim_automatory_spread_else }
+			OR = {
+				check_variable = {
+					which = automatory_number_of_provinces_without_mechanim
+					value = 1
+				}
+				any_owned_province = {
+					has_small_mechanim_minority_trigger = yes
 				}
 			}
 		}
@@ -6839,34 +6900,33 @@ mechanim_automatory_spread_for_ai = {
 					has_large_mechanim_minority_trigger = yes
 				}
 			}
-			if = {
-				limit = { AND = { NOT = { development = 6 } fast_has_pop_of_race = { race = mechanim } } }
-				change_culture = awoken_mechanim
-			}
-			else = {
-				add_mechanim_minority_size_effect = yes
-			}
+			#Main effect
+			mechanim_automatory_main_effect = yes
+			#Additional effects
+			mechanim_automatory_additional_effects = yes
 		}
 	}
 	else = {
+		set_country_flag = mechanim_automatory_spread_else
 		random_owned_province = {
-			if = {
-				limit = { NOT = { development = 6 culture_group = mechanim } }
-				change_culture = awoken_mechanim
-			}
-			else = {
-				add_base_manpower = 1
-			}
+			#Main effect else
+			mechanim_automatory_main_effect_else = yes
+			#Additional effects
+			mechanim_automatory_additional_effects = yes
 		}
 	}
 }
 mechanim_automatory_spread_for_player = {
 	if = {
 		limit = {
-			any_owned_province = {
-				NOT = {
-					culture_group = mechanim
-					has_large_mechanim_minority_trigger = yes
+			NOT = { has_country_flag = mechanim_automatory_spread_else }
+			OR = {
+				check_variable = {
+					which = automatory_number_of_provinces_without_mechanim
+					value = 1
+				}
+				any_owned_province = {
+					has_small_mechanim_minority_trigger = yes
 				}
 			}
 		}
@@ -6876,7 +6936,7 @@ mechanim_automatory_spread_for_player = {
 					culture_group = mechanim
 					has_large_mechanim_minority_trigger = yes
 				}
-				any_neighbor_province = { #<--- this hurts if you have many mechanim, hopefully you don't
+				any_neighbor_province = { #<--- this hurts if you have many mechanim, hopefully you don't \well good to have second effect for that ocasion ^^
 					owned_by = ROOT
 					NOT = {
 						culture_group = mechanim
@@ -6892,47 +6952,109 @@ mechanim_automatory_spread_for_player = {
 						has_large_mechanim_minority_trigger = yes
 					}
 				}
-				if = {
-					limit = { AND = { NOT = { development = 6 } fast_has_pop_of_race = { race = mechanim } } }
-					change_culture = awoken_mechanim
-				}
-				else = {
-					add_mechanim_minority_size_effect = yes
-				}
-				if = {
-					limit = {
-						owner = {
-							has_estate_privilege = artifice_invention_auto_scribes
-						}
-					}
-					random = {
-						chance = 10
-						add_base_tax = 1
-					}
-				}
+				#Main effect
+				mechanim_automatory_main_effect = yes
+				#Additional effects
+				mechanim_automatory_additional_effects = yes
 			}
 		}
 	}
 	else = {
+		set_country_flag = mechanim_automatory_spread_else
 		random_owned_province = {
-			if = {
-				limit = { NOT = { development = 6 culture_group = mechanim } }
-				change_culture = awoken_mechanim
+			#Main effect else
+			mechanim_automatory_main_effect_else = yes
+			#Additional effects
+			mechanim_automatory_additional_effects = yes
+		}
+	}
+}
+reverse_mechanim_automatory_spread_for_player = {
+	if = {
+		limit = {
+			NOT = { has_country_flag = mechanim_automatory_spread_else }
+			OR = {
+				check_variable = {
+					which = automatory_number_of_provinces_without_mechanim
+					value = 1
+				}
+				any_owned_province = {
+					has_small_mechanim_minority_trigger = yes
+				}
 			}
-			else = {
-				add_base_manpower = 1
-			}
-			if = {
-				limit = {
-					owner = {
-						has_estate_privilege = artifice_invention_auto_scribes
+		}
+		random_owned_province = { #Province not fully saturated with mechanims
+			limit = {
+				OR = {
+					NOT = { fast_has_pop_of_race = { race = mechanim } }
+					has_small_mechanim_minority_trigger = yes
+				}
+				any_neighbor_province = {
+					owned_by = ROOT
+					OR = {
+						culture_group = mechanim
+						has_large_mechanim_minority_trigger = yes
 					}
 				}
-				random = {
-					chance = 10
-					add_base_tax = 1
-				}
 			}
+			#Main effect
+			mechanim_automatory_main_effect = yes
+			#Additional effects
+			mechanim_automatory_additional_effects = yes
+		}
+	}
+	else = {
+		set_country_flag = mechanim_automatory_spread_else
+		random_owned_province = {
+			#Main effect else
+			mechanim_automatory_main_effect_else = yes
+			#Additional effects
+			mechanim_automatory_additional_effects = yes
+		}
+	}
+}
+mechanim_automatory_main_effect = {
+	if = {
+		limit = {
+			NOT = { fast_has_pop_of_race = { race = mechanim } }
+		}
+		change_variable = {
+			which = automatory_number_of_provinces_without_mechanim
+			value = -1
+		}
+		add_mechanim_minority_size_effect = yes
+	}
+	else_if = {
+		limit = {
+			NOT = {
+				development = 6
+			}
+		}
+		change_culture = awoken_mechanim
+	}
+	else = {
+		add_mechanim_minority_size_effect = yes
+	}
+}
+mechanim_automatory_main_effect_else = {
+	if = {
+		limit = { NOT = { development = 6 culture_group = mechanim } }
+		change_culture = awoken_mechanim
+	}
+	else = {
+		add_base_manpower = 1
+	}
+}
+mechanim_automatory_additional_effects = {
+	if = {
+		limit = {
+			owner = {
+				has_estate_privilege = artifice_invention_auto_scribes
+			}
+		}
+		random = {
+			chance = 10
+			add_base_tax = 1
 		}
 	}
 }
