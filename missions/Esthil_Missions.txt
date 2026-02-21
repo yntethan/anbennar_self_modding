@@ -1307,70 +1307,6 @@ esthil_missions_e1 = {
 	}
 }
 
-esthil_missions_a2 = {
-	slot = 1
-	generic = no
-	ai = yes
-	has_country_shield = yes
-	potential = {
-		tag = B54
-		has_country_flag = B54_cflag_unlock_mission_gleam_no_more
-	}
-
-	B54_mission_gleam_no_more = {
-		icon = mission_burning_castle
-		position = 9
-
-		required_missions = {
-			B54_mission_putting_down_zealots
-		}
-		
-		provinces_to_highlight = {
-			owned_by = B33
-			NOT = { OR = { controlled_by = ROOT controlled_by = REB } }
-		}
-		
-		trigger = {
-			OR = {
-				NOT = { exists = B33 }
-				B33 = { all_owned_province = { OR = { controlled_by = ROOT controlled_by = REB } } }
-			}
-			OR = {
-				owns = 817
-				controls = 817
-			}
-		}
-		
-		effect = {
-			custom_tooltip = B54_tt_gleam_no_more_effect
-			hidden_effect = {
-				B33 = {
-					every_owned_province = {
-						cede_province = ROOT
-						if = { limit = { has_province_flag = B54_pflag_south_castanor_territorial_core }
-							clr_province_flag = B54_pflag_south_castanor_territorial_core
-							add_territorial_core = ROOT
-						}
-					}
-				}
-			}
-			hidden_effect = { every_known_country = { remove_country_modifier = B54_cmod_the_gleaming_blade } }
-			817 = {
-				destroy_great_project = { type = bladeskeep_monument }
-				change_province_name = "Shaded Keep"
-				hidden_effect = {
-					set_province_flag = B54_pflag_shaded_monument
-					rename_capital = "Shaded Keep"
-					remove_province_modifier = bladeskeep_monument_not_steward
-					remove_province_modifier = bladeskeep_monument_steward
-				}
-				custom_tooltip = B54_tt_newline
-				add_great_project = { type = bladeskeep_shaded_monument instant = yes }
-			}
-		}
-	}
-}
-
 esthil_missions_b2 = {
 	slot = 2
 	generic = no
@@ -1464,7 +1400,6 @@ esthil_missions_b4 = {
 		position = 10
 
 		required_missions = {
-			B54_mission_gleam_no_more
 			B54_mission_zaamalot
 			B54_mission_morgurax
 		}
@@ -1572,6 +1507,70 @@ esthil_missions_c2 = {
 }
 
 esthil_missions_d2 = {
+	slot = 4
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = {
+		tag = B54
+		has_country_flag = B54_cflag_unlock_mission_gleam_no_more
+	}
+
+	B54_mission_gleam_no_more = {
+		icon = mission_burning_castle
+		position = 9
+
+		required_missions = {
+			B54_mission_the_practice_of_necronomics
+		}
+		
+		provinces_to_highlight = {
+			owned_by = B33
+			NOT = { OR = { controlled_by = ROOT controlled_by = REB } }
+		}
+		
+		trigger = {
+			OR = {
+				NOT = { exists = B33 }
+				B33 = { all_owned_province = { OR = { controlled_by = ROOT controlled_by = REB } } }
+			}
+			OR = {
+				owns = 817
+				controls = 817
+			}
+		}
+		
+		effect = {
+			custom_tooltip = B54_tt_gleam_no_more_effect
+			hidden_effect = {
+				B33 = {
+					every_owned_province = {
+						cede_province = ROOT
+						if = { limit = { has_province_flag = B54_pflag_south_castanor_territorial_core }
+							clr_province_flag = B54_pflag_south_castanor_territorial_core
+							add_territorial_core = ROOT
+						}
+					}
+				}
+			}
+			hidden_effect = { every_known_country = { remove_country_modifier = B54_cmod_the_gleaming_blade } }
+			817 = {
+				destroy_great_project = { type = bladeskeep_monument }
+				change_province_name = "Shaded Keep"
+				hidden_effect = {
+					set_province_flag = B54_pflag_shaded_monument
+					rename_capital = "Shaded Keep"
+					remove_province_modifier = bladeskeep_monument_not_steward
+					remove_province_modifier = bladeskeep_monument_steward
+				}
+				custom_tooltip = B54_tt_newline
+				add_great_project = { type = bladeskeep_shaded_monument instant = yes }
+			}
+		}
+	}
+}
+
+esthil_missions_d3 = {
 	slot = 4
 	generic = no
 	ai = yes

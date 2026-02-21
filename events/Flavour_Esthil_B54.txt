@@ -1374,7 +1374,18 @@ country_event = {
 	fire_only_once = yes
 
 	immediate = {
-		hidden_effect = { country_event = { id = flavor_esthil.37 days = 7 } }
+		hidden_effect = { 
+			country_event = { id = flavor_esthil.37 days = 7 } 
+			every_ally = { limit = { ai = yes }
+				break_alliance = ROOT
+				B02 = { white_peace = PREV }
+			}
+		
+			865 = { 
+				change_controller = REB 
+				spawn_rebels = { type = noble_rebels size = 2 }
+			}
+		}
 	}
 	
 	option = {
@@ -1388,9 +1399,13 @@ country_event = {
 		increase_witch_king_points_large = yes
 		increase_witch_king_points_large = yes
 
-		865 = { 
-			change_controller = REB 
-			spawn_rebels = { type = noble_rebels size = 2 }
+		custom_tooltip = B54_tt_breach_of_skull_keep_allies_abandon_us
+
+		tooltip = {
+			865 = { 
+				change_controller = REB 
+				spawn_rebels = { type = noble_rebels size = 2 }
+			}
 		}
 	}
 }
@@ -1430,8 +1445,8 @@ country_event = {
 				}
 				add_casus_belli = { target = B54 type = cb_war_of_the_black_tower months = 240 }
 			}
-			every_neighbor_country = {
-				if = { limit = { ai = yes NOT = { war_with = ROOT } is_subject = no } }
+			every_neighbor_country = { limit = { capital_scope = { continent = europe NOT = { superregion = deepwoods_superregion } } }
+				if = { limit = { ai = yes NOT = { war_with = ROOT } is_subject = no }
 					if = { 
 						limit = { 
 							NOT = { any_war_enemy_country = { ai = no } } 

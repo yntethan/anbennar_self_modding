@@ -541,6 +541,7 @@
  B54_tt_corintar_rising: "§RThe Corintar have rallied our provinces in South Castanor against us!§!"
  B54_tt_silmuna_soldiers: "§RThe Corintar have been reinforced by Silmuna loyalists!§!"
  B54_tt_nobles_revolt: "§RThe nobles have revolted!§!\n"
+ B54_tt_breach_of_skull_keep_allies_abandon_us: "§ROur allies abandon us!§!\n"
  B54_tt_war_of_black_tower_start: "§RThe War of the Black Tower has begun!§!\n"
  B54_tt_toiling_souls_unrestricted: "§PToiling Souls§! are now gained from §Yall§! won battles against non-rebels.\n"
  B54_tt_magisterial_expedition_spawned: "§RThe Magisterial Expedition has arrived in [820.GetName]!§!"
