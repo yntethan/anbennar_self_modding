@@ -984,22 +984,26 @@ country_event = {
 	
 	is_triggered_only = yes
 	fire_only_once = yes
+
+	immediate = {
+		hidden_effect = {
+			set_variable = { which = army_of_the_dead_level value = 2 }
+			country_event = { id = flavor_esthil.24 days = 30 }
+		}
+	}
 	
 	option = { # Zombies
 		name = "flavor_esthil.23.a"
 		ai_chance = {
 			factor = 100
 		}
-		undead_mil_enable = yes
+		aotd_get_stage_1_effects = yes
 		clr_country_flag = B54_cflag_no_undead_army
 		set_country_flag = disable_default_undead_manpower_gain
-		undead_mil_zombies = yes
+		aotd_get_stage_2_zombies_effects = yes
 
 		custom_tooltip = B54_tt_skip_aotd_stages
-
-		hidden_effect = { set_variable = { which = army_of_the_dead_level value = 2 } }
-		hidden_effect = { country_event = { id = flavor_esthil.24 days = 30 } }
-
+		
 		custom_tooltip = B54_tt_necronomics_distribution
 	}
 	option = { # Skeletons
@@ -1007,15 +1011,12 @@ country_event = {
 		ai_chance = {
 			factor = 100
 		}
-		undead_mil_enable = yes
+		aotd_get_stage_1_effects = yes
 		clr_country_flag = B54_cflag_no_undead_army
 		set_country_flag = disable_default_undead_manpower_gain
-		undead_mil_skeletons = yes
+		aotd_get_stage_2_skeletons_effects = yes
 
 		custom_tooltip = B54_tt_skip_aotd_stages
-
-		hidden_effect = { set_variable = { which = army_of_the_dead_level value = 2 } }
-		hidden_effect = { country_event = { id = flavor_esthil.24 days = 30 } }
 
 		custom_tooltip = B54_tt_necronomics_distribution
 	}
