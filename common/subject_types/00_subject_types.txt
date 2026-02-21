@@ -5979,17 +5979,14 @@ kizynakavi_subject = {
     subject_opinion_modifier = is_kizynakavi_subject
 
 	can_fight = {
-		independent_nations = yes
 		same_overlord = kizynakavi_subject
 	}
 
 	can_rival = {
-		independent_nations = yes
 		same_overlord = kizynakavi_subject
 	}
 
 	can_ally = {
-		independent_nations = yes
 		same_overlord = kizynakavi_subject
 	}
 
