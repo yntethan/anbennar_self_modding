@@ -506,7 +506,6 @@ esthil_missions_c1 = {
 		position = 3
 		required_missions = {
 			B54_mission_the_invaders
-			B54_mission_within_white_walls
 		}
 		
 		provinces_to_highlight = {
