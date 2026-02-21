@@ -1340,6 +1340,7 @@ esthil_missions_b2 = {
 			custom_tooltip = B54_tt_annex_corintar
 			hidden_effect = {
 				B02 = {
+					disband_rebels = nationalist_rebels
 					every_owned_province = {
 						cede_province = ROOT
 						if = { limit = { has_province_flag = B54_pflag_south_castanor_territorial_core }
@@ -1546,6 +1547,7 @@ esthil_missions_d2 = {
 			custom_tooltip = B54_tt_gleam_no_more_effect
 			hidden_effect = {
 				B33 = {
+					disband_rebels = nationalist_rebels
 					every_owned_province = {
 						cede_province = ROOT
 						if = { limit = { has_province_flag = B54_pflag_south_castanor_territorial_core }
