@@ -1101,7 +1101,7 @@ country_event = {
 			which = CurrentGachaPulls
 			value = 0
 		}
-		country_event = { id = flavour_maranakavi.71 days = 364 }
+		country_event = { id = flavour_maranakavi.71 days = 363 }
 	}
 }
 
@@ -5250,11 +5250,12 @@ country_event = {
 		name = flavour_maranakavi.53812.a
 		add_stability = -1
 		define_ruler = {
-			name = "Caretaker Administration"
+			name = "Ongoing Gang Warfare"
 			dynasty = ""
 			adm = 0
 			dip = 0
 			mil = 0
+			fixed = yes
 		}
 		add_republican_tradition = -2
 		custom_tooltip = new_election_three_months_tt
@@ -5419,11 +5420,12 @@ country_event = {
 		name = flavour_maranakavi.53818.a
 		add_stability = -1
 		define_ruler = {
-			name = "Caretaker Administration"
+			name = "Nobody"
 			dynasty = ""
 			adm = 0
 			dip = 0
 			mil = 0
+			fixed = yes
 		}
 		add_republican_tradition = -3
 		custom_tooltip = new_election_three_months_tt
@@ -5454,6 +5456,7 @@ country_event = {
 			adm = 0
 			dip = 0
 			mil = 0
+			fixed = yes
 		}
 		add_republican_tradition = -10
 		add_ruler_modifier = {
@@ -5714,11 +5717,12 @@ country_event = {
 	option = {
 		name = flavour_maranakavi.53830.a
 		define_ruler = {
-			name = "Aakhet"
-			dynasty = "the Bronze"
+			name = "Not-Aakhet"
+			dynasty = "the Not-Bronze"
 			adm = 6
 			dip = 6
 			mil = 6
+			fixed = yes
 		}
 		if = {
 			limit = { has_country_flag = L40_little_folk }
@@ -6102,6 +6106,7 @@ country_event = {
 			adm = 0
 			dip = 0
 			mil = 0
+			fixed = yes
 		}
 		add_republican_tradition = -7
 		custom_tooltip = new_election_three_months_tt
@@ -6131,6 +6136,7 @@ country_event = {
 			adm = 0
 			dip = 0
 			mil = 0
+			fixed = yes
 		}
 		add_republican_tradition = 1
 	}
@@ -6153,6 +6159,7 @@ country_event = {
 			adm = 0
 			dip = 0
 			mil = 0
+			fixed = yes
 		}
 		add_republican_tradition = -5
 		add_ruler_modifier = {
@@ -6179,6 +6186,7 @@ country_event = {
 			adm = 0
 			dip = 0
 			mil = 1
+			fixed = yes
 		}
 		add_republican_tradition = -5
 		add_ruler_modifier = {
@@ -6205,6 +6213,7 @@ country_event = {
 			dip = 0
 			mil = 0
 			culture = redscale_kobold
+			fixed = yes
 		}
 		if = {
 			limit = { has_country_flag = L40_little_folk }
@@ -6241,6 +6250,7 @@ country_event = {
 			dip = 6
 			mil = 0
 			culture = bluescale_kobold
+			fixed = yes
 		}
 		if = {
 			limit = { has_country_flag = L40_little_folk }
@@ -6276,6 +6286,7 @@ country_event = {
 			dip = 0
 			mil = 6
 			culture = greenscale_kobold
+			fixed = yes
 		}
 		if = {
 			limit = { has_country_flag = L40_little_folk }
@@ -6311,6 +6322,7 @@ country_event = {
 			dip = 6
 			mil = 6
 			culture = darkscale_kobold
+			fixed = yes
 		}
 		if = {
 			limit = { has_country_flag = L40_little_folk }
@@ -6345,6 +6357,7 @@ country_event = {
 			dip = 6
 			mil = 2
 			culture = dakinshi
+			fixed = yes
 		}
 		add_republican_tradition = 1
 		add_ruler_modifier = {
@@ -6401,6 +6414,7 @@ country_event = {
 			adm = 0
 			dip = 1
 			mil = 0
+			fixed = yes
 		}
 		add_ruler_modifier = {
 			name = nakavi_bucket
@@ -6462,15 +6476,15 @@ country_event = {
 
 country_event = {
 	id = flavour_maranakavi.69696969
-	title = flavour_maranakavi.53899.t
-	desc = flavour_maranakavi.53899.d
+	title = flavour_maranakavi.69696969.t
+	desc = flavour_maranakavi.69696969.d
 	picture = CROSSROAD_eventPicture
 	
 	is_triggered_only = yes
 	hidden = yes
 
 	option = {
-		name = flavour_maranakavi.53899.a
+		name = flavour_maranakavi.69696969.a
 		set_country_flag = L40_lets_go_gambling_flag
 		swap_non_generic_missions = yes
 	}
