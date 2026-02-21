@@ -1141,11 +1141,18 @@ country_event = {
 				while = { limit = { NOT = { mil_tech = ROOT } }
 					add_mil_tech = 1
 				}
-				add_treasury = 2500
-				add_manpower = 50
+				add_treasury = 5000
+				add_manpower = 100
 				set_capital = 826
-				create_unit_forcelimit_percentage = { type = infantry force_limit_percentage  = 0.8 }
-				create_unit_forcelimit_percentage = { type = cavalry force_limit_percentage  = 0.2 }
+				while = { limit = { NOT = { army_size = 50 } }
+					capital_scope = {
+						infantry = PREV
+						infantry = PREV
+						infantry = PREV
+						cavalry = PREV
+						artillery = PREV
+					}
+				}
 				declare_war_with_cb = {
 					who = ROOT
 					casus_belli = cb_war_of_the_black_tower
@@ -1159,8 +1166,8 @@ country_event = {
 					dip = 3
 					mil = 6
 				}
-				set_ruler_flag = immortal_ruler # Don't want Lothane dying immediately.
 				exile_ruler_as = { name = not_gonna_be_used }
+				set_ruler_flag = immortal_ruler # Don't want Lothane dying immediately.
 				add_stability_or_adm_power = yes
 
 				create_general = { tradition = 100 }
@@ -1402,7 +1409,13 @@ country_event = {
 		hidden_effect = {
 			every_known_country = { limit = { capital_scope = { province_group = escann_proper } }
 				if = { limit = { ai = yes NOT = { war_with = ROOT } is_subject = no }
-					every_war_enemy_country = { white_peace = PREV }
+					if = { 
+						limit = { 
+							NOT = { any_war_enemy_country = { ai = no } } 
+							NOT = { any_ally = { ai = no } } 
+						}
+						every_war_enemy_country = { white_peace = PREV }
+					}
 					declare_war_with_cb = {
 						who = ROOT
 						casus_belli = cb_war_of_the_black_tower
@@ -1416,6 +1429,21 @@ country_event = {
 					}
 				}
 				add_casus_belli = { target = B54 type = cb_war_of_the_black_tower months = 240 }
+			}
+			every_neighbor_country = {
+				if = { limit = { ai = yes NOT = { war_with = ROOT } is_subject = no } }
+					if = { 
+						limit = { 
+							NOT = { any_war_enemy_country = { ai = no } } 
+							NOT = { any_ally = { ai = no } } 
+						}
+						every_war_enemy_country = { white_peace = PREV }
+					}
+					declare_war_with_cb = {
+						who = ROOT
+						casus_belli = cb_war_of_the_black_tower
+					}
+				}
 			}
 			country_event = { id = flavor_esthil.38 days = 30 }
 			country_event = { id = flavor_esthil.40 days = 60 }
@@ -1431,11 +1459,7 @@ country_event = {
 
 		custom_tooltip = B54_tt_war_of_black_tower_start
 		custom_tooltip = B54_tt_toiling_souls_unrestricted
-		hidden_effect = { 
-			set_country_flag = B54_cflag_unrestricted_toiling_souls 
-			set_country_flag = B54_cflag_unlock_mission_part_two
-		}
-		swap_non_generic_missions = yes
+		hidden_effect = { set_country_flag = B54_cflag_unrestricted_toiling_souls }
 		clr_country_flag = B54_cflag_no_undead_army
 	}
 }
@@ -1528,15 +1552,22 @@ country_event = {
 			B20 = { 
 				override_country_name = B54_MAGISTERIAL_EXPEDITION 
 				change_country_color = { color = { 222  222  222 } }
-				create_unit_forcelimit_percentage = { type = infantry force_limit_percentage  = 0.8 }
-				create_unit_forcelimit_percentage = { type = cavalry force_limit_percentage  = 0.2 }
 				define_war_wizard = { level = 3 }
 				while = { limit = { NOT = { mil_tech = ROOT } }
 					add_mil_tech = 1
 				}
-				add_country_modifier = { name = B54_cmod_magisterial_expedition duration = -1 }
-				add_treasury = 2500
-				add_manpower = 50
+				add_country_modifier = { name = B54_cmod_anti_esthil duration = -1 }
+				while = { limit = { NOT = { army_size = 50 } }
+					capital_scope = {
+						infantry = PREV
+						infantry = PREV
+						infantry = PREV
+						cavalry = PREV
+						artillery = PREV
+					}
+				}
+				add_treasury = 5000
+				add_manpower = 100
 				declare_war_with_cb = {
 					who = ROOT
 					casus_belli = cb_war_of_the_black_tower
@@ -1753,56 +1784,16 @@ country_event = {
 
 	immediate = {
 		hidden_effect = {
-			if = { limit = { B33 = { exists = yes } }
-				B33 = {
-					define_general = {
-						fire = 6
-						shock = 6
-						manuever = 4
-						siege = 4
-					}
-				}
-				if = { limit = { B33 = { is_subject_of = ROOT } }
-					B33 = { 
-						grant_independence = yes 
-						declare_war_with_cb = {
-							who = ROOT
-							casus_belli = cb_war_of_the_black_tower
-						}
-					}
-				}
-				add_treasury = 2500
-				add_manpower = 25
-				add_country_modifier = { name = B54_cmod_anti_esthil duration = -1 }
-			}
-			else = {
-				817 = { cede_province = B33 }
-				B33 = {
-					define_general = {
-						fire = 6
-						shock = 6
-						manuever = 4
-						siege = 4
-					}
-					declare_war_with_cb = {
-						who = ROOT
-						casus_belli = cb_war_of_the_black_tower
-					}
-					add_treasury = 2500
-					add_manpower = 25
-					add_country_modifier = { name = B54_cmod_anti_esthil duration = -1 }
-				}
-			}
-			817 = {
-				add_building = ramparts
-				if = { limit = { NOT = { has_fort_building_trigger = yes } }
-					add_building = fort_16th
+			if = { limit = { B33 = { is_subject_of = ROOT } }
+				B33 = { 
+					grant_independence = yes 
 				}
 			}
 			every_enemy_country = { 
 				add_country_modifier = { name = B54_cmod_the_gleaming_blade duration = 7300 }
 			}
 			# Take some areas if they're owned by Corintar.
+			817 = { cede_province = B33 add_core = B33 }
 			blademarch_area = { 	limit = { owned_by = B02 } cede_province = B33 add_core = B33 }
 			banesfork_area = { 		limit = { owned_by = B02 } cede_province = B33 add_core = B33 }
 			clovenwood_area = { 	limit = { owned_by = B02 } cede_province = B33 add_core = B33 }
@@ -1814,6 +1805,36 @@ country_event = {
 			catelsvord_area = { 	limit = { owned_by = B02 } cede_province = B33 add_core = B33 }
 			oudmerewood_area = { 	limit = { owned_by = B02 } cede_province = B33 add_core = B33 }
 
+			817 = {
+				add_building = ramparts
+				if = { limit = { NOT = { has_fort_building_trigger = yes } }
+					add_building = fort_16th
+				}
+			}
+			B33 = {
+				declare_war_with_cb = {
+					who = ROOT
+					casus_belli = cb_war_of_the_black_tower
+				}
+				define_general = {
+					fire = 6
+					shock = 6
+					manuever = 4
+					siege = 4
+				}
+				add_treasury = 5000
+				add_manpower = 100
+				add_country_modifier = { name = B54_cmod_anti_esthil duration = -1 }
+				while = { limit = { NOT = { army_size = 50 } }
+					capital_scope = {
+						infantry = PREV
+						infantry = PREV
+						infantry = PREV
+						cavalry = PREV
+						artillery = PREV
+					}
+				}
+			}
 		}
 	}
 	
