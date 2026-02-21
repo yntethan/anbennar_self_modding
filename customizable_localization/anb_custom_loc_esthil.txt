@@ -251,6 +251,21 @@ defined_text = {
 }
 
 defined_text = {
+	name = dyn_loc_B54_purges
+	random = no
+
+	text = {
+		localisation_key = dyn_loc_B54_purges_arbitrary
+		trigger = { has_country_flag = B54_cflag_arbitrary_purges }
+	}
+
+	text = {
+		localisation_key = dyn_loc_B54_purges_orcs_goblins
+		trigger = { always = yes }
+	}
+}
+
+defined_text = {
 	name = dyn_loc_B54_permitted_enemies
 	random = no
 

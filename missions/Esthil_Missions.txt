@@ -1414,6 +1414,9 @@ esthil_missions_b4 = {
 		
 		effect = {
 			escann_proper = { add_permanent_claim = ROOT }
+
+			custom_tooltip = B54_tt_arbitrary_purges_unlocked
+			hidden_effect = { set_country_flag = B54_cflag_arbitrary_purges }
 		}
 	}
 
