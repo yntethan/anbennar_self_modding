@@ -1520,7 +1520,7 @@ esthil_missions_d2 = {
 
 	B54_mission_gleam_no_more = {
 		icon = mission_burning_castle
-		position = 9
+		position = 8
 
 		required_missions = {
 			B54_mission_the_practice_of_necronomics
