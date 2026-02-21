@@ -328,8 +328,6 @@ undead_mil_remove_special_mods = { #UNDEAD_SPECIALIZATION
 }
 
 aotd_get_stage_1_effects = {
-	increase_estate_witch_king_points = { size = large }
-
 	if = {
 		limit = { has_country_modifier = centaur_military }
 		country_event = { id = magic_spell.702 } #Let centaurs stay full cav
@@ -345,9 +343,6 @@ aotd_get_stage_1_effects = {
 	update_mana_regen_vars = yes
 }
 aotd_get_stage_2_zombies_effects = {
-	increase_estate_witch_king_points = { size = large }
-
-	increase_estate_witch_king_points = { size = large }
 	custom_tooltip = aotd_undead_mil_gains_tt
 	custom_tooltip = aotd_zombies_pips_tt
 	if = {
@@ -361,9 +356,6 @@ aotd_get_stage_2_zombies_effects = {
 	}
 }
 aotd_get_stage_2_skeletons_effects = {
-	increase_estate_witch_king_points = { size = large }
-
-	increase_estate_witch_king_points = { size = large }
 	custom_tooltip = aotd_undead_mil_gains_tt
 	custom_tooltip = aotd_skeletons_pips_tt
 	if = {
