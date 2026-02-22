@@ -14,11 +14,11 @@ country_event = {
 	hidden = yes
 	
 	immediate = {
-		hidden_effect = {
-			if = { limit = { Z99 = { was_tag = B54 mission_completed = B54_mission_inner_circle_everliving } }
-				set_ruler_flag = immortal_ruler
-			}
-		}
+		# hidden_effect = {
+		# 	if = { limit = { Z99 = { was_tag = B54 mission_completed = B54_mission_inner_circle_everliving } }
+		# 		set_ruler_flag = immortal_ruler
+		# 	}
+		# }
 	}
 
 	trigger = {
