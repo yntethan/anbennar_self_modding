@@ -22548,6 +22548,7 @@ on_country_released = {
 		 	change_religion = nakavy_avo
 			force_converted = yes
 		}
+		set_country_flag = supernaturally_bound_faith
 	}
 	if = {
 		limit = { 

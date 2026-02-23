@@ -21457,9 +21457,11 @@ create_kizynakavi_subject = {
 		}
 		if = {
 			limit = { $country$ = { NOT = { religion = nakavy_avo } } }
+			set_country_flag = force_converted
 			$country$ = { change_religion = nakavy_avo }
 			$country$ = { force_converted = yes }
 		}
+		$country$ = { set_country_flag = supernaturally_bound_faith }
 	}
 }
 

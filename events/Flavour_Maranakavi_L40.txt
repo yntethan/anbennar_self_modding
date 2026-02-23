@@ -19,6 +19,7 @@ country_event = {
 
 	immediate = {
 		hidden_effect = {
+			set_country_flag = supernaturally_bound_faith
 			set_estate_privilege = estate_burghers_ananena_calling
 			add_country_modifier = {
 				name = L40_four_weeks_to_live

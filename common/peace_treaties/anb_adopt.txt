@@ -72,6 +72,7 @@ po_adopt = {
 			FROM = { change_religion = nakavy_avo }
 			FROM = { force_converted = yes }
 		}
+		FROM = { set_country_flag = supernaturally_bound_faith }
 		if = {
 			limit = {
 				FROM = {
