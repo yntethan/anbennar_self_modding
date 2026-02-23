@@ -1616,14 +1616,13 @@ illusion_1_fear_and_loathing_effect = { #Fear and Loathing
 			if = {  # default
 				limit = { PREV = { NOT = { has_country_flag = G61_spell_effect_razzle } } }
 				country_event = { id = magic_spell.601 }
-				capital_scope = { anti_tax_rebels = 1 }
-			}
-			if = {
-				limit = { has_estate_privilege = artifice_invention_sonic_amplifiers }
-				capital_scope = { anti_tax_rebels = 6 }
-			}
-			else = {
-				capital_scope = { anti_tax_rebels = 1 }
+				if = {
+					limit = { PREV = { has_estate_privilege = artifice_invention_sonic_amplifiers } }
+					capital_scope = { anti_tax_rebels = 6 }
+				}
+				else = {
+					capital_scope = { anti_tax_rebels = 1 }
+				}
 			}
 		}
 		every_enemy_country = {
