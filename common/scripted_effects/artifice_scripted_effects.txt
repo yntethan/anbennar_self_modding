@@ -6875,7 +6875,7 @@ mechanim_automatory_spread = {
 				which = mechanim_spread_count
 				value = 1
 			}
-			reverse_mechanim_automatory_spread_for_$who$ = yes
+			reverse_mechanim_automatory_spread_for_player = yes
 		}
 	}
 	clr_country_flag = mechanim_automatory_spread_else
