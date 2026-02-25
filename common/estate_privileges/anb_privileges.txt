@@ -11629,6 +11629,16 @@ estate_church_state_loyal_nagas = {
 			tolerance_own = 1
 		}
 	}
+
+	conditional_modifier = {
+		trigger = {
+			has_country_flag = zerat_subservient_naga
+		}
+		modifier = {
+			core_creation = -0.1
+			tolerance_own = 1
+		}
+	}
 	ai_will_do = {
 		factor = -300
 	}

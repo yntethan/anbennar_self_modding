@@ -22,7 +22,11 @@ spriteTypes = {
 	spriteType = {
 		name = "GFX_anzara_rusty_frame"
 		texturefile = "gfx/interface/government_mechanics/zerat/zerat_rusty_border.dds"
-		loadType = "INGAME"
+		transparencecheck = yes
+	}
+	spriteType = {
+		name = "GFX_anzara_gold_frame"
+		texturefile = "gfx/interface/government_mechanics/zerat/zerat_gold_border.dds"
 		transparencecheck = yes
 	}
 
@@ -39,21 +43,18 @@ spriteTypes = {
 	spriteType = {
 		name = "GFX_anzara_zerat_button"
 		texturefile = "gfx/interface/government_mechanics/zerat/zerat_button_zerat.dds"
-		loadType = "INGAME"
 		transparencecheck = yes
 	}
 
 	spriteType = {
 		name = "GFX_anzara_karassk_button"
 		texturefile = "gfx/interface/government_mechanics/zerat/zerat_button_karassk.dds"
-		loadType = "INGAME"
 		transparencecheck = yes
 	}
 
 	spriteType = {
 		name = "GFX_anzara_shalazar_button"
 		texturefile = "gfx/interface/government_mechanics/zerat/zerat_button_shalazar.dds"
-		loadType = "INGAME"
 		transparencecheck = yes
 	}
 

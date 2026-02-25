@@ -10117,6 +10117,15 @@ anb_lose_autonomy_everywhere = { #Supports up to 25, with 5 intervals
 	}
 }
 
+anb_gain_autonomy_everywhere = { #Supports up to 25, with 5 intervals
+	custom_tooltip = anb_gain_$amount$_autonomy_tt
+	hidden_effect = {
+		every_owned_province = {
+			add_local_autonomy = $amount$
+		}
+	}
+}
+
 add_yearly_income_capped = {
 	hidden_effect = {
 		export_to_variable = {

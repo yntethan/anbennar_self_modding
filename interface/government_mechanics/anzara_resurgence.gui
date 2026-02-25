@@ -1,15 +1,19 @@
 guiTypes = {
 	windowType = { # Copied and adjusted from government_interaction_type
 		name = "anzara_gui"
-		size = { x = 247 y = 100 }
+		size = { x = 247 y = 1 }
 		moveable = 0
 
 		# bar and frame for the power type associated with this interaction (if it's unique to the interaction - if not, these will be hidden)
 		iconType = { 
 			name = "government_power_bar"
 			spriteType = "GFX_anzara_resurgence_bar"
-			position = { x = 20 y = -15 }
-		}	
+			#Orientation = "CENTER_UP"
+			position = {
+				x = 30 # ~300 - width (247)/2
+				y = -8 #subtract pixels occupied by dummy interactions (13) and add 5 for fun
+			}
+		}
 
 		# Frame
 		iconType = {
@@ -19,17 +23,30 @@ guiTypes = {
 			alwaystransparent = yes
 		}
 	}
+	# 58,23####
+	# 134,37####
+	# 236,23####
 
+	# 15,9
+	# 91,23
+	# 193,9
 	windowType = {
 		name = "anzara_zerat_button"
-		size = { x = 0 y = -300 }
+		size = {
+			x = 110	# = button width (70) + left offset (15) + background offset (25)
+			y = 105	# = button height (105) + ->the largest top<- offset (9)
+		}
+		#position x starts at 20
 		moveable = 0
 
 		# Interaction button, graphics replaced from the interaction icon specification
 		guiButtonType = {
 			name = "government_interaction_button"
-			quadTextureSprite = "GFX_russian_ability_ADM"
-			position = { x = 0 y = -300 }
+			quadTextureSprite = "GFX_anzara_zerat_button"
+			position = {
+				x = 24 # left offset (15) + background offset (25) - 20!
+				y = 0
+			}
 			buttonFont = "vic_18"
 			clicksound = back_click
 		}
@@ -38,20 +55,25 @@ guiTypes = {
 		iconType = {
 			name = "government_power_bar"
 			spriteType = "GFX_anzara_resurgence_bar"
-			position = { x = 36 y = 51 } #68 85 from top left of background frame
-			#Add 32, 388 to get absolute position
+			position = { x = 36 y = 51 }
 		}
 	}
 	windowType = {
 		name = "anzara_karassk_button"
-		size = { x = 0 y = -300 }
+		size = {
+			x = 102	# = button width (96) + left offset (6)
+			y = 105	# = button height (105) + ->the largest top<- offset (9)
+		}
 		moveable = 0
 
 		# Interaction button, graphics replaced from the interaction icon specification
 		guiButtonType = {
 			name = "government_interaction_button"
-			quadTextureSprite = "GFX_russian_ability_ADM"
-			position = { x = 0 y = -300 }
+			quadTextureSprite = "GFX_anzara_karassk_button"
+			position = {
+				x = 5 #left space (6)
+				y = 14
+			}
 			buttonFont = "vic_18"
 			clicksound = back_click
 		}
@@ -60,20 +82,22 @@ guiTypes = {
 		iconType = {
 			name = "government_power_bar"
 			spriteType = "GFX_anzara_resurgence_bar"
-			position = { x = 36 y = 51 } #68 85 from top left of background frame
-			#Add 32, 388 to get absolute position
+			position = { x = 36 y = 51 }
 		}
 	}
 	windowType = {
 		name = "anzara_shalazar_button"
-		size = { x = 0 y = -300 }
+		size = {
+			x = 76	# = button width (70) + left offset (6)
+			y = 105	# = button height (105) + ->the largest top<- offset (9)
+		}
 		moveable = 0
 
 		# Interaction button, graphics replaced from the interaction icon specification
 		guiButtonType = {
 			name = "government_interaction_button"
-			quadTextureSprite = "GFX_russian_ability_ADM"
-			position = { x = 0 y = -300 }
+			quadTextureSprite = "GFX_anzara_shalazar_button"
+			position = { x = 5 y = 0 }
 			buttonFont = "vic_18"
 			clicksound = back_click
 		}
@@ -82,8 +106,7 @@ guiTypes = {
 		iconType = {
 			name = "government_power_bar"
 			spriteType = "GFX_anzara_resurgence_bar"
-			position = { x = 36 y = 51 } #68 85 from top left of background frame
-			#Add 32, 388 to get absolute position
+			position = { x = 36 y = 51 }
 		}
 	}
 }

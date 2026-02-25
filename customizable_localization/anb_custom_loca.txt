@@ -22429,3 +22429,41 @@ defined_text = {
 		localisation_key = ZERO
 	}
 }
+
+defined_text = {
+	name = anzara_hegemony_gain_check
+
+	text = {
+		localisation_key = anzara_hegemony_gain_desc
+		trigger = {
+			has_country_flag = anzara_hegemony
+		}
+	}
+}
+
+defined_text = {
+	name = anzara_hegemony_power_gain_loss
+	random = no
+
+	text = {
+		localisation_key = "gained §G+[Root.anzara_march_loyalty_gained.GetValue]§!"
+		trigger = {
+			check_variable = {
+				which = anzara_march_loyalty_gained
+				value = 0
+			}
+		}
+	}
+
+	text = {
+		localisation_key = "lost §R-[Root.anzara_march_loyalty_gained.GetValue]§!"
+		trigger = {
+			NOT = {
+				check_variable = {
+					which = anzara_march_loyalty_gained
+					value = 0
+				}
+			}
+		}
+	}
+}

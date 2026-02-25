@@ -80,7 +80,7 @@ space_colony = {} #khatalashya
 karassk_idzarshin_trib_subject = {} #Anbennar
 vic_league_member = {} #Anbennar
 aelantir_private_state = {} #Anbennar
-anzara_tribute = {} #Anbennar
+anzara_march = {} #Anbennar
 
 default = {
 	# Graphics:
@@ -5868,7 +5868,7 @@ aelantir_private_state = {
 	}
 }
 
-anzara_tribute = {
+anzara_march = {
 	copy_from = default
 	
 	# Graphics:
@@ -5877,21 +5877,20 @@ anzara_tribute = {
 	diplomacy_subject_sprite = GFX_diplomacy_amvassal
 
 	# Properties:
-	transfer_trade_if_merchant_republic = yes
-	can_be_annexed = yes
 	has_power_projection = no
 	gets_help_with_rebels = yes
-	forms_trade_companies = no
+	can_send_missionary_to_subject = yes
+	can_fight_independence_war = no	
 
 	max_government_rank = 2
 
-	liberty_desire_development_ratio = 0.5
+	base_liberty_desire = 0.5
+	liberty_desire_development_ratio = 0.25
 	liberty_desire_same_dynasty = -5.0
 	pays_overlord = 0.5
 	forcelimit_to_overlord = 0.5
 
 	relative_power_class = 1
-	should_quit_wars_on_activation = yes
 
 	restoration_cb = cb_disloyal_vassal
 
@@ -5905,7 +5904,7 @@ anzara_tribute = {
 
 	# Modifiers:
 	modifier_subject = {
-		modifier = anzara_tribute_modifier
+		modifier = anzara_march_modifier
 	}
 
 	overlord_opinion_modifier = is_vassal

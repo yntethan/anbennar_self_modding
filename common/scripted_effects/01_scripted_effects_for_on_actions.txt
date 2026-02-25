@@ -14827,6 +14827,30 @@ on_province_owner_change_effect = {
 		limit = { province_id = 3675 }
 		province_event = { id = utubodi_unification.1 }
 	}
+
+	#Zerat/Anzara
+	if = {
+		limit = {
+			owner = {
+				tag = L69 #Zerat
+				has_saved_global_event_target = zerat_conquest_goal_1
+				event_target:zerat_conquest_goal_1 = {
+					has_province_modifier = zerat_province_claim_modifier
+					country_or_non_sovereign_subject_holds = PREV
+				}
+				if = { #This one is not guaranteed to get
+					limit = { has_saved_global_event_target = zerat_conquest_goal_2 }
+					event_target:zerat_conquest_goal_2 = {
+						has_province_modifier = zerat_province_claim_modifier
+						country_or_non_sovereign_subject_holds = PREV
+					}
+				}
+			}
+		}
+		anzara_add_gov_power = { amount = 10 }
+		clear_global_event_target = zerat_conquest_goal_1
+		clear_global_event_target = zerat_conquest_goal_2
+	}
 }
 
 on_primary_culture_changed_effect = {

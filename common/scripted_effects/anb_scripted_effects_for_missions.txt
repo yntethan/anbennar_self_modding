@@ -21382,7 +21382,7 @@ anzara_make_subject = {
 	ROOT = {
 		create_subject = {
 			subject = PREV
-			subject_type = anzara_tribute	
+			subject_type = anzara_march	
 		}
 	}
 	capital_scope = {

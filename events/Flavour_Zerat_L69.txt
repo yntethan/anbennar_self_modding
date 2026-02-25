@@ -13,28 +13,86 @@ country_event = {
 		tag = L69 #Zerat
 		has_country_flag = anzara_resurgence_unlocked
 	}
-	
-	immediate = {
-		export_estate_influence_to_var = { 
-			estate = estate_nobles
-			var = zerat_noble_influence 
-		}
 
+	immediate = {
+		export_estate_influence_to_var = {
+			estate = estate_nobles
+			var = zerat_noble_influence
+		}
 		multiply_variable = { #Every Point Of Noble Influence Reduces 0.01 Gov Power
 			which = zerat_noble_influence
 			value = 0.01
 		}
-
 		set_variable = { #Used For TT
 			which = zerat_resurgence_influence_lost
 			which = zerat_noble_influence
 		}
-
 		gov_power_var_effect_granular = { #Reduce Gov Power
 			mechanic = anzara_resurgence_mechanic
 			power = anzara_power
 			var = zerat_noble_influence
 			sign = -
+		}
+		if = {
+			limit = { has_country_flag = anzara_hegemony }
+			every_subject_country = {
+				limit = {
+					is_subject_of_type = anzara_march
+				}
+				if = {
+					limit = { liberty_desire = 50 }
+					ROOT = {
+						change_variable = {
+							which = anzara_march_disloyalty
+							value = 1
+						}
+					}
+				}
+				else = {
+					ROOT = {
+						change_variable = {
+							which = anzara_march_loyalty
+							value = 1
+						}
+					}
+				}
+			}
+			#+0.05 Per Loyal Anzara March
+			multiply_variable = {
+				which = anzara_march_loyalty
+				value = 0.05
+			}
+			set_variable = { #For TT Purposes
+				which = anzara_march_loyalty_gained
+				which = anzara_march_loyalty
+			}
+			gov_power_var_effect_granular = { #Gain Gov Power
+				mechanic = anzara_resurgence_mechanic
+				power = anzara_power
+				var = anzara_march_loyalty
+				sign = +
+			}
+
+			#-0.1 Per Disloyal Anzara March
+			multiply_variable = {
+				which = anzara_march_disloyalty
+				value = 0.1
+			}
+			set_variable = { #For TT Purposes
+				which = anzara_march_disloyalty_lost
+				which = anzara_march_disloyalty
+			}
+			gov_power_var_effect_granular = { #Gain Gov Power
+				mechanic = anzara_resurgence_mechanic
+				power = anzara_power
+				var = anzara_march_disloyalty
+				sign = -
+			}
+
+			subtract_variable = { #Sum The Lost/Gain Amount For TT
+				which = anzara_march_loyalty_gained
+				which = anzara_march_disloyalty_lost
+			}
 		}
 	}
 
@@ -56,17 +114,541 @@ country_event = {
 
 	option = {
 		name = flavour_zerat.1001.a
+		add_years_of_income = 0.5
 		anzara_add_gov_power = { amount = 10 }
 	}
 
 	option = {
 		name = flavour_zerat.1001.b
+		add_years_of_income = 0.5
 		5898 = { #Karassk
 			light_ship = ROOT
 			light_ship = ROOT
 			light_ship = ROOT
 			light_ship = ROOT
 			light_ship = ROOT
+		}
+	}
+}
+
+country_event = { #The Inevitable Decline
+	id = flavour_zerat.1010
+	title = flavour_zerat.1010.t
+	desc = flavour_zerat.1010.d
+	picture = DIPLOMACY_eventPicture
+
+	is_triggered_only = yes
+
+	trigger = {
+		NOT = {
+			has_country_modifier = zerat_decline_cd
+		}
+	}
+
+	option = {
+		name = flavour_zerat.1010.a
+		random_subject_country = {
+			save_event_target_as = zerat_vassal_rebel_leader
+		}
+		every_subject_country = {
+			limit = { NOT = { tag = event_target:zerat_vassal_rebel_leader } }
+			add_liberty_desire = 100
+			create_alliance = event_target:zerat_vassal_rebel_leader
+		}
+		event_target:zerat_vassal_rebel_leader = {
+			add_liberty_desire = 100
+			declare_war_with_cb = {
+				casus_belli = cb_independence_war
+				who = ROOT
+			}
+		}
+		anb_gain_autonomy_everywhere = { amount = 25 }
+		random_owned_province = {
+			limit = { NOT = { has_province_flag = zerat_spawned_rebels } }
+			spawn_rebels = {
+				type = particularist_rebels
+				size = 5
+			}
+			set_province_flag = zerat_spawned_rebels
+		}
+		random_owned_province = {
+			limit = { NOT = { has_province_flag = zerat_spawned_rebels } }
+			spawn_rebels = {
+				type = particularist_rebels
+				size = 5
+			}
+			set_province_flag = zerat_spawned_rebels
+		}
+		random_owned_province = {
+			limit = { NOT = { has_province_flag = zerat_spawned_rebels } }
+			spawn_rebels = {
+				type = particularist_rebels
+				size = 5
+			}
+			set_province_flag = zerat_spawned_rebels
+		}
+		random_owned_province = {
+			limit = { NOT = { has_province_flag = zerat_spawned_rebels } }
+			spawn_rebels = {
+				type = particularist_rebels
+				size = 5
+			}
+			set_province_flag = zerat_spawned_rebels
+		}
+		random_owned_province = {
+			limit = { NOT = { has_province_flag = zerat_spawned_rebels } }
+			spawn_rebels = {
+				type = particularist_rebels
+				size = 5
+			}
+			set_province_flag = zerat_spawned_rebels
+		}
+		hidden_effect = {
+			every_owned_province = {
+				clr_province_flag = zerat_spawned_rebels
+			}
+			country_event = { id = flavour_zerat.1011 days = 912 }
+		}
+	}
+}
+
+country_event = { #The Inevitable Decline
+	id = flavour_zerat.1011
+	title = flavour_zerat.1011.t
+	desc = flavour_zerat.1011.d
+	picture = DIPLOMACY_eventPicture
+
+	is_triggered_only = yes
+
+	trigger = {
+	}
+
+	option = {
+		name = flavour_zerat.1011.a
+		random_owned_province = {
+			limit = { NOT = { has_province_flag = zerat_spawned_rebels } }
+			spawn_rebels = {
+				type = particularist_rebels
+				size = 5
+			}
+			set_province_flag = zerat_spawned_rebels
+		}
+		random_owned_province = {
+			limit = { NOT = { has_province_flag = zerat_spawned_rebels } }
+			spawn_rebels = {
+				type = particularist_rebels
+				size = 5
+			}
+			set_province_flag = zerat_spawned_rebels
+		}
+		random_owned_province = {
+			limit = { NOT = { has_province_flag = zerat_spawned_rebels } }
+			spawn_rebels = {
+				type = particularist_rebels
+				size = 5
+			}
+			set_province_flag = zerat_spawned_rebels
+		}
+		random_owned_province = {
+			limit = { NOT = { has_province_flag = zerat_spawned_rebels } }
+			spawn_rebels = {
+				type = particularist_rebels
+				size = 5
+			}
+			set_province_flag = zerat_spawned_rebels
+		}
+		random_owned_province = {
+			limit = { NOT = { has_province_flag = zerat_spawned_rebels } }
+			spawn_rebels = {
+				type = particularist_rebels
+				size = 5
+			}
+			set_province_flag = zerat_spawned_rebels
+		}
+		hidden_effect = {
+			country_event = { id = flavour_zerat.1012 days = 1825 }
+		}
+	}
+}
+
+country_event = { #Once Again
+	id = flavour_zerat.1012
+	title = flavour_zerat.1012.t
+	desc = flavour_zerat.1012.d
+	picture = DIPLOMACY_eventPicture
+
+	is_triggered_only = yes
+
+	trigger = {
+	}
+
+	option = {
+		name = flavour_zerat.1012.a
+		trigger = {
+			OR = {
+				num_of_rebel_armies = 1
+				is_at_war = yes
+			}
+		}
+		anzara_add_gov_power = { amount = 5 }
+	}
+
+	option = {
+		name = flavour_zerat.1012.a
+		trigger = {
+			NOT = {
+				num_of_rebel_armies = 1
+				is_at_war = yes
+			}
+		}
+		anzara_add_gov_power = { amount = 25 }
+		custom_tooltip = anzara_no_disaster_tt
+		add_country_modifier = {
+			name = zerat_decline_cd
+			duration = 9125 #25 years
+			hidden = yes
+		}
+	}
+}
+
+country_event = { #Once Again
+	id = flavour_zerat.1013
+	title = flavour_zerat.1013.t
+	desc = flavour_zerat.1013.d
+	picture = DIPLOMACY_eventPicture
+
+	is_triggered_only = yes
+
+	trigger = {
+		NOT = { has_country_modifier = zerat_no_hegemony_decline }
+	}
+
+	option = {
+		name = flavour_zerat.1013.a
+		random_subject_country = {
+			limit = { liberty_desire = 50 }
+			save_event_target_as = zerat_vassal_rebel_leader
+		}
+		every_subject_country = {
+			limit = {
+				NOT = { tag = event_target:zerat_vassal_rebel_leader }
+				liberty_desire = 50
+			}
+			create_alliance = event_target:zerat_vassal_rebel_leader
+		}
+		event_target:zerat_vassal_rebel_leader = {
+			declare_war_with_cb = {
+				casus_belli = cb_independence_war
+				who = ROOT
+			}
+		}
+		anzara_add_gov_power = { amount = 20 }
+		custom_tooltip = zerat_no_hegemony_decline_tt
+		add_country_modifier = {
+			name = zerat_no_hegemony_decline
+			duration = 7300 #20 years
+			hidden = yes
+		}
+	}
+}
+
+#Naga Events
+country_event = { #Naga Protests
+	id = flavour_zerat.1014
+	title = flavour_zerat.1014.t
+	desc = flavour_zerat.1014.d
+	picture = DIPLOMACY_eventPicture
+
+	is_triggered_only = yes
+
+	trigger = {
+		is_year = 1460
+		num_of_owned_provinces_with = {
+			value = 5
+			religion = anzalkatsa
+			nationalism = 1
+		}
+	}
+
+	immediate = {
+		hidden_effect = {
+			for = {
+				amount = 5
+				effect = "
+					random_owned_province = {
+						limit = {
+							religion = anzalkatsa
+							nationalism = 1
+							NOT = { has_province_flag = zerat_naga_protest }
+						}
+						set_province_flag = zerat_naga_protest
+					}
+				"
+			}
+		}
+	}
+
+	option = {
+		name = flavour_zerat.1014.a
+		add_estate_loyalty = {
+			estate = estate_church
+			loyalty = -10
+		}
+		add_country_modifier = {
+			name = zerat_naga_protest_let_go
+			duration = 1825 #5 Years
+		}
+		every_owned_province = {
+			limit = { has_province_flag = zerat_naga_protest }
+			spawn_rebels = {
+				size = 3
+				type = anzalkatsa_rebels
+			}
+			add_nationalism = 5
+		}
+	}
+
+	option = {
+		name = flavour_zerat.1014.b #Crackdown
+		add_estate_loyalty = {
+			estate = estate_church
+			loyalty = 10
+		}
+		add_country_modifier = {
+			name = zerat_naga_protest_crackdown
+			duration = 1825 #5 Years
+		}
+		add_manpower = -3
+	}
+
+	after = {
+		hidden_effect = {
+			every_owned_province = {
+				clr_province_flag = zerat_naga_protest
+			}
+			set_country_flag = zerat_naga_protest_done
+		}
+	}
+}
+
+country_event = { #The Rogue Naga
+	id = flavour_zerat.1015
+	title = flavour_zerat.1015.t
+	desc = flavour_zerat.1015.d
+	picture = DIPLOMACY_eventPicture
+
+	is_triggered_only = yes
+
+	trigger = {
+		is_year = 1475
+		num_of_owned_provinces_with = {
+			value = 15
+			NOT = { culture = ichiadza_lizardfolk }
+		}
+	}
+
+	immediate = {
+		hidden_effect = {
+			for = {
+				amount = 15
+				effect = "
+					random_owned_province = {
+						limit = {
+							NOT = {
+								has_province_flag = zerat_rogue_naga
+								culture = ichiadza_lizardfolk
+							}
+						}
+						set_province_flag = zerat_rogue_naga
+					}
+				"
+			}
+		}
+	}
+
+	option = {
+		name = flavour_zerat.1015.a #Quell Them
+		every_owned_province = {
+			limit = { has_province_flag = zerat_rogue_naga }
+			spawn_rebels = {
+				type = anzalkatsa_rebels
+				size = 3
+			}
+			add_devastation = 20
+		}
+	}
+
+	after = {
+		hidden_effect = {
+			every_owned_province = {
+				clr_province_flag = zerat_rogue_naga
+			}
+			set_country_flag = zerat_rogue_naga_done
+		}
+	}
+}
+
+country_event = { #The Rhada Naga
+	id = flavour_zerat.1016
+	title = flavour_zerat.1016.t
+	desc = flavour_zerat.1016.d
+	picture = DIPLOMACY_eventPicture
+
+	is_triggered_only = yes
+
+	trigger = {
+		is_year = 1490
+		num_of_owned_provinces_with = {
+			value = 5
+			culture = rhada_lizardfolk
+		}
+	}
+
+	immediate = {
+		hidden_effect = {
+			for = {
+				amount = 5
+				effect = "
+					random_owned_province = {
+						limit = {
+							NOT = {
+								has_province_flag = zerat_rhada_naga
+							}
+							culture = rhada_lizardfolk
+						}
+						set_province_flag = zerat_rhada_naga
+					}
+				"
+			}
+		}
+	}
+
+	option = {
+		name = flavour_zerat.1016.a #Compromise
+		every_owned_province = {
+			limit = { has_province_flag = zerat_rhada_naga }
+			add_local_autonomy = 25
+		}
+	}
+
+	option = {
+		name = flavour_zerat.1016.b #Supress Them
+		every_owned_province = {
+			limit = { has_province_flag = zerat_rhada_naga }
+			spawn_rebels = {
+				type = anzalkatsa_rebels
+				size = 3
+			}
+		}
+	}
+
+	after = {
+		hidden_effect = {
+			every_owned_province = {
+				clr_province_flag = zerat_rhada_naga
+			}
+			set_country_flag = zerat_rhada_naga_done
+		}
+	}
+}
+
+country_event = { #Riverclaw Revolts
+	id = flavour_zerat.1017
+	title = flavour_zerat.1017.t
+	desc = flavour_zerat.1017.d
+	picture = DIPLOMACY_eventPicture
+
+	is_triggered_only = yes
+
+	trigger = {
+		is_year = 1505
+		mission_completed = zerat_remove_the_riverclaws
+	}
+
+	option = { #Damnation
+		name = flavour_zerat.1017.a
+		5908 = { #Rayaz City
+			spawn_rebels = {
+				type = nationalist_rebels
+				size = 4
+			}
+		}
+		5902 = { #Asarta City
+			spawn_rebels = {
+				type = nationalist_rebels
+				size = 4
+			}
+		}
+		5912 = { #Arazin City
+			spawn_rebels = {
+				type = nationalist_rebels
+				size = 4
+			}
+		}
+		hidden_effect = {
+			capital_scope = {
+				add_province_triggered_modifier = zerat_rebel_ptm
+			}
+		}
+	}
+}
+
+country_event = { #The Subservient Naga
+	id = flavour_zerat.1018
+	title = flavour_zerat.1018.t
+	desc = flavour_zerat.1018.d
+	picture = DIPLOMACY_eventPicture
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = flavour_zerat.1018.a
+		custom_tooltip = zerat_subservient_naga_tt
+		set_country_flag = zerat_subservient_naga
+		clr_country_flag = zerat_naga_protest_done
+		clr_country_flag = zerat_rogue_naga_done
+		clr_country_flag = zerat_rogue_naga_done
+	}
+}
+
+country_event = { #Pulse Event For Naga
+	id = flavour_zerat.1019
+	title = flavour_zerat.1019.t
+	desc = flavour_zerat.1019.d
+	picture = DIPLOMACY_eventPicture
+
+	is_triggered_only = yes
+	hidden = yes
+	mean_time_to_happen = { days = 1 }
+
+	trigger = {
+		tag = L69  #Zerat
+		NOT = { has_country_flag = zerat_subservient_naga }
+	}
+
+	option = {
+		name = flavour_zerat.1019.a
+		if = {
+			limit = {
+				NOT = { has_country_flag = zerat_naga_protest_done }
+			}
+			country_event = { id = flavour_zerat.1014 }
+		}
+		else_if = {
+			limit = {
+				NOT = { has_country_flag = zerat_rogue_naga_done }
+			}
+			country_event = { id = flavour_zerat.1015 }
+		}
+		else_if = {
+			limit = {
+				NOT = { has_country_flag = zerat_rhada_naga_done }
+			}
+			country_event = { id = flavour_zerat.1016 }
+		}
+		else_if = {
+			country_event = { id = flavour_zerat.1017 }
 		}
 	}
 }
@@ -83,7 +665,7 @@ country_event = {
 	trigger = {
 		tag = L69 #Zerat
 	}
-	
+
 	option = {
 		name = flavour_zerat.1.a
 		add_stability = -1
@@ -129,7 +711,7 @@ country_event = { #The Wind Has Died
 	trigger = {
 		NOT = { owns = 5921 } #Zerat City
 	}
-	
+
 	option = {
 		name = flavour_zerat.1.a
 		add_manpower = -10
@@ -150,7 +732,7 @@ country_event = {
 
 	trigger = {
 	}
-	
+
 	option = {
 		name = flavour_zerat.3.a
 		set_country_flag = anzara_resurgence
@@ -170,7 +752,7 @@ country_event = {
 
 	trigger = {
 	}
-	
+
 	option = {
 		name = flavour_zerat.4.a
 		5908 = { #Rayaz City
@@ -200,7 +782,7 @@ country_event = {
 
 	trigger = {
 	}
-	
+
 	option = {
 		name = flavour_zerat.5.a
 		5870 = { #Aramoole City
@@ -224,7 +806,7 @@ country_event = {
 }
 
 country_event = {
-	id = flavour_zerat.6 #An Old Enemy
+	id = flavour_zerat.6 #The Grand Ceremony
 	title = flavour_zerat.6.t
 	desc = flavour_zerat.6.d
 	picture = DIPLOMACY_eventPicture
@@ -233,10 +815,18 @@ country_event = {
 
 	trigger = {
 	}
-	
+
 	option = {
 		name = flavour_zerat.6.a
-		#Insert anzara gov change
+		custom_tooltip = zerat_hegemony_change_tt
+		clr_country_flag = anzara_resurgence
+		hidden_effect = {
+			set_variable = {
+				which = anzara_march_loyalty_gained
+				value = 0
+			}
+		}
+		set_country_flag = anzara_hegemony
 		if = {
 			limit = {
 				any_known_country = {
@@ -277,9 +867,261 @@ country_event = {
 	is_triggered_only = yes
 
 	trigger = {
+		anzara_march = 1
 	}
-	
-	option = {
+	#Todo
+	#Add the respective LD for options 2-7. The Specific one gains 20 and the rest gains 5
+	option = { #Reap The Wealth
 		name = flavour_zerat.7.a
+		every_subject_country = {
+			limit = {
+				is_subject_of_type = anzara_march
+			}
+			ROOT = {
+				add_treasury = 250
+				add_adm_power = 50
+				add_dip_power = 50
+				add_mil_power = 50
+			}
+			add_liberty_desire = 5
+		}
+	}
+
+	option = { #Horashesh Cavalry
+		name = flavour_zerat.7.b
+		trigger = {
+			has_country_flag = anzara_march_horashesh
+		}
+		every_subject_country = {
+			limit = {
+				is_subject_of_type = anzara_march
+			}
+			ROOT = {
+				capital_scope = {
+					cavalry = owner
+					cavalry = owner
+				}
+			}
+		}
+		add_country_modifier = {
+			name = zerat_horses_of_the_plains
+			duration = 9125 #25 Years
+		}
+	}
+
+	option = { #Highland Mineral
+		name = flavour_zerat.7.c
+		trigger = {
+			has_country_flag = anzara_march_highland_khets
+		}
+		custom_tooltip = zerat_anzara_tribute_mineral_tt
+		hidden_effect = {
+			every_subject_country = {
+				limit = {
+					is_subject_of_type = anzara_march
+				}
+				ROOT = {
+					change_variable = {
+						which = anzara_mineral_prod
+						value = 1
+					}
+				}
+			}
+			while = {
+				limit = {
+					check_variable = {
+						which = anzara_mineral_prod
+						value = 1
+					}
+					any_owned_province = {
+						OR = {
+							trade_goods = copper
+							trade_goods = iron
+							trade_goods = coal
+							trade_goods = damestear
+						}
+						NOT = { base_production = 14 }
+					}
+				}
+				random_owned_province = {
+					limit = {
+						OR = {
+							trade_goods = copper
+							trade_goods = iron
+							trade_goods = coal
+							trade_goods = damestear
+						}
+						NOT = { base_production = 14 }
+					}
+					add_base_production = 2
+				}
+				change_variable = {
+					which = anzara_mineral_prod
+					value = -1
+				}
+			}
+			while = { #If there's leftover due to no eligble provinces, a random one gets it
+				limit = {
+					check_variable = {
+						which = anzara_mineral_prod
+						value = 1
+					}
+				}
+				random_owned_province = {
+					add_base_production = 2
+				}
+				change_variable = {
+					which = anzara_mineral_prod
+					value = -1
+				}
+			}
+		}
+		change_mana = { amount = 100 }
+	}
+
+	option = { #Fangaulan
+		name = flavour_zerat.7.d
+		trigger = {
+			has_country_flag = anzara_march_fangaula
+		}
+		if = {
+			limit = { anzara_march = 1 }
+			add_country_modifier = {
+				name = zerat_anzara_march_expertise_1
+				duration = 1825 # 5 Years
+			}
+		}
+		else_if = {
+			limit = { anzara_march = 2 }
+			add_country_modifier = {
+				name = zerat_anzara_march_expertise_2
+				duration = 1825 # 5 Years
+			}
+		}
+		else_if = {
+			limit = { anzara_march = 3 }
+			add_country_modifier = {
+				name = zerat_anzara_march_expertise_3
+				duration = 1825 # 5 Years
+			}
+		}
+		else_if = {
+			limit = { anzara_march = 4 }
+			add_country_modifier = {
+				name = zerat_anzara_march_expertise_4
+				duration = 1825 # 5 Years
+			}
+		}
+		else_if = {
+			limit = { anzara_march = 5 }
+			add_country_modifier = {
+				name = zerat_anzara_march_expertise_5
+				duration = 1825 # 5 Years
+			}
+		}
+		else_if = {
+			limit = { anzara_march = 6 }
+			add_country_modifier = {
+				name = zerat_anzara_march_expertise_6
+				duration = 1825 # 5 Years
+			}
+		}
+		else_if = {
+			limit = { anzara_march = 7 }
+			add_country_modifier = {
+				name = zerat_anzara_march_expertise_7
+				duration = 1825 # 5 Years
+			}
+		}
+		add_country_modifier = {
+			name = zerat_anzara_march_terrain
+			duration = 3650 #10 years
+		}
+	}
+
+	option = { #Khet Propserity
+		name = flavour_zerat.7.e
+		trigger = {
+			has_country_flag = anzara_march_gol_khet
+		}
+		every_subject_country = {
+			limit = {
+				is_subject_of_type = anzara_march
+			}
+			ROOT = {
+				random_owned_province = {
+					limit = {
+						NOT = { has_province_flag = anzara_khet_prosperity }
+					}
+					set_province_flag = anzara_khet_prosperity
+					add_base_tax = 1
+					add_base_production = 1
+					add_base_manpower = 1
+				}
+				random_owned_province = {
+					limit = {
+						NOT = { has_province_flag = anzara_khet_prosperity }
+					}
+					set_province_flag = anzara_khet_prosperity
+					add_base_tax = 1
+					add_base_manpower = 1
+				}
+			}
+		}
+		define_random_advisor_effect = {
+			skill = 5
+			discount = yes
+		}
+	}
+
+	option = { #Baashidi
+		name = flavour_zerat.7.f
+		trigger = {
+			has_country_flag = anzara_march_baashidi
+		}
+		every_subject_country = {
+			limit = {
+				is_subject_of_type = anzara_march
+			}
+			5898 = { #Karassk
+				heavy_ship = ROOT
+				heavy_ship = ROOT
+				heavy_ship = ROOT
+			}
+		}
+		change_innovativeness = 5
+		add_army_professionalism = 0.05
+	}
+
+	option = { #Mengi
+		name = flavour_zerat.7.g
+		trigger = {
+			has_country_flag = anzara_march_mengi
+		}
+		every_subject_country = {
+			limit = {
+				is_subject_of_type = anzara_march
+			}
+			capital_scope = {
+				infantry = ROOT
+				infantry = ROOT
+				infantry = ROOT
+				infantry = ROOT
+				infantry = ROOT
+			}
+		}
+		add_country_modifier = {
+			name = zerat_endless_grain_and_people
+			duration = 3650 #10 years
+		}
+	}
+
+	after = {
+		hidden_effect = {
+			every_owned_province = {
+				clr_province_flag = anzara_mineral_tribute
+				clr_province_flag = anzara_khet_prosperity
+			}
+		}
 	}
 }

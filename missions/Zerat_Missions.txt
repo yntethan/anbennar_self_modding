@@ -261,7 +261,9 @@ zerat_1 = {
 		effect = {  
 			random_subject_country = {
 				limit = {
-					capital_scope = horashesh_region
+					capital_scope = { 
+						region = horashesh_region 
+					}
 					NOT = { liberty_desire = 0 }
 					NOT = { #Is the highest dev subject
 						any_known_country = {
@@ -292,12 +294,12 @@ zerat_1 = {
 					add_claim = PREV
 				}
 			}
+			set_country_flag = anzara_march_horashesh
 			if = {
 				limit = {
 					NOT = { mission_completed = zerat_the_highland_khets }
 				}
-				#Todo
-				country_event = { id = flavour_zerat.7 }
+				country_event = { id = flavour_zerat.7 } #Anzara Tribute
 			}
 		} 
 	}
