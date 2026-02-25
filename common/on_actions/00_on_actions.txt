@@ -23585,6 +23585,18 @@ on_trade_good_changed = {
 		}
 		remove_province_modifier = gacha_zenidir_prov
 	}
+	if = {
+		limit = {
+			OR = {
+				has_province_modifier = L40_sudden_boon
+				has_province_modifier = L40_mysterious_blight
+				has_province_modifier = L40_permanent_boon
+			}
+		}
+		remove_province_modifier = L40_sudden_boon
+		remove_province_modifier = L40_mysterious_blight
+		remove_province_modifier = L40_permanent_boon
+	}
 }
 
 # this = country

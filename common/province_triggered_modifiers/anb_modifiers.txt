@@ -7401,7 +7401,7 @@ gacha_randomiser = {
 	}
 
 	on_activation = {
-		owner = { country_event = { id = flavour_maranakavi.69 } }
+		owner = { country_event = { id = flavour_maranakavi.69 days = 1 } }
 		remove_province_triggered_modifier = gacha_randomiser
 	}
 
@@ -7444,8 +7444,28 @@ tychomancy_randomiser = {
 	}
 
 	on_activation = {
-		owner = { country_event = { id = flavour_maranakavi.332 } }
+		owner = { country_event = { id = flavour_maranakavi.332 days = 1 } }
 		remove_province_triggered_modifier = tychomancy_randomiser
+	}
+
+	on_deactivation = {
+	}
+}
+
+tychomancy_randomiser_2 = {
+	hidden = yes
+
+	potential = {
+		always = yes
+	}
+
+	trigger = {
+		always = yes
+	}
+
+	on_activation = {
+		province_event = { id = flavour_maranakavi.3341 days = 1 }
+		remove_province_triggered_modifier = tychomancy_randomiser_2
 	}
 
 	on_deactivation = {
@@ -7464,7 +7484,7 @@ nakavi_election_randomiser = {
 	}
 
 	on_activation = {
-		owner = { country_event = { id = flavour_maranakavi.538 } }
+		owner = { country_event = { id = flavour_maranakavi.538 days = 1 } }
 		remove_province_triggered_modifier = nakavi_election_randomiser
 	}
 

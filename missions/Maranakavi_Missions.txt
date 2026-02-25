@@ -9,7 +9,7 @@ maranakavi_missions_1 = {
 	}
 
 	L40_maranakavi_the_flop = {
-		icon = mission_heliophage
+		icon = mission_rb_monopolize_the_channel
 		required_missions = {
 
 		}
@@ -48,7 +48,7 @@ maranakavi_missions_1 = {
 	}
 
 	L40_maranakavi_growth_stocks = {
-		icon = mission_heliophage
+		icon = mission_city_prosperity
 		required_missions = {
 			L40_maranakavi_the_flop
 		}
@@ -115,7 +115,7 @@ maranakavi_missions_1 = {
 	}
 
 	L40_maranakavi_in_the_red = {
-		icon = mission_heliophage
+		icon = mission_science
 		required_missions = {
 			L40_maranakavi_growth_stocks
 			L40_maranakavi_stacking_the_odds
@@ -177,7 +177,7 @@ maranakavi_missions_2 = {
 	}
 
 	L40_maranakavi_dodo_run = {
-		icon = mission_heliophage
+		icon = mission_green_village
 		required_missions = {
 
 		}
@@ -249,7 +249,7 @@ maranakavi_missions_2 = {
 	}
 
 	L40_maranakavi_stacking_the_odds = {
-		icon = mission_heliophage
+		icon = mission_diplomacy_missive
 		required_missions = {
 			L40_maranakavi_the_flop
 			L40_maranakavi_all_or_nothing
@@ -332,7 +332,7 @@ maranakavi_missions_2 = {
 	}
 
 	L40_maranakavi_the_river = {
-		icon = mission_heliophage
+		icon = mission_rhine
 		required_missions = {
 			L40_maranakavi_stacking_the_odds
 		}
@@ -425,7 +425,7 @@ maranakavi_missions_2 = {
 	}
 
 	L40_maranakavi_take_the_gamble = {
-		icon = mission_heliophage
+		icon = mission_whisper
 		required_missions = {
 			L40_maranakavi_in_the_red
 			L40_maranakavi_the_river
@@ -509,7 +509,7 @@ maranakavi_missions_3 = {
 	}
 
 	L40_maranakavi_dead_fossa_bounce = {
-		icon = mission_heliophage
+		icon = mission_jungle
 		required_missions = {
 
 		}
@@ -639,7 +639,7 @@ maranakavi_missions_3 = {
 	}
 
 	L40_maranakavi_all_or_nothing = {
-		icon = mission_heliophage
+		icon = mission_face_off
 		required_missions = {
 			L40_maranakavi_dodo_run
 			L40_maranakavi_dead_fossa_bounce
@@ -678,7 +678,7 @@ maranakavi_missions_3 = {
 	}
 
 	L40_maranakavi_hot_streak = {
-		icon = mission_heliophage
+		icon = mission_fire_judgement
 		required_missions = {
 			L40_maranakavi_all_or_nothing
 		}
@@ -773,7 +773,7 @@ maranakavi_missions_3 = {
 	}
 
 	L40_maranakavi_fear_of_missing_out = {
-		icon = mission_heliophage
+		icon = mission_magic_tower
 		required_missions = {
 			L40_maranakavi_stacking_the_odds
 			L40_maranakavi_hot_streak
@@ -815,7 +815,7 @@ maranakavi_missions_3 = {
 	}
 
 	L40_maranakavi_place_your_bets = {
-		icon = mission_heliophage
+		icon = mission_fleet_arrival
 		required_missions = {
 			L40_maranakavi_take_the_gamble
 			L40_maranakavi_upping_the_ante
@@ -884,7 +884,7 @@ maranakavi_missions_4 = {
 	}
 
 	L40_maranakavi_bird_trap = {
-		icon = mission_heliophage
+		icon = mission_head_on_spike
 		required_missions = {
 
 		}
@@ -933,7 +933,7 @@ maranakavi_missions_4 = {
 	}
 
 	L40_maranakavi_upping_the_ante = {
-		icon = mission_heliophage
+		icon = mission_star_comet
 		required_missions = {
 			L40_maranakavi_fear_of_missing_out
 		}
@@ -982,7 +982,7 @@ maranakavi_missions_1b = {
 	}
 
 	L40_maranakavi_buy_the_dip = {
-		icon = mission_heliophage
+		icon = mission_stormy_seas
 		required_missions = {
 			
 		}

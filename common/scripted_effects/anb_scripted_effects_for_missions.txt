@@ -21440,6 +21440,7 @@ G61_add_wine_cults = {
 		province_event = { id = flavour_kimanis.22 }
 	}
 }
+
 #Maranakavi
 create_kizynakavi_subject = {
 	create_subject = {

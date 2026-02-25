@@ -29,65 +29,68 @@ country_event = {
 				id = flavour_maranakavi.2
 				days = 90
 			}
-			set_variable = { #All of these are set IMMEDIATELY in order to make sure tooltips display "0" instead of a blank space
-				which = CurrentPity
-				value = 0
-			}
-			set_variable = {
-				which = SRPity
-				value = 0
-			}
-			set_variable = {
-				which = FangaulaSpinTracker
-				value = 0
-			}
-			set_variable = { #I could do this when constructing the gacha but this is honestly easier since no other country is gonna get it
-				which = WheelTotalAdmin
-				value = 0
-			}
-			set_variable = {
-				which = WheelTotalDiplo
-				value = 0
-			}
-			set_variable = {
-				which = WheelTotalMil
-				value = 0
-			}
-			set_variable = {
-				which = WheelTotalCash
-				value = 0
-			}
-			set_variable = {
-				which = WheelTotalMana
-				value = 0
-			}
-			set_variable = {
-				which = WheelTotalMerc
-				value = 0
-			}
-			set_variable = {
-				which = WheelTotalTrad
-				value = 0
-			}
-			set_variable = {
-				which = WheelTotalProf
-				value = 0
-			}
-			set_variable = {
-				which = WheelTotalAdv
-				value = 0
-			}
-			set_variable = {
-				which = WheelTotalMen
-				value = 0
-			}
-			set_variable = {
-				which = LandOfTheFreeCount
-				value = 0
-			}
-			set_variable = {
-				which = NumObtainedLegends
-				value = 0
+			if = {
+				limit = { ai = no }
+				set_variable = { #All of these are set IMMEDIATELY in order to make sure tooltips display "0" instead of a blank space
+					which = CurrentPity
+					value = 0
+				}
+				set_variable = {
+					which = SRPity
+					value = 0
+				}
+				set_variable = {
+					which = FangaulaSpinTracker
+					value = 0
+				}
+				set_variable = { #I could do this when constructing the gacha but this is honestly easier since no other country is gonna get it
+					which = WheelTotalAdmin
+					value = 0
+				}
+				set_variable = {
+					which = WheelTotalDiplo
+					value = 0
+				}
+				set_variable = {
+					which = WheelTotalMil
+					value = 0
+				}
+				set_variable = {
+					which = WheelTotalCash
+					value = 0
+				}
+				set_variable = {
+					which = WheelTotalMana
+					value = 0
+				}
+				set_variable = {
+					which = WheelTotalMerc
+					value = 0
+				}
+				set_variable = {
+					which = WheelTotalTrad
+					value = 0
+				}
+				set_variable = {
+					which = WheelTotalProf
+					value = 0
+				}
+				set_variable = {
+					which = WheelTotalAdv
+					value = 0
+				}
+				set_variable = {
+					which = WheelTotalMen
+					value = 0
+				}
+				set_variable = {
+					which = LandOfTheFreeCount
+					value = 0
+				}
+				set_variable = {
+					which = NumObtainedLegends
+					value = 0
+				}
 			}
 		}
 	}
@@ -3986,6 +3989,50 @@ country_event = {
 			}
 		}
 		tychomancy_blight = { targetnum = tychomancy_target_3 }
+	}
+}
+
+province_event = {
+	id = flavour_maranakavi.3341
+	title = flavour_maranakavi.3341.t
+	desc = flavour_maranakavi.3341.d
+	picture = CROSSROAD_eventPicture
+	
+	is_triggered_only = yes
+	hidden = yes
+
+	option = {
+		name = flavour_maranakavi.3341.a
+		random_list = {
+			3 = {
+				add_province_modifier = {
+					name = L40_sudden_boon
+					duration = -1
+				}
+				random_list = {
+					3 = {
+						province_event = {
+							id = flavour_maranakavi.335
+							days = 1825
+							random = 16425
+						}
+					}
+					1 = {
+						province_event = {
+							id = flavour_maranakavi.336
+							days = 1825
+							random = 16425
+						}
+					}
+				}
+			}
+			1 = {
+				add_province_modifier = {
+					name = L40_mysterious_blight
+					duration = 1825
+				}
+			}
+		}
 	}
 }
 
