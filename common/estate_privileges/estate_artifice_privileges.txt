@@ -18080,7 +18080,7 @@ artifice_invention_torso_war_machine = {
 	
 	benefits = {
 		artificers_privilege_slots = 1
-		yearly_army_professionalism = 0.1
+		yearly_army_professionalism = 0.003
 	}
 
 	ai_will_do = {
