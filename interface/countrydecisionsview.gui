@@ -4160,7 +4160,7 @@ guiTypes = {
 		#Artificery Invention Tab Selectors
 		guiButtonType = {
 			name = "artificery_generic_tab_tier_1"
-			position = { x = 8 y = 163 }
+			position = { x = 9 y = 163 }
 			quadTextureSprite ="GFX_artifice_tab_icon"
 			Orientation = "UPPER_LEFT"
 			scripted = yes
@@ -4168,7 +4168,7 @@ guiTypes = {
 		}
 		guiButtonType = {
 			name = "artificery_generic_tab_tier_2"
-			position = { x = 97 y = 163 }
+			position = { x = 98 y = 163 }
 			quadTextureSprite ="GFX_artifice_tab_icon"
 			Orientation = "UPPER_LEFT"
 			scripted = yes
@@ -4176,7 +4176,7 @@ guiTypes = {
 		}
 		guiButtonType = {
 			name = "artificery_generic_tab_tier_3"
-			position = { x = 186 y = 163 }
+			position = { x = 187 y = 163 }
 			quadTextureSprite ="GFX_artifice_tab_icon"
 			Orientation = "UPPER_LEFT"
 			scripted = yes
@@ -4184,7 +4184,7 @@ guiTypes = {
 		}
 		guiButtonType = {
 			name = "artificery_culture_tab"
-			position = { x = 275 y = 163 }
+			position = { x = 276 y = 163 }
 			quadTextureSprite ="GFX_artifice_tab_icon"
 			Orientation = "UPPER_LEFT"
 			scripted = yes
@@ -4192,7 +4192,7 @@ guiTypes = {
 		}
 		guiButtonType = {
 			name = "artificery_unique_tab"
-			position = { x = 364 y = 163 }
+			position = { x = 365 y = 163 }
 			quadTextureSprite ="GFX_artifice_tab_icon"
 			Orientation = "UPPER_LEFT"
 			scripted = yes
@@ -4200,7 +4200,7 @@ guiTypes = {
 		}
 		guiButtonType = {
 			name = "artificery_insyaa_tab"
-			position = { x = 453 y = 163 }
+			position = { x = 454 y = 163 }
 			quadTextureSprite ="GFX_artifice_tab_icon"
 			Orientation = "UPPER_LEFT"
 			scripted = yes
@@ -4219,6 +4219,7 @@ guiTypes = {
 			orientation = "UPPER_LEFT"
 			scripted = yes
 			format = center
+			alwaystransparent = yes
 		}
 		#Tier 2 - Tab(In Menu)
 		instantTextBoxType= {
@@ -4232,6 +4233,7 @@ guiTypes = {
 			orientation = "UPPER_LEFT"
 			scripted = yes
 			format = center
+			alwaystransparent = yes
 		}
 		#Tier 3 - Tab(In Menu)
 		instantTextBoxType= {
@@ -4245,6 +4247,7 @@ guiTypes = {
 			orientation = "UPPER_LEFT"
 			scripted = yes
 			format = center
+			alwaystransparent = yes
 		}
 		#Cultural - Tab(In Menu)
 		instantTextBoxType= {
@@ -4258,6 +4261,7 @@ guiTypes = {
 			orientation = "UPPER_LEFT"
 			scripted = yes
 			format = center
+			alwaystransparent = yes
 		}
 		#Unique - Tab(In Menu)
 		instantTextBoxType= {
@@ -4271,6 +4275,7 @@ guiTypes = {
 			orientation = "UPPER_LEFT"
 			scripted = yes
 			format = center
+			alwaystransparent = yes
 		}
 		#Insyya - Tab(In Menu)
 		instantTextBoxType= {
@@ -4284,6 +4289,7 @@ guiTypes = {
 			orientation = "UPPER_LEFT"
 			scripted = yes
 			format = center
+			alwaystransparent = yes
 		}
 		#Mechanim building - Tab(In Menu)
 		instantTextBoxType= {
@@ -4297,6 +4303,7 @@ guiTypes = {
 			orientation = "UPPER_LEFT"
 			scripted = yes
 			format = center
+			alwaystransparent = yes
 		}
 
 		#Artifice Tier Emblems
