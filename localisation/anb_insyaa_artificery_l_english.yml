@@ -137,7 +137,7 @@
  artifice_invention_terrain_shaper.tt: "Expanding Infrastracture in a province gives it §G+1§! random development.\n"
 
  artifice_invention_steel_tracking: "Precursor Steel Tracking Modules"
- artifice_invention_steel_tracking.tt: "Increases chance of finding §YPrecursor Relics§! while colonising Insyaa.\n"
+ artifice_invention_steel_tracking.tt: "Add a chance of finding §YPrecursor Relics§! while colonising Insyaa.\n"
  artifice_invention_steel_tracking_desc: ""
 
  artifice_invention_memory_storage: "Mechanim Memory Storage Salvage Protocols"
