@@ -135,6 +135,14 @@
  flavor_lodhum.18.a:0 "Just another day in the Hold where Love Lives..."
  flavor_lodhum.18.tooltip:0 "§YOvdal Lodhum§! will gain §G25§! power projection permanently"
 
+ flavor_lodhum.19.t:0 "Eloped"
+ flavor_lodhum.19.d:0 "It was an unlikely union; a marriage of not two persons, but two peoples - elf and dwarf. A couple that seemingly shared little in common. The Wood Elves of [event_country.GetName] were lanky folk (compared at least to the dwarves present). They moved in measured steps, ever cautious of the forest they called home. And, they struggled to hold down even single mugs worth of drink!\n\nYet, the drink still flowed. Reserved conversation turned into boisterous laughter. And, by nightfall, dwarf and elf danced beneath the moonlight, for, in truth, the two people shared so much in common.\n\nBoth had spent millenia in isolation, forgotten by the world. Both had mourned the loss of kin, butchered at the hands of invading orcs. Both sought to defend and reclaim a home lost to the invaders."
+ flavor_lodhum.19.a:0 "And together, they vowed, all that was lost would be theirs again."
+
+ flavor_lodhum.20.t:0 "Til Death Do We Part"
+ flavor_lodhum.20.d:0 "Every bond is tested by tribulation. In the years since we first encountered that lone wounded Wood Elf, we and our elven allies have faced plenty of tests. We have been challenged by countless battles, struggles, and trials. Together, we fought relentlessly to drive vile orc and dastard goblin out of each grove. By axe and bow, we freed the Deepwoods from the greenskin.\n\nThus our bond with the Wood Elves was proved unbreakable. Now united under [I45.Monarch.Title], our dear comrades seek to honor what we share. Our soldiers shall return back to the mountains with a number of comrades, Wood Elven rangers eager to help us take back our own home cavern by cavern."
+ flavor_lodhum.20.a:0 "Nothing can stand against us!"
+
  ########tourism events 99-150#######
  #woodelf
  flavor_lodhum.101.t:0 "Whimsical Wishes"
@@ -643,6 +651,8 @@
  lodhum_missing_metals:0 "Missing Shipments"
  lodhum_elf_perfume:0 "Pleasant Perfume"
  lodhum_ai_war_buff:0 "Heartbreakers"
+ lodhum_wood_elf_rangers:0 "Wood Elven Rangers"
+ lodhum_wood_elf_rangers_desc:0 "A small contingent of Wood Elven rangers gifted by the Ceannacai of Cyranvar. Their presence within our forces as pathfinders and foragers has saved plenty of a dwarf from hostile lands."
 
  #######other modifiers#######
  LODHUM_DEEPWOODS_TRADE:0 "Kindest Neighbor"
