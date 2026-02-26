@@ -3556,6 +3556,10 @@ defined_text = {
 		localisation_key = "[Root.getTraditionNameGroupBulwar]"
 		trigger = { has_custom_spell_list_of_group = { group = bulwar } }
 	}
+	text = {
+		localisation_key = "[Root.getTraditionNameGroupVyzemby]"
+		trigger = { has_custom_spell_list_of_group = { group = vyzemby } }
+	}
 }
 #New spell list names go in these ones
 #getTraditionNameGroup<Group>
@@ -3612,6 +3616,20 @@ defined_text = {
 	# }
 	text = {
 		localisation_key = magic_list_bulwar_default
+	}
+}
+
+defined_text = {
+	name = getTraditionNameGroupVyzemby
+	random = no
+	text = {
+		localisation_key = magic_list_vyzemby_maranakavi
+		trigger = {
+			has_custom_spell_list_in_group = { group = vyzemby subgroup = maranakavi }
+		}
+	}
+	text = {
+		localisation_key = magic_list_vyzemby_default
 	}
 }
 

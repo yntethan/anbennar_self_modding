@@ -176,72 +176,49 @@ maranakavi_missions_2 = {
 		tag = L40
 	}
 
-	L40_maranakavi_dodo_run = {
-		icon = mission_green_village
+	L40_maranakavi_bird_trap = {
+		icon = mission_head_on_spike
 		required_missions = {
 
 		}
 		position = 1
 
 		provinces_to_highlight = {
-			OR = {
-				AND = {
-					province_id = 6615
-					NOT = { development = 10 }
-				}
-				AND = {
-					is_capital_of = L37
-					OR = {
-						NOT = {
-							owner = {
-								has_spy_network_from = {
-									who = ROOT
-									value = 20
-								}
-							}
-						}
-					}
-				}
-				AND = {
-					is_capital = yes
-					owner = { is_neighbor_of = ROOT }
-					NOT = { owner = { government = republic } }
-					owner = { has_been_insulted_by_root = no }
-				}
+			province_id = 6615
+			AND = {
+				has_fort_building_trigger = no
+				NOT = { owner = { treasury = 100 } }
 			}
 		}
 
 		trigger = {
-			6615 = { development = 10 }
-			L37 = {
-				has_spy_network_from = {
-					who = ROOT
-					value = 20
-				}
+			OR = {
+				6615 = { has_fort_building_trigger = yes }
+				treasury = 100
 			}
-			all_neighbor_country = {
-				OR = {
-					government = republic
-					has_been_insulted_by_root = yes
-				}
-			}
+			num_of_generals = 1
 		}
 
 		effect = {
-			6615 = { 
-				change_province_name = "Anãnena"
-				add_province_modifier = {
-					name = L40_it_takes_a_village
-					duration = -1
+			unlock_merc_company = { merc_company = merc_wardens_of_the_weak_mt }
+			if = {
+				limit = { 6615 = { has_fort_building_trigger = no } }
+				add_treasury = -100
+				6615 = {
+					add_building_construction = {
+						building = fort_15th
+						speed = 0.5
+						cost = 0
+					}
 				}
 			}
 			if = {
-				limit = { adm_tech = 4 }
-				add_adm_power = 50
+				limit = { mil_tech = 4 }
+				add_mil_power = 50
 			}
 			else = {
 				add_country_modifier = {
-					name = L40_echo_adm
+					name = L40_echo_mil
 					duration = -1
 				}
 			}
@@ -494,6 +471,11 @@ maranakavi_missions_2 = {
 						duration = -1
 					}
 				}
+				country_event = {
+					id = flavour_maranakavi.19
+					days = 730
+					random = 365
+				}
 			}
 		}
 	}
@@ -641,9 +623,9 @@ maranakavi_missions_3 = {
 	L40_maranakavi_all_or_nothing = {
 		icon = mission_face_off
 		required_missions = {
-			L40_maranakavi_dodo_run
-			L40_maranakavi_dead_fossa_bounce
 			L40_maranakavi_bird_trap
+			L40_maranakavi_dead_fossa_bounce
+			L40_maranakavi_dodo_run
 		}
 		position = 2
 
@@ -826,17 +808,11 @@ maranakavi_missions_3 = {
 			OR = {
 				AND = {
 					region = fahvanosy_region
-					OR = {
-						NOT = { owned_by = ROOT }
-						NOT = { owned_by_subject_of = ROOT }
-					}
+					NOT = { owns_or_subject_of = ROOT }
 				}
 				AND = {
 					area = bavabetsaro_area
-					OR = {
-						NOT = { owned_by = ROOT }
-						NOT = { owned_by_subject_of = ROOT }
-					}
+					NOT = { owns_or_subject_of = ROOT }
 				}
 			}
 		}
@@ -883,49 +859,72 @@ maranakavi_missions_4 = {
 		tag = L40
 	}
 
-	L40_maranakavi_bird_trap = {
-		icon = mission_head_on_spike
+	L40_maranakavi_dodo_run = {
+		icon = mission_green_village
 		required_missions = {
 
 		}
 		position = 1
 
 		provinces_to_highlight = {
-			province_id = 6615
-			AND = {
-				has_fort_building_trigger = no
-				NOT = { owner = { treasury = 100 } }
+			OR = {
+				AND = {
+					province_id = 6615
+					NOT = { development = 10 }
+				}
+				AND = {
+					is_capital_of = L37
+					OR = {
+						NOT = {
+							owner = {
+								has_spy_network_from = {
+									who = ROOT
+									value = 20
+								}
+							}
+						}
+					}
+				}
+				AND = {
+					is_capital = yes
+					owner = { is_neighbor_of = ROOT }
+					NOT = { owner = { government = republic } }
+					owner = { has_been_insulted_by_root = no }
+				}
 			}
 		}
 
 		trigger = {
-			OR = {
-				6615 = { has_fort_building_trigger = yes }
-				treasury = 100
+			6615 = { development = 10 }
+			L37 = {
+				has_spy_network_from = {
+					who = ROOT
+					value = 20
+				}
 			}
-			num_of_generals = 1
+			all_neighbor_country = {
+				OR = {
+					government = republic
+					has_been_insulted_by_root = yes
+				}
+			}
 		}
 
 		effect = {
-			unlock_merc_company = { merc_company = merc_wardens_of_the_weak_mt }
-			if = {
-				limit = { 6615 = { has_fort_building_trigger = no } }
-				add_treasury = -100
-				6615 = {
-					add_building_construction = {
-						building = fort_15th
-						speed = 0.5
-						cost = 0
-					}
+			6615 = { 
+				change_province_name = "Anãnena"
+				add_province_modifier = {
+					name = L40_it_takes_a_village
+					duration = -1
 				}
 			}
 			if = {
-				limit = { mil_tech = 4 }
-				add_mil_power = 50
+				limit = { adm_tech = 4 }
+				add_adm_power = 50
 			}
 			else = {
 				add_country_modifier = {
-					name = L40_echo_mil
+					name = L40_echo_adm
 					duration = -1
 				}
 			}
@@ -989,20 +988,31 @@ maranakavi_missions_1b = {
 		position = 7
 
 		provinces_to_highlight = {
-			
+			culture = mazava
+			NOT = { owns_or_subject_of = ROOT }
 		}
 
 		trigger = {
-			
+			custom_trigger_tooltip = {
+				tooltip = L40_tychomancy_event_chain_concluded
+				has_country_flag = tychomancy_event_chain_done
+			}
+			owns_all_provinces = { culture = mazava }
+			check_variable = {
+				which = NumObtainedLegends
+				value = 1
+			}
 		}
 
 		effect = {
-			
+			set_custom_spell_list = { group = vyzemby subgroup = maranakavi }
+			6319 = { add_permanent_claim = ROOT }
+			hidden_effect = { 6319 = { discover_country = ROOT } }
 		}
 	}
 
 	L40_maranakavi_feather_the_nest = {
-		icon = mission_heliophage
+		icon = mission_invade_island
 		required_missions = {
 			L40_maranakavi_buy_the_dip
 		}
@@ -1022,7 +1032,7 @@ maranakavi_missions_1b = {
 	}
 
 	L40_maranakavi_juice = {
-		icon = mission_heliophage
+		icon = mission_aelantir
 		required_missions = {
 			L40_maranakavi_feather_the_nest
 		}
@@ -1042,7 +1052,7 @@ maranakavi_missions_1b = {
 	}
 
 	L40_maranakavi_made_mans_game = {
-		icon = mission_heliophage
+		icon = mission_trollsbay
 		required_missions = {
 			L40_maranakavi_juice
 			L40_maranakavi_a_seat_at_the_table
@@ -1063,7 +1073,7 @@ maranakavi_missions_1b = {
 	}
 
 	L40_maranakavi_the_racket = {
-		icon = mission_heliophage
+		icon = mission_door_trade
 		required_missions = {
 			L40_maranakavi_made_mans_game
 		}
@@ -1083,7 +1093,7 @@ maranakavi_missions_1b = {
 	}
 
 	L40_maranakavi_blood_money = {
-		icon = mission_heliophage
+		icon = mission_assassination
 		required_missions = {
 			L40_maranakavi_the_racket
 		}
@@ -1114,7 +1124,7 @@ maranakavi_missions_2b = {
 	}
 
 	L40_maranakavi_a_seat_at_the_table = {
-		icon = mission_heliophage
+		icon = mission_table_of_ranks
 		required_missions = {
 			L40_maranakavi_feather_the_nest
 		}
@@ -1134,7 +1144,7 @@ maranakavi_missions_2b = {
 	}
 
 	L40_maranakavi_all_bets_are_off = {
-		icon = mission_heliophage
+		icon = mission_establish_high_seas_navy
 		required_missions = {
 			L40_maranakavi_a_seat_at_the_table
 		}
@@ -1154,7 +1164,7 @@ maranakavi_missions_2b = {
 	}
 
 	L40_maranakavi_loaded_dice = {
-		icon = mission_heliophage
+		icon = mission_destroyed_city
 		required_missions = {
 			L40_maranakavi_made_mans_game
 			L40_maranakavi_all_bets_are_off
@@ -1175,7 +1185,7 @@ maranakavi_missions_2b = {
 	}
 
 	L40_maranakavi_casino_imperiale = {
-		icon = mission_heliophage
+		icon = mission_feast
 		required_missions = {
 			L40_maranakavi_loaded_dice
 		}
@@ -1195,7 +1205,7 @@ maranakavi_missions_2b = {
 	}
 
 	L40_maranakavi_in_the_black = {
-		icon = mission_heliophage
+		icon = mission_pirate_fleet
 		required_missions = {
 			L40_maranakavi_casino_imperiale
 		}
@@ -1248,7 +1258,7 @@ maranakavi_missions_3b = {
 	}
 
 	L40_maranakavi_the_die_is_cast = {
-		icon = mission_heliophage
+		icon = mission_burning_castle
 		required_missions = {
 			L40_maranakavi_place_your_bets
 		}
@@ -1268,7 +1278,7 @@ maranakavi_missions_3b = {
 	}
 
 	L40_maranakavi_diamond_hands = {
-		icon = mission_heliophage
+		icon = mission_guarded_market
 		required_missions = {
 			L40_maranakavi_the_die_is_cast
 		}
@@ -1288,7 +1298,7 @@ maranakavi_missions_3b = {
 	}
 
 	L40_maranakavi_pump_and_dump = {
-		icon = mission_heliophage
+		icon = mission_magnificent_castle
 		required_missions = {
 			L40_maranakavi_diamond_hands
 		}
@@ -1308,7 +1318,7 @@ maranakavi_missions_3b = {
 	}
 
 	L40_maranakavi_sweetened_pot = {
-		icon = mission_heliophage
+		icon = mission_merchant_trip
 		required_missions = {
 			L40_maranakavi_pump_and_dump
 		}
@@ -1328,7 +1338,7 @@ maranakavi_missions_3b = {
 	}
 
 	L40_maranakavi_speculation = {
-		icon = mission_heliophage
+		icon = mission_empowerment
 		required_missions = {
 			L40_maranakavi_a_seat_at_the_table
 			L40_maranakavi_sweetened_pot
@@ -1348,29 +1358,8 @@ maranakavi_missions_3b = {
 		}
 	}
 
-	L40_maranakavi_paydirt = {
-		icon = mission_heliophage
-		required_missions = {
-			L40_maranakavi_speculation
-			L40_maranakavi_take_up_the_buck
-		}
-		position = 12
-
-		provinces_to_highlight = {
-			
-		}
-
-		trigger = {
-			
-		}
-
-		effect = {
-			
-		}
-	}
-
 	L40_maranakavi_for_keeps = {
-		icon = mission_heliophage
+		icon = mission_unite_the_small_country
 		required_missions = {
 			L40_maranakavi_loaded_dice
 		}
@@ -1390,7 +1379,7 @@ maranakavi_missions_3b = {
 	}
 
 	L40_maranakavi_laughing_all_the_way = {
-		icon = mission_heliophage
+		icon = mission_burning_parthenon
 		required_missions = {
 			L40_maranakavi_casino_imperiale
 			L40_maranakavi_for_keeps
@@ -1464,7 +1453,7 @@ maranakavi_missions_4b = {
 	}
 
 	L40_maranakavi_quid_pro_quo = {
-		icon = mission_heliophage
+		icon = mission_sykar_riverclaw
 		required_missions = {
 			L40_maranakavi_diamond_hands
 		}
@@ -1484,7 +1473,7 @@ maranakavi_missions_4b = {
 	}
 
 	L40_maranakavi_triple_down = {
-		icon = mission_heliophage
+		icon = mission_333
 		required_missions = {
 			L40_maranakavi_quid_pro_quo
 		}
@@ -1504,7 +1493,7 @@ maranakavi_missions_4b = {
 	}
 
 	L40_maranakavi_take_up_the_buck = {
-		icon = mission_heliophage
+		icon = mission_thorned_lady
 		required_missions = {
 			L40_maranakavi_sweetened_pot
 			L40_maranakavi_triple_down
@@ -1524,8 +1513,29 @@ maranakavi_missions_4b = {
 		}
 	}
 
+	L40_maranakavi_paydirt = {
+		icon = mission_warrior_gold
+		required_missions = {
+			L40_maranakavi_speculation
+			L40_maranakavi_take_up_the_buck
+		}
+		position = 12
+
+		provinces_to_highlight = {
+			
+		}
+
+		trigger = {
+			
+		}
+
+		effect = {
+			
+		}
+	}
+
 	L40_maranakavi_golden_parachute = {
-		icon = mission_heliophage
+		icon = mission_sunset
 		required_missions = {
 			L40_maranakavi_paydirt
 			L40_maranakavi_the_killing
@@ -1546,7 +1556,7 @@ maranakavi_missions_4b = {
 	}
 
 	L40_maranakavi_playing_ponies = {
-		icon = mission_heliophage
+		icon = mission_sun_temple
 		required_missions = {
 			L40_maranakavi_golden_parachute
 		}
@@ -1597,7 +1607,7 @@ maranakavi_missions_5b = {
 	}
 
 	L40_maranakavi_sound_as_a_crown = {
-		icon = mission_heliophage
+		icon = mission_war_for_the_crown
 		required_missions = {
 			L40_maranakavi_quid_pro_quo
 		}
@@ -1617,7 +1627,7 @@ maranakavi_missions_5b = {
 	}
 
 	L40_maranakavi_deep_pockets = {
-		icon = mission_heliophage
+		icon = mission_war_chest
 		required_missions = {
 			L40_maranakavi_triple_down
 			L40_maranakavi_sound_as_a_crown
@@ -1638,7 +1648,7 @@ maranakavi_missions_5b = {
 	}
 
 	L40_maranakavi_the_killing = {
-		icon = mission_heliophage
+		icon = mission_alone_in_the_wood
 		required_missions = {
 			L40_maranakavi_take_up_the_buck
 			L40_maranakavi_deep_pockets

@@ -424,6 +424,20 @@ L40_zena_minor_conflicts = {
 L40_soldiers_stretched = {
 	discipline = -0.025
 }
+L40_great_clove_blight = {
+	trade_goods_size_modifier = -0.9
+}
+L40_duly_wed = {
+	trade_goods_size_modifier = 0.1
+	local_unrest = -2
+}
+L40_join_the_fatherland = {
+	min_local_autonomy = 5
+	local_development_cost = -0.05
+}
+L40_government_overreach = {
+	diplomatic_reputation = -2
+}
 
 #Election Stuff
 nakavi_centrist = {
