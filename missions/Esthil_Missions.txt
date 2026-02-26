@@ -672,7 +672,7 @@ esthil_missions_c1 = {
 		}
 		
 		effect = {
-			if = { limit = { NOT = { has_opinion = { who = ROOT value = 150 } } }
+			if = { limit = { NOT = { A62 = { has_opinion = { who = ROOT value = 150 } } } }
 				add_dip_power = -200
 			}
 			if = { limit = { NOT = { 860 = { has_building = weapons } } }
