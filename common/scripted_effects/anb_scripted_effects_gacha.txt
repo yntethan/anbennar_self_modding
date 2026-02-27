@@ -1100,6 +1100,10 @@ clear_subject_gacha_effects = {
 		remove_province_modifier = gacha_aguntat_fort3
 		remove_province_modifier = gacha_aguntat_fort4
 	}
+	clr_country_flag = trade_power_transfer_ld_flag
+	clr_country_flag = encourage_cash_crops_ld_flag
+	clr_country_flag = increase_naval_force_limit_ld_flag
+	clr_country_flag = increase_gold_tax_ld_flag
 }
 
 gacha_amilak_effect = {
@@ -1118,6 +1122,18 @@ gacha_halfling_stormwatchers_effect = {
 			OR = {
 				owner = { has_country_flag = L40_halfling_stormwatchers_trade }
 				owner = { overlord = { has_country_flag = L40_halfling_stormwatchers_trade } }
+				owner = { has_country_flag = L40_halfling_stormwatchers_unrest }
+				owner = { overlord = { has_country_flag = L40_halfling_stormwatchers_unrest } }
+			}
+			NOT = { fast_has_pop_of_race = { race = halfling } }
+		}
+		generic_add_race_minority_size_effect = { race = halfling }
+	}
+	if = {
+		limit = {
+			OR = {
+				owner = { has_country_flag = L40_halfling_stormwatchers_trade }
+				owner = { overlord = { has_country_flag = L40_halfling_stormwatchers_trade } }
 			}
 			fast_has_pop_of_race = { race = halfling }
 		}
@@ -1126,7 +1142,7 @@ gacha_halfling_stormwatchers_effect = {
 			duration = -1
 		}
 	}
-	if = {
+	else_if = {
 		limit = {
 			OR = {
 				owner = { has_country_flag = L40_halfling_stormwatchers_unrest }

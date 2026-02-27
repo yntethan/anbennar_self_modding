@@ -25052,6 +25052,12 @@ on_colonial_nation_established = {
 		}
 	}
 
+	if = {
+		limit = {
+			overlord = { has_government_attribute = heads_the_nakavi }
+		}
+		set_estate_privilege = estate_burghers_wheel_subjects
+	}
 }
 
 on_colonist_boosting_colony = {

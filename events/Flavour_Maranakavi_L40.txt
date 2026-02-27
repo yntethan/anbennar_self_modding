@@ -1807,6 +1807,10 @@ country_event = {
 	
 	is_triggered_only = yes
 
+	after = {
+		hidden_effect = { set_global_flag = L40_halfling_stormwatchers_global }
+	}
+
 	option = {
 		name = flavour_maranakavi.77731.a
 		custom_tooltip = L40_halfling_stormwatchers_trade_tt
@@ -2821,10 +2825,7 @@ country_event = {
 
 	option = {
 		name = flavour_maranakavi.677719.a
-		add_country_modifier = {
-			name = divination_spell_three_quarter
-			duration = -1
-		}
+		make_spell_school_one_quarter_off = { school = divination duration = -1 }
 		custom_tooltip = LegendAviwe_tt
 		check_magical_expertise_L40 = yes
 	}
@@ -2908,10 +2909,7 @@ country_event = {
 
 	option = {
 		name = flavour_maranakavi.677721.a
-		add_country_modifier = {
-			name = evocation_2_tearfall_spell_half
-			duration = -1
-		}
+		make_spell_half_off = { school = evocation level = 2 id = tearfall duration = -1 }
 		add_country_modifier = {
 			name = gacha_zenidir
 			duration = -1

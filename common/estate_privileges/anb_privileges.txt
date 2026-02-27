@@ -19221,6 +19221,7 @@ estate_church_disobedience_of_the_neoksamaji = {
 	}
 }
 
+#Maranakavi
 estate_burghers_ananena_calling = {
 	icon = privilege_wolf
 	loyalty = 0.1
@@ -19252,9 +19253,9 @@ estate_adventurers_freedom_first = {
 	}
 }
 
-estate_burghers_wheel_subjects = {
-	icon = privilege_wolf
-	is_valid = { overlord = { has_government_attribute = heads_the_nakavi } }
+estate_burghers_wheel_subjects = { #This privilege has every "conditional" effect granted to subjects of Maranakavi, whether through gacha or the MT
+	icon = privilege_wolf #A lot of these effects don't make sense on one privilege - that's fine! It doesn't need to work narratively, it just acts
+	is_valid = { overlord = { has_government_attribute = heads_the_nakavi } } #as a carrier for the modifiers from many different sources
 	can_revoke = { always = no }
 	benefits = {
 		burghers_privilege_slots = 1
@@ -19287,6 +19288,34 @@ estate_burghers_wheel_subjects = {
 			has_divert_trade = yes 
 		}
 		liberty_desire = -15
+	}
+	conditional_modifier = {
+		trigger = {
+			is_colonial_nation = yes
+			has_country_flag = trade_power_transfer_ld_flag
+		}
+		liberty_desire = -5
+	}
+	conditional_modifier = {
+		trigger = {
+			is_colonial_nation = yes
+			has_country_flag = encourage_cash_crops_ld_flag
+		}
+		liberty_desire = -5
+	}
+	conditional_modifier = {
+		trigger = {
+			is_colonial_nation = yes
+			has_country_flag = increase_naval_force_limit_ld_flag
+		}
+		liberty_desire = -5
+	}
+	conditional_modifier = {
+		trigger = {
+			is_colonial_nation = yes
+			has_country_flag = increase_gold_tax_ld_flag
+		}
+		liberty_desire = -5
 	}
 	on_invalid = { clear_subject_gacha_effects = yes }
 }
@@ -19501,80 +19530,40 @@ estate_mages_wizards_without_borders = {
 		mages_privilege_slots = 1
 	}
 	conditional_modifier = {
-		trigger = { mercantilism = 5 NOT = { mercantilism = 10 } }
-		modifier = { min_autonomy_in_territories = -0.005 mages_estate_experience_mod = 0.005 }
-	}
-	conditional_modifier = {
-		trigger = { mercantilism = 10 NOT = { mercantilism = 15 } }
+		trigger = { mercantilism = 10 NOT = { mercantilism = 20 } }
 		modifier = { min_autonomy_in_territories = -0.01 mages_estate_experience_mod = 0.01 }
 	}
 	conditional_modifier = {
-		trigger = { mercantilism = 15 NOT = { mercantilism = 20 } }
-		modifier = { min_autonomy_in_territories = -0.015 mages_estate_experience_mod = 0.015 }
-	}
-	conditional_modifier = {
-		trigger = { mercantilism = 20 NOT = { mercantilism = 25 } }
+		trigger = { mercantilism = 20 NOT = { mercantilism = 30 } }
 		modifier = { min_autonomy_in_territories = -0.02 mages_estate_experience_mod = 0.02 }
 	}
 	conditional_modifier = {
-		trigger = { mercantilism = 25 NOT = { mercantilism = 30 } }
-		modifier = { min_autonomy_in_territories = -0.025 mages_estate_experience_mod = 0.025 }
-	}
-	conditional_modifier = {
-		trigger = { mercantilism = 30 NOT = { mercantilism = 35 } }
+		trigger = { mercantilism = 30 NOT = { mercantilism = 40 } }
 		modifier = { min_autonomy_in_territories = -0.03 mages_estate_experience_mod = 0.03 }
 	}
 	conditional_modifier = {
-		trigger = { mercantilism = 35 NOT = { mercantilism = 40 } }
-		modifier = { min_autonomy_in_territories = -0.035 mages_estate_experience_mod = 0.035 }
-	}
-	conditional_modifier = {
-		trigger = { mercantilism = 40 NOT = { mercantilism = 45 } }
+		trigger = { mercantilism = 40 NOT = { mercantilism = 50 } }
 		modifier = { min_autonomy_in_territories = -0.04 mages_estate_experience_mod = 0.04 }
 	}
 	conditional_modifier = {
-		trigger = { mercantilism = 45 NOT = { mercantilism = 50 } }
-		modifier = { min_autonomy_in_territories = -0.045 mages_estate_experience_mod = 0.045 }
-	}
-	conditional_modifier = {
-		trigger = { mercantilism = 50 NOT = { mercantilism = 55 } }
+		trigger = { mercantilism = 50 NOT = { mercantilism = 60 } }
 		modifier = { min_autonomy_in_territories = -0.05 mages_estate_experience_mod = 0.05 }
 	}
 	conditional_modifier = {
-		trigger = { mercantilism = 55 NOT = { mercantilism = 60 } }
-		modifier = { min_autonomy_in_territories = -0.055 mages_estate_experience_mod = 0.055 }
-	}
-	conditional_modifier = {
-		trigger = { mercantilism = 60 NOT = { mercantilism = 65 } }
+		trigger = { mercantilism = 60 NOT = { mercantilism = 70 } }
 		modifier = { min_autonomy_in_territories = -0.06 mages_estate_experience_mod = 0.06 }
 	}
 	conditional_modifier = {
-		trigger = { mercantilism = 65 NOT = { mercantilism = 70 } }
-		modifier = { min_autonomy_in_territories = -0.065 mages_estate_experience_mod = 0.065 }
-	}
-	conditional_modifier = {
-		trigger = { mercantilism = 70 NOT = { mercantilism = 75 } }
+		trigger = { mercantilism = 70 NOT = { mercantilism = 80 } }
 		modifier = { min_autonomy_in_territories = -0.07 mages_estate_experience_mod = 0.07 }
 	}
 	conditional_modifier = {
-		trigger = { mercantilism = 75 NOT = { mercantilism = 80 } }
-		modifier = { min_autonomy_in_territories = -0.075 mages_estate_experience_mod = 0.075 }
-	}
-	conditional_modifier = {
-		trigger = { mercantilism = 80 NOT = { mercantilism = 85 } }
+		trigger = { mercantilism = 80 NOT = { mercantilism = 90 } }
 		modifier = { min_autonomy_in_territories = -0.08 mages_estate_experience_mod = 0.08 }
 	}
 	conditional_modifier = {
-		trigger = { mercantilism = 85 NOT = { mercantilism = 90 } }
-		modifier = { min_autonomy_in_territories = -0.085 mages_estate_experience_mod = 0.085 }
-	}
-	conditional_modifier = {
-		trigger = { mercantilism = 90 NOT = { mercantilism = 95 } }
+		trigger = { mercantilism = 90 NOT = { mercantilism = 100 } }
 		modifier = { min_autonomy_in_territories = -0.09 mages_estate_experience_mod = 0.09 }
-	}
-	conditional_modifier = {
-		trigger = { mercantilism = 95 NOT = { mercantilism = 100 } }
-		modifier = { min_autonomy_in_territories = -0.095 mages_estate_experience_mod = 0.095 }
 	}
 	conditional_modifier = {
 		trigger = { mercantilism = 100 }

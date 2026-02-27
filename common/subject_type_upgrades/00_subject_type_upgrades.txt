@@ -124,6 +124,15 @@ increase_trade_power_transfer_from_colony = {
 		colonial_parent = {
 			adm_power_cost = 25
 		}
+		if = {
+			limit = {
+				colonial_parent = {
+					tag = L40
+					has_country_flag = L40_private_enterprise_ld_buff_flag
+				}
+			}
+			set_country_flag = trade_power_transfer_ld_flag
+		}
 	}
 
 	modifier_overlord = {
@@ -152,6 +161,15 @@ encourage_cash_crops = {
 		}
 		custom_tooltip = encourage_cash_crops_tt
 		set_country_flag = encourage_cash_crops_flag
+		if = {
+			limit = {
+				colonial_parent = {
+					tag = L40
+					has_country_flag = L40_private_enterprise_ld_buff_flag
+				}
+			}
+			set_country_flag = encourage_cash_crops_ld_flag
+		}
 	}
 
 	modifier_subject = {
@@ -173,6 +191,15 @@ increase_naval_force_limit_from_colony = {
 	effect = {
 		colonial_parent = {
 			adm_power_cost = 25
+		}
+		if = {
+			limit = {
+				colonial_parent = {
+					tag = L40
+					has_country_flag = L40_private_enterprise_ld_buff_flag
+				}
+			}
+			set_country_flag = increase_naval_force_limit_ld_flag
 		}
 	}
 
@@ -199,6 +226,15 @@ increase_the_gold_tax = {
 	effect = {
 		colonial_parent = {
 			adm_power_cost = 25
+		}
+		if = {
+			limit = {
+				colonial_parent = {
+					tag = L40
+					has_country_flag = L40_private_enterprise_ld_buff_flag
+				}
+			}
+			set_country_flag = increase_gold_tax_ld_flag
 		}
 	}
 
