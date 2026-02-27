@@ -30,7 +30,7 @@ country_event = {
 				days = 90
 			}
 			if = {
-				limit = { ai = no }
+				limit = { ai = no } #No need if AI Maranakavi, these variables will never be set if AI
 				set_variable = { #All of these are set IMMEDIATELY in order to make sure tooltips display "0" instead of a blank space
 					which = CurrentPity
 					value = 0
@@ -89,6 +89,14 @@ country_event = {
 				}
 				set_variable = {
 					which = NumObtainedLegends
+					value = 0
+				}
+				set_variable = {
+					which = NumTychomancyCast
+					value = 0
+				}
+				set_variable = {
+					which = TotalSpins
 					value = 0
 				}
 			}

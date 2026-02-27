@@ -2965,6 +2965,10 @@ evocation_2_centaur_black_herd_5_sub_sub_effect = {
 divination_2_vyzemby_maranakavi_5_effect = {
 	hidden_effect = {
 		capital_scope = { add_province_triggered_modifier = tychomancy_randomiser }
+		change_variable = {
+			which = NumTychomancyCast
+			value = 1
+		}
 	}
 }
 

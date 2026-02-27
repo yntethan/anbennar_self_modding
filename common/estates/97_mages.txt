@@ -598,6 +598,12 @@ estate_mages = {
 		estate_mages_vacyntassi_order
 		estate_mages_legacy_hakin
 
+		#Maranakavi
+		estate_mages_great_agenda
+		estate_mages_outsourced_necromancy
+		estate_mages_song_of_storms
+		estate_mages_wizards_without_borders
+
 		### MT privileges for countries with ONLY ONE non-organization privilege
 
 		estate_mages_maidens_of_mists #Yinquan
@@ -621,8 +627,6 @@ estate_mages = {
 		estate_mages_train_rhaidd #Salla Elyn
 		estate_mages_irrliam_sunblessed_exorcists #Irrliam
 		estate_mages_black_herd_shockshroud_mages #Black Herd
-		estate_mages_great_agenda #Maranakavi
-		estate_mages_outsourced_necromancy
 	}
 
 	agendas = {

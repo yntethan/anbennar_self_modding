@@ -1019,15 +1019,35 @@ maranakavi_missions_1b = {
 		position = 9
 
 		provinces_to_highlight = {
-			
+			province_id = 6319
+			OR = {
+				NOT = { owns_or_subject_of = ROOT }
+				is_city = no
+			}
 		}
 
 		trigger = {
-			
+			has_discovered = 5792
+			has_discovered = 6094
+			6319 = {
+				is_city = yes
+				owns_or_subject_of = ROOT
+			}
+			custom_trigger_tooltip = {
+				tooltip = tychomancy_performed_1
+				check_variable = {
+					which = NumTychomancyCast
+					value = 1
+				}
+			}
 		}
 
 		effect = {
-			
+			salahad_islands_area = { discover_country = ROOT }
+			add_country_modifier = {
+				name = L40_follow_the_cries
+				duration = 18250
+			}
 		}
 	}
 
@@ -1039,15 +1059,49 @@ maranakavi_missions_1b = {
 		position = 10
 
 		provinces_to_highlight = {
-			
+			if = {
+				limit = {
+					NOT = {
+						ROOT = {
+							num_of_owned_or_owned_by_subjects_with = {
+								value = 5
+								colonial_region = colonial_endralliande
+								is_city = yes
+							}
+						}
+					}
+				}
+				colonial_region = colonial_endralliande
+				NOT = { owns_or_subject_of = ROOT }
+			}
 		}
 
 		trigger = {
-			
+			any_subject_country = {
+				is_colonial_nation_of = ROOT
+				capital_scope = { colonial_region = colonial_endralliande }
+			}
+			mercantilism = 20
 		}
 
 		effect = {
-			
+			random_subject_country = {
+				limit = {
+					is_colonial_nation = yes
+					capital_scope = { colonial_region = colonial_endralliande }
+				}
+				override_country_name = TVARANAKAVI
+				if = {
+					limit = { NOT = { is_subject_of_type = private_enterprise } }
+					ROOT = {
+						create_subject = {
+							subject = PREV
+							subject_type = private_enterprise
+						}
+					}
+				}
+			}
+			set_estate_privilege = estate_mages_wizards_without_borders
 		}
 	}
 

@@ -81,6 +81,7 @@ karassk_idzarshin_trib_subject = {} #Anbennar
 vic_league_member = {} #Anbennar
 aelantir_private_state = {} #Anbennar
 jungle_march = {} #Anbennar
+kizynakavi_subject = {} #Anbennar
 
 default = {
 	# Graphics:
@@ -1113,6 +1114,7 @@ colony = {
 		other_overlord = self_governing_colony
 		neighboring_primitives = yes
 		colonial_region_nations = yes
+		same_overlord = kizynakavi_subject #Maranakavi
 	}
 	can_rival = {
 		other_overlord = colony
@@ -1121,9 +1123,11 @@ colony = {
 		other_overlord = self_governing_colony
 		neighboring_primitives = yes
 		colonial_region_nations = yes
+		same_overlord = kizynakavi_subject #Maranakavi
 	}
 	can_ally = {
 		neighboring_primitives = yes
+		same_overlord = kizynakavi_subject #Maranakavi
 	}
 
 	# Subject Interactions:
@@ -5944,7 +5948,7 @@ kizynakavi_subject = {
 	can_have_subjects_of_other_types = yes 
 	can_be_annexed = no
 	takes_diplo_slot = no
-	can_release_in_peace = no
+	can_release_in_peace = yes
 	counts_for_borders = yes
 	can_use_claims = yes
 	gets_help_with_rebels = yes
@@ -5981,14 +5985,26 @@ kizynakavi_subject = {
 
 	can_fight = {
 		same_overlord = kizynakavi_subject
+		same_overlord = colony
+		same_overlord = crown_colony
+		same_overlord = private_enterprise
+		same_overlord = self_governing_colony
 	}
 
 	can_rival = {
 		same_overlord = kizynakavi_subject
+		same_overlord = colony
+		same_overlord = crown_colony
+		same_overlord = private_enterprise
+		same_overlord = self_governing_colony
 	}
 
 	can_ally = {
 		same_overlord = kizynakavi_subject
+		same_overlord = colony
+		same_overlord = crown_colony
+		same_overlord = private_enterprise
+		same_overlord = self_governing_colony
 	}
 
 	# Subject Interactions

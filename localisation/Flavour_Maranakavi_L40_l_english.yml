@@ -315,9 +315,11 @@
  L40_duly_wed:0 "Duly Wed"
  desc_L40_duly_wed:0 "The line of the Kettlebrook's, who call this province home, have an unusually high affinity with the native clove crops."
  L40_join_the_fatherland:0 "Welcome To The Fatherland"
- desc_L40_join_the_fatherland:0 "The Mazava are still unsure about being a core part of our nation, but they're eager to reap the benefits!"
+ desc_L40_join_the_fatherland:0 "The Mazava are still unsure about being a core part of our nation... but they're hardly about to deny the benefits!"
  L40_government_overreach:0 "Hostile Takeover"
  desc_L40_government_overreach:0 "Perhaps we might've been a little more accommodating..."
+ L40_follow_the_cries:0 "Follow The Cries"
+ desc_L40_follow_the_cries:0 "If we are to effectively counter the slave trade, we must extend our reach to block their passage. Our people are eager to help!"
 
  #Government and Estates
  NASCENT_DEMOCRACY:0 "Nascent Democracy"
@@ -353,6 +355,8 @@
  L40_unlocked_adoption_war_tt:0 "Adoption War details!"
  estate_adventurers_freedom_first:0 "Freedom First!"
  estate_adventurers_freedom_first_desc:0 "Freedom First!"
+ estate_mages_wizards_without_borders:0 "Wizards Without Borders"
+ estate_mages_wizards_without_borders_desc:0 "By affording all engaged in magical pursuits the freedom to explore uninhibited, our nation stands to benefit - from their discoveries, but also the drive they inspire in the people they meet!"
 
  #The Wheel
  ability_the_wheel:0 "The Wheel"
@@ -365,6 +369,7 @@
  CurrentPity:0 "Current Pity"
  FreeSpins:0 "Free Spins"
  FangaulaSpinTracker:0 "Spins until next Free Spin"
+ NumLegendsObtained:0 "Legends Obtained"
  has_active_legend_tt:0 "§OThe Wheel§! is ready to be spun."
  unlock_gacha_region_tt:0 "New characters will be §Gadded§! to the pool of available §OLegends§!!"
  EXPAND_GACHA_TT:0 "Establish an adjunct to §OThe Wheel§!, expanding its reach."
@@ -1049,6 +1054,10 @@
  tychomancy_not_active_tt:0 "Tychomancy is not in progress."
  L40_permanent_boon:0 "Lasting Luck"
  desc_L40_permanent_boon:0 "Fortune is on our side! This province has been blessed with unusually good conditions to continue producing its goods."
+ NumTychomancyCast:0 "Times Tychomancy Cast"
+ tychomancy_performed_1:0 "§MTychomancy§! has been performed §Y1§! time (currently §Y[Root.NumTychomancyCast.GetValue]§!)"
+ tychomancy_performed_3:0 "§MTychomancy§! has been performed §Y3§! times (currently §Y[Root.NumTychomancyCast.GetValue]§!)"
+ tychomancy_performed_1:0 "§MTychomancy§! has been performed §Y6§! times (currently §Y[Root.NumTychomancyCast.GetValue]§!)"
  flavour_maranakavi.333.t:0 "Fortune Favours The Bold!" #Tychomancy pick province
  flavour_maranakavi.333.d:0 "Fortune Favours The Bold!"
  flavour_maranakavi.333.a:0 "Fortune Favours The Bold!"

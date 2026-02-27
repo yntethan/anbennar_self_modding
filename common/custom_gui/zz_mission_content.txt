@@ -1793,6 +1793,10 @@ custom_button = {
 			change_mana = { amount = -3 }
 		}
 		hidden_effect = {
+			change_variable = {
+				which = TotalSpins
+				value = 1
+			}
 			if = {
 				limit = { NOT = { has_country_flag = LegendYtraiActive } }
 				change_variable = {

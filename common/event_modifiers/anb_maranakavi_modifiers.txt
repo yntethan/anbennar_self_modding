@@ -438,6 +438,10 @@ L40_join_the_fatherland = {
 L40_government_overreach = {
 	diplomatic_reputation = -2
 }
+L40_follow_the_cries = {
+	colonist_placement_chance = 0.25
+	colony_cost_modifier = -0.25
+}
 
 #Election Stuff
 nakavi_centrist = {
