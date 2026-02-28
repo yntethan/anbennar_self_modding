@@ -4856,6 +4856,20 @@ on_battle_won_country_effect = {
 			}
 		}
 	}
+
+	if = { #bonecarver self casulaties tracking
+		limit = { 
+			tag = B27
+		}
+		change_variable = {
+			which = land_units_lost_B27
+			which = land_units_lost
+		}
+		change_variable = {
+			which = land_units_killed_B27
+			which = land_units_killed
+		}
+	}
 }
 
 on_battle_lost_country_effect = {
@@ -5090,6 +5104,28 @@ on_battle_lost_country_effect = {
 				effect = add_manpower 
 				var = land_units_lost_S90
 				sign = + 
+			}
+		}
+	}
+	if = { #bonecarver self casulaties tracking
+		limit = { 
+			tag = B27
+		}
+		change_variable = {
+			which = land_units_lost_B27
+			which = land_units_lost
+		}
+		change_variable = {
+			which = land_units_killed_B27
+			which = land_units_killed
+		}
+		if = {
+			limit = {
+				#TODO check if versus regent court 
+			}
+			change_variable = {
+				which = land_units_killed_regent_B27
+				which = land_units_killed
 			}
 		}
 	}
@@ -10036,6 +10072,12 @@ on_force_conversion_effect = {
 			}
 			FROM = { country_event = { id = rahen.11 } }
 		}
+	}
+	if = {
+		limit = {
+			has_country_flag = B27_enable_anguish
+		}
+		reduce_anguish_effect = yes
 	}
 	#if = { #Anbennar
 	#	trigger = { religion = kalyin_worshippers }
