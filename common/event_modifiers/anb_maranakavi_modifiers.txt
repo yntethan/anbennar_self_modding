@@ -578,6 +578,7 @@ nakavi_tall_mouther = {
 }
 nakavi_coughing_baby = {
 	diplomatic_reputation = -3
+	power_projection_from_insults = 1
 }
 nakavi_rufaro = {
 	country_diplomatic_power = 1

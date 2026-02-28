@@ -10711,8 +10711,7 @@ anarchic_democracy = {
 		national_focus_years = -10
 		global_institution_spread = 0.33
 		republican_tradition = -5
-		max_absolutism = -120
-		max_terms = 1
+		max_absolutism = -99
 	}
 
 	fixed_rank = 1
@@ -10761,8 +10760,7 @@ fledgling_democracy = {
 		national_focus_years = -10
 		global_institution_spread = 0.33
 		republican_tradition = -1
-		max_absolutism = -120
-		max_terms = 1
+		max_absolutism = -99
 	}
 
 	fixed_rank = 1
@@ -10807,8 +10805,7 @@ raynakavi = {
 		global_institution_spread = 0.33
 		diplomatic_reputation = 1
 		candidate_random_bonus = 1
-		max_absolutism = -120
-		max_terms = 1
+		max_absolutism = -99
 	}
 
 	duration = 2
@@ -10855,8 +10852,7 @@ kizynakavi_reform = {
 	modifiers = {
 		global_institution_spread = 0.33
 		republican_tradition = 0.5
-		max_absolutism = -120
-		max_terms = 1
+		max_absolutism = -99
 	}
 
 	duration = 2
@@ -10948,7 +10944,7 @@ gacha_kizynakavi_reform = {
 	modifiers = {
 		global_institution_spread = 0.33
 		republican_tradition = 0.5
-		max_absolutism = -120
+		max_absolutism = -99
 	}
 
 	duration = 15

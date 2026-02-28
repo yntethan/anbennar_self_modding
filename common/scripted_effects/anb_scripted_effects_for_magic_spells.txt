@@ -3064,7 +3064,7 @@ tychomancy_blight = {
 	event_target:$targetnum$ = {
 		region = {
 			limit = { trade_goods = PREV NOT = { has_province_flag = protect_from_tychomancy } }
-			add_province_modifier = {
+			add_permanent_province_modifier = {
 				name = L40_mysterious_blight
 				duration = 1825
 			}

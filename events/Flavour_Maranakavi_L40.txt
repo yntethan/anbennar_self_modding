@@ -4017,6 +4017,7 @@ country_event = {
 						NOT = { trade_goods = slaves }
 						has_potential_gacha_region = yes
 						has_unlocked_gacha_region = no 
+						is_capital = no
 					}
 					set_province_flag = tychomancy_picked
 					save_event_target_as = tychomancy_target_0
@@ -4030,6 +4031,7 @@ country_event = {
 					}
 					owner = { NOT = { has_country_modifier = L40_tychomancy_cd } }
 					NOT = { trade_goods = slaves }
+					is_capital = no
 				}
 				set_province_flag = tychomancy_picked
 				save_event_target_as = tychomancy_target_1
@@ -4043,6 +4045,7 @@ country_event = {
 					owner = { NOT = { has_country_modifier = L40_tychomancy_cd } }
 					NOT = { has_province_flag = tychomancy_picked }
 					NOT = { trade_goods = slaves }
+					is_capital = no
 				}
 				set_province_flag = tychomancy_picked
 				save_event_target_as = tychomancy_target_2
@@ -4056,6 +4059,7 @@ country_event = {
 					owner = { NOT = { has_country_modifier = L40_tychomancy_cd } }
 					NOT = { has_province_flag = tychomancy_picked }
 					NOT = { trade_goods = slaves }
+					is_capital = no
 				}
 				save_event_target_as = tychomancy_target_3
 			}
@@ -4064,12 +4068,9 @@ country_event = {
 
 	after = {
 		hidden_effect = {
-			event_target:tychomancy_target_1 = {
-				clr_province_flag = tychomancy_picked
-			}
-			event_target:tychomancy_target_2 = {
-				clr_province_flag = tychomancy_picked
-			}
+			event_target:tychomancy_target_0 = { clr_province_flag = tychomancy_picked }
+			event_target:tychomancy_target_1 = { clr_province_flag = tychomancy_picked }
+			event_target:tychomancy_target_2 = { clr_province_flag = tychomancy_picked }
 		}
 	}
 
@@ -4249,7 +4250,7 @@ province_event = {
 				}
 			}
 			1 = {
-				add_province_modifier = {
+				add_permanent_province_modifier = {
 					name = L40_mysterious_blight
 					duration = 1825
 				}
@@ -5277,19 +5278,6 @@ country_event = {
 	
 	is_triggered_only = yes
 
-	immediate = {
-		hidden_effect = {
-			random = {
-				chance = 50
-				set_country_flag = man_picked
-			}
-		}
-	}
-
-	after = {
-		hidden_effect = { clr_country_flag = man_picked }
-	}
-
 	option = {
 		name = flavour_maranakavi.5384.a
 		nakavi_ruler_effect = yes
@@ -5297,11 +5285,11 @@ country_event = {
 			name = nakavi_technocrat
 			duration = -1
 		}
-		if = {
-			limit = { has_country_flag = man_picked }
-			define_random_advisor_effect = { skill = 2 cost_multiplier = 0.75 }
+		tooltip = { define_random_advisor_effect = { skill = 2 cost_multiplier = 0.75 } }
+		random_list = {
+			1 = { define_random_advisor_effect = { skill = 2 cost_multiplier = 0.75 } }
+			1= { define_random_advisor_effect = { skill = 2 cost_multiplier = 0.75 female = yes } }
 		}
-		else = { define_random_advisor_effect = { skill = 2 cost_multiplier = 0.75 female = yes } }
 	}
 }
 
@@ -5497,14 +5485,12 @@ country_event = {
 		name = flavour_maranakavi.53811.a
 		nakavi_ruler_effect = yes
 		add_republican_tradition = -1
-		add_stability = -1
 	}
 
 	option = {
-		name = flavour_maranakavi.53811.a
+		name = flavour_maranakavi.53811.b
 		nakavi_ruler_effect = yes
 		add_republican_tradition = -1
-		add_stability = -1
 	}
 }
 
@@ -5525,7 +5511,10 @@ country_event = {
 			adm = 0
 			dip = 0
 			mil = 0
-			fixed = yes
+			max_random_adm = 0
+			max_random_dip = 0
+			max_random_mil = 0
+			hide_skills = yes
 		}
 		add_republican_tradition = -2
 		custom_tooltip = new_election_three_months_tt
@@ -5695,7 +5684,10 @@ country_event = {
 			adm = 0
 			dip = 0
 			mil = 0
-			fixed = yes
+			max_random_adm = 0
+			max_random_dip = 0
+			max_random_mil = 0
+			hide_skills = yes
 		}
 		add_republican_tradition = -3
 		custom_tooltip = new_election_three_months_tt
@@ -5726,7 +5718,10 @@ country_event = {
 			adm = 0
 			dip = 0
 			mil = 0
-			fixed = yes
+			max_random_adm = 0
+			max_random_dip = 0
+			max_random_mil = 0
+			hide_skills = yes
 		}
 		add_republican_tradition = -10
 		add_ruler_modifier = {
@@ -5892,22 +5887,17 @@ country_event = {
 	
 	is_triggered_only = yes
 
-	immediate = {
-		hidden_effect = {
-			set_saved_name = {
-				key = root_name
-				type = advisor
-				scope = ROOT
-			}
-		}
-	}
-
 	option = {
 		name = flavour_maranakavi.53827.a
-		set_country_flag = power_couple_flag
 		nakavi_ruler_effect = yes
 		add_republican_tradition = -2
-		define_random_advisor_effect = { name = root_name skill = 4 cost_multiplier = 0.1 }
+		tooltip = { define_random_advisor_effect = { skill = 2 cost_multiplier = 0.1 } }
+		hidden_effect = {
+			random_list = {
+				1 = { define_random_advisor_effect = { skill = 2 cost_multiplier = 0.1 } }
+				1 = { define_random_advisor_effect = { skill = 2 cost_multiplier = 0.1 female = yes } }
+			}
+		}
 	}
 }
 
@@ -5992,7 +5982,6 @@ country_event = {
 			adm = 6
 			dip = 6
 			mil = 6
-			fixed = yes
 		}
 		if = {
 			limit = { has_country_flag = L40_little_folk }
@@ -6371,12 +6360,15 @@ country_event = {
 		name = flavour_maranakavi.53845.a
 		add_stability = -1
 		define_ruler = {
-			name = "Caretaker Administration"
+			name = "The Gambler's Coalition"
 			dynasty = ""
-			adm = 0
-			dip = 0
-			mil = 0
-			fixed = yes
+			adm = 3
+			dip = 3
+			mil = 3
+			max_random_adm = 3
+			max_random_dip = 3
+			max_random_mil = 3
+			hide_skills = yes
 		}
 		add_republican_tradition = -7
 		custom_tooltip = new_election_three_months_tt
@@ -6406,7 +6398,10 @@ country_event = {
 			adm = 0
 			dip = 0
 			mil = 0
-			fixed = yes
+			max_random_adm = 0
+			max_random_dip = 0
+			max_random_mil = 0
+			hide_skills = yes
 		}
 		add_republican_tradition = 1
 	}
@@ -6429,7 +6424,10 @@ country_event = {
 			adm = 0
 			dip = 0
 			mil = 0
-			fixed = yes
+			max_random_adm = 0
+			max_random_dip = 0
+			max_random_mil = 0
+			hide_skills = yes
 		}
 		add_republican_tradition = -5
 		add_ruler_modifier = {
@@ -6452,11 +6450,14 @@ country_event = {
 		define_ruler = {
 			name = "Coughing Baby"
 			dynasty = ""
-			age = 4
+			age = 67
 			adm = 0
 			dip = 0
 			mil = 1
-			fixed = yes
+			max_random_adm = 0
+			max_random_dip = 0
+			max_random_mil = 1
+			hide_skills = yes
 		}
 		add_republican_tradition = -5
 		add_ruler_modifier = {
@@ -6483,7 +6484,10 @@ country_event = {
 			dip = 0
 			mil = 0
 			culture = redscale_kobold
-			fixed = yes
+			max_random_adm = 6
+			max_random_dip = 0
+			max_random_mil = 0
+			hide_skills = yes
 		}
 		if = {
 			limit = { has_country_flag = L40_little_folk }
@@ -6520,7 +6524,10 @@ country_event = {
 			dip = 6
 			mil = 0
 			culture = bluescale_kobold
-			fixed = yes
+			max_random_adm = 0
+			max_random_dip = 6
+			max_random_mil = 0
+			hide_skills = yes
 		}
 		if = {
 			limit = { has_country_flag = L40_little_folk }
@@ -6556,7 +6563,10 @@ country_event = {
 			dip = 0
 			mil = 6
 			culture = greenscale_kobold
-			fixed = yes
+			max_random_adm = 0
+			max_random_dip = 0
+			max_random_mil = 6
+			hide_skills = yes
 		}
 		if = {
 			limit = { has_country_flag = L40_little_folk }
@@ -6592,7 +6602,10 @@ country_event = {
 			dip = 6
 			mil = 6
 			culture = darkscale_kobold
-			fixed = yes
+			max_random_adm = 6
+			max_random_dip = 6
+			max_random_mil = 6
+			hide_skills = yes
 		}
 		if = {
 			limit = { has_country_flag = L40_little_folk }
@@ -6627,7 +6640,10 @@ country_event = {
 			dip = 6
 			mil = 2
 			culture = dakinshi
-			fixed = yes
+			max_random_adm = 3
+			max_random_dip = 6
+			max_random_mil = 2
+			hide_skills = yes
 		}
 		add_republican_tradition = 1
 		add_ruler_modifier = {
@@ -6684,7 +6700,10 @@ country_event = {
 			adm = 0
 			dip = 1
 			mil = 0
-			fixed = yes
+			max_random_adm = 0
+			max_random_dip = 1
+			max_random_mil = 0
+			hide_skills = yes
 		}
 		add_ruler_modifier = {
 			name = nakavi_bucket
@@ -6757,5 +6776,7 @@ country_event = {
 		name = flavour_maranakavi.69696969.a
 		set_country_flag = L40_lets_go_gambling_flag
 		swap_non_generic_missions = yes
+		set_custom_spell_list = { group = vyzemby subgroup = maranakavi }
+		set_country_flag = gacha_project_unlock
 	}
 }

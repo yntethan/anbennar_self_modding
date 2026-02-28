@@ -751,6 +751,10 @@ maranakavi_missions_3 = {
 				}
 			}
 			6615 = { center_of_trade = 1 }
+			if = {
+				limit = { NOT = { mission_completed = L40_maranakavi_stacking_the_odds } }
+				custom_tooltip = L40_should_upgrade_gov_tt
+			}
 		}
 	}
 
@@ -808,11 +812,13 @@ maranakavi_missions_3 = {
 			OR = {
 				AND = {
 					region = fahvanosy_region
-					NOT = { owns_or_subject_of = ROOT }
+					NOT = { owned_by = ROOT }
+					NOT = { owned_by_subject_of = ROOT }
 				}
 				AND = {
 					area = bavabetsaro_area
-					NOT = { owns_or_subject_of = ROOT }
+					NOT = { owned_by = ROOT }
+					NOT = { owned_by_subject_of = ROOT }
 				}
 			}
 		}
@@ -932,7 +938,7 @@ maranakavi_missions_4 = {
 	}
 
 	L40_maranakavi_upping_the_ante = {
-		icon = mission_star_comet
+		icon = mission_crystal_cave
 		required_missions = {
 			L40_maranakavi_fear_of_missing_out
 		}
@@ -989,7 +995,8 @@ maranakavi_missions_1b = {
 
 		provinces_to_highlight = {
 			culture = mazava
-			NOT = { owns_or_subject_of = ROOT }
+			NOT = { owned_by = ROOT }
+			NOT = { owned_by_subject_of = ROOT }
 		}
 
 		trigger = {
@@ -1021,7 +1028,10 @@ maranakavi_missions_1b = {
 		provinces_to_highlight = {
 			province_id = 6319
 			OR = {
-				NOT = { owns_or_subject_of = ROOT }
+				AND = {
+					NOT = { owned_by = ROOT }
+					NOT = { owned_by_subject_of = ROOT }
+				}
 				is_city = no
 			}
 		}
@@ -1031,7 +1041,10 @@ maranakavi_missions_1b = {
 			has_discovered = 6094
 			6319 = {
 				is_city = yes
-				owns_or_subject_of = ROOT
+				OR = {
+					owned_by = ROOT
+					owned_by_subject_of = ROOT
+				}
 			}
 			custom_trigger_tooltip = {
 				tooltip = tychomancy_performed_1
@@ -1063,7 +1076,7 @@ maranakavi_missions_1b = {
 				limit = {
 					NOT = {
 						ROOT = {
-							num_of_owned_or_owned_by_subjects_with = {
+							num_of_provinces_owned_or_owned_by_subjects_with = {
 								value = 5
 								colonial_region = colonial_endralliande
 								is_city = yes
@@ -1072,7 +1085,8 @@ maranakavi_missions_1b = {
 					}
 				}
 				colonial_region = colonial_endralliande
-				NOT = { owns_or_subject_of = ROOT }
+				NOT = { owned_by = ROOT }
+				NOT = { owned_by_subject_of = ROOT }
 			}
 		}
 
@@ -1279,7 +1293,7 @@ maranakavi_missions_2b = {
 	}
 
 	L40_maranakavi_three_card_monte = {
-		icon = mission_heliophage
+		icon = mission_tvara
 		required_missions = {
 			L40_maranakavi_blood_money
 			L40_maranakavi_in_the_black
@@ -1454,7 +1468,7 @@ maranakavi_missions_3b = {
 	}
 
 	L40_maranakavi_riding_high = {
-		icon = mission_heliophage
+		icon = mission_yuye
 		required_missions = {
 			L40_maranakavi_laughing_all_the_way
 		}
@@ -1474,7 +1488,7 @@ maranakavi_missions_3b = {
 	}
 
 	L40_maranakavi_the_house_always_wins = {
-		icon = mission_heliophage
+		icon = mission_comet_star_animated
 		required_missions = {
 			L40_maranakavi_three_card_monte
 			L40_maranakavi_riding_high
@@ -1630,7 +1644,7 @@ maranakavi_missions_4b = {
 	}
 
 	L40_maranakavi_money_spinner = {
-		icon = mission_heliophage
+		icon = mission_ytrai
 		required_missions = {
 			L40_maranakavi_playing_ponies
 		}

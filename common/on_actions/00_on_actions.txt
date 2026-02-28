@@ -5052,24 +5052,6 @@ on_new_monarch = {
 			id = tsukqiao.500
 		}
 	}
-
-	if = {
-		limit = { has_country_flag = power_couple_flag }
-		clr_country_flag = power_couple_flag
-		if = {
-			limit = { employed_advisor = { category = ADM name = root_name } }
-			remove_advisor_by_category = ADM
-		}
-		else_if = {
-			limit = { employed_advisor = { category = DIP name = root_name } }
-			remove_advisor_by_category = DIP
-		}
-		else_if = {
-			limit = { employed_advisor = { category = MIL name = root_name } }
-			remove_advisor_by_category = MIL
-		}
-		clear_saved_name = root_name
-	}
 }
 
 on_new_consort = {

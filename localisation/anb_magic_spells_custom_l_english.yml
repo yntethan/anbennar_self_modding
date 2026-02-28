@@ -181,8 +181,9 @@ I55_markhentakruan_2_mod: "War Magic: Markhentakruan"
  transmutation_2_bulwar_artifact_check_tt: "We have no active inscribed artifacts"
 
  #Maranakavi
- gain_magic_list_vyzemby_maranakavi: "The '§YTychomancy§!' spell has been recorded!"
+ gain_magic_list_vyzemby_maranakavi: "The '§YTychomancy§!' spell will be recorded!"
  magic_list_vyzemby_maranakavi: "@L40 Maranakavi" #@I55     Black Herd          
  magic_list_vyzemby_spell_5_maranakavi: "Tychomancy"
  magic_list_vyzemby_spell_5_maranakavi_subtitle: "Divination"
  magic_list_vyzemby_spell_5_maranakavi_desc: "§gTychomancy description.§!"
+ tychomancy_possible_tt: "A subject or ally that has not recently been targeted by §YTychomancy§! exists."

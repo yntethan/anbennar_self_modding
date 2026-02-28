@@ -1118,41 +1118,36 @@ gacha_amilak_effect = {
 
 gacha_halfling_stormwatchers_effect = {
 	if = {
-		limit = {
-			OR = {
-				owner = { has_country_flag = L40_halfling_stormwatchers_trade }
-				owner = { overlord = { has_country_flag = L40_halfling_stormwatchers_trade } }
-				owner = { has_country_flag = L40_halfling_stormwatchers_unrest }
-				owner = { overlord = { has_country_flag = L40_halfling_stormwatchers_unrest } }
+		limit = { has_global_flag = L40_halfling_stormwatchers_global }
+		if = {
+			limit = { NOT = { fast_has_pop_of_race = { race = halfling } } }
+			generic_add_race_minority_size_effect = { race = halfling }
+		}
+		if = {
+			limit = {
+				OR = {
+					owner = { has_country_flag = L40_halfling_stormwatchers_trade }
+					owner = { overlord = { has_country_flag = L40_halfling_stormwatchers_trade } }
+				}
+				fast_has_pop_of_race = { race = halfling }
 			}
-			NOT = { fast_has_pop_of_race = { race = halfling } }
-		}
-		generic_add_race_minority_size_effect = { race = halfling }
-	}
-	if = {
-		limit = {
-			OR = {
-				owner = { has_country_flag = L40_halfling_stormwatchers_trade }
-				owner = { overlord = { has_country_flag = L40_halfling_stormwatchers_trade } }
+			add_province_modifier = {
+				name = L40_halfling_stormwatcher_trade
+				duration = -1
 			}
-			fast_has_pop_of_race = { race = halfling }
 		}
-		add_province_modifier = {
-			name = L40_halfling_stormwatcher_trade
-			duration = -1
-		}
-	}
-	else_if = {
-		limit = {
-			OR = {
-				owner = { has_country_flag = L40_halfling_stormwatchers_unrest }
-				owner = { overlord = { has_country_flag = L40_halfling_stormwatchers_unrest } }
+		else_if = {
+			limit = {
+				OR = {
+					owner = { has_country_flag = L40_halfling_stormwatchers_unrest }
+					owner = { overlord = { has_country_flag = L40_halfling_stormwatchers_unrest } }
+				}
+				fast_has_pop_of_race = { race = halfling }
 			}
-			fast_has_pop_of_race = { race = halfling }
-		}
-		add_province_modifier = {
-			name = L40_halfling_stormwatcher_unrest
-			duration = -1
+			add_province_modifier = {
+				name = L40_halfling_stormwatcher_unrest
+				duration = -1
+			}
 		}
 	}
 }
