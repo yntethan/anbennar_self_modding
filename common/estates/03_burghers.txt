@@ -705,6 +705,8 @@ estate_burghers = {
 
 		#Tsukqiao
 		estate_burghers_league_of_xiongxiap
+		#Endralliande
+		estate_burghers_end_progressive_factions
 	}
 
 	agendas = {

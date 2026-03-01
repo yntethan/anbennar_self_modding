@@ -790,6 +790,9 @@ estate_nobles = {
 		estate_nobles_patronage_of_the_chivalric_ways_privilege
 		estate_nobles_unbreakable_knights_privilege
 		estate_nobles_feed_the_homeland_privilege
+
+		#Endralliande
+		estate_nobles_end_conservative_factions
 	}
 
 	agendas = {
