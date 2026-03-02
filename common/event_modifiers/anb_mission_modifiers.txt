@@ -40860,6 +40860,17 @@ zerat_prototype_ashana_compounds_upgraded = {
 	local_manpower = 1.5
 }
 
+zerat_the_shadow_compounds = {
+	local_culture_conversion_cost = 100
+	local_missionary_strength = -1
+	local_tax_modifier = -10
+	local_religious_unity_contribution = -1
+	local_unrest = 5
+	trade_goods_size = -100
+	local_manpower = 0.5
+	allowed_num_of_buildings = 1
+}
+
 zerat_one_lizard = {
 	culture_conversion_cost = -0.25
 	culture_conversion_time = -0.25
@@ -40953,6 +40964,12 @@ zerat_decline_cd = {}
 
 zerat_no_hegemony_decline = {}
 
+zerat_triple_capital_cd = {}
+
+zerat_shalazar_prestige_build = {}
+
+zerat_anzara_tribute_cd = {}
+
 zerat_naga_protest_let_go = {
 	church_loyalty_modifier = 0.1
 	church_influence_modifier = 0.1
@@ -40998,4 +41015,85 @@ zerat_anzara_march_terrain = {
 zerat_endless_grain_and_people = {
 	global_manpower_modifier = 0.15
 	land_attrition = -0.5
+}
+
+zerat_zerat_capital_mod_1 = {
+	tolerance_own = 1
+	global_missionary_strength = 0.01
+}
+
+zerat_zerat_capital_mod_2 = {
+	tolerance_own = 2
+	global_missionary_strength = 0.02
+}
+
+zerat_zerat_capital_region_mod = {
+	local_manpower_modifier = 0.15
+}
+
+zerat_karassk_capital_mod_1 = {
+	naval_morale = 0.05
+	trade_efficiency = 0.05
+}
+
+zerat_karassk_capital_mod_2  {
+	naval_morale = 0.1
+	trade_efficiency = 0.1
+}
+
+zerat_karassk_capital_region_mod = {
+	trade_goods_size_modifier = 0.05
+	local_sailors_modifier = 0.1
+}
+
+zerat_shalazar_capital_mod_1 = {
+	army_tradition = 0.05
+	trade_goods_size_modifier = 0.1
+}
+
+zerat_shalazar_capital_mod_2 = {
+	army_tradition = 0.1
+	trade_goods_size_modifier = 0.2
+}
+
+zerat_shalazar_capital_region_mod = {
+	trade_goods_size_modifier = 0.1
+}
+
+zerat_triplet_capital = {
+	local_development_cost = -0.35
+	local_build_cost = -0.2
+	local_manpower_modifier = 0.25
+	trade_goods_size = 1
+	min_local_autonomy = -100
+}
+
+zerat_memories = {
+	global_unrest = 5
+}
+
+zerat_memories_of_karassk = {
+	liberty_desire = 20
+	vassal_forcelimit_bonus = 0.25
+	vassal_income = 0.25
+}
+
+zerat_marching_into_darkness = {
+	land_morale = 0.1
+}
+
+zerat_facing_our_oldest_foes = {
+	morale_damage_received = -0.1
+}
+
+zerat_regimental_camp = {
+	land_forcelimit = 1
+}
+
+zerat_conscription_center = {
+	land_forcelimit = 2
+}
+
+zerat_soldiers_household = { 
+	local_manpower = 1.5
 }

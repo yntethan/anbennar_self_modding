@@ -3,7 +3,7 @@ anzara_resurgence_mechanic = {
 	alert_icon_index = 26
 
 	available = {
-		has_country_flag = anzara_resurgence_unlocked
+		has_country_flag = anzara_mechanic_unlocked
 	}
 
 	powers = {
@@ -122,9 +122,13 @@ anzara_resurgence_mechanic = {
 		anzara_zerat_button = {
 			gui = anzara_zerat_button
 			trigger = {
+				custom_trigger_tooltip = {
+					tooltip = zerat_button_trigger_tt
+					has_country_flag = zerat_zerat_button
+				}
 				if = {
 					limit = {
-						has_country_flag = anzara_resurgence
+						NOT = { has_country_flag = zerat_zerat_glory_unlocked }
 					}
 					custom_trigger_tooltip = {
 						tooltip = zerat_conquest_trigger_tt
@@ -145,7 +149,7 @@ anzara_resurgence_mechanic = {
 			effect = {
 				if = {
 					limit = {
-						has_country_flag = anzara_resurgence
+						NOT = { has_country_flag = zerat_zerat_glory_unlocked }
 					}
 					random_neighbor_country = {
 						limit = {
@@ -195,6 +199,10 @@ anzara_resurgence_mechanic = {
 					}
 					custom_tooltip = zerat_conquest_goal_exp_tt
 				}
+				else = {
+					anzalkatsa_double_deity_effect = { duration = 3650 } #10 Years
+					add_prestige = 25
+				}
 			}
 			cooldown_years = 1
 		}
@@ -202,16 +210,25 @@ anzara_resurgence_mechanic = {
 		anzara_karassk_button = {
 			gui = anzara_karassk_button
 			trigger = {
-				if = {
-					limit = { 
-						has_country_flag = anzara_resurgence
-					}
-					has_country_flag = zerat_karassk_splendor_button 
+				custom_trigger_tooltip = {
+					tooltip = zerat_button_trigger_tt
+					has_country_flag = zerat_karassk_button
 				}
 			}
 			effect = {
-				country_event = {
-					id = flavour_zerat.1001
+				if = {
+					limit = { NOT = { has_country_flag = zerat_karassks_control_unlocked } }
+					country_event = {
+						id = flavour_zerat.1001
+					}
+				}
+				else = {
+					anzara_add_gov_power = { amount = -20 }
+					every_subject_country = { add_liberty_desire = 10 }
+					set_country_flag = zerat_karassk_anzara_tribute
+					country_event = {
+						id = flavour_zerat.7
+					}
 				}
 			}
 			cooldown_years = 0
@@ -220,43 +237,60 @@ anzara_resurgence_mechanic = {
 		anzara_shalazar_button = {
 			gui = anzara_shalazar_button
 			trigger = {
-				if = {
-					limit = { 
-						has_country_flag = anzara_resurgence
-					}
-					has_country_flag = zerat_shalazar_revenge_button 
+				custom_trigger_tooltip = {
+					tooltip = zerat_button_trigger_tt
+					has_country_flag = zerat_shalazar_button
 				}
+				if = {
+					limit = { NOT = { has_country_flag = zerat_shalazar_prestige_unlocked } }
+					any_owned_province = {
+						NOT = {
+							culture = ROOT
+							religion = ROOT
+						}
+					}
+				} 
 			}
 			effect = {
-				random_owned_province = {
-					limit = {
-						NOT = {
-							culture = ROOT
-							religion = ROOT
+				if = {
+					limit = { NOT = { has_country_flag = zerat_shalazar_prestige_unlocked } }
+					random_owned_province = {
+						limit = {
+							NOT = {
+								culture = ROOT
+								religion = ROOT
+							}
 						}
+						change_culture = ROOT
+						change_religion = ROOT
 					}
-					change_culture = ROOT
-					change_religion = ROOT
+					random_owned_province = {
+						limit = {
+							NOT = {
+								culture = ROOT
+								religion = ROOT
+							}
+						}
+						change_culture = ROOT
+						change_religion = ROOT
+					}
+					random_owned_province = {
+						limit = {
+							NOT = {
+								culture = ROOT
+								religion = ROOT
+							}
+						}
+						change_culture = ROOT
+						change_religion = ROOT
+					}
 				}
-				random_owned_province = {
-					limit = {
-						NOT = {
-							culture = ROOT
-							religion = ROOT
-						}
+				else = {
+					add_country_modifier = {
+						name = zerat_shalazar_prestige_build
+						duration = 9125 #25 years
+						hidden = yes
 					}
-					change_culture = ROOT
-					change_religion = ROOT
-				}
-				random_owned_province = {
-					limit = {
-						NOT = {
-							culture = ROOT
-							religion = ROOT
-						}
-					}
-					change_culture = ROOT
-					change_religion = ROOT
 				}
 			}
 			cooldown_years = 0

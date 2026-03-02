@@ -21390,4 +21390,104 @@ anzara_make_subject = {
 			add_claim = ROOT
 		}
 	}
+	set_country_flag = zerat_anzaran_march
+	[[horashesh] save_global_event_target_as = anzara_march_horashesh ]
+	[[highland_khet] save_global_event_target_as = anzara_march_highland_khet ]
+	[[fangaula] save_global_event_target_as = anzara_march_fangaula ]
+	[[gol_khet] save_global_event_target_as = anzara_march_gol_khet ]
+	[[baashidi] save_global_event_target_as = anzara_march_baashidi ]
+	[[mengi] save_global_event_target_as = anzara_march_mengi ]
+}
+
+anzara_triplet_capital_effect = {
+	if = {
+		limit = { capital = 5921 } #Zerat
+		remove_province_modifier = zerat_zerat_capital_mod_1
+		5921 = {	
+			add_province_modifier = {
+				name = zerat_zerat_capital_mod_2
+				duration = -1
+			}
+		}
+		katala_raz_region = {
+			limit = { country_or_non_sovereign_subject_holds = ROOT }
+			add_province_modifier = {
+				name = zerat_zerat_capital_region_mod
+				duration = -1
+			}
+		}
+	}
+	else_if = {
+		limit = { capital = 5898 } #Karassk
+		remove_province_modifier = zerat_karassk_capital_mod_1
+		5898 = {	
+			add_province_modifier = {
+				name = zerat_karassk_capital_mod_2
+				duration = -1
+			}
+		}
+		throden_gokad_region = {
+			limit = { country_or_non_sovereign_subject_holds = ROOT }
+			add_province_modifier = {
+				name = zerat_karassk_capital_region_mod
+				duration = -1
+			}
+		}
+	}
+	else_if = {
+		limit = { capital = 5650 } #Shalazar
+		remove_province_modifier = zerat_shalazar_capital_mod_1
+		5650 = {	
+			add_province_modifier = {
+				name = zerat_shalazar_capital_mod_2
+				duration = -1
+			}
+		}
+		odu_kherass_region = {
+			limit = { country_or_non_sovereign_subject_holds = ROOT }
+			add_province_modifier = {
+				name = zerat_shalazar_capital_region_mod
+				duration = -1
+			}
+		}
+	}
+	if = {
+		limit = { NOT = { capital = 5921 } } #Zerat
+		remove_province_modifier = zerat_zerat_capital_mod_2
+		5921 = {	
+			add_province_modifier = {
+				name = zerat_zerat_capital_mod_1
+				duration = -1
+			}
+		}
+		katala_raz_region = {
+			remove_province_modifier = zerat_zerat_capital_region_mod
+		}
+	}
+	if = {
+		limit = { NOT = { capital = 5898 } } #Karassk
+		remove_province_modifier = zerat_karassk_capital_mod_2
+		5898 = {	
+			add_province_modifier = {
+				name = zerat_karassk_capital_mod_1
+				duration = -1
+			}
+		}
+		throden_gokad_region = {
+			remove_province_modifier = zerat_karassk_capital_region_mod
+		}
+	}
+	if = {
+		limit = { NOT = { capital = 5650 } } #Shalazar
+		remove_province_modifier = zerat_shalazar_capital_mod_2
+		5650 = {	
+			add_province_modifier = {
+				name = zerat_shalazar_capital_mod_1
+				duration = -1
+			}
+		}
+		odu_kherass_region = {
+			remove_province_modifier = zerat_shalazar_capital_region_mod
+		}
+	}
 }

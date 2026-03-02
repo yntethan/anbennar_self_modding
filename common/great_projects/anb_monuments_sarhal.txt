@@ -1594,7 +1594,9 @@ kuiika_gamyi = {
 
 		country_modifiers = {}
 
-		on_upgraded = {}
+		on_upgraded = {
+			on_monument_upgraded = yes
+		}
 	}
 
 	tier_1 = {
@@ -1609,10 +1611,12 @@ kuiika_gamyi = {
 		}
 
 		country_modifiers = {
-			  global_missionary_strength = 0.01		
-			}
+			global_missionary_strength = 0.01		
+		}
 
-		on_upgraded = {}
+		on_upgraded = {
+			on_monument_upgraded = yes
+		}
 	}
 
 	tier_2 = {
@@ -1629,10 +1633,12 @@ kuiika_gamyi = {
 		}
 
 		country_modifiers = {
-			  global_missionary_strength = 0.02		
-			}
+			global_missionary_strength = 0.02		
+		}
 
-		on_upgraded = {}
+		on_upgraded = {
+			on_monument_upgraded = yes
+		}
 	}
 
 	tier_3 = {
@@ -1649,11 +1655,13 @@ kuiika_gamyi = {
 		}
 
 		country_modifiers = {
-			  global_missionary_strength = 0.03	
-			  tolerance_own = 1
-			}
+			global_missionary_strength = 0.03	
+			tolerance_own = 1
+		}
 
-		on_upgraded = {}
+		on_upgraded = {
+			on_monument_upgraded = yes
+		}
 	}
 }
 
@@ -4527,28 +4535,49 @@ kuvunika_citadel = {
 	on_destroyed = {}
 
 	build_trigger = {
-		owner = {
-			capital_scope = {
-				superregion = east_sarhal_superregion
+		if = {
+			limit = { 
+				owner = {
+					NOT = { has_country_flag = kuvunika_bypass }
+				}
 			}
-		}
-		hidden_trigger = {
-			NOT = { has_province_flag = S90_spire_exploded }
+			owner = {
+				capital_scope = {
+					superregion = east_sarhal_superregion
+				}
+			}
+			hidden_trigger = {
+				NOT = { has_province_flag = S90_spire_exploded }
+			}
 		}
 	}
 
 	can_use_modifiers_trigger = {
-		owner = {
-			capital_scope = {
-				superregion = east_sarhal_superregion
+		if = {
+			limit = { 
+				owner = {
+					NOT = { has_country_flag = kuvunika_bypass }
+				}
+				owner = {
+					capital_scope = {
+						superregion = east_sarhal_superregion
+					}
+				}
 			}
 		}
 	}
 
 	can_upgrade_trigger = {
-		owner = {
-			capital_scope = {
-				superregion = east_sarhal_superregion
+		if = {
+			limit = { 
+				owner = {
+					NOT = { has_country_flag = kuvunika_bypass }
+				}
+			}
+			owner = {
+				capital_scope = {
+					superregion = east_sarhal_superregion
+				}
 			}
 		}
 	}

@@ -16358,3 +16358,12 @@ on_idea_group_finished_effect = { #Taking the final idea in an idea group i.e. t
 on_idea_group_unfinished_effect = { #Removing the final idea in a group whereas it had previously been completed
 	decrease_legitimacy_equivalent_absolutism_from_idea_groups_mod = yes
 }
+
+on_monument_upgraded = { #Not native to EU4
+	FROM = {
+		if = {
+			limit = { has_country_modifier = zerat_shalazar_prestige_build }
+			anzara_add_gov_power = { amount = 10 }
+		}
+	}
+}

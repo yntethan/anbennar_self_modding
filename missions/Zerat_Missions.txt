@@ -244,6 +244,7 @@ zerat_1 = {
 					capital_scope = {
 						region = horashesh_region
 					}
+					NOT = { has_country_flag = zerat_anzaran_march }
 					NOT = { liberty_desire = 0 }
 					NOT = { #Is the highest dev subject
 						any_known_country = {
@@ -264,6 +265,7 @@ zerat_1 = {
 					capital_scope = { 
 						region = horashesh_region 
 					}
+					NOT = { has_country_flag = zerat_anzaran_march }
 					NOT = { liberty_desire = 0 }
 					NOT = { #Is the highest dev subject
 						any_known_country = {
@@ -275,10 +277,12 @@ zerat_1 = {
 						}
 					}
 				}
-				anzara_make_subject = yes
+				anzara_make_subject = {
+					horashesh = yes
+				}
 				horashesh_region = {
-					limit = { owned_by = ROOT }
-					cede_province = prev
+					limit = { country_or_non_sovereign_subject_holds = ROOT }
+					cede_province = PREV
 					add_core = PREV
 				}
 				samishesha_area = {
@@ -294,7 +298,6 @@ zerat_1 = {
 					add_claim = PREV
 				}
 			}
-			set_country_flag = anzara_march_horashesh
 			if = {
 				limit = {
 					NOT = { mission_completed = zerat_the_highland_khets }
@@ -311,11 +314,101 @@ zerat_1 = {
 			zerat_the_western_plains
 			zerat_the_highland_khets
 		}
-		provinces_to_highlight = {  } 
+		provinces_to_highlight = {
+			OR = {
+				area = samishesha_area
+				area = kudhah_area
+				area = narawan_jigin_area
+				area = kunolo_area
+			}
+			NOT = { country_or_non_sovereign_subject_holds = yes }
+		} 
 
-		trigger = {  } 
+		trigger = {  
+			samishesha_area = {
+				country_or_non_sovereign_subject_holds = yes
+			}
+			kudhah_area = {
+				country_or_non_sovereign_subject_holds = yes
+			}
+			narawan_jigin_area = {
+				country_or_non_sovereign_subject_holds = yes
+			}
+			kunolo_area = {
+				country_or_non_sovereign_subject_holds = yes
+			}
+			NOT = {
+				any_known_country = {
+					OR = {
+						capital_scope = {
+							superregion = fangaulan_superregion
+						}
+						capital_scope = {
+							region = kheterata_region
+						}
+					}
+					army_size = ROOT
+				}
+			}
+			any_known_country = {
+				capital_scope = {
+					superregion = fangaulan_superregion
+				}
+				has_opinion_modifier = {
+					who = ROOT
+					modifier = scornfully_insulted
+				}
+			}
+			any_known_country = {
+				capital_scope = {
+					region = kheterata_region
+				}
+				has_opinion_modifier = {
+					who = ROOT
+					modifier = scornfully_insulted
+				}
+			}
+		} 
 
-		effect = {  } 
+		effect = {  
+			5710 = { #Kunolo
+				cede_province = ROOT
+				change_culture = ROOT
+				change_religion = ROOT
+				add_base_tax = -2
+				add_base_production = -2
+				add_base_manpower = -2
+				add_devastation = 50
+			}
+			add_country_modifier = {
+				name = zerat_facing_our_oldest_foes
+				duration = -1
+			}
+			random_known_country = {
+				limit = {
+					capital_scope = {
+						region = gol_region
+					}
+				}
+				reverse_add_casus_belli = {
+					type = cb_vassalize_mission
+					months = 240
+					target = ROOT
+				}
+			}
+			random_known_country = {
+				limit = {
+					capital_scope = {
+						region = dao_nako_region
+					}
+				}
+				reverse_add_casus_belli = {
+					type = cb_vassalize_mission
+					months = 240
+					target = ROOT
+				}
+			}
+		} 
 	}
 
 	zerat_the_fangaulan_march = {
@@ -324,9 +417,63 @@ zerat_1 = {
 		required_missions = { zerat_resparking_our_grudges } 
 		provinces_to_highlight = {  } 
 
-		trigger = {  } 
+		trigger = {  
+			any_subject_country = {
+				NOT = { has_country_flag = zerat_anzaran_march }
+				max_manpower = 50
+				num_of_owned_provinces_with = {
+					value = 25
+					OR = {
+						region = dao_nako_region
+						region = kubaci_region
+					}
+				}
+				development_in_provinces = {
+					value = 150
+					has_terrain = jungle
+				}
+			}
+		} 
 
-		effect = {  } 
+		effect = {
+			custom_tooltip = zerat_make_anzaran_march_tt  
+			random_subject_country = {
+				limit = {
+					NOT = { has_country_flag = zerat_anzaran_march }
+					max_manpower = 50
+					num_of_owned_provinces_with = {
+						value = 25
+						OR = {
+							region = dao_nako_region
+							region = kubaci_region
+						}
+					}
+					development_in_provinces = {
+						value = 150
+						has_terrain = jungle
+					}
+				}
+				anzara_make_subject = { 
+					fangaula = yes 
+				}
+				add_manpower = -25
+				hidden_effect = {
+					for = {
+						amount = 5
+						effect = "
+							random_owned_province = {
+								limit = { 
+									has_terrain = jungle
+									has_manufactory_trigger = no
+								}
+								add_manufactory = yes
+							}
+						"
+					}
+				}
+			}
+			add_manpower = 25
+		} 
 	}
 }
 zerat_2 = {
@@ -640,33 +787,252 @@ zerat_2 = {
 		icon = ned_dykes
 		position = 10
 		required_missions = { zerat_the_empires_return } 
-		provinces_to_highlight = {  } 
+		provinces_to_highlight = {  
+			OR = {
+				AND = {
+					region = khetapera_region
+					NOT = { country_or_non_sovereign_subject_holds = ROOT }
+				}
+				AND = {
+					province_id = 5483 #Muhaqaar
+					NOT = {
+						AND = {
+							development = 25
+							num_of_buildings_in_province = 5
+						}
+					}
+				}
+				AND = {
+					OR = {
+						trade_goods = iron
+						trade_goods = copper
+						trade_goods = coal
+						trade_goods = damestear
+					}
+					NOT = { has_manufactory_trigger = yes }
+				}
+			}
+		} 
 
-		trigger = {  } 
+		trigger = {  
+			khetapera_region = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			5483 = { #Muhaqaar
+				development = 25
+				num_of_buildings_in_province = 5
+			}
+			all_owned_province = {
+				OR = {
+					NOT = {
+						trade_goods = iron
+						trade_goods = copper
+						trade_goods = coal
+						trade_goods = damestear
+					}
+					has_manufactory_trigger = yes
+				}
+			}
+		} 
 
-		effect = {  } 
+		effect = {  
+			if = {
+				limit = {
+					any_subject_country = {
+						capital_scope = {
+							region = khetapera_region
+						}
+						NOT = { has_country_flag = zerat_anzaran_march }
+					}
+				}
+				random_subject_country = {
+					limit = {
+						capital_scope = {
+							region = khetapera_region
+						}
+						NOT = { has_country_flag = zerat_anzaran_march }
+					}
+					anzara_make_subject = {
+						highland_khet = yes
+					}
+					khetapera_region = {
+						limit = { 
+							country_or_non_sovereign_subject_holds = ROOT
+							NOT = {
+								area = aramoole_area
+								province_id = 5483 #Muhaqaar
+							}
+						}
+						cede_province = PREV
+						add_core = ROOT
+					}
+				}
+				hidden_effect = {
+					if = {
+						limit = {
+							5483 = { #Muhaqaar
+								owner = { NOT = { has_country_flag = zerat_anzaran_march } }
+							}
+						}
+						5483 = { #Muhaqaar
+							cede_province = ROOT
+							add_core = ROOT
+						}
+					}
+				}
+			}
+			else = {
+				khetapera_region = {
+					limit = { owned_by = ROOT }
+					random_core_country = {
+						release = THIS
+						anzara_make_subject = {
+							highland_khet = yes
+						}
+						khetapera_region = {
+							limit = {
+								country_or_non_sovereign_subject_holds = ROOT
+								NOT = {
+									area = aramoole_area
+									province_id = 5483 #Muhaqaar
+								}
+							}
+							cede_province = PREV
+							add_core = PREV
+						}
+					}
+				}
+			}
+			5483 = { #Muhaqaar
+				change_culture = ROOT
+				change_religion = ROOT
+			}
+			random_known_country = {
+				limit = {
+					capital_scope = {
+						region = gol_region
+					}
+				}
+				reverse_add_casus_belli = {
+					type = cb_vassalize_mission
+					months = 240
+					target = ROOT
+				}
+			}
+			if = {
+				limit = {
+					NOT = { mission_completed = zerat_the_western_plains }
+				}
+				country_event = { id = flavour_zerat.7 } #Anzara Tribute
+			}
+		} 
 	}
 
 	zerat_zerats_glory = {
 		icon = ned_dykes
 		position = 11
 		required_missions = { zerat_establish_the_capitals } 
-		provinces_to_highlight = {  } 
+		provinces_to_highlight = {  
+			province_id = 5921 #Zerat
+			NOT = {
+				AND = {
+					is_capital_of = ROOT
+					development = 45
+					has_great_project = {
+						type = khus_an_zhyani
+						tier = 3
+					}
+				}
+			}
+		} 
 
-		trigger = {  } 
+		trigger = {
+			OR = {
+				theologian = 4
+				has_adm_advisor_3 = yes
+			}
+			5921 = { #Zerat
+				is_capital_of = ROOT
+				development = 45
+				has_great_project = {
+					type = khus_an_zhyani
+					tier = 3
+				}
+			}
+			tolerance_of_true_faith = { amount = 8 }
+		} 
 
-		effect = {  } 
+		effect = {
+			custom_tooltip = zerat_zerat_glory_tt
+			set_country_flag = zerat_zerat_button  
+			set_country_flag = zerat_zerat_glory_unlocked
+		} 
 	}
 
 	zerat_across_the_plains = {
 		icon = ned_dykes
 		position = 12
 		required_missions = { zerat_resparking_our_grudges } 
-		provinces_to_highlight = {  } 
+		provinces_to_highlight = {  
+			province_id = 479
+			NOT = {
+				AND = {
+					owned_by_subject_of = ROOT
+					development = 30
+				}
+			}
+		} 
 
-		trigger = {  } 
+		trigger = {  
+			any_subject_country = {
+				capital_scope = {
+					region = gol_region
+				}
+				owns = 479 #Golkora
+				479 = { development = 30 }
+			}
+			OR = {
+				has_dip_advisor_4 = yes
+				has_mil_advisor_4 = yes
+			}
+			has_country_modifier = zerat_horses_of_the_plains
+		} 
 
-		effect = {  } 
+		effect = {
+			custom_tooltip = zerat_make_anzaran_march_tt  
+			random_subject_country = {
+				limit = {
+					capital_scope = {
+						region = gol_region
+					}
+					owns = 479 #Golkora
+				}
+				anzara_make_subject = { gol_khet = yes }
+				set_capital = 479 #Golkora
+				capital_scope = {
+					spawn_units_For = { 
+						amount = 10
+						type = cavalry
+						who = PREV
+					}
+				}
+			}
+			479 = { #Golkora
+				add_base_tax = 2
+				add_base_production = 2
+				add_base_manpower = 2
+			}
+			custom_tooltip = zerat_across_the_plains_tt
+			if = {
+				limit = { has_dip_advisor_4 = yes }
+				add_dip_power = 100
+			}
+			if = {
+				limit = { has_mil_advisor_4 = yes }
+				add_dip_power = 100
+			}
+		} 
 	}
 
 	zerat_the_rivals_of_the_jungles = {
@@ -679,9 +1045,13 @@ zerat_2 = {
 		}
 		provinces_to_highlight = {  } 
 
-		trigger = {  } 
+		trigger = {  
+			
+		} 
 
-		effect = {  } 
+		effect = {  
+			
+		} 
 	}
 
 	zerat_the_rival_of_the_past = {
@@ -827,7 +1197,7 @@ zerat_3 = {
 			5921 = {
 				add_province_modifier = {
 					name = zerat_emperor_return
-					duration = 1825 #5 Years
+					duration = -1
 				}
 			}
 			custom_tooltip = zerat_rayaz_claims_tt
@@ -937,7 +1307,7 @@ zerat_3 = {
 			}
 			anzara_add_gov_power = { amount = 10 }
 			custom_tooltip = zerat_unlock_karassk_resurgence_button_tt
-			set_country_flag = zerat_karassk_splendor_button
+			set_country_flag = zerat_karassk_button
 		} 
 	}
 
@@ -961,9 +1331,7 @@ zerat_3 = {
 		} 
 
 		effect = {  
-			override_country_name = ANZARA
-			set_country_flag = zerat_anzara_formed
-			country_event = { id = ideagroups.1 } #Swap Ideas
+			country_event = { id = flavour_zerat.6 } #The Grand Ceremony
 		} 
 	}
 
@@ -971,22 +1339,103 @@ zerat_3 = {
 		icon = ned_dykes
 		position = 10
 		required_missions = { zerat_the_empires_return } 
-		provinces_to_highlight = {  } 
+		provinces_to_highlight = {  
+			OR = {
+				AND = {
+					OR = {
+						province_id = 5921
+						province_id = 5898
+						province_id = 5650
+					}
+					NOT = {
+						AND = {
+							has_courthouse_building_trigger = yes
+							has_forcelimit_building_trigger = yes
+							development = 35
+						}
+					}
+				}
+				AND = {
+					owned_by = ROOT
+					superregion = taneyas_superregion
+					NOT = {
+						culture = ashhana_lizardfolk
+						culture = ichiadza_lizardfolk
+					}
+				}
+			}
+		} 
 
-		trigger = {  } 
+		trigger = {  
+			5921 = { #Zerat
+				has_courthouse_building_trigger = yes
+				has_forcelimit_building_trigger = yes
+				development = 35
+			}
+			5898 = { #Karassk
+				has_courthouse_building_trigger = yes
+				has_forcelimit_building_trigger = yes
+				development = 35
+			}
+			5650 = { #Shalazar
+				has_courthouse_building_trigger = yes
+				has_forcelimit_building_trigger = yes
+				development = 35
+			}
+			all_owned_province = {
+				OR = {
+					NOT = { superregion = taneyas_superregion }
+					culture = ashhana_lizardfolk
+					culture = ichiadza_lizardfolk
+				}
+			}
+		} 
 
-		effect = {  } 
+		effect = {  
+			country_event = { id = flavour_zerat.8  }
+		} 
 	}
 
-	zerat_karaasks_control = {
+	zerat_karassks_control = {
 		icon = ned_dykes
 		position = 11
 		required_missions = { zerat_establish_the_capitals } 
-		provinces_to_highlight = {  } 
+		provinces_to_highlight = {  
+			province_id = 5898 #Karassk
+			NOT = {
+				AND = {
+					is_capital_of = ROOT
+					development = 45
+					has_great_project = {
+						type = mosaic_map_of_karassk
+						tier = 3
+					}
+				}
+			}
+		} 
 
-		trigger = {  } 
+		trigger = {  
+			total_own_and_non_tributary_subject_development = 750
+			5898 = { #Karassk
+				is_capital_of = ROOT
+				development = 45
+				has_great_project = {
+					type = mosaic_map_of_karassk
+					tier = 3
+				}
+			}
+			diplomatic_reputation = 3
+		} 
 
-		effect = {  } 
+		effect = {
+			add_country_modifier = {
+				name = zerat_memories_of_karassk
+				duration = -1
+			}
+			custom_tooltip = zerat_karassks_control_tt
+			set_country_flag = zerat_karassk_button  
+			set_country_flag = zerat_karassks_control_unlocked
+		} 
 	}
 
 	zerat_the_noble_adventurers = {
@@ -994,14 +1443,45 @@ zerat_3 = {
 		position = 12
 		required_missions = {
 			zerat_zerats_glory
-			zerat_karaasks_control
+			zerat_karassks_control
 			zerat_shalazars_prestige
 		}
 		provinces_to_highlight = {  } 
 
-		trigger = {  } 
+		trigger = {  
+			estate_loyalty = {
+				estate = estate_nobles
+				loyalty = 80
+			}
+			estate_influence = {
+				estate = estate_nobles
+				influence = 80
+			}
+			OR = {
+				estate_loyalty = {
+					estate = estate_adventurers
+					loyalty = 60
+				}
+				NOT = {
+					estate_influence = {
+						estate = estate_nobles
+						influence = 40
+					}
+				}
+			}
+			has_adm_advisor_3 = yes
+			has_dip_advisor_3 = yes
+			has_mil_advisor_3 = yes
+		} 
 
-		effect = {  } 
+		effect = {  
+			set_country_flag = banned_adventurers
+			custom_tooltip = banned_adventurers_tt
+			custom_tooltip = zerat_the_noble_adventurers_tt
+			tooltip = {
+				set_estate_privilege = estate_nobles_noble_adventurers
+			}
+		} 
 	}
 
 	zerat_the_eternal_cities = {
@@ -1423,7 +1903,7 @@ zerat_4 = {
 			}
 			custom_tooltip = zerat_former_capital_tt
 			set_country_flag = zerat_shalazar_spire_bypass
-			set_country_flag = zerat_shalazar_revenge_button
+			set_country_flag = zerat_shalazar_button
 			tiki_shalazar_area = {
 				change_culture = ROOT
 				change_religion = ROOT
@@ -1441,9 +1921,28 @@ zerat_4 = {
 		required_missions = { zerat_establish_the_capitals } 
 		provinces_to_highlight = {  } 
 
-		trigger = {  } 
+		trigger = {  
+			5650 = { #Shalazar
+				is_capital_of = ROOT
+				development = 45
+				has_great_project = {
+					type = dummy_shalazar_spire
+					tier = 3
+				}
+			}
+			num_of_owned_provinces_with = {
+				value = 3
+				has_great_project = {
+					tier = 3
+				}
+			}
+		} 
 
-		effect = {  } 
+		effect = {
+			custom_tooltip = zerat_anzara_hegemony_buff_tt
+			set_country_flag = zerat_shalazar_button  
+			set_country_flag = zerat_shalazar_prestige_unlocked
+		} 
 	}
 
 	zerat_our_eastern_spire = {
@@ -1453,11 +1952,65 @@ zerat_4 = {
 			zerat_shalazars_prestige
 			zerat_our_final_revenge
 		}
-		provinces_to_highlight = {  } 
+		provinces_to_highlight = {
+			OR = {
+				AND = {  
+					OR = {
+						region = ishyamtumu_region
+						area = iburengampakad_area
+					}
+					NOT = { country_or_non_sovereign_subject_holds = ROOT }
+				}
+				AND = {
+					province_id = 5585
+					NOT = {
+						AND = {
+							development = 20
+							has_fort_building_trigger = yes
+							has_building = ramparts
+						}
+					}
+				}
+			}
+		} 
 
-		trigger = {  } 
+		trigger = {
+			ishyamtumu_region = {
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			iburengampakad_area = {
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			5585 = { #Kuvunika
+				development = 20
+				has_fort_building_trigger = yes
+				has_building = ramparts
+			}
+			is_capital = 5650 #Shalazar
+		} 
 
-		effect = {  } 
+		effect = {  
+			5585 = { #Kuvunika
+				add_base_tax = 2
+				add_base_production = 2
+				add_base_manpower = 2
+				change_culture = ROOT
+				change_religion = ROOT
+			}
+			random_known_country = {
+				limit = {
+					capital_scope = {
+						region = denibari_region
+					}
+				}
+				reverse_add_casus_belli = {
+					who = ROOT
+					type = cb_vassalize_mission
+					months = 240 #20 years
+				}
+			}
+			kuvunika_bypass = yes
+		} 
 	}
 
 	zerat_the_rivals_of_the_seas = {
@@ -1794,22 +2347,124 @@ zerat_5 = {
 			zerat_the_empires_return
 			zerat_improve_the_compounds
 		}
-		provinces_to_highlight = {  } 
+		provinces_to_highlight = {  
+			OR = {
+				AND = {
+					superregion = taneyas_superregion
+					OR = {
+						AND = {
+							culture = ashhana_lizardfolk
+							NOT = { has_province_modifier = zerat_prototype_ashana_compounds_upgraded }
+						}
+						AND = {
+							has_province_modifier = zerat_prototype_ashana_compounds_upgraded
+							NOT = { has_manpower_building_trigger = yes }
+						}
+					}
+				}
+				AND = {
+					owned_by = ROOT
+					is_neighbor_of = S70 #Yezel Mora
+					NOT = { has_fort_building_trigger = yes }
+				}
+			}
+		} 
 
-		trigger = {  } 
+		trigger = {  
+			taneyas_superregion = {
+				type = all
+				OR = {
+					NOT = { culture = ashhana_lizardfolk }
+					AND = {
+						has_province_modifier = zerat_prototype_ashana_compounds_upgraded
+						has_manpower_building_trigger = yes
+					}
+				}
+			}
+			OR = {
+				is_rival = S70 #Yezel Mora
+				army_size = S70
+			}
+			all_owned_province = {
+				OR = {
+					NOT = { is_neighbor_of = S70 } #Yezel Mora
+					has_fort_building_trigger = yes
+				}
+			}
+		} 
 
-		effect = {  } 
+		effect = {  
+			shadow_swamp_region = {
+				add_permanent_claim = ROOT
+			}
+			add_country_modifier = {
+				name = zerat_memories
+				duration = -1
+			}
+			custom_tooltip = zerat_yezel_war_tt
+			set_country_flag = zerat_yezel_war
+		} 
 	}
 
 	zerat_our_final_revenge = {
 		icon = ned_dykes
 		position = 11
 		required_missions = { zerat_the_northern_threat } 
-		provinces_to_highlight = {  } 
+		provinces_to_highlight = {  
+			OR = {
+				AND = {
+					region = shadow_swamp_region
+					NOT = {
+						AND = {
+							country_or_non_sovereign_subject_holds = ROOT
+							num_of_units_in_province = {
+								who = ROOT
+								type = infantry
+								amount = 1
+							}
+						}
+					}
+				}
+				AND = {
+					superregion = taneyas_superregion
+					has_province_modifier = zerat_prototype_ashana_compounds_upgraded
+					NOT = {
+						num_of_units_in_province = {
+							who = ROOT
+							type = infantry
+							amount = 5
+						}
+					}
+				}
+			}
+		} 
 
-		trigger = {  } 
+		trigger = {  
+			shadow_swamp_region = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+				num_of_units_in_province = {
+					who = ROOT
+					type = infantry
+					amount = 1
+				}
+			}
+			taneyas_superregion = {
+				type = all
+				OR = {
+					NOT = { has_province_modifier = zerat_prototype_ashana_compounds_upgraded }
+					num_of_units_in_province = {
+						who = ROOT
+						type = infantry
+						amount = 5
+					}
+				}
+			}
+		} 
 
-		effect = {  } 
+		effect = {  
+			country_event = { id = flavour_zerat.11 }
+		} 
 	}
 
 	zerat_the_southern_threat = {
