@@ -516,32 +516,35 @@ esthil_missions_c1 = {
 			}
 			OR = {
 				NOT = { owned_by = ROOT }
-				NOT = { development = 5 }
+				NOT = { base_production = 5 }
 				NOT = { has_production_or_gold_building_trigger = yes }
 				NOT = { B54_st_has_or_is_adjacent_to_mage_tower = yes }
 			}
 		}
 		
 		trigger = {
-			coalwoud_area = {
-				type = all
-				owned_by = ROOT
-				development = 5
-				has_production_or_gold_building_trigger = yes
-				B54_st_has_or_is_adjacent_to_mage_tower = yes
-			}
-			serpentsmarck_area = {
-				type = all
-				owned_by = ROOT
-				development = 5
-				has_production_or_gold_building_trigger = yes
-				B54_st_has_or_is_adjacent_to_mage_tower = yes
-			}
 			860 = {
 				owned_by = ROOT
-				development = 5
+				base_production = 5
 				has_production_or_gold_building_trigger = yes
 				B54_st_has_or_is_adjacent_to_mage_tower = yes
+			}
+			custom_trigger_tooltip = {
+				tooltip = B54_tt_the_deadmines_trigger
+				coalwoud_area = {
+					type = all
+					owned_by = ROOT
+					base_production = 5
+					has_production_or_gold_building_trigger = yes
+					B54_st_has_or_is_adjacent_to_mage_tower = yes
+				}
+				serpentsmarck_area = {
+					type = all
+					owned_by = ROOT
+					base_production = 5
+					has_production_or_gold_building_trigger = yes
+					B54_st_has_or_is_adjacent_to_mage_tower = yes
+				}
 			}
 			has_cast_deposit_divination = yes
 		}
@@ -1230,29 +1233,32 @@ esthil_missions_e1 = {
 				has_production_or_gold_building_trigger = yes
 				B54_st_has_or_is_adjacent_to_mage_tower = yes				
 			}
-			clouded_wood_area = {
-				type = all
-				owned_by = ROOT
-				base_production = 5
-				has_production_or_gold_building_trigger = yes
-				B54_st_has_or_is_adjacent_to_mage_tower = yes
-			}
-			nortessord_area = {
-				type = all
-				owned_by = ROOT
-				base_production = 5
-				has_production_or_gold_building_trigger = yes
-				B54_st_has_or_is_adjacent_to_mage_tower = yes
-			}
-			esshyl_area = {
-				type = all
-				OR = {
-					province_id = 880
-					AND = {
-						owned_by = ROOT
-						base_production = 5
-						has_production_or_gold_building_trigger = yes
-						B54_st_has_or_is_adjacent_to_mage_tower = yes
+			custom_trigger_tooltip = {
+				tooltip = B54_tt_needs_must_trigger
+				clouded_wood_area = {
+					type = all
+					owned_by = ROOT
+					base_production = 5
+					has_production_or_gold_building_trigger = yes
+					B54_st_has_or_is_adjacent_to_mage_tower = yes
+				}
+				nortessord_area = {
+					type = all
+					owned_by = ROOT
+					base_production = 5
+					has_production_or_gold_building_trigger = yes
+					B54_st_has_or_is_adjacent_to_mage_tower = yes
+				}
+				esshyl_area = {
+					type = all
+					OR = {
+						province_id = 880
+						AND = {
+							owned_by = ROOT
+							base_production = 5
+							has_production_or_gold_building_trigger = yes
+							B54_st_has_or_is_adjacent_to_mage_tower = yes
+						}
 					}
 				}
 			}
