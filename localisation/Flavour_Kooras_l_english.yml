@@ -126,10 +126,10 @@
 
  kooras_settling_buff_tt:0 "From now on, settling provinces will grant them '§YReclaimed City§!' for §Y50§! years:\nLocal Development Cost: §G-10%§!\nLocal Tax Modifier: §G+10%§!\nLocal Development Modifier: §G+10%§!"
  kooras_irrigation_extends_modifier_tt:0 "The duration of this modifier is extended by §Y1§! year per §YIrrigation§! building in your or your subject's land, up to §Y5§! years with 7 §YIrrigation§! buildings."
- kooras_t4_reform_tt:0 "Unlocks Tier 4 Government Reform '§YLaw of Change§!'"
+ kooras_t4_reform_tt:0 "Unlocks Tier 4 Government Reform '§YLaw of Change§!'."
  kooras_free_palisade_tt:0 "This modifier will disappear once we §Ysettle§!."
  kooras_the_water_arts_tt:0 "The duration of these modifiers is extended by §Y1§! year every time we §Ysettle§! tribal development in the province, but will not grant §Yinstitution progress§! to any institution after the §YRenaissance§!."
- kooras_settle_across_the_waterworld
+ kooras_settle_across_the_waterworld_tt:0 "Unlocks '§YSettle Across the Waterworld§! decisions, which grants the ability to add far-away §Yisland§! provinces to your §Ytribal land§!."
 
  #Estate Privileges
 

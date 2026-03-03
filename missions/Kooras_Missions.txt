@@ -496,12 +496,12 @@ kooras_4 = {
 		trigger = {
 			OR = {
 				any_rival_country = {
-					culture = kooras
+					primary_culture = kooras
 					humiliated_by = ROOT
 				}
 				every_known_country = {
 					limit = {
-						culture = kooras
+						primary_culture = kooras
 					}
 					has_been_eclipsed_by = ROOT
 				}
