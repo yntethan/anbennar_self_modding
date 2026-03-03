@@ -347,7 +347,7 @@ kooras_3 = {
 		}
 
 		trigger = {
-	
+			
 		}
 
 		effect = { 
@@ -494,11 +494,22 @@ kooras_4 = {
 		position = 1
 
 		trigger = {
-	
+			OR = {
+				any_rival_country = {
+					culture = kooras
+					humiliated_by = ROOT
+				}
+				every_known_country = {
+					limit = {
+						culture = kooras
+					}
+					has_been_eclipsed_by = ROOT
+				}
+			}
 		}
 
 		effect = { 
-
+			add_prestige = 20
 		}
 	}
 
@@ -510,11 +521,32 @@ kooras_4 = {
 		}
 
 		trigger = {
-	
+			capital_scope = {
+				building = native_longhouse
+				num_of_units_in_province = {
+					who = ROOT
+					amount = 4
+				}
+			}
 		}
 
-		effect = { 
-
+		effect = {
+			add_country_modifier = {
+				name = kooras_assembling_the_tribes
+				duration = 7300
+			}
+			add_country_modifier = {
+				name = kooras_free_palisade
+				duration = -1
+			}
+			custom_tooltip = kooras_free_palisade_tt
+			capital_cope = {
+				kill_units = {
+					who = owner
+					amount = 4
+				}
+				add_building = native_palisade
+			}
 		}
 	}
 
@@ -526,11 +558,21 @@ kooras_4 = {
 		}
 
 		trigger = {
-	
+			2149 = {
+				owned_by = ROOT
+				num_of_buildings_in_province = 3
+				development = 20
+			}
 		}
 
 		effect = { 
-
+			set_capital = 2149
+			koonbepa_area = {
+				add_province_modifier = {
+					name = kooras_city_along_the_rivers
+					duration = -1
+				}
+			}
 		}
 	}
 
@@ -543,11 +585,41 @@ kooras_4 = {
 		}
 
 		trigger = {
-	
+			2149 = {
+				NOT = {
+					num_free_building_slots = 1
+				}
+			}
+			2079 = {
+				NOT = {
+					num_free_building_slots = 1
+				}
+			}
+			native_irrigation = 6
+			adm_tech = 6
+			dip_tech = 6
+			mil_tech = 6
+			OR = {
+				adm = 100
+				advisor = artist
+			}
 		}
 
 		effect = { 
-
+			2149 = {
+				add_province_modifier = {
+					name = kooras_water_arts
+					duration = 1825
+				}
+			}
+			2079 = {
+				add_province_modifier = {
+					name = kooras_water_arts
+					duration = 1825
+				}
+			}
+			custom_tooltip = kooras_the_water_arts_tt
+			set_country_flag = kooras_water_arts_institution_check
 		}
 	}
 
@@ -559,11 +631,57 @@ kooras_4 = {
 		}
 
 		trigger = {
-	
+			guardian_islands_area = {
+				type = all
+				OR = {
+					tribal_land_of = ROOT
+					owned_by = ROOT
+				}
+			}
+			guardian_islands_area = {
+				type = any
+				is_city = yes
+				development = 10
+			}
+			navy_size = 20
+			2158 = {
+				num_of_units_in_province = {
+					who = ROOT
+					amount = 4
+				}
+			}
+			2157 = {
+				num_of_units_in_province = {
+					who = ROOT
+					amount = 4
+				}
+			}
+			2156 = {
+				num_of_units_in_province = {
+					who = ROOT
+					amount = 4
+				}
+			}
+			treasury = 75
+			dip = 75
+			adm = 75
 		}
 
 		effect = { 
-
+			2158 = {
+				change_tribal_land = ROOT
+			}
+			2157 = {
+				change_tribal_land = ROOT
+			}
+			2156 = {
+				change_tribal_land = ROOT
+			}
+			add_treasury = -75
+			add_dip_power = -75
+			add_adm_power = -75
+			set_country_flag = kooras_settle_across_the_waterworld_unlock
+			custom_tooltip = kooras_settle_across_the_waterworld_tt
 		}
 	}
 }

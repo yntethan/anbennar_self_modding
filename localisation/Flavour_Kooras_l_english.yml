@@ -101,8 +101,8 @@
 
  #Decisions
 
- construct_riverway_decision_title:0 "Construct a Grand Riverway"
- construct_riverway_decision_desc:0 "To transport goods and people across the vast lands of the North Ynnic Confluence we shall tame the rivers and construct clockwork powered regular high-capacity transport throughout them, thus allowing the people of Breluslad to travel and work freely across the nation."
+ kooras_settle_across_the_waterworld_title:0 "Settle Across the Waterwold"
+ kooras_settle_across_the_waterworld_desc:0 "To transport goods and people across the vast lands of the North Ynnic Confluence we shall tame the rivers and construct clockwork powered regular high-capacity transport throughout them, thus allowing the people of Breluslad to travel and work freely across the nation."
 
  #Modifiers
 
@@ -111,6 +111,10 @@
  kooras_populating_the_land:0 "Populating the Land"
  kooras_jungle_warfare:0 "Jungle Warfare"
  kooras_harafic_trade:0 "Harafic Trade"
+ kooras_assembling_the_tribes:0 "Assembling the Tribes"
+ kooras_free_palisade:0 "TODO Free Palisade"
+ kooras_city_along_the_rivers:0 "City Along the Rivers"
+ kooras_water_arts:0 "TODO Water-Arts"
 
  #Goverment Reforms
 
@@ -121,8 +125,11 @@
  #Tooltips
 
  kooras_settling_buff_tt:0 "From now on, settling provinces will grant them '§YReclaimed City§!' for §Y50§! years:\nLocal Development Cost: §G-10%§!\nLocal Tax Modifier: §G+10%§!\nLocal Development Modifier: §G+10%§!"
- kooras_irrigation_extends_modifier_tt:0 "The duration of this modifier gets extended by §Y1§! year per §YIrrigation§! building in your or your subject's land, up to §Y5§! years with 7 §YIrrigation§! buildings."
+ kooras_irrigation_extends_modifier_tt:0 "The duration of this modifier is extended by §Y1§! year per §YIrrigation§! building in your or your subject's land, up to §Y5§! years with 7 §YIrrigation§! buildings."
  kooras_t4_reform_tt:0 "Unlocks Tier 4 Government Reform '§YLaw of Change§!'"
+ kooras_free_palisade_tt:0 "This modifier will disappear once we §Ysettle§!."
+ kooras_the_water_arts_tt:0 "The duration of these modifiers is extended by §Y1§! year every time we §Ysettle§! tribal development in the province, but will not grant §Yinstitution progress§! to any institution after the §YRenaissance§!."
+ kooras_settle_across_the_waterworld
 
  #Estate Privileges
 

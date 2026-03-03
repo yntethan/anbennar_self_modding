@@ -41672,3 +41672,15 @@ kooras_jungle_warfare = {
 kooras_harafic_trade = {
 	trade_efficiency = 0.1
 }
+kooras_assembling_the_tribes = {
+	tribal_development_growth = 0.1
+}
+kooras_free_palisade = {
+	global_allowed_num_of_buildings = 1
+}
+kooras_city_along_the_rivers = {
+	local_edvelopment_cost = -0.2
+}
+kooras_water_arts = {
+	local_institution_spread = 1
+}

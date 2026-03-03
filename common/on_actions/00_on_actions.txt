@@ -7137,6 +7137,17 @@ on_adm_development = {
 			}
 		}
 	}
+
+	#Kooras water arts extend modifier
+	if = {
+		limit = {
+			has_province_modifier = kooras_water_arts
+		}
+		extend_province_modifier = { 
+    		name = kooras_water_arts
+    		duration = 365
+		}
+	}
 }
 
 # province
@@ -7190,6 +7201,17 @@ on_dip_development = {
 			}
 		}
 	}
+
+	#Kooras water arts extend modifier
+	if = {
+		limit = {
+			has_province_modifier = kooras_water_arts
+		}
+		extend_province_modifier = { 
+    		name = kooras_water_arts
+    		duration = 365
+		}
+	}
 }
 
 # province
@@ -7230,6 +7252,17 @@ on_mil_development = {
 				who = Z88
 				modifier = developed_subject_z88
 			}
+		}
+	}
+
+	#Kooras water arts extend modifier
+	if = {
+		limit = {
+			has_province_modifier = kooras_water_arts
+		}
+		extend_province_modifier = { 
+    		name = kooras_water_arts
+    		duration = 365
 		}
 	}
 }
@@ -8990,6 +9023,35 @@ on_yearly_pulse = {
 			}
 		}
 		yezel_mora_misery_yearly_check = yes
+	}
+
+	#Kooras institution check for province mod
+	if = {
+		limit = {
+			has_country_flag = kooras_water_arts_institution_check
+		}
+		if = {
+			limit = {
+				2149 = {
+					has_province_modifier = kooras_water_arts
+					renaissance = 100
+				}
+			}
+			2149 = {
+				remove_province_modifier = kooras_water_arts
+			}
+		}
+		if = {
+			limit = {
+				2079 = {
+					has_province_modifier = kooras_water_arts
+					renaissance = 100
+				}
+			}
+			2079 = {
+				remove_province_modifier = kooras_water_arts
+			}
+		}
 	}
 
 	################################### Artificery ###################################
