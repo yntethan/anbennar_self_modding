@@ -499,11 +499,13 @@ kooras_4 = {
 					primary_culture = kooras
 					humiliated_by = ROOT
 				}
-				every_known_country = {
-					limit = {
-						primary_culture = kooras
+				all_known_country = {
+					OR = {
+						NOT = {
+							primary_culture = kooras
+						}
+						has_been_eclipsed_by = ROOT
 					}
-					has_been_eclipsed_by = ROOT
 				}
 			}
 		}
@@ -522,7 +524,7 @@ kooras_4 = {
 
 		trigger = {
 			capital_scope = {
-				building = native_longhouse
+				has_building = native_longhouse
 				num_of_units_in_province = {
 					who = ROOT
 					amount = 4

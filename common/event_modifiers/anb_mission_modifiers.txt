@@ -41677,8 +41677,8 @@ kooras_free_palisade = {
 	global_allowed_num_of_buildings = 1
 }
 kooras_city_along_the_rivers = {
-	local_edvelopment_cost = -0.2
+	local_development_cost = -0.2
 }
 kooras_water_arts = {
-	local_institution_spread = 1
+	institution_growth = 1
 }
