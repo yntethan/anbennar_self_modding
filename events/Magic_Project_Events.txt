@@ -9631,6 +9631,14 @@ country_event = {
 		name = magic_project_esthil_necronomics.9.a
 		ai_chance = { factor = 50 }
 	}
+
+	option = {
+		trigger = { check_variable = { which = var_B54_total_gov_power value = 20000 } }
+		name = magic_project_esthil_necronomics.9.b
+		ai_chance = { factor = 50 }
+		change_variable = { which = var_B54_total_gov_power value = -20000 }
+		add_country_modifier = { name = B54_cmod_magic_project_mod_9_1 duration = -1 }
+	}
 }
 
 # Promising prototypes
@@ -9650,6 +9658,13 @@ country_event = {
 	option = {
 		name = magic_project_esthil_necronomics.10.a
 		ai_chance = { factor = 50 }
+	}
+
+	option = {
+		name = magic_project_esthil_necronomics.10.b
+		ai_chance = { factor = 50 }
+		change_mana = { amount = -50 }
+		add_country_modifier = { name = B54_cmod_magic_project_mod_10_1 duration = -1 }
 	}
 }
 

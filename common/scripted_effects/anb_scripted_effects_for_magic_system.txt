@@ -556,6 +556,9 @@ magic_advancement_abort_all_effect = { #Indiscriminate. Assumes nothing about yo
 			remove_country_modifier = B54_cmod_magic_project_mod_5_2
 			remove_country_modifier = B54_cmod_magic_project_mod_6_1
 			remove_country_modifier = B54_cmod_magic_project_mod_7_1
+			remove_country_modifier = B54_cmod_magic_project_mod_9_1
+			remove_country_modifier = B54_cmod_magic_project_mod_10_1
+			remove_country_modifier = B54_cmod_magic_project_mod_11_1
 		}
 
 		#Black Herd
