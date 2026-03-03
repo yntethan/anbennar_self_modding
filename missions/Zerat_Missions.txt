@@ -1,3 +1,7 @@
+#Designed by: Wdfrodo
+#Coded by: Mike@butek69
+#Written by: Wdfrodo, Fantastic Kitten
+
 zerat_1 = {
 	slot = 1
 	generic = no

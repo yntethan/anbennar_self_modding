@@ -178,7 +178,10 @@
  flavour_zerat.14.d:0 "Final Empire is here"
  flavour_zerat.14.a:0 "Anzaras purpose is complete"
 
-
+ flavour_zerat.1001.t:0 "Power"
+ flavour_zerat.1001.d:0 "Resurgence or ships"
+ flavour_zerat.1001.a:0 "Resurgence"
+ flavour_zerat.1001.b:0 "Ships"
  flavour_zerat.1010.t:0 "The Inevitable Decline"
  flavour_zerat.1010.d:0 "With no more aura, everyone is trying to mog us"
  flavour_zerat.1010.a:0 "Not again"
@@ -209,12 +212,6 @@
  flavour_zerat.1018.t:0 "The Subservient Naga"
  flavour_zerat.1018.d:0 "The Naga recognize our aura"
  flavour_zerat.1018.a:0 "Mogged"
-
-
- flavour_zerat.1001.t:0 "Power"
- flavour_zerat.1001.d:0 "Resurgence or ships"
- flavour_zerat.1001.a:0 "Resurgence"
- flavour_zerat.1001.b:0 "Ships"
 
  #Privileges
  estate_nobles_court_of_zerat:0 "The Court Of Zerat"
