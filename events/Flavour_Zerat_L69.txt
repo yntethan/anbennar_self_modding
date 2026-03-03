@@ -1342,3 +1342,75 @@ country_event = { #Our Final Revenge
 		}
 	}
 }
+
+country_event = { #Wealth Of The Seas
+	id = flavour_zerat.12
+	title = flavour_zerat.12.t
+	desc = flavour_zerat.12.d
+	picture = DIPLOMACY_eventPicture
+
+	is_triggered_only = yes
+
+	trigger = { }
+
+	option = {
+		name = flavour_zerat.12.a
+		custom_tooltip = zerat_triple_capital_bonus_karassk_tt
+		5898 = { #Karassk
+			add_base_tax = 1
+			add_base_production = 3
+			add_base_manpower = 1
+		}
+		add_country_modifier = {
+			name = zerat_anzaran_security
+			duration = -1
+		}
+	}
+}
+
+country_event = { #The True Victor
+	id = flavour_zerat.13
+	title = flavour_zerat.13.t
+	desc = flavour_zerat.13.d
+	picture = DIPLOMACY_eventPicture
+
+	is_triggered_only = yes
+
+	trigger = { }
+
+	option = {
+		name = flavour_zerat.13.a
+		475 = {
+			cede_province = ROOT
+			add_core = ROOT
+			change_culture = ROOT
+			change_religion = ROOT
+			add_base_tax = -3
+			add_base_production = -3
+			add_base_manpower = -3
+		}
+		add_country_modifier = {
+			name = zerat_triumph_over_the_ancients
+			duration = -1
+		}
+	}
+}
+
+country_event = { #Our Final Purpose
+	id = flavour_zerat.14
+	title = flavour_zerat.14.t
+	desc = flavour_zerat.14.d
+	picture = DIPLOMACY_eventPicture
+
+	is_triggered_only = yes
+
+	trigger = { }
+
+	option = {
+		name = flavour_zerat.14.a
+		add_country_modifier = {
+			name = zerat_the_final_arbiter_mod
+			duration = -1
+		}
+	}
+}

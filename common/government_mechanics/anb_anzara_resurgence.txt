@@ -126,6 +126,12 @@ anzara_resurgence_mechanic = {
 					tooltip = zerat_button_trigger_tt
 					has_country_flag = zerat_zerat_button
 				}
+				custom_trigger_tooltip = {
+					tooltip = zerat_button_10_cd_tt
+					NOT = {
+						has_country_modifier = anzara_zerat_button_cd
+					}
+				}
 				if = {
 					limit = {
 						NOT = { has_country_flag = zerat_zerat_glory_unlocked }
@@ -200,11 +206,17 @@ anzara_resurgence_mechanic = {
 					custom_tooltip = zerat_conquest_goal_exp_tt
 				}
 				else = {
-					anzalkatsa_double_deity_effect = { duration = 3650 } #10 Years
+					if = {
+						limit = { mission_completed = zerat_the_eternal_cities }
+						anzalkatsa_double_deity_effect = { duration = 7300 } #20 Years
+					}
+					else = {
+						anzalkatsa_double_deity_effect = { duration = 3650 } #10 Years
+					}
 					add_prestige = 25
 				}
 			}
-			cooldown_years = 1
+			cooldown_years = 10
 		}
 
 		anzara_karassk_button = {
@@ -213,6 +225,12 @@ anzara_resurgence_mechanic = {
 				custom_trigger_tooltip = {
 					tooltip = zerat_button_trigger_tt
 					has_country_flag = zerat_karassk_button
+				}
+				custom_trigger_tooltip = {
+					tooltip = zerat_button_10_cd_tt
+					NOT = {
+						has_country_modifier = anzara_karassk_button_cd
+					}
 				}
 			}
 			effect = {
@@ -223,7 +241,13 @@ anzara_resurgence_mechanic = {
 					}
 				}
 				else = {
-					anzara_add_gov_power = { amount = -20 }
+					if = {
+						limit = { mission_completed = zerat_the_eternal_cities }
+						anzara_add_gov_power = { amount = -20 }
+					}
+					else = {
+						anzara_add_gov_power = { amount = -10 }
+					}
 					every_subject_country = { add_liberty_desire = 10 }
 					set_country_flag = zerat_karassk_anzara_tribute
 					country_event = {
@@ -231,7 +255,7 @@ anzara_resurgence_mechanic = {
 					}
 				}
 			}
-			cooldown_years = 0
+			cooldown_years = 10
 		}
 
 		anzara_shalazar_button = {
@@ -240,6 +264,12 @@ anzara_resurgence_mechanic = {
 				custom_trigger_tooltip = {
 					tooltip = zerat_button_trigger_tt
 					has_country_flag = zerat_shalazar_button
+				}
+				custom_trigger_tooltip = {
+					tooltip = zerat_button_25_cd_tt
+					NOT = {
+						has_country_modifier = anzara_shalazar_button_cd
+					}
 				}
 				if = {
 					limit = { NOT = { has_country_flag = zerat_shalazar_prestige_unlocked } }
@@ -291,9 +321,16 @@ anzara_resurgence_mechanic = {
 						duration = 9125 #25 years
 						hidden = yes
 					}
+					if = {
+						limit = { mission_completed = zerat_the_eternal_cities }
+						add_country_modifier = {
+							name = zerat_shalazar_prestige_gp_build
+							duration = 9125 #25 years
+						}
+					}
 				}
 			}
-			cooldown_years = 0
+			cooldown_years = 25
 		}
 	}
 }

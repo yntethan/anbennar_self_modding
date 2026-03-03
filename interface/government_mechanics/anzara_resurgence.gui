@@ -1,7 +1,7 @@
 guiTypes = {
 	windowType = { # Copied and adjusted from government_interaction_type
 		name = "anzara_gui"
-		size = { x = 247 y = 1 }
+		size = { x = 247 y = 100 }
 		moveable = 0
 
 		# bar and frame for the power type associated with this interaction (if it's unique to the interaction - if not, these will be hidden)
@@ -10,8 +10,8 @@ guiTypes = {
 			spriteType = "GFX_anzara_resurgence_bar"
 			#Orientation = "CENTER_UP"
 			position = {
-				x = 30 # ~300 - width (247)/2
-				y = -8 #subtract pixels occupied by dummy interactions (13) and add 5 for fun
+				x = 30 
+				y = -20 
 			}
 		}
 
@@ -23,30 +23,16 @@ guiTypes = {
 			alwaystransparent = yes
 		}
 	}
-	# 58,23####
-	# 134,37####
-	# 236,23####
-
-	# 15,9
-	# 91,23
-	# 193,9
 	windowType = {
 		name = "anzara_zerat_button"
-		size = {
-			x = 110	# = button width (70) + left offset (15) + background offset (25)
-			y = 105	# = button height (105) + ->the largest top<- offset (9)
-		}
-		#position x starts at 20
+		size = { x = 0 y = -300 }
 		moveable = 0
 
 		# Interaction button, graphics replaced from the interaction icon specification
 		guiButtonType = {
 			name = "government_interaction_button"
 			quadTextureSprite = "GFX_anzara_zerat_button"
-			position = {
-				x = 24 # left offset (15) + background offset (25) - 20!
-				y = 0
-			}
+			position = { x = 0 y = -300 }
 			buttonFont = "vic_18"
 			clicksound = back_click
 		}
@@ -60,20 +46,14 @@ guiTypes = {
 	}
 	windowType = {
 		name = "anzara_karassk_button"
-		size = {
-			x = 102	# = button width (96) + left offset (6)
-			y = 105	# = button height (105) + ->the largest top<- offset (9)
-		}
+		size = { x = 0 y = -300 }
 		moveable = 0
 
 		# Interaction button, graphics replaced from the interaction icon specification
 		guiButtonType = {
 			name = "government_interaction_button"
 			quadTextureSprite = "GFX_anzara_karassk_button"
-			position = {
-				x = 5 #left space (6)
-				y = 14
-			}
+			position = { x = 0 y = -300 }
 			buttonFont = "vic_18"
 			clicksound = back_click
 		}
@@ -87,17 +67,14 @@ guiTypes = {
 	}
 	windowType = {
 		name = "anzara_shalazar_button"
-		size = {
-			x = 76	# = button width (70) + left offset (6)
-			y = 105	# = button height (105) + ->the largest top<- offset (9)
-		}
+		size = { x = 0 y = -300 }
 		moveable = 0
 
 		# Interaction button, graphics replaced from the interaction icon specification
 		guiButtonType = {
 			name = "government_interaction_button"
 			quadTextureSprite = "GFX_anzara_shalazar_button"
-			position = { x = 5 y = 0 }
+			position = { x = 0 y = -300 }
 			buttonFont = "vic_18"
 			clicksound = back_click
 		}

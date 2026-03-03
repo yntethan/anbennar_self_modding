@@ -168,6 +168,15 @@
  flavour_zerat.11.t:0 "Our Final Revenge"
  flavour_zerat.11.d:0 "This is my swamp"
  flavour_zerat.11.a:0 "Its all lizard now"
+ flavour_zerat.12.t:0 "The Wealth of the South"
+ flavour_zerat.12.d:0 "The Mogger of Taneyas"
+ flavour_zerat.12.a:0 "Mog"
+ flavour_zerat.13.t:0 "The True Victor"
+ flavour_zerat.13.d:0 "Mogged No More
+ flavour_zerat.13.a:0 "One Step Closer"
+ flavour_zerat.14.t:0 "Our Final Purpose"
+ flavour_zerat.14.d:0 "Final Empire is here"
+ flavour_zerat.14.a:0 "Anzaras purpose is complete"
 
 
  flavour_zerat.1010.t:0 "The Inevitable Decline"
@@ -212,6 +221,8 @@
  estate_nobles_court_of_zerat_desc:0 "Placeholder"
  estate_nobles_noble_adventurers:0 "Noble Adventurers"
  estate_nobles_noble_adventurers_desc:0 "Placeholder"
+ estate_nobles_mastery_of_the_jungles:0 "Mastery of the Jungles"
+ estate_nobles_mastery_of_the_jungles_desc:0 "Placeholder"
 
 
  #Tooltip
@@ -259,6 +270,12 @@
  zerat_make_anzaran_march_tt:0 "A Subject fullfilling the requirements becomes our §YAnzaran March§!\nUp to §Y5§! random Jungle provinces owned by them gains a §YManufactory§!"
  zerat_across_the_plains_tt:0 "If we have a Level §Y4§! Diplomatic or Military Advisor, respectively gain §G100§!£dip£ or £mil£"
  zerat_the_noble_adventurers_tt:0 "Unlock the §yNoble Adventurers§! Privilege, which gives:"
+ zerat_unlock_mastery_of_jungles_tt:0 "Double the bonus for having your capital in §YZerat§!\n\nUnlock the §YMastery of the Jungles§! Noble Privilege, which gives:"
+ zerat_mastery_of_jungle_granted_tt:0 "Grants §G-15%§! Development Cost in §YJungle§! Provinces"
+ zerat_mastery_of_jungle_revoked_tt:0 "Removes §G-15%§! Development Cost in §YJungle§! Provinces"
+ zerat_the_eternal_cities_tt:0 "§GUpgrade§! all of our Government Interactions\n  §YZerat's Glory§! duration will be §GDoubled§!\n  §YKarassk's Control§! will now only cost §GHalf§! the §YHegemony§!\n  §YShalazar's Prestige§! will now grant §G-50%§! Great Project Construction Time\n\nDouble the bonus for having your capital in §YShalazar§!"
+ zerat_triple_capital_bonus_karassk_tt:0 "Double the bonus for having your capital in §YKarassk§!"
+ zerat_anzara_march_mengi_wealth_tt:0 "Henceforth, our §YAnzaran Marches§! will gain the following modifier:"
 
  #Gov Mechanic
  ability_anzara_resurgence_mechanic:0 "§YAnzara Resurgence§!"
@@ -273,6 +290,8 @@
  anzara_zerat_button:0 "§YZerat's [anzara_zerat_button]§!"
  anzara_karassk_button:0 "§YKarassk's [anzara_karassk_button]§!"
  anzara_shalazar_button:0 "§YShalazar's [anzara_shalazar_button]§!"
+ zerat_button_10_cd_tt:0 "Has not used this Interaction in the last §Y10§! years"
+ zerat_button_25_cd_tt:0 "Has not used this Interaction in the last §Y25§! years"
  
 
  #Modifiers
@@ -333,6 +352,13 @@
  zerat_regimental_camp:0 "Ashhana Training Center"
  zerat_conscription_center:0 "Ashhana Training Center""
  zerat_soldiers_household:0 "Ashhana State House"
+ zerat_the_wealth_of_seas:0 "The Wealth of the Seas"
+ zerat_mastery_of_jungle:0 "Mastery of the Jungles"
+ zerat_shalazar_prestige_gp_build:0 "Shalazar's Prestige"
+ zerat_anzaran_security:0 "Anzaran Security"
+ zerat_the_wealth_of_the_mengi:0 "Zerat the Wealth of the Mengi"
+ zerat_defiled_tomb:0 "The Defiled Tomb"
+ zerat_the_final_arbiter_mod:0 "The Final Arbiter"
 
  #Etc
  ANZARA:0 "Anzara"

@@ -5947,6 +5947,12 @@ anzara_march = {
 	modifier_subject = {
 		modifier = anzara_march_modifier
 	}
+	modifier_subject = {
+		modifier = zerat_the_wealth_of_the_mengi
+		trigger = {
+			overlord = { mission_completed = zerat_the_rival_of_the_future }
+		}
+	}
 
 	overlord_opinion_modifier = is_vassal
 	subject_opinion_modifier = is_vassal

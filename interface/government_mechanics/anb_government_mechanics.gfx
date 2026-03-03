@@ -29,6 +29,16 @@ spriteTypes = {
 		texturefile = "gfx/interface/government_mechanics/zerat/zerat_gold_border.dds"
 		transparencecheck = yes
 	}
+	spriteType = {
+		name = "GFX_anzara_gem_gray"
+		texturefile = "gfx/interface/government_mechanics/zerat/zerat_gem_gray.dds"
+		transparencecheck = yes
+	}
+	spriteType = {
+		name = "GFX_anzara_gem_green"
+		texturefile = "gfx/interface/government_mechanics/zerat/zerat_gem_green.dds"
+		transparencecheck = yes
+	}
 
 	progressbartype = {
 		name = "GFX_anzara_resurgence_bar"

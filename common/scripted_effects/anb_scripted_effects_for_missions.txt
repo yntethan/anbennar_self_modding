@@ -21572,11 +21572,14 @@ anzara_make_subject = {
 anzara_triplet_capital_effect = {
 	if = {
 		limit = { capital = 5921 } #Zerat
-		remove_province_modifier = zerat_zerat_capital_mod_1
-		5921 = {	
-			add_province_modifier = {
-				name = zerat_zerat_capital_mod_2
-				duration = -1
+		if = {
+			limit = { mission_completed = zerat_the_rivals_of_the_jungles }
+			remove_province_modifier = zerat_zerat_capital_mod_1
+			5921 = {	
+				add_province_modifier = {
+					name = zerat_zerat_capital_mod_2
+					duration = -1
+				}
 			}
 		}
 		katala_raz_region = {
@@ -21589,11 +21592,14 @@ anzara_triplet_capital_effect = {
 	}
 	else_if = {
 		limit = { capital = 5898 } #Karassk
-		remove_province_modifier = zerat_karassk_capital_mod_1
-		5898 = {	
-			add_province_modifier = {
-				name = zerat_karassk_capital_mod_2
-				duration = -1
+		if = {
+			limit = { mission_completed = zerat_the_rivals_of_the_seas }
+			remove_province_modifier = zerat_karassk_capital_mod_1
+			5898 = {	
+				add_province_modifier = {
+					name = zerat_karassk_capital_mod_2
+					duration = -1
+				}
 			}
 		}
 		throden_gokad_region = {
@@ -21606,11 +21612,14 @@ anzara_triplet_capital_effect = {
 	}
 	else_if = {
 		limit = { capital = 5650 } #Shalazar
-		remove_province_modifier = zerat_shalazar_capital_mod_1
-		5650 = {	
-			add_province_modifier = {
-				name = zerat_shalazar_capital_mod_2
-				duration = -1
+		if = {
+			limit = { mission_completed = zerat_the_eternal_cities }
+			remove_province_modifier = zerat_shalazar_capital_mod_1
+			5650 = {	
+				add_province_modifier = {
+					name = zerat_shalazar_capital_mod_2
+					duration = -1
+				}
 			}
 		}
 		odu_kherass_region = {

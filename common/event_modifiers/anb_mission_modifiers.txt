@@ -41922,3 +41922,40 @@ zerat_conscription_center = {
 zerat_soldiers_household = { 
 	local_manpower = 1.5
 }
+
+zerat_the_wealth_of_seas = {
+	naval_morale = 0.1
+	trade_steering = 0.33
+}
+
+zerat_mastery_of_jungle = {
+	local_development_cost = -0.15
+}
+
+zerat_shalazar_prestige_gp_build = {
+	great_project_upgrade_time = -0.5
+}
+
+zerat_anzaran_security = {
+	trade_efficiency = 0.1
+}
+
+zerat_the_wealth_of_the_mengi = {
+	global_manpower_modifier = 0.1
+}
+
+zerat_defiled_tomb = {
+	local_monthly_devastation = 5
+}
+
+zerat_triumph_over_the_ancients =  {
+	army_tradition_decay = -0.1
+}
+
+zerat_the_final_arbiter_mod = {
+	discipline = 0.05
+}
+
+anzara_zerat_button_cd = {}
+anzara_karassk_button_cd = {}
+anzara_shalazar_button_cd = {}
