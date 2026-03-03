@@ -1219,7 +1219,7 @@ zerat_3 = {
 						NOT = { alliance_with = L95 } #Rayaz
 					}
 					has_spy_network_in = {
-						who = L95 #Rayaz
+						who = L96 #Asarta
 						value = 25
 					}
 				}

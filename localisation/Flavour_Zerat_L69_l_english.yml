@@ -224,7 +224,7 @@
 
  #Tooltip
  zerat_brother_war_ended_tt:0 "§YAsarta§! has failed their invasion or a certain §YBetrayal§! has happened"
- zerat_rayaz_alliance_spy_tt:0 "If §YRayaz§! and §YAsarta§! are allied to each other, we need to have a §Y25%§! Spy Network on them"
+ zerat_rayaz_alliance_spy_tt:0 "If §YRayaz§! and §YAsarta§! are allied to each other, we need to have a §Y25%§! Spy Network on §YAsarta§!"
  zerat_rayaz_alliance_break_tt:0 "If §YRayaz§! and §YAsarta§! are still allied to each other:"
  zerat_last_wind_tt:0 "We need to secure our city of §YZerat§! within the next §Y3§! Years, otherwise our §RWind Will Die§!"
  zerat_rayaz_claims_tt:0 "Gain §YPermnanet Claims§! on all of §YRayaz's§! starting provinces"
@@ -232,7 +232,7 @@
  anzara_mechanic_unlocked_tt:0 "Unlock the §YAnzara Resurgence§! Government Mechanic"
  zerat_unlock_court_of_zerat_privilege_tt:0 "Unlock The §YCourt of Zerat§! privilege which gives:"
  zerat_inherit_vassal_if_exist_tt:0 "If §YKatsanada§! and §YAskha§! are still our vassals, we will §YInherit§! them. Otherwise gain §G150§!£adm£ for each of them."
- zerat_owns_core_tt:0 "All of our"
+ zerat_owns_core_tt:0 "All of our cores are owned by us or our non tributary subjects"
  zerat_loyalty_rewarded_tt:0 "All of our vassal's province we inherited, will also gain:"
  zerat_consolidate_the_manors_1_tt:0 "If we have NOT revoked the §YScaleguard Minor House§! privilege:"
  zerat_consolidate_the_manors_2_tt:0 "If we still have the privilege:"
