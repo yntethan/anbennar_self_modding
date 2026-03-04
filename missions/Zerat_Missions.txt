@@ -1164,7 +1164,7 @@ zerat_3 = {
 		position = 1
 		provinces_to_highlight = {  } 
 
-		trigger = {  
+		trigger = {
 			army_size_percentage = 0.75
 			estate_loyalty = {
 				estate = estate_nobles

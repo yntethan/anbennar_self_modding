@@ -273,11 +273,14 @@
  zerat_the_eternal_cities_tt:0 "§GUpgrade§! all of our Government Interactions\n  §YZerat's Glory§! duration will be §GDoubled§!\n  §YKarassk's Control§! will now only cost §GHalf§! the §YHegemony§!\n  §YShalazar's Prestige§! will now grant §G-50%§! Great Project Construction Time\n\nDouble the bonus for having your capital in §YShalazar§!"
  zerat_triple_capital_bonus_karassk_tt:0 "Double the bonus for having your capital in §YKarassk§!"
  zerat_anzara_march_mengi_wealth_tt:0 "Henceforth, our §YAnzaran Marches§! will gain the following modifier:"
+ zerat_vassal_rebellion_tt:0 "All of our §YVassals§! will §RRebel§!"
+ zerat_disloyal_rebellion_tt:0 "All of our §YDisloyal Vassals§! will §RRebel§!"
 
  #Gov Mechanic
  ability_anzara_resurgence_mechanic:0 "§YAnzara Resurgence§!"
+ anzara_resurgence_mechanic:0 "Anzara Resurgence"
  anzara_power:0 "[anzara_power_name]"
- anzara_power_desc:0 "[anzara_resurgence_explanation]\n\n§Y[anzara_power_name]§! is §GGained§! and §RLost§! from the following:\n§G+0.1§!/§R-0.1§! from owning/not owning the cities of §YAnzara§! §g(Zerat[anzara_zerat_city_check], Karassk[anzara_karassk_city_check], Shalazar[anzara_shalazar_city_check])§!\n§R-0.01§! for every point of §Y[Root.GetNobilityName] Estate Influence £estate_influence£§! §g(Last month we lost §R[anzara_influence_lost_check]§!)§!\n[anzara_hegemony_gain_check]"
+ anzara_power_desc:0 "[anzara_resurgence_explanation]\n\n§Y[anzara_power_name]§! is §GGained§! and §RLost§! from the following:\n§G+0.03§!/§R-0.03§! from owning/not owning the cities of §YAnzara§! §g(£[anzara_zerat_city_check]£Zerat, £[anzara_karassk_city_check]£Karassk, £[anzara_shalazar_city_check]£Shalazar)§!\n§R-0.01§! for every point of §Y[Root.GetNobilityName] Estate Influence£estate_influence£§! if they are §YDisloyal§! §g(Last month we lost §R[anzara_influence_lost_check]§!)§!\n[anzara_hegemony_gain_check]"
  anzara_resurgence_desc:0 "§YResurgence§! represents how well we are at reclaiming our lost core lands"
  anzara_hegemony_desc:0 "§YHegemony§! represents how well we are at projecting our power across our vassals"
  anzara_resurgence_effect_desc:0 "At Minimum Power, §Y[anzara_power_name]§! gives:\n§R-10.0%§! Land Morale"

@@ -15,23 +15,39 @@ country_event = {
 	}
 
 	immediate = {
-		export_estate_influence_to_var = {
-			estate = estate_nobles
-			var = zerat_noble_influence
+		if = {
+			limit = {
+				NOT = { 
+					estate_loyalty = {
+						estate = estate_nobles
+						loyalty = 50
+					}
+				}
+			}
+			export_estate_influence_to_var = {
+				estate = estate_nobles
+				var = zerat_noble_influence
+			}
+			multiply_variable = { #Every Point Of Noble Influence Reduces 0.01 Gov Power
+				which = zerat_noble_influence
+				value = 0.01
+			}
+			set_variable = { #Used For TT
+				which = zerat_resurgence_influence_lost
+				which = zerat_noble_influence
+			}
+			gov_power_var_effect_granular = { #Reduce Gov Power
+				mechanic = anzara_resurgence_mechanic
+				power = anzara_power
+				var = zerat_noble_influence
+				sign = -
+			}
 		}
-		multiply_variable = { #Every Point Of Noble Influence Reduces 0.01 Gov Power
-			which = zerat_noble_influence
-			value = 0.01
-		}
-		set_variable = { #Used For TT
-			which = zerat_resurgence_influence_lost
-			which = zerat_noble_influence
-		}
-		gov_power_var_effect_granular = { #Reduce Gov Power
-			mechanic = anzara_resurgence_mechanic
-			power = anzara_power
-			var = zerat_noble_influence
-			sign = -
+		else = {
+			set_variable = { #Used For TT
+				which = zerat_resurgence_influence_lost
+				value = 0
+			}
 		}
 		if = {
 			limit = { has_country_flag = anzara_hegemony }
@@ -142,11 +158,19 @@ country_event = { #The Inevitable Decline
 	trigger = {
 		NOT = {
 			has_country_modifier = zerat_decline_cd
+			has_country_flag = zerat_ongoing_decline
+		}
+	}
+
+	immediate = {
+		hidden_effect = {
+			set_country_flag = zerat_ongoing_decline
 		}
 	}
 
 	option = {
 		name = flavour_zerat.1010.a
+		custom_tooltip = zerat_vassal_rebellion_tt
 		random_subject_country = {
 			save_event_target_as = zerat_vassal_rebel_leader
 		}
@@ -309,6 +333,10 @@ country_event = { #Once Again
 			hidden = yes
 		}
 	}
+
+	after = {
+		clr_country_flag = zerat_ongoing_decline
+	}
 }
 
 country_event = { #Once Again
@@ -323,8 +351,19 @@ country_event = { #Once Again
 		NOT = { has_country_modifier = zerat_no_hegemony_decline }
 	}
 
+	immediate = {
+		hidden_effect = {
+			add_country_modifier = {
+				name = zerat_no_hegemony_decline
+				duration = 7300 #20 years
+				hidden = yes
+			}
+		}
+	}
+
 	option = {
 		name = flavour_zerat.1013.a
+		custom_tooltip = zerat_disloyal_rebellion_tt
 		random_subject_country = {
 			limit = { liberty_desire = 50 }
 			save_event_target_as = zerat_vassal_rebel_leader
@@ -344,11 +383,6 @@ country_event = { #Once Again
 		}
 		anzara_add_gov_power = { amount = 20 }
 		custom_tooltip = zerat_no_hegemony_decline_tt
-		add_country_modifier = {
-			name = zerat_no_hegemony_decline
-			duration = 7300 #20 years
-			hidden = yes
-		}
 	}
 }
 

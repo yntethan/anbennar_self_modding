@@ -22554,14 +22554,14 @@ defined_text = {
 	random = no
 
 	text = {
-		localisation_key = "£yes£"
+		localisation_key = "yes"
 		trigger = {
 			owns = 5921 #Zerat
 		}
 	}
 
 	text = {
-		localisation_key = "£no£"
+		localisation_key = "no"
 		trigger = {
 			NOT = { owns = 5921 } #Zerat 
 		}
@@ -22573,14 +22573,14 @@ defined_text = {
 	random = no
 
 	text = {
-		localisation_key = "£yes£"
+		localisation_key = "yes"
 		trigger = {
 			owns = 5898 #Karassk
 		}
 	}
 
 	text = {
-		localisation_key = "£no£"
+		localisation_key = "no"
 		trigger = {
 			NOT = { owns = 5898 } #Karassk
 		}
@@ -22592,14 +22592,14 @@ defined_text = {
 	random = no
 
 	text = {
-		localisation_key = "£yes£"
+		localisation_key = "yes"
 		trigger = {
 			owns = 5650 #Shalazar
 		}
 	}
 
 	text = {
-		localisation_key = "£no£"
+		localisation_key = "no"
 		trigger = {
 			NOT = { owns = 5650 } #Shalazar 
 		}
@@ -22626,7 +22626,7 @@ defined_text = {
 		trigger = {
 			check_variable = {
 				which = zerat_resurgence_influence_lost
-				value = 1
+				value = 0.01
 			}
 		}
 	}

@@ -20,7 +20,7 @@ anzara_resurgence_mechanic = {
 					owns = 5921 #Zerat
 				}
 				modifier = {
-					monthly_anzara_power = 0.1
+					monthly_anzara_power = 0.03
 				}
 			}
 			range_modifier = {
@@ -28,7 +28,7 @@ anzara_resurgence_mechanic = {
 					NOT = { owns = 5921 } #Zerat 
 				}
 				modifier = {
-					monthly_anzara_power = -0.1
+					monthly_anzara_power = -0.03
 				}
 			}
 			range_modifier = {
@@ -36,7 +36,7 @@ anzara_resurgence_mechanic = {
 					owns = 5650 #Shalazar
 				}
 				modifier = {
-					monthly_anzara_power = 0.1
+					monthly_anzara_power = 0.03
 				}
 			}
 			range_modifier = {
@@ -44,7 +44,7 @@ anzara_resurgence_mechanic = {
 					NOT = { owns = 5650 } #Shalazar 
 				}
 				modifier = {
-					monthly_anzara_power = -0.1
+					monthly_anzara_power = -0.03
 				}
 			}
 			range_modifier = {
@@ -52,7 +52,7 @@ anzara_resurgence_mechanic = {
 					owns = 5898 #Karassk
 				}
 				modifier = {
-					monthly_anzara_power = 0.1
+					monthly_anzara_power = 0.03
 				}
 			}
 			range_modifier = {
@@ -60,7 +60,7 @@ anzara_resurgence_mechanic = {
 					NOT = { owns = 5898 } #Karassk
 				}
 				modifier = {
-					monthly_anzara_power = -0.1
+					monthly_anzara_power = -0.03
 				}
 			}
 
