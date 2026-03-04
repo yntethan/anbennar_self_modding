@@ -1,4 +1,4 @@
-#Designed and coded by: Pivert08
+#Designed by: Susurrus, coded and written by: Pivert08
 
 kooras_1 = {
 	slot = 1

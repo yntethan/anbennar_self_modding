@@ -308,6 +308,22 @@ missions_AYN = {
     }
 }
 
+missions_kooras = {
+    reason = {
+        tooltip_desc = "missions_kooras_desc"
+        tooltip_reason = ""
+        weight = 10
+        trigger = { 
+            OR = {
+                tag = G44
+			    tag = U29
+			    tag = G03
+			    tag = U28
+            }
+        }
+    }
+}
+
 ##############
 # Unique MTs #
 ##############
