@@ -22607,10 +22607,10 @@ defined_text = {
 }
 
 defined_text = {
-	name = anzara_power_effect_desc_check
+	name = anzara_resurgence_gain_desc_check
 	
 	text = {
-		localisation_key = anzara_resurgence_effect_desc
+		localisation_key = anzara_resurgence_gain_desc
 		trigger = {
 			has_country_flag = anzara_resurgence
 		}
