@@ -444,7 +444,7 @@ kooras_3 = {
 				}
 			}
 			add_country_modifier = {
-				name = kooras_favour_bonus
+				name = kooras_favor_bonus
 				duration = 7300
 			}
 		}

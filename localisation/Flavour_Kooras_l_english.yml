@@ -133,7 +133,8 @@
  law_of_change:0 "Law of Change"
  law_of_change_desc:0 "TODO"
  mechanic_kooras_native_building_conversion_yes:0 "Upon reforming out of §YNative§! government, certain §YNative§! buildings will be converted to a §YSettled§! equivalent:\n§YGreat Trails§! become §YBarracks§!\n§YThree Sister Fields§! and §YStorehouses§! become §YWorkshops§!\nThis will cost §R1§! government reform progress per building."
-
+ kooras_federation:0 "Kooras Federation"
+ kooras_federation_desc:0 "TODO"
  #Tooltips
 
  kooras_settling_buff_tt:0 "From now on, settling provinces will grant them '§YReclaimed City§!' for §Y50§! years:\nLocal Development Cost: §G-10%§!\nLocal Tax Modifier: §G+10%§!\nLocal Development Modifier: §G+10%§!"
