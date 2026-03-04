@@ -400,6 +400,10 @@ kooras_3 = {
 					vassalize = PREV
 				}
 			}
+			add_country_modifier_for_age = {
+				name = kooras_federation_member
+				age = age_of_discovery
+			}
 			every_known_country = {
 				limit = {
 					primary_culture = kooras
@@ -474,7 +478,7 @@ kooras_3 = {
 					}
 				}
 			}
-			all_owned_provinces = {
+			all_owned_province = {
 				OR = {
 					NOT = {
 						culture = kooras
