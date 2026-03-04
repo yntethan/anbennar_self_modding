@@ -809,7 +809,10 @@ defined_text = {
 	text = {
 		localisation_key = artifice_invention_prefabricated_city_constructors
 		trigger = {
-			culture_group = gnomish
+			OR = {
+				culture_group = gnomish
+				has_country_flag = kooras_unlock_racial_inventions
+			}
 		}
 	}
 
@@ -935,7 +938,10 @@ defined_text = {
 	text = {
 		localisation_key = artifice_invention_soarwing_grafts
 		trigger = {
-			culture_group = kobold
+			OR = {
+				culture_group = kobold
+				has_country_flag = kooras_unlock_racial_inventions
+			}
 		}
 	}
 
@@ -1172,7 +1178,10 @@ defined_text = {
 	text = {
 		localisation_key = artifice_invention_scrap_mechs
 		trigger = {
-			has_country_modifier = goblin_military
+			OR = {
+				has_country_modifier = goblin_military
+				has_country_flag = kooras_unlock_racial_inventions
+			}
 		}
 	}
 }

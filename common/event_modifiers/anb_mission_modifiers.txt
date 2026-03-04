@@ -41684,5 +41684,21 @@ kooras_city_along_the_rivers = {
 	local_development_cost = -0.2
 }
 kooras_water_arts = {
-	institution_growth = 1
+	institution_growth = 10
+}
+kooras_federation_member = {
+	tribal_development_growth = 0.2
+	reform_progress_growth = 0.2
+}
+kooras_favor_bonus = {
+	monthly_favor_modifier = 0.25
+}
+kooras_integration_bonus = {
+	diplomatic_annexation_cost = -0.2
+}
+kooras_capital = {
+	local_development_cost = -0.1
+	trade_goods_size_modifier = 0.1
+	local_manpower_modifier = 0.2
+	local_tax_modifier = 0.2
 }

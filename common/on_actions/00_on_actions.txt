@@ -16737,6 +16737,23 @@ on_province_owner_change = {
 		}
 		set_province_flag = kooras_already_got_reclaimed_city
 	}
+	if = {
+		limit = {
+			owner = {
+				has_country_flag = kooras_feudalism_on_settling
+				government = native
+			}
+			culture = kooras
+		}
+		owner = {
+			capital_scope = {
+				add_institution_embracement = {
+    				which = feudalism
+    				value = 10
+				}
+			}
+		}
+	}
 
 	umbral_fog_update = yes
 	

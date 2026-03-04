@@ -6194,7 +6194,10 @@ artifice_invention_scrap_mechs = {
 	influence = 0 #artificer privileges must never affect influence due to the fact influence affects points
 	is_valid = {
 		has_country_flag = unlocked_artifice_invention_scrap_mechs
-		has_country_modifier = goblin_military
+		OR = {
+			has_country_modifier = goblin_military
+			has_country_flag = kooras_unlock_racial_inventions
+		}
 		OR = {
 			ai = yes
 			has_estate_privilege = artifice_invention_scrap_mechs
@@ -6203,7 +6206,10 @@ artifice_invention_scrap_mechs = {
 	can_select = {
         ai = yes
 		artifice_has_points_10 = yes
-		has_country_modifier = goblin_military
+		OR = {
+			has_country_modifier = goblin_military
+			has_country_flag = kooras_unlock_racial_inventions
+		}
 	}
 	can_revoke = {
 		hidden_trigger = {
@@ -8078,7 +8084,10 @@ artifice_invention_soarwing_grafts = {
 	influence = 0 #artificer privileges must never affect influence due to the fact influence affects points
 	is_valid = {
 		has_country_flag = unlocked_artifice_invention_soarwing_grafts
-		culture_group = kobold
+		OR = {
+			culture_group = kobold
+			has_country_flag = kooras_unlock_racial_inventions
+		}
 		OR = {
 			ai = yes
 			has_estate_privilege = artifice_invention_soarwing_grafts
@@ -8087,7 +8096,10 @@ artifice_invention_soarwing_grafts = {
 	can_select = {
         ai = yes
 		artifice_has_points_20 = yes
-		culture_group = kobold
+		OR = {
+			culture_group = kobold
+			has_country_flag = kooras_unlock_racial_inventions
+		}
 	}
 	can_revoke = {
 		hidden_trigger = {
@@ -8267,7 +8279,10 @@ artifice_invention_prefabricated_city_constructors = {
 	influence = 0 #artificer privileges must never affect influence due to the fact influence affects points
 	is_valid = {
 		has_country_flag = unlocked_artifice_invention_prefabricated_city_constructors
-		culture_group = gnomish
+		OR = {
+			culture_group = gnomish
+			has_country_flag = kooras_unlock_racial_inventions
+		}
 		OR = {
 			ai = yes
 			has_estate_privilege = artifice_invention_prefabricated_city_constructors
@@ -8276,7 +8291,10 @@ artifice_invention_prefabricated_city_constructors = {
 	can_select = {
         ai = yes
 		artifice_has_points_20 = yes
-		culture_group = gnomish
+		OR = {
+			culture_group = gnomish
+			has_country_flag = kooras_unlock_racial_inventions
+		}
 	}
 	can_revoke = {
 		hidden_trigger = {

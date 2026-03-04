@@ -99,10 +99,19 @@
  kooras_events.5.d:0 "TODO"
  kooras_events.5.a:0 "TODO"
 
+ kooras_events.6.t:0 "Learning from the Smallfolk"
+ kooras_events.6.d:0 "TODO"
+ kooras_events.6.a:0 "TODO"
+
+ kooras_events.7.t:0 "Building a Unified Society"
+ kooras_events.7.d:0 "TODO"
+ kooras_events.7.a:0 "TODO"
+
  #Decisions
 
  kooras_settle_across_the_waterworld_title:0 "Settle Across the Waterwold"
  kooras_settle_across_the_waterworld_desc:0 "TODO"
+
  #Modifiers
 
  kooras_resettling_ancestral_homes:0 "Resettling Ancestral Homes"
@@ -114,6 +123,10 @@
  kooras_free_palisade:0 "TODO Free Palisade"
  kooras_city_along_the_rivers:0 "City Along the Rivers"
  kooras_water_arts:0 "TODO Water-Arts"
+ kooras_federation_member:0 "TODO Federation Member"
+ kooras_favor_bonus:0 "TODO Favor Bonus"
+ kooras_integration_bonus:0 "TODO Integration Bonus"
+ kooras_capital:0 "Kooras Capital"
 
  #Goverment Reforms
 
@@ -129,6 +142,7 @@
  kooras_free_palisade_tt:0 "This modifier will disappear once we §Ysettle§!."
  kooras_the_water_arts_tt:0 "The duration of these modifiers is extended by §Y1§! year every time we §Ysettle§! tribal development in the province, but will not grant §Yinstitution progress§! to any institution after the §YRenaissance§!."
  kooras_settle_across_the_waterworld_tt:0 "Unlocks '§YSettle Across the Waterworld§! decisions, which grants the ability to add far-away §Yisland§! provinces to your §Ytribal land§!."
+ kooras_unlock_racial_inventions_tt:0 "We will unlock three racial §YArtifice Inventions§! from our small friends: §YSoarwing Grafts§! from the kobolds, §YScrap Mechs§! from the goblins, and §YPrefabricated City Constructors§! from the gnomes."
 
  #Estate Privileges
 

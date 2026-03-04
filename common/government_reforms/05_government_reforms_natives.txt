@@ -1000,3 +1000,27 @@ law_of_change = {
 		factor = 100
 	}
 }
+
+kooras_federation = {
+	icon = "native_settle_down_reform"
+	lock_level_when_selected = yes
+	fixed_rank = 0
+	potential = {
+		mission_completed = kooras_proclaim_the_federation
+	}
+	trigger = {
+		mission_completed = kooras_proclaim_the_federation
+	}
+	modifiers = {
+		reform_progress_growth = 0.2
+		tribal_development_growth = 0.2
+	}
+	conditional = {
+		allow = { has_dlc = "Conquest of Paradise" }
+		allow_migration = no
+		custom_attributes = {
+			enable_settled_mechanics = yes
+			enable_tribal_grazing = no
+		}
+	}
+}

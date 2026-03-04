@@ -315,11 +315,25 @@ kooras_2 = {
 		}
 
 		trigger = {
-	
+			is_lacking_institutions = no
+			calc_true_if = {
+				all_owned_province = {
+					development = 30
+					num_of_buildings_in_province = 5
+					OR = {
+						has_gnomish_minority_trigger = yes
+						has_goblin_minority_trigger = yes
+						has_kobold_minority_trigger = yes
+					}
+				}
+				value = 5
+			}
 		}
 
-		effect = { 
-
+		effect = {
+			country_event = {
+				id = kooras_events.6
+			}
 		}
 	}
 }
@@ -347,11 +361,54 @@ kooras_3 = {
 		}
 
 		trigger = {
-			
+			all_known_country = {
+				OR = {
+					NOT = {
+						primary_culture = kooras
+					}
+					AND = {
+						alliance_with = ROOT
+						has_opinion = {
+							who = ROOT
+							value = 150
+						}
+						trust = {
+							who = ROOT
+							value = 65
+						}
+					}
+					is_subject_of = ROOT
+				}
+			}
 		}
 
 		effect = { 
-
+			every_known_country = {
+				limit = {
+					primary_culture = kooras
+					alliance_with = ROOT
+					has_opinion = {
+						who = ROOT
+						value = 150
+					}
+					trust = {
+						who = ROOT
+						value = 65
+					}
+				}
+				ROOT = {
+					vassalize = PREV
+				}
+			}
+			every_known_country = {
+				limit = {
+					primary_culture = kooras
+				}
+				add_country_modifier_for_age = {
+					name = kooras_federation_member
+					age = age_of_discovery
+				}
+			}
 		}
 	}
 
@@ -363,11 +420,29 @@ kooras_3 = {
 		}
 
 		trigger = {
-	
+			all_subject_country = {
+				NOT = {
+					liberty_desire = 50
+				}
+				has_100_opinion_improved_relation = yes
+			}
+			diplomatic_reputation = 2
 		}
 
 		effect = { 
-
+			every_subject_country = {
+				limit = {
+					primary_culture = kooras
+				}
+				add_historical_friend = ROOT
+				ROOT = {
+					add_historical_friend = PREV
+				}
+			}
+			add_country_modifier = {
+				name = kooras_favour_bonus
+				duration = 7300
+			}
 		}
 	}
 
@@ -380,11 +455,45 @@ kooras_3 = {
 		}
 
 		trigger = {
-	
+			OR = {
+				AND = {
+					government_rank = 3
+					government_reform_progress = 100
+				}
+				government_rank = 4
+			}
+			adm_tech = 3
+			all_known_country = {
+				OR = {
+					NOT = {
+						primary_culture = kooras
+					}
+					trust = {
+						who = ROOT
+						value = 80
+					}
+				}
+			}
+			all_owned_provinces = {
+				OR = {
+					NOT = {
+						culture = kooras
+					}
+					NOT = {
+						unrest = 1
+					}
+				}
+			}
 		}
 
 		effect = { 
-
+			country_event = {
+				id = kooras_events.7
+			}
+			add_country_modifier_for_age = {
+				name = kooras_integration_bonus
+				age = age_of_discovery
+			}
 		}
 	}
 

@@ -2057,6 +2057,7 @@ native = {
 				settlers_of_effelai
 				yenbenmirra_cultivate_the_lowland
 				ardimyan_unified_agriculture
+				kooras_federation
 			}
 		}
 

@@ -5033,7 +5033,10 @@ custom_button = {
 		}
 		else_if = {
 			limit = {
-				culture_group = gnomish
+				OR = {
+					culture_group = gnomish
+					has_country_flag = kooras_unlock_racial_inventions
+				}
 			}
 			if = {
 				limit = {
@@ -5599,6 +5602,7 @@ custom_button = {
 			culture = pyreclaw_gnoll
 			culture = windhowler_gnoll
 			culture = fieldstalker_gnoll
+			has_country_flag = kooras_unlock_racial_inventions
 		}
 	}
 	frame = {
@@ -5723,7 +5727,10 @@ custom_button = {
 		}
 		else_if = {
 			limit = {
-				culture_group = kobold
+				OR = {
+					culture_group = kobold
+					has_country_flag = kooras_unlock_racial_inventions
+				}
 			}
 			if = {
 				limit = {
@@ -7259,7 +7266,10 @@ custom_button = {
 	tooltip = racial_military_invention_4_tt
 	potential = {
 		has_country_flag = artifice_invention_menu_open_cultural
-		has_country_modifier = goblin_military
+		OR = {
+			has_country_modifier = goblin_military
+			has_country_flag = kooras_unlock_racial_inventions
+		}
 	}
 	frame = {
 		number = 1

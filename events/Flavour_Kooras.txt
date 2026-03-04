@@ -136,7 +136,7 @@ country_event = {
 }
 
 country_event = {
-	id = kooras_events.6 #Working Together
+	id = kooras_events.6 #Learning From the Smallfolk
 	title = kooras_events.6.t
 	desc = kooras_events.6.d
 	picture = SCOTTISH_MERCENARIES_eventPicture
@@ -146,6 +146,46 @@ country_event = {
 
 	option = {
 		name = kooras_events.6.a
-		set_country_flag = kooras_settle_across_the_waterworld_unlock
+		set_country_flag = unlocked_artifice_invention_prefabricated_city_constructors
+		set_country_flag = unlocked_artifice_invention_soarwing_grafts
+		set_country_flag = unlocked_artifice_invention_scrap_mechs
+		custom_tooltip = kooras_unlock_racial_inventions_tt
+	}
+}
+
+country_event = {
+	id = kooras_events.7 #Building a Unified Society
+	title = kooras_events.7.t
+	desc = kooras_events.7.d
+	picture = SCOTTISH_MERCENARIES_eventPicture
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = kooras_events.7.a
+		G44 = {
+			add_government_reform = kooras_federation
+		}
+		U29 = {
+			add_government_reform = kooras_federation
+		}
+		G03 = {
+			add_government_reform = kooras_federation
+		}
+		2149 = {
+			add_province_modifier = {
+				name = kooras_capital
+				duration = -1
+			}
+		}
+		2079 = {
+			add_province_modifier = {
+				name = kooras_capital
+				duration = -1
+			}
+		}
+		set_country_flag = kooras_feudalism_on_settling
+		custom_tooltip = kooras_feudalism_on_settling_tt
 	}
 }

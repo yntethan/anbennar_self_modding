@@ -50,12 +50,11 @@ country_decisions = {
                         }
                     }
                     num_of_units_in_province = {
-                        who = ROOT 
+                        who = ROOT
                         amount = 4
                     }
                 }
             }
-            
             treasury = 25
             adm = 25
             dip = 25
