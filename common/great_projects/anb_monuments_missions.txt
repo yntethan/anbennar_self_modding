@@ -4192,7 +4192,7 @@ the_north_citadel_morgurax_monument = {
 		area_modifier = { }
 
 		country_modifiers = {
-			years_of_nationalism = -2.5
+			years_of_nationalism = -5
 		}
 
 		on_upgraded = { 
@@ -4233,7 +4233,7 @@ the_north_citadel_morgurax_monument = {
 		area_modifier = { }
 
 		country_modifiers = {
-			years_of_nationalism = -7.5
+			years_of_nationalism = -5
 		}
 
 		on_upgraded = { 
