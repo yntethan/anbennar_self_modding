@@ -673,7 +673,10 @@ country_event = { #5 Year Pulse Zerat
 	option = {
 		name = flavour_zerat.1019.a
 		if = {
-			limit = { NOT = { has_country_flag = zerat_subservient_naga } }
+			limit = {
+				mission_completed = zerat_reclaim_our_home 
+				NOT = { has_country_flag = zerat_subservient_naga } 
+			}
 			if = {
 				limit = {
 					NOT = { has_country_flag = zerat_naga_protest_done }

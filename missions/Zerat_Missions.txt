@@ -492,7 +492,8 @@ zerat_2 = {
 		position = 4
 		required_missions = { zerat_reclaim_our_home } 
 		provinces_to_highlight = {  
-
+			province_id = 5921
+			NOT = { development = 30 }
 		} 
 
 		trigger = {  
