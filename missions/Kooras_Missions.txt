@@ -542,7 +542,7 @@ kooras_4 = {
 				duration = -1
 			}
 			custom_tooltip = kooras_free_palisade_tt
-			capital_cope = {
+			capital_scope = {
 				kill_units = {
 					who = owner
 					amount = 4

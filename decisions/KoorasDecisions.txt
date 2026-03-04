@@ -8,19 +8,54 @@ country_decisions = {
             hidden_trigger = {
                 has_country_flag = kooras_settle_across_the_waterworld_unlock
             }
-            any_province = {
-                limit = {
-                    province_is_on_an_island = yes
-                    NOT = {
-                        tribal_owner = ROOT
-                        owned_by = ROOT
+            OR = {
+                torn_gates_superregion = {
+                    type = any
+                    limit = {
+                        province_is_on_an_island = yes
+                        NOT = {
+                            tribal_owner = ROOT
+                            owned_by = ROOT
+                            is_city = yes
+                        }
+                    }
+                    num_of_units_in_province = {
+                        who = ROOT 
+                        amount = 4
                     }
                 }
-                num_of_units_in_province = {
-                    who = ROOT 
-                    amount = 4
+                ruin_proper_superregion = {
+                    type = any
+                    limit = {
+                        province_is_on_an_island = yes
+                        NOT = {
+                            tribal_owner = ROOT
+                            owned_by = ROOT
+                            is_city = yes
+                        }
+                    }
+                    num_of_units_in_province = {
+                        who = ROOT 
+                        amount = 4
+                    }
+                }
+                eordand_superregion = {
+                    type = any
+                    limit = {
+                        province_is_on_an_island = yes
+                        NOT = {
+                            tribal_owner = ROOT
+                            owned_by = ROOT
+                            is_city = yes
+                        }
+                    }
+                    num_of_units_in_province = {
+                        who = ROOT 
+                        amount = 4
+                    }
                 }
             }
+            
             treasury = 25
             adm = 25
             dip = 25
@@ -31,10 +66,16 @@ country_decisions = {
             add_adm_power = -25
             random_province = {
                 limit = {
+                    OR = {
+                        superregion = torn_gates_superregion
+                        superregion = ruin_proper_superregion
+                        superregion = eordand_superregion
+                    }
                     province_is_on_an_island = yes
                     NOT = {
                         tribal_owner = ROOT
                         owned_by = ROOT
+                        is_city = yes
                     }
                     num_of_units_in_province = {
                         who = ROOT 
