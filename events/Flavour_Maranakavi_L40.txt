@@ -1,7 +1,8 @@
 namespace = flavour_maranakavi
 
 #Awoooooooooooooooooooooooooooo!!! - Jelly
-#ALMOST all gacha project stuff uses .777
+#All MT stuff uses regular numbering scheme starting at .1
+#All gacha project stuff uses .69, .70, .71, and .777
 #All Legend stuff uses .6777
 #All election stuff uses .538
 
