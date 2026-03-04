@@ -2732,7 +2732,7 @@ guiTypes = {
 					name = "insyaa_invention_mechanim_tier4_bio"
 
 					position = { x = 416 y = 300 }
-					quadTextureSprite ="GFX_artificery_innovation_mechanim"
+					quadTextureSprite ="GFX_artificery_innovation_economic"
 					Orientation = "UPPER_LEFT"
 					scripted = yes
 					clicksound = back_click
@@ -2742,7 +2742,7 @@ guiTypes = {
 					name = "insyaa_invention_mechanim_1_1"
 
 					position = { x = 48 y = 261 }
-					quadTextureSprite ="GFX_artificery_innovation_mechanim"
+					quadTextureSprite ="GFX_artificery_innovation_economic"
 					Orientation = "UPPER_LEFT"
 					scripted = yes
 					clicksound = back_click
@@ -2752,7 +2752,7 @@ guiTypes = {
 					name = "insyaa_invention_mechanim_2_1"
 
 					position = { x = 48 y = 340 }
-					quadTextureSprite ="GFX_artificery_innovation_mechanim"
+					quadTextureSprite ="GFX_artificery_innovation_economic"
 					Orientation = "UPPER_LEFT"
 					scripted = yes
 					clicksound = back_click
@@ -2762,7 +2762,7 @@ guiTypes = {
 					name = "insyaa_invention_mechanim_1_2"
 
 					position = { x = 124 y = 261 }
-					quadTextureSprite ="GFX_artificery_innovation_mechanim"
+					quadTextureSprite ="GFX_artificery_innovation_economic"
 					Orientation = "UPPER_LEFT"
 					scripted = yes
 					clicksound = back_click
@@ -2772,7 +2772,7 @@ guiTypes = {
 					name = "insyaa_invention_mechanim_2_2"
 
 					position = { x = 124 y = 340 } 
-					quadTextureSprite ="GFX_artificery_innovation_mechanim"
+					quadTextureSprite ="GFX_artificery_innovation_economic"
 					Orientation = "UPPER_LEFT"
 					scripted = yes
 					clicksound = back_click
@@ -2782,7 +2782,7 @@ guiTypes = {
 					name = "insyaa_invention_mechanim_1_3"
 
 					position = { x = 200 y = 261 } 
-					quadTextureSprite ="GFX_artificery_innovation_mechanim"
+					quadTextureSprite ="GFX_artificery_innovation_economic"
 					Orientation = "UPPER_LEFT"
 					scripted = yes
 					clicksound = back_click
@@ -2792,7 +2792,7 @@ guiTypes = {
 					name = "insyaa_invention_mechanim_2_3"
 
 					position = { x = 200 y = 340 }
-					quadTextureSprite ="GFX_artificery_innovation_mechanim"
+					quadTextureSprite ="GFX_artificery_innovation_economic"
 					Orientation = "UPPER_LEFT"
 					scripted = yes
 					clicksound = back_click
@@ -2801,7 +2801,7 @@ guiTypes = {
 					name = "insyaa_invention_mechanim_1_4"
 
 					position = { x = 276 y = 261 } 
-					quadTextureSprite ="GFX_artificery_innovation_mechanim"
+					quadTextureSprite ="GFX_artificery_innovation_economic"
 					Orientation = "UPPER_LEFT"
 					scripted = yes
 					clicksound = back_click
@@ -2811,7 +2811,7 @@ guiTypes = {
 					name = "insyaa_invention_mechanim_2_4"
 
 					position = { x = 276 y = 340 }
-					quadTextureSprite ="GFX_artificery_innovation_mechanim"
+					quadTextureSprite ="GFX_artificery_innovation_economic"
 					Orientation = "UPPER_LEFT"
 					scripted = yes
 					clicksound = back_click
@@ -2822,7 +2822,7 @@ guiTypes = {
 					name = "insyaa_invention_gene_tier4_bio"
 
 					position = { x = 416 y = 507 }
-					quadTextureSprite ="GFX_artificery_innovation_gene"
+					quadTextureSprite ="GFX_artificery_innovation_society"
 					Orientation = "UPPER_LEFT"
 					scripted = yes
 					clicksound = back_click
@@ -2832,7 +2832,7 @@ guiTypes = {
 					name = "insyaa_invention_gene_1_1"
 
 					position = { x = 48 y = 468 } 
-					quadTextureSprite ="GFX_artificery_innovation_gene"
+					quadTextureSprite ="GFX_artificery_innovation_society"
 					Orientation = "UPPER_LEFT"
 					scripted = yes
 					clicksound = back_click
@@ -2841,7 +2841,7 @@ guiTypes = {
 					name = "insyaa_invention_gene_2_1"
 
 					position = { x = 48 y = 547 } 
-					quadTextureSprite ="GFX_artificery_innovation_gene"
+					quadTextureSprite ="GFX_artificery_innovation_society"
 					Orientation = "UPPER_LEFT"
 					scripted = yes
 					clicksound = back_click
@@ -2850,7 +2850,7 @@ guiTypes = {
 					name = "insyaa_invention_gene_1_2"
 
 					position = { x = 124 y = 468 }
-					quadTextureSprite ="GFX_artificery_innovation_gene"
+					quadTextureSprite ="GFX_artificery_innovation_society"
 					Orientation = "UPPER_LEFT"
 					scripted = yes
 					clicksound = back_click
@@ -2859,7 +2859,7 @@ guiTypes = {
 					name = "insyaa_invention_gene_2_2"
 
 					position = { x = 124 y = 547 } 
-					quadTextureSprite ="GFX_artificery_innovation_gene"
+					quadTextureSprite ="GFX_artificery_innovation_society"
 					Orientation = "UPPER_LEFT"
 					scripted = yes
 					clicksound = back_click
@@ -2868,7 +2868,7 @@ guiTypes = {
 					name = "insyaa_invention_gene_1_3"
 
 					position = { x = 200 y = 468 } 
-					quadTextureSprite ="GFX_artificery_innovation_gene"
+					quadTextureSprite ="GFX_artificery_innovation_society"
 					Orientation = "UPPER_LEFT"
 					scripted = yes
 					clicksound = back_click
@@ -2877,7 +2877,7 @@ guiTypes = {
 					name = "insyaa_invention_gene_2_3"
 
 					position = { x = 200 y = 547 }
-					quadTextureSprite ="GFX_artificery_innovation_gene"
+					quadTextureSprite ="GFX_artificery_innovation_society"
 					Orientation = "UPPER_LEFT"
 					scripted = yes
 					clicksound = back_click
@@ -2886,7 +2886,7 @@ guiTypes = {
 					name = "insyaa_invention_gene_1_4"
 
 					position = { x = 276 y = 468 }
-					quadTextureSprite ="GFX_artificery_innovation_gene"
+					quadTextureSprite ="GFX_artificery_innovation_society"
 					Orientation = "UPPER_LEFT"
 					scripted = yes
 					clicksound = back_click
@@ -2895,7 +2895,7 @@ guiTypes = {
 					name = "insyaa_invention_gene_2_4"
 
 					position = { x = 276 y = 547 }
-					quadTextureSprite ="GFX_artificery_innovation_gene"
+					quadTextureSprite ="GFX_artificery_innovation_society"
 					Orientation = "UPPER_LEFT"
 					scripted = yes
 					clicksound = back_click
@@ -2906,7 +2906,7 @@ guiTypes = {
 					name = "insyaa_invention_precursor_tier4_bio"
 
 					position = { x = 416 y = 714 }
-					quadTextureSprite ="GFX_artificery_innovation_precursor"
+					quadTextureSprite ="GFX_artificery_innovation_military"
 					Orientation = "UPPER_LEFT"
 					scripted = yes
 					clicksound = back_click
@@ -2916,7 +2916,7 @@ guiTypes = {
 					name = "insyaa_invention_precursor_1_1"
 
 					position = { x = 48 y = 675 }
-					quadTextureSprite ="GFX_artificery_innovation_precursor"
+					quadTextureSprite ="GFX_artificery_innovation_military"
 					Orientation = "UPPER_LEFT"
 					scripted = yes
 					clicksound = back_click
@@ -2925,7 +2925,7 @@ guiTypes = {
 					name = "insyaa_invention_precursor_2_1"
 
 					position = { x = 48 y = 754 }
-					quadTextureSprite ="GFX_artificery_innovation_precursor"
+					quadTextureSprite ="GFX_artificery_innovation_military"
 					Orientation = "UPPER_LEFT"
 					scripted = yes
 					clicksound = back_click
@@ -2934,7 +2934,7 @@ guiTypes = {
 					name = "insyaa_invention_precursor_1_2"
 
 					position = { x = 124 y = 675 } 
-					quadTextureSprite ="GFX_artificery_innovation_precursor"
+					quadTextureSprite ="GFX_artificery_innovation_military"
 					Orientation = "UPPER_LEFT"
 					scripted = yes
 					clicksound = back_click
@@ -2943,7 +2943,7 @@ guiTypes = {
 					name = "insyaa_invention_precursor_2_2"
 
 					position = { x = 124 y = 754 }
-					quadTextureSprite ="GFX_artificery_innovation_precursor"
+					quadTextureSprite ="GFX_artificery_innovation_military"
 					Orientation = "UPPER_LEFT"
 					scripted = yes
 					clicksound = back_click
@@ -2952,7 +2952,7 @@ guiTypes = {
 					name = "insyaa_invention_precursor_1_3"
 
 					position = { x = 200 y = 675 }
-					quadTextureSprite ="GFX_artificery_innovation_precursor"
+					quadTextureSprite ="GFX_artificery_innovation_military"
 					Orientation = "UPPER_LEFT"
 					scripted = yes
 					clicksound = back_click
@@ -2961,7 +2961,7 @@ guiTypes = {
 					name = "insyaa_invention_precursor_2_3"
 
 					position = { x = 200 y = 754 }
-					quadTextureSprite ="GFX_artificery_innovation_precursor"
+					quadTextureSprite ="GFX_artificery_innovation_military"
 					Orientation = "UPPER_LEFT"
 					scripted = yes
 					clicksound = back_click
@@ -2970,7 +2970,7 @@ guiTypes = {
 					name = "insyaa_invention_precursor_1_4"
 
 					position = { x = 276 y = 675 }
-					quadTextureSprite ="GFX_artificery_innovation_precursor"
+					quadTextureSprite ="GFX_artificery_innovation_military"
 					Orientation = "UPPER_LEFT"
 					scripted = yes
 					clicksound = back_click
@@ -2979,7 +2979,7 @@ guiTypes = {
 					name = "insyaa_invention_precursor_2_4"
 
 					position = { x = 276 y = 754 }
-					quadTextureSprite ="GFX_artificery_innovation_precursor"
+					quadTextureSprite ="GFX_artificery_innovation_military"
 					Orientation = "UPPER_LEFT"
 					scripted = yes
 					clicksound = back_click
@@ -3032,7 +3032,7 @@ guiTypes = {
 					name = "insyaa_invention_mechanim_tier4_bio"
 
 					position = { x = 362 y = 357 }
-					quadTextureSprite = "GFX_artificery_innovation_mechanim_small"
+					quadTextureSprite = "GFX_artificery_innovation_economic_small"
 					Orientation = "UPPER_LEFT"
 					scripted = yes
 					clicksound = back_click
@@ -3042,7 +3042,7 @@ guiTypes = {
 					name = "insyaa_invention_mechanim_1_1"
 
 					position = { x = 147 y = 259 }
-					quadTextureSprite = "GFX_artificery_innovation_mechanim_small"
+					quadTextureSprite = "GFX_artificery_innovation_economic_small"
 					Orientation = "UPPER_LEFT"
 					scripted = yes
 					clicksound = back_click
@@ -3052,7 +3052,7 @@ guiTypes = {
 					name = "insyaa_invention_mechanim_2_1"
 
 					position = { x = 147 y = 317 }
-					quadTextureSprite = "GFX_artificery_innovation_mechanim_small"
+					quadTextureSprite = "GFX_artificery_innovation_economic_small"
 					Orientation = "UPPER_LEFT"
 					scripted = yes
 					clicksound = back_click
@@ -3062,7 +3062,7 @@ guiTypes = {
 					name = "insyaa_invention_mechanim_1_2"
 
 					position = { x = 218 y = 317 }
-					quadTextureSprite = "GFX_artificery_innovation_mechanim_small"
+					quadTextureSprite = "GFX_artificery_innovation_economic_small"
 					Orientation = "UPPER_LEFT"
 					scripted = yes
 					clicksound = back_click
@@ -3072,7 +3072,7 @@ guiTypes = {
 					name = "insyaa_invention_mechanim_2_2"
 
 					position = { x = 218 y = 317 }
-					quadTextureSprite = "GFX_artificery_innovation_mechanim_small"
+					quadTextureSprite = "GFX_artificery_innovation_economic_small"
 					Orientation = "UPPER_LEFT"
 					scripted = yes
 					clicksound = back_click
@@ -3082,7 +3082,7 @@ guiTypes = {
 					name = "insyaa_invention_mechanim_1_3"
 
 					position = { x = 276 y = 317 }
-					quadTextureSprite = "GFX_artificery_innovation_mechanim_small"
+					quadTextureSprite = "GFX_artificery_innovation_economic_small"
 					Orientation = "UPPER_LEFT"
 					scripted = yes
 					clicksound = back_click
@@ -3092,7 +3092,7 @@ guiTypes = {
 					name = "insyaa_invention_mechanim_2_3"
 
 					position = { x = 276 y = 317 }
-					quadTextureSprite = "GFX_artificery_innovation_mechanim_small"
+					quadTextureSprite = "GFX_artificery_innovation_economic_small"
 					Orientation = "UPPER_LEFT"
 					scripted = yes
 					clicksound = back_click
@@ -3101,7 +3101,7 @@ guiTypes = {
 					name = "insyaa_invention_mechanim_1_4"
 
 					position = { x = 276 y = 317 }
-					quadTextureSprite = "GFX_artificery_innovation_mechanim_small"
+					quadTextureSprite = "GFX_artificery_innovation_economic_small"
 					Orientation = "UPPER_LEFT"
 					scripted = yes
 					clicksound = back_click
@@ -3111,7 +3111,7 @@ guiTypes = {
 					name = "insyaa_invention_mechanim_2_4"
 
 					position = { x = 276 y = 317 }
-					quadTextureSprite = "GFX_artificery_innovation_mechanim_small"
+					quadTextureSprite = "GFX_artificery_innovation_economic_small"
 					Orientation = "UPPER_LEFT"
 					scripted = yes
 					clicksound = back_click
@@ -3122,7 +3122,7 @@ guiTypes = {
 					name = "insyaa_invention_gene_tier4_bio"
 
 					position = { x = 362 y = 457 }
-					quadTextureSprite = "GFX_artificery_innovation_gene_small"
+					quadTextureSprite = "GFX_artificery_innovation_society_small"
 					Orientation = "UPPER_LEFT"
 					scripted = yes
 					clicksound = back_click
@@ -3132,7 +3132,7 @@ guiTypes = {
 					name = "insyaa_invention_gene_1_1"
 
 					position = { x = 332 y = 259 }
-					quadTextureSprite = "GFX_artificery_innovation_gene_small"
+					quadTextureSprite = "GFX_artificery_innovation_society_small"
 					Orientation = "UPPER_LEFT"
 					scripted = yes
 					clicksound = back_click
@@ -3141,7 +3141,7 @@ guiTypes = {
 					name = "insyaa_invention_gene_2_1"
 
 					position = { x = 332 y = 259 }
-					quadTextureSprite = "GFX_artificery_innovation_gene_small"
+					quadTextureSprite = "GFX_artificery_innovation_society_small"
 					Orientation = "UPPER_LEFT"
 					scripted = yes
 					clicksound = back_click
@@ -3150,7 +3150,7 @@ guiTypes = {
 					name = "insyaa_invention_gene_1_2"
 
 					position = { x = 332 y = 259 }
-					quadTextureSprite = "GFX_artificery_innovation_gene_small"
+					quadTextureSprite = "GFX_artificery_innovation_society_small"
 					Orientation = "UPPER_LEFT"
 					scripted = yes
 					clicksound = back_click
@@ -3159,7 +3159,7 @@ guiTypes = {
 					name = "insyaa_invention_gene_2_2"
 
 					position = { x = 332 y = 259 }
-					quadTextureSprite = "GFX_artificery_innovation_gene_small"
+					quadTextureSprite = "GFX_artificery_innovation_society_small"
 					Orientation = "UPPER_LEFT"
 					scripted = yes
 					clicksound = back_click
@@ -3168,7 +3168,7 @@ guiTypes = {
 					name = "insyaa_invention_gene_1_3"
 
 					position = { x = 332 y = 259 }
-					quadTextureSprite = "GFX_artificery_innovation_gene_small"
+					quadTextureSprite = "GFX_artificery_innovation_society_small"
 					Orientation = "UPPER_LEFT"
 					scripted = yes
 					clicksound = back_click
@@ -3177,7 +3177,7 @@ guiTypes = {
 					name = "insyaa_invention_gene_2_3"
 
 					position = { x = 332 y = 259 }
-					quadTextureSprite = "GFX_artificery_innovation_gene_small"
+					quadTextureSprite = "GFX_artificery_innovation_society_small"
 					Orientation = "UPPER_LEFT"
 					scripted = yes
 					clicksound = back_click
@@ -3186,7 +3186,7 @@ guiTypes = {
 					name = "insyaa_invention_gene_1_4"
 
 					position = { x = 332 y = 259 }
-					quadTextureSprite = "GFX_artificery_innovation_gene_small"
+					quadTextureSprite = "GFX_artificery_innovation_society_small"
 					Orientation = "UPPER_LEFT"
 					scripted = yes
 					clicksound = back_click
@@ -3195,7 +3195,7 @@ guiTypes = {
 					name = "insyaa_invention_gene_2_4"
 
 					position = { x = 332 y = 259 }
-					quadTextureSprite = "GFX_artificery_innovation_gene_small"
+					quadTextureSprite = "GFX_artificery_innovation_society_small"
 					Orientation = "UPPER_LEFT"
 					scripted = yes
 					clicksound = back_click
@@ -3206,7 +3206,7 @@ guiTypes = {
 					name = "insyaa_invention_precursor_tier4_bio"
 
 					position = { x = 362 y = 557 }
-					quadTextureSprite = "GFX_artificery_innovation_precursor_small"
+					quadTextureSprite = "GFX_artificery_innovation_military_small"
 					Orientation = "UPPER_LEFT"
 					scripted = yes
 					clicksound = back_click
@@ -3216,7 +3216,7 @@ guiTypes = {
 					name = "insyaa_invention_precursor_1_1"
 
 					position = { x = 332 y = 259 } 
-					quadTextureSprite = "GFX_artificery_innovation_precursor_small"
+					quadTextureSprite = "GFX_artificery_innovation_military_small"
 					Orientation = "UPPER_LEFT"
 					scripted = yes
 					clicksound = back_click
@@ -3225,7 +3225,7 @@ guiTypes = {
 					name = "insyaa_invention_precursor_2_1"
 
 					position = { x = 332 y = 259 }
-					quadTextureSprite = "GFX_artificery_innovation_precursor_small"
+					quadTextureSprite = "GFX_artificery_innovation_military_small"
 					Orientation = "UPPER_LEFT"
 					scripted = yes
 					clicksound = back_click
@@ -3234,7 +3234,7 @@ guiTypes = {
 					name = "insyaa_invention_precursor_1_2"
 
 					position = { x = 332 y = 259 }
-					quadTextureSprite = "GFX_artificery_innovation_precursor_small"
+					quadTextureSprite = "GFX_artificery_innovation_military_small"
 					Orientation = "UPPER_LEFT"
 					scripted = yes
 					clicksound = back_click
@@ -3243,7 +3243,7 @@ guiTypes = {
 					name = "insyaa_invention_precursor_2_2"
 
 					position = { x = 332 y = 259 }
-					quadTextureSprite = "GFX_artificery_innovation_precursor_small"
+					quadTextureSprite = "GFX_artificery_innovation_military_small"
 					Orientation = "UPPER_LEFT"
 					scripted = yes
 					clicksound = back_click
@@ -3252,7 +3252,7 @@ guiTypes = {
 					name = "insyaa_invention_precursor_1_3"
 
 					position = { x = 332 y = 259 } 
-					quadTextureSprite = "GFX_artificery_innovation_precursor_small"
+					quadTextureSprite = "GFX_artificery_innovation_military_small"
 					Orientation = "UPPER_LEFT"
 					scripted = yes
 					clicksound = back_click
@@ -3261,7 +3261,7 @@ guiTypes = {
 					name = "insyaa_invention_precursor_2_3"
 
 					position = { x = 332 y = 259 }
-					quadTextureSprite = "GFX_artificery_innovation_precursor_small"
+					quadTextureSprite = "GFX_artificery_innovation_military_small"
 					Orientation = "UPPER_LEFT"
 					scripted = yes
 					clicksound = back_click
@@ -3270,7 +3270,7 @@ guiTypes = {
 					name = "insyaa_invention_precursor_1_4"
 
 					position = { x = 332 y = 259 }
-					quadTextureSprite = "GFX_artificery_innovation_precursor_small"
+					quadTextureSprite = "GFX_artificery_innovation_military_small"
 					Orientation = "UPPER_LEFT"
 					scripted = yes
 					clicksound = back_click
@@ -3278,7 +3278,7 @@ guiTypes = {
 				guiButtonType = {
 					name = "insyaa_invention_precursor_2_4"
 					position = { x = 332 y = 259 }
-					quadTextureSprite = "GFX_artificery_innovation_precursor_small"
+					quadTextureSprite = "GFX_artificery_innovation_military_small"
 					Orientation = "UPPER_LEFT"
 					scripted = yes
 					clicksound = back_click
@@ -3298,7 +3298,7 @@ guiTypes = {
 					name = "insyaa_invention_tier4_menu"
 
 					position = { x = 371 y = 492 }
-					quadTextureSprite ="GFX_artificery_innovation_mechanim"
+					quadTextureSprite ="GFX_artificery_innovation_economic"
 					Orientation = "UPPER_LEFT"
 					scripted = yes
 					clicksound = back_click
@@ -3327,7 +3327,7 @@ guiTypes = {
 						name = "insyaa_invention_mechanim_tier4_mech"
 
 						position = { x = 77 y = 712 }
-						quadTextureSprite ="GFX_artificery_innovation_mechanim"
+						quadTextureSprite ="GFX_artificery_innovation_economic"
 						Orientation = "UPPER_LEFT"
 						scripted = yes
 						clicksound = back_click
@@ -3336,7 +3336,7 @@ guiTypes = {
 						name = "insyaa_invention_gene_tier4_mech"
 
 						position = { x = 237 y = 712 }
-						quadTextureSprite ="GFX_artificery_innovation_gene"
+						quadTextureSprite ="GFX_artificery_innovation_society"
 						Orientation = "UPPER_LEFT"
 						scripted = yes
 						clicksound = back_click
@@ -3345,7 +3345,7 @@ guiTypes = {
 						name = "insyaa_invention_precursor_tier4_mech"
 
 						position = { x = 397 y = 712 }
-						quadTextureSprite ="GFX_artificery_innovation_precursor"
+						quadTextureSprite ="GFX_artificery_innovation_military"
 						Orientation = "UPPER_LEFT"
 						scripted = yes
 						clicksound = back_click
@@ -3357,7 +3357,7 @@ guiTypes = {
 					name = "insyaa_invention_head_menu"
 
 					position = { x = 59 y = 229 }
-					quadTextureSprite ="GFX_artificery_innovation_precursor"
+					quadTextureSprite ="GFX_artificery_innovation_military"
 					Orientation = "UPPER_LEFT"
 					scripted = yes
 					clicksound = back_click
@@ -3384,7 +3384,7 @@ guiTypes = {
 						name = "insyaa_invention_head_1"
 
 						position = { x = 45 y = 712 }
-						quadTextureSprite ="GFX_artificery_innovation_precursor"
+						quadTextureSprite ="GFX_artificery_innovation_military"
 						Orientation = "UPPER_LEFT"
 						scripted = yes
 						clicksound = back_click
@@ -3393,7 +3393,7 @@ guiTypes = {
 						name = "insyaa_invention_head_2"
 
 						position = { x = 141 y = 712 }
-						quadTextureSprite ="GFX_artificery_innovation_precursor"
+						quadTextureSprite ="GFX_artificery_innovation_military"
 						Orientation = "UPPER_LEFT"
 						scripted = yes
 						clicksound = back_click
@@ -3402,7 +3402,7 @@ guiTypes = {
 					# 	name = "insyaa_invention_head_3"
 
 					# 	position = { x = 237 y = 712 }
-					# 	quadTextureSprite ="GFX_artificery_innovation_precursor"
+					# 	quadTextureSprite ="GFX_artificery_innovation_military"
 					# 	Orientation = "UPPER_LEFT"
 					# 	scripted = yes
 					# 	clicksound = back_click
@@ -3411,7 +3411,7 @@ guiTypes = {
 						name = "insyaa_invention_head_4"
 
 						position = { x = 333 y = 712 }
-						quadTextureSprite ="GFX_artificery_innovation_precursor"
+						quadTextureSprite ="GFX_artificery_innovation_military"
 						Orientation = "UPPER_LEFT"
 						scripted = yes
 						clicksound = back_click
@@ -3420,7 +3420,7 @@ guiTypes = {
 						name = "insyaa_invention_head_5"
 
 						position = { x = 429 y = 712 }
-						quadTextureSprite ="GFX_artificery_innovation_precursor"
+						quadTextureSprite ="GFX_artificery_innovation_military"
 						Orientation = "UPPER_LEFT"
 						scripted = yes
 						clicksound = back_click
@@ -3431,7 +3431,7 @@ guiTypes = {
 					name = "insyaa_invention_torso_menu"
 
 					position = { x = 445 y = 377 }
-					quadTextureSprite ="GFX_artificery_innovation_precursor"
+					quadTextureSprite ="GFX_artificery_innovation_military"
 					Orientation = "UPPER_LEFT"
 					scripted = yes
 					clicksound = back_click
@@ -3458,7 +3458,7 @@ guiTypes = {
 						name = "insyaa_invention_torso_1"
 
 						position = { x = 45 y = 712 }
-						quadTextureSprite ="GFX_artificery_innovation_precursor"
+						quadTextureSprite ="GFX_artificery_innovation_military"
 						Orientation = "UPPER_LEFT"
 						scripted = yes
 						clicksound = back_click
@@ -3467,7 +3467,7 @@ guiTypes = {
 						name = "insyaa_invention_torso_2"
 
 						position = { x = 141 y = 712 }
-						quadTextureSprite ="GFX_artificery_innovation_precursor"
+						quadTextureSprite ="GFX_artificery_innovation_military"
 						Orientation = "UPPER_LEFT"
 						scripted = yes
 						clicksound = back_click
@@ -3476,7 +3476,7 @@ guiTypes = {
 					# 	name = "insyaa_invention_torso_3"
 
 					# 	position = { x = 237 y = 712 }
-					# 	quadTextureSprite ="GFX_artificery_innovation_precursor"
+					# 	quadTextureSprite ="GFX_artificery_innovation_military"
 					# 	Orientation = "UPPER_LEFT"
 					# 	scripted = yes
 					# 	clicksound = back_click
@@ -3485,7 +3485,7 @@ guiTypes = {
 						name = "insyaa_inventiontorso_4"
 
 						position = { x = 333 y = 712 }
-						quadTextureSprite ="GFX_artificery_innovation_precursor"
+						quadTextureSprite ="GFX_artificery_innovation_military"
 						Orientation = "UPPER_LEFT"
 						scripted = yes
 						clicksound = back_click
@@ -3494,7 +3494,7 @@ guiTypes = {
 						name = "insyaa_invention_torso_5"
 
 						position = { x = 429 y = 712 }
-						quadTextureSprite ="GFX_artificery_innovation_precursor"
+						quadTextureSprite ="GFX_artificery_innovation_military"
 						Orientation = "UPPER_LEFT"
 						scripted = yes
 						clicksound = back_click
@@ -3505,7 +3505,7 @@ guiTypes = {
 					name = "insyaa_invention_chassis_menu"
 
 					position = { x = 37 y = 395 }
-					quadTextureSprite ="GFX_artificery_innovation_precursor"
+					quadTextureSprite ="GFX_artificery_innovation_military"
 					Orientation = "UPPER_LEFT"
 					scripted = yes
 					clicksound = back_click
@@ -3532,7 +3532,7 @@ guiTypes = {
 						name = "insyaa_invention_chassis_1"
 
 						position = { x = 45 y = 712 }
-						quadTextureSprite ="GFX_artificery_innovation_precursor"
+						quadTextureSprite ="GFX_artificery_innovation_military"
 						Orientation = "UPPER_LEFT"
 						scripted = yes
 						clicksound = back_click
@@ -3541,7 +3541,7 @@ guiTypes = {
 						name = "insyaa_invention_chassis_2"
 
 						position = { x = 141 y = 712 }
-						quadTextureSprite ="GFX_artificery_innovation_precursor"
+						quadTextureSprite ="GFX_artificery_innovation_military"
 						Orientation = "UPPER_LEFT"
 						scripted = yes
 						clicksound = back_click
@@ -3550,7 +3550,7 @@ guiTypes = {
 					# 	name = "insyaa_invention_chassis_3"
 
 					# 	position = { x = 237 y = 712 }
-					# 	quadTextureSprite ="GFX_artificery_innovation_precursor"
+					# 	quadTextureSprite ="GFX_artificery_innovation_military"
 					# 	Orientation = "UPPER_LEFT"
 					# 	scripted = yes
 					# 	clicksound = back_click
@@ -3559,7 +3559,7 @@ guiTypes = {
 						name = "insyaa_invention_chassis_4"
 
 						position = { x = 333 y = 712 }
-						quadTextureSprite ="GFX_artificery_innovation_precursor"
+						quadTextureSprite ="GFX_artificery_innovation_military"
 						Orientation = "UPPER_LEFT"
 						scripted = yes
 						clicksound = back_click
@@ -3568,7 +3568,7 @@ guiTypes = {
 						name = "insyaa_invention_chassis_5"
 
 						position = { x = 429 y = 712 }
-						quadTextureSprite ="GFX_artificery_innovation_precursor"
+						quadTextureSprite ="GFX_artificery_innovation_military"
 						Orientation = "UPPER_LEFT"
 						scripted = yes
 						clicksound = back_click
@@ -3580,7 +3580,7 @@ guiTypes = {
 					name = "insyaa_invention_arms_menu"
 
 					position = { x = 427 y = 229 }
-					quadTextureSprite ="GFX_artificery_innovation_precursor"
+					quadTextureSprite ="GFX_artificery_innovation_military"
 					Orientation = "UPPER_LEFT"
 					scripted = yes
 					clicksound = back_click
@@ -3607,7 +3607,7 @@ guiTypes = {
 						name = "insyaa_invention_arms_1"
 
 						position = { x = 45 y = 712 }
-						quadTextureSprite ="GFX_artificery_innovation_precursor"
+						quadTextureSprite ="GFX_artificery_innovation_military"
 						Orientation = "UPPER_LEFT"
 						scripted = yes
 						clicksound = back_click
@@ -3616,7 +3616,7 @@ guiTypes = {
 						name = "insyaa_invention_arms_2"
 
 						position = { x = 141 y = 712 }
-						quadTextureSprite ="GFX_artificery_innovation_precursor"
+						quadTextureSprite ="GFX_artificery_innovation_military"
 						Orientation = "UPPER_LEFT"
 						scripted = yes
 						clicksound = back_click
@@ -3625,7 +3625,7 @@ guiTypes = {
 					# 	name = "insyaa_invention_arms_3"
 
 					# 	position = { x = 237 y = 712 }
-					# 	quadTextureSprite ="GFX_artificery_innovation_precursor"
+					# 	quadTextureSprite ="GFX_artificery_innovation_military"
 					# 	Orientation = "UPPER_LEFT"
 					# 	scripted = yes
 					# 	clicksound = back_click
@@ -3634,7 +3634,7 @@ guiTypes = {
 						name = "insyaa_invention_arms_4"
 
 						position = { x = 333 y = 712 }
-						quadTextureSprite ="GFX_artificery_innovation_precursor"
+						quadTextureSprite ="GFX_artificery_innovation_military"
 						Orientation = "UPPER_LEFT"
 						scripted = yes
 						clicksound = back_click
@@ -3643,7 +3643,7 @@ guiTypes = {
 						name = "insyaa_invention_arms_5"
 
 						position = { x = 429 y = 712 }
-						quadTextureSprite ="GFX_artificery_innovation_precursor"
+						quadTextureSprite ="GFX_artificery_innovation_military"
 						Orientation = "UPPER_LEFT"
 						scripted = yes
 						clicksound = back_click
@@ -3654,7 +3654,7 @@ guiTypes = {
 					name = "insyaa_invention_legs_menu"
 
 					position = { x = 59 y = 564 }
-					quadTextureSprite ="GFX_artificery_innovation_precursor"
+					quadTextureSprite ="GFX_artificery_innovation_military"
 					Orientation = "UPPER_LEFT"
 					scripted = yes
 					clicksound = back_click
@@ -3681,7 +3681,7 @@ guiTypes = {
 						name = "insyaa_invention_legs_1"
 
 						position = { x = 45 y = 712 }
-						quadTextureSprite ="GFX_artificery_innovation_precursor"
+						quadTextureSprite ="GFX_artificery_innovation_military"
 						Orientation = "UPPER_LEFT"
 						scripted = yes
 						clicksound = back_click
@@ -3690,7 +3690,7 @@ guiTypes = {
 						name = "insyaa_invention_legs_2"
 
 						position = { x = 141 y = 712 }
-						quadTextureSprite ="GFX_artificery_innovation_precursor"
+						quadTextureSprite ="GFX_artificery_innovation_military"
 						Orientation = "UPPER_LEFT"
 						scripted = yes
 						clicksound = back_click
@@ -3699,7 +3699,7 @@ guiTypes = {
 					# 	name = "insyaa_invention_legs_3"
 
 					# 	position = { x = 237 y = 712 }
-					# 	quadTextureSprite ="GFX_artificery_innovation_precursor"
+					# 	quadTextureSprite ="GFX_artificery_innovation_military"
 					# 	Orientation = "UPPER_LEFT"
 					# 	scripted = yes
 					# 	clicksound = back_click
@@ -3708,7 +3708,7 @@ guiTypes = {
 						name = "insyaa_invention_legs_4"
 
 						position = { x = 333 y = 712 }
-						quadTextureSprite ="GFX_artificery_innovation_precursor"
+						quadTextureSprite ="GFX_artificery_innovation_military"
 						Orientation = "UPPER_LEFT"
 						scripted = yes
 						clicksound = back_click
@@ -3717,7 +3717,7 @@ guiTypes = {
 						name = "insyaa_invention_legs_5"
 
 						position = { x = 429 y = 712 }
-						quadTextureSprite ="GFX_artificery_innovation_precursor"
+						quadTextureSprite ="GFX_artificery_innovation_military"
 						Orientation = "UPPER_LEFT"
 						scripted = yes
 						clicksound = back_click
@@ -3730,7 +3730,7 @@ guiTypes = {
 					name = "insyaa_invention_tier4_menu"
 
 					position = { x = 412 y = 347 }
-					quadTextureSprite = "GFX_artificery_innovation_mechanim_small"
+					quadTextureSprite = "GFX_artificery_innovation_economic_small"
 					Orientation = "UPPER_LEFT"
 					scripted = yes
 					clicksound = back_click
@@ -3759,7 +3759,7 @@ guiTypes = {
 						name = "insyaa_invention_mechanim_tier4_mech"
 
 						position = { x = 172 y = 567 }
-						quadTextureSprite = "GFX_artificery_innovation_mechanim_small"
+						quadTextureSprite = "GFX_artificery_innovation_economic_small"
 						Orientation = "UPPER_LEFT"
 						scripted = yes
 						clicksound = back_click
@@ -3768,7 +3768,7 @@ guiTypes = {
 						name = "insyaa_invention_gene_tier4_mech"
 
 						position = { x = 252 y = 567 }
-						quadTextureSprite = "GFX_artificery_innovation_gene_small"
+						quadTextureSprite = "GFX_artificery_innovation_society_small"
 						Orientation = "UPPER_LEFT"
 						scripted = yes
 						clicksound = back_click
@@ -3777,7 +3777,7 @@ guiTypes = {
 						name = "insyaa_invention_precursor_tier4_mech"
 
 						position = { x = 332 y = 567 }
-						quadTextureSprite = "GFX_artificery_innovation_precursor_small"
+						quadTextureSprite = "GFX_artificery_innovation_military_small"
 						Orientation = "UPPER_LEFT"
 						scripted = yes
 						clicksound = back_click
@@ -3789,7 +3789,7 @@ guiTypes = {
 					name = "insyaa_invention_head_menu"
 
 					position = { x = 36 y = 226 }
-					quadTextureSprite = "GFX_artificery_innovation_precursor_small"
+					quadTextureSprite = "GFX_artificery_innovation_military_small"
 					Orientation = "UPPER_LEFT"
 					scripted = yes
 					clicksound = back_click
@@ -3816,7 +3816,7 @@ guiTypes = {
 						name = "insyaa_invention_head_1"
 
 						position = { x = 120 y = 567 }
-						quadTextureSprite = "GFX_artificery_innovation_precursor_small"
+						quadTextureSprite = "GFX_artificery_innovation_military_small"
 						Orientation = "UPPER_LEFT"
 						scripted = yes
 						clicksound = back_click
@@ -3825,7 +3825,7 @@ guiTypes = {
 						name = "insyaa_invention_head_2"
 
 						position = { x = 186 y = 567 }
-						quadTextureSprite = "GFX_artificery_innovation_precursor_small"
+						quadTextureSprite = "GFX_artificery_innovation_military_small"
 						Orientation = "UPPER_LEFT"
 						scripted = yes
 						clicksound = back_click
@@ -3834,7 +3834,7 @@ guiTypes = {
 					# 	name = "insyaa_invention_head_3"
 
 					# 	position = { x = 252 y = 567 }
-					# 	quadTextureSprite = "GFX_artificery_innovation_precursor_small"
+					# 	quadTextureSprite = "GFX_artificery_innovation_military_small"
 					# 	Orientation = "UPPER_LEFT"
 					# 	scripted = yes
 					# 	clicksound = back_click
@@ -3843,7 +3843,7 @@ guiTypes = {
 						name = "insyaa_invention_head_4"
 
 						position = { x = 318 y = 567 }
-						quadTextureSprite = "GFX_artificery_innovation_precursor_small"
+						quadTextureSprite = "GFX_artificery_innovation_military_small"
 						Orientation = "UPPER_LEFT"
 						scripted = yes
 						clicksound = back_click
@@ -3852,7 +3852,7 @@ guiTypes = {
 						name = "insyaa_invention_head_5"
 
 						position = { x = 384 y = 567 }
-						quadTextureSprite = "GFX_artificery_innovation_precursor_small"
+						quadTextureSprite = "GFX_artificery_innovation_military_small"
 						Orientation = "UPPER_LEFT"
 						scripted = yes
 						clicksound = back_click
@@ -3863,7 +3863,7 @@ guiTypes = {
 					name = "insyaa_invention_torso_menu"
 
 					position = { x = 302 y = 406 }
-					quadTextureSprite = "GFX_artificery_innovation_precursor_small"
+					quadTextureSprite = "GFX_artificery_innovation_military_small"
 					Orientation = "UPPER_LEFT"
 					scripted = yes
 					clicksound = back_click
@@ -3890,7 +3890,7 @@ guiTypes = {
 						name = "insyaa_invention_torso_1"
 
 						position = { x = 120 y = 567 }
-						quadTextureSprite = "GFX_artificery_innovation_precursor_small"
+						quadTextureSprite = "GFX_artificery_innovation_military_small"
 						Orientation = "UPPER_LEFT"
 						scripted = yes
 						clicksound = back_click
@@ -3899,7 +3899,7 @@ guiTypes = {
 						name = "insyaa_invention_torso_2"
 
 						position = { x = 186 y = 567 }
-						quadTextureSprite = "GFX_artificery_innovation_precursor_small"
+						quadTextureSprite = "GFX_artificery_innovation_military_small"
 						Orientation = "UPPER_LEFT"
 						scripted = yes
 						clicksound = back_click
@@ -3908,7 +3908,7 @@ guiTypes = {
 					# 	name = "insyaa_invention_torso_3"
 
 					# 	position = { x = 252 y = 567 }
-					# 	quadTextureSprite = "GFX_artificery_innovation_precursor_small"
+					# 	quadTextureSprite = "GFX_artificery_innovation_military_small"
 					# 	Orientation = "UPPER_LEFT"
 					# 	scripted = yes
 					# 	clicksound = back_click
@@ -3917,7 +3917,7 @@ guiTypes = {
 						name = "insyaa_inventiontorso_4"
 
 						position = { x = 318 y = 567 }
-						quadTextureSprite = "GFX_artificery_innovation_precursor_small"
+						quadTextureSprite = "GFX_artificery_innovation_military_small"
 						Orientation = "UPPER_LEFT"
 						scripted = yes
 						clicksound = back_click
@@ -3926,7 +3926,7 @@ guiTypes = {
 						name = "insyaa_invention_torso_5"
 
 						position = { x = 384 y = 567 }
-						quadTextureSprite = "GFX_artificery_innovation_precursor_small"
+						quadTextureSprite = "GFX_artificery_innovation_military_small"
 						Orientation = "UPPER_LEFT"
 						scripted = yes
 						clicksound = back_click
@@ -3937,7 +3937,7 @@ guiTypes = {
 					name = "insyaa_invention_chassis_menu"
 
 					position = { x = 50 y = 335 }
-					quadTextureSprite = "GFX_artificery_innovation_precursor_small"
+					quadTextureSprite = "GFX_artificery_innovation_military_small"
 					Orientation = "UPPER_LEFT"
 					scripted = yes
 					clicksound = back_click
@@ -3964,7 +3964,7 @@ guiTypes = {
 						name = "insyaa_invention_chassis_1"
 
 						position = { x = 120 y = 567 }
-						quadTextureSprite = "GFX_artificery_innovation_precursor_small"
+						quadTextureSprite = "GFX_artificery_innovation_military_small"
 						Orientation = "UPPER_LEFT"
 						scripted = yes
 						clicksound = back_click
@@ -3973,7 +3973,7 @@ guiTypes = {
 						name = "insyaa_invention_chassis_2"
 
 						position = { x = 186 y = 567 }
-						quadTextureSprite = "GFX_artificery_innovation_precursor_small"
+						quadTextureSprite = "GFX_artificery_innovation_military_small"
 						Orientation = "UPPER_LEFT"
 						scripted = yes
 						clicksound = back_click
@@ -3982,7 +3982,7 @@ guiTypes = {
 					# 	name = "insyaa_invention_chassis_3"
 
 					# 	position = { x = 252 y = 567 }
-					# 	quadTextureSprite = "GFX_artificery_innovation_precursor_small"
+					# 	quadTextureSprite = "GFX_artificery_innovation_military_small"
 					# 	Orientation = "UPPER_LEFT"
 					# 	scripted = yes
 					# 	clicksound = back_click
@@ -3991,7 +3991,7 @@ guiTypes = {
 						name = "insyaa_invention_chassis_4"
 
 						position = { x = 318 y = 567 }
-						quadTextureSprite = "GFX_artificery_innovation_precursor_small"
+						quadTextureSprite = "GFX_artificery_innovation_military_small"
 						Orientation = "UPPER_LEFT"
 						scripted = yes
 						clicksound = back_click
@@ -4000,7 +4000,7 @@ guiTypes = {
 						name = "insyaa_invention_chassis_5"
 
 						position = { x = 384 y = 567 }
-						quadTextureSprite = "GFX_artificery_innovation_precursor_small"
+						quadTextureSprite = "GFX_artificery_innovation_military_small"
 						Orientation = "UPPER_LEFT"
 						scripted = yes
 						clicksound = back_click
@@ -4012,7 +4012,7 @@ guiTypes = {
 					name = "insyaa_invention_arms_menu"
 
 					position = { x = 357 y = 233 }
-					quadTextureSprite = "GFX_artificery_innovation_precursor_small"
+					quadTextureSprite = "GFX_artificery_innovation_military_small"
 					Orientation = "UPPER_LEFT"
 					scripted = yes
 					clicksound = back_click
@@ -4039,7 +4039,7 @@ guiTypes = {
 						name = "insyaa_invention_arms_1"
 
 						position = { x = 120 y = 567 }
-						quadTextureSprite = "GFX_artificery_innovation_precursor_small"
+						quadTextureSprite = "GFX_artificery_innovation_military_small"
 						Orientation = "UPPER_LEFT"
 						scripted = yes
 						clicksound = back_click
@@ -4048,7 +4048,7 @@ guiTypes = {
 						name = "insyaa_invention_arms_2"
 
 						position = { x = 186 y = 567 }
-						quadTextureSprite = "GFX_artificery_innovation_precursor_small"
+						quadTextureSprite = "GFX_artificery_innovation_military_small"
 						Orientation = "UPPER_LEFT"
 						scripted = yes
 						clicksound = back_click
@@ -4057,7 +4057,7 @@ guiTypes = {
 					# 	name = "insyaa_invention_arms_3"
 
 					# 	position = { x = 252 y = 567 }
-					# 	quadTextureSprite = "GFX_artificery_innovation_precursor_small"
+					# 	quadTextureSprite = "GFX_artificery_innovation_military_small"
 					# 	Orientation = "UPPER_LEFT"
 					# 	scripted = yes
 					# 	clicksound = back_click
@@ -4066,7 +4066,7 @@ guiTypes = {
 						name = "insyaa_invention_arms_4"
 
 						position = { x = 318 y = 567 }
-						quadTextureSprite = "GFX_artificery_innovation_precursor_small"
+						quadTextureSprite = "GFX_artificery_innovation_military_small"
 						Orientation = "UPPER_LEFT"
 						scripted = yes
 						clicksound = back_click
@@ -4075,7 +4075,7 @@ guiTypes = {
 						name = "insyaa_invention_arms_5"
 
 						position = { x = 384 y = 567 }
-						quadTextureSprite = "GFX_artificery_innovation_precursor_small"
+						quadTextureSprite = "GFX_artificery_innovation_military_small"
 						Orientation = "UPPER_LEFT"
 						scripted = yes
 						clicksound = back_click
@@ -4086,7 +4086,7 @@ guiTypes = {
 					name = "insyaa_invention_legs_menu"
 
 					position = { x = 51 y = 432 }
-					quadTextureSprite = "GFX_artificery_innovation_precursor_small"
+					quadTextureSprite = "GFX_artificery_innovation_military_small"
 					Orientation = "UPPER_LEFT"
 					scripted = yes
 					clicksound = back_click
@@ -4113,7 +4113,7 @@ guiTypes = {
 						name = "insyaa_invention_legs_1"
 
 						position = { x = 120 y = 567 }
-						quadTextureSprite = "GFX_artificery_innovation_precursor_small"
+						quadTextureSprite = "GFX_artificery_innovation_military_small"
 						Orientation = "UPPER_LEFT"
 						scripted = yes
 						clicksound = back_click
@@ -4122,7 +4122,7 @@ guiTypes = {
 						name = "insyaa_invention_legs_2"
 
 						position = { x = 186 y = 567 }
-						quadTextureSprite = "GFX_artificery_innovation_precursor_small"
+						quadTextureSprite = "GFX_artificery_innovation_military_small"
 						Orientation = "UPPER_LEFT"
 						scripted = yes
 						clicksound = back_click
@@ -4131,7 +4131,7 @@ guiTypes = {
 					# 	name = "insyaa_invention_legs_3"
 
 					# 	position = { x = 252 y = 567 }
-					# 	quadTextureSprite = "GFX_artificery_innovation_precursor_small"
+					# 	quadTextureSprite = "GFX_artificery_innovation_military_small"
 					# 	Orientation = "UPPER_LEFT"
 					# 	scripted = yes
 					# 	clicksound = back_click
@@ -4140,7 +4140,7 @@ guiTypes = {
 						name = "insyaa_invention_legs_4"
 
 						position = { x = 318 y = 567 }
-						quadTextureSprite = "GFX_artificery_innovation_precursor_small"
+						quadTextureSprite = "GFX_artificery_innovation_military_small"
 						Orientation = "UPPER_LEFT"
 						scripted = yes
 						clicksound = back_click
@@ -4149,7 +4149,7 @@ guiTypes = {
 						name = "insyaa_invention_legs_5"
 
 						position = { x = 384 y = 567 }
-						quadTextureSprite = "GFX_artificery_innovation_precursor_small"
+						quadTextureSprite = "GFX_artificery_innovation_military_small"
 						Orientation = "UPPER_LEFT"
 						scripted = yes
 						clicksound = back_click
