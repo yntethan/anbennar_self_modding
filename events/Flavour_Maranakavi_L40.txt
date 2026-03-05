@@ -2491,7 +2491,7 @@ country_event = {
 	option = {
 		name = flavour_maranakavi.67779.a
 		add_country_modifier = {
-			name = gacha_daza
+			name = gacha_daxa
 			duration = -1
 		}
 		custom_tooltip = LegendDaxa_tt

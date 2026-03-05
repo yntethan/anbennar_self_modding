@@ -153,7 +153,7 @@ gacha_ikhani = {
 	drill_gain_modifier = 1
 	cavalry_cost = -0.25
 }
-gacha_daza = {
+gacha_daxa = {
 	manpower_recovery_speed = 0.1
 	global_unrest = -2
 }

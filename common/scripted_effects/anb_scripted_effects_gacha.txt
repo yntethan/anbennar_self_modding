@@ -1151,3 +1151,47 @@ gacha_halfling_stormwatchers_effect = {
 		}
 	}
 }
+
+gacha_aviwe_penalty_effect = {
+	if = {
+		limit = { has_country_flag = LegendAviwe }
+		custom_tooltip = LegendAviwe_reward_tt
+		if = {
+			limit = { total_development = 1000 }
+			add_treasury = 250
+		}
+		else_if = {
+			limit = { total_development = 500 }
+			add_treasury = 125
+		}
+		else_if = {
+			limit = { total_development = 100 }
+			add_treasury = 75
+		}
+		else = {
+			add_treasury = 25
+		}
+	}
+}
+
+gacha_aviwe_effect = {
+	if = {
+		limit = { has_country_flag = LegendAviwe }
+		custom_tooltip = LegendAviwe_reward_tt
+		if = {
+			limit = { total_development = 1000 }
+			add_treasury = 125
+		}
+		else_if = {
+			limit = { total_development = 500 }
+			add_treasury = 50
+		}
+		else_if = {
+			limit = { total_development = 100 }
+			add_treasury = 25
+		}
+		else = {
+			add_treasury = 5
+		}
+	}
+}

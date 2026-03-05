@@ -507,8 +507,8 @@
  desc_gacha_kui:0 "Kui"
  gacha_ikhani:0 "§OIkhani§!"
  desc_gacha_ikhani:0 "Ikhani"
- gacha_daza:0 "§ODaza§!"
- desc_gacha_daza:0 "Daza"
+ gacha_daxa:0 "§ODaxa§!"
+ desc_gacha_daxa:0 "Daxa"
  gacha_aguntat:0 "§OAguntat§!"
  desc_gacha_aguntat:0 "Aguntat"
  gacha_sykar:0 "§OSykar§!"
@@ -587,13 +587,13 @@
  flavour_maranakavi.67778.d:0 "UNLOCK GACHA"
  flavour_maranakavi.67778.a:0 "UNLOCK GACHA"
  LegendBanniDiakarida_tt:0 "Winning a war grants §YMaranakavi§! §G5§! Republican Tradition and §G5§! Revolutionary Zeal.\n\n§YMaranakavi§! unlocks the '§YPermit Safe Passage§!' peace offer in all wars. This peace offer costs §Y10.0%§! warscore and grants Maranakavi §M5§! Mana per §Y50§! total development of the target country, capped at §M50§! Mana. It also §Glifts the fog of war§! from the target country for §Y5§! years."
- flavour_maranakavi.67779.t:0 "UNLOCK GACHA" #Daza
+ flavour_maranakavi.67779.t:0 "UNLOCK GACHA" #Daxa
  flavour_maranakavi.67779.d:0 "UNLOCK GACHA"
  flavour_maranakavi.67779.a:0 "UNLOCK GACHA"
  LegendDaxa_tt:0 "The '§YInfluenza§!' event no longer reduces administrative power, and the '§YQuarantined Influenza§!' modifier lasts half as long.\n\nOnce every §Y10§! years, insulting a country will trigger the '§YInfluenza§!' event for them."
- random_event.EVTOPTGacha23:0 "Daza's mastery over the plague shall aid us once again!"
- LegendDaxaCD:0 "Daza is resting!"
- desc_LegendDaxaCD:0 "Daza must recoup her material losses before inflicting another plague!"
+ random_event.EVTOPTGacha23:0 "Daxa's mastery over the plague shall aid us once again!"
+ LegendDaxaCD:0 "Daxa is resting!"
+ desc_LegendDaxaCD:0 "Daxa must recoup her material losses before inflicting another plague!"
  flavour_maranakavi.677710.t:0 "UNLOCK GACHA" #Aguntat
  flavour_maranakavi.677710.d:0 "UNLOCK GACHA"
  flavour_maranakavi.677710.a:0 "UNLOCK GACHA"
@@ -640,6 +640,7 @@
  flavour_maranakavi.677719.d:0 "UNLOCK GACHA"
  flavour_maranakavi.677719.a:0 "UNLOCK GACHA"
  LegendAviwe_tt:0 "The costs of §YMerfolk§! agendas are §Ghalved§!."
+ LegendAviwe_reward_tt:0 "§OAviwe§! grants us a boon!"
  flavour_maranakavi.677720.t:0 "UNLOCK GACHA" #Kamniel
  flavour_maranakavi.677720.d:0 "UNLOCK GACHA"
  flavour_maranakavi.677720.a:0 "UNLOCK GACHA"
