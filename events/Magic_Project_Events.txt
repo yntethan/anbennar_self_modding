@@ -9686,6 +9686,13 @@ country_event = {
 		name = magic_project_esthil_necronomics.11.a
 		ai_chance = { factor = 50 }
 	}
+
+	option = {
+		name = magic_project_esthil_necronomics.11.b
+		ai_chance = { factor = 50 }
+		add_treasury = -500
+		add_country_modifier = { name = B54_cmod_magic_project_mod_11_1 duration = -1 }
+	}
 }
 
 # Stage completion
