@@ -62,6 +62,12 @@ spriteTypes = {
 	}
 
 	spriteType = {
+		name = "GFX_flagship_A33_wyvern_platform"
+		texturefile = "gfx//interface//improved_crows_nest.tga"
+		loadType = "INGAME"
+	}
+
+	spriteType = {
 		name = "GFX_flagship_entombed_kraken_galleons"
 		texturefile = "gfx//interface//flahship_icon.tga"
 		loadType = "INGAME"
