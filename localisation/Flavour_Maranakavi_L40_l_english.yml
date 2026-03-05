@@ -590,10 +590,10 @@
  flavour_maranakavi.67779.t:0 "UNLOCK GACHA" #Daza
  flavour_maranakavi.67779.d:0 "UNLOCK GACHA"
  flavour_maranakavi.67779.a:0 "UNLOCK GACHA"
- LegendDaza_tt:0 "The '§YInfluenza§!' event no longer reduces administrative power, and the '§YQuarantined Influenza§!' modifier lasts half as long.\n\nOnce every §Y10§! years, insulting a country will trigger the '§YInfluenza§!' event for them."
+ LegendDaxa_tt:0 "The '§YInfluenza§!' event no longer reduces administrative power, and the '§YQuarantined Influenza§!' modifier lasts half as long.\n\nOnce every §Y10§! years, insulting a country will trigger the '§YInfluenza§!' event for them."
  random_event.EVTOPTGacha23:0 "Daza's mastery over the plague shall aid us once again!"
- LegendDazaCD:0 "Daza is resting!"
- desc_LegendDazaCD:0 "Daza must recoup her material losses before inflicting another plague!"
+ LegendDaxaCD:0 "Daza is resting!"
+ desc_LegendDaxaCD:0 "Daza must recoup her material losses before inflicting another plague!"
  flavour_maranakavi.677710.t:0 "UNLOCK GACHA" #Aguntat
  flavour_maranakavi.677710.d:0 "UNLOCK GACHA"
  flavour_maranakavi.677710.a:0 "UNLOCK GACHA"

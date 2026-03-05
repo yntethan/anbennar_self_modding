@@ -124,6 +124,7 @@ country_event = {
 		NOT = { adm = 2 }
 		NOT = { luck = yes }
 		has_regency = no
+		NOT = { has_estate_privilege = artifice_invention_incantation_bowls }
 	}
 
 	mean_time_to_happen = {
@@ -1774,6 +1775,10 @@ country_event = {
 
 	mean_time_to_happen = {
 		days = 1
+		modifier = {
+			factor = 0.1
+			has_country_flag = less_chance_of_bad_stab_events
+		}
 	}
 
 	option = {
@@ -1931,6 +1936,10 @@ country_event = {
 
 	mean_time_to_happen = {
 		days = 1
+		modifier = {
+			factor = 0.1
+			has_country_flag = less_chance_of_bad_stab_events
+		}
 	}
 
 	immediate = {
@@ -2070,6 +2079,10 @@ country_event = {
 
 	mean_time_to_happen = {
 		days = 1
+		modifier = {
+			factor = 0.1
+			has_country_flag = less_chance_of_bad_stab_events
+		}
 	}
 
 	immediate = {
@@ -2181,6 +2194,10 @@ country_event = {
 
 	mean_time_to_happen = {
 		days = 1
+		modifier = {
+			factor = 0.1
+			has_country_flag = less_chance_of_bad_stab_events
+		}
 	}
 
 	option = {
@@ -2319,6 +2336,10 @@ country_event = {
 
 	mean_time_to_happen = {
 		days = 1
+		modifier = {
+			factor = 0.1
+			has_country_flag = less_chance_of_bad_stab_events
+		}
 	}
 
 	option = {
@@ -2497,6 +2518,10 @@ country_event = {
 
 	mean_time_to_happen = {
 		days = 1
+		modifier = {
+			factor = 0.1
+			has_country_flag = less_chance_of_bad_stab_events
+		}
 	}
 
 	option = {
@@ -2680,6 +2705,10 @@ country_event = {
 		modifier = {
 			factor = 0.25
 			capital_scope = { continent = serpentspine }
+		}
+		modifier = {
+			factor = 0.1
+			has_country_flag = less_chance_of_bad_stab_events
 		}
 		modifier = {
 			factor = 1.1
@@ -3435,6 +3464,10 @@ country_event = {
 
 	mean_time_to_happen = {
 		days = 1
+		modifier = {
+			factor = 0.1
+			has_country_flag = less_chance_of_bad_stab_events
+		}
 	}
 
 	option = {
@@ -3758,6 +3791,10 @@ country_event = {
 
 	mean_time_to_happen = {
 		days = 1
+		modifier = {
+			factor = 0.1
+			has_country_flag = less_chance_of_bad_stab_events
+		}
 	}
 
 	option = {
@@ -3840,6 +3877,10 @@ country_event = {
 
 	mean_time_to_happen = {
 		days = 1
+		modifier = {
+			factor = 0.1
+			has_country_flag = less_chance_of_bad_stab_events
+		}
 	}
 
 	option = {
@@ -5960,7 +6001,7 @@ country_event = {
 	}
 
 	mean_time_to_happen = {
-		days = 1	
+		days = 1
 	}
 
 	option = {
@@ -6028,6 +6069,10 @@ country_event = {
 
 	mean_time_to_happen = {
 		days = 1
+		modifier = {
+			factor = 0.1
+			has_country_flag = less_chance_of_bad_stab_events
+		}
 	}
 
 	option = {
@@ -6170,6 +6215,10 @@ country_event = {
 
 	mean_time_to_happen = {
 		days = 1
+		modifier = {
+			factor = 0.1
+			has_country_flag = less_chance_of_bad_stab_events
+		}
 	}
 
 	option = {

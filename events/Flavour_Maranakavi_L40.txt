@@ -2484,7 +2484,7 @@ country_event = {
 	
 	immediate = {
 		hidden_effect = { 
-			set_country_flag = LegendDaza
+			set_country_flag = LegendDaxa
 		}
 	}
 
@@ -2494,7 +2494,7 @@ country_event = {
 			name = gacha_daza
 			duration = -1
 		}
-		custom_tooltip = LegendDaza_tt
+		custom_tooltip = LegendDaxa_tt
 	}
 }
 

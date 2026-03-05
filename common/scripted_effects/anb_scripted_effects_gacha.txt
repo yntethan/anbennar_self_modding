@@ -184,7 +184,7 @@ clear_all_prepped_gacha_flags = {
 	clr_country_flag = LegendKuiActive
 	clr_country_flag = LegendIkhaniActive
 	clr_country_flag = LegendBanniDiakaridaActive
-	clr_country_flag = LegendDazaActive
+	clr_country_flag = LegendDaxaActive
 	clr_country_flag = LegendAguntatActive
 	clr_country_flag = LegendSykarActive
 	clr_country_flag = LegendAethronActive
@@ -252,7 +252,7 @@ grant_legend = {
 		country_event = { id = flavour_maranakavi.67778 }
 	}
 	if = {
-		limit = { has_country_flag = LegendDazaActive }
+		limit = { has_country_flag = LegendDaxaActive }
 		country_event = { id = flavour_maranakavi.67779 }
 	}
 	if = {
@@ -635,9 +635,9 @@ gacha_setup_next_legend = {
 		set_country_flag = LegendBanniDiakaridaActive
 	}
 	else_if = {
-		limit = { has_country_flag = LegendDazaNext }
-		clr_country_flag = LegendDazaNext
-		set_country_flag = LegendDazaActive
+		limit = { has_country_flag = LegendDaxaNext }
+		clr_country_flag = LegendDaxaNext
+		set_country_flag = LegendDaxaActive
 	}
 	else_if = {
 		limit = { has_country_flag = LegendAguntatNext }
@@ -825,11 +825,11 @@ gacha_setup_next_legend = {
 		}
 		1 = {
 			trigger = { 
-				NOT = { has_country_flag = LegendDaza }
-				NOT = { has_country_flag = LegendDazaActive }
+				NOT = { has_country_flag = LegendDaxa }
+				NOT = { has_country_flag = LegendDaxaActive }
 				has_country_modifier = unlocked_fangaula_gacha
 			}
-			set_country_flag = LegendDazaNext
+			set_country_flag = LegendDaxaNext
 		}
 		1 = {
 			trigger = { 

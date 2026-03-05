@@ -4,7 +4,7 @@ namespace = merfolk_events
 ###SYSTEM EVENTS###
 ###################
 
-province_event = { #Merfolk agendas
+province_event = { #Merfolk agendas [lowered potential works]
 	id = merfolk_events.0
 	title = merfolk_events.0.t
 	desc = merfolk_events.0.desc
@@ -30,37 +30,26 @@ province_event = { #Merfolk agendas
 			owner = { clr_country_flag = in_merfolk_agenda }
 			merfolk_clear_all_agendas_effect = yes
 		}
+		owner = {
+			if = {
+				limit = { check_variable = { which = MerfolkLoweredPenatly value = 1 } }
+				change_variable = { which = MerfolkLoweredPenatly value = -1 }
+			}
+			change_variable = {
+				which = MerfolkTreatedCounter
+				value = 1
+			}
+		}
 	}
 
 	option = {
 		name = merfolk_events.0.a
 		ai_chance = { factor = 1 }
 		trigger = { has_province_flag = send_delegation_unlock_flag }
-		if = {
-			limit = { owner = { has_country_flag = LegendAviwe } }
-			owner = {
-				add_dip_power = -25
-				if = {
-					limit = { total_development = 1000 }
-					add_treasury = -250
-				}
-				else_if = {
-					limit = { total_development = 500 }
-					add_treasury = -125
-				}
-				else_if = {
-					limit = { total_development = 100 }
-					add_treasury = -75
-				}
-				else = {
-					add_treasury = -25
-				}
-				merfolk_add_opinion_effect_large = yes
-			}
-		}
-		else = {
-			owner = {
-				add_dip_power = -50
+		owner = {
+			add_dip_power = -50
+			if = {
+				limit = { NOT = { check_variable = { which = MerfolkLoweredPenatly value = 1 } } }
 				if = {
 					limit = { total_development = 1000 }
 					add_treasury = -500
@@ -76,8 +65,25 @@ province_event = { #Merfolk agendas
 				else = {
 					add_treasury = -50
 				}
-				merfolk_add_opinion_effect_large = yes
 			}
+			else = {
+				if = {
+					limit = { total_development = 1000 }
+					add_treasury = -250
+				}
+				else_if = {
+					limit = { total_development = 500 }
+					add_treasury = -100
+				}
+				else_if = {
+					limit = { total_development = 100 }
+					add_treasury = -50
+				}
+				else = {
+					add_treasury = -10
+				}
+			}
+			merfolk_add_opinion_effect_large = yes
 		}
 	}
 
@@ -85,31 +91,10 @@ province_event = { #Merfolk agendas
 		name = merfolk_events.0.b
 		ai_chance = { factor = 1 }
 		trigger = { has_province_flag = send_weapons_unlock_flag }
-		if = {
-			limit = { owner = { has_country_flag = LegendAviwe } }
-			owner = {
-				add_mil_power = -25
-				if = {
-					limit = { total_development = 1000 }
-					add_treasury = -250
-				}
-				else_if = {
-					limit = { total_development = 500 }
-					add_treasury = -125
-				}
-				else_if = {
-					limit = { total_development = 100 }
-					add_treasury = -75
-				}
-				else = {
-					add_treasury = -25
-				}
-				merfolk_add_opinion_effect_large = yes
-			}
-		}
-		else = {
-			owner = {
-				add_mil_power = -50
+		owner = {
+			add_mil_power = -50
+			if = {
+				limit = { NOT = { check_variable = { which = MerfolkLoweredPenatly value = 1 } } }
 				if = {
 					limit = { total_development = 1000 }
 					add_treasury = -500
@@ -125,8 +110,25 @@ province_event = { #Merfolk agendas
 				else = {
 					add_treasury = -50
 				}
-				merfolk_add_opinion_effect_large = yes
 			}
+			else = {
+				if = {
+					limit = { total_development = 1000 }
+					add_treasury = -250
+				}
+				else_if = {
+					limit = { total_development = 500 }
+					add_treasury = -100
+				}
+				else_if = {
+					limit = { total_development = 100 }
+					add_treasury = -50
+				}
+				else = {
+					add_treasury = -10
+				}
+			}
+			merfolk_add_opinion_effect_large = yes
 		}
 	}
 	
@@ -134,48 +136,44 @@ province_event = { #Merfolk agendas
 		name = merfolk_events.0.c
 		ai_chance = { factor = 1 }
 		trigger = { has_province_flag = conduct_surveys_unlock_flag }
-		if = {
-			limit = { owner = { has_country_flag = LegendAviwe } }
-			owner = {
-				add_adm_power = -25
-				if = {
-					limit = { total_development = 1000 }
-					add_treasury = -250
-				}
-				else_if = {
-					limit = { total_development = 500 }
-					add_treasury = -125
-				}
-				else_if = {
-					limit = { total_development = 100 }
-					add_treasury = -75
-				}
-				else = {
-					add_treasury = -25
-				}
-				merfolk_add_opinion_effect_large = yes
+		owner = {
+			add_adm_power = -50
+			if = {
+				limit = { NOT = { check_variable = { which = MerfolkLoweredPenatly value = 1 } } }
+					if = {
+						limit = { total_development = 1000 }
+						add_treasury = -500
+					}
+					else_if = {
+						limit = { total_development = 500 }
+						add_treasury = -250
+					}
+					else_if = {
+						limit = { total_development = 100 }
+						add_treasury = -150
+					}
+					else = {
+						add_treasury = -50
+					}
 			}
-		}
-		else = {
-			owner = {
-				add_adm_power = -50
+			else = {
 				if = {
 					limit = { total_development = 1000 }
-					add_treasury = -500
-				}
-				else_if = {
-					limit = { total_development = 500 }
 					add_treasury = -250
 				}
 				else_if = {
-					limit = { total_development = 100 }
-					add_treasury = -150
+					limit = { total_development = 500 }
+					add_treasury = -100
 				}
-				else = {
+				else_if = {
+					limit = { total_development = 100 }
 					add_treasury = -50
 				}
-				merfolk_add_opinion_effect_large = yes
+				else = {
+					add_treasury = -10
+				}
 			}
+			merfolk_add_opinion_effect_large = yes
 		}
 	}
 
@@ -183,13 +181,12 @@ province_event = { #Merfolk agendas
 		name = merfolk_events.0.d
 		ai_chance = { factor = 1 }
 		trigger = { has_province_flag = allow_freedom_of_movement_unlock_flag }
-
 		if = {
-			limit = { owner = { has_country_flag = LegendAviwe } }
-			add_local_autonomy = 25
+			limit = { owner = { NOT = { check_variable = { which = MerfolkLoweredPenatly value = 1 } } } }
+			add_local_autonomy = 50
 		}
 		else = {
-			add_local_autonomy = 50
+			add_local_autonomy = 25
 		}
 		owner = { merfolk_add_opinion_effect_large = yes }
 	}
@@ -198,16 +195,21 @@ province_event = { #Merfolk agendas
 		name = merfolk_events.0.e
 		ai_chance = { factor = 1 }
 		trigger = { has_province_flag = flood_lands_unlock_flag }
-
-		if = {
-			limit = { owner = { has_country_flag = LegendAviwe } }
-			owner = {
+		owner = {
+			if = {
+				limit = { NOT = { check_variable = { which = MerfolkLoweredPenatly value = 1 } } }
+				change_estate_land_share = {
+					estate = all
+					share = 2
+				}
+			}
+			else = {
 				change_estate_land_share = {
 					estate = all
 					share = 1
 				}
-				merfolk_add_opinion_effect_large = yes
 			}
+			merfolk_add_opinion_effect_large = yes
 		}
 		else = {
 			owner = {
@@ -224,13 +226,15 @@ province_event = { #Merfolk agendas
 		name = merfolk_events.0.f
 		ai_chance = { factor = 1 }
 		trigger = { has_province_flag = mint_currency_unlock_flag }
-
-		if = {
-			limit = { owner = { has_country_flag = LegendAviwe } }
-			owner = {
-				add_inflation = 0.5
-				merfolk_add_opinion_effect_large = yes
+		owner = {
+			if = {
+				limit = { NOT = { check_variable = { which = MerfolkLoweredPenatly value = 1 } } }
+				add_inflation = 1
 			}
+			else = {
+				add_inflation = 0.5
+			}
+			merfolk_add_opinion_effect_large = yes
 		}
 		else = {
 			owner = {
@@ -244,9 +248,14 @@ province_event = { #Merfolk agendas
 		name = merfolk_events.0.g
 		ai_chance = { factor = 1 }
 		trigger = { has_province_flag = bow_ruler_unlock_flag }
-
 		owner = {
-			add_legitimacy = -30
+			if = {
+				limit = { NOT = { check_variable = { which = MerfolkLoweredPenatly value = 1 } } }
+				add_legitimacy = -30
+			}
+			else = {
+				add_legitimacy = -15
+			}
 			merfolk_add_opinion_effect_large = yes
 		}
 	}
@@ -255,13 +264,15 @@ province_event = { #Merfolk agendas
 		name = merfolk_events.0.h
 		ai_chance = { factor = 1 }
 		trigger = { has_province_flag = bow_demands_unlock_flag }
-
-		if = {
-			limit = { owner = { has_country_flag = LegendAviwe } }
-			owner = {
-				add_prestige = -10
-				merfolk_add_opinion_effect_large = yes
+		owner = {
+			if = {
+				limit = { NOT = { check_variable = { which = MerfolkLoweredPenatly value = 1 } } }
+				add_prestige = -20
 			}
+			else = {
+				add_prestige = -10
+			}
+			merfolk_add_opinion_effect_large = yes
 		}
 		else = {
 			owner = {
@@ -275,9 +286,14 @@ province_event = { #Merfolk agendas
 		name = merfolk_events.0.i
 		ai_chance = { factor = 1 }
 		trigger = { has_province_flag = partake_ritual_unlock_flag }
-
 		owner = {
-			add_devotion = -30
+			if = {
+				limit = { NOT = { check_variable = { which = MerfolkLoweredPenatly value = 1 } } }
+				add_devotion = -30
+			}
+			else = {
+				add_devotion = -15
+			}
 			merfolk_add_opinion_effect_large = yes
 		}
 	}
@@ -286,14 +302,15 @@ province_event = { #Merfolk agendas
 		name = merfolk_events.0.j
 		ai_chance = { factor = 1 }
 		trigger = { has_province_flag = cede_waters_unlock_flag }
-
-		if = {
-			limit = { owner = { has_country_flag = LegendAviwe } }
-			owner = {
+		owner = {
+			if = {
+				limit = { NOT = { check_variable = { which = MerfolkLoweredPenatly value = 1 } } }
 				add_stability = -1
-				add_adm_power = 50
-				merfolk_add_opinion_effect_large = yes
 			}
+			else = {
+				add_adm_power = -75
+			}
+			merfolk_add_opinion_effect_large = yes
 		}
 		else = {
 			owner = {
