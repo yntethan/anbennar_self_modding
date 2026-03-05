@@ -130,13 +130,13 @@ country_event = {
 
 	option = {
 		name = flavour_zerat.1001.a
-		add_years_of_income = 0.5
+		add_years_of_income = -0.5
 		anzara_add_gov_power = { amount = 10 }
 	}
 
 	option = {
 		name = flavour_zerat.1001.b
-		add_years_of_income = 0.5
+		add_years_of_income = -0.5
 		5898 = { #Karassk
 			light_ship = ROOT
 			light_ship = ROOT
@@ -426,7 +426,7 @@ country_event = { #Naga Protests
 		name = flavour_zerat.1014.a
 		add_estate_loyalty = {
 			estate = estate_church
-			loyalty = -10
+			loyalty = 10
 		}
 		add_country_modifier = {
 			name = zerat_naga_protest_let_go
@@ -435,7 +435,7 @@ country_event = { #Naga Protests
 		every_owned_province = {
 			limit = { has_province_flag = zerat_naga_protest }
 			spawn_rebels = {
-				size = 3
+				size = 2
 				type = anzalkatsa_rebels
 			}
 			add_nationalism = 5
@@ -446,7 +446,7 @@ country_event = { #Naga Protests
 		name = flavour_zerat.1014.b #Crackdown
 		add_estate_loyalty = {
 			estate = estate_church
-			loyalty = 10
+			loyalty = -10
 		}
 		add_country_modifier = {
 			name = zerat_naga_protest_crackdown
@@ -506,7 +506,7 @@ country_event = { #The Rogue Naga
 			limit = { has_province_flag = zerat_rogue_naga }
 			spawn_rebels = {
 				type = anzalkatsa_rebels
-				size = 3
+				size = 2
 			}
 			add_devastation = 20
 		}
@@ -571,7 +571,7 @@ country_event = { #The Rhada Naga
 			limit = { has_province_flag = zerat_rhada_naga }
 			spawn_rebels = {
 				type = anzalkatsa_rebels
-				size = 3
+				size = 2
 			}
 		}
 	}

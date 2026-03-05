@@ -2253,6 +2253,9 @@ custom_button = {
 			custom_trigger_tooltip = {
 				tooltip = zerat_conquest_trigger_tt
 				any_neighbor_country = {
+					capital_scope = {
+						superregion = taneyas_superregion
+					}
 					NOT = { is_subject_of = ROOT }
 					NOT = { alliance_with = ROOT }
 					any_owned_province = {
@@ -2279,6 +2282,9 @@ custom_button = {
 			}
 			random_neighbor_country = {
 				limit = {
+					capital_scope = {
+						superregion = taneyas_superregion
+					}
 					NOT = { is_subject_of = ROOT }
 					NOT = { alliance_with = ROOT }
 				}

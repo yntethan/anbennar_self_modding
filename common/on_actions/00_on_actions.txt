@@ -27259,11 +27259,11 @@ on_core = { #ROOT - Province, #FROM - Country that gets the core
 					province_id = 5650 #Shalazar
 				} 
 			}
-			owner = { anzara_add_gov_power = { amount = 3 } }
+			owner = { anzara_add_gov_power = { amount = 2} }
 		}
 		else_if = {
 			limit = { superregion = taneyas_superregion }
-			owner = { anzara_add_gov_power = { amount = 1 } }
+			owner = { anzara_add_gov_power = { amount = 0.5 } }
 		}
 	}
 }

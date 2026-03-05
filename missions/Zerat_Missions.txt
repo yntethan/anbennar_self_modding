@@ -64,7 +64,7 @@ zerat_1 = {
 				}
 			}
 			custom_tooltip = mission_alternatively_tt
-			custom_tooltip = zerat_consolidate_the_manors_1_tt
+			custom_tooltip = zerat_consolidate_the_manors_2_tt
 			if = {
 				limit = {
 					has_estate_privilege = estate_nobility_scaleguard_minor_houses
