@@ -788,6 +788,7 @@ estate_adventurers_heroes_in_the_army = {
 				has_country_flag = Z88_heros_upgrade_1_mod
 				is_or_was_tag = { tag = A33 }
 				mission_completed = gor_vazumbrog_serpentspine_reclamation_force
+				mission_completed = L40_maranakavi_the_racket
 			}
 		}
 		modifier = {
@@ -857,6 +858,57 @@ estate_adventurers_heroes_in_the_army = {
 			max_absolutism = 10
 			general_cost = -0.25
 			leader_land_shock = 1
+		}
+	}
+	conditional_modifier = {
+		trigger = { mission_completed = L40_maranakavi_the_racket }
+		modifier = {
+			global_tariffs = -0.15
+		}
+	}
+	conditional_modifier = {
+		trigger = { 
+			mission_completed = L40_maranakavi_the_racket
+			any_subject_country = { is_subject_of_type = private_enterprise }
+			NOT = {
+				calc_true_if = {
+					amount = 2
+					any_subject_country = { is_subject_of_type = private_enterprise }
+				}
+			}
+		}
+		modifier = {
+			trade_efficiency = 0.05
+		}
+	}
+	conditional_modifier = {	
+		trigger = { 
+			mission_completed = L40_maranakavi_the_racket
+			calc_true_if = {
+				amount = 2
+				any_subject_country = { is_subject_of_type = private_enterprise }
+			}
+			NOT = {
+				calc_true_if = {
+					amount = 3
+					any_subject_country = { is_subject_of_type = private_enterprise }
+				}
+			}
+		}
+		modifier = {
+			trade_efficiency = 0.1
+		}
+	}
+	conditional_modifier = {
+		trigger = { 
+			mission_completed = L40_maranakavi_the_racket
+			calc_true_if = {
+				amount = 3
+				any_subject_country = { is_subject_of_type = private_enterprise }
+			}
+		}
+		modifier = {
+			trade_efficiency = 0.15
 		}
 	}
 	ai_will_do = {
@@ -19267,60 +19319,87 @@ estate_burghers_wheel_subjects = { #This privilege has every "conditional" effec
 	}
 	conditional_modifier = {
 		trigger = { overlord = { has_country_flag = LegendAzaly } }
-		global_colonial_growth = 25
+		modifier = {
+			global_colonial_growth = 25
+		}
 	}
 	conditional_modifier = {
 		trigger = { 
 			overlord = { has_country_flag = LegendHeimir }
 			capital_scope = { superregion = tanib_dajek_superregion } 
 		}
-		hostile_attrition = 1
-		range = 0.5
-		trade_range_modifier = 0.5
+		modifier = {
+			hostile_attrition = 1
+			range = 0.5
+			trade_range_modifier = 0.5
+		}
 	}
 	conditional_modifier = {
 		trigger = { overlord = { has_country_flag = LegendKabil } }
-		tolerance_own = 3
-		global_missionary_strength = 0.03
+		modifier = {
+			tolerance_own = 3
+			global_missionary_strength = 0.03
+		}
 	}
 	conditional_modifier = {
 		trigger = { overlord = { has_country_flag = LegendTaelarios } }
-		candidate_random_bonus = 1
+		modifier = {
+			candidate_random_bonus = 1
+		}
 	}
 	conditional_modifier = {
 		trigger = { 
 			overlord = { has_country_flag = LegendTvara } 
 			has_divert_trade = yes 
 		}
-		liberty_desire = -15
+		modifier = {
+			liberty_desire = -15
+		}
 	}
 	conditional_modifier = {
 		trigger = {
 			is_colonial_nation = yes
 			has_country_flag = trade_power_transfer_ld_flag
 		}
-		liberty_desire = -5
+		modifier = {
+			liberty_desire = -5
+		}
 	}
 	conditional_modifier = {
 		trigger = {
 			is_colonial_nation = yes
 			has_country_flag = encourage_cash_crops_ld_flag
 		}
-		liberty_desire = -5
+		modifier = {
+			liberty_desire = -5
+		}
 	}
 	conditional_modifier = {
 		trigger = {
 			is_colonial_nation = yes
 			has_country_flag = increase_naval_force_limit_ld_flag
 		}
-		liberty_desire = -5
+		modifier = {
+			liberty_desire = -5
+		}
 	}
 	conditional_modifier = {
 		trigger = {
 			is_colonial_nation = yes
 			has_country_flag = increase_gold_tax_ld_flag
 		}
-		liberty_desire = -5
+		modifier = {
+			liberty_desire = -5
+		}
+	}
+	conditional_modifier = {
+		trigger = {
+			is_subject_of_type = private_enterprise
+			overlord = { mission_completed = L40_maranakavi_the_racket }
+		}
+		modifier = {
+			colonists = 1
+		}
 	}
 	on_invalid = { clear_subject_gacha_effects = yes }
 }

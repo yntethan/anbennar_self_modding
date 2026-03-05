@@ -1128,15 +1128,71 @@ maranakavi_missions_1b = {
 		position = 11
 
 		provinces_to_highlight = {
-			
+			if = {
+				limit = {
+					NOT = {
+						ROOT = {
+							num_of_provinces_owned_or_owned_by_subjects_with = {
+								value = 5
+								colonial_region = colonial_isles
+								is_city = yes
+							}
+						}
+					}
+				}
+				colonial_region = colonial_isles
+				NOT = { owned_by = ROOT }
+				NOT = { owned_by_subject_of = ROOT }
+			}
 		}
 
 		trigger = {
-			
+			has_discovered = 8
+			has_discovered = 451
+			any_province = {
+				colonial_region = colonial_trollsbay
+				has_discovered = ROOT
+			}
+			any_subject_country = {
+				is_colonial_nation_of = ROOT
+				capital_scope = { colonial_region = colonial_isles }
+			}
+			OR = {
+				any_subject_country = {
+					is_colonial_nation_of = ROOT
+					capital_scope = { colonial_region = colonial_endralliande }
+					num_of_cities = 15
+				}
+				custom_trigger_tooltip = {
+					tooltip = L40_slave_trade_started
+					has_global_flag = green_slave_demand
+				}
+			}
 		}
 
 		effect = {
-			
+			random_subject_country = {
+				limit = {
+					is_colonial_nation = yes
+					capital_scope = { colonial_region = colonial_isles }
+				}
+				override_country_name = YUYENAKAVI
+				if = {
+					limit = { NOT = { is_subject_of_type = private_enterprise } }
+					ROOT = {
+						create_subject = {
+							subject = PREV
+							subject_type = private_enterprise
+						}
+					}
+				}
+			}
+			custom_tooltip = L40_better_private_enterprises_tt
+			set_country_flag = L40_private_enterprise_ld_buff_flag
+			add_country_modifier = {
+				name = L40_all_around
+				duration = -1
+			}
 		}
 	}
 
@@ -1152,11 +1208,17 @@ maranakavi_missions_1b = {
 		}
 
 		trigger = {
-			
+			mercantilism = 65
+			has_estate_privilege = estate_adventurers_heroes_in_the_army
+			estate_loyalty = {
+				estate = estate_adventurers
+				loyalty = 60
+			}
 		}
 
 		effect = {
-			
+			add_army_tradition = 30
+			custom_tooltip = L40_the_racket_tt
 		}
 	}
 

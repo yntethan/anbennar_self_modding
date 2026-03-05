@@ -4361,6 +4361,10 @@ country_event = {
 			add_republican_tradition = -20
 		}
 		clr_country_flag = spent_money_flag
+		if = {
+			limit = { has_country_modifier = unlocked_horashesh_gacha }
+			change_mana = { amount = 5 }
+		}
 	}
 
 	option = {

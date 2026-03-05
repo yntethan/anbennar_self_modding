@@ -74,6 +74,9 @@ L40_magical_expertise = {
 L40_true_love = {
 	max_flagships = 1
 }
+L40_radio_free = {
+	institution_growth = 2
+}
 unlocked_horashesh_gacha = { #5 mana every election
 	max_estate_spell_levels = 1
 }
@@ -442,6 +445,9 @@ L40_government_overreach = {
 L40_follow_the_cries = {
 	colonist_placement_chance = 0.25
 	colony_cost_modifier = -0.25
+}
+L40_all_around = {
+	mercantilism_cost = -0.5
 }
 
 #Election Stuff
