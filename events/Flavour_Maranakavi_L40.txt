@@ -2473,7 +2473,7 @@ country_event = {
 	}
 }
 
-#Daza
+#Daxa
 country_event = {
 	id = flavour_maranakavi.67779
 	title = flavour_maranakavi.67779.t
