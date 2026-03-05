@@ -1235,14 +1235,7 @@ zerat_3 = {
 						alliance_with = L95 #Rayaz
 					}
 				}
-				custom_tooltip = BONUS_REWARD_YES
-				hidden_effect = {
-					L96 = { break_alliance = L95 }
-				}
-			}
-			else = { custom_tooltip = BONUS_REWARD_YES }
-			tooltip = {
-				L95 = { break_alliance = L96 }
+				L96 = { break_alliance = L95 }
 			}
 			custom_tooltip = " " #Linebreak
 			add_country_modifier = {
@@ -1862,7 +1855,10 @@ zerat_4 = {
 			NOT = {
 				AND = {
 					owned_by = ROOT
-					culture = ichiadza_lizardfolk
+					AND = {
+						culture = ichiadza_lizardfolk
+						province_id = 5977 #Kagyan
+					}
 				}
 			}
 		} 
@@ -1880,7 +1876,10 @@ zerat_4 = {
 						}
 						AND = {
 							owned_by = ROOT
-							culture = ichiadza_lizardfolk
+							OR = {
+								culture = ichiadza_lizardfolk
+								province_id = 5977 #Kagyan
+							}
 						}
 					}
 				}
@@ -1902,6 +1901,11 @@ zerat_4 = {
 		effect = {  
 			custom_tooltip = zerat_remove_riverclaw_tt
 			hidden_effect = {
+				taneyas_superregion = {
+					clr_province_flag = rayaz_starting_province
+					clr_province_flag = asarta_starting_province
+					clr_province_flag = arazin_starting_province
+				}
 				remove_country_modifier = zerat_one_lizard
 				add_country_modifier = {
 					name = zerat_one_lizard_2

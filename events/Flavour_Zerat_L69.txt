@@ -20,7 +20,7 @@ country_event = {
 				NOT = { 
 					estate_loyalty = {
 						estate = estate_nobles
-						loyalty = 50
+						loyalty = 30
 					}
 				}
 			}
