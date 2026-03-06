@@ -1135,15 +1135,46 @@ lodhum_feywoods_branch_1 = {
 			else_if = {
 				limit = {
 					OR = {
-						exists = I26
-						exists = I27
-						exists = I28
-						exists = I29
-						exists = I30
-						exists = I31
-						exists = I32
-						exists = I33
-						exists = I34
+						I26 = {
+							exists = yes
+							NOT = { is_subject = yes }
+						}
+						I27 = {
+							exists = yes
+							NOT = { is_subject = yes }
+						}
+						I28 = {
+							exists = yes
+							NOT = { is_subject = yes }
+						}
+						I29 = {
+							exists = yes
+							NOT = { is_subject = yes }
+						}
+						I30 = {
+							exists = yes
+							NOT = { is_subject = yes }
+						}
+						I31 = {
+							exists = yes
+							NOT = { is_subject = yes }
+						}
+						I32 = {
+							exists = yes
+							NOT = { is_subject = yes }
+						}
+						I33 = {
+							exists = yes
+							NOT = { is_subject = yes }
+						}
+						I34 = {
+							exists = yes
+							NOT = { is_subject = yes }
+						}
+					}
+					OR = {
+						has_opinion = { who = ROOT value = 100 }
+						is_rival = ROOT
 					}
 				}
 				add_treasury = -100
@@ -1151,15 +1182,15 @@ lodhum_feywoods_branch_1 = {
 				random_country = {
 					limit = {
 						OR = {
-							exists = I26
-							exists = I27
-							exists = I28
-							exists = I29
-							exists = I30
-							exists = I31
-							exists = I32
-							exists = I33
-							exists = I34
+							tag = I26
+							tag = I27
+							tag = I28
+							tag = I29
+							tag = I30
+							tag = I31
+							tag = I32
+							tag = I33
+							tag = I34
 						}
 						OR = {
 							has_opinion = { who = ROOT value = 100 }
@@ -1430,39 +1461,39 @@ lodhum_feywoods_branch_1 = {
 					OR = {
 						AND = {
 							exists = I26
-							NOT = { I26 = { is_rival = ROOT } }
+							I26 = { is_rival = ROOT }
 						}
 						AND = {
 							exists = I27
-							NOT = { I27 = { is_rival = ROOT } }
+							I27 = { is_rival = ROOT }
 						}
 						AND = {
 							exists = I28
-							NOT = { I28 = { is_rival = ROOT } }
+							I28 = { is_rival = ROOT }
 						}
 						AND = {
 							exists = I29
-							NOT = { I29 = { is_rival = ROOT } }
+							I29 = { is_rival = ROOT }
 						}
 						AND = {
 							exists = I30
-							NOT = { I30 = { is_rival = ROOT } }
+							I30 = { is_rival = ROOT }
 						}
 						AND = {
 							exists = I31
-							NOT = { I31 = { is_rival = ROOT } }
+							I31 = { is_rival = ROOT }
 						}
 						AND = {
 							exists = I32
-							NOT = { I32 = { is_rival = ROOT } }
+							I32 = { is_rival = ROOT }
 						}
 						AND = {
 							exists = I33
-							NOT = { I33 = { is_rival = ROOT } }
+							I33 = { is_rival = ROOT }
 						}
 						AND = {
 							exists = I34
-							NOT = { I34 = { is_rival = ROOT } }
+							I34 = { is_rival = ROOT }
 						}
 					}
 				}
