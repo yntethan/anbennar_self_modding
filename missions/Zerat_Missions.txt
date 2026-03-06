@@ -123,25 +123,25 @@ zerat_1 = {
 
 		effect = {  
 			6024 = { #Asparimu
+				add_base_manpower = 2
 				add_province_modifier = {
 					name = zerat_shield_of_taneyas
 					duration = -1
 				}
-				add_base_manpower = 2
 			}
 			5911 = { #Thusk Nith
+				add_base_manpower = 2
 				add_province_modifier = {
 					name = zerat_shield_of_taneyas
 					duration = -1
 				}
-				add_base_manpower = 2
 			}
-			3921 = { #Azasi
+			3217 = { #Azasi
+				add_base_manpower = 2
 				add_province_modifier = {
 					name = zerat_shield_of_taneyas
 					duration = -1
 				}
-				add_base_manpower = 2
 			}
 			aramoole_area = {
 				add_permanent_claim = ROOT
@@ -2010,7 +2010,7 @@ zerat_4 = {
 					province_id = 5650
 					NOT = {
 						has_great_project = {
-							type = dummy_shalazar_spire
+							type = any
 							tier = 1
 						}
 					}
@@ -2028,7 +2028,7 @@ zerat_4 = {
 			OR = {
 				5650 = { #Shalazar
 					has_great_project = {
-						type = dummy_shalazar_spire
+						type = any
 						tier = 1
 					}
 				}
@@ -2071,7 +2071,7 @@ zerat_4 = {
 				is_capital_of = ROOT
 				development = 45
 				has_great_project = {
-					type = dummy_shalazar_spire
+					type = any
 					tier = 3
 				}
 			}
