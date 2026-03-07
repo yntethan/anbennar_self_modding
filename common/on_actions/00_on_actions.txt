@@ -6806,9 +6806,7 @@ on_government_change = {
 on_native_change_government = {
 	if = {
 		limit = {
-			has_country_flag = {
-				kooras_native_building_conversion_flag
-			}
+			has_country_flag = kooras_native_building_conversion_flag
 		}
 		every_owned_province = {
 			limit = {

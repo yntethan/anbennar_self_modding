@@ -326,7 +326,7 @@ kooras_2 = {
 						has_kobold_minority_trigger = yes
 					}
 				}
-				value = 5
+				amount = 5
 			}
 		}
 
@@ -625,6 +625,7 @@ kooras_4 = {
 
 		effect = { 
 			add_prestige = 20
+			add_tribal_development_scaling = { key = 2 }
 		}
 	}
 

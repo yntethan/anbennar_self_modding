@@ -978,7 +978,7 @@ ardimyan_unified_agriculture = {
 law_of_change = {
 	icon = "bloodgroves_law"
 	potential = {
-		culture = kooras
+		primary_culture = kooras
 	}
 	trigger = {
 		mission_completed = kooras_settling_the_interior

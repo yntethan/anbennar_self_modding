@@ -11,13 +11,11 @@ country_decisions = {
             OR = {
                 torn_gates_superregion = {
                     type = any
-                    limit = {
-                        province_is_on_an_island = yes
-                        NOT = {
-                            tribal_owner = ROOT
-                            owned_by = ROOT
-                            is_city = yes
-                        }
+                    province_is_on_an_island = yes
+                    NOT = {
+                        tribal_owner = ROOT
+                        owned_by = ROOT
+                        is_city = yes
                     }
                     num_of_units_in_province = {
                         who = ROOT 
@@ -26,13 +24,11 @@ country_decisions = {
                 }
                 ruin_proper_superregion = {
                     type = any
-                    limit = {
-                        province_is_on_an_island = yes
-                        NOT = {
-                            tribal_owner = ROOT
-                            owned_by = ROOT
-                            is_city = yes
-                        }
+                    province_is_on_an_island = yes
+                    NOT = {
+                        tribal_owner = ROOT
+                        owned_by = ROOT
+                        is_city = yes
                     }
                     num_of_units_in_province = {
                         who = ROOT 
@@ -41,16 +37,27 @@ country_decisions = {
                 }
                 eordand_superregion = {
                     type = any
-                    limit = {
-                        province_is_on_an_island = yes
-                        NOT = {
-                            tribal_owner = ROOT
-                            owned_by = ROOT
-                            is_city = yes
-                        }
+                    province_is_on_an_island = yes
+                    NOT = {
+                        tribal_owner = ROOT
+                        owned_by = ROOT
+                        is_city = yes
                     }
                     num_of_units_in_province = {
-                        who = ROOT
+                        who = ROOT 
+                        amount = 4
+                    }
+                }
+                effelai_superregion = {
+                    type = any
+                    province_is_on_an_island = yes
+                    NOT = {
+                        tribal_owner = ROOT
+                        owned_by = ROOT
+                        is_city = yes
+                    }
+                    num_of_units_in_province = {
+                        who = ROOT 
                         amount = 4
                     }
                 }
@@ -59,6 +66,7 @@ country_decisions = {
             adm = 25
             dip = 25
         }
+        
         effect = {
             add_treasury = -25
             add_dip_power = -25
@@ -69,6 +77,7 @@ country_decisions = {
                         superregion = torn_gates_superregion
                         superregion = ruin_proper_superregion
                         superregion = eordand_superregion
+                        superregion = effelai_superregion
                     }
                     province_is_on_an_island = yes
                     NOT = {
