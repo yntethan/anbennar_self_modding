@@ -874,7 +874,7 @@ estate_adventurers_heroes_in_the_army = {
 			NOT = {
 				calc_true_if = {
 					amount = 2
-					any_subject_country = { is_subject_of_type = private_enterprise }
+					all_subject_country = { is_subject_of_type = private_enterprise }
 				}
 			}
 		}
@@ -887,12 +887,12 @@ estate_adventurers_heroes_in_the_army = {
 			mission_completed = L40_maranakavi_the_racket
 			calc_true_if = {
 				amount = 2
-				any_subject_country = { is_subject_of_type = private_enterprise }
+				all_subject_country = { is_subject_of_type = private_enterprise }
 			}
 			NOT = {
 				calc_true_if = {
 					amount = 3
-					any_subject_country = { is_subject_of_type = private_enterprise }
+					all_subject_country = { is_subject_of_type = private_enterprise }
 				}
 			}
 		}
@@ -905,7 +905,7 @@ estate_adventurers_heroes_in_the_army = {
 			mission_completed = L40_maranakavi_the_racket
 			calc_true_if = {
 				amount = 3
-				any_subject_country = { is_subject_of_type = private_enterprise }
+				all_subject_country = { is_subject_of_type = private_enterprise }
 			}
 		}
 		modifier = {

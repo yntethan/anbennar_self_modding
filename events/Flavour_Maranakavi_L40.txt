@@ -1551,6 +1551,34 @@ country_event = {
 	}
 }
 
+country_event = {
+	id = flavour_maranakavi.42
+	title = flavour_maranakavi.42.t
+	desc = flavour_maranakavi.42.d
+	picture = CROSSROAD_eventPicture
+	
+	is_triggered_only = yes
+
+	option = {
+		name = flavour_maranakavi.42.a
+		ai_chance = { factor = 25 }
+		L40 = { create_kizynakavi_subject = { country = ROOT } }
+	}
+
+	option = {
+		name = flavour_maranakavi.42.b
+		trigger = {
+			OR = {
+				ai = no
+				total_development = 200
+			}
+		}
+		ai_chance = { factor = 75 }
+		add_prestige = -20
+		add_power_projection = -20
+	}
+}
+
 #Gacha stuff
 country_event = {
 	id = flavour_maranakavi.69 #Should not be called directly. Fire .71
@@ -1626,11 +1654,18 @@ country_event = {
 		OR = {
 			AND = {
 				L40 = { NOT = { has_country_flag = L40_better_adoption_flag } }
-				total_development = 150
+				owner = { total_development = 150 }
 			}
 			AND = {
-				L40 = { has_country_flag = L40_better_adoption_flag }
-				total_development = 300
+				L40 = { 
+					has_country_flag = L40_better_adoption_flag
+					NOT = { has_country_flag = L40_best_adoption_flag } 
+				}
+				owner = { total_development = 300 }
+			}
+			AND = {
+				L40 = { has_country_flag = L40_best_adoption_flag }
+				owner = { total_development = 600 }
 			}
 		}
 		NOT = { has_country_flag = L40_manual_adoption_flag }
@@ -1676,6 +1711,10 @@ country_event = {
 			AND = {
 				L40 = { has_country_flag = L40_better_adoption_flag }
 				NOT = { total_development = 300 }
+			}
+			AND = {
+				L40 = { has_country_flag = L40_best_adoption_flag }
+				NOT = { total_development = 600 }
 			}
 		}
 	}

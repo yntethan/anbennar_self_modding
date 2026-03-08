@@ -45,6 +45,10 @@ po_adopt = {
 		hidden_trigger = {
 			OR = {
 				AND = {
+					has_country_flag = L40_best_adoption_flag
+					FROM = { NOT = { total_development = 600 } }
+				}
+				AND = {
 					has_country_flag = L40_better_adoption_flag
 					FROM = { NOT = { total_development = 300 } }
 				}

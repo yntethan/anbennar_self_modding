@@ -1327,7 +1327,7 @@ maranakavi_missions_2b = {
 					OR = {
 						AND = {
 							NOT = { country_or_subject_holds = ROOT }
-							NOT = { owner = { capital_scope = europe } }
+							NOT = { owner = { capital_scope = { continent = europe } } }
 							is_city = yes 
 						}
 						is_city = no
@@ -1539,7 +1539,6 @@ maranakavi_missions_2b = {
 				limit = { 8 = { NOT = { owned_by = ROOT } } }
 				8 = { owner = { has_90_opinion_improved_relation = { target = ROOT } } }
 			}
-			has_mana = { amount = 100 }
 			OR = {
 				check_variable = {
 					which = NumObtainedLegends
@@ -1550,6 +1549,7 @@ maranakavi_missions_2b = {
 					value = 300
 				}
 			}
+			has_mana = { amount = 100 }
 			custom_trigger_tooltip = {
 				tooltip = tychomancy_not_active_tt
 				NOT = { has_country_flag = tychomancy_in_progress }
@@ -2050,14 +2050,55 @@ maranakavi_missions_4b = {
 		position = 9
 
 		provinces_to_highlight = {
-			
+			OR = {
+				AND = {
+					province_id = 6632
+					OR = {
+						NOT = { owned_by = ROOT }
+						NOT = {
+							has_great_project = {
+								type = lizardfolk_port
+								tier = 1
+							}
+						}
+					}
+				}
+				AND = {
+					ROOT = {
+						NOT = {
+							num_of_provinces_owned_or_owned_by_subjects_with = {
+								value = 25
+								culture_group = halfling
+							}
+						}
+					}
+					culture_group = halfling
+					NOT = { country_or_subject_holds = ROOT }
+				}
+			}
 		}
 
 		trigger = {
-			
+			6632 = {
+				owned_by = ROOT
+				has_great_project = {
+					type = lizardfolk_port
+					tier = 1
+				}
+			}
+			num_of_provinces_owned_or_owned_by_subjects_with = {
+				value = 25
+				culture_group = halfling
+			}
+			OR = {
+				any_subject_country = { culture_group = lizardfolk }
+				all_country = { NOT = { culture_group = lizardfolk } }
+			}
 		}
 
 		effect = {
+			custom_tooltip = focusing_now_free_tt
+			set_country_flag = focusing_is_free_flag
 			country_event = {
 				id = flavour_maranakavi.37
 			}
@@ -2072,11 +2113,60 @@ maranakavi_missions_4b = {
 		position = 10
 
 		provinces_to_highlight = {
-			
+			OR = {
+				AND = {
+					OR = {
+						province_id = 5921
+						province_id = 6032
+						area = noor_zerat_area
+					}
+					NOT = { country_or_subject_holds = ROOT }
+				}
+				AND = {
+					NOT = { 5971 = { country_or_subject_holds = ROOT } }
+					NOT = { 5650 = { country_or_subject_holds = ROOT } }
+					NOT = { 5585 = { country_or_subject_holds = ROOT } }
+					NOT = { 5763 = { country_or_subject_holds = ROOT } }
+					OR = {
+						province_id = 5971
+						province_id = 5650
+						province_id = 5585
+						province_id = 5763
+					}
+				}
+				AND = {
+					province_id = 1458
+					NOT = {
+						1458 = {
+							trade_share = {
+								country = ROOT
+								share = 50
+							}
+						}
+					}
+				}
+			}
 		}
 
 		trigger = {
-			
+			5921 = { country_or_subject_holds = ROOT }
+			6032 = { country_or_subject_holds = ROOT }
+			OR = {
+				5971 = { country_or_subject_holds = ROOT }
+				5650 = { country_or_subject_holds = ROOT }
+				5585 = { country_or_subject_holds = ROOT }
+				5763 = { country_or_subject_holds = ROOT }
+			}
+			1458 = {
+				trade_share = {
+					country = ROOT
+					share = 50
+				}
+			}
+			noor_zerat_area = {
+				type = all
+				country_or_subject_holds = ROOT
+			}
 		}
 
 		effect = {
@@ -2095,15 +2185,55 @@ maranakavi_missions_4b = {
 		position = 11
 
 		provinces_to_highlight = {
-			
+			OR = {
+				province_id = 5529
+				province_id = 5505
+			}
+			NOT = { has_discovered = ROOT }
 		}
 
 		trigger = {
-			
+			check_variable = {
+				which = NumObtainedLegends
+				value = 3
+			}
+			has_cast_war_magic = yes
+			has_discovered = 5529
+			has_discovered = 5505
 		}
 
 		effect = {
-			
+			custom_tooltip = L40_take_up_the_buck_tt
+			tooltip = {
+				add_permanent_province_modifier = {
+					name = L40_mengi_hindered_slave_trade
+					duration = -1
+				}
+				custom_tooltip = L40_until_trade_good_changes_tt
+			}
+			hidden_effect = {
+				5529 = {
+					owner = {
+						ROOT = {
+							declare_war_with_cb = {
+								who = PREV
+								casus_belli = cb_trade_conflict
+							}
+						}
+					}
+				}
+				5505 = {
+					owner = {
+						ROOT = {
+							declare_war_with_cb = {
+								who = PREV
+								casus_belli = cb_trade_conflict
+							}
+						}
+					}
+				}
+				set_country_flag = L40_trade_conflict_win_flag
+			}
 		}
 	}
 
@@ -2116,15 +2246,86 @@ maranakavi_missions_4b = {
 		position = 12
 
 		provinces_to_highlight = {
-			
+			OR = {
+				AND = {
+					province_id = 6118
+					OR = {
+						NOT = { country_or_subject_holds = ROOT }
+						NOT = { development = 20 }
+						has_production_building_trigger = no
+					}
+				}
+				AND = {
+					calc_true_if = {
+						amount = 4
+						all_province = {
+							OR = {
+								region = denibari_region
+								region = yetefesefi_region
+								region = telekenid_region
+								region = dreksaret_region
+							}
+							trade_goods = slaves
+						}
+					}
+					OR = {
+						region = denibari_region
+						region = yetefesefi_region
+						region = telekenid_region
+						region = dreksaret_region
+					}
+					trade_goods = slaves
+				}
+			}
 		}
 
 		trigger = {
-			
+			6118 = {
+				country_or_subject_holds = ROOT
+				development = 20
+				has_production_building_trigger = yes
+			}
+			NOT = {
+				calc_true_if = {
+					amount = 4
+					all_province = {
+						OR = {
+							region = denibari_region
+							region = yetefesefi_region
+							region = telekenid_region
+							region = dreksaret_region
+						}
+						trade_goods = slaves
+					}
+				}
+			}
 		}
 
 		effect = {
-			
+			if = {
+				limit = { 6118 = { NOT = { owned_by = ROOT } } }
+				6118 = { cede_province = ROOT }
+			}
+			6118 = {
+				add_province_modifier = {
+					name = L40_digging_deeper
+					duration = -1
+				}
+			}
+			every_country = {
+				limit = {
+					OR = {
+						capital_scope = { region = denibari_region }
+						capital_scope = { region = yetefesefi_region }
+						capital_scope = { region = telekenid_region }
+						capital_scope = { region = dreksaret_region }
+					}
+					any_owned_province = { trade_goods = slaves }
+				}
+				country_event = {
+					id = flavour_maranakavi.47
+				}
+			}
 		}
 	}
 
@@ -2137,14 +2338,83 @@ maranakavi_missions_4b = {
 		position = 13
 
 		provinces_to_highlight = {
-			
+			owned_by = ROOT
+			is_owned_by_trade_company = yes
+			NOT = {
+				OR = {
+					num_investments_in_trade_company_region = { 
+						investment = governor_general_mansion
+						value = 1
+					}
+					num_investments_in_trade_company_region = { 
+						investment = townships
+						value = 1
+					}
+					num_investments_in_trade_company_region = { 
+						investment = property_appraiser
+						value = 1
+					}
+					num_investments_in_trade_company_region = { 
+						investment = admiralty
+						value = 1
+					}
+					num_investments_in_trade_company_region = { 
+						investment = officers_mess
+						value = 1
+					}
+				}
+			}
 		}
 
 		trigger = {
-			
+			check_variable = {
+				which = NumTychomancyCast
+				value = 6
+			}
+			calc_true_if = {
+				amount = 3
+				OR = {
+					all_owned_province = {
+						num_investments_in_trade_company_region = { 
+							investment = governor_general_mansion
+							value = 1
+						}
+					}
+					all_owned_province = {
+						num_investments_in_trade_company_region = { 
+							investment = townships
+							value = 1
+						}
+					}
+					all_owned_province = {
+						num_investments_in_trade_company_region = { 
+							investment = property_appraiser
+							value = 1
+						}
+					}
+					all_owned_province = {
+						num_investments_in_trade_company_region = { 
+							investment = admiralty
+							value = 1
+						}
+					}
+					all_owned_province = {
+						num_investments_in_trade_company_region = { 
+							investment = officers_mess
+							value = 1
+						}
+					}
+				}
+			}
+			has_mana = { amount = 100 }
+			custom_trigger_tooltip = {
+				tooltip = tychomancy_not_active_tt
+				NOT = { has_country_flag = tychomancy_in_progress }
+			}
 		}
 
 		effect = {
+			change_mana = { amount = -100 }
 			country_event = {
 				id = flavour_maranakavi.39
 			}
@@ -2159,11 +2429,60 @@ maranakavi_missions_4b = {
 		position = 14
 
 		provinces_to_highlight = {
-			
+			OR = {
+				AND = {
+					ROOT = {
+						NOT = {
+							num_of_provinces_owned_or_owned_by_subjects_with = {
+								value = 50
+								OR = {
+									region = bulwar_proper_region
+									region = harpy_hills_region
+									region = bahar_region
+								}
+							}
+						}
+					}
+					OR = {
+						region = bulwar_proper_region
+						region = harpy_hills_region
+						region = bahar_region
+					}
+					NOT = { country_or_subject_holds = ROOT }
+				}
+				AND = {
+					superregion = bulwar_superregion
+					is_capital = yes
+					NOT = { owner = { is_subject_of = ROOT } }
+					NOT = { owner = { alliance_with = ROOT } }
+					owner = { has_been_insulted_by_root = no }
+				}
+			}
 		}
 
 		trigger = {
-			
+			num_of_provinces_owned_or_owned_by_subjects_with = {
+				value = 50
+				OR = {
+					region = bulwar_proper_region
+					region = harpy_hills_region
+					region = bahar_region
+				}
+			}
+			all_country = {
+				OR = {
+					AND = {
+						capital_scope = { superregion = bulwar_superregion }
+						OR = {
+							has_been_insulted_by_root = yes
+							alliance_with = ROOT
+							is_subject_of = ROOT
+						}
+					}
+					NOT = { capital_scope = { superregion = bulwar_superregion } }
+				}
+			}
+			has_cast_protected_journey = yes
 		}
 
 		effect = {
@@ -2181,15 +2500,57 @@ maranakavi_missions_4b = {
 		position = 15
 
 		provinces_to_highlight = {
-			
+			continent = africa
+			trade_goods = slaves
 		}
 
 		trigger = {
-			
+			custom_trigger_tooltip = {
+				tooltip = L40_has_horashesh_wheel_tt
+				has_country_modifier = unlocked_horashesh_gacha
+			}
+			custom_trigger_tooltip = {
+				tooltip = L40_has_fangaula_wheel_tt
+				has_country_modifier = unlocked_fangaula_gacha
+			}
+			custom_trigger_tooltip = {
+				tooltip = L40_has_taneyas_wheel_tt
+				has_country_modifier = unlocked_taneyas_gacha
+			}
+			custom_trigger_tooltip = {
+				tooltip = L40_has_northsalahad_wheel_tt
+				has_country_modifier = unlocked_northsalahad_gacha
+			}
+			custom_trigger_tooltip = {
+				tooltip = L40_has_uppersorrow_wheel_tt
+				has_country_modifier = unlocked_uppersorrow_gacha
+			}
+			custom_trigger_tooltip = {
+				tooltip = L40_has_djinnwarosa_wheel_tt
+				has_country_modifier = unlocked_djinnwarosa_gacha
+			}
+			custom_trigger_tooltip = {
+				tooltip = L40_has_mengi_wheel_tt
+				has_country_modifier = unlocked_mengi_gacha
+			}
+			custom_trigger_tooltip = {
+				tooltip = L40_has_eastsalahad_wheel_tt
+				has_country_modifier = unlocked_eastsalahad_gacha
+			}
+			custom_trigger_tooltip = {
+				tooltip = L40_has_bulwar_wheel_tt
+				has_country_modifier = unlocked_bulwar_gacha
+			}
+			africa = {
+				type = all
+				NOT = { trade_goods = slaves }
+			}
 		}
 
 		effect = {
-			
+			custom_tooltip = L40_money_spinner_reward_tt
+			set_country_flag = L40_money_spinner_flag
+			set_country_flag = L40_best_adoption_flag
 		}
 	}
 }

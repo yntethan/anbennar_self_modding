@@ -7252,6 +7252,10 @@ on_war_declaration_effect = {
 					L40 = { has_country_flag = L40_better_adoption_flag }
 					FROM = { NOT = { total_development = 300 } }
 				}
+				AND = {
+					L40 = { has_country_flag = L40_best_adoption_flag }
+					FROM = { NOT = { total_development = 600 } }
+				}
 			}
 		}
 		FROM = { set_country_flag = adoption_war_primary_target }
@@ -9291,8 +9295,15 @@ on_development_effect = {
 					owner = { total_development = 150 }
 				}
 				AND = {
-					L40 = { has_country_flag = L40_better_adoption_flag }
+					L40 = { 
+						has_country_flag = L40_better_adoption_flag
+						NOT = { has_country_flag = L40_best_adoption_flag } 
+					}
 					owner = { total_development = 300 }
+				}
+				AND = {
+					L40 = { has_country_flag = L40_best_adoption_flag }
+					owner = { total_development = 600 }
 				}
 			}
 			owner = { NOT = { has_country_flag = L40_manual_adoption_flag } }
@@ -15360,6 +15371,10 @@ on_province_owner_change_effect = {
 					L40 = { has_country_flag = L40_better_adoption_flag }
 					NOT = { owner = { total_development = 300 } }
 				}
+				AND = {
+					L40 = { has_country_flag = L40_best_adoption_flag }
+					NOT = { owner = { total_development = 600 } }
+				}
 			}
 		}
 		owner = {
@@ -15386,8 +15401,15 @@ on_province_owner_change_effect = {
 					owner = { total_development = 150 }
 				}
 				AND = {
-					L40 = { has_country_flag = L40_better_adoption_flag }
+					L40 = { 
+						has_country_flag = L40_better_adoption_flag
+						NOT = { has_country_flag = L40_best_adoption_flag } 
+					}
 					owner = { total_development = 300 }
+				}
+				AND = {
+					L40 = { has_country_flag = L40_best_adoption_flag }
+					owner = { total_development = 600 }
 				}
 			}
 			owner = { NOT = { has_country_flag = L40_manual_adoption_flag } }

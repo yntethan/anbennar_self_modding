@@ -10854,6 +10854,15 @@ kizynakavi_reform = {
 		max_absolutism = -99
 	}
 
+	effect = {
+		hidden_effect = {
+			every_owned_province = {
+				limit = { trade_goods = slaves }
+				change_trade_goods = unknown
+			}
+		}
+	}
+
 	duration = 2
 	rulers_can_be_generals = no
 	#Done in blocks to try and preserve some kind of order
@@ -10944,6 +10953,15 @@ gacha_kizynakavi_reform = {
 		global_institution_spread = 0.33
 		republican_tradition = 0.5
 		max_absolutism = -99
+	}
+
+	effect = {
+		hidden_effect = {
+			every_owned_province = {
+				limit = { trade_goods = slaves }
+				change_trade_goods = unknown
+			}
+		}
 	}
 
 	duration = 15

@@ -21579,7 +21579,7 @@ create_kizynakavi_subject = {
 			set_estate_privilege = estate_burghers_wheel_subjects
 			largest_increase_of_halfling_tolerance_effect = yes
 			largest_increase_of_halfling_tolerance_effect = yes
-			apply_subject_gacha_effects = yes
+			L40_apply_subject_gacha_and_mission_effects = yes
 		}
 		if = {
 			limit = { $country$ = { NOT = { religion = nakavy_avo } } }
