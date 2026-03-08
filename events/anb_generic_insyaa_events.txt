@@ -2038,8 +2038,9 @@ country_event = { #Automatory event
 		name = insyaa_flavour.50.a
 		goto = event_province
 		event_target:event_province = {
-			add_mechanim_minority_size_effect = yes
-			hidden_effect = {
+			custom_tooltip = add_mechanim_minority_large_effect_tooltip
+			hidden_effect = { #Geminus
+				add_mechanim_minority_size_effect = yes
 				add_mechanim_minority_size_effect = yes
 			}
 		}
@@ -2238,6 +2239,41 @@ country_event = { #Self Repair Army Manpower notif event
 			divide_variable = { self_repair = 1000 }
 			var_effect_granular = { effect = add_manpower var = self_repair sign = + }
 		}
+	}
+}
+country_event = { #Precursor Relics Discovered
+	id = insyaa_flavour.56
+	title = insyaa_flavour.56.t
+	desc = insyaa_flavour.56.d
+	picture = KOBOLD_HOARD_eventPicture
+	
+	is_triggered_only = yes
+
+	immediate = {
+		hidden_effect = {
+			random_owned_province = {
+				limit = {
+					continent = oceania
+					NOT = { has_province_flag = precursor_steel_tracking }
+					NOT = { trade_goods = precursor_relics }
+				}
+				save_event_target_as = artificery_precursor_relic_target
+				set_province_flag = precursor_steel_tracking
+			}
+		}
+	}
+
+	option = {	#Yey
+		name = insyaa_flavour.56.a
+		goto = artificery_precursor_relic_target
+		event_target:artificery_precursor_relic_target = {
+			change_trade_goods = precursor_relics
+		}
+	}
+	
+	option = {	#No thanks
+		name = insyaa_flavour.56.b
+
 	}
 }
 country_event = { #artifice_invention_reverse_mechanim

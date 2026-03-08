@@ -13301,8 +13301,10 @@ custom_button = {
 	frame = {
 		number = 3
 		trigger = {
-			has_estate_privilege = artifice_invention_memory_module
-			has_estate_privilege = artifice_invention_behavioral_chip
+			OR = {
+				has_estate_privilege = artifice_invention_memory_module
+				has_estate_privilege = artifice_invention_behavioral_chip
+			}
 		}
 	}
 	trigger = {
@@ -13429,8 +13431,10 @@ custom_button = {
 	frame = {
 		number = 3
 		trigger = {
-			has_estate_privilege = artifice_invention_okalu_scanners
-			has_estate_privilege = artifice_invention_construction_bots
+			OR = {
+				has_estate_privilege = artifice_invention_okalu_scanners
+				has_estate_privilege = artifice_invention_construction_bots
+			}
 		}
 	}
 	trigger = {
@@ -13557,8 +13561,10 @@ custom_button = {
 	frame = {
 		number = 3
 		trigger = {
-			has_estate_privilege = artifice_invention_fireproof_plating
-			has_estate_privilege = artifice_invention_mechanim_regiments
+			OR = {
+				has_estate_privilege = artifice_invention_fireproof_plating
+				has_estate_privilege = artifice_invention_mechanim_regiments
+			}
 		}
 	}
 	trigger = {
@@ -13685,8 +13691,10 @@ custom_button = {
 	frame = {
 		number = 3
 		trigger = {
-			has_estate_privilege = artifice_invention_pillar_scouts
-			has_estate_privilege = artifice_invention_auto_scribes
+			OR = {
+				has_estate_privilege = artifice_invention_pillar_scouts
+				has_estate_privilege = artifice_invention_auto_scribes
+			}
 		}
 	}
 	trigger = {
@@ -13872,8 +13880,10 @@ custom_button = {
 	frame = {
 		number = 3
 		trigger = {
-			has_estate_privilege = artifice_invention_crop_enlarge
-			has_estate_privilege = artifice_invention_assisted_growth
+			OR = {
+				has_estate_privilege = artifice_invention_crop_enlarge
+				has_estate_privilege = artifice_invention_assisted_growth
+			}
 		}
 	}
 	trigger = {
@@ -13996,8 +14006,10 @@ custom_button = {
 	frame = {
 		number = 3
 		trigger = {
-			has_estate_privilege = artifice_invention_titano_weed
-			has_estate_privilege = artifice_invention_tgs_farmland
+			OR = {
+				has_estate_privilege = artifice_invention_titano_weed
+				has_estate_privilege = artifice_invention_tgs_farmland
+			}
 		}
 	}
 	trigger = {
@@ -14186,8 +14198,10 @@ custom_button = {
 	frame = {
 		number = 3
 		trigger = {
-			has_estate_privilege = artifice_invention_animal_gene
-			has_estate_privilege = artifice_invention_tgs_livestock
+			OR = {
+				has_estate_privilege = artifice_invention_animal_gene
+				has_estate_privilege = artifice_invention_tgs_livestock
+			}
 		}
 	}
 	trigger = {
@@ -14314,8 +14328,10 @@ custom_button = {
 	frame = {
 		number = 3
 		trigger = {
-			has_estate_privilege = artifice_invention_seed_siege
-			has_estate_privilege = artifice_invention_titano_artif
+			OR = {
+				has_estate_privilege = artifice_invention_seed_siege
+				has_estate_privilege = artifice_invention_titano_artif
+			}
 		}
 	}
 	trigger = {
@@ -14787,8 +14803,10 @@ custom_button = {
 	frame = {
 		number = 3
 		trigger = {
-			has_estate_privilege = artifice_invention_sonic_weaponary
-			has_estate_privilege = artifice_invention_sonic_amplifiers
+			OR = {
+				has_estate_privilege = artifice_invention_sonic_weaponary
+				has_estate_privilege = artifice_invention_sonic_amplifiers
+			}
 		}
 	}
 	trigger = {
@@ -14911,8 +14929,10 @@ custom_button = {
 	frame = {
 		number = 3
 		trigger = {
-			has_estate_privilege = artifice_invention_memory_storage
-			has_estate_privilege = artifice_invention_mechanim_deconstructor
+			OR = {
+				has_estate_privilege = artifice_invention_memory_storage
+				has_estate_privilege = artifice_invention_mechanim_deconstructor
+			}
 		}
 	}
 	trigger = {

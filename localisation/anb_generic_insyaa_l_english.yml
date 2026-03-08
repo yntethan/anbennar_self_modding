@@ -302,6 +302,11 @@
  insyaa_flavour.55.a: "At ease, soldiers."
  insyaa_flavour.55.b: "At ease, soldiers.(hide event for future)"
  insyaa_flavour.55.tt: "Gain §G[Root.self_repair.GetValue]§! Manpower."
+
+ insyaa_flavour.56.t: "TODO"
+ insyaa_flavour.56.d: "TODO"
+ insyaa_flavour.56.a: "Pretty nice?"
+ insyaa_flavour.56.b: "No!"
   #Inventions
  insyaa_flavour.100.t: "TODO"
  insyaa_flavour.100.d: "TO DO?"

@@ -13203,6 +13203,22 @@ on_four_year_pulse_4 = {
 					id = insyaa_flavour.53
 				}
 			}
+			2 = {
+				trigger = {
+					OR = {
+						has_estate_privilege = artifice_invention_steel_tracking
+						has_estate_privilege = artifice_invention_mech_steel_detector
+					}
+					any_owned_province = {
+						continent = oceania
+						NOT = { has_province_flag = precursor_steel_tracking }
+						NOT = { trade_goods = precursor_relics }
+					}
+				}
+				country_event = {
+					id = insyaa_flavour.56
+				}
+			}
 			10 = {
 
 			}
