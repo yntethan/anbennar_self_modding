@@ -452,6 +452,9 @@ L40_all_around = {
 L40_rout_the_kult = {
 	local_missionary_strength = 0.05
 }
+L40_call_of_the_sea = {
+	trade_goods_size_modifier = 0.2
+}
 
 #Election Stuff
 nakavi_centrist = {

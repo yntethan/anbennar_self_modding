@@ -1098,6 +1098,19 @@ L40_apply_subject_gacha_and_mission_effects = {
 			}
 		}
 	}
+	if = {
+		limit = {
+			overlord = { mission_completed = L40_maranakavi_deep_pockets }
+		}
+		every_owned_province = {
+			limit = { island = yes }
+			cede_province = L40
+			add_province_modifier = {
+				name = L40_call_of_the_sea
+				duration = -1
+			}
+		}
+	}
 }
 
 clear_subject_gacha_effects = {

@@ -2279,7 +2279,9 @@ maranakavi_missions_5b = {
 		position = 11
 
 		provinces_to_highlight = {
-			
+			country_or_subject_holds = ROOT
+			island = yes
+			NOT = { has_building = coastal_defence }
 		}
 
 		trigger = {
@@ -2321,15 +2323,52 @@ maranakavi_missions_5b = {
 		position = 12
 
 		provinces_to_highlight = {
-			
+			area = aakeiritki_area
+			NOT = { country_or_subject_holds = ROOT }
 		}
 
 		trigger = {
-			
+			aakeiritki_area = {
+				type = all
+				country_or_subject_holds = ROOT
+			}
+			custom_trigger_tooltip = {
+				tooltip = L40_unlocked_komina_tt
+				has_country_flag = LegendKomina
+			}
+			if = {
+				limit = { has_country_flag = LegendKomina }
+				S70 = { NOT = { liberty_desire = 50 } }
+			}
 		}
 
 		effect = {
-			
+			if = {
+				limit = { NOT = { has_global_flag = shadowtree_purified } }
+				6690 = {
+					add_great_project = {
+						type = shadowroot_matriarch_purified
+					}
+					destroy_great_project = {
+						type = shadowroot_matriarch
+					}
+					cancel_construction = yes
+				}		
+				set_global_flag = shadowtree_purified
+			}
+			aakeiritki_area = {
+				limit = { NOT = { owned_by = ROOT } }
+				cede_province = ROOT
+			}
+			aakeiritki_area = {
+				add_permanent_province_modifier = {
+					name = L40_ananena_howls
+					duration = -1
+				}
+			}
+			custom_tooltip = L40_lock_infamy_tt
+			clr_estate_witch_king_points = yes
+			set_country_flag = cannot_change_estate_infamy_flag
 		}
 	}
 }

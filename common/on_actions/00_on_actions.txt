@@ -25365,8 +25365,7 @@ on_colony_established = {
 			}
 		}
 	}	
-	}
-	if = {
+	if = { #Maranakavi
 		limit = {
 			has_province_modifier = L40_fatherland_cometh_empty
 			owner = {

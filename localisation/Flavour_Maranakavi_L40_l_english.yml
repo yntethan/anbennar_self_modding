@@ -110,6 +110,10 @@
  L40_maranakavi_the_killing_title:0 "The Killing"
  L40_maranakavi_the_killing_desc:0 "[Root.GetTheKillingDesc]"
  L40_the_killing_desc:0 "The Killing"
+ L40_unlocked_komina_tt:0 "[Root.GetKominaSpoilerDesc]"
+ L40_unlocked_komina_spoiler:0 "The §OShadow Swamp Wheel regional adjunct§! has been constructed."
+ L40_unlocked_komina_done:0 "A deal has been struck with §OAuntie Komina§!."
+ L40_lock_infamy_tt:0 "The §YMihipha's§! §MInfamy§! is now locked at §TParagon§!."
  L40_maranakavi_the_racket_title:0 "The Racket"
  L40_maranakavi_the_racket_desc:0 "[Root.GetTheRacketDesc]"
  L40_the_racket_desc:0 "The Racket"
@@ -385,6 +389,8 @@
  desc_L40_all_around:0 "The spread of our values makes foreign nations friendlier. Friendlier foreign nations increase their trade with us. Trade allows us to more effectively spread our values. Spin, spin, spin..."
  L40_rout_the_kult:0 "Rout The Kult"
  desc_L40_rout_the_kult:0 "Rout The Kult"
+ L40_call_of_the_sea:0 "Call Of The Sea"
+ desc_L40_call_of_the_sea:0 "Call Of The Sea"
 
  #Government and Estates
  NASCENT_DEMOCRACY:0 "Nascent Democracy"

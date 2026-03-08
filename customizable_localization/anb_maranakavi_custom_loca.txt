@@ -565,3 +565,15 @@ defined_text = {
 		localisation_key = maranakavi_spoiler
 	}
 }
+
+defined_text = {
+	name = GetKominaSpoilerDesc
+	random = no
+	text = {
+		localisation_key = L40_unlocked_komina_done
+		trigger = { has_country_flag = LegendKomina }
+	}
+	text = {
+		localisation_key = L40_unlocked_komina_spoiler
+	}
+}
