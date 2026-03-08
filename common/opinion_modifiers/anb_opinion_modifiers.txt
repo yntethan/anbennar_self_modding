@@ -3871,3 +3871,6 @@ nationalist_elected = {
 shadow_swamp_first_elected = {
 	opinion = 50
 }
+purchase_of_anbenncost = {
+	opinion = -100
+}

@@ -1050,7 +1050,7 @@ gacha_setup_next_legend = {
 	}
 }
 
-apply_subject_gacha_effects = {
+L40_apply_subject_gacha_and_mission_effects = {
 	if = {
 		limit = {
 			overlord = { has_country_flag = LegendAguntat }

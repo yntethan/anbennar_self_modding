@@ -7,6 +7,22 @@ trade_node_clovesight = {
 	province_id = 3082
 }
 
+trade_node_trollsbay = {
+	province_id = 1519
+}
+
+trade_node_ruined_sea = {
+	province_id = 1527
+}
+
+trade_node_banished_isles = {
+	province_id = 1504
+}
+
+trade_node_divenhal_gate = {
+	province_id = 1259
+}
+
 in_nakavi = {
 	OR = {
 		has_government_attribute = heads_the_nakavi

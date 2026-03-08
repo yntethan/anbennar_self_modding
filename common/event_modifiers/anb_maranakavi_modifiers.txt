@@ -449,6 +449,9 @@ L40_follow_the_cries = {
 L40_all_around = {
 	mercantilism_cost = -0.5
 }
+L40_rout_the_kult = {
+	local_missionary_strength = 0.05
+}
 
 #Election Stuff
 nakavi_centrist = {
