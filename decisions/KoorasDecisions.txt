@@ -94,4 +94,32 @@ country_decisions = {
             }
         }
     }
+
+    kooras_recruit_explorer = {
+        potential = {
+            has_country_flag = kooras_recruit_explorer_unlock
+            government = native
+        }
+        allow = {
+            hidden_trigger = {
+                has_country_flag = kooras_recruit_explorer_unlock
+            }
+            NOT = {
+                has_country_modifier = kooras_recruit_explorer_cooldown
+            }
+        }
+        
+        effect = {
+            create_explorer = {
+			    tradition = 60
+		    }
+            hidden_effect = {
+                add_country_modifier = {
+                    name = kooras_recruit_explorer_cooldown
+                    duration = 3650
+                }
+            }
+            custom_tooltip = kooras_recruit_explorer_cooldown_tt
+        }
+    }
 }

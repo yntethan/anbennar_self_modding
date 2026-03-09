@@ -267,7 +267,7 @@ country_event = {
 }
 
 country_event = {
-	id = kooras_events.8 #Learning From the Smallfolk
+	id = kooras_events.8 #The Blood Trade
 	title = kooras_events.8.t
 	desc = kooras_events.8.d
 	picture = SCOTTISH_MERCENARIES_eventPicture
@@ -277,6 +277,56 @@ country_event = {
 
 	option = {
 		name = kooras_events.8.a
-		set_country_flag = kooras_settle_across_the_waterworld_unlock
+		add_adm_power = 100
+		add_dip_power = 100
+		add_mil_power = 100
+		capital_scope = {
+			add_province_modifier = {
+				name = kooras_blood_trade
+				duration = -1
+			}
+		}
+	}
+}
+
+province_event = {
+	id = kooras_events.9 #Livestock Randomization
+	title = kooras_events.9.t
+	desc = kooras_events.9.d
+	picture = SCOTTISH_MERCENARIES_eventPicture
+
+	is_triggered_only = yes
+	fire_only_once = yes
+	hidden = yes
+
+	option = {
+		name = kooras_events.9.a
+		ai_chance = {
+			factor = 50
+		}
+	}
+
+	option = {
+		name = kooras_events.9.b
+		ai_chance = { 
+			factor = 50
+		}
+		change_trade_goods = livestock
+	}
+}
+
+country_event = {
+	id = kooras_events.10 #Learning From the Smallfolk
+	title = kooras_events.10.t
+	desc = kooras_events.10.d
+	picture = SCOTTISH_MERCENARIES_eventPicture
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = kooras_events.10.a
+		#set_country_flag = kooras_settle_across_the_waterworld_unlock
+		set_country_flag = kooras_recruit_explorer_unlock
 	}
 }

@@ -461,10 +461,10 @@ kooras_3 = {
 		trigger = {
 			OR = {
 				AND = {
-					government_rank = 3
+					reform_level = 3
 					government_reform_progress = 100
 				}
-				government_rank = 4
+				reform_level = 4
 			}
 			adm_tech = 3
 			all_known_country = {
@@ -509,11 +509,158 @@ kooras_3 = {
 		}
 
 		trigger = {
-	
+			calc_true_if = {
+				all_owned_or_subject_province = {
+					has_terrain = grasslands
+				}
+				amount = 8
+			}
+			calc_true_if = {
+				all_owned_or_subject_province = {
+					has_terrain = grasslands
+					has_building = native_great_trail
+					base_manpower = 3
+				}
+				amount = 4
+			}
 		}
 
-		effect = { 
-
+		effect = {
+			hidden_effect = {
+				random_owned_or_subject_province = {
+					limit = {
+						has_terrain = grasslands
+						NOT = {
+							has_province_flag = kooras_livestock_trade_good_already_checked
+						}
+					}
+					set_province_flag = kooras_livestock_trade_good_already_checked
+					province_event = {
+						id = kooras_events.9
+					}
+				}
+				random_owned_or_subject_province = {
+					limit = {
+						has_terrain = grasslands
+						NOT = {
+							has_province_flag = kooras_livestock_trade_good_already_checked
+						}
+					}
+					set_province_flag = kooras_livestock_trade_good_already_checked
+					province_event = {
+						id = kooras_events.9
+					}
+				}
+				random_owned_or_subject_province = {
+					limit = {
+						has_terrain = grasslands
+						NOT = {
+							has_province_flag = kooras_livestock_trade_good_already_checked
+						}
+					}
+					set_province_flag = kooras_livestock_trade_good_already_checked
+					province_event = {
+						id = kooras_events.9
+					}
+				}
+				random_owned_or_subject_province = {
+					limit = {
+						has_terrain = grasslands
+						NOT = {
+							has_province_flag = kooras_livestock_trade_good_already_checked
+						}
+					}
+					set_province_flag = kooras_livestock_trade_good_already_checked
+					province_event = {
+						id = kooras_events.9
+					}
+				}
+				random_owned_or_subject_province = {
+					limit = {
+						has_terrain = grasslands
+						NOT = {
+							has_province_flag = kooras_livestock_trade_good_already_checked
+						}
+					}
+					set_province_flag = kooras_livestock_trade_good_already_checked
+					province_event = {
+						id = kooras_events.9
+					}
+				}
+				random_owned_or_subject_province = {
+					limit = {
+						has_terrain = grasslands
+						NOT = {
+							has_province_flag = kooras_livestock_trade_good_already_checked
+						}
+					}
+					set_province_flag = kooras_livestock_trade_good_already_checked
+					province_event = {
+						id = kooras_events.9
+					}
+				}
+				random_owned_or_subject_province = {
+					limit = {
+						has_terrain = grasslands
+						NOT = {
+							has_province_flag = kooras_livestock_trade_good_already_checked
+						}
+					}
+					set_province_flag = kooras_livestock_trade_good_already_checked
+					province_event = {
+						id = kooras_events.9
+					}
+				}
+				random_owned_or_subject_province = {
+					limit = {
+						has_terrain = grasslands
+						NOT = {
+							has_province_flag = kooras_livestock_trade_good_already_checked
+						}
+					}
+					set_province_flag = kooras_livestock_trade_good_already_checked
+					province_event = {
+						id = kooras_events.9
+					}
+				}
+			}
+			custom_tooltip = kooras_livestock_tt
+			if = {
+				limit = {
+					is_or_was_tag = {
+						tag = U29
+					}
+				}
+				hidden_effect = {
+					every_owned_province = {
+						limit = {
+							has_terrain = grasslands
+							culture = kooras
+						}
+						add_province_modifier = {
+							name = kooras_kaiinpi_pastoralism_U29
+							duration = 1
+						}
+					}
+					set_country_flag = kooras_kaiinpi_pastoralism_flag_U29
+				}
+			}
+			else = {
+				hidden_effect = {
+					every_owned_province = {
+						limit = {
+							has_terrain = grasslands
+							culture = kooras
+						}
+						add_province_modifier = {
+							name = kooras_kaiinpi_pastoralism_other
+							duration = 1
+						}
+					}
+					set_country_flag = kooras_kaiinpi_pastoralism_flag_other
+				}
+			}
+			custom_tooltip = kooras_kaiinpi_pastoralism_tt
 		}
 	}
 
@@ -527,11 +674,24 @@ kooras_3 = {
 		}
 
 		trigger = {
-	
+			native_fortified_house = 1
+			army_size = 20
+			OR = {
+				army_professionalism = 0.1
+				AND = {
+					employed_advisor = {
+						category = MIL
+					}
+					is_in_deficit = no
+				}
+			}
 		}
 
 		effect = { 
-
+			add_country_modifier = {
+				name = kooras_army_of_all_kooras_modifier
+				duration = -1
+			}
 		}
 	}
 
@@ -824,11 +984,31 @@ kooras_5 = {
 		}
 
 		trigger = {
-	
+			any_owned_province = {
+				has_port = yes
+				num_of_units_in_province = {
+					who = ROOT
+					amount = 4
+				}
+			}
 		}
 
 		effect = { 
-
+			random_owned_province = {
+				limit = {
+					has_port = yes
+				}
+				kill_units = {
+					who = owner
+					amount = 4
+				}
+				light_ship = ROOT
+				light_ship = ROOT
+				light_ship = ROOT
+				add_building = dock
+			}
+			set_country_flag = kooras_recruit_explorer_unlock
+			custom_tooltip = kooras_recruit_explorer_unlock_tt
 		}
 	}
 
@@ -840,11 +1020,13 @@ kooras_5 = {
 		}
 
 		trigger = {
-	
+			
 		}
 
 		effect = { 
-
+			country_event = {
+				id = kooras_events.8
+			}
 		}
 	}
 
@@ -857,11 +1039,45 @@ kooras_5 = {
 		}
 
 		trigger = {
-	
+			2079 = {
+				owned_by = ROOT
+				num_of_buildings_in_province = 2
+				OR = {
+					num_of_units_in_province = {
+						who = ROOT
+						amount = 10
+					}
+					owner = {
+						treasury = 100
+					}
+				}
+			}
 		}
 
 		effect = { 
-
+			if = {
+				limit = {
+					treasury = 100
+				}
+				add_treasury = -100
+			}
+			else = {
+				2079 = {
+					kill_units = {
+						who = owner
+						amount = 10
+					}
+				}
+			}
+			2079 = {
+				add_base_tax = 1
+				add_base_production = 1
+				add_base_manpower = 1
+				add_province_modifier = {
+					name = kooras_monument_of_kseldos
+					duration = -1
+				}
+			}
 		}
 	}
 }

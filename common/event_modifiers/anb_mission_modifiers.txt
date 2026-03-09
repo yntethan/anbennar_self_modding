@@ -41702,3 +41702,26 @@ kooras_capital = {
 	local_manpower_modifier = 0.2
 	local_tax_modifier = 0.2
 }
+kooras_recruit_explorer_cooldown = {
+
+}
+kooras_blood_trade = {
+	global_tax_income = 12
+}
+kooras_monument_of_kseldos = {
+	tolerance_own = 1
+	global_missionary_strength = 0.01
+	local_missionary_strength = -0.05
+}
+kooras_kaiinpi_pastoralism_U29 = {
+	min_local_autonomy = 10
+	local_manpower = 0.75
+}
+kooras_kaiinpi_pastoralism_other = {
+	min_local_autonomy = 25
+	local_manpower = 0.5
+}
+kooras_army_of_all_kooras_modifier = {
+	land_forcelimit_modifier = 0.10
+	mil_tech_cost_modifier = -0.05
+}

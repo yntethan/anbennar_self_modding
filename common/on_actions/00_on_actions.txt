@@ -16084,6 +16084,34 @@ on_province_culture_changed = {
 			remove_province_modifier = shifters_generic_province_allow
 		}
 	}
+
+	#Kooras Kaiinpi Pastoralism
+	if = {
+		limit = {
+			owner = {
+				has_country_flag = kooras_kaiinpi_pastoralism_flag_U29
+			}
+			has_terrain = grasslands
+			culture = kooras
+		}
+		add_province_modifier = {
+			name = kooras_kaiinpi_pastoralism_U29
+			duration = -1
+		}
+	}
+	if = {
+		limit = {
+			owner = {
+				has_country_flag = kooras_kaiinpi_pastoralism_flag_other
+			}
+			has_terrain = grasslands
+			culture = kooras
+		}
+		add_province_modifier = {
+			name = kooras_kaiinpi_pastoralism_other
+			duration = -1
+		}
+	}
 }
 
 
