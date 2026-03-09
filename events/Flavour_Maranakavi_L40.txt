@@ -1757,20 +1757,6 @@ country_event = {
 	}
 }
 
-country_event = {
-	id = flavour_maranakavi.1502
-	title = flavour_maranakavi.1502.t
-	desc = flavour_maranakavi.1502.d
-	picture = CROSSROAD_eventPicture
-	
-	is_triggered_only = yes
-
-	option = {
-		name = flavour_maranakavi.1502.a
-		#REVOLUTION
-	}
-}
-
 #GACHA STUFF BELOW
 
 #Begin planning!

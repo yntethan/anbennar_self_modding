@@ -10907,10 +10907,6 @@ democratic_fidelity = {
 			limit = { current_age = age_of_absolutism }
 			country_event = { id = flavour_maranakavi.1501 }
 		}
-		if = {
-			limit = { current_age = age_of_revolutions }
-			country_event = { id = flavour_maranakavi.1502 }
-		}
 	}
 
 	custom_attributes = {
