@@ -9569,10 +9569,12 @@ anb_lizardfolk_clash_change_variable_plus = {
 			}
 			NOT = { has_global_flag = 333rdformed }  
 		}
-		6150 = {
-			change_variable = {
-				which = lizSchoolFightVar
-				value = 1
+		hidden_effect = {
+			6150 = {
+				change_variable = {
+					which = lizSchoolFightVar
+					value = 1
+				}
 			}
 		}
 		if = {
@@ -9686,10 +9688,12 @@ anb_lizardfolk_clash_change_variable_minus = {
 			}
 			NOT = { has_global_flag = 333rdformed }  
 		}
-		6150 = {
-			change_variable = {
-				which = lizSchoolFightVar
-				value = -1
+		hidden_effect = {
+			6150 = {
+				change_variable = {
+					which = lizSchoolFightVar
+					value = -1
+				}
 			}
 		}
 		if = {
@@ -12004,6 +12008,10 @@ B43_corvuria_crusade_effect = {
 						culture = ravenmarcher
 					}
 				}
+				remove_opinion =  {
+					who = ROOT
+					modifier = declared_war_on_us
+				}
 			}
 			force_remove_rival = ROOT
 			add_historical_friend = ROOT
@@ -12215,6 +12223,18 @@ create_great_conqueror = {
 	}
 	set_country_flag = great_conqueror_flag
 }
+
+estate_action_CONTRACT_OUT_TO_ESTATES_PLANETOUCHED = {
+	auto_complete_estate_agenda = {
+		estate = all
+	}
+	add_estate_loyalty = {
+		estate = estate_planetouched
+		loyalty = -10
+	}
+	add_years_of_income = 0.25
+}
+
 export_estate_influence_to_var = {
 	if = { limit = { estate_influence = { estate = $estate$ influence = 50 } }
 		if = { limit = { estate_influence = { estate = $estate$ influence = 75 } }

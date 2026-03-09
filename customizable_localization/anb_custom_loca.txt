@@ -22453,6 +22453,18 @@ defined_text = {
 	}
 }
 
+defined_text = {
+	name = GetHytiTitle
+	random = no
+	text = {
+		localisation_key = hyti.0.t2
+		trigger = {	mission_completed = F81_diffusing_the_magic	}
+	}
+	text = {
+		localisation_key = hyti.0.t1
+	}
+}
+
 #Zerat
 defined_text = {
 	name = anzara_power_name
