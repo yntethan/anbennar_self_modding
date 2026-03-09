@@ -2284,6 +2284,7 @@ custom_button = {
 		}
 		if = {
 			limit = {
+				has_country_flag = zerat_zerat_button
 				NOT = { has_country_flag = zerat_zerat_glory_unlocked }
 			}
 			hidden_effect = {
@@ -2412,7 +2413,10 @@ custom_button = {
 			hidden = yes
 		}
 		if = {
-			limit = { NOT = { has_country_flag = zerat_karassks_control_unlocked } }
+			limit = {
+				has_country_flag = zerat_karassk_button 
+				NOT = { has_country_flag = zerat_karassks_control_unlocked } 
+			}
 			country_event = {
 				id = flavour_zerat.1001
 			}
@@ -2470,7 +2474,10 @@ custom_button = {
 			hidden = yes
 		}
 		if = {
-			limit = { NOT = { has_country_flag = zerat_shalazar_prestige_unlocked } }
+			limit = {
+				has_country_flag = zerat_shalazar_button 
+				NOT = { has_country_flag = zerat_shalazar_prestige_unlocked } 
+			}
 			random_owned_province = {
 				limit = {
 					NOT = {
@@ -2503,6 +2510,7 @@ custom_button = {
 			}
 		}
 		else = {
+			custom_tooltip = zerat_shalazar_prestige_build_tt
 			add_country_modifier = {
 				name = zerat_shalazar_prestige_build
 				duration = 9125 #25 years

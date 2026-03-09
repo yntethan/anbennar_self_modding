@@ -715,16 +715,33 @@ country_event = {
 		tag = L69 #Zerat
 	}
 
+	immediate = {
+		hidden_effect = {
+			add_stability = -1
+			add_estate_loyalty = {
+				estate = estate_nobles
+				loyalty = -40
+			}
+			add_manpower = -3
+			every_subject_country = {
+				add_liberty_desire = 25
+			}
+		}
+	}
+
 	option = {
 		name = flavour_zerat.1.a
-		add_stability = -1
-		add_estate_loyalty = {
-			estate = estate_nobles
-			loyalty = -40
-		}
-		add_manpower = -3
-		every_subject_country = {
-			add_liberty_desire = 25
+		custom_tooltip = has_happended_tt
+		tooltip = {
+			add_stability = -1
+			add_estate_loyalty = {
+				estate = estate_nobles
+				loyalty = -40
+			}
+			add_manpower = -3
+			every_subject_country = {
+				add_liberty_desire = 25
+			}
 		}
 		hidden_effect = {
 			if = {
@@ -942,36 +959,42 @@ country_event = {
 
 	option = { #Reap The Wealth
 		name = flavour_zerat.7.a
-		every_subject_country = {
-			limit = {
-				is_subject_of_type = anzara_march
+		custom_tooltip = zerat_reap_the_wealth_tt
+		hidden_effect = {
+			every_subject_country = {
+				limit = {
+					is_subject_of_type = anzara_march
+				}
+				ROOT = {
+					add_treasury = 250
+					add_adm_power = 50
+					add_dip_power = 50
+					add_mil_power = 50
+				}
+				add_liberty_desire = 5
 			}
-			ROOT = {
-				add_treasury = 250
-				add_adm_power = 50
-				add_dip_power = 50
-				add_mil_power = 50
-			}
-			add_liberty_desire = 5
 		}
 	}
 
 	option = { #Horashesh Cavalry
 		name = flavour_zerat.7.b
 		trigger = {
-			has_saved_global_event_target = event_target:anzara_march_horashesh
+			has_saved_global_event_target = anzara_march_horashesh
 		}
-		every_subject_country = {
-			limit = {
-				is_subject_of_type = anzara_march
-			}
-			ROOT = {
-				capital_scope = {
-					cavalry = owner
-					cavalry = owner
+		custom_tooltip = zerat_horashesh_cav_tt
+		hidden_effect = {
+			every_subject_country = {
+				limit = {
+					is_subject_of_type = anzara_march
 				}
+				ROOT = {
+					capital_scope = {
+						cavalry = owner
+						cavalry = owner
+					}
+				}
+				add_liberty_desire = 5
 			}
-			add_liberty_desire = 5
 		}
 		event_target:anzara_march_horashesh = {
 			add_liberty_desire = 20
@@ -985,14 +1008,16 @@ country_event = {
 	option = { #Highland Mineral
 		name = flavour_zerat.7.c
 		trigger = {
-			has_saved_global_event_target = event_target:anzara_march_highland_khet
+			has_saved_global_event_target = anzara_march_highland_khet
 		}
 		custom_tooltip = zerat_anzara_tribute_mineral_tt
-		every_subject_country = {
-			limit = {
-				is_subject_of_type = anzara_march
+		hidden_effect = {
+			every_subject_country = {
+				limit = {
+					is_subject_of_type = anzara_march
+				}
+				add_liberty_desire = 5
 			}
-			add_liberty_desire = 5
 		}
 		event_target:anzara_march_highland_khet = {
 			add_liberty_desire = 20
@@ -1064,11 +1089,14 @@ country_event = {
 	option = { #Fangaulan
 		name = flavour_zerat.7.d
 		trigger = {
-			has_saved_global_event_target = event_target:anzara_march_fangaula
+			has_saved_global_event_target = anzara_march_fangaula
 		}
-		every_subject_country = {
-			limit = { is_subject_of_type = anzara_march }
-			add_liberty_desire = 5
+		custom_tooltip = zerat_fangaula_march_expertise_tt
+		hidden_effect = {
+			every_subject_country = {
+				limit = { is_subject_of_type = anzara_march }
+				add_liberty_desire = 5
+			}
 		}
 		event_target:anzara_march_fangaula = {
 			add_liberty_desire = 20
@@ -1131,30 +1159,33 @@ country_event = {
 	option = { #Khet Propserity
 		name = flavour_zerat.7.e
 		trigger = {
-			has_saved_global_event_target = event_target:anzara_march_gol_khet
+			has_saved_global_event_target = anzara_march_gol_khet
 		}
-		every_subject_country = {
-			limit = {
-				is_subject_of_type = anzara_march
-			}
-			add_liberty_desire = 5
-			ROOT = {
-				random_owned_province = {
-					limit = {
-						NOT = { has_province_flag = anzara_khet_prosperity }
-					}
-					set_province_flag = anzara_khet_prosperity
-					add_base_tax = 1
-					add_base_production = 1
-					add_base_manpower = 1
+		custom_tooltip = zerat_khet_prosperity_tt
+		hidden_effect = {
+			every_subject_country = {
+				limit = {
+					is_subject_of_type = anzara_march
 				}
-				random_owned_province = {
-					limit = {
-						NOT = { has_province_flag = anzara_khet_prosperity }
+				add_liberty_desire = 5
+				ROOT = {
+					random_owned_province = {
+						limit = {
+							NOT = { has_province_flag = anzara_khet_prosperity }
+						}
+						set_province_flag = anzara_khet_prosperity
+						add_base_tax = 1
+						add_base_production = 1
+						add_base_manpower = 1
 					}
-					set_province_flag = anzara_khet_prosperity
-					add_base_tax = 1
-					add_base_manpower = 1
+					random_owned_province = {
+						limit = {
+							NOT = { has_province_flag = anzara_khet_prosperity }
+						}
+						set_province_flag = anzara_khet_prosperity
+						add_base_tax = 1
+						add_base_manpower = 1
+					}
 				}
 			}
 		}
@@ -1170,16 +1201,19 @@ country_event = {
 	option = { #Baashidi
 		name = flavour_zerat.7.f
 		trigger = {
-			has_saved_global_event_target = event_target:anzara_march_baashidi
+			has_saved_global_event_target = anzara_march_baashidi
 		}
-		every_subject_country = {
-			limit = {
-				is_subject_of_type = anzara_march
-			}
-			5898 = { #Karassk
-				heavy_ship = ROOT
-				heavy_ship = ROOT
-				heavy_ship = ROOT
+		custom_tooltip = zerat_baashidi_ships_tt
+		hidden_effect = {
+			every_subject_country = {
+				limit = {
+					is_subject_of_type = anzara_march
+				}
+				5898 = { #Karassk
+					heavy_ship = ROOT
+					heavy_ship = ROOT
+					heavy_ship = ROOT
+				}
 			}
 		}
 		change_innovativeness = 5
@@ -1189,20 +1223,23 @@ country_event = {
 	option = { #Mengi
 		name = flavour_zerat.7.g
 		trigger = {
-			has_saved_global_event_target = event_target:anzara_march_mengi
+			has_saved_global_event_target = anzara_march_mengi
 		}
-		every_subject_country = {
-			limit = {
-				is_subject_of_type = anzara_march
+		custom_tooltip = zerat_mengi_march_tt
+		hidden_effect = {
+			every_subject_country = {
+				limit = {
+					is_subject_of_type = anzara_march
+				}
+				capital_scope = {
+					infantry = ROOT
+					infantry = ROOT
+					infantry = ROOT
+					infantry = ROOT
+					infantry = ROOT
+				}
+				add_liberty_desire = 5
 			}
-			capital_scope = {
-				infantry = ROOT
-				infantry = ROOT
-				infantry = ROOT
-				infantry = ROOT
-				infantry = ROOT
-			}
-			add_liberty_desire = 5
 		}
 		event_target:anzara_march_mengi = {
 			add_liberty_desire = 20
@@ -1292,21 +1329,51 @@ country_event = { #A Worthy Capital
 		name = flavour_zerat.9.a
 		trigger = { NOT = { capital = 5921 } }
 		set_capital = 5921
-		anzara_triplet_capital_effect = yes
+		custom_tooltip = zerat_triplet_capital_zerat_bonus_tt
+		tooltip = {
+			add_province_modifier = {
+				name = zerat_zerat_capital_region_mod
+				duration = -1
+				desc = zerat_until_moved_capital
+			}
+		}
+		hidden_effect = {
+			anzara_triplet_capital_effect = yes
+		}
 	}
 
 	option = { #Karassk Capital
-		name = flavour_zerat.9.a
+		name = flavour_zerat.9.b
 		trigger = { NOT = { capital = 5898 } }
 		set_capital = 5898
-		anzara_triplet_capital_effect = yes
+		custom_tooltip = zerat_triplet_capital_karassk_bonus_tt
+		tooltip = {
+			add_province_modifier = {
+				name = zerat_karassk_capital_region_mod
+				duration = -1
+				desc = zerat_until_moved_capital
+			}
+		}
+		hidden_effect = {
+			anzara_triplet_capital_effect = yes
+		}
 	}
 
 	option = { #Shalazar
-		name = flavour_zerat.9.a
+		name = flavour_zerat.9.c
 		trigger = { NOT = { capital = 5650 } }
 		set_capital = 5650
-		anzara_triplet_capital_effect = yes
+		custom_tooltip = zerat_triplet_capital_shalazar_bonus_tt
+		tooltip = {
+			add_province_modifier = {
+				name = zerat_shalazar_capital_region_mod
+				duration = -1
+				desc = zerat_until_moved_capital
+			}
+		}
+		hidden_effect = {
+			anzara_triplet_capital_effect = yes
+		}
 	}
 	
 	after = {

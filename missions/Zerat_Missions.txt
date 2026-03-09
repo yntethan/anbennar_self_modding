@@ -215,7 +215,7 @@ zerat_1 = {
 		provinces_to_highlight = {  
 			region = horashesh_region
 			OR = {
-				country_or_non_sovereign_subject_holds = no
+				country_or_non_sovereign_subject_holds = ROOT
 				AND = {
 					trade_goods = livestock
 					NOT = {
@@ -232,7 +232,7 @@ zerat_1 = {
 		trigger = {  
 			horashesh_region = {
 				type = all
-				country_or_non_sovereign_subject_holds = yes
+				country_or_non_sovereign_subject_holds = ROOT
 				OR = {
 					NOT = { trade_goods = livestock }
 					AND = {
@@ -263,7 +263,8 @@ zerat_1 = {
 			}
 		} 
 
-		effect = {  
+		effect = { 
+			custom_tooltip = zerat_make_anzaran_march_tt   
 			random_subject_country = {
 				limit = {
 					capital_scope = { 
@@ -325,21 +326,25 @@ zerat_1 = {
 				area = narawan_jigin_area
 				area = kunolo_area
 			}
-			NOT = { country_or_non_sovereign_subject_holds = yes }
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
 		} 
 
 		trigger = {  
 			samishesha_area = {
-				country_or_non_sovereign_subject_holds = yes
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
 			}
 			kudhah_area = {
-				country_or_non_sovereign_subject_holds = yes
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
 			}
 			narawan_jigin_area = {
-				country_or_non_sovereign_subject_holds = yes
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
 			}
 			kunolo_area = {
-				country_or_non_sovereign_subject_holds = yes
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
 			}
 			NOT = {
 				any_known_country = {
@@ -441,6 +446,7 @@ zerat_1 = {
 
 		effect = {
 			custom_tooltip = zerat_make_anzaran_march_tt  
+			custom_tooltip = zerat_fangaulan_march_jungle_tt  
 			random_subject_country = {
 				limit = {
 					NOT = { has_country_flag = zerat_anzaran_march }
@@ -594,14 +600,13 @@ zerat_2 = {
 		effect = {
 			custom_tooltip = zerat_lake_reward_1_tt
 			tooltip = {
+				add_base_tax = 1
+				add_base_production = 1
 				add_province_modifier = {
 					name = zerat_lake_revival
 					duration = -1
 				}
-				add_base_tax = 1
-				add_base_production = 1
 			}
-			custom_tooltip = " " #Linebreak
 			hidden_effect = {
 				5921 = { #Zerat City
 					add_province_modifier = {
@@ -808,6 +813,7 @@ zerat_2 = {
 					}
 				}
 				AND = {
+					region = khetapera_region
 					OR = {
 						trade_goods = iron
 						trade_goods = copper
@@ -820,28 +826,27 @@ zerat_2 = {
 		} 
 
 		trigger = {  
-			khetapera_region = {
-				type = all
-				country_or_non_sovereign_subject_holds = ROOT
-			}
-			5483 = { #Muhaqaar
-				development = 25
-				num_of_buildings_in_province = 5
-			}
-			all_owned_province = {
-				OR = {
-					NOT = {
-						trade_goods = iron
-						trade_goods = copper
-						trade_goods = coal
-						trade_goods = damestear
-					}
-					has_manufactory_trigger = yes
-				}
-			}
+			#khetapera_region = {
+			#	type = all
+			#	country_or_non_sovereign_subject_holds = ROOT
+			#	OR = {
+			#		NOT = {
+			#			trade_goods = iron
+			#			trade_goods = copper
+			#			trade_goods = coal
+			#			trade_goods = damestear
+			#		}
+			#		has_manufactory_trigger = yes
+			#	}
+			#}
+			#5483 = { #Muhaqaar
+			#	development = 25
+			#	num_of_buildings_in_province = 5
+			#}
 		} 
 
-		effect = {  
+		effect = {
+			custom_tooltip = zerat_make_anzaran_march_tt  
 			if = {
 				limit = {
 					any_subject_country = {
@@ -870,7 +875,7 @@ zerat_2 = {
 							}
 						}
 						cede_province = PREV
-						add_core = ROOT
+						add_core = PREV
 					}
 				}
 				hidden_effect = {
@@ -1089,7 +1094,7 @@ zerat_2 = {
 					tier = 3
 				}
 			}
-			is_capital = 5921 #Zerat
+			capital = 5921 #Zerat
 		} 
 
 		effect = {  
@@ -1111,6 +1116,7 @@ zerat_2 = {
 				add_base_production = 2
 				add_base_manpower = 2
 			}
+			custom_tooltip = " " #Linebreak
 			custom_tooltip = zerat_unlock_mastery_of_jungles_tt
 			tooltip = {
 				set_estate_privilege = estate_nobles_mastery_of_the_jungles
@@ -1608,7 +1614,7 @@ zerat_3 = {
 				area = tiki_shalazar_area
 				value = 100
 			}
-			is_capital = 5650 #Shalazar
+			capital = 5650 #Shalazar
 		} 
 
 		effect = {  
@@ -1856,7 +1862,7 @@ zerat_4 = {
 				NOT = { owned_by = ROOT }
 				AND = {
 					NOT = { culture = ichiadza_lizardfolk }
-					NOT = { province_id = 5977 } #Kagyan 
+					NOT = { has_province_modifier = zerat_prototype_ashana_compounds } 
 				}
 			}
 		} 
@@ -1876,7 +1882,7 @@ zerat_4 = {
 							owned_by = ROOT
 							OR = {
 								culture = ichiadza_lizardfolk
-								province_id = 5977 #Kagyan
+								has_province_modifier = zerat_prototype_ashana_compounds
 							}
 						}
 					}
@@ -2077,6 +2083,7 @@ zerat_4 = {
 				value = 3
 				has_great_project = {
 					tier = 3
+					type = any
 				}
 			}
 		} 
@@ -2129,7 +2136,7 @@ zerat_4 = {
 				has_fort_building_trigger = yes
 				has_building = ramparts
 			}
-			is_capital = 5650 #Shalazar
+			capital = 5650 #Shalazar
 		} 
 
 		effect = {  
@@ -2186,7 +2193,7 @@ zerat_4 = {
 			is_ahead_of_time_in_technology = { tech = adm }
 			is_ahead_of_time_in_technology = { tech = dip }
 			is_ahead_of_time_in_technology = { tech = mil }
-			is_capital = 5898 #Karassk
+			capital = 5898 #Karassk
 		} 
 
 		effect = {  
@@ -2269,7 +2276,8 @@ zerat_4 = {
 			}
 		} 
 
-		effect = {  
+		effect = {
+			custom_tooltip = zerat_make_anzaran_march_tt  
 			random_subject_country = {
 				limit = {
 					OR = {
@@ -2298,12 +2306,6 @@ zerat_4 = {
 				anzara_make_subject = { mengi = yes }
 			}
 			custom_tooltip = zerat_anzara_march_mengi_wealth_tt
-			tooltip = {
-				add_country_modifier = {
-					name = zerat_the_wealth_of_the_mengi
-					duration = -1
-				}
-			}
 			6118 = { #Senidmot
 				add_devastation = 100
 				add_province_modifier = {
@@ -2348,7 +2350,7 @@ zerat_5 = {
 				religion = anzalkatsa
 				culture = ichiadza_lizardfolk
 			}
-			adgur_area = {
+			karashan_area = {
 				type = all
 				OR = {
 					province_id = 5976 #Karashan
@@ -2384,21 +2386,35 @@ zerat_5 = {
 			zerat_our_most_loyal_lords
 			zerat_the_lands_reclaimed
 		}
-		provinces_to_highlight = {  
-			province_id = 5971 #Metat Tagokang
-			NOT = {
+		provinces_to_highlight = {
+			OR = {
 				AND = {
-					has_building = ramparts
-					num_of_times_expanded_infrastructure = 1
+					province_id = 5971 #Metat Tagokang
+					NOT = {
+						AND = {
+							has_building = ramparts
+							num_of_times_expanded_infrastructure = 1
+						}
+					}
 				}
-			}
+				AND = {
+					is_capital = yes
+					owner = {
+						religion = zaradyrra
+						army_size = ROOT
+					}
+				}
+			}  
 		} 
 
-		trigger = {  
-			NOT = { 
-				any_known_country = {
-					religion = zaradyrra
-					army_size = ROOT
+		trigger = {
+			custom_trigger_tooltip = {
+				tooltip = zerat_prepare_our_vengeance_trigger_tt  
+				NOT = { 
+					any_known_country = {
+						religion = zaradyrra
+						army_size = ROOT
+					}
 				}
 			}
 			5971 = { #Metat Tagokang

@@ -21576,26 +21576,28 @@ anzara_add_gov_power = {
 }
 
 anzara_make_subject = {
-	change_culture = ROOT
-	change_religion = ROOT
 	ROOT = {
 		create_subject = {
 			subject = PREV
 			subject_type = anzara_march	
 		}
 	}
+	change_primary_culture = ROOT
+	change_religion = ROOT
 	capital_scope = {
 		region = {
 			add_claim = ROOT
 		}
 	}
+	hidden_effect = {
 	set_country_flag = zerat_anzaran_march
-	[[horashesh] save_global_event_target_as = anzara_march_horashesh ]
-	[[highland_khet] save_global_event_target_as = anzara_march_highland_khet ]
-	[[fangaula] save_global_event_target_as = anzara_march_fangaula ]
-	[[gol_khet] save_global_event_target_as = anzara_march_gol_khet ]
-	[[baashidi] save_global_event_target_as = anzara_march_baashidi ]
-	[[mengi] save_global_event_target_as = anzara_march_mengi ]
+		[[horashesh] save_global_event_target_as = anzara_march_horashesh ]
+		[[highland_khet] save_global_event_target_as = anzara_march_highland_khet ]
+		[[fangaula] save_global_event_target_as = anzara_march_fangaula ]
+		[[gol_khet] save_global_event_target_as = anzara_march_gol_khet ]
+		[[baashidi] save_global_event_target_as = anzara_march_baashidi ]
+		[[mengi] save_global_event_target_as = anzara_march_mengi ]
+	}
 }
 
 anzara_triplet_capital_effect = {

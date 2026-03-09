@@ -1,5 +1,5 @@
 country_decisions = {
-	yuanszi_corrupt_foreign_temples = {
+	zerat_triplet_capital_decision = {
 		major = yes
 		potential = {
 			tag = L69 #Zerat
