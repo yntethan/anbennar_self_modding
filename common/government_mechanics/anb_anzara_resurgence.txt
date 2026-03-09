@@ -138,18 +138,24 @@ anzara_resurgence_mechanic = {
 					}
 					custom_trigger_tooltip = {
 						tooltip = zerat_conquest_trigger_tt
-						any_neighbor_country = {
-							capital_scope = {
-								superregion = taneyas_superregion
+						any_neighbor_province = {
+							superregion = taneyas_superregion
+							owner = {
+								NOT = { is_subject_of = ROOT }
+								NOT = { alliance_with = ROOT }
 							}
-							NOT = { is_subject_of = ROOT }
-							NOT = { alliance_with = ROOT }
-							any_owned_province = {
-								is_neighbor_of = ROOT
-								area_for_scope_province = {
-									type = all
-									NOT = { owned_by = ROOT }
-								}
+							area_for_scope_province = {
+								type = all
+								is_city = yes
+								NOT = { owned_by = ROOT }
+							}
+						}
+					}
+					custom_trigger_tooltip = {
+						tooltip = zerat_conquest_trigger_1_tt
+						NOT = {
+							any_province = {
+								has_province_modifier = zerat_province_claim_modifier
 							}
 						}
 					}

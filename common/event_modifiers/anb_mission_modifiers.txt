@@ -41782,7 +41782,8 @@ zerat_horses_of_the_plains = {
 }
 
 zerat_province_claim_modifier = {
-	trade_goods_size = 0.001
+	picture = "zerat_icon"
+	trade_goods_size = 0.02
 }
 
 zerat_decline_cd = {}

@@ -1852,13 +1852,11 @@ zerat_4 = {
 				has_province_flag = asarta_starting_province
 				has_province_flag = arazin_starting_province
 			}
-			NOT = {
+			OR = {
+				NOT = { owned_by = ROOT }
 				AND = {
-					owned_by = ROOT
-					AND = {
-						culture = ichiadza_lizardfolk
-						province_id = 5977 #Kagyan
-					}
+					NOT = { culture = ichiadza_lizardfolk }
+					NOT = { province_id = 5977 } #Kagyan 
 				}
 			}
 		} 
