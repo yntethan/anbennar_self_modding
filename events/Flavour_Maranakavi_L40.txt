@@ -33,8 +33,8 @@ country_event = {
 			if = {
 				limit = { ai = no } #No need if AI Maranakavi, these variables will never be set if AI
 				set_variable = { #All of these are set IMMEDIATELY in order to make sure tooltips display "0" instead of a blank space
-					which = CurrentPity
-					value = 0
+					which = CurrentPity #If they are not set, the error log can get flooded when they're shown but have no value
+					value = 0 #I could do this when constructing the gacha but this is honestly easier since no other country is gonna get it
 				}
 				set_variable = {
 					which = SRPity
@@ -44,7 +44,7 @@ country_event = {
 					which = FangaulaSpinTracker
 					value = 0
 				}
-				set_variable = { #I could do this when constructing the gacha but this is honestly easier since no other country is gonna get it
+				set_variable = {
 					which = WheelTotalAdmin
 					value = 0
 				}
@@ -73,7 +73,7 @@ country_event = {
 					value = 0
 				}
 				set_variable = {
-					which = WheelTotalProf
+					which = WheelTotalNavy
 					value = 0
 				}
 				set_variable = {
@@ -98,6 +98,10 @@ country_event = {
 				}
 				set_variable = {
 					which = TotalSpins
+					value = 0
+				}
+				set_variable = {
+					which = CurrentGachaPulls
 					value = 0
 				}
 			}
@@ -1572,7 +1576,6 @@ country_event = {
 		}
 		ai_chance = { factor = 75 }
 		add_prestige = -20
-		add_power_projection = -20
 	}
 }
 
@@ -1851,6 +1854,7 @@ country_event = {
 		name = flavour_maranakavi.77714.a
 		hidden_effect = {
 			set_country_flag = LegendYtraiActive
+			set_country_flag = wheel_1_flag
 			random_list = { #manually do this one
 				1 = {
 					set_country_flag = LegendAzalyNext
@@ -3397,29 +3401,7 @@ country_event = {
 	}
 }
 
-#Eledas
-country_event = {
-	id = flavour_maranakavi.677723
-	title = flavour_maranakavi.677723.t
-	desc = flavour_maranakavi.677723.d
-	picture = CROSSROAD_eventPicture
-	
-	is_triggered_only = yes
-	
-	immediate = {
-		hidden_effect = { 
-			set_country_flag = LegendEledas
-		}
-	}
-
-	option = {
-		name = flavour_maranakavi.677723.a
-		add_country_modifier = {
-			name = gacha_eledas
-			duration = -1
-		}
-	}
-}
+#RIP Eledas you will not be missed
 
 #Maxota
 country_event = {
@@ -3461,7 +3443,10 @@ country_event = {
 		if = {
 			limit = { any_province = { trade_goods = slaves } }
 			random_province = {
-				limit = { trade_goods = slaves }
+				limit = { 
+					trade_goods = slaves
+					is_empty = no
+				}
 				province_event = { id = flavour_maranakavi.6777242 }
 			}
 			random_owned_province = {

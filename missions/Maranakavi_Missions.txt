@@ -1871,29 +1871,31 @@ maranakavi_missions_3b = {
 		position = 8
 
 		provinces_to_highlight = {
-			AND = {
-				ROOT = {
-					NOT = {
-						num_of_provinces_owned_or_owned_by_subjects_with = {
-							value = 8
-							trade_node = { trade_node_sea_of_lel = yes }
-							NOT = { region = fahvanosy_region }
-							has_port = yes
+			OR = {
+				AND = {
+					ROOT = {
+						NOT = {
+							num_of_provinces_owned_or_owned_by_subjects_with = {
+								value = 8
+								trade_node = { trade_node_sea_of_lel = yes }
+								NOT = { region = fahvanosy_region }
+								has_port = yes
+							}
 						}
 					}
+					trade_node = { trade_node_sea_of_lel = yes }
+					NOT = { region = fahvanosy_region }
+					has_port = yes
+					NOT = { country_or_subject_holds = ROOT }
 				}
-				trade_node = { trade_node_sea_of_lel = yes }
-				NOT = { region = fahvanosy_region }
-				has_port = yes
-				NOT = { country_or_subject_holds = ROOT }
-			}
-			AND = {
-				province_id = 3084
-				NOT = {
-					3084 = {
-						trade_share = {
-							country = ROOT
-							share = 75
+				AND = {
+					province_id = 3084
+					NOT = {
+						3084 = {
+							trade_share = {
+								country = ROOT
+								share = 75
+							}
 						}
 					}
 				}
@@ -2209,7 +2211,17 @@ maranakavi_missions_3b = {
 		position = 14
 
 		provinces_to_highlight = {
-			
+			OR = {
+				AND = {
+					region = small_country_region
+					NOT = { country_or_subject_holds = ROOT }
+				}
+				AND = {
+					province_id = 216
+					NOT = { country_or_subject_holds = ROOT }
+					owner = { has_been_insulted_by_root = no }
+				}
+			}
 		}
 
 		trigger = {
@@ -2221,7 +2233,7 @@ maranakavi_missions_3b = {
 			216 = {
 				OR = {
 					country_or_subject_holds = ROOT
-					has_been_insulted_by_root = yes
+					owner = { has_been_insulted_by_root = yes }
 				}
 			}
 			if = {
@@ -2630,18 +2642,6 @@ maranakavi_missions_4b = {
 					}
 				}
 				AND = {
-					calc_true_if = {
-						amount = 4
-						all_province = {
-							OR = {
-								region = denibari_region
-								region = yetefesefi_region
-								region = telekenid_region
-								region = dreksaret_region
-							}
-							trade_goods = slaves
-						}
-					}
 					OR = {
 						region = denibari_region
 						region = yetefesefi_region
@@ -2697,7 +2697,7 @@ maranakavi_missions_4b = {
 					any_owned_province = { trade_goods = slaves }
 				}
 				country_event = {
-					id = flavour_maranakavi.47
+					id = flavour_maranakavi.42
 				}
 			}
 		}

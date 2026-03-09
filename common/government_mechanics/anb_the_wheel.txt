@@ -10,30 +10,42 @@ the_wheel = {
 	}
 	
 	interactions = {
-		the_wheel_info_button_1 = {
-			gui = the_wheel_button_1
-			icon = GFX_the_wheel_info_1
+
+		maranakavi_button_spin = { #This is only here so you get the popup when it can be used. See Yezel Mora Misery for same concept
+			gui = maranakavi_button_spin_fake
+			icon = GFX_maranakavi_button_spin
 
 			trigger = {
-				hidden_trigger = { always = no }
-			}
-
-			effect = {
-
-			}
-
-			ai_chance = {
-				factor = 0
-			}
-		}
-		
-		the_wheel_wheel = {
-			gui = the_wheel_button_2
-			icon = GFX_the_wheel_wheel
-
-			trigger = {
-				treasury = 10
-				has_mana = { amount = 3 }
+				if = {
+					limit = { has_country_flag = LegendYtraiActive }
+					treasury = 50
+					has_mana = { amount = 15 }
+				}
+				else_if = {
+					limit = { has_country_flag = L40_money_spinner_flag }
+					OR = {
+						AND = {
+							treasury = 5
+							has_mana = { amount = 1.5 }
+						}
+						check_variable = {
+							which = FreeSpins
+							value = 1
+						}
+					}
+				}
+				else = {
+					OR = {
+						AND = {
+							treasury = 10
+							has_mana = { amount = 3 }
+						}
+						check_variable = {
+							which = FreeSpins
+							value = 1
+						}
+					}
+				}
 				custom_trigger_tooltip = {
 					tooltip = has_active_legend_tt
 					NOT = { has_country_flag = gacha_cooldown }
@@ -41,29 +53,13 @@ the_wheel = {
 			}
 
 			effect = {
-				#see zz_mission_content
+				#zz_mission_content
 			}
 
 			ai_chance = {
 				factor = 0 #would be funny though
 			}
 		}
-		
-		the_wheel_info_button_2 = {
-			gui = the_wheel_button_3
-			icon = GFX_the_wheel_info_2
 
-			trigger = {
-				hidden_trigger = { always = no }
-			}
-
-			effect = {
-
-			}
-
-			ai_chance = {
-				factor = 0
-			}
-		}
 	}
 }

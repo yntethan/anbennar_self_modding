@@ -1708,22 +1708,40 @@ custom_icon = {
 custom_text_box = {
 	name = tsukqiao_of_might_and_right_tooltip
 }
-custom_button = {
-    name = the_wheel_info_button_1
+
+custom_icon = {
+	name = maranakavi_bg
+	potential = {
+		has_government_mechanic = the_wheel
+	}
+}
+
+custom_icon = {
+    name = maranakavi_button_tvara
 	tooltip = the_wheel_info_1_tt
     potential = {
     	has_government_mechanic = the_wheel
     }
-	trigger = {
-		hidden_trigger = { always = no }
-	}
-	effect = {
-		
-	}
+}
+
+custom_icon = {
+    name = maranakavi_button_ytrai
+	tooltip = the_wheel_info_2_tt
+    potential = {
+    	has_government_mechanic = the_wheel
+    }
+}
+
+custom_icon = {
+    name = maranakavi_button_yuye
+	tooltip = the_wheel_info_3_tt
+    potential = {
+    	has_government_mechanic = the_wheel
+    }
 }
 
 custom_button = {
-    name = the_wheel_wheel
+    name = maranakavi_button_spin
 	tooltip = the_wheel_spin_wheel_tt
     potential = {
     	has_government_mechanic = the_wheel
@@ -1855,16 +1873,74 @@ custom_button = {
 	}
 }
 
-custom_button = {
-    name = the_wheel_info_button_2
-	tooltip = the_wheel_info_2_tt
-    potential = {
-    	has_government_mechanic = the_wheel
-    }
-	trigger = {
-		hidden_trigger = { always = no }
+custom_icon = {
+	name = maranakavi_tvara
+	potential = {
+		has_government_mechanic = the_wheel
+		has_country_flag = LegendTvara
 	}
-	effect = {
-		
+}
+
+custom_icon = {
+	name = maranakavi_yuye
+	potential = {
+		has_government_mechanic = the_wheel
+		has_country_flag = LegendYuye
+	}
+}
+
+custom_icon = {
+	name = maranakavi_ytrai
+	potential = {
+		has_government_mechanic = the_wheel
+		has_country_flag = LegendYtrai
+	}
+}
+
+custom_icon = {
+	name = maranakavi_wheel_1
+	potential = {
+		has_government_mechanic = the_wheel
+		has_country_flag = wheel_1_flag
+	}
+}
+
+custom_icon = {
+	name = maranakavi_wheel_2
+	potential = {
+		has_government_mechanic = the_wheel
+		has_country_flag = wheel_2_flag
+	}
+}
+
+custom_icon = {
+	name = maranakavi_wheel_3
+	potential = {
+		has_government_mechanic = the_wheel
+		has_country_flag = wheel_3_flag
+	}
+}
+
+custom_icon = {
+	name = maranakavi_wheel_4
+	potential = {
+		has_government_mechanic = the_wheel
+		has_country_flag = wheel_4_flag
+	}
+}
+
+custom_icon = {
+	name = maranakavi_wheel_5
+	potential = {
+		has_government_mechanic = the_wheel
+		has_country_flag = wheel_5_flag
+	}
+}
+
+custom_icon = {
+	name = maranakavi_wheel_6
+	potential = {
+		has_government_mechanic = the_wheel
+		has_country_flag = wheel_6_flag
 	}
 }

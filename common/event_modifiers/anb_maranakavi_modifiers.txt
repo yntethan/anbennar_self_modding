@@ -109,6 +109,7 @@ unlocked_mengi_gacha = {
 unlocked_eastsalahad_gacha = {
 	max_estate_spell_levels = 1
 	global_foreign_trade_power = 0.25
+	trade_steering = 0.1
 }
 unlocked_bulwar_gacha = {
 	max_estate_spell_levels = 1
@@ -460,6 +461,9 @@ L40_mengi_hindered_slave_trade = {
 }
 L40_digging_deeper = {
 	trade_goods_size_modifier = 0.15
+}
+L40_final_empire = {
+	local_unrest = -3
 }
 
 #Election Stuff

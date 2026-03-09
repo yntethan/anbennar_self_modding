@@ -1,572 +1,4 @@
 defined_text = {
-	name = GetAllOrNothingDesc
-	random = no
-	text = {
-		localisation_key = L40_all_or_nothing_desc
-		trigger = {
-			mission_completed = L40_maranakavi_dodo_run
-			mission_completed = L40_maranakavi_dead_fossa_bounce
-			mission_completed = L40_maranakavi_bird_trap
-		}
-	}
-	text = {
-		localisation_key = maranakavi_spoiler
-	}
-}
-
-defined_text = {
-	name = GetGrowthStocksDesc
-	random = no
-	text = {
-		localisation_key = L40_growth_stocks_desc
-		trigger = {
-			mission_completed = L40_maranakavi_the_flop
-		}
-	}
-	text = {
-		localisation_key = maranakavi_spoiler
-	}
-}
-
-defined_text = {
-	name = GetStackingTheOddsDesc
-	random = no
-	text = {
-		localisation_key = L40_stacking_the_odds_desc
-		trigger = {
-			mission_completed = L40_maranakavi_the_flop
-			mission_completed = L40_maranakavi_all_or_nothing
-		}
-	}
-	text = {
-		localisation_key = maranakavi_spoiler
-	}
-}
-
-defined_text = {
-	name = GetHotStreakDesc
-	random = no
-	text = {
-		localisation_key = L40_hot_streak_desc
-		trigger = {
-			mission_completed = L40_maranakavi_all_or_nothing
-		}
-	}
-	text = {
-		localisation_key = maranakavi_spoiler
-	}
-}
-
-defined_text = {
-	name = GetInTheRedDesc
-	random = no
-	text = {
-		localisation_key = L40_in_the_red_desc
-		trigger = {
-			mission_completed = L40_maranakavi_growth_stocks
-			mission_completed = L40_maranakavi_stacking_the_odds
-		}
-	}
-	text = {
-		localisation_key = maranakavi_spoiler
-	}
-}
-
-defined_text = {
-	name = GetTheRiverDesc
-	random = no
-	text = {
-		localisation_key = L40_the_river_desc
-		trigger = {
-			mission_completed = L40_maranakavi_stacking_the_odds
-		}
-	}
-	text = {
-		localisation_key = maranakavi_spoiler
-	}
-}
-
-defined_text = {
-	name = GetFearOfMissingOutDesc
-	random = no
-	text = {
-		localisation_key = L40_fear_of_missing_out_desc
-		trigger = {
-			mission_completed = L40_maranakavi_stacking_the_odds
-			mission_completed = L40_maranakavi_hot_streak
-		}
-	}
-	text = {
-		localisation_key = maranakavi_spoiler
-	}
-}
-
-defined_text = {
-	name = GetTakeTheGambleDesc
-	random = no
-	text = {
-		localisation_key = L40_take_the_gamble_desc
-		trigger = {
-			mission_completed = L40_maranakavi_in_the_red
-			mission_completed = L40_maranakavi_the_river
-			mission_completed = L40_maranakavi_fear_of_missing_out
-		}
-	}
-	text = {
-		localisation_key = maranakavi_spoiler
-	}
-}
-
-defined_text = {
-	name = GetUppingTheAnteDesc
-	random = no
-	text = {
-		localisation_key = L40_upping_the_ante_desc
-		trigger = {
-			mission_completed = L40_maranakavi_fear_of_missing_out
-		}
-	}
-	text = {
-		localisation_key = maranakavi_spoiler
-	}
-}
-
-defined_text = {
-	name = GetPlaceYourBetsDesc
-	random = no
-	text = {
-		localisation_key = L40_place_your_bets_desc
-		trigger = {
-			mission_completed = L40_maranakavi_take_the_gamble
-			mission_completed = L40_maranakavi_upping_the_ante
-		}
-	}
-	text = {
-		localisation_key = maranakavi_spoiler
-	}
-}
-
-defined_text = {
-	name = GetFeatherTheNestDesc
-	random = no
-	text = {
-		localisation_key = L40_feather_the_nest_desc
-		trigger = {
-			mission_completed = L40_maranakavi_buy_the_dip
-		}
-	}
-	text = {
-		localisation_key = maranakavi_spoiler
-	}
-}
-
-defined_text = {
-	name = GetJuiceDesc
-	random = no
-	text = {
-		localisation_key = L40_juice_desc
-		trigger = {
-			mission_completed = L40_maranakavi_feather_the_nest
-		}
-	}
-	text = {
-		localisation_key = maranakavi_spoiler
-	}
-}
-
-defined_text = {
-	name = GetMadeMansGameDesc
-	random = no
-	text = {
-		localisation_key = L40_made_mans_game_desc
-		trigger = {
-			mission_completed = L40_maranakavi_juice
-			mission_completed = L40_maranakavi_a_seat_at_the_table
-		}
-	}
-	text = {
-		localisation_key = maranakavi_spoiler
-	}
-}
-
-defined_text = {
-	name = GetTheRacketDesc
-	random = no
-	text = {
-		localisation_key = L40_the_racket_desc
-		trigger = {
-			mission_completed = L40_maranakavi_made_mans_game
-		}
-	}
-	text = {
-		localisation_key = maranakavi_spoiler
-	}
-}
-
-defined_text = {
-	name = GetBloodMoneyDesc
-	random = no
-	text = {
-		localisation_key = L40_blood_money_desc
-		trigger = {
-			mission_completed = L40_maranakavi_the_racket
-		}
-	}
-	text = {
-		localisation_key = maranakavi_spoiler
-	}
-}
-
-defined_text = {
-	name = GetASeatAtTheTableDesc
-	random = no
-	text = {
-		localisation_key = L40_a_seat_at_the_table_desc
-		trigger = {
-			mission_completed = L40_maranakavi_feather_the_nest
-		}
-	}
-	text = {
-		localisation_key = maranakavi_spoiler
-	}
-}
-
-defined_text = {
-	name = GetAllBetsAreOffDesc
-	random = no
-	text = {
-		localisation_key = L40_all_bets_are_off_desc
-		trigger = {
-			mission_completed = L40_maranakavi_a_seat_at_the_table
-		}
-	}
-	text = {
-		localisation_key = maranakavi_spoiler
-	}
-}
-
-defined_text = {
-	name = GetLoadedDiceDesc
-	random = no
-	text = {
-		localisation_key = L40_loaded_dice_desc
-		trigger = {
-			mission_completed = L40_maranakavi_made_mans_game
-			mission_completed = L40_maranakavi_all_bets_are_off
-		}
-	}
-	text = {
-		localisation_key = maranakavi_spoiler
-	}
-}
-
-defined_text = {
-	name = GetCasinoImperialeDesc
-	random = no
-	text = {
-		localisation_key = L40_casino_imperiale_desc
-		trigger = {
-			mission_completed = L40_maranakavi_loaded_dice
-		}
-	}
-	text = {
-		localisation_key = maranakavi_spoiler
-	}
-}
-
-defined_text = {
-	name = GetInTheBlackDesc
-	random = no
-	text = {
-		localisation_key = L40_in_the_black_desc
-		trigger = {
-			mission_completed = L40_maranakavi_casino_imperiale
-		}
-	}
-	text = {
-		localisation_key = maranakavi_spoiler
-	}
-}
-
-defined_text = {
-	name = GetThreeCardMonteDesc
-	random = no
-	text = {
-		localisation_key = L40_three_card_monte_desc
-		trigger = {
-			mission_completed = L40_maranakavi_blood_money
-			mission_completed = L40_maranakavi_in_the_black
-			mission_completed = L40_maranakavi_laughing_all_the_way
-		}
-	}
-	text = {
-		localisation_key = maranakavi_spoiler
-	}
-}
-
-defined_text = {
-	name = GetDiamondHandsDesc
-	random = no
-	text = {
-		localisation_key = L40_diamond_hands_desc
-		trigger = {
-			mission_completed = L40_maranakavi_the_die_is_cast
-		}
-	}
-	text = {
-		localisation_key = maranakavi_spoiler
-	}
-}
-
-defined_text = {
-	name = GetPumpAndDumpDesc
-	random = no
-	text = {
-		localisation_key = L40_pump_and_dump_desc
-		trigger = {
-			mission_completed = L40_maranakavi_diamond_hands
-		}
-	}
-	text = {
-		localisation_key = maranakavi_spoiler
-	}
-}
-
-defined_text = {
-	name = GetSweetenedPotDesc
-	random = no
-	text = {
-		localisation_key = L40_sweetened_pot_desc
-		trigger = {
-			mission_completed = L40_maranakavi_pump_and_dump
-		}
-	}
-	text = {
-		localisation_key = maranakavi_spoiler
-	}
-}
-
-defined_text = {
-	name = GetSpeculationDesc
-	random = no
-	text = {
-		localisation_key = L40_speculation_desc
-		trigger = {
-			mission_completed = L40_maranakavi_a_seat_at_the_table
-			mission_completed = L40_maranakavi_sweetened_pot
-		}
-	}
-	text = {
-		localisation_key = maranakavi_spoiler
-	}
-}
-
-defined_text = {
-	name = GetPaydirtDesc
-	random = no
-	text = {
-		localisation_key = L40_paydirt_desc
-		trigger = {
-			mission_completed = L40_maranakavi_speculation
-			mission_completed = L40_maranakavi_take_up_the_buck
-		}
-	}
-	text = {
-		localisation_key = maranakavi_spoiler
-	}
-}
-
-defined_text = {
-	name = GetForKeepsDesc
-	random = no
-	text = {
-		localisation_key = L40_for_keeps_desc
-		trigger = {
-			mission_completed = L40_maranakavi_loaded_dice
-		}
-	}
-	text = {
-		localisation_key = maranakavi_spoiler
-	}
-}
-
-defined_text = {
-	name = GetLaughingAllTheWayDesc
-	random = no
-	text = {
-		localisation_key = L40_laughing_all_the_way_desc
-		trigger = {
-			mission_completed = L40_maranakavi_casino_imperiale
-			mission_completed = L40_maranakavi_for_keeps
-		}
-	}
-	text = {
-		localisation_key = maranakavi_spoiler
-	}
-}
-
-defined_text = {
-	name = GetRidingHighDesc
-	random = no
-	text = {
-		localisation_key = L40_riding_high_desc
-		trigger = {
-			mission_completed = L40_maranakavi_laughing_all_the_way
-			mission_completed = L40_maranakavi_playing_ponies
-		}
-	}
-	text = {
-		localisation_key = maranakavi_spoiler
-	}
-}
-
-defined_text = {
-	name = GetTheHouseAlwaysWinsDesc
-	random = no
-	text = {
-		localisation_key = L40_the_house_always_wins_desc
-		trigger = {
-			mission_completed = L40_maranakavi_three_card_monte
-			mission_completed = L40_maranakavi_riding_high
-			mission_completed = L40_maranakavi_money_spinner
-		}
-	}
-	text = {
-		localisation_key = maranakavi_spoiler
-	}
-}
-
-defined_text = {
-	name = GetQuidProQuoDesc
-	random = no
-	text = {
-		localisation_key = L40_quid_pro_quo_desc
-		trigger = {
-			mission_completed = L40_maranakavi_diamond_hands
-		}
-	}
-	text = {
-		localisation_key = maranakavi_spoiler
-	}
-}
-
-defined_text = {
-	name = GetTripleDownDesc
-	random = no
-	text = {
-		localisation_key = L40_triple_down_desc
-		trigger = {
-			mission_completed = L40_maranakavi_quid_pro_quo
-		}
-	}
-	text = {
-		localisation_key = maranakavi_spoiler
-	}
-}
-
-defined_text = {
-	name = GetTakeUpTheBuckDesc
-	random = no
-	text = {
-		localisation_key = L40_take_up_the_buck_desc
-		trigger = {
-			mission_completed = L40_maranakavi_sweetened_pot
-			mission_completed = L40_maranakavi_triple_down
-		}
-	}
-	text = {
-		localisation_key = maranakavi_spoiler
-	}
-}
-
-defined_text = {
-	name = GetGoldenParachuteDesc
-	random = no
-	text = {
-		localisation_key = L40_golden_parachute_desc
-		trigger = {
-			mission_completed = L40_maranakavi_paydirt
-			mission_completed = L40_maranakavi_the_killing
-		}
-	}
-	text = {
-		localisation_key = maranakavi_spoiler
-	}
-}
-
-defined_text = {
-	name = GetPlayingPoniesDesc
-	random = no
-	text = {
-		localisation_key = L40_playing_ponies_desc
-		trigger = {
-			mission_completed = L40_maranakavi_golden_parachute
-		}
-	}
-	text = {
-		localisation_key = maranakavi_spoiler
-	}
-}
-
-defined_text = {
-	name = GetMoneySpinnerDesc
-	random = no
-	text = {
-		localisation_key = L40_money_spinner_desc
-		trigger = {
-			mission_completed = L40_maranakavi_playing_ponies
-		}
-	}
-	text = {
-		localisation_key = maranakavi_spoiler
-	}
-}
-
-defined_text = {
-	name = GetSoundAsACrownDesc
-	random = no
-	text = {
-		localisation_key = L40_sound_as_a_crown_desc
-		trigger = {
-			mission_completed = L40_maranakavi_quid_pro_quo
-		}
-	}
-	text = {
-		localisation_key = maranakavi_spoiler
-	}
-}
-
-defined_text = {
-	name = GetDeepPocketsDesc
-	random = no
-	text = {
-		localisation_key = L40_deep_pockets_desc
-		trigger = {
-			mission_completed = L40_maranakavi_triple_down
-			mission_completed = L40_maranakavi_sound_as_a_crown
-		}
-	}
-	text = {
-		localisation_key = maranakavi_spoiler
-	}
-}
-
-defined_text = {
-	name = GetTheKillingDesc
-	random = no
-	text = {
-		localisation_key = L40_the_killing_desc
-		trigger = {
-			mission_completed = L40_maranakavi_take_up_the_buck
-			mission_completed = L40_maranakavi_deep_pockets
-		}
-	}
-	text = {
-		localisation_key = maranakavi_spoiler
-	}
-}
-
-defined_text = {
 	name = GetKominaSpoilerDesc
 	random = no
 	text = {
@@ -577,3 +9,953 @@ defined_text = {
 		localisation_key = L40_unlocked_komina_spoiler
 	}
 }
+
+defined_text = {
+	name = GetCurrentLegend
+	random = no
+	text = {
+		localisation_key = legend_none_name
+		trigger = {
+			has_country_flag = LegendYtraiActive
+		}
+	}
+	text = {
+		localisation_key = legend_azaly_name
+		trigger = {
+			has_country_flag = LegendAzalyActive
+		}
+	}
+	text = {
+		localisation_key = legend_haingo_name
+		trigger = {
+			has_country_flag = LegendHaingoActive
+		}
+	}
+	text = {
+		localisation_key = legend_heimir_name
+		trigger = {
+			has_country_flag = LegendHeimirActive
+		}
+	}
+	text = {
+		localisation_key = legend_nyokyora_name
+		trigger = {
+			has_country_flag = LegendNyokyoraActive
+		}
+	}
+	text = {
+		localisation_key = legend_kui_name
+		trigger = {
+			has_country_flag = LegendKuiActive
+		}
+	}
+	text = {
+		localisation_key = legend_ikhani_name
+		trigger = {
+			has_country_flag = LegendIkhaniActive
+		}
+	}
+	text = {
+		localisation_key = legend_bannidiakarida_name
+		trigger = {
+			has_country_flag = LegendBanniDiakaridaActive
+		}
+	}
+	text = {
+		localisation_key = legend_daxa_name
+		trigger = {
+			has_country_flag = LegendDaxaActive
+		}
+	}
+	text = {
+		localisation_key = legend_aguntat_name
+		trigger = {
+			has_country_flag = LegendAguntatActive
+		}
+	}
+	text = {
+		localisation_key = legend_sykar_name
+		trigger = {
+			has_country_flag = LegendSykarActive
+		}
+	}
+	text = {
+		localisation_key = legend_aethron_name
+		trigger = {
+			has_country_flag = LegendAethronActive
+		}
+	}
+	text = {
+		localisation_key = legend_menkaunswt_name
+		trigger = {
+			has_country_flag = LegendMenkaunswtActive
+		}
+	}
+	text = {
+		localisation_key = legend_zelaria_name
+		trigger = {
+			has_country_flag = LegendZelariaActive
+		}
+	}
+	text = {
+		localisation_key = legend_xhazobine_name
+		trigger = {
+			has_country_flag = LegendXhazobineActive
+		}
+	}
+	text = {
+		localisation_key = legend_elikhet_name
+		trigger = {
+			has_country_flag = LegendElikhetActive
+		}
+	}
+	text = {
+		localisation_key = legend_kabil_name
+		trigger = {
+			has_country_flag = LegendKabilActive
+		}
+	}
+	text = {
+		localisation_key = legend_vilequeen_name
+		trigger = {
+			has_country_flag = LegendVileQueenActive
+		}
+	}
+	text = {
+		localisation_key = legend_aviwe_name
+		trigger = {
+			has_country_flag = LegendAviweActive
+		}
+	}
+	text = {
+		localisation_key = legend_kamniel_name
+		trigger = {
+			has_country_flag = LegendKamnielActive
+		}
+	}
+	text = {
+		localisation_key = legend_zenidir_name
+		trigger = {
+			has_country_flag = LegendZenidirActive
+		}
+	}
+	text = {
+		localisation_key = legend_zokkajaddar_name
+		trigger = {
+			has_country_flag = LegendZokkaJaddarActive
+		}
+	}
+	text = {
+		localisation_key = legend_maxota_name
+		trigger = {
+			has_country_flag = LegendMaxotaActive
+		}
+	}
+	text = {
+		localisation_key = legend_taelarios_name
+		trigger = {
+			has_country_flag = LegendTaelariosActive
+		}
+	}
+	text = {
+		localisation_key = legend_ishtara_name
+		trigger = {
+			has_country_flag = LegendIshtaraActive
+		}
+	}
+	text = {
+		localisation_key = legend_zirru_name
+		trigger = {
+			has_country_flag = LegendZirruActive
+		}
+	}
+	text = {
+		localisation_key = legend_lothane_name
+		trigger = {
+			has_country_flag = LegendLothaneActive
+		}
+	}
+	text = {
+		localisation_key = legend_aleces_name
+		trigger = {
+			has_country_flag = LegendAlecesActive
+		}
+	}
+	text = {
+		localisation_key = legend_nathalyneara_name
+		trigger = {
+			has_country_flag = LegendNathalyneAraActive
+		}
+	}
+	text = {
+		localisation_key = legend_corinkorgus_name
+		trigger = {
+			has_country_flag = LegendCorinKorgusActive
+		}
+	}
+	text = {
+		localisation_key = legend_rogiertrystan_name
+		trigger = {
+			has_country_flag = LegendRogierTrystanActive
+		}
+	}
+	text = {
+		localisation_key = legend_dustin_name
+		trigger = {
+			has_country_flag = LegendDustinActive
+		}
+	}
+	text = {
+		localisation_key = legend_aakhet_name
+		trigger = {
+			has_country_flag = LegendAakhetActive
+		}
+	}
+	text = {
+		localisation_key = legend_amilak_name
+		trigger = {
+			has_country_flag = LegendAmilakActive
+		}
+	}
+}
+
+defined_text = {
+	name = GetCurrentLegendDesc
+	random = no
+	text = {
+		localisation_key = legend_none_desc
+		trigger = {
+			has_country_flag = LegendYtraiActive
+		}
+	}
+	text = {
+		localisation_key = legend_azaly_desc
+		trigger = {
+			has_country_flag = LegendAzalyActive
+		}
+	}
+	text = {
+		localisation_key = legend_haingo_desc
+		trigger = {
+			has_country_flag = LegendHaingoActive
+		}
+	}
+	text = {
+		localisation_key = legend_heimir_desc
+		trigger = {
+			has_country_flag = LegendHeimirActive
+		}
+	}
+	text = {
+		localisation_key = legend_nyokyora_desc
+		trigger = {
+			has_country_flag = LegendNyokyoraActive
+		}
+	}
+	text = {
+		localisation_key = legend_kui_desc
+		trigger = {
+			has_country_flag = LegendKuiActive
+		}
+	}
+	text = {
+		localisation_key = legend_ikhani_desc
+		trigger = {
+			has_country_flag = LegendIkhaniActive
+		}
+	}
+	text = {
+		localisation_key = legend_bannidiakarida_desc
+		trigger = {
+			has_country_flag = LegendBanniDiakaridaActive
+		}
+	}
+	text = {
+		localisation_key = legend_daxa_desc
+		trigger = {
+			has_country_flag = LegendDaxaActive
+		}
+	}
+	text = {
+		localisation_key = legend_aguntat_desc
+		trigger = {
+			has_country_flag = LegendAguntatActive
+		}
+	}
+	text = {
+		localisation_key = legend_sykar_desc
+		trigger = {
+			has_country_flag = LegendSykarActive
+		}
+	}
+	text = {
+		localisation_key = legend_aethron_desc
+		trigger = {
+			has_country_flag = LegendAethronActive
+		}
+	}
+	text = {
+		localisation_key = legend_menkaunswt_desc
+		trigger = {
+			has_country_flag = LegendMenkaunswtActive
+		}
+	}
+	text = {
+		localisation_key = legend_zelaria_desc
+		trigger = {
+			has_country_flag = LegendZelariaActive
+		}
+	}
+	text = {
+		localisation_key = legend_xhazobine_desc
+		trigger = {
+			has_country_flag = LegendXhazobineActive
+		}
+	}
+	text = {
+		localisation_key = legend_elikhet_desc
+		trigger = {
+			has_country_flag = LegendElikhetActive
+		}
+	}
+	text = {
+		localisation_key = legend_kabil_desc
+		trigger = {
+			has_country_flag = LegendKabilActive
+		}
+	}
+	text = {
+		localisation_key = legend_vilequeen_desc
+		trigger = {
+			has_country_flag = LegendVileQueenActive
+		}
+	}
+	text = {
+		localisation_key = legend_aviwe_desc
+		trigger = {
+			has_country_flag = LegendAviweActive
+		}
+	}
+	text = {
+		localisation_key = legend_kamniel_desc
+		trigger = {
+			has_country_flag = LegendKamnielActive
+		}
+	}
+	text = {
+		localisation_key = legend_zenidir_desc
+		trigger = {
+			has_country_flag = LegendZenidirActive
+		}
+	}
+	text = {
+		localisation_key = legend_zokkajaddar_desc
+		trigger = {
+			has_country_flag = LegendZokkaJaddarActive
+		}
+	}
+	text = {
+		localisation_key = legend_maxota_desc
+		trigger = {
+			has_country_flag = LegendMaxotaActive
+		}
+	}
+	text = {
+		localisation_key = legend_taelarios_desc
+		trigger = {
+			has_country_flag = LegendTaelariosActive
+		}
+	}
+	text = {
+		localisation_key = legend_ishtara_desc
+		trigger = {
+			has_country_flag = LegendIshtaraActive
+		}
+	}
+	text = {
+		localisation_key = legend_zirru_desc
+		trigger = {
+			has_country_flag = LegendZirruActive
+		}
+	}
+	text = {
+		localisation_key = legend_lothane_desc
+		trigger = {
+			has_country_flag = LegendLothaneActive
+		}
+	}
+	text = {
+		localisation_key = legend_aleces_desc
+		trigger = {
+			has_country_flag = LegendAlecesActive
+		}
+	}
+	text = {
+		localisation_key = legend_nathalyneara_desc
+		trigger = {
+			has_country_flag = LegendNathalyneAraActive
+		}
+	}
+	text = {
+		localisation_key = legend_corinkorgus_desc
+		trigger = {
+			has_country_flag = LegendCorinKorgusActive
+		}
+	}
+	text = {
+		localisation_key = legend_rogiertrystan_desc
+		trigger = {
+			has_country_flag = LegendRogierTrystanActive
+		}
+	}
+	text = {
+		localisation_key = legend_dustin_desc
+		trigger = {
+			has_country_flag = LegendDustinActive
+		}
+	}
+	text = {
+		localisation_key = legend_aakhet_desc
+		trigger = {
+			has_country_flag = LegendAakhetActive
+		}
+	}
+	text = {
+		localisation_key = legend_amilak_desc
+		trigger = {
+			has_country_flag = LegendAmilakActive
+		}
+	}
+}
+
+defined_text = {
+	name = GetNextLegend
+	random = no
+	text = {
+		localisation_key = legend_none_name
+		trigger = {
+			has_country_flag = LegendYtraiActive
+		}
+	}
+	text = {
+		localisation_key = legend_azaly_name
+		trigger = {
+			has_country_flag = LegendAzalyNext
+		}
+	}
+	text = {
+		localisation_key = legend_haingo_name
+		trigger = {
+			has_country_flag = LegendHaingoNext
+		}
+	}
+	text = {
+		localisation_key = legend_heimir_name
+		trigger = {
+			has_country_flag = LegendHeimirNext
+		}
+	}
+	text = {
+		localisation_key = legend_nyokyora_name
+		trigger = {
+			has_country_flag = LegendNyokyoraNext
+		}
+	}
+	text = {
+		localisation_key = legend_kui_name
+		trigger = {
+			has_country_flag = LegendKuiNext
+		}
+	}
+	text = {
+		localisation_key = legend_ikhani_name
+		trigger = {
+			has_country_flag = LegendIkhaniNext
+		}
+	}
+	text = {
+		localisation_key = legend_bannidiakarida_name
+		trigger = {
+			has_country_flag = LegendBanniDiakaridaNext
+		}
+	}
+	text = {
+		localisation_key = legend_daxa_name
+		trigger = {
+			has_country_flag = LegendDaxaNext
+		}
+	}
+	text = {
+		localisation_key = legend_aguntat_name
+		trigger = {
+			has_country_flag = LegendAguntatNext
+		}
+	}
+	text = {
+		localisation_key = legend_sykar_name
+		trigger = {
+			has_country_flag = LegendSykarNext
+		}
+	}
+	text = {
+		localisation_key = legend_aethron_name
+		trigger = {
+			has_country_flag = LegendAethronNext
+		}
+	}
+	text = {
+		localisation_key = legend_menkaunswt_name
+		trigger = {
+			has_country_flag = LegendMenkaunswtNext
+		}
+	}
+	text = {
+		localisation_key = legend_zelaria_name
+		trigger = {
+			has_country_flag = LegendZelariaNext
+		}
+	}
+	text = {
+		localisation_key = legend_xhazobine_name
+		trigger = {
+			has_country_flag = LegendXhazobineNext
+		}
+	}
+	text = {
+		localisation_key = legend_elikhet_name
+		trigger = {
+			has_country_flag = LegendElikhetNext
+		}
+	}
+	text = {
+		localisation_key = legend_kabil_name
+		trigger = {
+			has_country_flag = LegendKabilNext
+		}
+	}
+	text = {
+		localisation_key = legend_vilequeen_name
+		trigger = {
+			has_country_flag = LegendVileQueenNext
+		}
+	}
+	text = {
+		localisation_key = legend_aviwe_name
+		trigger = {
+			has_country_flag = LegendAviweNext
+		}
+	}
+	text = {
+		localisation_key = legend_kamniel_name
+		trigger = {
+			has_country_flag = LegendKamnielNext
+		}
+	}
+	text = {
+		localisation_key = legend_zenidir_name
+		trigger = {
+			has_country_flag = LegendZenidirNext
+		}
+	}
+	text = {
+		localisation_key = legend_zokkajaddar_name
+		trigger = {
+			has_country_flag = LegendZokkaJaddarNext
+		}
+	}
+	text = {
+		localisation_key = legend_maxota_name
+		trigger = {
+			has_country_flag = LegendMaxotaNext
+		}
+	}
+	text = {
+		localisation_key = legend_taelarios_name
+		trigger = {
+			has_country_flag = LegendTaelariosNext
+		}
+	}
+	text = {
+		localisation_key = legend_ishtara_name
+		trigger = {
+			has_country_flag = LegendIshtaraNext
+		}
+	}
+	text = {
+		localisation_key = legend_zirru_name
+		trigger = {
+			has_country_flag = LegendZirruNext
+		}
+	}
+	text = {
+		localisation_key = legend_lothane_name
+		trigger = {
+			has_country_flag = LegendLothaneNext
+		}
+	}
+	text = {
+		localisation_key = legend_aleces_name
+		trigger = {
+			has_country_flag = LegendAlecesNext
+		}
+	}
+	text = {
+		localisation_key = legend_nathalyneara_name
+		trigger = {
+			has_country_flag = LegendNathalyneAraNext
+		}
+	}
+	text = {
+		localisation_key = legend_corinkorgus_name
+		trigger = {
+			has_country_flag = LegendCorinKorgusNext
+		}
+	}
+	text = {
+		localisation_key = legend_rogiertrystan_name
+		trigger = {
+			has_country_flag = LegendRogierTrystanNext
+		}
+	}
+	text = {
+		localisation_key = legend_dustin_name
+		trigger = {
+			has_country_flag = LegendDustinNext
+		}
+	}
+	text = {
+		localisation_key = legend_aakhet_name
+		trigger = {
+			has_country_flag = LegendAakhetNext
+		}
+	}
+	text = {
+		localisation_key = legend_amilak_name
+		trigger = {
+			has_country_flag = LegendAmilakNext
+		}
+	}
+}
+
+defined_text = {
+	name = GetYtraiUnlock
+	random = no
+	text = {
+		localisation_key = legend_ytrai_name_n
+		trigger = {
+			has_country_flag = LegendYtrai
+		}
+	}
+
+	text = {
+		localisation_key = gacha_none_yet
+	}
+}
+
+defined_text = {
+	name = GetOtherFahvanosyUnlock
+	random = no
+	text = {
+		localisation_key = fahvanosy_unlocked
+		trigger = {
+			has_country_flag = LegendYtrai
+		}
+	}
+
+	text = {
+		localisation_key = empty_text
+	}
+}
+
+defined_text = {
+	name = GetAzalyUnlock
+	random = no
+	text = {
+		localisation_key = empty_text
+		trigger = {
+			NOT = { has_country_flag = LegendYtrai }
+		}
+	}
+
+	text = {
+		localisation_key = legend_azaly_name_n
+		trigger = {
+			has_country_flag = LegendAzaly
+		}
+	}
+
+	text = {
+		localisation_key = legend_azaly_name_g
+	}
+}
+
+defined_text = {
+	name = GetYtraiEffect
+	random = no
+	text = {
+		localisation_key = legend_ytrai_effect
+		trigger = {
+			has_country_flag = LegendYtrai
+		}
+	}
+
+	text = {
+		localisation_key = empty_text
+	}
+}
+
+defined_text = {
+	name = GetTvaraEffect
+	random = no
+	text = {
+		localisation_key = legend_tvara_effect
+		trigger = {
+			has_country_flag = LegendTvara
+		}
+	}
+
+	text = {
+		localisation_key = empty_text
+	}
+}
+
+defined_text = {
+	name = GetBanniDiakaridaEffect
+	random = no
+	text = {
+		localisation_key = legend_bannidiakarida_effect
+		trigger = {
+			has_country_flag = LegendBanniDiakarida
+		}
+	}
+	
+	text = {
+		localisation_key = empty_text
+	}
+}
+
+defined_text = {
+	name = GetDaxaEffect
+	random = no
+	text = {
+		localisation_key = legend_daxa_effect
+		trigger = {
+			has_country_flag = LegendDaxa
+		}
+	}
+
+	text = {
+		localisation_key = empty_text
+	}
+}
+
+defined_text = {
+	name = GetAguntatEffect
+	random = no
+	text = {
+		localisation_key = legend_aguntat_effect
+		trigger = {
+			has_country_flag = LegendAguntat
+		}
+	}
+
+	text = {
+		localisation_key = empty_text
+	}
+}
+
+defined_text = {
+	name = GetKominaEffect
+	random = no
+	text = {
+		localisation_key = legend_komina_effect
+		trigger = {
+			has_country_flag = LegendKomina
+		}
+	}
+
+	text = {
+		localisation_key = empty_text
+	}
+}
+
+defined_text = {
+	name = GetXhazobineEffect
+	random = no
+	text = {
+		localisation_key = legend_xhazobine_effect
+		trigger = {
+			has_country_flag = LegendXhazobine
+		}
+	}
+
+	text = {
+		localisation_key = empty_text
+	}
+}
+
+defined_text = {
+	name = GetVileQueenEffect
+	random = no
+	text = {
+		localisation_key = legend_vilequeen_effect
+		trigger = {
+			has_country_flag = LegendVileQueen
+		}
+	}
+
+	text = {
+		localisation_key = empty_text
+	}
+}
+
+defined_text = {
+	name = GetAviweEffect
+	random = no
+	text = {
+		localisation_key = legend_aviwe_effect
+		trigger = {
+			has_country_flag = LegendAviwe
+		}
+	}
+
+	text = {
+		localisation_key = empty_text
+	}
+}
+
+defined_text = {
+	name = GetAmilakEffect
+	random = no
+	text = {
+		localisation_key = legend_amilak_effect
+		trigger = {
+			has_country_flag = LegendAmilak
+		}
+	}
+
+	text = {
+		localisation_key = empty_text
+	}
+}
+
+defined_text = {
+	name = GetKamnielEffect
+	random = no
+	text = {
+		localisation_key = legend_kamniel_effect
+		trigger = {
+			has_country_flag = LegendKamniel
+		}
+	}
+
+	text = {
+		localisation_key = empty_text
+	}
+}
+
+defined_text = {
+	name = GetZenidirEffect
+	random = no
+	text = {
+		localisation_key = legend_zenidir_effect
+		trigger = {
+			has_country_flag = LegendZenidir
+		}
+	}
+
+	text = {
+		localisation_key = empty_text
+	}
+}
+
+defined_text = {
+	name = GetMaxotaEffect
+	random = no
+	text = {
+		localisation_key = legend_maxota_effect
+		trigger = {
+			has_country_flag = LegendMaxota
+		}
+	}
+
+	text = {
+		localisation_key = empty_text
+	}
+}
+
+defined_text = {
+	name = GetZirruEffect
+	random = no
+	text = {
+		localisation_key = legend_zirru_effect
+		trigger = {
+			has_country_flag = LegendZirru
+		}
+	}
+
+	text = {
+		localisation_key = empty_text
+	}
+}
+
+defined_text = {
+	name = GetLothaneEffect
+	random = no
+	text = {
+		localisation_key = legend_lothane_effect
+		trigger = {
+			has_country_flag = LegendLothane
+		}
+	}
+
+	text = {
+		localisation_key = empty_text
+	}
+}
+
+defined_text = {
+	name = GetAlecesEffect
+	random = no
+	text = {
+		localisation_key = legend_aleces_effect
+		trigger = {
+			has_country_flag = LegendAleces
+		}
+	}
+
+	text = {
+		localisation_key = empty_text
+	}
+}
+
+defined_text = {
+	name = GetNathalyneAraEffect
+	random = no
+	text = {
+		localisation_key = legend_nathalyneara_effect
+		trigger = {
+			has_country_flag = LegendNathalyneAra
+		}
+	}
+
+	text = {
+		localisation_key = empty_text
+	}
+}
+
+defined_text = {
+	name = GetAakhetEffect
+	random = no
+	text = {
+		localisation_key = legend_aakhet_effect
+		trigger = {
+			has_country_flag = LegendAakhet
+		}
+	}
+
+	text = {
+		localisation_key = empty_text
+	}
+}
+

@@ -4197,7 +4197,7 @@ insultaction = {
 			}
 			add_country_modifier = {
 				name = LegendDaxaCD
-				duration = 3650
+				duration = 1825
 			}
 			FROM = { country_event = { id = random_event.23 } }
 		}

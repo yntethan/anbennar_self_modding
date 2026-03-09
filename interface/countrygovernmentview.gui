@@ -301,6 +301,68 @@ guiTypes = {
             quadTextureSprite = "GFX_badakhan_orcish_soul_bg" 
             scripted = yes
         }
+		
+		#Gacha Gov Mechanic
+        iconType = {
+            name = "maranakavi_bg"
+            position = { x = 49 y = 253 }
+            quadTextureSprite = "GFX_maranakavi_bg" 
+            scripted = yes
+        }
+        iconType = {
+            name = "maranakavi_tvara"
+            position = { x = 45 y = 222 }
+            quadTextureSprite = "GFX_maranakavi_tvara" 
+            scripted = yes
+        }
+        iconType = {
+            name = "maranakavi_ytrai"
+            position = { x = 265 y = 222 }
+            quadTextureSprite = "GFX_maranakavi_ytrai" 
+            scripted = yes
+        }
+        iconType = {
+            name = "maranakavi_wheel_1"
+            position = { x = 135 y = 240 }
+            quadTextureSprite = "GFX_maranakavi_wheel_1" 
+            scripted = yes
+        }
+        iconType = {
+            name = "maranakavi_wheel_2"
+            position = { x = 135 y = 240 }
+            quadTextureSprite = "GFX_maranakavi_wheel_2" 
+            scripted = yes
+        }
+        iconType = {
+            name = "maranakavi_wheel_3"
+            position = { x = 135 y = 240 }
+            quadTextureSprite = "GFX_maranakavi_wheel_3" 
+            scripted = yes
+        }
+        iconType = {
+            name = "maranakavi_wheel_4"
+            position = { x = 135 y = 240 }
+            quadTextureSprite = "GFX_maranakavi_wheel_4" 
+            scripted = yes
+        }
+        iconType = {
+            name = "maranakavi_wheel_5"
+            position = { x = 135 y = 240 }
+            quadTextureSprite = "GFX_maranakavi_wheel_5" 
+            scripted = yes
+        }
+        iconType = {
+            name = "maranakavi_wheel_6"
+            position = { x = 135 y = 240 }
+            quadTextureSprite = "GFX_maranakavi_wheel_6" 
+            scripted = yes
+        }
+		iconType = {
+            name = "maranakavi_yuye"
+            position = { x = 141 y = 222 }
+            quadTextureSprite = "GFX_maranakavi_yuye" 
+            scripted = yes
+        }
 
 		### ------- Government -------
 
@@ -2041,6 +2103,32 @@ guiTypes = {
 			scripted = yes
 			clicksound = back_click
 		}
+
+		iconType = {
+            name = "maranakavi_button_tvara"
+            position = { x = 93 y = 287 }
+            quadTextureSprite = "GFX_maranakavi_button_tvara" 
+            scripted = yes
+        }
+        iconType = {
+            name = "maranakavi_button_yuye"
+            position = { x = 155 y = 334 }
+            quadTextureSprite = "GFX_maranakavi_button_yuye" 
+            scripted = yes
+        }
+        iconType = {
+            name = "maranakavi_button_ytrai"
+            position = { x = 242 y = 287 }
+            quadTextureSprite = "GFX_maranakavi_button_ytrai" 
+            scripted = yes
+        }
+		guiButtonType = {
+			name = "maranakavi_button_spin"
+			position = { x= 176 y = 278 }
+			quadTextureSprite = "GFX_maranakavi_button_spin" 
+			scripted = yes
+			no_clicksound = yes
+		}
 		
 		#Yezel Mora Misery buttons
 
@@ -2220,30 +2308,6 @@ guiTypes = {
 				quadTextureSprite = "GFX_ashhana_blood_curse_bg_claw_2" 
 				scripted = yes
 			}
-		}
-
-		guiButtonType = {
-			name = "the_wheel_info_button_1"
-			position = { x= 77 y = 272 }
-			quadTextureSprite = "GFX_the_wheel_info_1" 
-			scripted = yes
-			clicksound = back_click
-		}
-		
-		guiButtonType = {
-			name = "the_wheel_wheel"
-			position = { x= 137 y = 240 }
-			quadTextureSprite = "GFX_the_wheel_wheel" 
-			scripted = yes
-			clicksound = back_click
-		}
-		
-		guiButtonType = {
-			name = "the_wheel_info_button_2"
-			position = { x= 262 y = 272 }
-			quadTextureSprite = "GFX_the_wheel_info_2" 
-			scripted = yes
-			clicksound = back_click
 		}
 
 		### MODIFIER VIEW (for when you click on the modifier list button in the top right)
