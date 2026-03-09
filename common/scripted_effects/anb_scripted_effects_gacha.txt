@@ -1051,6 +1051,10 @@ gacha_setup_next_legend = {
 }
 
 L40_apply_subject_gacha_and_mission_effects = {
+	every_owned_province = {
+		limit = { has_province_modifier = L40_ananena_howls }
+		cede_province = L40
+	}
 	if = {
 		limit = {
 			overlord = { has_country_flag = LegendAguntat }

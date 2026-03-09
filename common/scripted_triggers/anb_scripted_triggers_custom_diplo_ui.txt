@@ -346,7 +346,7 @@ custdip_unique_Y25_trigger = {
 }
 custdip_unique_L40_trigger = {
 	tag = L40
-	has_country_flag = L40_adoption_war_unlocked
+	has_estate_privilege = estate_mages_great_agenda
 }
 
 

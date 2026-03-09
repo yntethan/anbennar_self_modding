@@ -113,7 +113,6 @@ country_event = {
 				duration = -1
 			}
 		}
-		#set_country_flag = L40_adoption_war_unlocked #MOVE THIS
 	}
 }
 
@@ -673,7 +672,6 @@ country_event = {
 		set_country_flag = L40_amezatany_agreement_flag
 		add_government_reform = raynakavi
 		create_kizynakavi_subject = { country = L33 }
-		set_estate_privilege = estate_mages_great_agenda
 		hidden_effect = {
 			every_country = {
 				limit = { any_owned_province = { region = fahvanosy_region } }
@@ -726,7 +724,6 @@ country_event = {
 				set_country_flag = L40_amezatany_agreement_flag
 				add_government_reform = raynakavi
 				create_kizynakavi_subject = { country = L33 }
-				set_estate_privilege = estate_mages_great_agenda
 				hidden_effect = {
 					every_country = {
 						limit = { any_owned_province = { region = fahvanosy_region } }
@@ -1644,7 +1641,7 @@ country_event = {
 	is_triggered_only = yes
 	hidden = yes
 	trigger = {
-		L40 = { has_country_flag = L40_adoption_war_unlocked }
+		L40 = { has_estate_privilege = estate_mages_great_agenda }
 		L40 = {
 			has_casus_belli = {
 				type = cb_adoption_war
@@ -1689,7 +1686,7 @@ country_event = {
 	is_triggered_only = yes
 	hidden = yes
 	trigger = {
-		L40 = { has_country_flag = L40_adoption_war_unlocked }
+		L40 = { has_estate_privilege = estate_mages_great_agenda }
 		any_neighbor_country = {
 			OR = {
 				tag = L40
@@ -5138,7 +5135,7 @@ country_event = {
 			1 = {
 				trigger = {
 					NOT = { has_country_flag = nakavi_flag_39 }
-					has_country_flag = L40_adoption_war_unlocked
+					has_estate_privilege = estate_mages_great_agenda
 				}
 				set_country_flag = nakavi_flag_39
 				country_event = {

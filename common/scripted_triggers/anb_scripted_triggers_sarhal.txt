@@ -387,11 +387,17 @@ fangaulan_pantehon_has_kunolo_active = {
 	}
 }
 sarhal_owner_can_use_eka_idulnazzar = {
-	owner = {
-		capital_scope = {
-			superregion = bulwar_superregion
+	if = {
+		limit = { owner = { tag = L40 } }
+		has_province_modifier = L40_ananena_howls
+	}
+	else = {
+		owner = {
+			capital_scope = {
+				superregion = bulwar_superregion
+			}
+			NOT = { has_country_modifier = monstrous_nation }
 		}
-		NOT = { has_country_modifier = monstrous_nation }
 	}
 }
 sarhal_owner_can_use_temple_ruby_bronze = {
