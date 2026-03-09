@@ -10744,7 +10744,7 @@ anarchic_democracy = {
 }
 
 fledgling_democracy = {
-	icon = "fist_in_air"
+	icon = "forced_evolution"
 	potential = {
 		has_reform = fledgling_democracy
 	}
@@ -10789,7 +10789,7 @@ fledgling_democracy = {
 }
 
 raynakavi = {
-	icon = "fist_in_air"
+	icon = "lake_emissary_liberty"
 	potential = {
 		has_reform = raynakavi
 	}
@@ -10837,7 +10837,7 @@ raynakavi = {
 }
 
 kizynakavi_reform = {
-	icon = "fist_in_air"
+	icon = "lake_emissary_liberty"
 	potential = {
 		has_reform = kizynakavi_reform
 		overlord = { has_government_attribute = heads_the_nakavi }
@@ -10889,7 +10889,7 @@ kizynakavi_reform = {
 }
 
 democratic_fidelity = {
-	icon = "fist_in_air"
+	icon = "centralized_clan_education"
 	potential = {
 		has_government_attribute = heads_the_nakavi
 	}
@@ -10915,7 +10915,7 @@ democratic_fidelity = {
 }
 
 feeling_lucky = {
-	icon = "fist_in_air"
+	icon = "godhood"
 	potential = {
 		has_reform = feeling_lucky
 	}
@@ -10933,7 +10933,7 @@ feeling_lucky = {
 }
 
 gacha_kizynakavi_reform = {
-	icon = "fist_in_air"
+	icon = "lake_emissary_liberty"
 	potential = {
 		has_reform = gacha_kizynakavi_reform
 		is_subject_of = L40
