@@ -3243,7 +3243,14 @@ country_event = {
 country_event = {
 	id = flavour_maranakavi.6777221
 	title = flavour_maranakavi.6777221.t
-	desc = flavour_maranakavi.6777221.d
+	desc = {
+		trigger = { has_global_flag = zokka_defeated_jaddar }
+		desc = flavour_maranakavi.6777221.d.1
+	}
+	desc = {
+		trigger = { NOT = { has_global_flag = zokka_defeated_jaddar } }
+		desc = flavour_maranakavi.6777221.d.2
+	}
 	picture = BIG_STAR_IN_SKY_eventPicture
 	
 	is_triggered_only = yes
