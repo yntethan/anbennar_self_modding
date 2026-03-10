@@ -5244,6 +5244,7 @@ country_event = { #Lichdom 7 - Potion 3 - Getting the vessel
 	option = {	#Obtain the heart of an innocent
 		name = magic_project_lichdom.7.a
 		ai_chance = { factor = 50 }
+		trigger = { NOT = { has_ruler_flag = esthil_varina } }
 		
 		add_mil_power = -100
 		increase_ruler_witch_king_points = { size = medium }
@@ -5253,6 +5254,7 @@ country_event = { #Lichdom 7 - Potion 3 - Getting the vessel
 	option = {	#Find me a unicorn and bring me its horn!
 		name = magic_project_lichdom.7.b
 		ai_chance = { factor = 50 }
+		trigger = { NOT = { has_ruler_flag = esthil_varina } }
 		
 		add_treasury = -100
 		increase_ruler_witch_king_points = { size = medium }
@@ -5262,7 +5264,10 @@ country_event = { #Lichdom 7 - Potion 3 - Getting the vessel
 	option = {	#The first one but more so
 		name = magic_project_lichdom.7.c
 		ai_chance = { factor = 50 }
-		trigger = { has_heir = yes }
+		trigger = { 
+			has_heir = yes 
+			NOT = { has_ruler_flag = esthil_varina }
+		}
 		highlight = yes
 		
 		kill_heir = { allow_new_heir = no }
@@ -5273,6 +5278,7 @@ country_event = { #Lichdom 7 - Potion 3 - Getting the vessel
 	option = { #Back Out
 		name = magic_project_lichdom_stop
 		ai_chance = { factor = 1 }
+		trigger = { NOT = { has_ruler_flag = esthil_varina } }
 
 		if = { #edge case where ruler dies while you have this menu open
 			limit = { has_country_modifier = pursuing_lichdom }
@@ -5281,6 +5287,16 @@ country_event = { #Lichdom 7 - Potion 3 - Getting the vessel
 			add_legitimacy_equivalent = { amount = -20 republican_tradition = -20 } #As you get deeper in, it becomes harder to stop
 			remove_country_modifier = pursuing_lichdom
 		}
+	}
+
+	option = {
+		name = magic_project_lichdom.7.esthil
+		ai_chance = { factor = 1 }
+		trigger = { has_ruler_flag = esthil_varina }
+
+		increase_ruler_witch_king_points = { size = large }
+		country_event = { id = magic_project_lichdom.8 days = 730 random = 365 } #2-3 years
+		hidden_effect = { set_country_flag = B54_cflag_cortaz_dead }
 	}
 }
 
