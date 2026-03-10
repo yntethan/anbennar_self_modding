@@ -2623,7 +2623,7 @@ zerat_5 = {
 					}
 					remove_province_modifier = zerat_prototype_ashana_compounds
 					add_province_modifier = {
-						name = zerat_prototype_ashana_compounds_upgraded
+						name = zerat_prototype_ashhana_compounds_upgraded
 						duration = -1
 					}
 				}
@@ -2645,10 +2645,10 @@ zerat_5 = {
 					OR = {
 						AND = {
 							culture = ashhana_lizardfolk
-							NOT = { has_province_modifier = zerat_prototype_ashana_compounds_upgraded }
+							NOT = { has_province_modifier = zerat_prototype_ashhana_compounds_upgraded }
 						}
 						AND = {
-							has_province_modifier = zerat_prototype_ashana_compounds_upgraded
+							has_province_modifier = zerat_prototype_ashhana_compounds_upgraded
 							NOT = { has_manpower_building_trigger = yes }
 						}
 					}
@@ -2667,7 +2667,7 @@ zerat_5 = {
 				OR = {
 					NOT = { culture = ashhana_lizardfolk }
 					AND = {
-						has_province_modifier = zerat_prototype_ashana_compounds_upgraded
+						has_province_modifier = zerat_prototype_ashhana_compounds_upgraded
 						has_manpower_building_trigger = yes
 					}
 				}
@@ -2718,7 +2718,7 @@ zerat_5 = {
 				}
 				AND = {
 					superregion = taneyas_superregion
-					has_province_modifier = zerat_prototype_ashana_compounds_upgraded
+					has_province_modifier = zerat_prototype_ashhana_compounds_upgraded
 					NOT = {
 						num_of_units_in_province = {
 							who = ROOT
@@ -2743,7 +2743,7 @@ zerat_5 = {
 			taneyas_superregion = {
 				type = all
 				OR = {
-					NOT = { has_province_modifier = zerat_prototype_ashana_compounds_upgraded }
+					NOT = { has_province_modifier = zerat_prototype_ashhana_compounds_upgraded }
 					num_of_units_in_province = {
 						who = ROOT
 						type = infantry

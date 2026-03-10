@@ -77,7 +77,7 @@
  zerat_the_final_arbiter_title:0 "The Final Arbiter"
  zerat_the_final_arbiter_desc:0 ""
 
- zerat_the_ashana_threat_title:0 "The Ashana Threat"
+ zerat_the_ashana_threat_title:0 "The Ashhana Threat"
  zerat_the_ashana_threat_desc:0 ""
 
  zerat_our_most_loyal_lords_title:0 "Our Most Loyal Lords"
@@ -262,7 +262,7 @@
  zerat_zerat_glory_tt:0 "The §YState-Loyal Nagas§! privilege will be modified by:\n§G-5§! Years of Separatism\n§G+10%§! Naga Loyalty\n§G+1§! Tolerance of True Faith\n\nUnlock §YZerat's Glory§! Government Interaction which lets us spend §Y20§! Hegemony to immediately demand tribute from our §YAnzaran Marches§! at the cost of §R+10§! Liberty Desire in all of our subjects "
  zerat_karassks_control_tt:0 "Unlock §YKarassk's Control§! Government Interaction which lets us spend §Y10§! Hegemony to double the effect of our §YReligious Deity§! for §Y10§! years and also gain §G25§! Prestige"
  zerat_anzara_hegemony_buff_tt:0 "Unlock the §YShalazar's Prestige§! Government Interaction, granting §G+1§! Hegemony for every §Y10§! Buildings and §G+10§! Hegemony when upgrading §YGreat Projects§! for the next §Y25§! years\n\nBeing above §Y50§! Hegemony will now grant us §G-1.0%§! Great Project Upgrade Cost, up to §G-50.0%§!"
- zerat_final_revenge_tt:0 "All of our §YAshhana Compound§! provinces will lose their respective modifiers and become §YIchiadza Lizardfolk§! and §YAnzalkatsa§!\n\nUnlock the §YAshhana Berserkers§! Mercenary Company\n\nThe §YAshhana Lizardfolk§! will settle into the §YShadow Swamp§! Region and the §YDevelopment§! will be set to §Y1§!\n§YManpower§! Buildings and §YSoldiers's Household§! will be §GTwice§! the effective in the region\n\nThe §YShadow Swamp§! Region will also gain the following modifier:"
+ zerat_final_revenge_tt:0 "All of our §YAshhana Compound§! provinces will lose their respective modifiers and become §YIchiadza Lizardfolk§! and §YAnzalkatsa§!\n\nUnlock the §YAshhana Berserkers§! Mercenary Company\n\nThe §YAshhana Lizardfolk§! will settle into the §YShadow Swamp§! Region and the £icon_development_in_text£! will be set to §Y1§!\n§YManpower§! Buildings and §YSoldiers's Household§! will be §GTwice§! the effective in the region\n\nThe §YShadow Swamp§! Region will also gain the following modifier:"
  zerat_make_anzaran_march_tt:0 "A Subject fullfilling the requirements becomes our §AAnzaran March§!"
  zerat_fangaulan_march_jungle_tt:0 "Up to §Y5§! random Jungle provinces owned by them gains a §YManufactory§!"
  zerat_across_the_plains_tt:0 "If we have a Level §Y4§! Diplomatic or Military Advisor, respectively gain §G100§! £dip£ or £mil£"
@@ -312,7 +312,7 @@
  zerat_emperor_return:0 "The Rightful Emperor's Return"
  zerat_the_last_gasp:0 "The Last Gasp"
  zerat_prototype_ashana_compounds:0 "Prototype Ashhana Compunds"
- zerat_prototype_ashana_compounds_upgraded:0 "Prototype Ashhana Compunds"
+ zerat_prototype_ashhana_compounds_upgraded:0 "Prototype Ashhana Compunds"
  zerat_one_lizard:0 "One Lizardfolk"
  zerat_one_lizard_2:0 "One Lizardfolk"
  zerat_resurgent_mod:0 "The Resurgent Ichiadza"

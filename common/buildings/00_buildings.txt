@@ -1229,6 +1229,7 @@ regimental_camp = {
 				FROM = {
 					mission_completed = zerat_our_final_revenge
 				}
+				has_province_modifier = zerat_the_shadow_compounds
 			}
 			add_province_modifier = {
 				name = zerat_regimental_camp
@@ -2824,6 +2825,7 @@ conscription_center = {
 				FROM = {
 					mission_completed = zerat_our_final_revenge
 				}
+				has_province_modifier = zerat_the_shadow_compounds
 			}
 			add_province_modifier = {
 				name = zerat_conscription_center
@@ -4272,6 +4274,7 @@ soldier_households = {
 				FROM = {
 					mission_completed = zerat_our_final_revenge
 				}
+				has_province_modifier = zerat_the_shadow_compounds
 			}
 			add_province_modifier = {
 				name = zerat_soldiers_household

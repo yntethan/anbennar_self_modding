@@ -1437,8 +1437,8 @@ country_event = { #Our Final Revenge
 				change_culture = ashhana_lizardfolk
 			}
 			every_owned_province = {
-				limit = { has_province_modifier = zerat_prototype_ashana_compounds_upgraded }
-				remove_province_modifier = zerat_prototype_ashana_compounds_upgraded
+				limit = { has_province_modifier = zerat_prototype_ashhana_compounds_upgraded }
+				remove_province_modifier = zerat_prototype_ashhana_compounds_upgraded
 				change_culture = ROOT
 				change_religion = ROOT
 			}
