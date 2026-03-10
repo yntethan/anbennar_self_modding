@@ -690,6 +690,1332 @@ defined_text = {
 }
 
 defined_text = {
+	name = GetHaingoUnlock
+	random = no
+	text = {
+		localisation_key = empty_text
+		trigger = {
+			NOT = { has_country_flag = LegendYtrai }
+		}
+	}
+
+	text = {
+		localisation_key = legend_haingo_name_n
+		trigger = {
+			has_country_flag = LegendHaingo
+		}
+	}
+
+	text = {
+		localisation_key = legend_haingo_name_g
+	}
+}
+
+defined_text = {
+	name = GetHeimirUnlock
+	random = no
+	text = {
+		localisation_key = empty_text
+		trigger = {
+			NOT = { has_country_flag = LegendYtrai }
+		}
+	}
+
+	text = {
+		localisation_key = legend_heimir_name_n
+		trigger = {
+			has_country_flag = LegendHeimir
+		}
+	}
+
+	text = {
+		localisation_key = legend_heimir_name_g
+	}
+}
+
+defined_text = {
+	name = GetTvaraUnlock
+	random = no
+
+	text = {
+		localisation_key = legend_tvara_name_n
+		trigger = {
+			has_country_flag = LegendTvara
+		}
+	}
+
+	text = {
+		localisation_key = empty_text
+	}
+}
+
+defined_text = {
+	name = GetYuyeUnlock
+	random = no
+
+	text = {
+		localisation_key = legend_yuye_name_n
+		trigger = {
+			has_country_flag = LegendYuye
+		}
+	}
+
+	text = {
+		localisation_key = empty_text
+	}
+}
+
+defined_text = {
+	name = GetHorasheshGacha
+	random = no
+
+	text = {
+		localisation_key = horashesh_gacha
+		trigger = {
+			at_least_magic_project_level = { project = gacha_project_1 level = 2 }
+		}
+	}
+
+	text = {
+		localisation_key = empty_text
+	}
+}
+
+defined_text = {
+	name = GetFangaulaGacha
+	random = no
+
+	text = {
+		localisation_key = fangaula_gacha
+		trigger = {
+			at_least_magic_project_level = { project = gacha_project_1 level = 2 }
+		}
+	}
+
+	text = {
+		localisation_key = empty_text
+	}
+}
+
+defined_text = {
+	name = GetTaneyasGacha
+	random = no
+
+	text = {
+		localisation_key = taneyas_gacha
+		trigger = {
+			at_least_magic_project_level = { project = gacha_project_1 level = 2 }
+		}
+	}
+
+	text = {
+		localisation_key = empty_text
+	}
+}
+
+defined_text = {
+	name = GetShadowSwampGacha
+	random = no
+
+	text = {
+		localisation_key = shadowswamp_gacha
+		trigger = {
+			at_least_magic_project_level = { project = gacha_project_1 level = 2 }
+		}
+	}
+
+	text = {
+		localisation_key = empty_text
+	}
+}
+
+defined_text = {
+	name = GetNorthSalahadGacha
+	random = no
+
+	text = {
+		localisation_key = northsalahad_gacha
+		trigger = {
+			at_least_magic_project_level = { project = gacha_project_1 level = 2 }
+		}
+	}
+
+	text = {
+		localisation_key = empty_text
+	}
+}
+
+defined_text = {
+	name = GetMengiGacha
+	random = no
+
+	text = {
+		localisation_key = mengi_gacha
+		trigger = {
+			at_least_magic_project_level = { project = gacha_project_1 level = 2 }
+		}
+	}
+
+	text = {
+		localisation_key = empty_text
+	}
+}
+
+defined_text = {
+	name = GetEastSalahadGacha
+	random = no
+
+	text = {
+		localisation_key = eastsalahad_gacha
+		trigger = {
+			at_least_magic_project_level = { project = gacha_project_1 level = 2 }
+		}
+	}
+
+	text = {
+		localisation_key = empty_text
+	}
+}
+
+defined_text = {
+	name = GetBulwarGacha
+	random = no
+
+	text = {
+		localisation_key = bulwar_gacha
+		trigger = {
+			at_least_magic_project_level = { project = gacha_project_1 level = 2 }
+		}
+	}
+
+	text = {
+		localisation_key = empty_text
+	}
+}
+
+defined_text = {
+	name = GetEscannGacha
+	random = no
+
+	text = {
+		localisation_key = escann_gacha
+		trigger = {
+			at_least_magic_project_level = { project = gacha_project_1 level = 2 }
+		}
+	}
+
+	text = {
+		localisation_key = empty_text
+	}
+}
+
+defined_text = {
+	name = GetAnbennarGacha
+	random = no
+
+	text = {
+		localisation_key = anbennar_gacha
+		trigger = {
+			at_least_magic_project_level = { project = gacha_project_1 level = 2 }
+		}
+	}
+
+	text = {
+		localisation_key = empty_text
+	}
+}
+
+defined_text = {
+	name = GetDjinnWarosaGacha
+	random = no
+
+	text = {
+		localisation_key = djinnwarosa_gacha
+		trigger = {
+			at_least_magic_project_level = { project = gacha_project_1 level = 2 }
+		}
+	}
+
+	text = {
+		localisation_key = empty_text
+	}
+}
+
+defined_text = {
+	name = GetHorasheshGachaUnlock
+	random = no
+
+	text = {
+		localisation_key = horashesh_gacha_unlocked
+		trigger = {
+			has_country_modifier = unlocked_horashesh_gacha
+		}
+	}
+	
+	text = {
+		localisation_key = horashesh_gacha_locked
+	}
+}
+
+defined_text = {
+	name = GetFangaulaGachaUnlock
+	random = no
+
+	text = {
+		localisation_key = fangaula_gacha_unlocked
+		trigger = {
+			has_country_modifier = unlocked_fangaula_gacha
+		}
+	}
+	
+	text = {
+		localisation_key = fangaula_gacha_locked
+	}
+}
+
+defined_text = {
+	name = GetTaneyasGachaUnlock
+	random = no
+
+	text = {
+		localisation_key = taneyas_gacha_unlocked
+		trigger = {
+			has_country_modifier = unlocked_taneyas_gacha
+		}
+	}
+	
+	text = {
+		localisation_key = taneyas_gacha_locked
+	}
+}
+
+defined_text = {
+	name = GetShadowSwampGachaUnlock
+	random = no
+
+	text = {
+		localisation_key = shadowswamp_gacha_unlocked
+		trigger = {
+			has_country_modifier = unlocked_shadowswamp_gacha
+		}
+	}
+	
+	text = {
+		localisation_key = shadowswamp_gacha_locked
+	}
+}
+
+defined_text = {
+	name = GetNorthSalahadGachaUnlock
+	random = no
+
+	text = {
+		localisation_key = northsalahad_gacha_unlocked
+		trigger = {
+			has_country_modifier = unlocked_northsalahad_gacha
+		}
+	}
+	
+	text = {
+		localisation_key = northsalahad_gacha_locked
+	}
+}
+
+defined_text = {
+	name = GetMengiGachaUnlock
+	random = no
+
+	text = {
+		localisation_key = mengi_gacha_unlocked
+		trigger = {
+			has_country_modifier = unlocked_mengi_gacha
+		}
+	}
+	
+	text = {
+		localisation_key = mengi_gacha_locked
+	}
+}
+
+defined_text = {
+	name = GetUpperSorrowGachaUnlock
+	random = no
+
+	text = {
+		localisation_key = uppersorrow_gacha_unlocked
+		trigger = {
+			has_country_modifier = unlocked_uppersorrow_gacha
+		}
+	}
+	
+	text = {
+		localisation_key = uppersorrow_gacha_locked
+	}
+}
+
+defined_text = {
+	name = GetEastSalahadGachaUnlock
+	random = no
+
+	text = {
+		localisation_key = eastsalahad_gacha_unlocked
+		trigger = {
+			has_country_modifier = unlocked_eastsalahad_gacha
+		}
+	}
+	
+	text = {
+		localisation_key = eastsalahad_gacha_locked
+	}
+}
+
+defined_text = {
+	name = GetBulwarGachaUnlock
+	random = no
+
+	text = {
+		localisation_key = bulwar_gacha_unlocked
+		trigger = {
+			has_country_modifier = unlocked_bulwar_gacha
+		}
+	}
+	
+	text = {
+		localisation_key = bulwar_gacha_locked
+	}
+}
+
+defined_text = {
+	name = GetEscannGachaUnlock
+	random = no
+
+	text = {
+		localisation_key = escann_gacha_unlocked
+		trigger = {
+			has_country_modifier = unlocked_escann_gacha
+		}
+	}
+	
+	text = {
+		localisation_key = escann_gacha_locked
+	}
+}
+
+defined_text = {
+	name = GetAnbennarGachaUnlock
+	random = no
+
+	text = {
+		localisation_key = anbennar_gacha_unlocked
+		trigger = {
+			has_country_modifier = unlocked_anbennar_gacha
+		}
+	}
+	
+	text = {
+		localisation_key = anbennar_gacha_locked
+	}
+}
+
+defined_text = {
+	name = GetDjinnWarosaGachaUnlock
+	random = no
+
+	text = {
+		localisation_key = djinnwarosa_gacha_unlocked
+		trigger = {
+			has_country_modifier = unlocked_djinnwarosa_gacha
+		}
+	}
+	
+	text = {
+		localisation_key = djinnwarosa_gacha_locked
+	}
+}
+
+defined_text = {
+	name = GetAakhetUnlock
+	random = no
+
+	text = {
+		localisation_key = legend_aakhet_name_n
+		trigger = {
+			has_country_flag = LegendAakhet
+		}
+	}
+
+	text = {
+		localisation_key = legend_aakhet_name_g
+		trigger = {
+			has_country_flag = unlocked_aakhet_gacha_flag
+		}
+	}
+
+	text = {
+		localisation_key = empty_text
+	}
+}
+
+defined_text = {
+	name = GetHorasheshGachaList
+	random = no
+
+	text = {
+		localisation_key = horashesh_gacha_list
+		trigger = {
+			has_country_modifier = unlocked_horashesh_gacha
+		}
+	}
+
+	text = {
+		localisation_key = empty_text
+	}
+}
+
+defined_text = {
+	name = GetNyokyoraUnlock
+	random = no
+
+	text = {
+		localisation_key = legend_nyokyora_name_n
+		trigger = {
+			has_country_flag = LegendNyokyora
+		}
+	}
+
+	text = {
+		localisation_key = legend_nyokyora_name_g
+		trigger = {
+			has_country_modifier = unlocked_horashesh_gacha
+		}
+	}
+
+	text = {
+		localisation_key = empty_text
+	}
+}
+
+defined_text = {
+	name = GetKuiUnlock
+	random = no
+
+	text = {
+		localisation_key = legend_kui_name_n
+		trigger = {
+			has_country_flag = LegendKui
+		}
+	}
+
+	text = {
+		localisation_key = legend_kui_name_g
+		trigger = {
+			has_country_modifier = unlocked_horashesh_gacha
+		}
+	}
+
+	text = {
+		localisation_key = empty_text
+	}
+}
+
+defined_text = {
+	name = GetIkhaniUnlock
+	random = no
+
+	text = {
+		localisation_key = legend_ikhani_name_n
+		trigger = {
+			has_country_flag = LegendIkhani
+		}
+	}
+
+	text = {
+		localisation_key = legend_ikhani_name_g
+		trigger = {
+			has_country_modifier = unlocked_horashesh_gacha
+		}
+	}
+
+	text = {
+		localisation_key = empty_text
+	}
+}
+
+defined_text = {
+	name = GetFangaulaGachaList
+	random = no
+
+	text = {
+		localisation_key = fangaula_gacha_list
+		trigger = {
+			has_country_modifier = unlocked_fangaula_gacha
+		}
+	}
+
+	text = {
+		localisation_key = empty_text
+	}
+}
+
+defined_text = {
+	name = GetBanniDiakaridaUnlock
+	random = no
+
+	text = {
+		localisation_key = legend_bannidiakarida_name_n
+		trigger = {
+			has_country_flag = LegendBanniDiakarida
+		}
+	}
+
+	text = {
+		localisation_key = legend_bannidiakarida_name_g
+		trigger = {
+			has_country_modifier = unlocked_fangaula_gacha
+		}
+	}
+
+	text = {
+		localisation_key = empty_text
+	}
+}
+
+defined_text = {
+	name = GetDaxaUnlock
+	random = no
+
+	text = {
+		localisation_key = legend_daxa_name_n
+		trigger = {
+			has_country_flag = LegendDaxa
+		}
+	}
+
+	text = {
+		localisation_key = legend_daxa_name_g
+		trigger = {
+			has_country_modifier = unlocked_fangaula_gacha
+		}
+	}
+
+	text = {
+		localisation_key = empty_text
+	}
+}
+
+defined_text = {
+	name = GetTaneyasGachaList
+	random = no
+
+	text = {
+		localisation_key = taneyas_gacha_list
+		trigger = {
+			has_country_modifier = unlocked_taneyas_gacha
+		}
+	}
+
+	text = {
+		localisation_key = empty_text
+	}
+}
+
+defined_text = {
+	name = GetAguntatUnlock
+	random = no
+
+	text = {
+		localisation_key = legend_aguntat_name_n
+		trigger = {
+			has_country_flag = LegendAguntat
+		}
+	}
+
+	text = {
+		localisation_key = legend_aguntat_name_g
+		trigger = {
+			has_country_modifier = unlocked_taneyas_gacha
+		}
+	}
+
+	text = {
+		localisation_key = empty_text
+	}
+}
+
+defined_text = {
+	name = GetSykarUnlock
+	random = no
+
+	text = {
+		localisation_key = legend_sykar_name_n
+		trigger = {
+			has_country_flag = LegendSykar
+		}
+	}
+
+	text = {
+		localisation_key = legend_sykar_name_g
+		trigger = {
+			has_country_modifier = unlocked_taneyas_gacha
+		}
+	}
+
+	text = {
+		localisation_key = empty_text
+	}
+}
+
+defined_text = {
+	name = GetAethronUnlock
+	random = no
+
+	text = {
+		localisation_key = legend_aethron_name_n
+		trigger = {
+			has_country_flag = LegendAethron
+		}
+	}
+
+	text = {
+		localisation_key = legend_aethron_name_g
+		trigger = {
+			has_country_modifier = unlocked_taneyas_gacha
+		}
+	}
+
+	text = {
+		localisation_key = empty_text
+	}
+}
+
+defined_text = {
+	name = GetShadowSwampGachaList
+	random = no
+
+	text = {
+		localisation_key = shadowswamp_gacha_list
+		trigger = {
+			has_country_modifier = unlocked_shadowswamp_gacha
+		}
+	}
+
+	text = {
+		localisation_key = empty_text
+	}
+}
+
+defined_text = {
+	name = GetNorthSalahadGachaList
+	random = no
+
+	text = {
+		localisation_key = northsalahad_gacha_list
+		trigger = {
+			has_country_modifier = unlocked_northsalahad_gacha
+		}
+	}
+
+	text = {
+		localisation_key = empty_text
+	}
+}
+
+defined_text = {
+	name = GetMenkaunswtUnlock
+	random = no
+
+	text = {
+		localisation_key = legend_menkaunswt_name_n
+		trigger = {
+			has_country_flag = LegendMenkaunswt
+		}
+	}
+
+	text = {
+		localisation_key = legend_menkaunswt_name_g
+		trigger = {
+			has_country_modifier = unlocked_northsalahad_gacha
+		}
+	}
+
+	text = {
+		localisation_key = empty_text
+	}
+}
+
+defined_text = {
+	name = GetZelariaUnlock
+	random = no
+
+	text = {
+		localisation_key = legend_zelaria_name_n
+		trigger = {
+			has_country_flag = LegendZelaria
+		}
+	}
+
+	text = {
+		localisation_key = legend_zelaria_name_g
+		trigger = {
+			has_country_modifier = unlocked_northsalahad_gacha
+		}
+	}
+
+	text = {
+		localisation_key = empty_text
+	}
+}
+
+defined_text = {
+	name = GetMengiGachaList
+	random = no
+
+	text = {
+		localisation_key = mengi_gacha_list
+		trigger = {
+			has_country_modifier = unlocked_mengi_gacha
+		}
+	}
+
+	text = {
+		localisation_key = empty_text
+	}
+}
+
+defined_text = {
+	name = GetAmilakUnlock
+	random = no
+
+	text = {
+		localisation_key = legend_amilak_name_n
+		trigger = {
+			has_country_flag = LegendAmilak
+		}
+	}
+
+	text = {
+		localisation_key = legend_amilak_name_g
+		trigger = {
+			has_country_modifier = unlocked_mengi_gacha
+		}
+	}
+
+	text = {
+		localisation_key = empty_text
+	}
+}
+
+defined_text = {
+	name = GetKamnielUnlock
+	random = no
+
+	text = {
+		localisation_key = legend_kamniel_name_n
+		trigger = {
+			has_country_flag = LegendKamniel
+		}
+	}
+
+	text = {
+		localisation_key = legend_kamniel_name_g
+		trigger = {
+			has_country_modifier = unlocked_mengi_gacha
+		}
+	}
+
+	text = {
+		localisation_key = empty_text
+	}
+}
+
+defined_text = {
+	name = GetZenidirUnlock
+	random = no
+
+	text = {
+		localisation_key = legend_zenidir_name_n
+		trigger = {
+			has_country_flag = LegendZenidir
+		}
+	}
+
+	text = {
+		localisation_key = legend_zenidir_name_g
+		trigger = {
+			has_country_modifier = unlocked_mengi_gacha
+		}
+	}
+
+	text = {
+		localisation_key = empty_text
+	}
+}
+
+defined_text = {
+	name = GetUpperSorrowGachaList
+	random = no
+
+	text = {
+		localisation_key = uppersorrow_gacha_list
+		trigger = {
+			has_country_modifier = unlocked_uppersorrow_gacha
+		}
+	}
+
+	text = {
+		localisation_key = empty_text
+	}
+}
+
+defined_text = {
+	name = GetXhazobineUnlock
+	random = no
+
+	text = {
+		localisation_key = legend_xhazobine_name_n
+		trigger = {
+			has_country_flag = LegendXhazobine
+		}
+	}
+
+	text = {
+		localisation_key = legend_xhazobine_name_g
+		trigger = {
+			has_country_modifier = unlocked_uppersorrow_gacha
+		}
+	}
+
+	text = {
+		localisation_key = empty_text
+	}
+}
+
+defined_text = {
+	name = GetElikhetUnlock
+	random = no
+
+	text = {
+		localisation_key = legend_elikhet_name_n
+		trigger = {
+			has_country_flag = LegendElikhet
+		}
+	}
+
+	text = {
+		localisation_key = legend_elikhet_name_g
+		trigger = {
+			has_country_modifier = unlocked_uppersorrow_gacha
+		}
+	}
+
+	text = {
+		localisation_key = empty_text
+	}
+}
+
+defined_text = {
+	name = GetEastSalahadGachaList
+	random = no
+
+	text = {
+		localisation_key = eastsalahad_gacha_list
+		trigger = {
+			has_country_modifier = unlocked_eastsalahad_gacha
+		}
+	}
+
+	text = {
+		localisation_key = empty_text
+	}
+}
+
+defined_text = {
+	name = GetZokkaJaddarUnlock
+	random = no
+
+	text = {
+		localisation_key = legend_zokkajaddar_name_n
+		trigger = {
+			has_country_flag = LegendZokkaJaddar
+		}
+	}
+
+	text = {
+		localisation_key = legend_zokkajaddar_name_g
+		trigger = {
+			has_country_modifier = unlocked_eastsalahad_gacha
+		}
+	}
+
+	text = {
+		localisation_key = empty_text
+	}
+}
+
+defined_text = {
+	name = GetMaxotaUnlock
+	random = no
+
+	text = {
+		localisation_key = legend_maxota_name_n
+		trigger = {
+			has_country_flag = LegendMaxota
+		}
+	}
+
+	text = {
+		localisation_key = legend_maxota_name_g
+		trigger = {
+			has_country_modifier = unlocked_eastsalahad_gacha
+		}
+	}
+
+	text = {
+		localisation_key = empty_text
+	}
+}
+
+defined_text = {
+	name = GetBulwarGachaList
+	random = no
+
+	text = {
+		localisation_key = bulwar_gacha_list
+		trigger = {
+			has_country_modifier = unlocked_bulwar_gacha
+		}
+	}
+
+	text = {
+		localisation_key = empty_text
+	}
+}
+
+defined_text = {
+	name = GetTaelariosUnlock
+	random = no
+
+	text = {
+		localisation_key = legend_taelarios_name_n
+		trigger = {
+			has_country_flag = LegendTaelarios
+		}
+	}
+
+	text = {
+		localisation_key = legend_taelarios_name_g
+		trigger = {
+			has_country_modifier = unlocked_bulwar_gacha
+		}
+	}
+
+	text = {
+		localisation_key = empty_text
+	}
+}
+
+defined_text = {
+	name = GetIshtaraUnlock
+	random = no
+
+	text = {
+		localisation_key = legend_ishtara_name_n
+		trigger = {
+			has_country_flag = LegendIshtara
+		}
+	}
+
+	text = {
+		localisation_key = legend_ishtara_name_g
+		trigger = {
+			has_country_modifier = unlocked_bulwar_gacha
+		}
+	}
+
+	text = {
+		localisation_key = empty_text
+	}
+}
+
+defined_text = {
+	name = GetZirruUnlock
+	random = no
+
+	text = {
+		localisation_key = legend_zirru_name_n
+		trigger = {
+			has_country_flag = LegendZirru
+		}
+	}
+
+	text = {
+		localisation_key = legend_zirru_name_g
+		trigger = {
+			has_country_modifier = unlocked_bulwar_gacha
+		}
+	}
+
+	text = {
+		localisation_key = empty_text
+	}
+}
+
+defined_text = {
+	name = GetEscannGachaList
+	random = no
+
+	text = {
+		localisation_key = escann_gacha_list
+		trigger = {
+			has_country_modifier = unlocked_escann_gacha
+		}
+	}
+
+	text = {
+		localisation_key = empty_text
+	}
+}
+
+defined_text = {
+	name = GetCorinKorgusUnlock
+	random = no
+
+	text = {
+		localisation_key = legend_corinkorgus_name_n
+		trigger = {
+			has_country_flag = LegendCorinKorgus
+		}
+	}
+
+	text = {
+		localisation_key = legend_corinkorgus_name_g
+		trigger = {
+			has_country_modifier = unlocked_escann_gacha
+		}
+	}
+
+	text = {
+		localisation_key = empty_text
+	}
+}
+
+defined_text = {
+	name = GetRogierTrystanUnlock
+	random = no
+
+	text = {
+		localisation_key = legend_rogiertrystan_name_n
+		trigger = {
+			has_country_flag = LegendRogierTrystan
+		}
+	}
+
+	text = {
+		localisation_key = legend_rogiertrystan_name_g
+		trigger = {
+			has_country_modifier = unlocked_escann_gacha
+		}
+	}
+
+	text = {
+		localisation_key = empty_text
+	}
+}
+
+defined_text = {
+	name = GetDustinUnlock
+	random = no
+
+	text = {
+		localisation_key = legend_dustin_name_n
+		trigger = {
+			has_country_flag = LegendDustin
+		}
+	}
+
+	text = {
+		localisation_key = legend_dustin_name_g
+		trigger = {
+			has_country_modifier = unlocked_escann_gacha
+		}
+	}
+
+	text = {
+		localisation_key = empty_text
+	}
+}
+
+defined_text = {
+	name = GetAnbennarGachaList
+	random = no
+
+	text = {
+		localisation_key = anbennar_gacha_list
+		trigger = {
+			has_country_modifier = unlocked_anbennar_gacha
+		}
+	}
+
+	text = {
+		localisation_key = empty_text
+	}
+}
+
+defined_text = {
+	name = GetLothaneUnlock
+	random = no
+
+	text = {
+		localisation_key = legend_lothane_name_n
+		trigger = {
+			has_country_flag = LegendLothane
+		}
+	}
+
+	text = {
+		localisation_key = legend_lothane_name_g
+		trigger = {
+			has_country_modifier = unlocked_anbennar_gacha
+		}
+	}
+
+	text = {
+		localisation_key = empty_text
+	}
+}
+
+defined_text = {
+	name = GetAlecesUnlock
+	random = no
+
+	text = {
+		localisation_key = legend_aleces_name_n
+		trigger = {
+			has_country_flag = LegendAleces
+		}
+	}
+
+	text = {
+		localisation_key = legend_aleces_name_g
+		trigger = {
+			has_country_modifier = unlocked_anbennar_gacha
+		}
+	}
+
+	text = {
+		localisation_key = empty_text
+	}
+}
+
+defined_text = {
+	name = GetNathalyneAraUnlock
+	random = no
+
+	text = {
+		localisation_key = legend_nathalyneara_name_n
+		trigger = {
+			has_country_flag = LegendNathalyneAra
+		}
+	}
+
+	text = {
+		localisation_key = legend_nathalyneara_name_g
+		trigger = {
+			has_country_modifier = unlocked_anbennar_gacha
+		}
+	}
+
+	text = {
+		localisation_key = empty_text
+	}
+}
+
+defined_text = {
+	name = GetDjinnWarosaGachaList
+	random = no
+
+	text = {
+		localisation_key = djinnwarosa_gacha_list
+		trigger = {
+			has_country_modifier = unlocked_djinnwarosa_gacha
+		}
+	}
+
+	text = {
+		localisation_key = empty_text
+	}
+}
+
+defined_text = {
+	name = GetKabilUnlock
+	random = no
+
+	text = {
+		localisation_key = legend_kabil_name_n
+		trigger = {
+			has_country_flag = LegendKabil
+		}
+	}
+
+	text = {
+		localisation_key = legend_kabil_name_g
+		trigger = {
+			has_country_modifier = unlocked_djinnwarosa_gacha
+		}
+	}
+
+	text = {
+		localisation_key = empty_text
+	}
+}
+
+defined_text = {
+	name = GetVileQueenUnlock
+	random = no
+
+	text = {
+		localisation_key = legend_vilequeen_name_n
+		trigger = {
+			has_country_flag = LegendVileQueen
+		}
+	}
+
+	text = {
+		localisation_key = legend_vilequeen_name_g
+		trigger = {
+			has_country_modifier = unlocked_djinnwarosa_gacha
+		}
+	}
+
+	text = {
+		localisation_key = empty_text
+	}
+}
+
+defined_text = {
+	name = GetAviweUnlock
+	random = no
+
+	text = {
+		localisation_key = legend_aviwe_name_n
+		trigger = {
+			has_country_flag = LegendAviwe
+		}
+	}
+
+	text = {
+		localisation_key = legend_aviwe_name_g
+		trigger = {
+			has_country_modifier = unlocked_djinnwarosa_gacha
+		}
+	}
+
+	text = {
+		localisation_key = empty_text
+	}
+}
+
+defined_text = {
 	name = GetYtraiEffect
 	random = no
 	text = {

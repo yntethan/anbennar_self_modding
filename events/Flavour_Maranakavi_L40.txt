@@ -1474,6 +1474,7 @@ country_event = {
 	option = {
 		name = flavour_maranakavi.36.a
 
+		custom_tooltip = L40_credits_tt
 	}
 }
 
