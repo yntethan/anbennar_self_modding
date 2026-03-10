@@ -41725,3 +41725,6 @@ kooras_army_of_all_kooras_modifier = {
 	land_forcelimit_modifier = 0.10
 	mil_tech_cost_modifier = -0.05
 }
+kooras_great_herd = {
+	trade_goods_size_modifier = 0.2
+}

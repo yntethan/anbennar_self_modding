@@ -22,7 +22,7 @@ kooras_1 = {
 		}
 
 		trigger = {
-	
+			
 		}
 
 		effect = { 
@@ -153,11 +153,93 @@ kooras_2 = {
 		position = 1
 
 		trigger = {
-	
+			if = {
+				limit = {
+					is_or_was_tag = {
+						tag = G03
+					}
+				}
+				prestige = 10
+				is_in_deficit = no
+				haraf_region = {
+					type = any
+					OR = {
+						tribal_land_of = ROOT
+						owned_by = ROOT
+					}
+					culture = silent_watchers
+				}
+			}
+			else_if = {
+				limit = {
+					is_or_was_tag = {
+						tag = U29
+					}
+				}
+				treasury = 50
+				mil_power = 50
+				capital_scope = {
+					NOT = {
+						tribal_land_of = ROOT
+					}
+				}
+			}
+			else_if = {
+				limit = {
+					is_or_was_tag = {
+						tag = G44
+					}
+				}
+				2079 = {
+					num_of_units_in_province = {
+						who = ROOT
+						amount = 5
+					}
+				}
+				manpower_percentage = 0.9
+			}
 		}
 
 		effect = { 
-
+			if = {
+				limit = {
+					is_or_was_tag = {
+						tag = G03
+					}
+				}
+				country_event = {
+					id = kooras_events.16
+				}
+			}
+			else_if = {
+				limit = {
+					is_or_was_tag = {
+						tag = U29
+					}
+				}
+				add_treasury = -50
+				add_mil_power = -50
+				capital_scope = {
+					change_trade_goods = livestock
+					add_permanent_province_modifier = {
+						name = kooras_great_herd
+						duration = 7300
+					}
+				}
+				every_empty_neighbor_province = {
+					change_tribal_land = ROOT
+				}
+			}
+			else_if = {
+				limit = {
+					is_or_was_tag = {
+						tag = G44
+					}
+				}
+				country_event = {
+					id = kooras_events.17
+				}
+			}
 		}
 	}
 

@@ -2,17 +2,17 @@
 
  #Missions
 
- kooras_tag_specific_mission_1_title:0 "TODO DYNAMIC LOC"
- kooras_tag_specific_mission_1_desc:0 "TODO DYNAMIC LOC"
+ kooras_tag_specific_mission_1_title:0 "[Root.GetKoorasCustomMissionTitleOne]"
+ kooras_tag_specific_mission_1_desc:0 "[Root.GetKoorasCustomMissionDescOne]"
 
- kooras_tag_specific_mission_2_title:0 "TODO DYNAMIC LOC"
- kooras_tag_specific_mission_2_desc:0 "TODO DYNAMIC LOC"
+ kooras_tag_specific_mission_2_title:0 "[Root.GetKoorasCustomMissionTitleTwo]"
+ kooras_tag_specific_mission_2_desc:0 "[Root.GetKoorasCustomMissionDescTwo]"
 
- kooras_tag_specific_mission_3_title:0 "TODO DYNAMIC LOC"
- kooras_tag_specific_mission_3_desc:0 "TODO DYNAMIC LOC"
+ kooras_tag_specific_mission_3_title:0 "[Root.GetKoorasCustomMissionTitleThree]"
+ kooras_tag_specific_mission_3_desc:0 "[Root.GetKoorasCustomMissionDescThree]"
 
- kooras_tag_specific_mission_4_title:0 "TODO DYNAMIC LOC"
- kooras_tag_specific_mission_4_desc:0 "TODO DYNAMIC LOC"
+ kooras_tag_specific_mission_4_title:0 "[Root.GetKoorasCustomMissionTitleFour]"
+ kooras_tag_specific_mission_4_desc:0 "[Root.GetKoorasCustomMissionDescFour]"
 
  kooras_upon_the_ruins_title:0 "Upon the Ruins"
  kooras_upon_the_ruins_desc:0 "TODO"
@@ -123,6 +123,14 @@
  kooras_events.13.d:0 "TODO"
  kooras_events.13.a:0 "TODO"
 
+ kooras_events.16.t:0 "Riftwatching"
+ kooras_events.16.d:0 "TODO"
+ kooras_events.16.a:0 "TODO"
+
+ kooras_events.17.t:0 "Coming of Age"
+ kooras_events.17.d:0 "TODO"
+ kooras_events.17.a:0 "TODO"
+
  #Decisions
 
  kooras_settle_across_the_waterworld_title:0 "Settle Across the Waterwold"
@@ -151,6 +159,7 @@
  kooras_kaiinpi_pastoralism_U29:0 "Kaiinpi Pastoralism"
  kooras_kaiinpi_pastoralism_other:0 "Kaiinpi Pastoralism"
  kooras_army_of_all_kooras_modifier:0 "Army of All Kooras"
+ kooras_great_herd:0 "Great Herd"
 
  #Goverment Reforms
 
@@ -176,8 +185,42 @@
  kooras_settling_in_provinces_G03_tt:0 "TODO Kooras settling."
  kooras_settling_in_provinces_G44_tt:0 "TODO Leptone settling."
  kooras_settling_in_provinces_U29_tt:0 "TODO Kaiinpi settling."
+ kooras_custom_mission_trigger_one:0 "[Root.GetKoorasCustomMissionTriggerOne]"
+ kooras_custom_mission_effect_one:0 "[Root.GetKoorasCustomMissionEffectOne]"
+ kooras_custom_mission_trigger_two:0 "[Root.GetKoorasCustomMissionTriggerTwo]"
+ kooras_custom_mission_effect_two:0 "[Root.GetKoorasCustomMissionEffectTwo]"
+ kooras_custom_mission_trigger_three:0 "[Root.GetKoorasCustomMissionTriggerThree]"
+ kooras_custom_mission_effect_three:0 "[Root.GetKoorasCustomMissionEffectThree]"
+ kooras_custom_mission_trigger_four:0 "[Root.GetKoorasCustomMissionTriggerFour]"
+ kooras_custom_mission_effect_four:0 "[Root.GetKoorasCustomMissionEffectFour]"
 
  #Estate Privileges
 
  estate_nobles_noble_acolytes:0 "Noble Acolytes"
  estate_nobles_noble_acolytes_desc:0 "The Order of the Mountain eye must have acolytes of skill, both in martial matters and diplomatic ones. Among the Nobles of Dolindha we may find talented and willing elves to serve the command of the Mountain Eye."
+
+ #Custom Loc
+ customMissionTitleOneG03:0 "Riftwatchers"
+ customMissionTitleOneU29:0 "Pastoral Life"
+ customMissionTitleOneG44:0 "Blood Dives"
+ customMissionDescOneG03:0 "TODO Kooras Desc"
+ customMissionDescOneU29:0 "TODO Kaiinpi Desc"
+ customMissionDescOneG44:0 "TODO Leptone Desc"
+ customMissionTitleTwoG03:0 "See Into Our Past"
+ customMissionTitleTwoU29:0 "Harafic Connection"
+ customMissionTitleTwoG44:0 "Power of the Wave"
+ customMissionDescTwoG03:0 "TODO Kooras Desc"
+ customMissionDescTwoU29:0 "TODO Kaiinpi Desc"
+ customMissionDescTwoG44:0 "TODO Leptone Desc"
+ customMissionTitleThreeG03:0 "Where Kseldos Bled"
+ customMissionTitleThreeU29:0 "War- and Worksongs"
+ customMissionTitleThreeG44:0 "Blood of Our God"
+ customMissionDescThreeG03:0 "TODO Kooras Desc"
+ customMissionDescThreeU29:0 "TODO Kaiinpi Desc"
+ customMissionDescThreeG44:0 "TODO Leptone Desc"
+ customMissionTitleFourG03:0 "Our Grandest Vision"
+ customMissionTitleFourU29:0 "Bounty of Our Land"
+ customMissionTitleFourG44:0 "Braving the Deep Tide"
+ customMissionDescFourG03:0 "TODO Kooras Desc"
+ customMissionDescFourU29:0 "TODO Kaiinpi Desc"
+ customMissionDescFourG44:0 "TODO Leptone Desc"

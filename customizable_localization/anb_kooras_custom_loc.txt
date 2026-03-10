@@ -1,0 +1,255 @@
+defined_text = {
+    name = GetKoorasCustomMissionTitleOne
+    random = no
+
+    text = {
+        localisation_key = customMissionTitleOneG03
+        trigger = {
+            is_or_was_tag = {
+                tag = G03
+            }
+        }
+    }
+
+    text = {
+        localisation_key = customMissionTitleOneU29
+        trigger = {
+            is_or_was_tag = {
+                tag = U29
+            }
+        }
+    }
+
+    text = {
+        localisation_key = customMissionTitleOneG44
+        trigger = {
+            is_or_was_tag = {
+                tag = G44
+            }
+        }
+    }
+}
+
+defined_text = {
+    name = GetKoorasCustomMissionDescOne
+    random = no
+
+    text = {
+        localisation_key = customMissionDescOneG03
+        trigger = {
+            is_or_was_tag = {
+                tag = G03
+            }
+        }
+    }
+
+    text = {
+        localisation_key = customMissionDescOneU29
+        trigger = {
+            is_or_was_tag = {
+                tag = U29
+            }
+        }
+    }
+
+    text = {
+        localisation_key = customMissionDescOneG44
+        trigger = {
+            is_or_was_tag = {
+                tag = G44
+            }
+        }
+    }
+}
+
+defined_text = {
+    name = GetKoorasCustomMissionTitleTwo
+    random = no
+
+    text = {
+        localisation_key = customMissionTitleTwoG03
+        trigger = {
+            is_or_was_tag = {
+                tag = G03
+            }
+        }
+    }
+
+    text = {
+        localisation_key = customMissionTitleTwoU29
+        trigger = {
+            is_or_was_tag = {
+                tag = U29
+            }
+        }
+    }
+
+    text = {
+        localisation_key = customMissionTitleTwoG44
+        trigger = {
+            is_or_was_tag = {
+                tag = G44
+            }
+        }
+    }
+}
+
+defined_text = {
+    name = GetKoorasCustomMissionDescTwo
+    random = no
+
+    text = {
+        localisation_key = customMissionDescTwoG03
+        trigger = {
+            is_or_was_tag = {
+                tag = G03
+            }
+        }
+    }
+
+    text = {
+        localisation_key = customMissionDescTwoU29
+        trigger = {
+            is_or_was_tag = {
+                tag = U29
+            }
+        }
+    }
+
+    text = {
+        localisation_key = customMissionDescTwoG44
+        trigger = {
+            is_or_was_tag = {
+                tag = G44
+            }
+        }
+    }
+}
+
+defined_text = {
+    name = GetKoorasCustomMissionTitleThree
+    random = no
+
+    text = {
+        localisation_key = customMissionTitleThreeG03
+        trigger = {
+            is_or_was_tag = {
+                tag = G03
+            }
+        }
+    }
+
+    text = {
+        localisation_key = customMissionTitleThreeU29
+        trigger = {
+            is_or_was_tag = {
+                tag = U29
+            }
+        }
+    }
+
+    text = {
+        localisation_key = customMissionTitleThreeG44
+        trigger = {
+            is_or_was_tag = {
+                tag = G44
+            }
+        }
+    }
+}
+
+defined_text = {
+    name = GetKoorasCustomMissionDescThree
+    random = no
+
+    text = {
+        localisation_key = customMissionDescThreeG03
+        trigger = {
+            is_or_was_tag = {
+                tag = G03
+            }
+        }
+    }
+
+    text = {
+        localisation_key = customMissionDescThreeU29
+        trigger = {
+            is_or_was_tag = {
+                tag = U29
+            }
+        }
+    }
+
+    text = {
+        localisation_key = customMissionDescThreeG44
+        trigger = {
+            is_or_was_tag = {
+                tag = G44
+            }
+        }
+    }
+}
+
+defined_text = {
+    name = GetKoorasCustomMissionTitleFour
+    random = no
+
+    text = {
+        localisation_key = customMissionTitleFourG03
+        trigger = {
+            is_or_was_tag = {
+                tag = G03
+            }
+        }
+    }
+
+    text = {
+        localisation_key = customMissionTitleFourU29
+        trigger = {
+            is_or_was_tag = {
+                tag = U29
+            }
+        }
+    }
+
+    text = {
+        localisation_key = customMissionTitleFourG44
+        trigger = {
+            is_or_was_tag = {
+                tag = G44
+            }
+        }
+    }
+}
+
+defined_text = {
+    name = GetKoorasCustomMissionDescFour
+    random = no
+
+    text = {
+        localisation_key = customMissionDescFourG03
+        trigger = {
+            is_or_was_tag = {
+                tag = G03
+            }
+        }
+    }
+
+    text = {
+        localisation_key = customMissionDescFourU29
+        trigger = {
+            is_or_was_tag = {
+                tag = U29
+            }
+        }
+    }
+
+    text = {
+        localisation_key = customMissionDescFourG44
+        trigger = {
+            is_or_was_tag = {
+                tag = G44
+            }
+        }
+    }
+}

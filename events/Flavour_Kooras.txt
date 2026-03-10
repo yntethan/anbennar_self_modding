@@ -445,6 +445,7 @@ country_event = {
 	picture = SCOTTISH_MERCENARIES_eventPicture
 
 	is_triggered_only = yes
+	fire_only_once = yes
 
 	option = {
 		name = kooras_events.15.a
@@ -460,5 +461,43 @@ country_event = {
 			limit = { tribal_land_of = G44 }
 			set_province_flag = G44_tribal_land_fl
 		}
+	}
+}
+
+country_event = {
+	id = kooras_events.16 #Riftwatching
+	title = kooras_events.16.t
+	desc = kooras_events.16.d
+	picture = SCOTTISH_MERCENARIES_eventPicture
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = kooras_events.16.a
+		define_advisor = {
+   			type = court_mage
+    		skill = 1
+			cost_modifier = 0.5
+		}
+	}
+}
+
+country_event = {
+	id = kooras_events.17 #Coming of Age
+	title = kooras_events.17.t
+	desc = kooras_events.17.d
+	picture = SCOTTISH_MERCENARIES_eventPicture
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = kooras_events.17.a
+		2079 = {
+			change_trade_goods = damestear
+		}
+		add_manpower = -0.5
+		add_treasury = 100
 	}
 }
