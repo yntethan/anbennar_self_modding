@@ -103,13 +103,25 @@
  kooras_events.6.d:0 "TODO"
  kooras_events.6.a:0 "TODO"
 
- kooras_events.7.t:0 "Building a Unified Society"
+ kooras_events.7.t:0 "The Blood Trade"
  kooras_events.7.d:0 "TODO"
  kooras_events.7.a:0 "TODO"
 
- kooras_events.8.t:0 "The Blood Trade"
- kooras_events.8.d:0 "TODO"
- kooras_events.8.a:0 "TODO"
+ kooras_events.10.t:0 "Building a Unified Society - Kooras"
+ kooras_events.10.d:0 "TODO"
+ kooras_events.10.a:0 "TODO"
+
+ kooras_events.11.t:0 "Building a Unified Society - Leptone"
+ kooras_events.11.d:0 "TODO"
+ kooras_events.11.a:0 "TODO"
+
+ kooras_events.12.t:0 "Building a Unified Society - Kaiinpi"
+ kooras_events.12.d:0 "TODO"
+ kooras_events.12.a:0 "TODO"
+
+ kooras_events.13.t:0 "Building a Unified Society - End"
+ kooras_events.13.d:0 "TODO"
+ kooras_events.13.a:0 "TODO"
 
  #Decisions
 
@@ -161,6 +173,9 @@
  kooras_recruit_explorer_cooldown_tt:0 "This decision has a cooldown of §Y10§! years."
  kooras_livestock_tt:0 "§Y8§! random grasslands provinces will have a §G50§!% chance of changing trade goods to §YLivestock§!."
  kooras_kaiinpi_pastoralism_tt:0 "COOL TOOLTIP HERE"
+ kooras_settling_in_provinces_G03_tt:0 "TODO Kooras settling."
+ kooras_settling_in_provinces_G44_tt:0 "TODO Leptone settling."
+ kooras_settling_in_provinces_U29_tt:0 "TODO Kaiinpi settling."
 
  #Estate Privileges
 

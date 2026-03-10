@@ -1006,10 +1006,7 @@ kooras_federation = {
 	lock_level_when_selected = yes
 	fixed_rank = 0
 	potential = {
-		mission_completed = kooras_proclaim_the_federation
-	}
-	trigger = {
-		mission_completed = kooras_proclaim_the_federation
+		has_country_flag = kooras_unlock_kooras_federation_reform
 	}
 	modifiers = {
 		reform_progress_growth = 0.2

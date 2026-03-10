@@ -491,8 +491,38 @@ kooras_3 = {
 		}
 
 		effect = { 
-			country_event = {
-				id = kooras_events.7
+			if = {
+				limit = {
+					is_or_was_tag = {
+						tag = U29
+					}
+				}
+				set_country_flag = kooras_formed_federation_as_U29
+				country_event = {
+					id = kooras_events.10
+				}
+			}
+			else_if = {
+				limit = {
+					is_or_was_tag = {
+						tag = G44
+					}
+				}
+				set_country_flag = kooras_formed_federation_as_G44
+				country_event = {
+					id = kooras_events.10
+				}
+			}
+			else_if = {
+				limit = {
+					is_or_was_tag = {
+						tag = G03
+					}
+				}
+				set_country_flag = kooras_formed_federation_as_G03
+				country_event = {
+					id = kooras_events.10
+				}
 			}
 			add_country_modifier_for_age = {
 				name = kooras_integration_bonus
@@ -1022,12 +1052,29 @@ kooras_5 = {
 		}
 
 		trigger = {
-			
+			any_known_country = {
+				capital_scope = {
+					superregion = eordand_superregion
+				}
+				has_opinion = {
+	                who = ROOT
+	                value = 80
+                }
+			}
+			any_known_country = {
+				capital_scope = {
+					superregion = kheionai_superregion
+				}
+				has_opinion = {
+	                who = ROOT
+	                value = 80
+                }
+			}
 		}
 
 		effect = { 
 			country_event = {
-				id = kooras_events.8
+				id = kooras_events.7
 			}
 		}
 	}
