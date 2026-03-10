@@ -201,8 +201,27 @@ custom_text_box = {
 	}
 }
 custom_text_box = {
+	name = insyaa_tab_before_fall_menu
+	potential = {
+		NOT = {
+			has_global_flag = endless_ocean_first_opening
+			has_country_modifier = mechanim_administration
+			capital_scope = {
+				continent = oceania
+			}
+		}
+		artifice_invention_has_any_menu_open = yes
+	}
+}
+custom_text_box = {
 	name = insyaa_tab_menu
 	potential = {
+		OR = {
+			has_global_flag = endless_ocean_first_opening
+			capital_scope = {
+				continent = oceania
+			}
+		}
 		NOT = { has_country_modifier = mechanim_administration }
 		artifice_invention_has_any_menu_open = yes
 	}
@@ -603,10 +622,8 @@ custom_button = {
 		number = 1 
 		trigger = {
 			NOT = {
-				OR = {
-					has_country_flag = artifice_invention_menu_open_insyaa_mechanim
-					has_country_flag = artifice_invention_menu_open_insyaa_biological
-				}
+				has_country_flag = artifice_invention_menu_open_insyaa_mechanim
+				has_country_flag = artifice_invention_menu_open_insyaa_biological
 			}
 		}
 	}
@@ -620,7 +637,16 @@ custom_button = {
 		}
 	}
 	trigger = {
-
+		custom_trigger_tooltip = {
+			tooltip = artificery_insyaa_tab_secrets_tt
+			OR = {
+				has_global_flag = endless_ocean_first_opening
+				has_country_modifier = mechanim_administration
+				capital_scope = {
+					continent = oceania
+				}
+			}
+		}
 	}
 	effect = { 
 		artifice_gui_tab_flag_clearing = yes
