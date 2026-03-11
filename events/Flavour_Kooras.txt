@@ -213,9 +213,9 @@ country_event = {
 
 	option = {
 		name = kooras_events.9.a
-		#set_country_flag = kooras_settle_across_the_waterworld_unlock
-		#set_country_flag = kooras_recruit_explorer_unlock
-		set_country_flag = kooras_formed_federation_as_G03
+		set_country_flag = kooras_settle_across_the_waterworld_unlock
+		set_country_flag = kooras_recruit_explorer_unlock
+		#set_country_flag = kooras_formed_federation_as_G03
 	}
 }
 
@@ -428,8 +428,8 @@ country_event = {
 			switch_tag = U29
 		}
 		else_if = {
-			G44 = {
-				limit = {
+			limit = {
+				G44 = {
 					has_country_flag = kooras_formed_federation_as_G44
 				}
 			}
@@ -478,7 +478,7 @@ country_event = {
 		define_advisor = {
    			type = court_mage
     		skill = 1
-			cost_modifier = 0.5
+			cost_multiplier = 0.5
 		}
 	}
 }
@@ -502,7 +502,7 @@ country_event = {
 		define_advisor = {
    			type = court_mage
     		skill = 1
-			cost_modifier = 0.5
+			cost_multiplier = 0.5
 		}
 	}
 }
@@ -519,7 +519,7 @@ country_event = {
 	option = {
 		name = kooras_events.18.a
 		force_remove_rival = G43
-		add_historical = G43
+		add_historical_friend = G43
 		create_alliance = G43
 		set_country_flag = kooras_share_reformprogress_U29
 		G43 = {

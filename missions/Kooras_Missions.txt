@@ -302,7 +302,7 @@ kooras_2 = {
 				define_advisor = {
    					type = court_mage
     				skill = 1
-					cost_modifier = 0.5
+					cost_multiplier = 0.5
 				}
 			}
 			else_if = {
@@ -468,7 +468,10 @@ kooras_2 = {
 				}
 				num_of_admirals = 1
 				1560 = {
-
+					num_of_units_in_province = {
+    					who = ROOT
+						amount = 10
+					}
 				}
 			}
 		}
