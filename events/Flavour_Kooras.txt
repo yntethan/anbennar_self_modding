@@ -780,3 +780,155 @@ country_event = {
 		}
 	}
 }
+
+country_event = {
+	id = kooras_events.26 #The Foreign Cities
+	title = kooras_events.26.t
+	desc = kooras_events.26.d
+	picture = SCOTTISH_MERCENARIES_eventPicture
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = kooras_events.26.a
+		add_casus_belli = {
+			target = H30
+			type = cb_vassalize_mission
+			months = 240
+		}
+		add_casus_belli = {
+			target = H31
+			type = cb_vassalize_mission
+			months = 240
+		}
+		add_casus_belli = {
+			target = H32
+			type = cb_vassalize_mission
+			months = 240
+		}
+		set_country_flag = kooras_spread_minorities_by_pulse
+		custom_tooltip = kooras_spread_minorities_by_pulse_tt
+	}
+
+	option = {
+		name = kooras_events.26.b
+		force_remove_rival = H30
+		force_remove_rival = H31
+		force_remove_rival = H32
+		add_opinion = {
+			who = H30
+			modifier = kooras_happy_smallfolk
+		}
+		add_opinion = {
+			who = H31
+			modifier = kooras_happy_smallfolk
+		}
+		add_opinion = {
+			who = H32
+			modifier = kooras_happy_smallfolk
+		}
+		add_favors = {
+			who = H30
+			value = 50
+		}
+		add_favors = {
+			who = H31
+			value = 50
+		}
+		add_favors = {
+			who = H32
+			value = 50
+		}
+		set_country_flag = kooras_spread_minorities_by_pulse
+		custom_tooltip = kooras_spread_minorities_by_pulse_tt
+	}
+}
+
+country_event = {
+	id = kooras_events.27 #The Arrival of the Small
+	title = kooras_events.27.t
+	desc = kooras_events.27.d
+	picture = SCOTTISH_MERCENARIES_eventPicture
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = kooras_events.27.a
+		2078 = {
+			add_kobold_minority_size_effect = yes
+		}
+		2088 = {
+			add_gnomish_minority_size_effect = yes
+		}
+		2083 = {
+			add_goblin_minority_size_effect = yes
+		}
+		set_country_flag = kooras_spread_minorities_by_pulse
+		custom_tooltip = kooras_spread_minorities_by_pulse_tt
+	}
+}
+
+country_event = {
+	id = kooras_events.28 #Our New Partners
+	title = kooras_events.28.t
+	desc = kooras_events.28.d
+	picture = SCOTTISH_MERCENARIES_eventPicture
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = kooras_events.28.a
+		zurzumexia_area = {
+			add_kobold_minority_size_effect = yes
+		}
+		gommiochand_area = {
+			add_gnomish_minority_size_effect = yes
+		}
+		mestikardu_area = {
+			add_goblin_minority_size_effect = yes
+		}
+	}
+}
+
+country_event = {
+	id = kooras_events.29 #The New Federation
+	title = kooras_events.29.t
+	desc = kooras_events.29.d
+	picture = SCOTTISH_MERCENARIES_eventPicture
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = kooras_events.29.a
+		add_historical_friend = H30
+		vassalize = H30
+		add_historical_friend = H31
+		vassalize = H31
+		add_historical_friend = H32
+		vassalize = H32
+	}
+}
+
+country_event = {
+	id = kooras_events.30 #Union of Magic and Artificert
+	title = kooras_events.30.t
+	desc = kooras_events.30.d
+	picture = SCOTTISH_MERCENARIES_eventPicture
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = kooras_events.30.a
+		inherit = H30
+		inherit = H31
+		inherit = H32
+		clr_country_flag = kooras_court_mage_upgrade_1
+		set_country_flag = kooras_court_mage_upgrade_2
+		custom_tooltip = kooras_court_mage_upgrade_2_tt
+	}
+}

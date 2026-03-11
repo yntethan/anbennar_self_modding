@@ -148,6 +148,8 @@ province_event = {
 				country_event = { id = anb_miscevents.22 } # new country setup
 			}
 		}
+
+		set_global_flag = triarchy_adventurers_spawned
 		
 		owner = {
 			adventurer_spawnable_starting_bonus = { tag = H30 }
@@ -360,6 +362,8 @@ province_event = {
 				country_event = { id = anb_miscevents.22 } # new country setup
 			}
 		}
+
+		set_global_flag = triarchy_adventurers_spawned
 		
 		owner = {
 			adventurer_spawnable_starting_bonus = { tag = H31 }
@@ -570,6 +574,8 @@ province_event = {
 				country_event = { id = anb_miscevents.22 } # new country setup
 			}
 		}
+
+		set_global_flag = triarchy_adventurers_spawned
 		
 		owner = {
 			adventurer_spawnable_starting_bonus = { tag = H32 }

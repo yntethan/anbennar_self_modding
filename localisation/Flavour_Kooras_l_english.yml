@@ -159,6 +159,27 @@
  kooras_events.25.d:0 "TODO"
  kooras_events.25.a:0 "TODO"
 
+ kooras_events.26.t:0 "The Foreign Cities"
+ kooras_events.26.d:0 "TODO"
+ kooras_events.26.a:0 "TODO"
+ kooras_events.26.b:0 "TODO"
+
+ kooras_events.27.t:0 "Arrival of the Small"
+ kooras_events.27.d:0 "TODO"
+ kooras_events.27.a:0 "TODO"
+
+ kooras_events.28.t:0 "Our New Partners"
+ kooras_events.28.d:0 "TODO"
+ kooras_events.28.a:0 "TODO"
+
+ kooras_events.29.t:0 "The New Federation"
+ kooras_events.29.d:0 "TODO"
+ kooras_events.29.a:0 "TODO"
+
+ kooras_events.30.t:0 "Union of Magic and Artificery"
+ kooras_events.30.d:0 "TODO"
+ kooras_events.30.a:0 "TODO"
+
  #Decisions
 
  kooras_settle_across_the_waterworld_title:0 "Settle Across the Waterwold"
@@ -228,6 +249,7 @@
  kooras_court_mage_upgrade_1_tt:0 "Employed §YCourt Mages§! will now grant §G-1%§! Technology Cost per level."
  kooras_court_mage_upgrade_2_tt:0 "Employed §YCourt Mages§! will now grant §G-2%§! Technology Cost per level."
  kooras_kaiinpi_trade_good_change_tt:0 "Up to §Y4§! jungle provinces in our tribal land will switch their trade goods: §G40%§! chance of §YCacao§!, §G30%§! chance of §YSugar§! and §G30%§! chance of §YCoffe§!."
+ kooras_triarchy_adventurers_spawned_tt:0 ""
 
  #Estate Privileges
 
@@ -259,3 +281,6 @@
  customMissionDescFourG03:0 "TODO Kooras Desc"
  customMissionDescFourU29:0 "TODO Kaiinpi Desc"
  customMissionDescFourG44:0 "TODO Leptone Desc"
+
+ #Opinion Modifier
+ kooras_happy_smallfolk:0 "TODO Happy Smallfolk"

@@ -1282,6 +1282,7 @@ artifice_has_cultural_invention = {
 		culture_group = hobgoblin
 		is_bulwari_or_zanlibi_culture = yes
 		is_bulwari_elf = yes
+		has_country_flag = kooras_unlock_racial_inventions
 	}
 }
 
@@ -1295,6 +1296,7 @@ artifice_has_racial_military_invention = {
 		has_country_modifier = orcish_military
 		has_country_modifier = troll_military
 		has_country_modifier = ogre_military
+		has_country_flag = kooras_unlock_racial_inventions
 	}
 }
 

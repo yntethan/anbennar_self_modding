@@ -1051,11 +1051,35 @@ kooras_3 = {
 		}
 
 		trigger = {
-	
+			NOT = {
+				government = native
+			}
+			OR = {
+				custom_trigger_tooltip = {
+					tooltip = kooras_triarchy_adventurers_spawned_tt
+					has_global_flag = triarchy_adventurers_spawned
+				}
+				AND = {
+					current_age = age_of_reformation
+					tag = U28
+				}
+			}
 		}
 
 		effect = { 
-
+			if = {
+				limit = {
+					has_global_flag = triarchy_adventurers_spawned
+				}
+				country_event = {
+					id = kooras_events.26
+				}
+			}
+			else = {
+				country_event = {
+					id = kooras_events.27
+				}
+			}
 		}
 	}
 
@@ -1068,11 +1092,156 @@ kooras_3 = {
 		}
 
 		trigger = {
-	
+			OR = {
+				all_known_country = {
+					OR = {
+						NOT = {
+							tag = H30
+							tag = H31
+							tag = H32
+						}
+						AND = {
+							NOT = {
+								liberty_desire = 50
+							}
+							is_subject_of = ROOT
+						}
+					}
+				}
+				all_known_country = {
+					OR = {
+						NOT = {
+							tag = H30
+							tag = H31
+							tag = H32
+						}
+						AND = {
+							alliance_with = ROOT
+							has_opinion = {
+	               	 			who = ROOT
+	                			value = 200
+                			}
+							trust = {
+								who = G43
+								value = 80
+							}
+							NOT = {
+								army_size = ROOT
+							}
+						}
+					}
+				}
+				all_known_country = {
+					NOT = {
+						tag = H30
+						tag = H31
+						tag = H32
+					}
+				}
+			}
+			diplomatic_reputation = 4
+			medium_tolerance_gnomish_race_trigger = yes
+			medium_tolerance_kobold_race_trigger = yes
+			medium_tolerance_goblin_race_trigger = yes
 		}
 
 		effect = { 
-
+			if = {
+				limit = {
+					all_known_country = {
+						OR = {
+							NOT = {
+								tag = H30
+								tag = H31
+								tag = H32
+							}
+							AND = {
+								NOT = {
+									liberty_desire = 50
+								}
+								is_subject_of = ROOT
+							}
+						}
+					}
+				}
+				country_event = {
+					id = kooras_events.27
+				}
+			}
+			else_if = {
+				limit = {
+					all_known_country = {
+						OR = {
+							NOT = {
+								tag = H30
+								tag = H31
+								tag = H32
+							}
+							AND = {
+								alliance_with = ROOT
+								has_opinion = {
+	               		 			who = ROOT
+	                				value = 200
+                				}
+								trust = {
+									who = G43
+									value = 80
+								}
+								NOT = {
+									army_size = ROOT
+								}
+							}
+						}
+					}
+				}
+				country_event = {
+					id = kooras_events.28
+				}
+			}
+			else = {
+				country_event = {
+					id = kooras_events.27
+				}
+			}
+			if = {
+				limit = {
+					NOT = {
+						accepted_culture = cliff_gnome
+						accepted_culture = tinker_gnome
+					}
+					add_accepted_culture = cliff_gnome
+					add_accepted_culture = cliff_gnome
+				}
+			}
+			else = {
+				add_dip_power = 100
+			}
+			if = {
+				limit = {
+					NOT = {
+						accepted_culture = bluescale_kobold
+						accepted_culture = steelscale_kobold
+					}
+					add_accepted_culture = bluescale_kobold
+					add_accepted_culture = steelscale_kobold
+				}
+			}
+			else = {
+				add_dip_power = 100
+			}
+			if = {
+				limit = {
+					NOT = {
+						accepted_culture = city_goblin
+						accepted_culture = soot_goblin
+					}
+					add_accepted_culture = city_goblin
+					add_accepted_culture = soot_goblin
+				}
+			}
+			else = {
+				add_dip_power = 100
+			}
 		}
 	}
 
@@ -1085,11 +1254,29 @@ kooras_3 = {
 		}
 
 		trigger = {
-	
+			calc_true_if = {
+				has_country_flag = jaakaiin_river_upgraded
+				has_country_flag = jaakaiin_rain_upgraded
+				has_country_flag = jaakaiin_blood_upgraded
+				has_country_flag = jaakaiin_sea_upgraded
+				amount = 2
+			}
+			high_tolerance_gnomish_race_trigger = yes
+			high_tolerance_kobold_race_trigger = yes
+			high_tolerance_goblin_race_trigger = yes
+			tag = U28
+			NOT = {
+				any_known_country = {
+					tech_difference = 2
+				}
+			}
+			total_development = 500
 		}
 
 		effect = { 
-
+			country_event = {
+				id = kooras_events.30
+			}
 		}
 	}
 }
