@@ -79,6 +79,16 @@ po_adopt = {
 		FROM = { set_country_flag = supernaturally_bound_faith }
 		if = {
 			limit = {
+				has_country_flag = L40_triple_three_flag
+				FROM = { culture_group = lizardfolk } 
+			}
+			add_country_modifier = {
+				name = L40_in_final_service
+				duration = -1
+			}
+		}
+		if = {
+			limit = {
 				FROM = {
 					any_owned_province = {
 						region = fahvanosy_region

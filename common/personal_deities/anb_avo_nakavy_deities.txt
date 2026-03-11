@@ -823,3 +823,43 @@ tvara = {
 	}
 	sprite = 228
 }
+
+mother_akasik_nakavy = {
+	unjustified_demands = -0.2
+	defensiveness = 0.1
+	
+	potential = {
+		religion = nakavy_avo
+		has_global_flag = MotherOfFortuneGlobal
+	}
+	effect = {
+		if = {
+			limit = { any_owned_province = { has_nakavy_avo_shrine_trigger = { deity = mother_akasik_nakavy } } }
+			add_ruler_modifier = { name = mother_akasik_nakavy_shrine }
+			nakavy_avo_shrines_activate_owned_deity_shrine_effect = { deity = mother_akasik_nakavy }
+		}
+
+	}
+	removed_effect = {
+		remove_country_modifier = mother_akasik_nakavy_shrine
+		nakavy_avo_shrines_deactivate_owned_deity_shrine_effect = { deity = mother_akasik_nakavy }
+	}
+	ai_will_do = {
+		factor = 1
+	}
+	sprite = 228
+}
+
+surael_nakavy = {
+	recover_army_morale_speed = 0.15
+	manpower_in_true_faith_provinces = 0.15
+
+	potential = {
+		religion = nakavy_avo
+		has_global_flag = TheRiftGlobal
+	}
+	ai_will_do = {
+		factor = 1
+	}
+	sprite = 228
+}

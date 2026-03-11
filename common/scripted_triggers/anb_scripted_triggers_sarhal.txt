@@ -245,6 +245,7 @@ has_any_inactive_nakavy_avo_shrine_in_province_trigger = {
 			has_province_modifier = begga2_shrine_province
 			has_province_modifier = nakinta_shrine_province
 			has_province_modifier = tvara_shrine_province
+			has_province_modifier = mother_akasik_nakavy_shrine_province
 		}
 	}
 }
@@ -267,6 +268,7 @@ has_any_active_nakavy_avo_shrine_in_province_trigger = {
 			has_province_modifier = begga2_shrine_province_active
 			has_province_modifier = nakinta_shrine_province_active
 			has_province_modifier = tvara_shrine_province_active
+			has_province_modifier = mother_akasik_nakavy_shrine_province_active
 		}
 	}
 }

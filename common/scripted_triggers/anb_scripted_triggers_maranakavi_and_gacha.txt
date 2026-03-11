@@ -23,6 +23,18 @@ trade_node_divenhal_gate = {
 	province_id = 1259
 }
 
+trade_node_ironwood_coast = {
+	province_id = 1467
+}
+
+trade_node_sigilan = {
+	province_id = 1465
+}
+
+trade_node_anbenncost = {
+	province_id = 1270
+}
+
 in_nakavi = {
 	OR = {
 		has_government_attribute = heads_the_nakavi

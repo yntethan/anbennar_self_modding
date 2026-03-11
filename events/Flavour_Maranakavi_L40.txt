@@ -1308,7 +1308,18 @@ province_event = {
 
 	option = {
 		name = flavour_maranakavi.25.a
-
+		owner = {
+			add_country_modifier = {
+				name = L40_reclaim_the_name
+				duration = 3650
+			}
+		}
+		add_devastation = 15
+		add_base_tax = -1
+		add_base_production = -1
+		add_base_manpower = -1
+		change_province_name = "Fasenahelo"
+		hidden_effect = { rename_capital = "Fasenahelo" }
 	}
 }
 
@@ -1323,7 +1334,34 @@ country_event = {
 
 	option = {
 		name = flavour_maranakavi.26.a
-
+		random_subject_country = {
+			limit = {
+				is_colonial_nation = yes
+				capital_scope = { colonial_region = colonial_noruin }
+			}
+			override_country_name = YTRAINAKAVI
+			if = {
+				limit = { NOT = { is_subject_of_type = private_enterprise } }
+				ROOT = {
+					create_subject = {
+						subject = PREV
+						subject_type = private_enterprise
+					}
+				}
+			}
+		}
+		1035 = {
+			change_province_name = "Port Ytrai"
+			hidden_effect = { rename_capital = "Port Ytrai" }
+			if = {
+				limit = { NOT = { culture = mboala } }
+				change_culture = mboala
+			}
+			add_province_modifier = {
+				name = L40_the_greatest_giant
+				duration = -1
+			}
+		}
 	}
 }
 
@@ -1338,7 +1376,48 @@ country_event = {
 
 	option = {
 		name = flavour_maranakavi.27.a
+		set_global_flag = MotherOfFortuneGlobal
+		custom_tooltip = L40_unlock_mother_akasik
+		402 = {
+			add_permanent_province_modifier = {
+				name = mother_akasik_nakavy_shrine_province
+				duration = -1
+			}
+		}
+		custom_tooltip = L40_ekha_subject
+		hidden_effect = {
+			random_known_country = {
+				limit = { is_or_was_tag = { tag = U08 } }
+				country_event = {
+					id = flavour_maranakavi.271
+				}
+			}
+		}
+	}
+}
 
+country_event = {
+	id = flavour_maranakavi.271
+	title = flavour_maranakavi.271.t
+	desc = flavour_maranakavi.271.d
+	picture = CROSSROAD_eventPicture
+	
+	is_triggered_only = yes
+
+	option = {
+		name = flavour_maranakavi.271.a
+		L40 = { create_kizynakavi_subject = { country = ROOT } }
+	}
+	
+	option = {
+		name = flavour_maranakavi.271.b
+		trigger = { ai = no }
+		L40 = {
+			declare_war_with_cb = {
+				who = ROOT
+				casus_belli = cb_adoption_war
+			}
+		}
 	}
 }
 
@@ -1353,7 +1432,89 @@ country_event = {
 
 	option = {
 		name = flavour_maranakavi.28.a
-
+		add_treasury = -1000
+		if = {
+			limit = { 8 = { owner = { ai = yes } } }
+			8 = {
+				add_base_tax = -3
+				add_base_production = -3
+				add_base_manpower = -3
+				add_devastation = 90
+				cede_province = ROOT
+			}
+		}
+		else_if = {
+			limit = {
+				any_province = {
+					trade_node = { trade_node_anbenncost = yes }
+					owner = {
+						ai = no
+						NOT = { tag = L40 }
+					}
+				}
+			}
+			random_province = {
+				limit = {
+					trade_node = { trade_node_anbenncost = yes }
+					owner = { ai = no }
+					NOT = { country_or_subject_holds = ROOT }
+				}
+				add_base_tax = -3
+				add_base_production = -3
+				add_base_manpower = -3
+				add_devastation = 90
+				cede_province = ROOT
+			}
+			8 = { add_permanent_claim = ROOT }
+		}
+		else = {
+			8 = {
+				add_base_tax = -3
+				add_base_production = -3
+				add_base_manpower = -3
+				add_devastation = 90
+				add_permanent_claim = L40
+			}
+			set_country_flag = L40_mp_sucks_anbenncost
+		}
+		western_cannor_superregion = { discover_country = ROOT }
+		if = {
+			limit = { NOT = { has_country_flag = L40_mp_sucks_anbenncost } }
+			every_known_country = {
+				limit = {
+					is_part_of_hre = yes
+					NOT = { is_subject_of = ROOT }
+					NOT = { alliance_with = ROOT }
+				}
+				add_aggressive_expansion = {
+					who = ROOT
+					value = 40
+					apply_calc = no
+				}
+				fahvanosy_region = { discover_country = PREV }
+				add_opinion = {
+					who = L40
+					modifier = purchase_of_anbenncost
+				}
+			}
+			every_known_country = {
+				limit = {
+					any_owned_province = {
+						OR = {
+							area = east_damesear_area
+							area = west_damesear_area
+						}
+					}
+				}
+				add_aggressive_expansion = {
+					who = ROOT
+					value = 20
+					apply_calc = no
+				}
+				form_coalition_against = ROOT
+				fahvanosy_region = { discover_country = PREV }
+			}
+		}
 	}
 }
 
@@ -1368,7 +1529,26 @@ country_event = {
 
 	option = {
 		name = flavour_maranakavi.29.a
-
+		if = {
+			limit = { NOT = { owns = 451 } }
+			451 = {
+				cede_province = ROOT
+				add_province_modifier = {
+					name = L40_tiny_overlords
+					duration = 10950
+				}
+			}
+		}
+		flooded_coast_area = {
+			add_permanent_province_modifier = {
+				name = L40_ananena_howls
+				duration = -1
+			}
+			if = {
+				limit = { owner = { is_subject_of = ROOT } }
+				cede_province = ROOT
+			}
+		}
 	}
 }
 
@@ -1383,7 +1563,142 @@ country_event = {
 
 	option = {
 		name = flavour_maranakavi.30.a
+		custom_tooltip = L40_song_siren_tt
+		hidden_effect = {
+			every_country = {
+				limit = { any_owned_province = { trade_goods = slaves } }
+				country_event = { id = flavour_maranakavi.301 }
+			}
+		}
+		add_power_projection = {
+			type = 25_permanent_power_projection
+			amount = 25
+		}
+		add_country_modifier = {
+			name = L40_freedom_fortune
+			duration = -1
+		}
+		every_province = {
+			limit = { trade_goods = slaves }
+			add_permanent_province_modifier = {
+				name = L40_end_of_the_line
+				duration = -1
+			}
+		}
+		756 = {
+			add_permanent_claim = ROOT
+			add_permanent_province_modifier = {
+				name = L40_ananena_howls
+				duration = -1
+			}
+			if = {
+				limit = { owner = { is_subject_of = ROOT } }
+				cede_province = ROOT
+			}
+		}
+		castonath_area = {
+			add_permanent_claim = ROOT
+			add_permanent_province_modifier = {
+				name = L40_ananena_howls
+				duration = -1
+			}
+			if = {
+				limit = { owner = { is_subject_of = ROOT } }
+				cede_province = ROOT
+			}
+		}
+	}
+}
 
+country_event = {
+	id = flavour_maranakavi.301
+	title = flavour_maranakavi.301.t
+	desc = flavour_maranakavi.301.d
+	picture = CROSSROAD_eventPicture
+	
+	is_triggered_only = yes
+
+	option = {
+		name = flavour_maranakavi.301.a
+		ai_chance = {
+			factor = 80
+		}
+		every_owned_province = {
+			limit = { trade_goods = slaves }
+			change_trade_goods = unknown
+		}
+		set_country_flag = L40_force_abolitionism
+	}
+
+	option = {
+		name = flavour_maranakavi.301.b
+		ai_chance = {
+			factor = 20
+			modifier = {
+				factor = 50
+				stability = 1
+				total_development = L40
+				NOT = { war_exhaustion = 3 }
+			}
+			modifier = {
+				factor = 75
+				army_strength = {
+					who = L40
+					value = 1
+				}
+			}
+			modifier = {
+				factor = 50
+				army_strength = {
+					who = L40
+					value = 0.5
+				}
+			}
+			modifier = {
+				factor = 25
+				army_strength = {
+					who = L40
+					value = 0.25
+				}
+			}
+			modifier = {
+				factor = 50
+				total_development = L40
+			}
+		}
+		set_country_flag = L40_manual_adoption_flag
+		reverse_add_casus_belli = {
+			target = L40
+			type = cb_adoption_war
+			months = 4800
+		}
+	}
+}
+
+#Head Of The Snake
+country_event = {
+	id = flavour_maranakavi.302
+	title = flavour_maranakavi.302.t
+	desc = flavour_maranakavi.302.d
+	picture = CROSSROAD_eventPicture
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = flavour_maranakavi.302.a
+		castonath_area = {
+			change_culture = mboala
+			if = {
+				limit = { has_any_orcish_pop_trigger = no }
+				generic_add_race_minority_size_effect = { race = orcish }
+			}
+			remove_province_modifier = castonath_patrician_influence_significant
+			remove_province_modifier = castonath_patrician_influence_considerable
+			remove_province_modifier = castonath_patrician_influence_some
+			remove_province_modifier = castonath_patrician_influence_full
+		}
+		set_global_flag = castonath_patricians_wiped_out
 	}
 }
 
@@ -1398,7 +1713,36 @@ country_event = {
 
 	option = {
 		name = flavour_maranakavi.31.a
+		every_subject_country = {
+			every_owned_province = {
+				limit = { 
+					trade_node = { trade_node_sea_of_lel = yes }
+					NOT = { region = fahvanosy_region }
+				}
+				owner = {
+					add_opinion = {
+						who = L40
+						modifier = sea_of_lel_foothold
+					}
+				}
+				cede_province = ROOT
+			}
+		}
+		set_country_flag = L40_seize_lel_flag
+	}
 
+	option = {
+		name = flavour_maranakavi.31.b
+		every_owned_or_subject_province = {
+			limit = {
+				trade_node = { trade_node_sea_of_lel = yes }
+				NOT = { region = fahvanosy_region }
+			}
+			add_province_modifier = {
+				name = L40_subject_foothold
+				duration = -1
+			}
+		}
 	}
 }
 
@@ -1413,7 +1757,66 @@ country_event = {
 
 	option = {
 		name = flavour_maranakavi.32.a
+		add_years_of_income = 2.5
+		halfling_ruins = {
+			remove_province_modifier = ananoma_dilapidated
+			remove_province_modifier = ananoma_standart
+			remove_province_modifier = ananoma_improved
+			remove_province_modifier = ananoma_improved_more
+			add_permanent_province_modifier = {
+				name = cleared_land
+				duration = -1
+			}
+			set_province_flag = ananoma_down
+		}
+		every_subject_country = {
+			every_owned_province = {
+				limit = {
+					OR = {
+						trade_node = { trade_node_ironwood_coast = yes }
+						trade_node = { trade_node_sigilan = yes }
+					}
+					has_port = yes
+				}
+				cede_province = ROOT
+			}
+		}
+		set_country_flag = L40_seize_ironwood_flag
+	}
 
+	option = {
+		name = flavour_maranakavi.32.b
+		add_years_of_income = 2.5
+		halfling_ruins = {
+			remove_province_modifier = ananoma_dilapidated
+			remove_province_modifier = ananoma_standart
+			remove_province_modifier = ananoma_improved
+			remove_province_modifier = ananoma_improved_more
+			add_permanent_province_modifier = {
+				name = cleared_land
+				duration = -1
+			}
+			set_province_flag = ananoma_down
+		}
+		every_owned_or_subject_province = {
+			limit = {
+				NOT = { owned_by = L10 }
+				OR = {
+					trade_node = { trade_node_ironwood_coast = yes }
+					trade_node = { trade_node_sigilan = yes }
+				}
+				has_port = yes
+			}
+			cede_province = L10
+		}
+		L10 = {
+			override_country_name = KUNOLOKAVI
+			add_country_modifier = {
+				name = L40_wardens_of_the_coast
+				duration = -1
+			}
+			set_country_flag = L40_seize_ironwood_flag
+		}
 	}
 }
 
@@ -1428,7 +1831,116 @@ country_event = {
 
 	option = {
 		name = flavour_maranakavi.33.a
+		if = {
+			limit = { NOT = { exists = A97 } }
+			random_owned_or_subject_province = {
+				limit = { region = small_country_region }
+				add_core = A97
+				cede_province = A97
+			}
+		}
+		every_owned_or_subject_province = {
+			limit = { region = small_country_region }
+			add_core = A97
+			cede_province = A97
+		}
+		small_country_region = {
+			limit = {
+				NOT = { owned_by = A97 }
+				owner = { culture_group = halfling }
+			}
+			add_core = A97
+			cede_province = A97
+		}
+		create_kizynakavi_subject = { country = A97 }
+		random_known_country = {
+			limit = {
+				any_owned_province = { region = small_country_region }
+				has_been_insulted_by_root = yes
+				NOT = { alliance_with = ROOT }
+				NOT = { is_subject_of = ROOT }
+				is_at_war = no
+			}
+			save_event_target_as = long_lost_event_target
+			declare_war_with_cb = {
+				who = A97
+				casus_belli = cb_core
+				war_goal_province = 63
+			}
+		}
+		every_known_country = {
+			limit = {
+				any_owned_province = { region = small_country_region }
+				has_been_insulted_by_root = yes
+				NOT = { alliance_with = ROOT }
+				NOT = { is_subject_of = ROOT }
+			}
+			join_all_offensive_wars_of = event_target:long_lost_event_target
+		}
+		if = {
+			limit = {
+				A12 = {
+					exists = yes
+					NOT = { is_subject_of = ROOT }
+					NOT = { war_with = ROOT }
+				}
+			}
+			A12 = { country_event = { id = flavour_maranakavi.331 } }
+		}
+		country_event = {
+			id = flavour_maranakavi.3312
+			days = 3650
+		}
+	}
+}
 
+country_event = {
+	id = flavour_maranakavi.331
+	title = flavour_maranakavi.331.t
+	desc = flavour_maranakavi.331.d
+	picture = CROSSROAD_eventPicture
+	
+	is_triggered_only = yes
+
+	option = {
+		name = flavour_maranakavi.331.a
+		L40 = { create_kizynakavi_subject = { country = ROOT } }
+	}
+	
+	option = {
+		name = flavour_maranakavi.331.b
+		trigger = { ai = no }
+	}
+}
+
+country_event = {
+	id = flavour_maranakavi.3312
+	title = flavour_maranakavi.3312.t
+	desc = flavour_maranakavi.3312.d
+	picture = CROSSROAD_eventPicture
+	
+	is_triggered_only = yes
+
+	trigger = { 
+		A97 = { is_subject_of = ROOT }
+	}
+
+	option = {
+		name = flavour_maranakavi.3312.a
+		A97 = {
+			every_owned_province = {
+				add_permanent_province_modifier = {
+					name = L40_ananena_howls
+					duration = -1
+				}
+			}
+		}
+		inherit = A97
+	}
+
+	option = {
+		name = flavour_maranakavi.3312.b
+		add_prestige = 5
 	}
 }
 
@@ -1443,7 +1955,34 @@ country_event = {
 
 	option = {
 		name = flavour_maranakavi.34.a
-
+		216 = {
+			if = {
+				limit = { NOT = { country_or_subject_holds = ROOT } }
+				add_base_tax = -3
+				add_base_production = -3
+				add_base_manpower = -3
+				add_devastation = 90
+				owner = {
+					add_opinion = {
+						who = ROOT
+						modifier = L40_bombed_us
+					}
+				}
+			}
+			if = {
+				limit = { trade_goods = slaves }
+				change_trade_goods = unknown
+			}
+			destroy_great_project = {
+				type = bal_vertesk
+			}
+			area = {
+				add_permanent_province_modifier = {
+					name = L40_ananena_howls
+					duration = -1
+				}
+			}
+		}
 	}
 }
 
@@ -1458,7 +1997,8 @@ country_event = {
 
 	option = {
 		name = flavour_maranakavi.35.a
-
+		custom_tooltip = L40_tychomancy_huge_tt
+		set_country_flag = tychomancy_unleashed
 	}
 }
 
@@ -1473,7 +2013,14 @@ country_event = {
 
 	option = {
 		name = flavour_maranakavi.36.a
-
+		change_variable = {
+			which = FreeSpins
+			value = 100
+		}
+		add_country_modifier = {
+			name = L40_in_tomorrows_sky_1
+			duration = -1
+		}
 		custom_tooltip = L40_credits_tt
 	}
 }
@@ -1489,7 +2036,28 @@ country_event = {
 
 	option = {
 		name = flavour_maranakavi.37.a
+		add_country_modifier = {
+			name = L40_racism
+			duration = -1
+		}
+	}
 
+	option = {
+		name = flavour_maranakavi.37.a
+		for = {
+			amount = 10
+			effect = "
+				random_owned_province = {
+					limit = { NOT = { fast_has_pop_of_race = { race = lizardfolk } } }
+					generic_add_race_minority_size_effect = { race = lizardfolk }
+				}
+			"
+		}
+		largest_increase_of_lizardfolk_tolerance_effect = yes
+		add_country_modifier = {
+			name = L40_egalitarianism
+			duration = -1
+		}
 	}
 }
 
@@ -1504,7 +2072,28 @@ country_event = {
 
 	option = {
 		name = flavour_maranakavi.38.a
-
+		noor_zerat_area = {
+			add_permanent_province_modifier = {
+				name = L40_ananena_howls
+				duration = -1
+			}
+			if = {
+				limit = { owner = { is_subject_of = ROOT } }
+				cede_province = ROOT
+			}
+		}
+		every_subject_country = {
+			limit = { culture_group = lizardfolk }
+			add_country_modifier = {
+				name = L40_in_final_service
+				duration = -1
+			}
+		}
+		set_country_flag = L40_triple_three_flag
+		change_variable = {
+			which = FreeSpins
+			value = 10
+		}
 	}
 }
 
@@ -1519,7 +2108,34 @@ country_event = {
 
 	option = {
 		name = flavour_maranakavi.39.a
-
+		add_treasury = -250
+		2925 = {
+			if = {
+				limit = {
+					owner = { ai = no } 
+					NOT = { country_or_subject_holds = ROOT }
+				}
+				add_permanent_claim = ROOT
+			}
+			else_if = {
+				limit = { country_or_subject_holds = ROOT }
+				cede_province = ROOT
+				add_core = ROOT
+				add_great_project_tier = {
+					type = quartz_cothon
+					tier = 1
+				}
+			}
+			else = {
+				owner = {
+					add_opinion = {
+						who = ROOT
+						modifier = stole_artukerr
+					}
+				}
+				cede_province = ROOT
+			}
+		}
 	}
 }
 
@@ -1534,7 +2150,20 @@ country_event = {
 
 	option = {
 		name = flavour_maranakavi.40.a
-
+		custom_tooltip = L40_the_rift_tt
+		set_global_flag = TheRiftGlobal
+		hidden_effect = {
+			every_province = {
+				limit = {
+					religion_group = bulwari
+					owner = { religion = nakavy_avo }
+				}
+				add_province_modifier = {
+					name = L40_mended_rift
+					duration = -1
+				}
+			}
+		}
 	}
 }
 
@@ -1549,7 +2178,45 @@ country_event = {
 
 	option = {
 		name = flavour_maranakavi.41.a
+		dhal_nikhuvad_area = {
+			add_permanent_province_modifier = {
+				name = L40_ananena_howls
+				duration = -1
+			}
+			cede_province = ROOT
+			add_core = ROOT
+		}
+		every_country = {
+			limit = {
+				capital_scope = { region = ardimya_region }
+				religion = genie_cult
+			}
+			country_event = { id = flavour_maranakavi.411 }
+		}
+	}
+}
 
+country_event = {
+	id = flavour_maranakavi.411
+	title = flavour_maranakavi.411.t
+	desc = flavour_maranakavi.411.d
+	picture = CROSSROAD_eventPicture
+	
+	is_triggered_only = yes
+
+	option = {
+		name = flavour_maranakavi.411.a
+		L40 = { create_kizynakavi_subject = { country = ROOT } }
+		add_country_modifier = {
+			name = L40_ashstrider_support
+			duration = -1
+		}
+	}
+
+	option = {
+		name = flavour_maranakavi.411.b
+		trigger = { ai = no }
+		add_prestige = -5 
 	}
 }
 
@@ -1594,9 +2261,9 @@ country_event = {
 		name = flavour_maranakavi.69.a
 		clr_country_flag = gacha_cooldown
 		gacha_setup_reward_table = yes
-		country_event = {
-			id = flavour_maranakavi.70
-			days = 3650
+		add_country_modifier = {
+			name = legend_duration_tracker
+			duration = 3650
 		}
 	}
 }
@@ -1607,7 +2274,16 @@ country_event = {
 	desc = flavour_maranakavi.70.d
 	picture = CROSSROAD_eventPicture
 	
-	is_triggered_only = yes
+	trigger = {
+		tag = L40
+		at_least_magic_project_level = { project = gacha_project_1 level = 1 }
+		NOT = { has_country_flag = LegendYtraiActive }
+		NOT = { has_country_modifier = legend_duration_tracker }
+		NOT = { has_country_flag = gacha_cooldown }
+	}
+	mean_time_to_happen = { #sorry, if there's a better way to do this please tell me
+		days = 1 
+	}
 	hidden = yes
 
 	option = {
@@ -4303,15 +4979,18 @@ country_event = {
 				}
 				random_province = {
 					limit = {
-						OR = {
-							owner = { is_subject_of = ROOT }
-							owner = { alliance_with = ROOT }
+						if = {
+							limit = { NOT = { L40 = { has_country_flag = tychomancy_unleashed } } }
+							OR = {
+								owner = { is_subject_of = ROOT }
+								owner = { alliance_with = ROOT }
+							}
+							is_capital = no
 						}
 						owner = { NOT = { has_country_modifier = L40_tychomancy_cd } }
 						NOT = { trade_goods = slaves }
 						has_potential_gacha_region = yes
 						has_unlocked_gacha_region = no 
-						is_capital = no
 					}
 					set_province_flag = tychomancy_picked
 					save_event_target_as = tychomancy_target_0
@@ -4319,41 +4998,51 @@ country_event = {
 			}
 			random_province = {
 				limit = {
-					OR = {
-						owner = { is_subject_of = ROOT }
-						owner = { alliance_with = ROOT }
+					if = {
+						limit = { NOT = { L40 = { has_country_flag = tychomancy_unleashed } } }
+						OR = {
+							owner = { is_subject_of = ROOT }
+							owner = { alliance_with = ROOT }
+						}
+						is_capital = no
 					}
+					NOT = { has_province_flag = tychomancy_picked }
 					owner = { NOT = { has_country_modifier = L40_tychomancy_cd } }
 					NOT = { trade_goods = slaves }
-					is_capital = no
 				}
 				set_province_flag = tychomancy_picked
 				save_event_target_as = tychomancy_target_1
 			} 
 			random_province = {
 				limit = {
-					OR = {
-						owner = { is_subject_of = ROOT }
-						owner = { alliance_with = ROOT }
+					if = {
+						limit = { NOT = { L40 = { has_country_flag = tychomancy_unleashed } } }
+						OR = {
+							owner = { is_subject_of = ROOT }
+							owner = { alliance_with = ROOT }
+						}
+						is_capital = no
 					}
 					owner = { NOT = { has_country_modifier = L40_tychomancy_cd } }
 					NOT = { has_province_flag = tychomancy_picked }
 					NOT = { trade_goods = slaves }
-					is_capital = no
 				}
 				set_province_flag = tychomancy_picked
 				save_event_target_as = tychomancy_target_2
 			}
 			random_province = {
 				limit = {
-					OR = {
-						owner = { is_subject_of = ROOT }
-						owner = { alliance_with = ROOT }
+					if = {
+						limit = { NOT = { L40 = { has_country_flag = tychomancy_unleashed } } }
+						OR = {
+							owner = { is_subject_of = ROOT }
+							owner = { alliance_with = ROOT }
+						}
+						is_capital = no
 					}
 					owner = { NOT = { has_country_modifier = L40_tychomancy_cd } }
 					NOT = { has_province_flag = tychomancy_picked }
 					NOT = { trade_goods = slaves }
-					is_capital = no
 				}
 				save_event_target_as = tychomancy_target_3
 			}

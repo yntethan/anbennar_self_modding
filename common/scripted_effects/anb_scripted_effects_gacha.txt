@@ -126,7 +126,7 @@ grant_gacha_reward_steptwo = {
 			else = { add_treasury = 80 change_variable = { which = WheelTotalCash value = 80 } } "
 			case7 = " if = {
 				limit = { NOT = { navy_tradition = 100 } }
-				add_navy_professionalism = 2
+				add_navy_tradition = 2
 				change_variable = { which = WheelTotalNavy value = 2 }
 			}
 			else = { add_dip_power = 20 change_variable = { which = WheelTotalDiplo value = 20 } } "
@@ -253,7 +253,7 @@ grant_legend = {
 		country_event = { id = flavour_maranakavi.67775 }
 	}
 	if = {
-		limit = { has_country_flag = LegendKuiActive }#
+		limit = { has_country_flag = LegendKuiActive }
 		country_event = { id = flavour_maranakavi.67776 }
 	}
 	if = {
@@ -261,19 +261,19 @@ grant_legend = {
 		country_event = { id = flavour_maranakavi.67777 }
 	}
 	if = {
-		limit = { has_country_flag = LegendBanniDiakaridaActive }#
+		limit = { has_country_flag = LegendBanniDiakaridaActive }
 		country_event = { id = flavour_maranakavi.67778 }
 	}
 	if = {
-		limit = { has_country_flag = LegendDaxaActive }#
+		limit = { has_country_flag = LegendDaxaActive }
 		country_event = { id = flavour_maranakavi.67779 }
 	}
 	if = {
-		limit = { has_country_flag = LegendAguntatActive }#
+		limit = { has_country_flag = LegendAguntatActive }
 		country_event = { id = flavour_maranakavi.677710 }
 	}
 	if = {
-		limit = { has_country_flag = LegendSykarActive }#
+		limit = { has_country_flag = LegendSykarActive }
 		country_event = { id = flavour_maranakavi.677711 }
 	}
 	if = {
@@ -289,7 +289,7 @@ grant_legend = {
 		country_event = { id = flavour_maranakavi.677714 }
 	}
 	if = {
-		limit = { has_country_flag = LegendXhazobineActive }#
+		limit = { has_country_flag = LegendXhazobineActive }
 		country_event = { id = flavour_maranakavi.677715 }
 	}
 	if = {
@@ -301,27 +301,27 @@ grant_legend = {
 		country_event = { id = flavour_maranakavi.677717 }
 	}
 	if = {
-		limit = { has_country_flag = LegendVileQueenActive }#
+		limit = { has_country_flag = LegendVileQueenActive }
 		country_event = { id = flavour_maranakavi.677718 }
 	}
 	if = {
-		limit = { has_country_flag = LegendAviweActive }#
+		limit = { has_country_flag = LegendAviweActive }
 		country_event = { id = flavour_maranakavi.677719 }
 	}
 	if = {
-		limit = { has_country_flag = LegendKamnielActive }#
+		limit = { has_country_flag = LegendKamnielActive }
 		country_event = { id = flavour_maranakavi.677720 }
 	}
 	if = {
-		limit = { has_country_flag = LegendZenidirActive }#
+		limit = { has_country_flag = LegendZenidirActive }
 		country_event = { id = flavour_maranakavi.677721 }
 	}
 	if = {
-		limit = { has_country_flag = LegendZokkaJaddarActive }#
+		limit = { has_country_flag = LegendZokkaJaddarActive }
 		country_event = { id = flavour_maranakavi.677722 }
 	}
 	if = {
-		limit = { has_country_flag = LegendMaxotaActive }#
+		limit = { has_country_flag = LegendMaxotaActive }
 		country_event = { id = flavour_maranakavi.677724 }
 	}
 	if = {
@@ -333,39 +333,39 @@ grant_legend = {
 		country_event = { id = flavour_maranakavi.677726 }
 	}
 	if = {
-		limit = { has_country_flag = LegendZirruActive }#
+		limit = { has_country_flag = LegendZirruActive }
 		country_event = { id = flavour_maranakavi.677727 }
 	}
 	if = {
-		limit = { has_country_flag = LegendLothaneActive }#
+		limit = { has_country_flag = LegendLothaneActive }
 		country_event = { id = flavour_maranakavi.677728 }
 	}
 	if = {
-		limit = { has_country_flag = LegendAlecesActive }#
+		limit = { has_country_flag = LegendAlecesActive }
 		country_event = { id = flavour_maranakavi.677729 }
 	}
 	if = {
-		limit = { has_country_flag = LegendNathalyneAraActive }#
+		limit = { has_country_flag = LegendNathalyneAraActive }
 		country_event = { id = flavour_maranakavi.677730 }
 	}
 	if = {
-		limit = { has_country_flag = LegendCorinKorgusActive }#
+		limit = { has_country_flag = LegendCorinKorgusActive }
 		country_event = { id = flavour_maranakavi.677731 }
 	}
 	if = {
-		limit = { has_country_flag = LegendRogierTrystanActive }#
+		limit = { has_country_flag = LegendRogierTrystanActive }
 		country_event = { id = flavour_maranakavi.677732 }
 	}
 	if = {
-		limit = { has_country_flag = LegendDustinActive }#
+		limit = { has_country_flag = LegendDustinActive }
 		country_event = { id = flavour_maranakavi.677733 }
 	}
 	if = {
-		limit = { has_country_flag = LegendAakhetActive }#
+		limit = { has_country_flag = LegendAakhetActive }
 		country_event = { id = flavour_maranakavi.677734 }
 	}
 	if = {
-		limit = { has_country_flag = LegendAmilakActive }#
+		limit = { has_country_flag = LegendAmilakActive }
 		country_event = { id = flavour_maranakavi.677737 }
 	}
 	if = {
@@ -1107,6 +1107,16 @@ L40_apply_subject_gacha_and_mission_effects = {
 			cede_province = L40
 			add_province_modifier = {
 				name = L40_call_of_the_sea
+				duration = -1
+			}
+		}
+	}
+	if = {
+		limit = { has_global_flag = TheRiftGlobal }
+		every_owned_province = {
+			limit = { religion_group = bulwari }
+			add_province_modifier = {
+				name = L40_mended_rift
 				duration = -1
 			}
 		}

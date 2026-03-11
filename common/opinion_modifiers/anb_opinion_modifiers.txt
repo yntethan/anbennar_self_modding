@@ -3879,3 +3879,15 @@ shadow_swamp_first_elected = {
 purchase_of_anbenncost = {
 	opinion = -100
 }
+sea_of_lel_foothold = {
+	opinion = -10
+	yearly_decay = 2
+}
+L40_bombed_us = {
+	opinion = -200
+	yearly_decay = 2
+}
+stole_artukerr = {
+	opinion = -100
+	yearly_decay = 5
+}

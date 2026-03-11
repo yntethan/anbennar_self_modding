@@ -33,6 +33,7 @@ country_decisions = {
 				}
 			}
 			NOT = { has_country_flag = ananoma_repair_menu }
+			NOT = { tag = L40 }
 		}
 		provinces_to_highlight = {
 			province_group = halfling_ruins

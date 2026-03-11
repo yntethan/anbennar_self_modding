@@ -1138,7 +1138,7 @@ maranakavi_missions_1b = {
 			has_discovered = 8
 			has_discovered = 451
 			any_province = {
-				colonial_region = colonial_trollsbay
+				colonial_region = colonial_noruin
 				has_discovered = ROOT
 			}
 			any_subject_country = {
@@ -1535,6 +1535,7 @@ maranakavi_missions_2b = {
 		}
 
 		trigger = {
+			treasury = 1000
 			if = { #tooltipping
 				limit = { 8 = { NOT = { owned_by = ROOT } } }
 				8 = { owner = { has_90_opinion_improved_relation = { target = ROOT } } }
@@ -2741,6 +2742,7 @@ maranakavi_missions_4b = {
 		}
 
 		trigger = {
+			treasury = 250
 			check_variable = {
 				which = NumTychomancyCast
 				value = 6

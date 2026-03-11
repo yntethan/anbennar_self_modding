@@ -35,6 +35,7 @@ country_decisions ={
 				tag = B63
 				tag = B64
 				tag = B65
+				tag = L40
 			}
 		}
 		

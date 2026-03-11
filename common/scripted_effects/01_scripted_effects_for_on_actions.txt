@@ -13804,6 +13804,14 @@ on_province_owner_change_effect = {
 				owner = { add_ruler_modifier = { name = tvara_shrine } }
 				nakavy_avo_shrines_activate_specific_deity_province_effect = { deity = tvara }
 			}
+			else_if = {
+				limit = {
+					has_province_modifier = mother_akasik_nakavy_shrine_province
+					owner = { has_personal_deity = mother_akasik_nakavy }
+				}
+				owner = { add_ruler_modifier = { name = mother_akasik_nakavy_shrine } }
+				nakavy_avo_shrines_activate_specific_deity_province_effect = { deity = mother_akasik_nakavy }
+			}
 		}
 	}
 	
@@ -15343,7 +15351,10 @@ on_province_owner_change_effect = {
 	if = {
 		limit = {
 			trade_goods = slaves
-			owner = { in_nakavi = yes }
+			OR = {
+				owner = { in_nakavi = yes }
+				owner = { has_country_flag = L40_force_abolitionism }
+			}
 		}
 		change_trade_goods = unknown
 	}
@@ -15571,10 +15582,61 @@ on_province_owner_change_effect = {
 	}
 	if = {
 		limit = {
-			owner = { is_subject_of = L40 }
-			has_province_modifier = L40_ananena_howls
+			OR = {
+				AND = {
+					owner = { is_subject_of = L40 }
+					has_province_modifier = L40_ananena_howls
+				}
+				AND = {
+					trade_node = { trade_node_sea_of_lel = yes }
+					has_port = yes
+					NOT = { region = fahvanosy_region }
+					owner = { overlord = { has_country_flag = L40_seize_lel_flag } }
+				}
+				AND = {
+					OR = {
+						trade_node = { trade_node_ironwood_coast = yes }
+						trade_node = { trade_node_sigilan = yes }
+					}
+					has_port = yes
+					owner = { overlord = { has_country_flag = L40_seize_ironwood_flag } }
+				}
+			}
 		}
 		cede_province = L40
+	}
+	if = {
+		limit = {
+			OR = {
+				trade_node = { trade_node_ironwood_coast = yes }
+				trade_node = { trade_node_sigilan = yes }
+			}
+			has_port = yes
+			L10 = { has_country_flag = L40_seize_ironwood_flag }
+			owner = { is_subject_of = L40 }
+		}
+		cede_province = L10
+	}
+	if = {
+		limit = {
+			area = castonath_area
+			castonath_area = {
+				type = all
+				owned_by = L40
+			}
+		}
+		owner = { country_event = { id = flavour_maranakavi.302 } }
+	}
+	if = {
+		limit = {
+			has_global_flag = TheRiftGlobal
+			religion_group = bulwari
+			owner = { religion = nakavy_avo }
+		}
+		add_province_modifier = {
+			name = L40_mended_rift
+			duration = -1
+		}
 	}
 }
 

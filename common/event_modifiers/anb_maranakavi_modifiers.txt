@@ -1,4 +1,6 @@
 #Maranakavi! Awoooooooooooo! - Jelly
+legend_duration_tracker = {
+}
 L40_four_weeks_to_live = {
 	divination_experience_mod = 2.25
 	mages_estate_experience_mod = -2
@@ -464,6 +466,71 @@ L40_digging_deeper = {
 }
 L40_final_empire = {
 	local_unrest = -3
+}
+L40_reclaim_the_name = {
+	global_unrest = -2
+}
+L40_the_greatest_giant = {
+	province_trade_power_modifier = 0.1
+	overlord_naval_forcelimit_modifier = 0.15
+}
+mother_akasik_nakavy_shrine = {
+	war_exhaustion = -0.03
+	religion = yes
+	picture = "shrine_icon"
+}
+mother_akasik_nakavy_shrine_province = {
+	province_trade_power_modifier = 0.01
+	picture = "shrine_icon_gray"
+}
+mother_akasik_nakavy_shrine_province_active = {
+	province_trade_power_modifier = 0.01
+	picture = "shrine_icon"
+}
+L40_freedom_fortune = {
+	diplomatic_reputation = 2
+	prestige_decay = -0.01
+}
+L40_end_of_the_line = {
+	trade_goods_size_modifier = -0.5
+}
+L40_subject_foothold = {
+	local_development_cost = -0.05
+	local_unrest = -1
+}
+L40_wardens_of_the_coast = {
+	liberty_desire = -50
+}
+L40_in_tomorrows_sky_1 = {
+	global_attacker_dice_roll_bonus = 1
+}
+L40_in_tomorrows_sky_2 = {
+	global_defender_dice_roll_bonus = 1
+}
+L40_in_tomorrows_sky_3 = {
+	own_territory_dice_roll_bonus = 1
+}
+L40_racism = {
+	development_cost_in_primary_culture = -0.1
+	culture_conversion_cost = -0.25
+	culture_conversion_time = -0.25
+}
+L40_in_final_service = {
+	liberty_desire = -50
+	global_missionary_strength = 0.02
+	land_morale = 0.1
+}
+L40_mended_rift = {
+	local_missionary_strength = 0.02
+	religion = yes
+}
+L40_ashstrider_support = {
+	colonists = 1
+	colonist_placement_chance = 0.33
+}
+L40_egalitarianism = {
+	promote_culture_cost = -0.5
+	num_accepted_cultures = 3
 }
 
 #Election Stuff
