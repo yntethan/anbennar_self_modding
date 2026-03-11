@@ -41787,6 +41787,11 @@ zerat_province_claim_modifier = {
 	trade_goods_size = 0.02
 }
 
+zerat_resurgence_first_buff = {
+	picture = 
+	monthly_anzara_power = 0.15
+}
+
 zerat_decline_cd = {}
 
 zerat_no_hegemony_decline = {}

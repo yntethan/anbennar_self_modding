@@ -832,6 +832,10 @@ country_event = {
 		set_country_flag = anzara_mechanic_unlocked
 		regenerate_government_mechanics = yes
 		custom_tooltip = anzara_mechanic_unlocked_tt
+		add_country_modifier = {
+			name = zerat_resurgence_first_buff
+			duration = 3650 #10 Years
+		}
 	}
 }
 
