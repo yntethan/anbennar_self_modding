@@ -18,6 +18,7 @@
 @custom_diplomacy_B37_number = 6110
 @custom_diplomacy_Y25_number = 6120
 @custom_diplomacy_J95_number = 6130
+@custom_diplomacy_L40_number = 6140
 
 
 #Place scripted triggers in common\scripted_triggers\anb_scripted_triggers_custom_diplo_ui.txt
@@ -349,10 +350,10 @@ custdip_category_sort_unique = {
 	}
 	else_if = { #custom_diplomacy_L40 #Maranakavi
 		limit = {
-			[[ascending] custdip_sort_ascending = { window_number = 6130 } ]
+			[[ascending] custdip_sort_ascending = { window_number = @custom_diplomacy_L40_number } ]
 			custdip_unique_L40_trigger = yes
 		}
-		set_variable = { which = show_diplo_container value = 6130 }
+		set_variable = { which = show_diplo_container value = @custom_diplomacy_L40_number }
 	}
 	else = {
 		[[ascending] #First

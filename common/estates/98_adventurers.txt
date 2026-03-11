@@ -425,7 +425,7 @@ estate_adventurers = {
 
 		estate_adventurers_RSP_swashbuckling_expertise #Ruined Sea Pirates
 
-		estate_Adventurers_freedom_first
+		estate_adventurers_freedom_first
 	}
 
 	agendas = {
