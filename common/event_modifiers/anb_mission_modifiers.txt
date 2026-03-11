@@ -41788,7 +41788,6 @@ zerat_province_claim_modifier = {
 }
 
 zerat_resurgence_first_buff = {
-	picture = 
 	monthly_anzara_power = 0.15
 }
 
