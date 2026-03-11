@@ -2257,6 +2257,7 @@ custom_button = {
 					owner = {
 						NOT = { is_subject_of = ROOT }
 						NOT = { alliance_with = ROOT }
+						NOT = { truce_with = ROOT }
 					}
 					area_for_scope_province = {
 						type = all
@@ -2295,6 +2296,7 @@ custom_button = {
 							owner = {
 								NOT = { is_subject_of = ROOT }
 								NOT = { alliance_with = ROOT }
+								NOT = { truce_with = ROOT }
 							}
 							area_for_scope_province = {
 								type = all
@@ -2310,6 +2312,7 @@ custom_button = {
 							owner = {
 								NOT = { is_subject_of = ROOT }
 								NOT = { alliance_with = ROOT }
+								NOT = { truce_with = ROOT }
 							}
 							area_for_scope_province = {
 								type = all
@@ -2370,10 +2373,13 @@ custom_button = {
 						}
 					}
 				}
+				set_country_flag = zerat_ongoing_claims
+				country_event = { id = flavour_zerat.1020 days = 9125 } #25 years
 			}
 			custom_tooltip = zerat_conquest_goal_exp_tt
 		}
-		else = {
+		else_if = {
+			limit = { has_country_flag = zerat_zerat_glory_unlocked }
 			if = {
 				limit = { mission_completed = zerat_the_eternal_cities }
 				anzalkatsa_double_deity_effect = { duration = 7300 } #20 Years
@@ -2421,7 +2427,8 @@ custom_button = {
 				id = flavour_zerat.1001
 			}
 		}
-		else = {
+		else_if = {
+			limit = { has_country_flag = zerat_karassks_control_unlocked }
 			if = {
 				limit = { mission_completed = zerat_the_eternal_cities }
 				anzara_add_gov_power = { amount = -20 }
@@ -2509,7 +2516,8 @@ custom_button = {
 				change_religion = ROOT
 			}
 		}
-		else = {
+		else_if = {
+			limit = { has_country_flag = zerat_shalazar_prestige_unlocked }
 			custom_tooltip = zerat_shalazar_prestige_build_tt
 			add_country_modifier = {
 				name = zerat_shalazar_prestige_build

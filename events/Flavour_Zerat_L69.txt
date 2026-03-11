@@ -702,6 +702,32 @@ country_event = { #5 Year Pulse Zerat
 	}
 }
 
+country_event = { #Zerat Claim Hidden EVent
+	id = flavour_zerat.1020
+	title = flavour_zerat.1020.t
+	desc = flavour_zerat.1020.d
+	picture = DIPLOMACY_eventPicture
+
+	is_triggered_only = yes
+
+	trigger = {
+		had_country_flag = {
+			flag = zerat_ongoing_claims
+			days = 9125 #25 years
+		}
+	}
+
+	immediate = {
+		clr_country_flag = zerat_ongoing_claims
+		anzara_add_gov_power = { amount = -10 }
+	}
+
+	option = {
+		name = flavour_zerat.1020.a
+
+	}
+}
+
 country_event = {
 	id = flavour_zerat.1
 	title = flavour_zerat.1.t

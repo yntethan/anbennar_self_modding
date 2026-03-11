@@ -15236,9 +15236,21 @@ on_province_owner_change_effect = {
 				country_or_non_sovereign_subject_holds = L69 #Zerat
 			}
 		}
-		L69 = { anzara_add_gov_power = { amount = 10 } } #Zerat
 		area = {
 			remove_province_modifier = zerat_province_claim_modifier
+		}
+		if = {
+			limit = {
+				NOT = {
+					taneyas_superregion = {
+						has_province_modifier = zerat_province_claim_modifier
+					}
+				}
+			}
+			L69 = {  #Zerat
+				clr_country_flag = zerat_ongoing_claims
+				anzara_add_gov_power = { amount = 10 } 
+			}
 		}
 	}
 }

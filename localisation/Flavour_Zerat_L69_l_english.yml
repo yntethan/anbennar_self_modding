@@ -240,7 +240,7 @@
  zerat_lake_reward_1_tt:0 "Every provinces fulfilling the requirements gains:"
  zerat_conquest_trigger_tt:0 "We must have an eligble neighboring area to claim"
  zerat_conquest_trigger_1_tt:0 "Our previous claims have been conquered or expired"
- zerat_conquest_goal_exp_tt:0 "Gain claims on §Y2§! neighboring areas, conquering them within §Y25§! Years will give us §G+10§! §YResurgence§!\n§g(The claims will be marked on the Trade Map)§!"
+ zerat_conquest_goal_exp_tt:0 "Gain claims on §Y2§! neighboring areas, conquering them within §Y25§! Years will give us §G+10§! §YResurgence§!, failing to do so will lower our §YResurgence§! by §R-10§!\n§g(The claims will be marked on the Trade Map)§!"
  zerat_own_riverclaw_starting_tt:0 "All §YRiverclaw Brothers§! starting provinces are owned by us and is of §YIchiadza Lizardfolk§! culture §g(Except for the Ashhana Compounds)§!"
  zerat_remove_riverclaw_tt:0 "Modify the Estate privilege §YState-loyal Nagas§! by:\n§G-10.0%§! Core Creation Cost\n§G+1§! Tolerance Of The True Faith\n\nThe §YOne Lizardfolk§! country modifier will be modified by:\n§G-25.0%§! Culture Conversion Cost\n§G-25.0%§! Culture Conversion Time\n\nWhenever we §YCulture Convert§! a province, it gains §G+1§! random §YDevelopement§!"
  zerat_subservient_naga_tt:0 "Modify the Estate privilege §YState-loyal Nagas§! by:\n§G-10.0%§! Core Creation Cost\n§G+1§! Tolerance Of The True Faith

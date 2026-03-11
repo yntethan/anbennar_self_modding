@@ -143,6 +143,7 @@ anzara_resurgence_mechanic = {
 							owner = {
 								NOT = { is_subject_of = ROOT }
 								NOT = { alliance_with = ROOT }
+								NOT = { truce_with = ROOT }
 							}
 							area_for_scope_province = {
 								type = all
