@@ -215,7 +215,7 @@
 
  law_of_change:0 "Law of Change"
  law_of_change_desc:0 "TODO"
- mechanic_kooras_native_building_conversion_yes:0 "Upon reforming out of §YNative§! government, certain §YNative§! buildings will be converted to a §YSettled§! equivalent:\n§YGreat Trails§! become §YBarracks§!\n§YThree Sister Fields§! and §YStorehouses§! become §YWorkshops§!\nThis will cost §R1§! government reform progress per building."
+ mechanic_kooras_native_building_conversion_yes:0 "Upon reforming out of §YNative§! government, certain §YNative§! buildings will be converted to a §YSettled§! equivalent:\n§YGreat Trails§! become §YBarracks§!\n§YThree Sister Fields§! and §YStorehouses§! become §YWorkshops§!\n\nThis will cost §R1§! government reform progress per building."
  kooras_federation:0 "Kooras Federation"
  kooras_federation_desc:0 "TODO"
  
