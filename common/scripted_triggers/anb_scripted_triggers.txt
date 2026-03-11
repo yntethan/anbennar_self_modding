@@ -5845,7 +5845,7 @@ sarhali_can_become_vc = {
 	}
 }
 
-has_terrain_titanoflora = {
+terrain_is_titanoterrain = {
 	OR = {
 		has_terrain = titanoflora_forest_terrain
 		has_terrain = titanoflora_jungle_terrain

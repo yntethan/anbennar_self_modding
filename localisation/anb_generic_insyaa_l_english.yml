@@ -317,8 +317,8 @@
  insyaa_flavour.102.t: "TODO"
  insyaa_flavour.102.d: "TO DO?"
 
- insyaa_flavour.103.t: "TODO"
- insyaa_flavour.103.d: "TO DO?"
+ insyaa_flavour.103.t: "Fireproof plating"
+ insyaa_flavour.103.d: "Using materials found in recently explored Precursor ruins, our artificers have discovered how to create reinforced plating that uses Precursor steel composites. These composites are better equipped to deal with the elements, having a higher melting temperature and resisting fire damage, sandstorm degradation, and water oxidation. Along with these benefits, these plates are also designed to cover more of the mechanim form, protecting internal systems. Such an invention should allow us to keep mechanim in the fight for longer without needing to be repaired."
 
  insyaa_flavour.104.t: "TODO"
  insyaa_flavour.104.d: "TO DO?"
@@ -392,8 +392,8 @@
  insyaa_flavour.128.t: "TODO"
  insyaa_flavour.128.d: "TO DO?"
 
- insyaa_flavour.129.t: "TODO"
- insyaa_flavour.129.d: "TO DO?"
+ insyaa_flavour.129.t: "Precursor building plates"
+ insyaa_flavour.129.d: "Analyzed from the Gene Pillars and other precursor ruins dotting Insyaa, Precursor building plates are modular construction sheets of Precursor steel, an ancient and somewhat poorly understood form of metal of elven origin. Such modularity makes it relatively easy to implement in defensive architecture throughout our nation, far stronger and more durable than anything currently available to us. Siege weapons so far encountered from the other races have barely managed to scratch it. Combined with its resistance to the elements and general durability, it makes the upkeep and maintenance of forts far cheaper."
 
  insyaa_flavour.130.t: "TODO"
  insyaa_flavour.130.d: "TO DO?"
@@ -408,12 +408,12 @@
  insyaa_flavour.133.d: "TO DO?"
 
 #Mechanim Body Parts
- insyaa_flavour.134.t: "TODO"
- insyaa_flavour.134.d: "TO DO?"
+ insyaa_flavour.134.t: "Long Range Sighting Attachments"
+ insyaa_flavour.134.d: "To see from further away. A simple proposition, but a desire for many a mechanim as they stalk the undergrowth of the great jungles or ride upon the back of a hinuibeetle. Fortunately then, brave mechanim explorers have managed to find just such an implement within the halls of a gene pillar. The device incorporates multiple glass lenses of various curvature and thickness inside a Precursor steel casing. The user can press an external button to swap between magnifications as a lens is pulled down or up from the steel casing. This allows its user to see much further, and in much higher detail. Now, a Soarer mechanim may survey much more of the land as it glides across the sky, one may look closer at a beloved pet to identify injury or condition, though perhaps the most enticing application is that this makes for much more effective spotters allowing us to fire upon enemies more accurately and from further away."
  insyaa_flavour.134.a: "NEW BODY PAAAARTTTTTTTTTT TODO!"
 
- insyaa_flavour.135.t: "TODO"
- insyaa_flavour.135.d: "TO DO?"
+ insyaa_flavour.135.t: "Horror Carved War Plating"
+ insyaa_flavour.135.d: "Other races tend to be... vexed, by our appearance. We are mechanical beings unlike anything they’ve seen, which makes us fearsome foes on its own. Yet, we can go further, by intentionally modifying our bodies with cultural symbols they may find appalling or otherwise intimidating: horrific scenes of battle or tragedy, such as a warrior’s gallant triumph over multiple enemies, or a particularly horrific savaging of a foe, or otherwise making ourselves more menacing through modification. These specially crafted plates are adopted by warriors during times of war. Through the use of these plates, we shall strike fear into the hearts of any man, kobold or ogre, and it is far easier to fight a disorganized rabble than a brave cohort."
 
  insyaa_flavour.136.t: "TODO"
  insyaa_flavour.136.d: "TO DO?"
@@ -457,14 +457,14 @@
  insyaa_flavour.149.t: "TODO"
  insyaa_flavour.149.d: "TO DO?"
 
- insyaa_flavour.150.t: "TODO"
- insyaa_flavour.150.d: "TO DO?"
+ insyaa_flavour.150.t: "Quadrupedal Leg Configuration"
+ insyaa_flavour.150.d: "Discovered in the annals of a forgotten Gene Pillar laboratory, we have discovered schematics for a four legged configuration, which should be applicable to our people. Featuring a larger torso chassis perpendicular to the ground for more leg space, two extra leg modules are attached to joints on equal positions of the hindquarters, reminiscent of a llama or wombat. The leg modules across the chassis are reinforced for better shock absorption and optimal cadence. Better weight distribution,combined with reinforced feet configurations to cope with the added mass, makes our soldiers far sturdier, able to stand their ground against attacks that would blow their bipedal brethren off their feet. Ideally, this will make our warriors resistant to enemy feints and charges."
 
- insyaa_flavour.151.t: "TODO"
- insyaa_flavour.151.d: "TO DO?"
+ insyaa_flavour.151.t: "Bipedal Leg Configuration"
+ insyaa_flavour.151.d: "A common body type, familiar to a large quantity of mechanim. Recent discoveries have allowed us to recreate the configuration for mechanim without it or those who have swapped configuration previously. Noted for a horizontal chassis where the head, torso and legs share a plane, two legs are slotted into joints at the lower torso area.  Being typically of lithe configuration for additional agility, and combined with the space optimization of the form itself, it allows mechanim to be much more agile and adaptive letting us cover larger distances over rougher terrain in less time."
 
- insyaa_flavour.152.t: "TODO"
- insyaa_flavour.152.d: "TO DO?"
+ insyaa_flavour.152.t: "Octopodal Leg Configuration"
+ insyaa_flavour.152.d: "An insectoid-inspired form of locomotion, being common among mechanim who interact frequently with Loa’set. A chassis, inspired by insectoid body-plans, is installed onto the lower half of the body. Eight legs, each made of small segments connected to ball joints for dexterity, are connected to socket ports on the aforementioned thorax, which is designed to minimize body space for maneuverability. All of the aforementioned design elements come together to make a very durable and versatile chassis, which allows our warriors to traverse many types of terrain more efficiently and decreases accident risk to the user."
 
  insyaa_flavour.153.t: "TODO"
  insyaa_flavour.153.d: "TO DO?"

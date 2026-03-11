@@ -495,8 +495,6 @@ estate_artificers_organization_pillar_expedition = { #Fake organization not allo
 	loyalty = 0.15
 	influence = -0.1
 	is_valid = {
-		NOT = { has_artificers_base_organization_privilege = yes }
-		NOT = { has_artificers_special_organization_privilege = yes }
 		has_estate_privilege = estate_artificers_organization_pillar_expedition #Dont ever show up unwanted
 	}
 	can_select = {
@@ -507,29 +505,6 @@ estate_artificers_organization_pillar_expedition = { #Fake organization not allo
 	}
 	on_granted = {
 		custom_tooltip = no_artifice_research_but_inventions_yes_tt
-		if = {
-			limit = {
-				has_artificers_organization_privilege = yes
-				NOT = { has_estate_privilege = estate_artificers_organization_pillar_expedition }
-			}
-			if = {
-				limit = {
-					estate_loyalty = {
-						estate = estate_artificers
-						loyalty = 60
-					}
-				}
-				add_dip_power = -100
-				add_stability = -1
-			}
-			else = {
-				add_stability = -2
-				add_dip_power = -200
-			}
-			custom_tooltip = estate_artificers_organization_cost_tooltip
-			custom_tooltip = estate_artificers_organization_revoke_tooltip
-			clear_artificers_organization_effect = yes
-		}
 		hidden_effect = {
 			set_country_flag = artifice_no_research_yes_inventions
 			set_country_flag = artifice_no_base_privileges
@@ -568,10 +543,8 @@ estate_artificers_organization_mechanim_base = { #Starting organization for mech
 	loyalty = 0
 	influence = -0.5
 	is_valid = {
-		NOT = { has_artificers_base_organization_privilege = yes }
-		NOT = { has_artificers_special_organization_privilege = yes }
-		NOT = { has_estate_privilege = estate_artificers_organization_pillar_expedition }
 		has_estate_privilege = estate_artificers_organization_mechanim_base #Dont ever show up unwanted
+		NOT = { has_estate_privilege = estate_artificers_organization_pillar_expedition }
 	}
 	can_select = {
 		#???? no?
@@ -581,29 +554,6 @@ estate_artificers_organization_mechanim_base = { #Starting organization for mech
 	}
 	on_granted = {
 		custom_tooltip = no_artifice_research_but_inventions_yes_tt
-		if = {
-			limit = {
-				has_artificers_organization_privilege = yes
-				NOT = { has_estate_privilege = estate_artificers_organization_mechanim_base }
-			}
-			if = {
-				limit = {
-					estate_loyalty = {
-						estate = estate_artificers
-						loyalty = 60
-					}
-				}
-				add_dip_power = -100
-				add_stability = -1
-			}
-			else = {
-				add_stability = -2
-				add_dip_power = -200
-			}
-			custom_tooltip = estate_artificers_organization_cost_tooltip
-			custom_tooltip = estate_artificers_organization_revoke_tooltip
-			clear_artificers_organization_effect = yes
-		}
 		hidden_effect = {
 			set_country_flag = artifice_no_research_yes_inventions
 			set_country_flag = artifice_no_base_privileges
@@ -1432,10 +1382,7 @@ estate_artificers_monopoly_of_relics = {
 	is_valid = {
 		has_dlc = "Emperor"
 		NOT = { has_country_flag = artifice_no_base_privileges }
-		NOT = { has_country_flag = artifice_no_base_privileges }
-		any_owned_province = {
-			trade_goods = precursor_relics
-		}
+		precursor_relics = 1
 	}
 	can_select = {
 		
@@ -16831,6 +16778,7 @@ artifice_invention_reverse_mechanim = {
 	can_select = {
 		hidden_trigger = { ai = yes }
 		artifice_has_points_10 = yes
+		NOT = { has_estate_privilege = artifice_invention_industrial_automatories }
 	}
 
 	can_revoke = {
@@ -16903,6 +16851,7 @@ artifice_invention_industrial_automatories = {
 	can_select = {
 		hidden_trigger = { ai = yes }
 		artifice_has_points_10 = yes
+		NOT = { has_estate_privilege = artifice_invention_reverse_mechanim }
 	}
 
 	can_revoke = {
@@ -17046,11 +16995,7 @@ artifice_invention_memory_module = {
 			factor = 0
 			OR = {
 				over_artifice_capacity = yes
-				NOT = {
-					any_owned_province = {
-						has_building = automatory
-					}
-				}
+				NOT = {	automatory = 1 }
 			}
 		}
 	}
@@ -17328,11 +17273,7 @@ artifice_invention_behavioral_chip = {
 			factor = 0
 			OR = {
 				over_artifice_capacity = yes
-				NOT = {
-					any_owned_province = {
-						has_building = automatory
-					}
-				}
+				NOT = {	automatory = 1 }
 			}
 		}
 	}
@@ -17543,11 +17484,7 @@ artifice_invention_auto_scribes = {
 			factor = 0
 			OR = {
 				over_artifice_capacity = yes
-				NOT = {
-					any_owned_province = {
-						has_building = automatory
-					}
-				}
+				NOT = {	automatory = 1 }
 			}
 		}
 	}
@@ -17956,10 +17893,7 @@ artifice_invention_titano_weed = {
 		factor = 1
 		modifier = {
 			factor = 30
-			num_of_owned_provinces_with = {
-				value = 12
-				has_port = yes
-			}
+			num_of_total_ports = 12
 		}
 		modifier = {
 			factor = 0
@@ -18880,15 +18814,19 @@ artifice_invention_head_long_range = {
 		hidden_effect = {
 			set_country_flag = artifice_has_head_selected
 		}
-		artifice_cost_of_changing_parts = yes
+		
 	}
 
 	on_revoked = {
-		
+		hidden_effect = {
+			clr_country_flag = artifice_has_head_selected
+		}
 	}
 
 	on_invalid = {
-		
+		hidden_effect = {
+			clr_country_flag = artifice_has_head_selected
+		}
 	}
 
 	penalties = { }
@@ -18931,15 +18869,19 @@ artifice_invention_head_war_craved = {
 		hidden_effect = {
 			set_country_flag = artifice_has_head_selected
 		}
-		artifice_cost_of_changing_parts = yes
+		
 	}
 
 	on_revoked = {
-		
+		hidden_effect = {
+			clr_country_flag = artifice_has_head_selected
+		}
 	}
 
 	on_invalid = {
-		
+		hidden_effect = {
+			clr_country_flag = artifice_has_head_selected
+		}
 	}
 
 	penalties = { }
@@ -18982,15 +18924,19 @@ artifice_invention_head_human_like = {
 		hidden_effect = {
 			set_country_flag = artifice_has_head_selected
 		}
-		artifice_cost_of_changing_parts = yes
+		
 	}
 
 	on_revoked = {
-		
+		hidden_effect = {
+			clr_country_flag = artifice_has_head_selected
+		}
 	}
 
 	on_invalid = {
-		
+		hidden_effect = {
+			clr_country_flag = artifice_has_head_selected
+		}
 	}
 
 	penalties = { }
@@ -19033,15 +18979,19 @@ artifice_invention_head_adm_oversight = {
 		hidden_effect = {
 			set_country_flag = artifice_has_head_selected
 		}
-		artifice_cost_of_changing_parts = yes
+		
 	}
 
 	on_revoked = {
-		
+		hidden_effect = {
+			clr_country_flag = artifice_has_head_selected
+		}
 	}
 
 	on_invalid = {
-		
+		hidden_effect = {
+			clr_country_flag = artifice_has_head_selected
+		}
 	}
 
 	penalties = { }
@@ -19086,7 +19036,7 @@ artifice_invention_torso_self_repair = {
 			set_country_flag = artifice_has_torso_selected
 		}
 		custom_tooltip = artifice_invention_torso_self_repair.tt
-		artifice_cost_of_changing_parts = yes
+		
 	}
 
 	on_revoked = {
@@ -19137,15 +19087,19 @@ artifice_invention_torso_war_craved = {
 		hidden_effect = {
 			set_country_flag = artifice_has_torso_selected
 		}
-		artifice_cost_of_changing_parts = yes
+		
 	}
 
 	on_revoked = {
-		
+		hidden_effect = {
+			clr_country_flag = artifice_has_head_selected
+		}
 	}
 
 	on_invalid = {
-		
+		hidden_effect = {
+			clr_country_flag = artifice_has_head_selected
+		}
 	}
 
 	penalties = { }
@@ -19188,15 +19142,19 @@ artifice_invention_torso_container_part = {
 		hidden_effect = {
 			set_country_flag = artifice_has_torso_selected
 		}
-		artifice_cost_of_changing_parts = yes
+		
 	}
 
 	on_revoked = {
-		
+		hidden_effect = {
+			clr_country_flag = artifice_has_head_selected
+		}
 	}
 
 	on_invalid = {
-		
+		hidden_effect = {
+			clr_country_flag = artifice_has_head_selected
+		}
 	}
 
 	penalties = { }
@@ -19239,15 +19197,19 @@ artifice_invention_torso_war_machine = {
 		hidden_effect = {
 			set_country_flag = artifice_has_torso_selected
 		}
-		artifice_cost_of_changing_parts = yes
+		
 	}
 
 	on_revoked = {
-		
+		hidden_effect = {
+			clr_country_flag = artifice_has_head_selected
+		}
 	}
 
 	on_invalid = {
-		
+		hidden_effect = {
+			clr_country_flag = artifice_has_head_selected
+		}
 	}
 
 	penalties = { }
@@ -19291,15 +19253,19 @@ artifice_invention_chassis_heavy = {
 		hidden_effect = {
 			set_country_flag = artifice_has_chassis_selected
 		}
-		artifice_cost_of_changing_parts = yes
+		
 	}
 
 	on_revoked = {
-		
+		hidden_effect = {
+			clr_country_flag = artifice_has_head_selected
+		}
 	}
 
 	on_invalid = {
-		
+		hidden_effect = {
+			clr_country_flag = artifice_has_head_selected
+		}
 	}
 
 	penalties = { }
@@ -19342,15 +19308,19 @@ artifice_invention_chassis_light = {
 		hidden_effect = {
 			set_country_flag = artifice_has_chassis_selected
 		}
-		artifice_cost_of_changing_parts = yes
+		
 	}
 
 	on_revoked = {
-		
+		hidden_effect = {
+			clr_country_flag = artifice_has_head_selected
+		}
 	}
 
 	on_invalid = {
-		
+		hidden_effect = {
+			clr_country_flag = artifice_has_head_selected
+		}
 	}
 
 	penalties = { }
@@ -19397,7 +19367,7 @@ artifice_invention_chassis_waterproof = {
 			name = mechanim_chassis_waterproof_modifier
 			duration = -1
 		}
-		artifice_cost_of_changing_parts = yes
+		
 	}
 
 	on_revoked = {
@@ -19448,15 +19418,19 @@ artifice_invention_chassis_soarer_struts = {
 		hidden_effect = {
 			set_country_flag = artifice_has_chassis_selected
 		}
-		artifice_cost_of_changing_parts = yes
+		
 	}
 
 	on_revoked = {
-		
+		hidden_effect = {
+			clr_country_flag = artifice_has_head_selected
+		}
 	}
 
 	on_invalid = {
-		
+		hidden_effect = {
+			clr_country_flag = artifice_has_head_selected
+		}
 	}
 
 	penalties = { }
@@ -19501,15 +19475,19 @@ artifice_invention_arms_dual_pair = {
 		hidden_effect = {
 			set_country_flag = artifice_has_arms_selected
 		}
-		artifice_cost_of_changing_parts = yes
+		
 	}
 
 	on_revoked = {
-		
+		hidden_effect = {
+			clr_country_flag = artifice_has_head_selected
+		}
 	}
 
 	on_invalid = {
-		
+		hidden_effect = {
+			clr_country_flag = artifice_has_head_selected
+		}
 	}
 
 	penalties = { }
@@ -19552,15 +19530,19 @@ artifice_invention_arms_stabilizer = {
 		hidden_effect = {
 			set_country_flag = artifice_has_arms_selected
 		}
-		artifice_cost_of_changing_parts = yes
+		
 	}
 
 	on_revoked = {
-		
+		hidden_effect = {
+			clr_country_flag = artifice_has_head_selected
+		}
 	}
 
 	on_invalid = {
-		
+		hidden_effect = {
+			clr_country_flag = artifice_has_head_selected
+		}
 	}
 
 	penalties = { }
@@ -19603,15 +19585,19 @@ artifice_invention_arms_construction = {
 		hidden_effect = {
 			set_country_flag = artifice_has_arms_selected
 		}
-		artifice_cost_of_changing_parts = yes
+		
 	}
 
 	on_revoked = {
-		
+		hidden_effect = {
+			clr_country_flag = artifice_has_head_selected
+		}
 	}
 
 	on_invalid = {
-		
+		hidden_effect = {
+			clr_country_flag = artifice_has_head_selected
+		}
 	}
 
 	penalties = { }
@@ -19654,15 +19640,19 @@ artifice_invention_arms_sonic_firearm = {
 		hidden_effect = {
 			set_country_flag = artifice_has_arms_selected
 		}
-		artifice_cost_of_changing_parts = yes
+		
 	}
 
 	on_revoked = {
-		
+		hidden_effect = {
+			clr_country_flag = artifice_has_head_selected
+		}
 	}
 
 	on_invalid = {
-		
+		hidden_effect = {
+			clr_country_flag = artifice_has_head_selected
+		}
 	}
 
 	penalties = { }
@@ -19706,15 +19696,19 @@ artifice_invention_legs_quadripedal = {
 		hidden_effect = {
 			set_country_flag = artifice_has_legs_selected
 		}
-		artifice_cost_of_changing_parts = yes
+		
 	}
 
 	on_revoked = {
-		
+		hidden_effect = {
+			clr_country_flag = artifice_has_head_selected
+		}
 	}
 
 	on_invalid = {
-		
+		hidden_effect = {
+			clr_country_flag = artifice_has_head_selected
+		}
 	}
 
 	penalties = { }
@@ -19757,15 +19751,19 @@ artifice_invention_legs_bipedal = {
 		hidden_effect = {
 			set_country_flag = artifice_has_legs_selected
 		}
-		artifice_cost_of_changing_parts = yes
+		
 	}
 
 	on_revoked = {
-		
+		hidden_effect = {
+			clr_country_flag = artifice_has_head_selected
+		}
 	}
 
 	on_invalid = {
-		
+		hidden_effect = {
+			clr_country_flag = artifice_has_head_selected
+		}
 	}
 
 	penalties = { }
@@ -19808,15 +19806,19 @@ artifice_invention_legs_octipedal = {
 		hidden_effect = {
 			set_country_flag = artifice_has_legs_selected
 		}
-		artifice_cost_of_changing_parts = yes
+		
 	}
 
 	on_revoked = {
-		
+		hidden_effect = {
+			clr_country_flag = artifice_has_head_selected
+		}
 	}
 
 	on_invalid = {
-		
+		hidden_effect = {
+			clr_country_flag = artifice_has_head_selected
+		}
 	}
 
 	penalties = { }
@@ -19859,15 +19861,19 @@ artifice_invention_legs_trailblazer = {
 		hidden_effect = {
 			set_country_flag = artifice_has_legs_selected
 		}
-		artifice_cost_of_changing_parts = yes
+		
 	}
 
 	on_revoked = {
-		
+		hidden_effect = {
+			clr_country_flag = artifice_has_head_selected
+		}
 	}
 
 	on_invalid = {
-		
+		hidden_effect = {
+			clr_country_flag = artifice_has_head_selected
+		}
 	}
 
 	penalties = { }
@@ -20100,7 +20106,7 @@ artifice_invention_mech_terrain_specialization = {
 			if = {
 				limit = {
 					capital_scope = {
-						has_terrain_titanoflora = yes
+						terrain_is_titanoterrain = yes
 					}
 				}
 				add_country_modifier = {
@@ -20150,7 +20156,7 @@ artifice_invention_mech_lava_cell = {
 	influence = 0 #artificer privileges must never affect influence due to the fact influence affects points
 
 	is_valid = {
-		has_country_flag = unlocked_artifice_invention_mech_terrain_specialization
+		has_country_flag = unlocked_artifice_invention_mech_lava_cell
 		has_country_modifier = mechanim_military
 	}
 

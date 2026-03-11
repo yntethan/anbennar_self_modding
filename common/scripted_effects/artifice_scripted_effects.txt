@@ -7861,9 +7861,3 @@ artifice_unlock_random_part_all_30 = { #30% to get something
 		}
 	}
 }
-artifice_cost_of_changing_parts = {
-	add_treasury = -50
-	add_adm_power = -15
-	add_dip_power = -15
-	add_mil_power = -15
-}

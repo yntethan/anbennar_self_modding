@@ -1107,7 +1107,7 @@ country_event = {
 		capital_scope = { superregion = kanolowele_superregion }
 		culture_is_kanolowele_native_country = yes
 		any_owned_province = {
-			terrain_is_not_titanoterrain = yes
+			NOT = { terrain_is_titanoterrain = yes }
 			culture_is_kanolowele_native_province = yes
 		}
 	}
@@ -1116,7 +1116,7 @@ country_event = {
 		hidden_effect = {
 			random_owned_province = {
 				limit = {
-					terrain_is_not_titanoterrain = yes
+					NOT = { terrain_is_titanoterrain = yes }
 					culture_is_kanolowele_native_province = yes
 				}
 				save_event_target_as = hinuiterrain_overgrowth_target

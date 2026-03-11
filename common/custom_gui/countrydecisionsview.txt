@@ -15674,6 +15674,10 @@ custom_button = {
 		hidden_trigger = {
 			has_country_flag = unlocked_artifice_invention_head_long_range
 		}
+		custom_trigger_tooltip = {
+			tooltip = artifice_head_switching_tt
+			has_country_flag = mechanim_waiting_for_head_event
+		}
 	}
 	effect = {
 		if = {
@@ -15686,20 +15690,12 @@ custom_button = {
 				remove_estate_privilege = artifice_invention_head_war_craved
 				remove_estate_privilege = artifice_invention_head_human_like
 				remove_estate_privilege = artifice_invention_head_adm_oversight
-				clr_country_flag = switching_to_artifice_invention_head_war_craved
-				clr_country_flag = switching_to_artifice_invention_head_human_like
-				clr_country_flag = switching_to_artifice_invention_head_adm_oversight
 				set_country_flag = switching_to_artifice_invention_head_long_range
 				set_country_flag = mechanim_waiting_for_head_event
 			}
-			if = {
-				limit = {
-					NOT = { has_country_flag = mechanim_waiting_for_head_event }
-				}
-				country_event = {
-					id = insyaa_flavour.195
-					days = 730
-				}
+			country_event = {
+				id = insyaa_flavour.195
+				days = 730
 			}
 			tooltip = {
 				set_estate_privilege = artifice_invention_head_long_range
@@ -15744,6 +15740,10 @@ custom_button = {
 		hidden_trigger = {
 			has_country_flag = unlocked_artifice_invention_head_war_craved
 		}
+		custom_trigger_tooltip = {
+			tooltip = artifice_head_switching_tt
+			has_country_flag = mechanim_waiting_for_head_event
+		}
 	}
 	effect = {
 		if = {
@@ -15756,20 +15756,12 @@ custom_button = {
 				remove_estate_privilege = artifice_invention_head_long_range
 				remove_estate_privilege = artifice_invention_head_human_like
 				remove_estate_privilege = artifice_invention_head_adm_oversight
-				clr_country_flag = switching_to_artifice_invention_head_long_range
-				clr_country_flag = switching_to_artifice_invention_head_human_like
-				clr_country_flag = switching_to_artifice_invention_head_adm_oversight
 				set_country_flag = switching_to_artifice_invention_head_war_craved
 				set_country_flag = mechanim_waiting_for_head_event
 			}
-			if = {
-				limit = {
-					NOT = { has_country_flag = mechanim_waiting_for_head_event }
-				}
-				country_event = {
-					id = insyaa_flavour.195
-					days = 730
-				}
+			country_event = {
+				id = insyaa_flavour.195
+				days = 730
 			}
 			tooltip = {
 				set_estate_privilege = artifice_invention_head_war_craved
@@ -15814,6 +15806,10 @@ custom_button = {
 		hidden_trigger = {
 			has_country_flag = unlocked_artifice_invention_head_human_like
 		}
+		custom_trigger_tooltip = {
+			tooltip = artifice_head_switching_tt
+			has_country_flag = mechanim_waiting_for_head_event
+		}
 	}
 	effect = {
 		if = {
@@ -15826,20 +15822,12 @@ custom_button = {
 				remove_estate_privilege = artifice_invention_head_long_range
 				remove_estate_privilege = artifice_invention_head_war_craved
 				remove_estate_privilege = artifice_invention_head_adm_oversight
-				clr_country_flag = switching_to_artifice_invention_head_long_range
-				clr_country_flag = switching_to_artifice_invention_head_war_craved
-				clr_country_flag = switching_to_artifice_invention_head_adm_oversight
 				set_country_flag = switching_to_artifice_invention_head_human_like
 				set_country_flag = mechanim_waiting_for_head_event
 			}
-			if = {
-				limit = {
-					NOT = { has_country_flag = mechanim_waiting_for_head_event }
-				}
-				country_event = {
-					id = insyaa_flavour.195
-					days = 730
-				}
+			country_event = {
+				id = insyaa_flavour.195
+				days = 730
 			}
 			tooltip = {
 				set_estate_privilege = artifice_invention_head_human_like
@@ -15884,6 +15872,10 @@ custom_button = {
 		hidden_trigger = {
 			has_country_flag = unlocked_artifice_invention_head_adm_oversight
 		}
+		custom_trigger_tooltip = {
+			tooltip = artifice_head_switching_tt
+			has_country_flag = mechanim_waiting_for_head_event
+		}
 	}
 	effect = {
 		if = {
@@ -15896,20 +15888,12 @@ custom_button = {
 				remove_estate_privilege = artifice_invention_head_long_range
 				remove_estate_privilege = artifice_invention_head_war_craved
 				remove_estate_privilege = artifice_invention_head_human_like
-				clr_country_flag = switching_to_artifice_invention_head_long_range
-				clr_country_flag = switching_to_artifice_invention_head_war_craved
-				clr_country_flag = switching_to_artifice_invention_head_human_like
 				set_country_flag = switching_to_artifice_invention_head_adm_oversight
 				set_country_flag = mechanim_waiting_for_head_event
 			}
-			if = {
-				limit = {
-					NOT = { has_country_flag = mechanim_waiting_for_head_event }
-				}
-				country_event = {
-					id = insyaa_flavour.195
-					days = 730
-				}
+			country_event = {
+				id = insyaa_flavour.195
+				days = 730
 			}
 			tooltip = {
 				set_estate_privilege = artifice_invention_head_adm_oversight
@@ -15945,11 +15929,15 @@ custom_button = {
 # 			always = no
 # 		}
 # 	}
-# 	trigger = {
-# 		hidden_trigger = {
-# 			always = no
-# 		}
-# 	}
+	# trigger = {
+	# 	hidden_trigger = {
+	# 		always = no
+	# 	}
+		# custom_trigger_tooltip = {
+		# 	tooltip = artifice_head_switching_tt
+		# 	has_country_flag = mechanim_waiting_for_head_event
+		# }
+	# }
 # 	effect = {
 		
 # 	}
@@ -16069,6 +16057,10 @@ custom_button = {
 		hidden_trigger = {
 			has_country_flag = unlocked_artifice_invention_torso_self_repair
 		}
+		custom_trigger_tooltip = {
+			tooltip = artifice_torso_switching_tt
+			has_country_flag = mechanim_waiting_for_torso_event
+		}
 	}
 	effect = {
 		if = {
@@ -16081,20 +16073,12 @@ custom_button = {
 				remove_estate_privilege = artifice_invention_torso_war_craved
 				remove_estate_privilege = artifice_invention_torso_container_part
 				remove_estate_privilege = artifice_invention_torso_war_machine
-				clr_country_flag = switching_to_artifice_invention_torso_war_craved
-				clr_country_flag = switching_to_artifice_invention_torso_container_part
-				clr_country_flag = switching_to_artifice_invention_torso_war_machine
 				set_country_flag = switching_to_artifice_invention_torso_self_repair
 				set_country_flag = mechanim_waiting_for_torso_event
 			}
-			if = {
-				limit = {
-					NOT = { has_country_flag = mechanim_waiting_for_torso_event }
-				}
-				country_event = {
-					id = insyaa_flavour.196
-					days = 730
-				}
+			country_event = {
+				id = insyaa_flavour.196
+				days = 730
 			}
 			tooltip = {
 				set_estate_privilege = artifice_invention_torso_self_repair
@@ -16139,6 +16123,10 @@ custom_button = {
 		hidden_trigger = {
 			has_country_flag = unlocked_artifice_invention_torso_war_craved
 		}
+		custom_trigger_tooltip = {
+			tooltip = artifice_torso_switching_tt
+			has_country_flag = mechanim_waiting_for_torso_event
+		}
 	}
 	effect = {
 		if = {
@@ -16151,20 +16139,12 @@ custom_button = {
 				remove_estate_privilege = artifice_invention_torso_self_repair
 				remove_estate_privilege = artifice_invention_torso_container_part
 				remove_estate_privilege = artifice_invention_torso_war_machine
-				clr_country_flag = switching_to_artifice_invention_torso_self_repair
-				clr_country_flag = switching_to_artifice_invention_torso_container_part
-				clr_country_flag = switching_to_artifice_invention_torso_war_machine
 				set_country_flag = switching_to_artifice_invention_torso_war_craved
 				set_country_flag = mechanim_waiting_for_torso_event
 			}
-			if = {
-				limit = {
-					NOT = { has_country_flag = mechanim_waiting_for_torso_event }
-				}
-				country_event = {
-					id = insyaa_flavour.196
-					days = 730
-				}
+			country_event = {
+				id = insyaa_flavour.196
+				days = 730
 			}
 			tooltip = {
 				set_estate_privilege = artifice_invention_torso_war_craved
@@ -16209,6 +16189,10 @@ custom_button = {
 		hidden_trigger = {
 			has_country_flag = unlocked_artifice_invention_torso_container_part
 		}
+		custom_trigger_tooltip = {
+			tooltip = artifice_torso_switching_tt
+			has_country_flag = mechanim_waiting_for_torso_event
+		}
 	}
 	effect = {
 		if = {
@@ -16221,20 +16205,12 @@ custom_button = {
 				remove_estate_privilege = artifice_invention_torso_self_repair
 				remove_estate_privilege = artifice_invention_torso_war_craved
 				remove_estate_privilege = artifice_invention_torso_war_machine
-				clr_country_flag = switching_to_artifice_invention_torso_self_repair
-				clr_country_flag = switching_to_artifice_invention_torso_war_craved
-				clr_country_flag = switching_to_artifice_invention_torso_war_machine
 				set_country_flag = switching_to_artifice_invention_torso_container_part
 				set_country_flag = mechanim_waiting_for_torso_event
 			}
-			if = {
-				limit = {
-					NOT = { has_country_flag = mechanim_waiting_for_torso_event }
-				}
-				country_event = {
-					id = insyaa_flavour.196
-					days = 730
-				}
+			country_event = {
+				id = insyaa_flavour.196
+				days = 730
 			}
 			tooltip = {
 				set_estate_privilege = artifice_invention_torso_container_part
@@ -16279,6 +16255,10 @@ custom_button = {
 		hidden_trigger = {
 			has_country_flag = unlocked_artifice_invention_torso_war_machine
 		}
+		custom_trigger_tooltip = {
+			tooltip = artifice_torso_switching_tt
+			has_country_flag = mechanim_waiting_for_torso_event
+		}
 	}
 	effect = {
 		if = {
@@ -16291,20 +16271,12 @@ custom_button = {
 				remove_estate_privilege = artifice_invention_torso_self_repair
 				remove_estate_privilege = artifice_invention_torso_war_craved
 				remove_estate_privilege = artifice_invention_torso_container_part
-				clr_country_flag = switching_to_artifice_invention_torso_self_repair
-				clr_country_flag = switching_to_artifice_invention_torso_war_craved
-				clr_country_flag = switching_to_artifice_invention_torso_container_part
 				set_country_flag = switching_to_artifice_invention_torso_war_machine
 				set_country_flag = mechanim_waiting_for_torso_event
 			}
-			if = {
-				limit = {
-					NOT = { has_country_flag = mechanim_waiting_for_torso_event }
-				}
-				country_event = {
-					id = insyaa_flavour.196
-					days = 730
-				}
+			country_event = {
+				id = insyaa_flavour.196
+				days = 730
 			}
 			tooltip = {
 				set_estate_privilege = artifice_invention_torso_war_machine
@@ -16344,6 +16316,10 @@ custom_button = {
 # 		hidden_trigger = {
 # 			always = no
 # 		}
+		# custom_trigger_tooltip = {
+		# 	tooltip = artifice_torso_switching_tt
+		# 	has_country_flag = mechanim_waiting_for_torso_event
+		# }
 # 	}
 # 	effect = {
 		
@@ -16464,6 +16440,10 @@ custom_button = {
 		hidden_trigger = {
 			has_country_flag = unlocked_artifice_invention_chassis_heavy
 		}
+		custom_trigger_tooltip = {
+			tooltip = artifice_chassis_switching_tt
+			has_country_flag = mechanim_waiting_for_chassis_event
+		}
 	}
 	effect = {
 		if = {
@@ -16476,20 +16456,12 @@ custom_button = {
 				remove_estate_privilege = artifice_invention_chassis_light
 				remove_estate_privilege = artifice_invention_chassis_waterproof
 				remove_estate_privilege = artifice_invention_chassis_soarer_struts
-				clr_country_flag = switching_to_artifice_invention_chassis_light
-				clr_country_flag = switching_to_artifice_invention_chassis_waterproof
-				clr_country_flag = switching_to_artifice_invention_chassis_soarer_struts
 				set_country_flag = switching_to_artifice_invention_chassis_heavy
 				set_country_flag = mechanim_waiting_for_chassis_event
 			}
-			if = {
-				limit = {
-					NOT = { has_country_flag = mechanim_waiting_for_chassis_event }
-				}
-				country_event = {
-					id = insyaa_flavour.197
-					days = 730
-				}
+			country_event = {
+				id = insyaa_flavour.197
+				days = 730
 			}
 			tooltip = {
 				set_estate_privilege = artifice_invention_chassis_heavy
@@ -16534,6 +16506,10 @@ custom_button = {
 		hidden_trigger = {
 			has_country_flag = unlocked_artifice_invention_chassis_light
 		}
+		custom_trigger_tooltip = {
+			tooltip = artifice_chassis_switching_tt
+			has_country_flag = mechanim_waiting_for_chassis_event
+		}
 	}
 	effect = {
 		if = {
@@ -16546,20 +16522,12 @@ custom_button = {
 				remove_estate_privilege = artifice_invention_chassis_heavy
 				remove_estate_privilege = artifice_invention_chassis_waterproof
 				remove_estate_privilege = artifice_invention_chassis_soarer_struts
-				clr_country_flag = switching_to_artifice_invention_chassis_heavy
-				clr_country_flag = switching_to_artifice_invention_chassis_waterproof
-				clr_country_flag = switching_to_artifice_invention_chassis_soarer_struts
 				set_country_flag = switching_to_artifice_invention_chassis_light
 				set_country_flag = mechanim_waiting_for_chassis_event
 			}
-			if = {
-				limit = {
-					NOT = { has_country_flag = mechanim_waiting_for_chassis_event }
-				}
-				country_event = {
-					id = insyaa_flavour.197
-					days = 730
-				}
+			country_event = {
+				id = insyaa_flavour.197
+				days = 730
 			}
 			tooltip = {
 				set_estate_privilege = artifice_invention_chassis_light
@@ -16604,6 +16572,10 @@ custom_button = {
 		hidden_trigger = {
 			has_country_flag = unlocked_artifice_invention_chassis_waterproof
 		}
+		custom_trigger_tooltip = {
+			tooltip = artifice_chassis_switching_tt
+			has_country_flag = mechanim_waiting_for_chassis_event
+		}
 	}
 	effect = {
 		if = {
@@ -16616,20 +16588,12 @@ custom_button = {
 				remove_estate_privilege = artifice_invention_chassis_heavy
 				remove_estate_privilege = artifice_invention_chassis_light
 				remove_estate_privilege = artifice_invention_chassis_soarer_struts
-				clr_country_flag = switching_to_artifice_invention_chassis_heavy
-				clr_country_flag = switching_to_artifice_invention_chassis_light
-				clr_country_flag = switching_to_artifice_invention_chassis_soarer_struts
 				set_country_flag = switching_to_artifice_invention_chassis_waterproof
 				set_country_flag = mechanim_waiting_for_chassis_event
 			}
-			if = {
-				limit = {
-					NOT = { has_country_flag = mechanim_waiting_for_chassis_event }
-				}
-				country_event = {
-					id = insyaa_flavour.197
-					days = 730
-				}
+			country_event = {
+				id = insyaa_flavour.197
+				days = 730
 			}
 			tooltip = {
 				set_estate_privilege = artifice_invention_chassis_waterproof
@@ -16674,6 +16638,10 @@ custom_button = {
 		hidden_trigger = {
 			has_country_flag = unlocked_artifice_invention_chassis_soarer_struts
 		}
+		custom_trigger_tooltip = {
+			tooltip = artifice_chassis_switching_tt
+			has_country_flag = mechanim_waiting_for_chassis_event
+		}
 	}
 	effect = {
 		if = {
@@ -16686,20 +16654,12 @@ custom_button = {
 				remove_estate_privilege = artifice_invention_chassis_heavy
 				remove_estate_privilege = artifice_invention_chassis_light
 				remove_estate_privilege = artifice_invention_chassis_waterproof
-				clr_country_flag = switching_to_artifice_invention_chassis_heavy
-				clr_country_flag = switching_to_artifice_invention_chassis_light
-				clr_country_flag = switching_to_artifice_invention_chassis_waterproof
 				set_country_flag = switching_to_artifice_invention_chassis_soarer_struts
 				set_country_flag = mechanim_waiting_for_chassis_event
 			}
-			if = {
-				limit = {
-					NOT = { has_country_flag = mechanim_waiting_for_chassis_event }
-				}
-				country_event = {
-					id = insyaa_flavour.197
-					days = 730
-				}
+			country_event = {
+				id = insyaa_flavour.197
+				days = 730
 			}
 			tooltip = {
 				set_estate_privilege = artifice_invention_chassis_soarer_struts
@@ -16739,6 +16699,10 @@ custom_button = {
 # 		hidden_trigger = {
 # 			always = no
 # 		}
+		# custom_trigger_tooltip = {
+		# 	tooltip = artifice_chassis_switching_tt
+		# 	has_country_flag = mechanim_waiting_for_chassis_event
+		# }
 # 	}
 # 	effect = {
 		
@@ -16859,6 +16823,10 @@ custom_button = {
 		hidden_trigger = {
 			has_country_flag = unlocked_artifice_invention_arms_dual_pair
 		}
+		custom_trigger_tooltip = {
+			tooltip = artifice_arms_switching_tt
+			has_country_flag = mechanim_waiting_for_arms_event
+		}
 	}
 	effect = {
 		if = {
@@ -16871,20 +16839,12 @@ custom_button = {
 				remove_estate_privilege = artifice_invention_arms_stabilizer
 				remove_estate_privilege = artifice_invention_arms_construction
 				remove_estate_privilege = artifice_invention_arms_sonic_firearm
-				clr_country_flag = switching_to_artifice_invention_arms_stabilizer
-				clr_country_flag = switching_to_artifice_invention_arms_construction
-				clr_country_flag = switching_to_artifice_invention_arms_sonic_firearm
 				set_country_flag = switching_to_artifice_invention_arms_dual_pair
 				set_country_flag = mechanim_waiting_for_arms_event
 			}
-			if = {
-				limit = {
-					NOT = { has_country_flag = mechanim_waiting_for_arms_event }
-				}
-				country_event = {
-					id = insyaa_flavour.198
-					days = 730
-				}
+			country_event = {
+				id = insyaa_flavour.198
+				days = 730
 			}
 			tooltip = {
 				set_estate_privilege = artifice_invention_arms_dual_pair
@@ -16929,6 +16889,10 @@ custom_button = {
 		hidden_trigger = {
 			has_country_flag = unlocked_artifice_invention_arms_stabilizer
 		}
+		custom_trigger_tooltip = {
+			tooltip = artifice_arms_switching_tt
+			has_country_flag = mechanim_waiting_for_arms_event
+		}
 	}
 	effect = {
 		if = {
@@ -16941,20 +16905,12 @@ custom_button = {
 				remove_estate_privilege = artifice_invention_arms_dual_pair
 				remove_estate_privilege = artifice_invention_arms_construction
 				remove_estate_privilege = artifice_invention_arms_sonic_firearm
-				clr_country_flag = switching_to_artifice_invention_arms_dual_pair
-				clr_country_flag = switching_to_artifice_invention_arms_construction
-				clr_country_flag = switching_to_artifice_invention_arms_sonic_firearm
 				set_country_flag = switching_to_artifice_invention_arms_stabilizer
 				set_country_flag = mechanim_waiting_for_arms_event
 			}
-			if = {
-				limit = {
-					NOT = { has_country_flag = mechanim_waiting_for_arms_event }
-				}
-				country_event = {
-					id = insyaa_flavour.198
-					days = 730
-				}
+			country_event = {
+				id = insyaa_flavour.198
+				days = 730
 			}
 			tooltip = {
 				set_estate_privilege = artifice_invention_arms_stabilizer
@@ -16999,6 +16955,10 @@ custom_button = {
 		hidden_trigger = {
 			has_country_flag = unlocked_artifice_invention_arms_construction
 		}
+		custom_trigger_tooltip = {
+			tooltip = artifice_arms_switching_tt
+			has_country_flag = mechanim_waiting_for_arms_event
+		}
 	}
 	effect = {
 		if = {
@@ -17011,20 +16971,12 @@ custom_button = {
 				remove_estate_privilege = artifice_invention_arms_dual_pair
 				remove_estate_privilege = artifice_invention_arms_stabilizer
 				remove_estate_privilege = artifice_invention_arms_sonic_firearm
-				clr_country_flag = switching_to_artifice_invention_arms_dual_pair
-				clr_country_flag = switching_to_artifice_invention_arms_stabilizer
-				clr_country_flag = switching_to_artifice_invention_arms_sonic_firearm
 				set_country_flag = switching_to_artifice_invention_arms_construction
 				set_country_flag = mechanim_waiting_for_arms_event
 			}
-			if = {
-				limit = {
-					NOT = { has_country_flag = mechanim_waiting_for_arms_event }
-				}
-				country_event = {
-					id = insyaa_flavour.198
-					days = 730
-				}
+			country_event = {
+				id = insyaa_flavour.198
+				days = 730
 			}
 			tooltip = {
 				set_estate_privilege = artifice_invention_arms_construction
@@ -17069,6 +17021,10 @@ custom_button = {
 		hidden_trigger = {
 			has_country_flag = unlocked_artifice_invention_arms_sonic_firearm
 		}
+		custom_trigger_tooltip = {
+			tooltip = artifice_arms_switching_tt
+			has_country_flag = mechanim_waiting_for_arms_event
+		}
 	}
 	effect = {
 		if = {
@@ -17081,29 +17037,18 @@ custom_button = {
 				remove_estate_privilege = artifice_invention_arms_dual_pair
 				remove_estate_privilege = artifice_invention_arms_stabilizer
 				remove_estate_privilege = artifice_invention_arms_construction
-				clr_country_flag = switching_to_artifice_invention_arms_dual_pair
-				clr_country_flag = switching_to_artifice_invention_arms_stabilizer
-				clr_country_flag = switching_to_artifice_invention_arms_construction
 				set_country_flag = switching_to_artifice_invention_arms_sonic_firearm
 				set_country_flag = mechanim_waiting_for_arms_event
 			}
-			if = {
-				limit = {
-					NOT = { has_country_flag = mechanim_waiting_for_arms_event }
-				}
-				country_event = {
-					id = insyaa_flavour.198
-					days = 730
-				}
+			country_event = {
+				id = insyaa_flavour.198
+				days = 730
 			}
 			tooltip = {
 				set_estate_privilege = artifice_invention_arms_sonic_firearm
 			}
 		}
-		else_if = {
-			limit = {
-				has_estate_privilege = artifice_invention_arms_sonic_firearm
-			}
+		else = {
 			remove_estate_privilege = artifice_invention_arms_sonic_firearm
 		}
 	}
@@ -17134,6 +17079,10 @@ custom_button = {
 # 		hidden_trigger = {
 # 			always = no
 # 		}
+		# custom_trigger_tooltip = {
+		# 	tooltip = artifice_arms_switching_tt
+		# 	has_country_flag = mechanim_waiting_for_arms_event
+		# }
 # 	}
 # 	effect = {
 		
@@ -17254,6 +17203,10 @@ custom_button = {
 		hidden_trigger = {
 			has_country_flag = unlocked_artifice_invention_legs_quadripedal
 		}
+		custom_trigger_tooltip = {
+			tooltip = artifice_legs_switching_tt
+			has_country_flag = mechanim_waiting_for_legs_event
+		}
 	}
 	effect = {
 		if = {
@@ -17266,29 +17219,18 @@ custom_button = {
 				remove_estate_privilege = artifice_invention_legs_bipedal
 				remove_estate_privilege = artifice_invention_legs_octipedal
 				remove_estate_privilege = artifice_invention_legs_trailblazer
-				clr_country_flag = switching_to_artifice_invention_legs_bipedal
-				clr_country_flag = switching_to_artifice_invention_legs_octipedal
-				clr_country_flag = switching_to_artifice_invention_legs_trailblazer
 				set_country_flag = switching_to_artifice_invention_legs_quadripedal
 				set_country_flag = mechanim_waiting_for_legs_event
 			}
-			if = {
-				limit = {
-					NOT = { has_country_flag = mechanim_waiting_for_legs_event }
-				}
-				country_event = {
-					id = insyaa_flavour.199
-					days = 730
-				}
+			country_event = {
+				id = insyaa_flavour.199
+				days = 730
 			}
 			tooltip = {
 				set_estate_privilege = artifice_invention_legs_quadripedal
 			}
 		}
-		else_if = {
-			limit = {
-				has_estate_privilege = artifice_invention_legs_quadripedal
-			}
+		else = {
 			remove_estate_privilege = artifice_invention_legs_quadripedal
 		}
 	}
@@ -17324,6 +17266,10 @@ custom_button = {
 		hidden_trigger = {
 			has_country_flag = unlocked_artifice_invention_legs_bipedal
 		}
+		custom_trigger_tooltip = {
+			tooltip = artifice_legs_switching_tt
+			NOT = { has_country_flag = mechanim_waiting_for_legs_event }
+		}
 	}
 	effect = {
 		if = {
@@ -17336,29 +17282,18 @@ custom_button = {
 				remove_estate_privilege = artifice_invention_legs_quadripedal
 				remove_estate_privilege = artifice_invention_legs_octipedal
 				remove_estate_privilege = artifice_invention_legs_trailblazer
-				clr_country_flag = switching_to_artifice_invention_legs_quadripedal
-				clr_country_flag = switching_to_artifice_invention_legs_octipedal
-				clr_country_flag = switching_to_artifice_invention_legs_trailblazer
 				set_country_flag = switching_to_artifice_invention_legs_bipedal
 				set_country_flag = mechanim_waiting_for_legs_event
 			}
-			if = {
-				limit = {
-					NOT = { has_country_flag = mechanim_waiting_for_legs_event }
-				}
-				country_event = {
-					id = insyaa_flavour.199
-					days = 730
-				}
+			country_event = {
+				id = insyaa_flavour.199
+				days = 730
 			}
 			tooltip = {
 				set_estate_privilege = artifice_invention_legs_bipedal
 			}
 		}
-		else_if = {
-			limit = {
-				has_estate_privilege = artifice_invention_legs_bipedal
-			}
+		else = {
 			remove_estate_privilege = artifice_invention_legs_bipedal
 		}
 	}
@@ -17395,6 +17330,10 @@ custom_button = {
 		hidden_trigger = {
 			has_country_flag = unlocked_artifice_invention_legs_octipedal
 		}
+		custom_trigger_tooltip = {
+			tooltip = artifice_legs_switching_tt
+			NOT = { has_country_flag = mechanim_waiting_for_legs_event }
+		}
 	}
 	effect = {
 		if = {
@@ -17407,29 +17346,18 @@ custom_button = {
 				remove_estate_privilege = artifice_invention_legs_quadripedal
 				remove_estate_privilege = artifice_invention_legs_bipedal
 				remove_estate_privilege = artifice_invention_legs_trailblazer
-				clr_country_flag = switching_to_artifice_invention_legs_quadripedal
-				clr_country_flag = switching_to_artifice_invention_legs_bipedal
-				clr_country_flag = switching_to_artifice_invention_legs_trailblazer
 				set_country_flag = switching_to_artifice_invention_legs_octipedal
 				set_country_flag = mechanim_waiting_for_legs_event
 			}
-			if = {
-				limit = {
-					NOT = { has_country_flag = mechanim_waiting_for_legs_event }
-				}
-				country_event = {
-					id = insyaa_flavour.199
-					days = 730
-				}
+			country_event = {
+				id = insyaa_flavour.199
+				days = 730
 			}
 			tooltip = {
 				set_estate_privilege = artifice_invention_legs_octipedal
 			}
 		}
-		else_if = {
-			limit = {
-				has_estate_privilege = artifice_invention_legs_octipedal
-			}
+		else = {
 			remove_estate_privilege = artifice_invention_legs_octipedal
 		}
 	}
@@ -17466,6 +17394,10 @@ custom_button = {
 		hidden_trigger = {
 			has_country_flag = unlocked_artifice_invention_legs_trailblazer
 		}
+		custom_trigger_tooltip = {
+			tooltip = artifice_legs_switching_tt
+			has_country_flag = mechanim_waiting_for_legs_event
+		}
 	}
 	effect = {
 		if = {
@@ -17478,29 +17410,18 @@ custom_button = {
 				remove_estate_privilege = artifice_invention_legs_quadripedal
 				remove_estate_privilege = artifice_invention_legs_bipedal
 				remove_estate_privilege = artifice_invention_legs_octipedal
-				clr_country_flag = switching_to_artifice_invention_legs_quadripedal
-				clr_country_flag = switching_to_artifice_invention_legs_bipedal
-				clr_country_flag = switching_to_artifice_invention_legs_octipedal
 				set_country_flag = switching_to_artifice_invention_legs_trailblazer
 				set_country_flag = mechanim_waiting_for_legs_event
 			}
-			if = {
-				limit = {
-					NOT = { has_country_flag = mechanim_waiting_for_legs_event }
-				}
-				country_event = {
-					id = insyaa_flavour.199
-					days = 730
-				}
+			country_event = {
+				id = insyaa_flavour.199
+				days = 730
 			}
 			tooltip = {
 				set_estate_privilege = artifice_invention_legs_trailblazer
 			}
 		}
-		else_if = {
-			limit = {
-				has_estate_privilege = artifice_invention_legs_trailblazer
-			}
+		else = {
 			remove_estate_privilege = artifice_invention_legs_trailblazer
 		}
 	}
@@ -17531,6 +17452,10 @@ custom_button = {
 # 		hidden_trigger = {
 # 			always = no
 # 		}
+		# custom_trigger_tooltip = {
+		# 	tooltip = artifice_legs_switching_tt
+		# 	has_country_flag = mechanim_waiting_for_legs_event
+		# }
 # 	}
 # 	effect = {
 		

@@ -2643,7 +2643,7 @@ defined_text = {
 	}
 }
 defined_text = {
-	name = Root.automatory_event_option_a
+	name = automatory_event_option_a
 	random = no
 	text = {
 		localisation_key = insyaa_flavour.50.aa
@@ -2653,6 +2653,176 @@ defined_text = {
 	}
 	text = {
 		localisation_key = insyaa_flavour.50.ab
+		trigger = {
+			always = yes
+		}
+	}
+}
+defined_text = {
+	name = head_switching_part
+	random = no
+	text = {
+		localisation_key = artifice_invention_head_long_range
+		trigger = {
+			has_country_flag = switching_to_artifice_invention_head_long_range
+		}
+	}
+	text = {
+		localisation_key = artifice_invention_head_war_craved
+		trigger = {
+			has_country_flag = switching_to_artifice_invention_head_war_craved
+		}
+	}
+	text = {
+		localisation_key = artifice_invention_head_human_like
+		trigger = {
+			has_country_flag = switching_to_artifice_invention_head_human_like
+		}
+	}
+	text = {
+		localisation_key = artifice_invention_head_adm_oversight
+		trigger = {
+			has_country_flag = switching_to_artifice_invention_head_adm_oversight
+		}
+	}
+	text = {
+		localisation_key = artifice_head_switching_empty_tt
+		trigger = {
+			always = yes
+		}
+	}
+}
+defined_text = {
+	name = torso_switching_part
+	random = no
+	text = {
+		localisation_key = artifice_invention_torso_war_craved
+		trigger = {
+			has_country_flag = switching_to_artifice_invention_torso_war_craved
+		}
+	}
+	text = {
+		localisation_key = artifice_invention_torso_container_part
+		trigger = {
+			has_country_flag = switching_to_artifice_invention_torso_container_part
+		}
+	}
+	text = {
+		localisation_key = artifice_invention_torso_war_machine
+		trigger = {
+			has_country_flag = switching_to_artifice_invention_torso_war_machine
+		}
+	}
+	text = {
+		localisation_key = artifice_invention_torso_self_repair
+		trigger = {
+			has_country_flag = switching_to_artifice_invention_torso_self_repair
+		}
+	}
+	text = {
+		localisation_key = artifice_torso_switching_empty_tt
+		trigger = {
+			always = yes
+		}
+	}
+}
+defined_text = {
+	name = chassis_switching_part
+	random = no
+	text = {
+		localisation_key = artifice_invention_chassis_light
+		trigger = {
+			has_country_flag = switching_to_artifice_invention_chassis_light
+		}
+	}
+	text = {
+		localisation_key = artifice_invention_chassis_waterproof
+		trigger = {
+			has_country_flag = switching_to_artifice_invention_chassis_waterproof
+		}
+	}
+	text = {
+		localisation_key = artifice_invention_chassis_soarer_struts
+		trigger = {
+			has_country_flag = switching_to_artifice_invention_chassis_soarer_struts
+		}
+	}
+	text = {
+		localisation_key = artifice_invention_chassis_heavy
+		trigger = {
+			has_country_flag = switching_to_artifice_invention_chassis_heavy
+		}
+	}
+	text = {
+		localisation_key = artifice_chassis_switching_empty_tt
+		trigger = {
+			always = yes
+		}
+	}
+}
+defined_text = {
+	name = arms_switching_part
+	random = no
+	text = {
+		localisation_key = artifice_invention_arms_dual_pair
+		trigger = {
+			has_country_flag = switching_to_artifice_invention_arms_dual_pair
+		}
+	}
+	text = {
+		localisation_key = artifice_invention_arms_stabilizer
+		trigger = {
+			has_country_flag = switching_to_artifice_invention_arms_stabilizer
+		}
+	}
+	text = {
+		localisation_key = artifice_invention_arms_sonic_firearm
+		trigger = {
+			has_country_flag = switching_to_artifice_invention_arms_sonic_firearm
+		}
+	}
+	text = {
+		localisation_key = artifice_invention_arms_construction
+		trigger = {
+			has_country_flag = switching_to_artifice_invention_arms_construction
+		}
+	}
+	text = {
+		localisation_key = artifice_arms_switching_empty_tt
+		trigger = {
+			always = yes
+		}
+	}
+}
+defined_text = {
+	name = legs_switching_part
+	random = no
+	text = {
+		localisation_key = artifice_invention_legs_bipedal
+		trigger = {
+			has_country_flag = switching_to_artifice_invention_legs_bipedal
+		}
+	}
+	text = {
+		localisation_key = artifice_invention_legs_octipedal
+		trigger = {
+			has_country_flag = switching_to_artifice_invention_legs_octipedal
+		}
+	}
+	text = {
+		localisation_key = artifice_invention_legs_trailblazer
+		trigger = {
+			has_country_flag = switching_to_artifice_invention_legs_trailblazer
+		}
+	}
+	text = {
+		localisation_key = artifice_invention_head_legs_quadripedal
+		trigger = {
+			has_country_flag = switching_to_artifice_invention_legs_quadripedal
+		}
+	}
+	text = {
+		localisation_key = artifice_legs_switching_empty_tt
 		trigger = {
 			always = yes
 		}
