@@ -338,6 +338,17 @@ can_move_capital = {
 		}
 	}
 	condition = {
+		tooltip = "NO_CAPITAL_MOVE_MANGROVE"
+		potential = {
+			FROM = {
+				has_government_attribute = mangrove_republic
+			}
+		}
+		allow = {
+			always = no
+		}
+	}
+	condition = {
 		tooltip = "NO_CAPITAL_MOVE_MARANAKAVI" #wow i really don't like my tags moving their capitals huh
 		potential = {
 			FROM = { tag = L40 }
