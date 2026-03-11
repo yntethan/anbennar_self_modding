@@ -19567,6 +19567,24 @@ on_reform_enacted = {
 		}
 		remove_centaur_nomadism = yes
 	}
+
+	#Kooras share reform progress
+	if = {
+		limit = {
+			has_country_flag = kooras_share_reformprogress_G43
+		}
+		U29 = {
+			add_government_reform = 25
+		}
+	}
+	if = {
+		limit = {
+			has_country_flag = kooras_share_reformprogress_U29
+		}
+		G43 = {
+			add_government_reform = 25
+		}
+	}
 }
 
 on_reform_changed = {

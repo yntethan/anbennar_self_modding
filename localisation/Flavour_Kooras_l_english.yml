@@ -131,6 +131,34 @@
  kooras_events.17.d:0 "TODO"
  kooras_events.17.a:0 "TODO"
 
+ kooras_events.18.t:0 "Our Roots"
+ kooras_events.18.d:0 "TODO"
+ kooras_events.18.a:0 "TODO"
+
+ kooras_events.19.t:0 "Age of Wonders"
+ kooras_events.19.d:0 "TODO"
+ kooras_events.19.a:0 "TODO"
+
+ kooras_events.20.t:0 "TODO Kaiinpi final event"
+ kooras_events.20.d:0 "TODO"
+ kooras_events.20.a:0 "TODO"
+
+ kooras_events.21.t:0 "Braving the Deep Tide"
+ kooras_events.21.d:0 "TODO"
+ kooras_events.21.a:0 "TODO"
+
+ kooras_events.23.t:0 "Limits of Our Power"
+ kooras_events.23.d:0 "TODO"
+ kooras_events.23.a:0 "TODO"
+
+ kooras_events.24.t:0 "TODO Kaiinpi magic event"
+ kooras_events.24.d:0 "TODO"
+ kooras_events.24.a:0 "TODO"
+
+ kooras_events.25.t:0 "TODO Leptone magic event"
+ kooras_events.25.d:0 "TODO"
+ kooras_events.25.a:0 "TODO"
+
  #Decisions
 
  kooras_settle_across_the_waterworld_title:0 "Settle Across the Waterwold"
@@ -160,6 +188,7 @@
  kooras_kaiinpi_pastoralism_other:0 "Kaiinpi Pastoralism"
  kooras_army_of_all_kooras_modifier:0 "Army of All Kooras"
  kooras_great_herd:0 "Great Herd"
+ kooras_kaiinpi_buff:0 "TODO Kaiinpi Buff"
 
  #Goverment Reforms
 
@@ -193,6 +222,9 @@
  kooras_custom_mission_effect_three:0 "[Root.GetKoorasCustomMissionEffectThree]"
  kooras_custom_mission_trigger_four:0 "[Root.GetKoorasCustomMissionTriggerFour]"
  kooras_custom_mission_effect_four:0 "[Root.GetKoorasCustomMissionEffectFour]"
+ kooras_share_reformprogress_tt:0 "Whenever §YHaraf§! or §YKaiinpi§! takes a new government reform, the other country will gain §G25§! reform progress."
+ kooras_court_mage_upgrade_1_tt:0 "Employed §YCourt Mages§! will now grant §G-1%§! Technology Cost per level."
+ kooras_court_mage_upgrade_2_tt:0 "Employed §YCourt Mages§! will now grant §G-2%§! Technology Cost per level."
 
  #Estate Privileges
 
@@ -207,13 +239,13 @@
  customMissionDescOneU29:0 "TODO Kaiinpi Desc"
  customMissionDescOneG44:0 "TODO Leptone Desc"
  customMissionTitleTwoG03:0 "See Into Our Past"
- customMissionTitleTwoU29:0 "Harafic Connection"
+ customMissionTitleTwoU29:0 "War- and Worksongs"
  customMissionTitleTwoG44:0 "Power of the Wave"
  customMissionDescTwoG03:0 "TODO Kooras Desc"
  customMissionDescTwoU29:0 "TODO Kaiinpi Desc"
  customMissionDescTwoG44:0 "TODO Leptone Desc"
  customMissionTitleThreeG03:0 "Where Kseldos Bled"
- customMissionTitleThreeU29:0 "War- and Worksongs"
+ customMissionTitleThreeU29:0 "Harafic Connections"
  customMissionTitleThreeG44:0 "Blood of Our God"
  customMissionDescThreeG03:0 "TODO Kooras Desc"
  customMissionDescThreeU29:0 "TODO Kaiinpi Desc"

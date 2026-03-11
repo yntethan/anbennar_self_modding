@@ -2963,6 +2963,16 @@ court_mage = {
 		trigger = { owner = { has_country_flag = badakhan_amriel_arrived } }
 		modifier = { monthly_badakhan_orcish_soul_struggle = 0.02 }
 	}
+
+	skill_scaled_modifier = {
+		trigger = { owner = { has_country_flag = kooras_court_mage_upgrade_1 } }
+		modifier = { technology_cost = -0.01 }
+	}
+
+	skill_scaled_modifier = {
+		trigger = { owner = { has_country_flag = kooras_court_mage_upgrade_2 } }
+		modifier = { technology_cost = -0.02 }
+	}
 	
 	chance = {
 		factor = 1

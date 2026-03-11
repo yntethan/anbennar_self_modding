@@ -41728,3 +41728,7 @@ kooras_army_of_all_kooras_modifier = {
 kooras_great_herd = {
 	trade_goods_size_modifier = 0.2
 }
+kooras_kaiinpi_buff = {
+	build_cost = -0.2
+	add_tribal_land_cost = -0.2
+}

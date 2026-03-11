@@ -499,5 +499,287 @@ country_event = {
 		}
 		add_manpower = -0.5
 		add_treasury = 100
+		define_advisor = {
+   			type = court_mage
+    		skill = 1
+			cost_modifier = 0.5
+		}
+	}
+}
+
+country_event = {
+	id = kooras_events.18 #Our Roots
+	title = kooras_events.18.t
+	desc = kooras_events.18.d
+	picture = SCOTTISH_MERCENARIES_eventPicture
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = kooras_events.18.a
+		force_remove_rival = G43
+		add_historical = G43
+		create_alliance = G43
+		set_country_flag = kooras_share_reformprogress_U29
+		G43 = {
+			set_country_flag = kooras_share_reformprogress_G43
+		}
+		custom_tooltip = kooras_share_reformprogress_tt
+	}
+}
+
+country_event = {
+	id = kooras_events.19 #Age of Wonders
+	title = kooras_events.19.t
+	desc = kooras_events.19.d
+	picture = SCOTTISH_MERCENARIES_eventPicture
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = kooras_events.19.a
+		add_government_reform = 50
+		G44 = {
+			reverse_add_casus_belli = {
+				type = cb_vassalize_mission
+				months = 240
+			}
+		}
+		U29 = {
+			reverse_add_casus_belli = {
+				type = cb_vassalize_mission
+				months = 240
+			}
+		}
+	}
+}
+
+country_event = {
+	id = kooras_events.20 #TODO Kaiinpi end event
+	title = kooras_events.20.t
+	desc = kooras_events.20.d
+	picture = SCOTTISH_MERCENARIES_eventPicture
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = kooras_events.20.a
+		random_province = {
+			limit = {
+				tribal_land_of = ROOT
+				has_terrain = jungle
+				NOT = {
+					has_province_flag = kooras_plant_trade_good_already_checked
+					trade_goods = cocoa
+					trade_goods = sugar
+					trade_goods = coffee
+				}
+			}
+			province_event = {
+				id = kooras_events.22
+			}
+			set_province_flag = kooras_plant_trade_good_already_check
+		}
+		random_province = {
+			limit = {
+				tribal_land_of = ROOT
+				has_terrain = jungle
+				NOT = {
+					has_province_flag = kooras_plant_trade_good_already_checked
+					trade_goods = cocoa
+					trade_goods = sugar
+					trade_goods = coffee
+				}
+			}
+			province_event = {
+				id = kooras_events.22
+			}
+			set_province_flag = kooras_plant_trade_good_already_check
+		}
+		random_province = {
+			limit = {
+				tribal_land_of = ROOT
+				has_terrain = jungle
+				NOT = {
+					has_province_flag = kooras_plant_trade_good_already_checked
+					trade_goods = cocoa
+					trade_goods = sugar
+					trade_goods = coffee
+				}
+			}
+			province_event = {
+				id = kooras_events.22
+			}
+			set_province_flag = kooras_plant_trade_good_already_check
+		}
+		random_province = {
+			limit = {
+				tribal_land_of = ROOT
+				has_terrain = jungle
+				NOT = {
+					has_province_flag = kooras_plant_trade_good_already_checked
+					trade_goods = cocoa
+					trade_goods = sugar
+					trade_goods = coffee
+				}
+			}
+			province_event = {
+				id = kooras_events.22
+			}
+			set_province_flag = kooras_plant_trade_good_already_check
+		}
+		G44 = {
+			reverse_add_casus_belli = {
+				type = cb_vassalize_mission
+				months = 240
+			}
+		}
+		G03 = {
+			reverse_add_casus_belli = {
+				type = cb_vassalize_mission
+				months = 240
+			}
+		}
+	}
+}
+
+country_event = {
+	id = kooras_events.21 #Braving the Deep Tide
+	title = kooras_events.21.t
+	desc = kooras_events.21.d
+	picture = SCOTTISH_MERCENARIES_eventPicture
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = kooras_events.21.a
+		G03 = {
+			reverse_add_casus_belli = {
+				type = cb_vassalize_mission
+				months = 240
+			}
+		}
+		U29 = {
+			reverse_add_casus_belli = {
+				type = cb_vassalize_mission
+				months = 240
+			}
+		}
+	}
+}
+
+province_event = {
+	id = kooras_events.22 #Kaiinpi trade goods randomization
+	title = kooras_events.22.t
+	desc = kooras_events.22.d
+	picture = SCOTTISH_MERCENARIES_eventPicture
+
+	is_triggered_only = yes
+	hidden = yes
+
+	option = {
+		name = kooras_events.8.a
+		ai_chance = {
+			factor = 40
+		}
+		change_trade_goods = cocoa
+	}
+
+	option = {
+		name = kooras_events.8.b
+		ai_chance = { 
+			factor = 30
+		}
+		change_trade_goods = sugar
+	}
+
+	option = {
+		name = kooras_events.8.b
+		ai_chance = { 
+			factor = 30
+		}
+		change_trade_goods = coffee
+	}
+}
+
+country_event = {
+	id = kooras_events.23 #Limits of Our Power
+	title = kooras_events.23.t
+	desc = kooras_events.23.d
+	picture = SCOTTISH_MERCENARIES_eventPicture
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = kooras_events.23.a
+		set_country_flag = kooras_court_mage_upgrade_1
+		custom_tooltip = kooras_court_mage_upgrade_1_tt
+		add_treasury = -50
+		if = {
+			limit = {
+				NOT = {
+					advisor = court_mage
+				}
+			}
+			add_adm_power = -50
+		}
+	}
+}
+
+country_event = {
+	id = kooras_events.23 #Braving the Deep Tide
+	title = kooras_events.23.t
+	desc = kooras_events.23.d
+	picture = SCOTTISH_MERCENARIES_eventPicture
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = kooras_events.23.a
+		set_country_flag = kooras_court_mage_upgrade_1
+		custom_tooltip = kooras_court_mage_upgrade_1_tt
+		add_country_modifier = {
+			name = kooras_kaiinpi_buff
+			duration = 7300
+		}
+		if = {
+			limit = {
+				NOT = {
+					advisor = court_mage
+				}
+			}
+			add_mil_power = -50
+		}
+	}
+}
+
+country_event = {
+	id = kooras_events.23 #Braving the Deep Tide
+	title = kooras_events.23.t
+	desc = kooras_events.23.d
+	picture = SCOTTISH_MERCENARIES_eventPicture
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = kooras_events.23.a
+		set_country_flag = kooras_court_mage_upgrade_1
+		custom_tooltip = kooras_court_mage_upgrade_1_tt
+		add_prestige = -10
+		if = {
+			limit = {
+				NOT = {
+					advisor = court_mage
+				}
+			}
+			add_dip_power = -50
+		}
 	}
 }
