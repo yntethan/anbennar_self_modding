@@ -408,9 +408,6 @@ kooras_2 = {
 						tag = G44
 					}
 				}
-				the_tokal_area = {
-					change_tribal_land = ROOT
-				}
 				mikidaxepi_area = {
 					change_tribal_land = ROOT
 				}
@@ -470,6 +467,9 @@ kooras_2 = {
 					}
 				}
 				num_of_admirals = 1
+				1560 = {
+
+				}
 			}
 		}
 

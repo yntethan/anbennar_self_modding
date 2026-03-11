@@ -225,6 +225,7 @@
  kooras_share_reformprogress_tt:0 "Whenever §YHaraf§! or §YKaiinpi§! takes a new government reform, the other country will gain §G25§! reform progress."
  kooras_court_mage_upgrade_1_tt:0 "Employed §YCourt Mages§! will now grant §G-1%§! Technology Cost per level."
  kooras_court_mage_upgrade_2_tt:0 "Employed §YCourt Mages§! will now grant §G-2%§! Technology Cost per level."
+ kooras_kaiinpi_trade_good_change_tt:0 "Up to §Y4§! jungle provinces in our tribal land will switch their trade goods: §G40%§! chance of §YCacao§!, §G30%§! chance of §YSugar§! and §G30%§! chance of §YCoffe§!."
 
  #Estate Privileges
 
