@@ -1165,7 +1165,7 @@ kooras_3 = {
 					}
 				}
 				country_event = {
-					id = kooras_events.27
+					id = kooras_events.28
 				}
 			}
 			else_if = {
@@ -1195,12 +1195,12 @@ kooras_3 = {
 					}
 				}
 				country_event = {
-					id = kooras_events.28
+					id = kooras_events.29
 				}
 			}
 			else = {
 				country_event = {
-					id = kooras_events.27
+					id = kooras_events.28
 				}
 			}
 			if = {
@@ -1265,8 +1265,8 @@ kooras_3 = {
 			high_tolerance_kobold_race_trigger = yes
 			high_tolerance_goblin_race_trigger = yes
 			tag = U28
-			NOT = {
-				any_known_country = {
+			all_known_country = {
+				NOT = {
 					tech_difference = 2
 				}
 			}

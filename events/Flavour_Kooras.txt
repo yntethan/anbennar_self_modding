@@ -816,15 +816,15 @@ country_event = {
 		force_remove_rival = H30
 		force_remove_rival = H31
 		force_remove_rival = H32
-		add_opinion = {
+		reverse_add_opinion = {
 			who = H30
 			modifier = kooras_happy_smallfolk
 		}
-		add_opinion = {
+		reverse_add_opinion = {
 			who = H31
 			modifier = kooras_happy_smallfolk
 		}
-		add_opinion = {
+		reverse_add_opinion = {
 			who = H32
 			modifier = kooras_happy_smallfolk
 		}
