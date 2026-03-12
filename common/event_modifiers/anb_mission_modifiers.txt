@@ -41732,11 +41732,11 @@ zerat_avenging_the_catastrophe = {
 }
 
 zerat_the_northern_bulwark = {
-	defensiveness = 0.2
+	local_defensiveness = 0.2
 }
 
 zerat_shield_of_taneyas = {
-	defensiveness = 0.25
+	local_defensiveness = 0.25
 }
 
 zerat_push_out_the_ashana = {
@@ -41962,6 +41962,6 @@ zerat_the_final_arbiter_mod = {
 	discipline = 0.05
 }
 
-anzara_zerat_button_cd = {}
-anzara_karassk_button_cd = {}
-anzara_shalazar_button_cd = {}
+zerat_anzara_zerat_button_cd = {}
+zerat_anzara_karassk_button_cd = {}
+zerat_anzara_shalazar_button_cd = {}

@@ -2243,7 +2243,7 @@ custom_button = {
 		custom_trigger_tooltip = {
 			tooltip = zerat_button_10_cd_tt
 			NOT = {
-				has_country_modifier = anzara_zerat_button_cd
+				has_country_modifier = zerat_anzara_zerat_button_cd
 			}
 		}
 		if = {
@@ -2279,7 +2279,7 @@ custom_button = {
 
 	effect = {
 		add_country_modifier = {
-			name = anzara_zerat_button_cd
+			name = zerat_anzara_zerat_button_cd
 			duration = 3650 #10 Years
 			hidden = yes
 		}
@@ -2407,14 +2407,14 @@ custom_button = {
 		custom_trigger_tooltip = {
 			tooltip = zerat_button_10_cd_tt
 			NOT = {
-				has_country_modifier = anzara_karassk_button_cd
+				has_country_modifier = zerat_anzara_karassk_button_cd
 			}
 		}
 	}
 
 	effect = {
 		add_country_modifier = {
-			name = anzara_karassk_button_cd
+			name = zerat_anzara_karassk_button_cd
 			duration = 3650 #10 Years
 			hidden = yes
 		}
@@ -2462,7 +2462,7 @@ custom_button = {
 			custom_trigger_tooltip = {
 				tooltip = zerat_button_10_cd_tt
 				NOT = {
-					has_country_modifier = anzara_shalazar_button_cd
+					has_country_modifier = zerat_anzara_shalazar_button_cd
 				}
 			}
 			any_owned_province = {
@@ -2476,7 +2476,7 @@ custom_button = {
 			custom_trigger_tooltip = {
 				tooltip = zerat_button_25_cd_tt
 				NOT = {
-					has_country_modifier = anzara_shalazar_button_cd
+					has_country_modifier = zerat_anzara_shalazar_button_cd
 				}
 			}
 		}
@@ -2519,7 +2519,7 @@ custom_button = {
 				change_religion = ROOT
 			}
 			add_country_modifier = {
-				name = anzara_shalazar_button_cd
+				name = zerat_anzara_shalazar_button_cd
 				duration = 3650 #10 Years
 				hidden = yes
 			}
@@ -2540,7 +2540,7 @@ custom_button = {
 				}
 			}
 			add_country_modifier = {
-				name = anzara_shalazar_button_cd
+				name = zerat_anzara_shalazar_button_cd
 				duration = 9125 #25 Years
 				hidden = yes
 			}

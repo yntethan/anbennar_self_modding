@@ -129,7 +129,7 @@ anzara_resurgence_mechanic = {
 				custom_trigger_tooltip = {
 					tooltip = zerat_button_10_cd_tt
 					NOT = {
-						has_country_modifier = anzara_zerat_button_cd
+						has_country_modifier = zerat_anzara_zerat_button_cd
 					}
 				}
 				if = {
@@ -178,7 +178,7 @@ anzara_resurgence_mechanic = {
 				custom_trigger_tooltip = {
 					tooltip = zerat_button_10_cd_tt
 					NOT = {
-						has_country_modifier = anzara_karassk_button_cd
+						has_country_modifier = zerat_anzara_karassk_button_cd
 					}
 				}
 			}
@@ -200,7 +200,7 @@ anzara_resurgence_mechanic = {
 					custom_trigger_tooltip = {
 						tooltip = zerat_button_10_cd_tt
 						NOT = {
-							has_country_modifier = anzara_shalazar_button_cd
+							has_country_modifier = zerat_anzara_shalazar_button_cd
 						}
 					}
 					any_owned_province = {
@@ -214,7 +214,7 @@ anzara_resurgence_mechanic = {
 					custom_trigger_tooltip = {
 						tooltip = zerat_button_25_cd_tt
 						NOT = {
-							has_country_modifier = anzara_shalazar_button_cd
+							has_country_modifier = zerat_anzara_shalazar_button_cd
 						}
 					}
 				}
