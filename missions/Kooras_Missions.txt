@@ -1217,9 +1217,9 @@ kooras_3 = {
 						accepted_culture = cliff_gnome
 						accepted_culture = tinker_gnome
 					}
-					add_accepted_culture = cliff_gnome
-					add_accepted_culture = cliff_gnome
 				}
+				add_accepted_culture = cliff_gnome
+				add_accepted_culture = tinker_gnome
 			}
 			else = {
 				add_dip_power = 100
@@ -1230,9 +1230,9 @@ kooras_3 = {
 						accepted_culture = bluescale_kobold
 						accepted_culture = steelscale_kobold
 					}
-					add_accepted_culture = bluescale_kobold
-					add_accepted_culture = steelscale_kobold
 				}
+				add_accepted_culture = bluescale_kobold
+				add_accepted_culture = steelscale_kobold
 			}
 			else = {
 				add_dip_power = 100
@@ -1243,9 +1243,9 @@ kooras_3 = {
 						accepted_culture = city_goblin
 						accepted_culture = soot_goblin
 					}
-					add_accepted_culture = city_goblin
-					add_accepted_culture = soot_goblin
 				}
+				add_accepted_culture = city_goblin
+				add_accepted_culture = soot_goblin
 			}
 			else = {
 				add_dip_power = 100

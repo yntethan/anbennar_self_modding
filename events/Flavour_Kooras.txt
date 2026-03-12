@@ -836,15 +836,15 @@ country_event = {
 		}
 		add_favors = {
 			who = H30
-			value = 50
+			amount = 50
 		}
 		add_favors = {
 			who = H31
-			value = 50
+			amount = 50
 		}
 		add_favors = {
 			who = H32
-			value = 50
+			amount = 50
 		}
 		set_country_flag = kooras_spread_minorities_by_pulse
 		custom_tooltip = kooras_spread_minorities_by_pulse_tt
@@ -1037,7 +1037,7 @@ province_event = {
 				add_treasury = 2
 			}
 			owner = {
-				substract_variable = {
+				subtract_variable = {
 					which = koorasDevelopmentCheck
 					value = 1
 				}
