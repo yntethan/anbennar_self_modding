@@ -342,6 +342,7 @@ estate_artificers = {
 		estate_artificers_hyti_labs
 		estate_artificers_hyti_peace
 		estate_artificers_hyti_circle
+		estate_artificers_kooras_riftbridgers
 
 		#estate_artificers_karshyr
 		#estate_artificers_karshyr_improved

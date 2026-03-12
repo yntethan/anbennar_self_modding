@@ -997,8 +997,8 @@ province_event = {
 		set_province_flag = kooras_blood_dive_trade_good_check
 		province_event = {
 			id = kooras_events.32
-			duration = 4015
-			random = 1460
+			days = 2555
+			random = 2920
 		}
 	}
 
@@ -1028,8 +1028,8 @@ province_event = {
 		set_province_flag = kooras_blood_dive_trade_good_check
 		province_event = {
 			id = kooras_events.32
-			duration = 4015
-			random = 1460
+			days = 2555
+			random = 2920
 		}
 	}
 
