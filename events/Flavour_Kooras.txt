@@ -1099,6 +1099,7 @@ country_event = {
 					}
 					NOT = {
 						has_large_gnomish_minority_trigger = yes
+						has_gnomish_majority_trigger = yes
 					}
 				}
 			}
@@ -1110,6 +1111,7 @@ country_event = {
 					}
 					NOT = {
 						has_large_gnomish_minority_trigger = yes
+						has_gnomish_majority_trigger = yes
 					}
 				}
 				add_gnomish_minority_size_effect = yes
@@ -1129,6 +1131,7 @@ country_event = {
 					has_building = workshop
 					NOT = {
 						has_large_gnomish_minority_trigger = yes
+						has_gnomish_majority_trigger = yes
 					}
 				}
 				add_gnomish_minority_size_effect = yes
@@ -1151,6 +1154,7 @@ country_event = {
 					}
 					NOT = {
 						has_large_kobold_minority_trigger = yes
+						has_kobold_majority_trigger = yes
 					}
 				}
 			}
@@ -1162,6 +1166,7 @@ country_event = {
 					}
 					NOT = {
 						has_large_kobold_minority_trigger = yes
+						has_kobold_majority_trigger = yes
 					}
 				}
 				add_kobold_minority_size_effect = yes
@@ -1174,6 +1179,7 @@ country_event = {
 				}
 				NOT = {
 					has_large_kobold_minority_trigger = yes
+					has_kobold_majority_trigger = yes
 				}
 			}
 			random_owned_province = {
@@ -1181,6 +1187,7 @@ country_event = {
 					has_building = workshop
 					NOT = {
 						has_large_kobold_minority_trigger = yes
+						has_kobold_majority_trigger = yes
 					}
 				}
 				add_kobold_minority_size_effect = yes
@@ -1203,6 +1210,7 @@ country_event = {
 					}
 					NOT = {
 						has_large_goblin_minority_trigger = yes
+						has_goblin_majority_trigger = yes
 					}
 				}
 			}
@@ -1214,6 +1222,7 @@ country_event = {
 					}
 					NOT = {
 						has_large_goblin_minority_trigger = yes
+						has_goblin_majority_trigger = yes
 					}
 				}
 				add_goblin_minority_size_effect = yes
@@ -1226,6 +1235,7 @@ country_event = {
 				}
 				NOT = {
 					has_large_goblin_minority_trigger = yes
+					has_goblin_majority_trigger = yes
 				}
 			}
 			random_owned_province = {
@@ -1233,6 +1243,7 @@ country_event = {
 					has_building = workshop
 					NOT = {
 						has_large_goblin_minority_trigger = yes
+						has_goblin_majority_trigger = yes
 					}
 				}
 				add_goblin_minority_size_effect = yes

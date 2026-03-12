@@ -256,7 +256,7 @@
  kooras_unlock_blood_dive_tt:0 "TODO Unlock Blood Dive"
  kooras_blood_dive_event_tt:0 "TODO Blood Dive Event"
  kooras_leptone_half_cost_blood_dive_tt:0 "TODO Leptone Half Cost Blood Dive"
- kooras_spawn_court_mages_tt:0 "This will spawn a §Ghalf-cost§! §YCourt Mage§! advisor every few years as long as there are none in our court."
+ kooras_spawns_court_mages_tt:0 "This will spawn a §Ghalf-cost§! §YCourt Mage§! advisor every few years as long as there are none in our court."
 
  #Estate Privileges
 
