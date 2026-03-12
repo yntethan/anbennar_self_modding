@@ -250,6 +250,11 @@
  kooras_court_mage_upgrade_2_tt:0 "Employed §YCourt Mages§! will now grant §G-2%§! Technology Cost per level."
  kooras_kaiinpi_trade_good_change_tt:0 "Up to §Y4§! jungle provinces in our tribal land will switch their trade goods: §G40%§! chance of §YCacao§!, §G30%§! chance of §YSugar§! and §G30%§! chance of §YCoffe§!."
  kooras_triarchy_adventurers_spawned_tt:0 "The three §YSmallfolk§! artificer cities have spawned."
+ kooras_spread_minority_by_pulse_tt:0 "Spread Minority By Pulse"
+ kooras_blood_dive_button_tt:0 "Blood Dive Button"
+ kooras_unlock_blood_dive_tt:0 "Unlock Blood Dive"
+ kooras_blood_dive_event_tt:0 "Blood Dive Event"
+ kooras_leptone_half_cost_blood_dive_tt:0 "Leptone Half Cost Blood Dive"
 
  #Estate Privileges
 
@@ -284,3 +289,6 @@
 
  #Opinion Modifier
  kooras_happy_smallfolk:0 "TODO Happy Smallfolk"
+
+ #Variable
+ koorasAmountOfBloodDives:0 "Number of Blood Dives Performed"

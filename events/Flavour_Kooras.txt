@@ -504,6 +504,12 @@ country_event = {
     		skill = 1
 			cost_multiplier = 0.5
 		}
+		set_country_flag = kooras_unlock_blood_dive
+		custom_tooltip = kooras_unlock_blood_dive_tt
+		set_variable = {
+			which = koorasAmountOfBloodDives
+			value = 0
+		}
 	}
 }
 
@@ -914,7 +920,7 @@ country_event = {
 }
 
 country_event = {
-	id = kooras_events.30 #Union of Magic and Artificert
+	id = kooras_events.30 #Union of Magic and Artificery
 	title = kooras_events.30.t
 	desc = kooras_events.30.d
 	picture = SCOTTISH_MERCENARIES_eventPicture
@@ -930,5 +936,76 @@ country_event = {
 		clr_country_flag = kooras_court_mage_upgrade_1
 		set_country_flag = kooras_court_mage_upgrade_2
 		custom_tooltip = kooras_court_mage_upgrade_2_tt
+	}
+}
+
+province_event = {
+	id = kooras_events.31 #Blood dive effects
+	title = kooras_events.31.t
+	desc = kooras_events.31.d
+	picture = SCOTTISH_MERCENARIES_eventPicture
+
+	is_triggered_only = yes
+
+	immediate = {
+		owner = {
+			set_variable = {
+				which = koorasDevelopmentCheck
+				value = 0
+			}
+			export_to_variable = {
+				which = koorasDevelopmentCheck
+				value = trigger_value:development
+				who = PREV
+			}
+			multiply_variable = {            
+    			which = koorasDevelopmentCheck
+   				value = 2
+			}
+			change_variable = {
+				which = koorasAmountOfBloodDives
+				value = 1
+			}
+		}
+	}
+
+	option = {
+		name = kooras_events.31.a
+		ai_chance = {
+			factor = 10
+		}
+		change_trade_goods = precursor_relics
+	}
+
+	option = {
+		name = kooras_events.31.b
+		ai_chance = {
+			factor = 30
+		}
+		change_trade_goods = damestear
+	}
+
+	option = {
+		name = kooras_events.31.c
+		ai_chance = {
+			factor = 60
+		}
+		while = {
+			limit = {
+				owner = {
+					check_variable = {
+						which = koorasDevelopmentCheck
+						value = 1
+					}
+				}
+			}
+			owner = {
+				add_treasury = 2
+				substract_variable = {
+					which = koorasDevelopmentCheck
+					value = 1
+				}
+			}
+		}
 	}
 }

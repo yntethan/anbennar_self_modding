@@ -466,6 +466,10 @@ kooras_2 = {
 						tag = G44
 					}
 				}
+				check_variable = {
+					which = koorasAmountOfBloodDives
+					value = 2
+				}
 				num_of_admirals = 1
 				1560 = {
 					num_of_units_in_province = {
@@ -643,6 +647,10 @@ kooras_2 = {
 					}
 				}
 				amount = 5
+			}
+			check_variable = {
+				which = koorasAmountOfBloodDives
+				value = 25
 			}
 		}
 
@@ -1579,6 +1587,25 @@ kooras_5 = {
 			country_event = {
 				id = kooras_events.7
 			}
+			if = {
+				limit = {
+					NOT = {
+						is_or_was_tag = {
+							tag = G44
+						}
+					}
+				}
+				set_country_flag = kooras_unlock_blood_dive
+				custom_tooltip = kooras_unlock_blood_dive_tt
+				set_variable = {
+					which = koorasAmountOfBloodDives
+					value = 0
+				}
+			}
+			else = {
+				set_country_flag = kooras_leptone_half_cost_blood_dive
+				custom_tooltip = kooras_leptone_half_cost_blood_dive_tt
+			}
 		}
 	}
 
@@ -1602,6 +1629,25 @@ kooras_5 = {
 					owner = {
 						treasury = 100
 					}
+				}
+			}
+			if = {
+				limit = {
+					NOT = {
+						is_or_was_tag = {
+							tag = G44
+						}
+					}
+				}
+				check_variable = {
+					which = koorasAmountOfBloodDives
+					value = 4
+				}
+			}
+			else = {
+				check_variable = {
+					which = koorasAmountOfBloodDives
+					value = 8
 				}
 			}
 		}
