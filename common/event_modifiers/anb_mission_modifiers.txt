@@ -41732,3 +41732,6 @@ kooras_kaiinpi_buff = {
 	build_cost = -0.2
 	add_tribal_land_cost = -0.2
 }
+kooras_blood_dive_cooldown = {
+	
+}

@@ -973,16 +973,50 @@ province_event = {
 		name = kooras_events.31.a
 		ai_chance = {
 			factor = 10
+			modifier = {
+				factor = 0
+				owner = {
+					calc_true_if = {
+						all_owned_province = {
+							has_province_flag = kooras_blood_dive_trade_good_check
+						}
+						amount = 5
+					}
+				}
+			}
 		}
 		change_trade_goods = precursor_relics
+		set_province_flag = kooras_blood_dive_trade_good_check
+		province_event = {
+			id = kooras_events.32
+			duration = 2555
+			random = 2920
+		}
 	}
 
 	option = {
 		name = kooras_events.31.b
 		ai_chance = {
 			factor = 30
+			modifier = {
+				factor = 0
+				owner = {
+					calc_true_if = {
+						all_owned_province = {
+							has_province_flag = kooras_blood_dive_trade_good_check
+						}
+						amount = 5
+					}
+				}
+			}
 		}
 		change_trade_goods = damestear
+		set_province_flag = kooras_blood_dive_trade_good_check
+		province_event = {
+			id = kooras_events.32
+			duration = 2555
+			random = 2920
+		}
 	}
 
 	option = {
@@ -1001,11 +1035,27 @@ province_event = {
 			}
 			owner = {
 				add_treasury = 2
+			}
+			owner = {
 				substract_variable = {
 					which = koorasDevelopmentCheck
 					value = 1
 				}
 			}
 		}
+	}
+}
+
+province_event = {
+	id = kooras_events.32 #Blood dive trade good end
+	title = kooras_events.32.t
+	desc = kooras_events.32.d
+	picture = SCOTTISH_MERCENARIES_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = kooras_events.32.a
+		clr_province_flag = kooras_blood_dive_trade_good_check
 	}
 }
