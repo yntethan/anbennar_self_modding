@@ -947,6 +947,7 @@ province_event = {
 	picture = SCOTTISH_MERCENARIES_eventPicture
 
 	is_triggered_only = yes
+	hidden = yes
 
 	immediate = {
 		owner = {
