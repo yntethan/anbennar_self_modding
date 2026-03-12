@@ -234,7 +234,7 @@
  kooras_recruit_explorer_unlock_tt:0 "Unlocks '§YTODO Recruit Explorer§!' decision, which grants the ability to recruit an explorer every 10 years as long as we keep our §YNative§! government."
  kooras_recruit_explorer_cooldown_tt:0 "This decision has a cooldown of §Y10§! years."
  kooras_livestock_tt:0 "§Y8§! random grasslands provinces will have a §G50§!% chance of changing trade goods to §YLivestock§!."
- kooras_kaiinpi_pastoralism_tt:0 "COOL TOOLTIP HERE"
+ kooras_kaiinpi_pastoralism_tt:0 "TODO Kaiinpi pastoralism"
  kooras_settling_in_provinces_G03_tt:0 "TODO Kooras settling."
  kooras_settling_in_provinces_G44_tt:0 "TODO Leptone settling."
  kooras_settling_in_provinces_U29_tt:0 "TODO Kaiinpi settling."
@@ -251,16 +251,17 @@
  kooras_court_mage_upgrade_2_tt:0 "Employed §YCourt Mages§! will now grant §G-2%§! Technology Cost per level."
  kooras_kaiinpi_trade_good_change_tt:0 "Up to §Y4§! jungle provinces in our tribal land will switch their trade goods: §G40%§! chance of §YCacao§!, §G30%§! chance of §YSugar§! and §G30%§! chance of §YCoffe§!."
  kooras_triarchy_adventurers_spawned_tt:0 "The three §YSmallfolk§! artificer cities have spawned."
- kooras_spread_minority_by_pulse_tt:0 "Spread Minority By Pulse"
- kooras_blood_dive_button_tt:0 "Blood Dive Button"
- kooras_unlock_blood_dive_tt:0 "Unlock Blood Dive"
- kooras_blood_dive_event_tt:0 "Blood Dive Event"
- kooras_leptone_half_cost_blood_dive_tt:0 "Leptone Half Cost Blood Dive"
+ kooras_spread_minority_by_pulse_tt:0 "TODO Spread Minority By Pulse"
+ kooras_blood_dive_button_tt:0 "TODO Blood Dive Button"
+ kooras_unlock_blood_dive_tt:0 "TODO Unlock Blood Dive"
+ kooras_blood_dive_event_tt:0 "TODO Blood Dive Event"
+ kooras_leptone_half_cost_blood_dive_tt:0 "TODO Leptone Half Cost Blood Dive"
+ kooras_spawn_court_mages_tt:0 "This will spawn a §Ghalf-cost§! §YCourt Mage§! advisor every few years as long as there are none in our court."
 
  #Estate Privileges
 
- estate_nobles_noble_acolytes:0 "Noble Acolytes"
- estate_nobles_noble_acolytes_desc:0 "The Order of the Mountain eye must have acolytes of skill, both in martial matters and diplomatic ones. Among the Nobles of Dolindha we may find talented and willing elves to serve the command of the Mountain Eye."
+ estate_artificers_kooras_riftbridgers:0 "Riftbridgers"
+ estate_artificers_kooras_riftbridgers:0 "TODO"
 
  #Custom Loc
  customMissionTitleOneG03:0 "Riftwatchers"

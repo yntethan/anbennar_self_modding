@@ -12179,6 +12179,8 @@ on_four_year_pulse = {
 		#Breluslad revolts
 		flavour_brelar.61
 		centaur.0
+		kooras_events.33
+		kooras_events.34
 	}
 	random_events = {
 		# randomevents.txt 1.35: moved here from biyearly

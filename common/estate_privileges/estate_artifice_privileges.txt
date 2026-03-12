@@ -2851,6 +2851,21 @@ estate_artificers_hyti_circle = {
 		factor = 5
 	}
 }
+estate_artificers_kooras_riftbridgers = {
+	icon = privilege_artificers_grand_exhibition_hall
+	loyalty = 0.1
+	influence = 0.1
+	is_valid = {
+		has_estate_privilege = estate_artificers_kooras_riftbridgers
+	}
+	can_revoke = { always = no }
+	benefits = { }
+	on_granted = { custom_tooltip = kooras_spawns_court_mages_tt }
+	on_revoked = { }
+	ai_will_do = {
+		factor = 5
+	}
+}
 
 #Karshyr
 #estate_artificers_karshyr = { #MAGIC REWORK - Disables inventions and offsets all mana disadvantages from being in mixed in regards to magic

@@ -936,6 +936,7 @@ country_event = {
 		clr_country_flag = kooras_court_mage_upgrade_1
 		set_country_flag = kooras_court_mage_upgrade_2
 		custom_tooltip = kooras_court_mage_upgrade_2_tt
+		set_estate_privilege = estate_artificers_kooras_riftbridgers
 	}
 }
 
@@ -975,12 +976,18 @@ province_event = {
 			factor = 10
 			modifier = {
 				factor = 0
-				owner = {
-					calc_true_if = {
-						all_owned_province = {
-							has_province_flag = kooras_blood_dive_trade_good_check
+				OR = {
+					owner = {
+						calc_true_if = {
+								all_owned_province = {
+								has_province_flag = kooras_blood_dive_trade_good_check
+							}
+							amount = 5
 						}
-						amount = 5
+					}
+					NOT = {
+						trade_goods = damestear
+						trade_goods = precursor_relics
 					}
 				}
 			}
@@ -989,8 +996,8 @@ province_event = {
 		set_province_flag = kooras_blood_dive_trade_good_check
 		province_event = {
 			id = kooras_events.32
-			duration = 2555
-			random = 2920
+			duration = 4015
+			random = 1460
 		}
 	}
 
@@ -1000,12 +1007,18 @@ province_event = {
 			factor = 30
 			modifier = {
 				factor = 0
-				owner = {
-					calc_true_if = {
-						all_owned_province = {
-							has_province_flag = kooras_blood_dive_trade_good_check
+				OR = {
+					owner = {
+						calc_true_if = {
+								all_owned_province = {
+								has_province_flag = kooras_blood_dive_trade_good_check
+							}
+							amount = 5
 						}
-						amount = 5
+					}
+					NOT = {
+						trade_goods = damestear
+						trade_goods = precursor_relics
 					}
 				}
 			}
@@ -1014,8 +1027,8 @@ province_event = {
 		set_province_flag = kooras_blood_dive_trade_good_check
 		province_event = {
 			id = kooras_events.32
-			duration = 2555
-			random = 2920
+			duration = 4015
+			random = 1460
 		}
 	}
 
@@ -1057,5 +1070,206 @@ province_event = {
 	option = {
 		name = kooras_events.32.a
 		clr_province_flag = kooras_blood_dive_trade_good_check
+		change_trade_goods = unknown
+	}
+}
+
+country_event = {
+	id = kooras_events.33 #Spread racial minorities on pulse
+	title = kooras_events.33.t
+	desc = kooras_events.33.d
+	picture = SCOTTISH_MERCENARIES_eventPicture
+
+	is_triggered_only = yes
+	hidden = yes
+
+	trigger = {
+		has_country_flag = kooras_spread_minorities_by_pulse
+	}
+
+	option = {
+		name = kooras_events.33.a
+		if = {
+			limit = {
+				any_owned_province = {
+					OR = {
+						trade_goods = damestear
+						trade_goods = precursor_relics
+					}
+					NOT = {
+						has_large_gnomish_minority_trigger = yes
+					}
+				}
+			}
+			random_owned_province = {
+				limit = {
+					OR = {
+						trade_goods = damestear
+						trade_goods = precursor_relics
+					}
+					NOT = {
+						has_large_gnomish_minority_trigger = yes
+					}
+				}
+				add_gnomish_minority_size_effect = yes
+			}
+		}
+		else_if = {
+			limit = {
+				any_owned_province = {
+					has_building = workshop
+				}
+				NOT = {
+					has_large_gnomish_minority_trigger = yes
+				}
+			}
+			random_owned_province = {
+				limit = {
+					has_building = workshop
+					NOT = {
+						has_large_gnomish_minority_trigger = yes
+					}
+				}
+				add_gnomish_minority_size_effect = yes
+			}
+		}
+		else = {
+			random_owned_province = {
+				random = {
+					chance = 50
+					add_gnomish_minority_size_effect = yes
+				}
+			}
+		}
+		if = {
+			limit = {
+				any_owned_province = {
+					OR = {
+						trade_goods = damestear
+						trade_goods = precursor_relics
+					}
+					NOT = {
+						has_large_kobold_minority_trigger = yes
+					}
+				}
+			}
+			random_owned_province = {
+				limit = {
+					OR = {
+						trade_goods = damestear
+						trade_goods = precursor_relics
+					}
+					NOT = {
+						has_large_kobold_minority_trigger = yes
+					}
+				}
+				add_kobold_minority_size_effect = yes
+			}
+		}
+		else_if = {
+			limit = {
+				any_owned_province = {
+					has_building = workshop
+				}
+				NOT = {
+					has_large_kobold_minority_trigger = yes
+				}
+			}
+			random_owned_province = {
+				limit = {
+					has_building = workshop
+					NOT = {
+						has_large_kobold_minority_trigger = yes
+					}
+				}
+				add_kobold_minority_size_effect = yes
+			}
+		}
+		else = {
+			random_owned_province = {
+				random = {
+					chance = 50
+					add_kobold_minority_size_effect = yes
+				}
+			}
+		}
+		if = {
+			limit = {
+				any_owned_province = {
+					OR = {
+						trade_goods = damestear
+						trade_goods = precursor_relics
+					}
+					NOT = {
+						has_large_goblin_minority_trigger = yes
+					}
+				}
+			}
+			random_owned_province = {
+				limit = {
+					OR = {
+						trade_goods = damestear
+						trade_goods = precursor_relics
+					}
+					NOT = {
+						has_large_goblin_minority_trigger = yes
+					}
+				}
+				add_goblin_minority_size_effect = yes
+			}
+		}
+		else_if = {
+			limit = {
+				any_owned_province = {
+					has_building = workshop
+				}
+				NOT = {
+					has_large_goblin_minority_trigger = yes
+				}
+			}
+			random_owned_province = {
+				limit = {
+					has_building = workshop
+					NOT = {
+						has_large_goblin_minority_trigger = yes
+					}
+				}
+				add_goblin_minority_size_effect = yes
+			}
+		}
+		else = {
+			random_owned_province = {
+				random = {
+					chance = 50
+					add_goblin_minority_size_effect = yes
+				}
+			}
+		}
+	}
+}
+
+country_event = {
+	id = kooras_events.34 #Blood dive trade good end
+	title = kooras_events.34.t
+	desc = kooras_events.34.d
+	picture = SCOTTISH_MERCENARIES_eventPicture
+
+	is_triggered_only = yes
+	hidden = yes
+
+	trigger = {
+		has_estate_privilege = estate_artificers_kooras_riftbridgers
+		NOT = {
+			advisor = court_mage
+		}
+	}
+
+	option = {
+		name = kooras_events.34.a
+		define_advisor = {
+   			type = court_mage
+    		skill = 1
+			cost_multiplier = 0.5
+		}
 	}
 }
