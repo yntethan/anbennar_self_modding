@@ -826,23 +826,23 @@ zerat_2 = {
 		} 
 
 		trigger = {  
-			#khetapera_region = {
-			#	type = all
-			#	country_or_non_sovereign_subject_holds = ROOT
-			#	OR = {
-			#		NOT = {
-			#			trade_goods = iron
-			#			trade_goods = copper
-			#			trade_goods = coal
-			#			trade_goods = damestear
-			#		}
-			#		has_manufactory_trigger = yes
-			#	}
-			#}
-			#5483 = { #Muhaqaar
-			#	development = 25
-			#	num_of_buildings_in_province = 5
-			#}
+			khetapera_region = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+				OR = {
+					NOT = {
+						trade_goods = iron
+						trade_goods = copper
+						trade_goods = coal
+						trade_goods = damestear
+					}
+					has_manufactory_trigger = yes
+				}
+			}
+			5483 = { #Muhaqaar
+				development = 25
+				num_of_buildings_in_province = 5
+			}
 		} 
 
 		effect = {
@@ -2330,17 +2330,14 @@ zerat_5 = {
 		provinces_to_highlight = {  
 			OR = {
 				area = adgur_area
-				AND = {
-					area = karashan_area
-					NOT = {
-						province_id = 5976 #Karashan
-						province_id = 5977 #Kazyn
-					}
-				}
+				area = karashan_area
 			}
+			NOT = { has_province_modifier = zerat_prototype_ashana_compounds }
 			NOT = {
-				religion = anzalkatsa
-				culture = ichiadza_lizardfolk
+				AND = {
+					religion = anzalkatsa
+					culture = ichiadza_lizardfolk
+				}
 			}
 		} 
 
@@ -2353,8 +2350,7 @@ zerat_5 = {
 			karashan_area = {
 				type = all
 				OR = {
-					province_id = 5976 #Karashan
-					province_id = 5977 #Kazyn
+					has_province_modifier = zerat_prototype_ashana_compounds
 					AND = {
 						religion = anzalkatsa
 						culture = ichiadza_lizardfolk
@@ -2603,6 +2599,7 @@ zerat_5 = {
 			}
 			NOT = {
 				any_province = {
+					NOT = { has_province_modifier = zerat_prototype_ashana_compounds }
 					culture = ashhana_lizardfolk
 				}
 			}

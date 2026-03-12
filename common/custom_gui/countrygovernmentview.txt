@@ -2457,14 +2457,14 @@ custom_button = {
 			tooltip = zerat_button_trigger_tt
 			has_country_flag = zerat_shalazar_button
 		}
-		custom_trigger_tooltip = {
-			tooltip = zerat_button_25_cd_tt
-			NOT = {
-				has_country_modifier = anzara_shalazar_button_cd
-			}
-		}
 		if = {
 			limit = { NOT = { has_country_flag = zerat_shalazar_prestige_unlocked } }
+			custom_trigger_tooltip = {
+				tooltip = zerat_button_10_cd_tt
+				NOT = {
+					has_country_modifier = anzara_shalazar_button_cd
+				}
+			}
 			any_owned_province = {
 				NOT = {
 					culture = ROOT
@@ -2472,14 +2472,17 @@ custom_button = {
 				}
 			}
 		}
+		else = {
+			custom_trigger_tooltip = {
+				tooltip = zerat_button_25_cd_tt
+				NOT = {
+					has_country_modifier = anzara_shalazar_button_cd
+				}
+			}
+		}
 	}
 
 	effect = {
-		add_country_modifier = {
-			name = anzara_shalazar_button_cd
-			duration = 9125 #25 Years
-			hidden = yes
-		}
 		if = {
 			limit = {
 				has_country_flag = zerat_shalazar_button 
@@ -2515,6 +2518,11 @@ custom_button = {
 				change_culture = ROOT
 				change_religion = ROOT
 			}
+			add_country_modifier = {
+				name = anzara_shalazar_button_cd
+				duration = 3650 #10 Years
+				hidden = yes
+			}
 		}
 		else_if = {
 			limit = { has_country_flag = zerat_shalazar_prestige_unlocked }
@@ -2530,6 +2538,11 @@ custom_button = {
 					name = zerat_shalazar_prestige_gp_build
 					duration = 9125 #25 years
 				}
+			}
+			add_country_modifier = {
+				name = anzara_shalazar_button_cd
+				duration = 9125 #25 Years
+				hidden = yes
 			}
 		}
 	}
