@@ -1659,6 +1659,10 @@ estate_action_BUILD_MAGICAL_LONGHOUSE = {
 				}
 			}
 			add_building = mage_tower
+			add_province_modifier = {
+				name = kooras_riftbridgers_seat
+				duration = -1
+			}
 		}
 	}
 	else = {
@@ -1673,6 +1677,7 @@ estate_action_BUILD_MAGICAL_LONGHOUSE = {
 		}
 	}
 	add_treasury = -500
+	custom_tooltip = kooras_build_magical_longhouse_effect_tt
 }
 
 #Research Scripted Effect - Randomization Of Inventions

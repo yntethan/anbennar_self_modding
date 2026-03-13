@@ -221,6 +221,7 @@
  mechanic_kooras_native_building_conversion_yes:0 "Upon reforming out of §YNative§! government, certain §YNative§! buildings will be converted to a §YSettled§! equivalent:\n§YGreat Trails§! become §YBarracks§!\n§YThree Sister Fields§! and §YStorehouses§! become §YWorkshops§!\n\nThis will cost §R1§! government reform progress per building."
  kooras_federation:0 "Kooras Federation"
  kooras_federation_desc:0 "TODO"
+ kooras_riftbridgers_seat:0 "Riftbridgers Seat"
  
  #Tooltips
 
@@ -259,6 +260,8 @@
  kooras_blood_dive_event_tt:0 "TODO Blood Dive Event"
  kooras_leptone_half_cost_blood_dive_tt:0 "TODO Leptone Half Cost Blood Dive"
  kooras_spawns_court_mages_tt:0 "This will spawn a §Ghalf-cost§! §YCourt Mage§! advisor every few years as long as there are none in our court."
+ kooras_build_magical_longhouse_trigger_tt:0 "TODO Magical Longhouse Trigger"
+ kooras_build_magical_longhouse_effect_tt:0 "TODO Magical Longhouse Effect"
 
  #Estate Privileges
 

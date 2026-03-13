@@ -3865,6 +3865,7 @@ RSP_rhasail_treasure_opinion = {
 	opinion = 50
 	yearly_decay = 1
 }
+
 kooras_happy_smallfolk = {
 	opinion = 100
 	yearly_decay = 2

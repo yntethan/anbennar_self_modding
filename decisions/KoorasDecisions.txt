@@ -159,110 +159,113 @@ country_decisions = {
 				days = 3650
 			}
             treasury = 500
-            OR = {
-                AND = {
-                    gommiochand_area = {
-				        type = all
-				        NOT = {
-                            has_building = mage_tower
+            custom_trigger_tooltip = {
+                tooltip = kooras_build_magical_longhouse_trigger_tt
+                OR = {
+                    AND = {
+                        gommiochand_area = {
+				            type = all
+				            NOT = {
+                                has_building = mage_tower
+                           }
+                        }
+                        koonbepa_area = {
+				            type = all
+				            NOT = {
+                                has_building = mage_tower
+                            }
+                        }
+                        taldoud_kaysa_area = {
+				            type = all
+				            NOT = {
+                                has_building = mage_tower
+                            }
+                        }   
+                        mestikardu_area = {
+				            type = all
+				            NOT = {
+                                has_building = mage_tower
+                            }
+                        }
+                        the_tokal_area = {
+				            type = all
+				            NOT = {
+                                has_building = mage_tower
+                            }
+                        }
+                        zurzumexia_area = {
+				            type = all
+				            NOT = {
+                                has_building = mage_tower
+                            }
+                        }
+                        pontuzex_area = {
+				            type = all
+				            NOT = {
+                                has_building = mage_tower
+                            }
+                        }
+                        mikidaxepi_area = {
+				            type = all
+				            NOT = {
+                                has_building = mage_tower
+                            }
+                        }
+                        any_owned_province = {
+                            OR = {
+                                area = gommiochand_area
+					            area = koonbepa_area
+					            area = taldoud_kaysa_area
+					            area = mestikardu_area
+					            area = the_tokal_area
+					            area = zurzumexia_area
+					            area = pontuzex_area
+					            area = mikidaxepi_area
+                            }
+                            possible_buildings = 1
+                            NOT = {
+                                has_construction = building
+                            }
                         }
                     }
-                    koonbepa_area = {
-				        type = all
-				        NOT = {
-                            has_building = mage_tower
-                        }
-                    }
-                    taldoud_kaysa_area = {
-				        type = all
-				        NOT = {
-                            has_building = mage_tower
-                        }
-                    }
-                    mestikardu_area = {
-				        type = all
-				        NOT = {
-                            has_building = mage_tower
-                        }
-                    }
-                    the_tokal_area = {
-				        type = all
-				        NOT = {
-                            has_building = mage_tower
-                        }
-                    }
-                    zurzumexia_area = {
-				        type = all
-				        NOT = {
-                            has_building = mage_tower
-                        }
-                    }
-                    pontuzex_area = {
-				        type = all
-				        NOT = {
-                            has_building = mage_tower
-                        }
-                    }
-                    mikidaxepi_area = {
-				        type = all
-				        NOT = {
-                            has_building = mage_tower
-                        }
-                    }
-                    any_owned_province = {
-                        OR = {
-                            area = gommiochand_area
-					        area = koonbepa_area
-					        area = taldoud_kaysa_area
-					        area = mestikardu_area
-					        area = the_tokal_area
-					        area = zurzumexia_area
-					        area = pontuzex_area
-					        area = mikidaxepi_area
-                        }
-                        possible_buildings = 1
-                        NOT = {
-                            has_construction = building
-                        }
-                    }
-                }
-                AND = {
-                    gommiochand_area = {
-				        type = any
-				        has_building = mage_tower
-				    }
-				    koonbepa_area = {
-				    	type = any
-				    	has_building = mage_tower
-				    }
-				    taldoud_kaysa_area = {
-				    	type = any
-				    	has_building = mage_tower
-				    }
-				    mestikardu_area = {
-				    	type = any
-				    	has_building = mage_tower
-				    }
-				    the_tokal_area = {
-				        type = any
-				        has_building = mage_tower
-				    }
-				    zurzumexia_area = {
-				        type = any
-				        has_building = mage_tower
-				    }
-				    pontuzex_area = {
-				        type = any
-				        has_building = mage_tower
-				    }
-				    mikidaxepi_area = {
-				        type = any
-				        has_building = mage_tower
-				    }
-                    any_owned_province = {
-                        possible_buildings = 1
-                        NOT = {
-                            has_construction = building
+                    AND = {
+                        gommiochand_area = {
+				            type = any
+				            has_building = mage_tower
+				        }
+				        koonbepa_area = {
+				        	type = any
+				        	has_building = mage_tower
+				        }
+				        taldoud_kaysa_area = {
+				        	type = any
+				        	has_building = mage_tower
+				        }
+				        mestikardu_area = {
+				        	type = any
+				        	has_building = mage_tower
+				        }
+				        the_tokal_area = {
+				            type = any
+				            has_building = mage_tower
+				        }
+				        zurzumexia_area = {
+				            type = any
+				            has_building = mage_tower
+				        }
+				        pontuzex_area = {
+				            type = any
+				            has_building = mage_tower
+				        }
+				        mikidaxepi_area = {
+				            type = any
+				            has_building = mage_tower
+				        }
+                        any_owned_province = {
+                            possible_buildings = 1
+                            NOT = {
+                                has_construction = building
+                            }
                         }
                     }
                 }

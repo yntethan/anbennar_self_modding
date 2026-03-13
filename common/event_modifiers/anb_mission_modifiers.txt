@@ -41735,5 +41735,8 @@ kooras_kaiinpi_buff = {
 	add_tribal_land_cost = -0.2
 }
 kooras_blood_dive_cooldown = {
-	
+
+}
+kooras_riftbridgers_seat = {
+	artificers_research_time = -0.02
 }
