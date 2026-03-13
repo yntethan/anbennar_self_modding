@@ -6865,12 +6865,18 @@ on_native_change_government = {
 				has_building = native_great_trail
 			}
 			add_building = barracks
+			owner = {
+				change_government_reform_progress = -1
+			}
 		}
 		every_owned_province = {
 			limit = {
 				has_building = native_storehouse
 			}
 			add_building = workshop
+			owner = {
+				change_government_reform_progress = -1
+			}
 		}
 		every_owned_province = {
 			limit = {
@@ -6880,6 +6886,9 @@ on_native_change_government = {
 				}
 			}
 			add_building = workshop
+			owner = {
+				change_government_reform_progress = -1
+			}
 		}
 	}
 }
@@ -19680,7 +19689,7 @@ on_reform_enacted = {
 			has_country_flag = kooras_share_reformprogress_G43
 		}
 		U29 = {
-			add_government_reform = 25
+			change_government_reform_progress = 25
 		}
 	}
 	if = {
@@ -19688,7 +19697,7 @@ on_reform_enacted = {
 			has_country_flag = kooras_share_reformprogress_U29
 		}
 		G43 = {
-			add_government_reform = 25
+			change_government_reform_progress = 25
 		}
 	}
 }

@@ -239,29 +239,136 @@ country_event = {
 				capital_scope = { 
 					save_event_target_as = G03_old_capital 
 				}
+				set_country_flag = kooras_unlock_kooras_federation_reform
+			}
+			G44 = {
+				capital_scope = { 
+					save_event_target_as = G44_old_capital 
+				}
+				set_country_flag = kooras_unlock_kooras_federation_reform
+			}
+			U29 = {
+				capital_scope = { 
+					save_event_target_as = U29_old_capital 
+				}
+				set_country_flag = kooras_unlock_kooras_federation_reform
+			}
+		}
+	}
+
+	after = {
+		hidden_effect = {
+			G03 = {
+				add_government_reform = chiefdom
+			}
+			G44 = {
+				add_government_reform = chiefdom
+			}
+			U29 = {
+				add_government_reform = chiefdom
 			}
 		}
 	}
 
 	option = {
 		name = kooras_events.10.a
-		custom_tooltip = kooras_settling_in_provinces_G03_tt
+		custom_tooltip = kooras_settling_in_provinces_tt
 		hidden_effect = {
-			switch_tag = G03
-			2149 = { cede_province = G03 move_capital_effect = yes }
-			G03 = { add_core = 2149 }
-			G03 = { remove_core = event_target:G03_old_capital }
-			event_target:G03_old_capital = { change_tribal_land = G03 decolonize = yes }
-			G03 = { add_government_reform = native_federation_reform }
-			G03 = { add_government_reform = native_chiefdom_reform }
-			every_province = {
-				limit = { has_province_flag = G03_tribal_land_fl }
-				change_tribal_land = G03
+			G03 = {
+				change_government_to_monarchy = yes
+				2149 = { 
+					cede_province = G03 
+					add_core = G03 
+					prev_move_capital_effect = yes 
+				}
+				if = {
+					limit = {
+						event_target:G03_old_capital = {
+							NOT = {
+								province_id = 2149
+							}
+						}
+					}
+					event_target:G03_old_capital = { 
+						decolonize = yes 
+						change_tribal_land = G03
+					}
+				}
+				change_government = native
+			}
+			G44 = {
+				change_government_to_monarchy = yes
+				2079 = { 
+					cede_province = G44 
+					add_core = G44 
+					prev_move_capital_effect = yes 
+				}
+				if = {
+					limit = {
+						event_target:G44_old_capital = {
+							NOT = {
+								province_id = 2079
+							}
+						}
+					}
+					event_target:G44_old_capital = { 
+						decolonize = yes 
+						change_tribal_land = G44
+					}
+				}
+				change_government = native
+			}
+			U29 = {
+				change_government_to_monarchy = yes
+				2082 = { 
+					cede_province = U29 
+					add_core = U29 
+					prev_move_capital_effect = yes 
+				}
+				if = {
+					limit = {
+						event_target:U29_old_capital = {
+							NOT = {
+								province_id = 2082
+							}
+						}
+					}
+					event_target:U29_old_capital = { 
+						decolonize = yes 
+						change_tribal_land = U29
+					}
+				}
+				change_government = native
 			}
 		}
-		set_country_flag = kooras_unlock_kooras_federation_reform
 		G03 = {
 			add_government_reform = kooras_federation
+		}
+		G44 = {
+			add_government_reform = kooras_federation
+			hidden_effect = {
+				add_government_reform = chiefdom
+			}
+		}
+		U29 = {
+			add_government_reform = kooras_federation
+			hidden_effect = {
+				add_government_reform = chiefdom
+			}
+		}
+		hidden_effect = {
+			2144 = {
+				cede_province = U29 
+				add_core = U29 
+			}
+			2123 = {
+				cede_province = U29 
+				add_core = U29 
+			}
+			2081 = {
+				cede_province = U29 
+				add_core = U29 
+			}
 		}
 		2149 = {
 			add_province_modifier = {
@@ -269,203 +376,14 @@ country_event = {
 				duration = -1
 			}
 		}
-		country_event = {
-			id = kooras_events.11
-			days = 30
-		}
-		hidden_effect = {
-			country_event = {
-				id = kooras_events.14
-			}
-		}
-	}
-}
-
-country_event = {
-	id = kooras_events.11 #Building a Unified Society - Leptone
-	title = kooras_events.11.t
-	desc = kooras_events.11.d
-	picture = SCOTTISH_MERCENARIES_eventPicture
-
-	is_triggered_only = yes
-	fire_only_once = yes
-
-	immediate = { 
-		hidden_effect = {
-			G44 = {
-				capital_scope = { 
-					save_event_target_as = G44_old_capital 
-				} 
-			}
-		}
-	}
-
-	option = {
-		name = kooras_events.11.a
-		custom_tooltip = kooras_settling_in_provinces_G44_tt
-		hidden_effect = {
-			switch_tag = G44
-			2079 = { cede_province = G44 move_capital_effect = yes }
-			G44 = { add_core = 2079 }
-			G44 = { remove_core = event_target:G44_old_capital }
-			event_target:G44_old_capital = { change_tribal_land = G44 decolonize = yes }
-			G44 = { add_government_reform = native_federation_reform }
-			G44 = { add_government_reform = native_chiefdom_reform }
-			every_province = {
-				limit = { has_province_flag = G44_tribal_land_fl }
-				change_tribal_land = G44
-			}
-		}
-		set_country_flag = kooras_unlock_kooras_federation_reform
-		G44 = {
-			add_government_reform = kooras_federation
-		}
 		2079 = {
 			add_province_modifier = {
 				name = kooras_capital
 				duration = -1
 			}
 		}
-		country_event = {
-			id = kooras_events.12
-			days = 30
-		}
-		hidden_effect = {
-			country_event = {
-				id = kooras_events.14
-			}
-		}
-	}
-}
-
-country_event = {
-	id = kooras_events.12 #Building a Unified Society - Kaiinpi
-	title = kooras_events.12.t
-	desc = kooras_events.12.d
-	picture = SCOTTISH_MERCENARIES_eventPicture
-
-	is_triggered_only = yes
-	fire_only_once = yes
-
-	immediate = { 
-		hidden_effect = {
-			U29 = {
-				capital_scope = { 
-					save_event_target_as = U29_old_capital 
-				} 
-			}
-		}
-	}
-
-	option = {
-		name = kooras_events.12.a
-		custom_tooltip = kooras_settling_in_provinces_U29_tt
-		hidden_effect = {
-			switch_tag = U29
-			2082 = { cede_province = U29 move_capital_effect = yes }
-			U29 = { add_core = 2082 }
-			U29 = { remove_core = event_target:U29_old_capital }
-			event_target:U29_old_capital = { change_tribal_land = U29 decolonize = yes }
-			U29 = { add_government_reform = native_federation_reform }
-			U29 = { add_government_reform = native_chiefdom_reform }
-			every_province = {
-				limit = { has_province_flag = U29_tribal_land_fl }
-				change_tribal_land = U29
-			}
-		}
-		set_country_flag = kooras_unlock_kooras_federation_reform
-		U29 = {
-			add_government_reform = kooras_federation
-		}
-		country_event = {
-			id = kooras_events.13
-			days = 30
-		}
-		hidden_effect = {
-			country_event = {
-				id = kooras_events.14
-			}
-		}
-	}
-}
-
-country_event = {
-	id = kooras_events.13 #Building a Unified Society - End
-	title = kooras_events.13.t
-	desc = kooras_events.13.d
-	picture = SCOTTISH_MERCENARIES_eventPicture
-
-	is_triggered_only = yes
-	fire_only_once = yes
-
-	option = {
-		name = kooras_events.13.a
 		set_country_flag = kooras_feudalism_on_settling
 		custom_tooltip = kooras_feudalism_on_settling_tt
-	}
-}
-
-country_event = {
-	id = kooras_events.14 #Switch back to correct tag
-	title = kooras_events.14.t
-	desc = kooras_events.14.d
-	picture = SCOTTISH_MERCENARIES_eventPicture
-
-	is_triggered_only = yes
-	hidden = yes
-
-	option = {
-		name = kooras_events.14.a
-		if = {
-			limit = {
-				G03 = {
-					has_country_flag = kooras_formed_federation_as_G03
-				}
-			}
-			switch_tag = G03
-		}
-		else_if = {
-			limit = {
-				U29 = {
-					has_country_flag = kooras_formed_federation_as_U29
-				}
-			}
-			switch_tag = U29
-		}
-		else_if = {
-			limit = {
-				G44 = {
-					has_country_flag = kooras_formed_federation_as_G44
-				}
-			}
-			switch_tag = G44
-		}
-	}
-}
-
-country_event = {
-	id = kooras_events.15 #Switch back to correct tag
-	title = kooras_events.15.t
-	desc = kooras_events.15.d
-	picture = SCOTTISH_MERCENARIES_eventPicture
-
-	is_triggered_only = yes
-	fire_only_once = yes
-
-	option = {
-		name = kooras_events.15.a
-		every_province = {
-			limit = { tribal_land_of = G03 }
-			set_province_flag = G03_tribal_land_fl
-		}
-		every_province = {
-			limit = { tribal_land_of = U29 }
-			set_province_flag = U29_tribal_land_fl
-		}
-		every_province = {
-			limit = { tribal_land_of = G44 }
-			set_province_flag = G44_tribal_land_fl
-		}
 	}
 }
 
