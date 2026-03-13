@@ -263,7 +263,7 @@
  kooras_spawns_court_mages_tt:0 "This will spawn a §Ghalf-cost§! §YCourt Mage§! advisor every few years as long as there are none in our court."
  kooras_build_magical_longhouse_trigger_tt:0 "TODO Magical Longhouse Trigger"
  kooras_build_magical_longhouse_effect_tt:0 "TODO Magical Longhouse Effect"
- kooras_tribal_dev_remove_tt:0 "This modifier will remove §R6§! tribal development over the course of §Y5§! years."
+ kooras_tribal_dev_remove_tt:0 "This modifier will remove §R6§! tribal development over the course of §Y10§! years."
 
  #Estate Privileges
 

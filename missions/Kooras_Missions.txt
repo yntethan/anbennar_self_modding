@@ -201,7 +201,7 @@ kooras_1 = {
 			custom_tooltip = kooras_irrigation_extends_modifier_tt
 			add_country_modifier = {
 				name = kooras_tribal_dev_remove
-				duration = 1825
+				duration = 3650
 			}
 			custom_tooltip = kooras_tribal_dev_remove_tt
 			custom_tooltip = kooras_t4_reform_tt

@@ -29,7 +29,7 @@ country_event = {
 		}
 		add_or_extend_country_modifier = {
 			name = kooras_tribal_dev_remove
-			duration = 1825
+			duration = 3650
 		}
 		custom_tooltip = kooras_tribal_dev_remove_tt
 	}
