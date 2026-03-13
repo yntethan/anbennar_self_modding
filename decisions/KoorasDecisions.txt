@@ -161,40 +161,52 @@ country_decisions = {
             treasury = 500
             OR = {
                 AND = {
-                    NOT = {
-                        AND = {
-                            gommiochand_area = {
-				            	type = any
-				            	has_building = mage_tower
-				            }
-				            koonbepa_area = {
-				            	type = any
-				            	has_building = mage_tower
-				            }
-				            taldoud_kaysa_area = {
-				            	type = any
-				            	has_building = mage_tower
-				            }
-				            mestikardu_area = {
-				            	type = any
-				            	has_building = mage_tower
-				            }
-				            the_tokal_area = {
-				        	    type = any
-				        	    has_building = mage_tower
-				            }
-				            zurzumexia_area = {
-				    	        type = any
-				    	        has_building = mage_tower
-				            }
-				            pontuzex_area = {
-				    	        type = any
-				    	        has_building = mage_tower
-				            }
-				            mikidaxepi_area = {
-				    	        type = any
-				    	        has_building = mage_tower
-				            }
+                    gommiochand_area = {
+				        type = all
+				        NOT = {
+                            has_building = mage_tower
+                        }
+                    }
+                    koonbepa_area = {
+				        type = all
+				        NOT = {
+                            has_building = mage_tower
+                        }
+                    }
+                    taldoud_kaysa_area = {
+				        type = all
+				        NOT = {
+                            has_building = mage_tower
+                        }
+                    }
+                    mestikardu_area = {
+				        type = all
+				        NOT = {
+                            has_building = mage_tower
+                        }
+                    }
+                    the_tokal_area = {
+				        type = all
+				        NOT = {
+                            has_building = mage_tower
+                        }
+                    }
+                    zurzumexia_area = {
+				        type = all
+				        NOT = {
+                            has_building = mage_tower
+                        }
+                    }
+                    pontuzex_area = {
+				        type = all
+				        NOT = {
+                            has_building = mage_tower
+                        }
+                    }
+                    mikidaxepi_area = {
+				        type = all
+				        NOT = {
+                            has_building = mage_tower
                         }
                     }
                     any_owned_province = {
@@ -209,7 +221,9 @@ country_decisions = {
 					        area = mikidaxepi_area
                         }
                         possible_buildings = 1
-                        can_build = university
+                        NOT = {
+                            has_construction = building
+                        }
                     }
                 }
                 AND = {
@@ -247,7 +261,9 @@ country_decisions = {
 				    }
                     any_owned_province = {
                         possible_buildings = 1
-                        can_build = university
+                        NOT = {
+                            has_construction = building
+                        }
                     }
                 }
             }

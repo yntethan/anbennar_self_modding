@@ -1644,7 +1644,9 @@ estate_action_BUILD_MAGICAL_LONGHOUSE = {
 					}
 				}
 				possible_buildings = 1
-				can_build = university
+				NOT = {
+                    has_construction = building
+                }
 				OR = {
 					area = gommiochand_area
 					area = koonbepa_area
@@ -1663,7 +1665,9 @@ estate_action_BUILD_MAGICAL_LONGHOUSE = {
 		random_owned_province = {
 			limit = {
 				possible_buildings = 1
-				can_build = university
+				NOT = {
+                    has_construction = building
+                }
 			}
 			add_building = mage_tower
 		}
