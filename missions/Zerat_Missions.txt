@@ -896,6 +896,9 @@ zerat_2 = {
 				khetapera_region = {
 					limit = { owned_by = ROOT }
 					random_core_country = {
+						limit = {
+							NOT = { tag = ROOT }
+						}
 						release = THIS
 						anzara_make_subject = {
 							highland_khet = yes
