@@ -41740,3 +41740,6 @@ kooras_blood_dive_cooldown = {
 kooras_riftbridgers_seat = {
 	artificers_research_time = -0.02
 }
+kooras_tribal_dev_remove = {
+	tribal_development_growth = -0.1
+}

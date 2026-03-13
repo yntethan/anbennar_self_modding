@@ -213,6 +213,8 @@
  kooras_great_herd:0 "Great Herd"
  kooras_kaiinpi_buff:0 "TODO Kaiinpi Buff"
  kooras_blood_dive_cooldown:0 "TODO Blood Dive Cooldown"
+ kooras_riftbridgers_seat:0 "TODO Riftbridgers Seat"
+ kooras_tribal_dev_remove:0 "Diverted Resources"
 
  #Goverment Reforms
 
@@ -221,7 +223,6 @@
  mechanic_kooras_native_building_conversion_yes:0 "Upon reforming out of §YNative§! government, certain §YNative§! buildings will be converted to a §YSettled§! equivalent:\n§YGreat Trails§! become §YBarracks§!\n§YThree Sister Fields§! and §YStorehouses§! become §YWorkshops§!\n\nThis will cost §R1§! government reform progress per building."
  kooras_federation:0 "Kooras Federation"
  kooras_federation_desc:0 "TODO"
- kooras_riftbridgers_seat:0 "Riftbridgers Seat"
  
  #Tooltips
 
@@ -262,6 +263,7 @@
  kooras_spawns_court_mages_tt:0 "This will spawn a §Ghalf-cost§! §YCourt Mage§! advisor every few years as long as there are none in our court."
  kooras_build_magical_longhouse_trigger_tt:0 "TODO Magical Longhouse Trigger"
  kooras_build_magical_longhouse_effect_tt:0 "TODO Magical Longhouse Effect"
+ kooras_tribal_dev_remove_tt:0 "This modifier will remove §R6§! tribal development over the course of §Y5§! years."
 
  #Estate Privileges
 

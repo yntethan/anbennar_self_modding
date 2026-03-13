@@ -27,6 +27,11 @@ country_event = {
 		hidden_effect = {
 			set_country_flag = kooras_settling_buff
 		}
+		add_or_extend_country_modifier = {
+			name = kooras_tribal_dev_remove
+			duration = 1825
+		}
+		custom_tooltip = kooras_tribal_dev_remove_tt
 	}
 }
 
