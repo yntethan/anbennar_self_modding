@@ -186,6 +186,8 @@
  kooras_settle_across_the_waterworld_desc:0 "TODO"
  kooras_recruit_explorer_title:0 "TODO Recruit Explorer"
  kooras_recruit_explorer_desc:0 "TODO"
+ estate_artificers_kooras_build_magical_longhouse_title:0 "Artificers: Build Magical Longhouse"
+ estate_artificers_kooras_build_magical_longhouse_desc:0 "TODO"
 
  #Modifiers
 
@@ -262,6 +264,7 @@
 
  estate_artificers_kooras_riftbridgers:0 "Riftbridgers"
  estate_artificers_kooras_riftbridgers:0 "TODO"
+ enable_estate_action_BUILD_MAGICAL_LONGHOUSE_tt:0 "[Root.EnableEstateDecisionText] §YArtificers: Build Magical Longhouse§!"
 
  #Custom Loc
  customMissionTitleOneG03:0 "Riftwatchers"

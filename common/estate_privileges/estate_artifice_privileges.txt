@@ -2866,7 +2866,12 @@ estate_artificers_kooras_riftbridgers = {
 	}
 	can_revoke = { always = no }
 	benefits = { }
-	on_granted = { custom_tooltip = kooras_spawns_court_mages_tt }
+	on_granted = { 
+		custom_tooltip = kooras_spawns_court_mages_tt
+		enable_estate_action = {
+			estate_action = BUILD_MAGICAL_LONGHOUSE
+		}
+	}
 	on_revoked = { }
 	ai_will_do = {
 		factor = 5

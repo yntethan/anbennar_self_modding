@@ -132,4 +132,136 @@ country_decisions = {
             custom_tooltip = kooras_recruit_explorer_cooldown_tt
         }
     }
+
+    estate_artificers_kooras_build_magical_longhouse = {
+		color = { 195 160 20 }
+		potential = {
+			has_enabled_estate_action = {
+				estate_action = BUILD_MAGICAL_LONGHOUSE
+			}
+			has_estate = estate_artificers
+		}
+		allow = {
+			has_not_any_estate_disaster_active = yes
+			estate_loyalty = {
+				estate = estate_artificers
+				loyalty = 30
+			}	
+			if = {
+				limit = { ai = no }
+				estate_influence = {
+					estate = estate_artificers
+					influence = 40
+				}
+			}
+			estate_action_off_shared_cooldown = {
+				estate_action = BUILD_MAGICAL_LONGHOUSE
+				days = 3650
+			}
+            treasury = 500
+            OR = {
+                AND = {
+                    NOT = {
+                        AND = {
+                            gommiochand_area = {
+				            	type = any
+				            	has_building = mage_tower
+				            }
+				            koonbepa_area = {
+				            	type = any
+				            	has_building = mage_tower
+				            }
+				            taldoud_kaysa_area = {
+				            	type = any
+				            	has_building = mage_tower
+				            }
+				            mestikardu_area = {
+				            	type = any
+				            	has_building = mage_tower
+				            }
+				            the_tokal_area = {
+				        	    type = any
+				        	    has_building = mage_tower
+				            }
+				            zurzumexia_area = {
+				    	        type = any
+				    	        has_building = mage_tower
+				            }
+				            pontuzex_area = {
+				    	        type = any
+				    	        has_building = mage_tower
+				            }
+				            mikidaxepi_area = {
+				    	        type = any
+				    	        has_building = mage_tower
+				            }
+                        }
+                    }
+                    any_owned_province = {
+                        OR = {
+                            area = gommiochand_area
+					        area = koonbepa_area
+					        area = taldoud_kaysa_area
+					        area = mestikardu_area
+					        area = the_tokal_area
+					        area = zurzumexia_area
+					        area = pontuzex_area
+					        area = mikidaxepi_area
+                        }
+                        possible_buildings = 1
+                        can_build = university
+                    }
+                }
+                AND = {
+                    gommiochand_area = {
+				        type = any
+				        has_building = mage_tower
+				    }
+				    koonbepa_area = {
+				    	type = any
+				    	has_building = mage_tower
+				    }
+				    taldoud_kaysa_area = {
+				    	type = any
+				    	has_building = mage_tower
+				    }
+				    mestikardu_area = {
+				    	type = any
+				    	has_building = mage_tower
+				    }
+				    the_tokal_area = {
+				        type = any
+				        has_building = mage_tower
+				    }
+				    zurzumexia_area = {
+				        type = any
+				        has_building = mage_tower
+				    }
+				    pontuzex_area = {
+				        type = any
+				        has_building = mage_tower
+				    }
+				    mikidaxepi_area = {
+				        type = any
+				        has_building = mage_tower
+				    }
+                    any_owned_province = {
+                        possible_buildings = 1
+                        can_build = university
+                    }
+                }
+            }
+		}
+		effect = {
+			set_estate_action_cooldown = {
+				estate_action = BUILD_MAGICAL_LONGHOUSE
+			}
+			estate_action = {
+				estate_action = BUILD_MAGICAL_LONGHOUSE
+			}
+		}
+		ai_will_do = {
+			factor = 400
+		}
+	}
 }
