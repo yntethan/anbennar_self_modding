@@ -976,7 +976,7 @@ ardimyan_unified_agriculture = {
 }
 
 law_of_change = {
-	icon = "mng_seal_of_the_emperor"
+	icon = "mng_seal_of_the_emperor_reform"
 	potential = {
 		primary_culture = kooras
 	}
