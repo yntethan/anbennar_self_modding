@@ -1505,7 +1505,7 @@ zerat_3 = {
 		} 
 
 		trigger = {  
-			total_own_and_non_tributary_subject_development = 750
+			total_own_and_non_tributary_subject_development = 2000
 			5898 = { #Karassk
 				is_capital_of = ROOT
 				development = 45
