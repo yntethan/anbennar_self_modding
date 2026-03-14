@@ -401,6 +401,8 @@
  desc_B54_cmod_nobles_angry: ""
  B54_cmod_nobles_happy: "Pleased Nobility"
  desc_B54_cmod_nobles_happy: ""
+ B54_cmod_anti_esthil: "Fighting Evil"
+ desc_B54_cmod_anti_esthil: ""
  B54_cmod_the_gleaming_blade: "Following §OCalindal, The Gleaming Blade§!"
  desc_B54_cmod_the_gleaming_blade: ""
 
@@ -480,12 +482,16 @@
  desc_B54_pmod_reapfields_inactive_2: ""
  B54_pmod_reapfields_inactive_3: "Extensive Reapfields (Inactive)"
  desc_B54_pmod_reapfields_inactive_3: ""
+ B54_pmod_subsidizing_grain_prices: "Subsidizing Grain Prices"
+ desc_B54_pmod_subsidizing_grain_prices: ""
 
  B54_cdummymod_morgurax_relocation_cooldown: "Morgurax moved recently"
  desc_B54_cdummymod_morgurax_relocation_cooldown: ""
 
  B54_cdummymod_morgurax_once_a_day: ""
  desc_B54_cdummymod_morgurax_once_a_day: ""
+
+ B54_omod_blatant_necromancer: "Blatant Necromancer"
 
  # Custom tooltips
  B54_tt_varina_1: "\n§YVarina§! becomes the ruler of §Y[Root.GetName]§!, and will live to at least the age of §Y100§! unless turned into a general. However, should she die permanently, §Revery mission will be completed without granting any rewards§!.\n"
@@ -740,6 +746,8 @@
  estate_lodge_of_necromancers: "Necromancers"
 
  cb_war_of_the_black_tower: "War of the Black Tower"
+ cb_war_of_the_black_tower_desc: "War of the Black Tower"
+ take_capital_evil_ruler: "Occupy the Capital"
 
  bladeskeep_shaded_monument: "The Shaded Keep"
  the_north_citadel_morgurax_monument: "Morgurax, the Flying Citadel"

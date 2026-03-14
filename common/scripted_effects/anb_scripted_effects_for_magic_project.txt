@@ -266,6 +266,10 @@ kill_a_lich_effect = {
 
 		if = { limit = { tag = B54 has_country_flag = esthil_varina_lich }
 			B54_se_brick_MT = yes
+
+			# Clear Varina flags
+			clr_ruler_flag = esthil_varina
+			clr_country_flag = esthil_varina_lich
 		}
 
 		hidden_effect = { 
@@ -282,9 +286,6 @@ kill_a_lich_effect = {
 				country_event = { id = magic_artificery_setup.1 days = 7 }
 			}
 
-			# Clear Varina flags
-			clr_ruler_flag = esthil_varina
-			clr_country_flag = esthil_varina_lich
 		}
 	}
 }

@@ -199,12 +199,10 @@ esthil_missions_b1 = {
 				}
 				has_building = mage_tower
 			}
-			calc_true_if = {
-				all_owned_province = {
-					has_building = farm_estate
-					trade_goods = livestock
-				}
-				amount = 2
+			num_of_owned_provinces_with = {
+				value = 2
+				has_building = farm_estate
+				trade_goods = livestock
 			}
 			check_variable = { which = var_B54_total_gov_power value = 1000 }
 		}
@@ -334,11 +332,11 @@ esthil_missions_b1 = {
 		}
 		
 		effect = {
-			lower_nath_area = {
+			lower_nath_area = { limit = { NOT = { trade_goods = gold } }
 				change_trade_goods = wine
 				B54_se_apply_current_deadmines_reapfields = { type = reapfields }
 			}
-			nortmere_area = {
+			nortmere_area = { limit = { NOT = { trade_goods = gold } }
 				change_trade_goods = grain
 				B54_se_apply_current_deadmines_reapfields = { type = reapfields }
 			}
@@ -605,20 +603,23 @@ esthil_missions_c1 = {
 		provinces_to_highlight = { }
 		
 		trigger = {
-			if = { limit = { innovativeness = 40 }
-
-			}
-			else_if = { limit = { innovativeness = 30 }
-				adm_power = 100
-			}
-			else_if = { limit = { innovativeness = 20 }
-				adm_power = 200
-			}
-			else_if = { limit = { innovativeness = 10 }
-				adm_power = 300
-			}
-			else = {
-				adm_power = 400
+			OR = {
+				innovativeness = 40
+				AND = {
+					innovativeness = 30
+					adm_power = 100
+				}
+				AND = {
+					innovativeness = 20
+					adm_power = 200
+				}
+				AND = {
+					innovativeness = 10
+					adm_power = 300
+				}
+				AND = {
+					adm_power = 400
+				}
 			}
 			has_adm_advisor_3 = yes
 			has_dip_advisor_3 = yes
@@ -657,7 +658,23 @@ esthil_missions_c1 = {
 			B54_mission_inviting_claimants
 		}
 		
-		provinces_to_highlight = { }
+		provinces_to_highlight = {
+			OR = {
+				AND = {
+					province_id = 860
+					NOT = { 
+						AND = {
+							base_production = 15
+							has_building = weapons
+						}
+					}
+				}
+				AND = {
+					is_capital_of = A62
+					NOT = { A62 = { has_opinion = { who = ROOT value = 150 } } }
+				}
+			}
+		}
 		
 		trigger = {
 			OR = {
@@ -1120,11 +1137,6 @@ esthil_missions_e1 = {
 		
 		trigger = {
 			prestige = 75
-			OR = {
-				diplomat = 2
-				statesman = 2
-				has_dip_advisor_3 = yes
-			}
 			estate_loyalty = {
 				estate = estate_castonath_patricians
 				loyalty = 80
@@ -1415,7 +1427,6 @@ esthil_missions_b4 = {
 		trigger = {
 			817 = { has_great_project = { type = bladeskeep_shaded_monument tier = 1 } }
 			any_owned_province = { has_great_project = { type = the_north_citadel_morgurax_monument tier = 3 } }
-			always = yes
 		}
 		
 		effect = {
@@ -1446,7 +1457,10 @@ esthil_missions_c2 = {
 			B54_mission_the_practice_of_necronomics
 		}
 		
-		provinces_to_highlight = { }
+		provinces_to_highlight = {
+			area = castonath_area
+			NOT = { controlled_by = ROOT }
+		}
 		
 		trigger = {
 			castonath_area = {
@@ -1534,7 +1548,10 @@ esthil_missions_d2 = {
 		}
 		
 		provinces_to_highlight = {
-			owned_by = B33
+			OR = {
+				owned_by = B33
+				province_id = 817
+			}
 			NOT = { OR = { controlled_by = ROOT controlled_by = REB } }
 		}
 		
@@ -1604,11 +1621,9 @@ esthil_missions_d3 = {
 		}
 		
 		trigger = {
-			calc_true_if = {
-				all_owned_province = {
-					B54_st_has_or_is_adjacent_to_mage_tower = yes
-				}
-				amount = 100
+			num_of_owned_provinces_with = {
+				value = 100
+				B54_st_has_or_is_adjacent_to_mage_tower = yes
 			}
 			is_overall_divination_level_2_minimum = yes
 		}
@@ -1629,9 +1644,7 @@ esthil_missions_d3 = {
 			B54_mission_let_the_drowned_serve
 		}
 		
-		provinces_to_highlight = {
-			province_id = 817
-		}
+		provinces_to_highlight = { }
 		
 		trigger = {
 			has_estate_privilege = estate_mages_B54_necrocratic_administration

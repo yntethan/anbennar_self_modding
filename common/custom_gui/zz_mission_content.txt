@@ -1864,7 +1864,6 @@ custom_button = {
 custom_window = {
 	name = B54_gui_necronomics_window_soldiers_vs_workers_main
 	potential = {
-		is_or_was_tag = { tag = B54 }
 		has_country_modifier = undead_military
 	}
 }
@@ -1911,7 +1910,6 @@ custom_button = {
 custom_window = {
 	name = B54_gui_necronomics_window_soldiers_vs_workers_8_skulls
 	potential = {
-		is_or_was_tag = { tag = B54 }
 		is_estate_necromancy_level_2 = yes
 	}
 }
@@ -2023,7 +2021,6 @@ custom_icon = {
 custom_window = {
 	name = B54_gui_necronomics_window_soldiers_vs_workers_10_skulls
 	potential = {
-		is_or_was_tag = { tag = B54 }
 		is_estate_necromancy_level_3 = yes
 	}
 }

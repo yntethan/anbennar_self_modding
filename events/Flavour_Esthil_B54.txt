@@ -9,7 +9,6 @@ country_event = {
 	
 	is_triggered_only = yes
 	
-	fire_only_once = yes
 	trigger = {
 		ai = no
 		tag = B54
@@ -40,7 +39,6 @@ country_event = {
 	
 	is_triggered_only = yes
 	
-	fire_only_once = yes
 	trigger = {
 		ai = no
 		tag = B54
@@ -126,7 +124,6 @@ country_event = {
 	
 	is_triggered_only = yes
 	
-	fire_only_once = yes
 	trigger = {
 		ai = no
 		tag = B54
@@ -234,7 +231,6 @@ country_event = {
 	
 	is_triggered_only = yes
 	
-	fire_only_once = yes
 	trigger = {
 		ai = no
 		tag = B54
@@ -342,7 +338,6 @@ country_event = {
 	
 	is_triggered_only = yes
 	
-	fire_only_once = yes
 	trigger = {
 		ai = no
 		tag = B54
@@ -409,7 +404,6 @@ country_event = {
 	
 	is_triggered_only = yes
 	
-	fire_only_once = yes
 	
 	option = {
 		name = "flavor_esthil.7.a"
@@ -444,7 +438,6 @@ country_event = {
 	
 	is_triggered_only = yes
 	
-	fire_only_once = yes
 	
 	option = {
 		name = "flavor_esthil.8.a"
@@ -478,7 +471,6 @@ country_event = {
 	
 	is_triggered_only = yes
 	
-	fire_only_once = yes
 	
 	option = {
 		name = "flavor_esthil.9.a"
@@ -513,7 +505,8 @@ country_event = {
 		
 		hidden_effect = {
 			generic_start_purge = { race = goblin free = yes }
-			generic_start_purge = { race = orcish free = yes }			
+			generic_start_purge = { race = orcish free = yes }
+			country_event = { id = flavor_esthil.10 days = 30 }
 		}
 	}
 }
@@ -526,7 +519,6 @@ country_event = {
 	picture = BIG_BOOK_eventPicture
 	
 	is_triggered_only = yes
-	fire_only_once = yes
 	
 	option = {
 		name = "flavor_esthil.10.a"
@@ -552,70 +544,6 @@ country_event = {
 	picture = BIG_BOOK_eventPicture
 	
 	is_triggered_only = yes
-	fire_only_once = yes
-	
-	immediate = {
-		hidden_effect = {
-			random_owned_province = { limit = { OR = { trade_goods = grain trade_goods = livestock } }
-				set_province_flag = B54_pflag_fleeing_peasants
-				save_event_target_as = B54_fleeing_peasant_province_1
-			}
-			random_owned_province = { limit = { OR = { trade_goods = grain trade_goods = livestock } NOT = { has_province_flag = B54_pflag_fleeing_peasants } }
-				set_province_flag = B54_pflag_fleeing_peasants
-				save_event_target_as = B54_fleeing_peasant_province_2
-			}
-			random_owned_province = { limit = { OR = { trade_goods = grain trade_goods = livestock } NOT = { has_province_flag = B54_pflag_fleeing_peasants } }
-				set_province_flag = B54_pflag_fleeing_peasants
-				save_event_target_as = B54_fleeing_peasant_province_3
-			}
-
-			if = { limit = { NOT = { has_saved_event_target = B54_fleeing_peasant_province_1 } }
-				random_owned_province = { limit = { OR = { has_terrain = farmlands has_terrain = grasslands } }
-					set_province_flag = B54_pflag_fleeing_peasants
-					save_event_target_as = B54_fleeing_peasant_province_1
-				}
-			}
-			if = { limit = { NOT = { has_saved_event_target = B54_fleeing_peasant_province_2 } }
-				random_owned_province = { limit = { OR = { has_terrain = farmlands has_terrain = grasslands } NOT = { has_province_flag = B54_pflag_fleeing_peasants } }
-					set_province_flag = B54_pflag_fleeing_peasants
-					save_event_target_as = B54_fleeing_peasant_province_2
-				}
-			}
-			if = { limit = { NOT = { has_saved_event_target = B54_fleeing_peasant_province_3 } }
-				random_owned_province = { limit = { OR = { has_terrain = farmlands has_terrain = grasslands } NOT = { has_province_flag = B54_pflag_fleeing_peasants } }
-					set_province_flag = B54_pflag_fleeing_peasants
-					save_event_target_as = B54_fleeing_peasant_province_3
-				}
-			}
-
-			if = { limit = { has_saved_event_target = B54_fleeing_peasant_province_1 }
-				random_owned_province = { limit = { NOT = { has_province_flag = B54_pflag_fleeing_peasants } }
-					set_province_flag = B54_pflag_fleeing_peasants
-					save_event_target_as = B54_fleeing_peasant_province_1
-				}
-			}
-			if = { limit = { has_saved_event_target = B54_fleeing_peasant_province_2 }
-				random_owned_province = { limit = { NOT = { has_province_flag = B54_pflag_fleeing_peasants } }
-					set_province_flag = B54_pflag_fleeing_peasants
-					save_event_target_as = B54_fleeing_peasant_province_2
-				}
-			}
-			if = { limit = { has_saved_event_target = B54_fleeing_peasant_province_3 }
-				random_owned_province = { limit = { NOT = { has_province_flag = B54_pflag_fleeing_peasants } }
-					set_province_flag = B54_pflag_fleeing_peasants
-					save_event_target_as = B54_fleeing_peasant_province_3
-				}
-			}
-		}
-	}
-
-	after = {
-		hidden_effect = {
-			event_target:B54_fleeing_peasant_province_1 = { clr_province_flag = B54_pflag_fleeing_peasants }
-			event_target:B54_fleeing_peasant_province_2 = { clr_province_flag = B54_pflag_fleeing_peasants }
-			event_target:B54_fleeing_peasant_province_3 = { clr_province_flag = B54_pflag_fleeing_peasants }
-		}
-	}
 
 	option = {
 		name = "flavor_esthil.11.a"
@@ -634,7 +562,6 @@ country_event = {
 	picture = BIG_BOOK_eventPicture
 	
 	is_triggered_only = yes
-	fire_only_once = yes
 	
 	option = {
 		name = "flavor_esthil.12.a"
@@ -719,7 +646,6 @@ country_event = {
 	picture = BIG_BOOK_eventPicture
 	
 	is_triggered_only = yes
-	fire_only_once = yes
 	
 	option = {
 		name = "flavor_esthil.13.a"
@@ -744,7 +670,6 @@ country_event = {
 	picture = BIG_BOOK_eventPicture
 	
 	is_triggered_only = yes
-	fire_only_once = yes
 	
 	option = {
 		name = "flavor_esthil.14.a"
@@ -764,7 +689,6 @@ country_event = {
 	picture = BIG_BOOK_eventPicture
 	
 	is_triggered_only = yes
-	fire_only_once = yes
 	
 	option = {
 		name = "flavor_esthil.15.a"
@@ -783,7 +707,6 @@ country_event = {
 	picture = BIG_BOOK_eventPicture
 	
 	is_triggered_only = yes
-	fire_only_once = yes
 	
 	option = {
 		name = "flavor_esthil.16.a"
@@ -802,7 +725,6 @@ country_event = {
 	picture = BIG_BOOK_eventPicture
 	
 	is_triggered_only = yes
-	fire_only_once = yes
 	
 	option = {
 		name = "flavor_esthil.17.a"
@@ -826,7 +748,6 @@ country_event = {
 	picture = BIG_BOOK_eventPicture
 	
 	is_triggered_only = yes
-	fire_only_once = yes
 	
 	option = {
 		name = "flavor_esthil.18.a"
@@ -870,7 +791,6 @@ country_event = {
 	picture = BIG_BOOK_eventPicture
 	
 	is_triggered_only = yes
-	fire_only_once = yes
 	
 	option = {
 		name = "flavor_esthil.19.a"
@@ -890,7 +810,6 @@ country_event = {
 	picture = BIG_BOOK_eventPicture
 	
 	is_triggered_only = yes
-	fire_only_once = yes
 	
 	option = {
 		name = "flavor_esthil.20.a"
@@ -913,7 +832,6 @@ country_event = {
 	picture = BIG_BOOK_eventPicture
 	
 	is_triggered_only = yes
-	fire_only_once = yes
 
 	immediate = { hidden_effect = { set_country_flag = B54_cflag_zaamalot_reanimated } }
 	
@@ -963,7 +881,6 @@ country_event = {
 	picture = BIG_BOOK_eventPicture
 	
 	is_triggered_only = yes
-	fire_only_once = yes
 	
 	option = {
 		name = "flavor_esthil.22.a"
@@ -983,7 +900,6 @@ country_event = {
 	picture = BIG_BOOK_eventPicture
 	
 	is_triggered_only = yes
-	fire_only_once = yes
 
 	immediate = {
 		hidden_effect = {
@@ -1036,7 +952,6 @@ country_event = {
 	picture = BIG_BOOK_eventPicture
 	
 	is_triggered_only = yes
-	fire_only_once = yes
 	
 	option = {
 		name = "flavor_esthil.24.a"
@@ -1058,7 +973,6 @@ country_event = {
 	picture = BIG_BOOK_eventPicture
 	
 	is_triggered_only = yes
-	fire_only_once = yes
 
 	immediate = {
 		hidden_effect = { country_event = { id = flavor_esthil.31 days = 45 } }
@@ -1080,7 +994,6 @@ country_event = {
 	picture = BIG_BOOK_eventPicture
 	
 	is_triggered_only = yes
-	fire_only_once = yes
 
 	immediate = {
 		hidden_effect = { country_event = { id = flavor_esthil.32 days = 75 } }
@@ -1107,7 +1020,6 @@ country_event = {
 	picture = BIG_BOOK_eventPicture
 	
 	is_triggered_only = yes
-	fire_only_once = yes
 
 	immediate = {
 		hidden_effect = { country_event = { id = flavor_esthil.33 days = 30 } }
@@ -1129,7 +1041,6 @@ country_event = {
 	picture = BIG_BOOK_eventPicture
 	
 	is_triggered_only = yes
-	fire_only_once = yes
 
 	immediate = {
 		hidden_effect = { 
@@ -1230,7 +1141,6 @@ country_event = {
 	picture = BIG_BOOK_eventPicture
 	
 	is_triggered_only = yes
-	fire_only_once = yes
 
 	immediate = {
 		hidden_effect = {
@@ -1239,15 +1149,20 @@ country_event = {
 					B37 = {
 						exists = yes
 						ai = yes
-						NOT = { any_war_enemy_country = { ai = no } }
-						NOT = { any_ally = { ai = no } }
 					}
-
 				}
-				B37 = { 
-					every_war_enemy_country = { limit = { ai = yes }
-						white_peace = B37 
+				B37 = {
+					if = {
+						limit = {
+							NOT = { any_war_enemy_country = { ai = no } }
+							NOT = { any_ally = { ai = no } }
+						}
+						every_war_enemy_country = {
+							white_peace = B37 
+						}
 					}
+				}
+				B37 = {
 					declare_war_with_cb = {
 						who = ROOT
 						casus_belli = cb_war_of_the_black_tower
@@ -1301,7 +1216,6 @@ country_event = {
 	picture = BIG_BOOK_eventPicture
 	
 	is_triggered_only = yes
-	fire_only_once = yes
 
 	immediate = {
 		hidden_effect = { 
@@ -1378,7 +1292,6 @@ country_event = {
 	picture = BIG_BOOK_eventPicture
 	
 	is_triggered_only = yes
-	fire_only_once = yes
 
 	immediate = {
 		hidden_effect = { 
@@ -1425,7 +1338,6 @@ country_event = {
 	picture = BIG_BOOK_eventPicture
 	
 	is_triggered_only = yes
-	fire_only_once = yes
 
 	immediate = {
 		hidden_effect = {
@@ -1494,7 +1406,6 @@ country_event = {
 	picture = BIG_BOOK_eventPicture
 	
 	is_triggered_only = yes
-	fire_only_once = yes
 	
 	immediate = {
 		hidden_effect = {
@@ -1561,7 +1472,6 @@ country_event = {
 	picture = BIG_BOOK_eventPicture
 	
 	is_triggered_only = yes
-	fire_only_once = yes
 	
 	immediate = {
 		hidden_effect = { 
@@ -1615,7 +1525,6 @@ country_event = {
 	
 	hidden = yes
 	is_triggered_only = yes
-	fire_only_once = yes
 	
 	option = {
 		name = "flavor_esthil.40.a"
@@ -1651,7 +1560,6 @@ country_event = {
 	picture = BIG_BOOK_eventPicture
 	
 	is_triggered_only = yes
-	fire_only_once = yes
 	
 	option = {
 		name = "flavor_esthil.41.a"
@@ -1673,7 +1581,6 @@ country_event = {
 	picture = BIG_BOOK_eventPicture
 	
 	is_triggered_only = yes
-	fire_only_once = yes
 
 	immediate = {
 		hidden_effect = {
@@ -1733,7 +1640,6 @@ country_event = {
 	picture = BIG_BOOK_eventPicture
 	
 	is_triggered_only = yes
-	fire_only_once = yes
 	
 	option = {
 		name = "flavor_esthil.43.a"
@@ -1756,7 +1662,6 @@ country_event = {
 	picture = BIG_BOOK_eventPicture
 	
 	is_triggered_only = yes
-	fire_only_once = yes
 
 	immediate = {
 		hidden_effect = {
@@ -1802,7 +1707,6 @@ country_event = {
 	picture = BIG_BOOK_eventPicture
 	
 	is_triggered_only = yes
-	fire_only_once = yes
 
 	immediate = {
 		hidden_effect = {
@@ -1882,7 +1786,6 @@ country_event = {
 	picture = BIG_BOOK_eventPicture
 	
 	is_triggered_only = yes
-	fire_only_once = yes
 	
 	option = {
 		name = "flavor_esthil.50.a"

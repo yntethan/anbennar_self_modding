@@ -2352,17 +2352,7 @@ country_event = {
 			change_religion = ROOT
 			add_devastation = 15
 			
-			random_list = {
-				1 = {
-					add_base_tax = -1
-				}
-				1 = {
-					add_base_production = -1
-				}
-				1 = {
-					add_base_manpower = -1
-				}
-			}
+			add_random_development = -1
 			
 			add_permanent_province_modifier = { name = expulsion_unrest_modifier duration = 18250 }
 		}
@@ -3159,7 +3149,7 @@ country_event = {
 	option = {		
 		name = racial_pop_events_gnollish.17.a
 		trigger = {
-			
+			NOT = { AND = { is_or_was_tag = { tag = B54 } has_country_flag = B54_cflag_arbitrary_purges } }
 		}
 		ai_chance = {
 			factor = 50
@@ -3484,7 +3474,7 @@ country_event = {
 	option = {		
 		name = racial_pop_events_gnollish.17.a
 		trigger = {
-			
+			NOT = { AND = { is_or_was_tag = { tag = B54 } has_country_flag = B54_cflag_arbitrary_purges } }
 		}
 		ai_chance = {
 			factor = 50
@@ -3498,17 +3488,7 @@ country_event = {
 			add_devastation = 15
 			change_culture = ROOT
 			change_religion = ROOT
-			random_list = {
-				1 = {
-					add_base_tax = -1
-				}
-				1 = {
-					add_base_production = -1
-				}
-				1 = {
-					add_base_manpower = -1
-				}
-			}
+			add_random_development = -1
 			
 		}
 
@@ -3528,17 +3508,7 @@ country_event = {
 			add_devastation = 30
 			change_culture = ROOT
 			change_religion = ROOT
-			random_list = {
-				1 = {
-					add_base_tax = -1
-				}
-				1 = {
-					add_base_production = -1
-				}
-				1 = {
-					add_base_manpower = -1
-				}
-			}
+			add_random_development = -1
 			
 		}
 		large_decrease_of_gnollish_tolerance_effect = yes

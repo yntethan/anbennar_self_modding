@@ -9703,11 +9703,6 @@ country_event = {
 		change_variable = { which = var_B54_total_gov_power value = -10000 }
 		add_country_modifier = { name = B54_cmod_magic_project_mod_6_1 duration = -1 }
 	}
-
-# 	option = {
-# 		name = magic_project_esthil_necronomics.6.c
-# 		ai_chance = { factor = 50 }
-# 	}
 }
 
 # Maximizing pain
