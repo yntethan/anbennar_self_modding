@@ -546,6 +546,17 @@ magic_advancement_abort_all_effect = { #Indiscriminate. Assumes nothing about yo
 		#Black Herd
 		clr_country_flag = black_herd_project_1_project
 		clr_country_flag = black_herd_project_lichdom_project
+		if = {
+			limit = { has_country_flag = labyrinth_of_sorncell_unlocked }
+			clr_country_flag = labyrinth_of_sorncell_project
+			remove_country_modifier = celliande_nameless_lead
+			remove_country_modifier = celliande_estate_lead
+			remove_country_modifier = celliande_hunger
+			remove_country_modifier = celliande_shrine_rhin
+			remove_country_modifier = celliande_archives_search
+			remove_country_modifier = celliande_shrine_rhin2
+			remove_country_modifier = celliande_archives_search2
+		}
 	}
 }
 magic_advancement_clr_type_flags = {

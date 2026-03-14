@@ -6575,6 +6575,8 @@ country_event = { #True Heir of Jexis
 		emperor = {
 			country_event = {
 				id = bulwar_flavour.151
+				days = 12
+				random = 31
 			}
 		}
 	}
@@ -6603,6 +6605,8 @@ country_event = { #A Most Notable Emissary
 		F51 = {
 			country_event = {
 				id = bulwar_flavour.152
+				days = 12
+				random = 31
 			}
 			add_opinion = {
 				who = ROOT
@@ -6621,6 +6625,8 @@ country_event = { #A Most Notable Emissary
 		F51 = {
 			country_event = {
 				id = bulwar_flavour.153
+				days = 12
+				random = 31
 			}
 			add_opinion = {
 				who = ROOT

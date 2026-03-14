@@ -2326,6 +2326,124 @@ custom_button = {
 	tooltip = utubodi_unification_explanation_tooltip
 }
 
+custom_button = { #Celliande Archeology
+	name = celliande_province_button
+	tooltip = celliande_province_button_tt
+	potential = {
+		owner = {
+			tag = A56
+		}
+	}
+	trigger = {
+		OR = {
+			AND = {
+				province_id = 419 #Varlosen
+				custom_trigger_tooltip = {
+					tooltip = mission_completed_celliande_first_many_tt
+					owner = {
+						mission_completed = celliande_first_many
+					}
+				}
+			}
+			AND = {
+				province_id = 919 #Rhinmond
+				custom_trigger_tooltip = {
+					tooltip = mission_completed_celliande_first_many_tt
+					owner = {
+						mission_completed = celliande_first_many
+					}
+				}
+			}
+			AND = {
+				province_id = 312 #Quintenbury
+				custom_trigger_tooltip = {
+					tooltip = mission_completed_celliande_treachery_gisdenese_tt
+					owner = {
+						mission_completed = celliande_treachery_gisdenese
+					}
+				}
+			}
+			AND = {
+				province_id = 332 #Corseton
+				custom_trigger_tooltip = {
+					tooltip = mission_completed_celliande_great_necropolis_tt
+					owner = {
+						mission_completed = celliande_great_necropolis
+					}
+				}
+			}
+		}
+		owner = {
+			manpower = 2
+			mil_power = 50
+		}
+		has_building = mage_tower
+		if = {
+			limit = { has_province_flag = celliande_already_explored }
+			custom_trigger_tooltip = {
+				tooltip = celliande_already_explored.tt
+				always = no
+			}
+		}
+		else_if = {
+			limit = { has_province_flag = celliande_is_exploring }
+			custom_trigger_tooltip = {
+				tooltip = celliande_is_exploring.tt
+				always = no
+			}
+		}
+	}
+	effect = {
+		owner = {
+			add_manpower = -2
+			add_mil_power = -50
+		}
+		if = {
+			limit = { province_id = 419 }
+			owner = {
+				country_event = {
+					id = celliande.150
+				}
+			}
+			hidden_effect = {
+				set_province_flag = celliande_is_exploring
+			}
+		}
+		else_if = {
+			limit = { province_id = 919 }
+			owner = {
+				country_event = {
+					id = celliande.152
+				}
+			}
+			hidden_effect = {
+				set_province_flag = celliande_is_exploring
+			}
+		}
+		else_if = {
+			limit = { province_id = 312 }
+			owner = {
+				country_event = {
+					id = celliande.157
+				}
+			}
+			hidden_effect = {
+				set_province_flag = celliande_is_exploring
+			}
+		}
+		else_if = {
+			limit = { province_id = 332 }
+			owner = {
+				country_event = {
+					id = celliande.161
+				}
+			}
+			hidden_effect = {
+				set_province_flag = celliande_is_exploring
+			}
+		}
+	}
+}
 #################################
 # Anbennar Province UI Expanded #
 #################################

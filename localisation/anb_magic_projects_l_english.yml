@@ -1356,6 +1356,9 @@
  magic_project_homunculus.15.a:0 ""Age" them accordingly. Keep up the charade."
  magic_project_homunculus.15.b:0 "It's just a, uh, youthful complexion..."
 
+ magic_project_labyrinth_of_sorncell.0.t:0 "Kobolds in the Labyrinth"
+ magic_project_labyrinth_of_sorncell.0.d:0 "We got lost, but other than that it's pretty nice here ^^"
+ magic_project_labyrinth_of_sorncell.0.a:0 "Send dudes"
 
 #Project list text
  common_projects:0 "Standard Magical Projects"
@@ -1459,3 +1462,9 @@ black_herd_project_lichdom_lookahead: "We will attempt to become a §YLich§!, a
 black_herd_project_lichdom.name: "Rejection of Ik Magthaal"
 black_herd_project_lichdom_level: "Rejection of Ik Magthaal Progress"
 advancing_black_herd_project_lichdom_tt: "[This.Monarch.GetName] is progressing the §YRejection of Ik Magthaal§! Magical Project"
+#labyrinth_of_sorncell
+ labyrinth_of_sorncell.desc:0 "§YTODO AME TODO§!"
+ labyrinth_of_sorncell:0 "Labyrinth of Sorncell"
+ labyrinth_of_sorncell_lookahead:0 "TODO AME TODO"
+ labyrinth_of_sorncell.name:0 "Labyrinth of Sorncell"
+ labyrinth_of_sorncell_level:0 "Exploration Progress"  
