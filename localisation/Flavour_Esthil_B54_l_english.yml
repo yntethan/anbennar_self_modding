@@ -582,7 +582,7 @@
  B54_tt_toiling_souls_unrestricted: "§PToiling Souls§! are now gained from §Yall§! won battles against non-rebels.\n"
  B54_tt_magisterial_expedition_spawned: "§RThe Magisterial Expedition has arrived in [820.GetName]!§!"
  B54_tt_gleaming_blade_effect: "§RAll of our enemies will also gain this modifier!§!"
- B54_tt_aotd: "Rounding up the rebel Floodborn and Patricians will allow Army of the Dead to be cast instantly!"
+ B54_tt_aotd: "Rounding up the rebel Floodborn and Patricians will instantly allow us to field an Army of the Dead!"
 
  B54_tt_floodborn_source_of_power_easier: "The level of §YMagical Infrastructure§! required for §YA Source of Power§! has been reduced to §Y2§!."
 
@@ -595,6 +595,8 @@
 
  B54_tt_morgurax_moveable: "This monument can be moved using the §YRelocate Morgurax§! province button."
  B54_tt_no_castanor: "\nCompleting this mission will §Rprevent§! us from §YReviving Castan's Empire§!."
+
+ esthil_tt_14: "Every non-monstrous nation in Cannor gains -150 relations with us."
 
  # Privileges
  estate_mages_B54_mistress_of_the_lodge: "Mistress of the Lodge"
