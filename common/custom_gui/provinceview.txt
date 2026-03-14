@@ -2252,10 +2252,6 @@ custom_button = { # Esthil move Morgurax
 	potential = {
 		owner = {
 			is_or_was_tag = { tag = B54 }
-			OR = {
-				tag = FROM
-				is_subject_of = FROM
-			}
 		}
 		has_saved_global_event_target = B54_global_et_morgurax_location
 		OR = {

@@ -1705,10 +1705,7 @@ custom_window = {
 custom_icon = {
 	name = B54_gui_necronomics_sign_indicator 
 	potential = { 
-		OR = {
-			check_variable = { which = var_B54_gov_power_monthly_change value = 1 }
-			NOT = { check_variable = { which = var_B54_gov_power_monthly_change value = 0 } }
-		}
+		NOT = { is_variable_equal = { which = var_B54_gov_power_monthly_change value = 0 } }
 	}
 
 	frame = {
@@ -1717,7 +1714,7 @@ custom_icon = {
 	}
 	frame = {
 		number = 2
-		trigger = { NOT = { check_variable = { which = var_B54_gov_power_monthly_change value = 1 } } }
+		trigger = { always = yes }
 	}
 }
 

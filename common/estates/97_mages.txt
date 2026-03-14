@@ -633,7 +633,6 @@ estate_mages = {
 		### MT privileges for countries with ONLY ONE non-organization privilege
 
 		estate_mages_maidens_of_mists #Yinquan
-		estate_mages_necromancer_death_tax #Esthil
 		estate_mages_reeshi_bonds #Ghavaanaj
 		estate_mages_flamekeepers #Beikdugang
 		estate_mages_vazhatun_study_runes #Dur-Vazhatun
