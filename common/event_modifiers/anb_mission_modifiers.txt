@@ -40743,6 +40743,9 @@ B54_cmod_magic_project_mod_5_1 = { necromancy_experience_mod = 0.25 }
 B54_cmod_magic_project_mod_5_2 = { necromancy_experience_mod = 0.5 }
 B54_cmod_magic_project_mod_6_1 = { necromancy_experience_mod = 0.25 }
 B54_cmod_magic_project_mod_7_1 = { necromancy_experience_mod = 0.25 }
+B54_cmod_magic_project_mod_9_1 = { necromancy_experience_mod = 0.25 }
+B54_cmod_magic_project_mod_10_1 = { necromancy_experience_mod = 0.25 }
+B54_cmod_magic_project_mod_11_1 = { necromancy_experience_mod = 0.25 }
 
 # War of the Black Tower mods
 # Given to enemies.
