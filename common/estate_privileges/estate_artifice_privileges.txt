@@ -2858,7 +2858,7 @@ estate_artificers_hyti_circle = {
 	}
 }
 estate_artificers_kooras_riftbridgers = {
-	icon = privilege_artificers_grand_exhibition_hall
+	icon = privilege_covenblad_silver_reliquary
 	loyalty = 0.1
 	influence = 0.1
 	is_valid = {

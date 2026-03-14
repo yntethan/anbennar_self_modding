@@ -15,7 +15,7 @@ kooras_1 = {
 	}
 
 	kooras_tag_specific_mission_2 = {
-		icon = per_sword_of_our_faith
+		icon = mission_well_of_majesty
 		position = 2
 		required_missions = {
 			kooras_tag_specific_mission_1
@@ -101,7 +101,7 @@ kooras_1 = {
 	}
 
 	kooras_upon_the_ruins = {
-		icon = per_sword_of_our_faith
+		icon = mission_mayapan
 		position = 5
 		required_missions = {
 			kooras_unite_the_tribes
@@ -121,7 +121,7 @@ kooras_1 = {
 	}
 
 	kooras_settling_the_interior = {
-		icon = per_sword_of_our_faith
+		icon = pue_irrigation_canals
 		position = 6
 		required_missions = {
 			kooras_upon_the_ruins
@@ -520,7 +520,7 @@ kooras_2 = {
 	}
 
 	kooras_our_former_brothers = {
-		icon = per_sword_of_our_faith
+		icon = nah_holy_people
 		position = 7
 		required_missions = {
 			kooras_settling_the_interior
@@ -560,7 +560,7 @@ kooras_2 = {
 	}
 
 	kooras_largest_in_haraf = {
-		icon = per_sword_of_our_faith
+		icon = nah_dinetah
 		position = 8
 		required_missions = {
 			kooras_our_former_brothers
@@ -633,7 +633,7 @@ kooras_2 = {
 	}
 
 	kooras_what_they_call_artifice = {
-		icon = per_sword_of_our_faith
+		icon = mission_gnome_tinkering
 		position = 10
 		required_missions = {
 			kooras_the_arrival
@@ -682,7 +682,7 @@ kooras_3 = {
 	}
 
 	kooras_unite_the_tribes = {
-		icon = per_sword_of_our_faith
+		icon = mission_iroquois_the_five_people
 		position = 4
 		required_missions = {
 			kooras_tag_specific_mission_4
@@ -746,7 +746,7 @@ kooras_3 = {
 	}
 
 	kooras_making_amends = {
-		icon = per_sword_of_our_faith
+		icon = mission_aztec_city_alliance
 		position = 5
 		required_missions = {
 			kooras_unite_the_tribes
@@ -780,7 +780,7 @@ kooras_3 = {
 	}
 
 	kooras_proclaim_the_federation = {
-		icon = per_sword_of_our_faith
+		icon = mission_mesoamerican_tributes
 		position = 6
 		required_missions = {
 			kooras_upon_the_ruins
@@ -861,7 +861,7 @@ kooras_3 = {
 	}
 
 	kooras_singers_of_the_grass = {
-		icon = per_sword_of_our_faith
+		icon = mission_lit_harness_steppes
 		position = 7
 		required_missions = {
 			kooras_proclaim_the_federation
@@ -1024,7 +1024,7 @@ kooras_3 = {
 	}
 
 	kooras_army_of_all_kooras = {
-		icon = per_sword_of_our_faith
+		icon = mission_obsidian_blades
 		position = 8
 		required_missions = {
 			kooras_singers_of_the_grass
@@ -1055,7 +1055,7 @@ kooras_3 = {
 	}
 
 	kooras_the_arrival = {
-		icon = per_sword_of_our_faith
+		icon = mission_carribean_cn
 		position = 9
 		required_missions = {
 			kooras_largest_in_haraf
@@ -1097,7 +1097,7 @@ kooras_3 = {
 	}
 
 	kooras_sister_cities = {
-		icon = per_sword_of_our_faith
+		icon = mission_guilds_of_barcelona
 		position = 10
 		required_missions = {
 			kooras_the_arrival
@@ -1259,7 +1259,7 @@ kooras_3 = {
 	}
 
 	kooras_age_of_jaakaiin = {
-		icon = per_sword_of_our_faith
+		icon = mission_look_west
 		position = 11
 		required_missions = {
 			kooras_what_they_call_artifice
@@ -1309,7 +1309,7 @@ kooras_4 = {
 	}
 
 	kooras_blood_wars = {
-		icon = per_sword_of_our_faith
+		icon = mission_aztec_flower_wars
 		position = 1
 
 		trigger = {
@@ -1336,7 +1336,7 @@ kooras_4 = {
 	}
 
 	kooras_gather_the_tribe = {
-		icon = per_sword_of_our_faith
+		icon = mission_calpulli_household
 		position = 3
 		required_missions = {
 			kooras_blood_wars
@@ -1373,7 +1373,7 @@ kooras_4 = {
 	}
 
 	kooras_city_of_brothers = {
-		icon = per_sword_of_our_faith
+		icon = mission_lake_texcoco
 		position = 7
 		required_missions = {
 			kooras_proclaim_the_federation
@@ -1399,7 +1399,7 @@ kooras_4 = {
 	}
 
 	kooras_the_water_arts = {
-		icon = per_sword_of_our_faith
+		icon = mission_chapultepec_aqueduct
 		position = 8
 		required_missions = {
 			kooras_city_of_brothers
@@ -1446,7 +1446,7 @@ kooras_4 = {
 	}
 
 	kooras_the_torn_land = {
-		icon = per_sword_of_our_faith
+		icon = mission_invade_island
 		position = 9
 		required_missions = {
 			kooras_the_water_arts
@@ -1523,7 +1523,7 @@ kooras_5 = {
 	}
 
 	kooras_across_the_waterworld = {
-		icon = per_sword_of_our_faith
+		icon = mission_dhr_arabian_ports
 		position = 5
 		required_missions = {
 			kooras_unite_the_tribes
@@ -1561,7 +1561,7 @@ kooras_5 = {
 	}
 
 	kooras_blood_to_afar = {
-		icon = per_sword_of_our_faith
+		icon = sio_european_trade
 		position = 6
 		required_missions = {
 			kooras_across_the_waterworld
@@ -1615,7 +1615,7 @@ kooras_5 = {
 	}
 
 	kooras_in_honor_of_kseldos = {
-		icon = per_sword_of_our_faith
+		icon = mission_crystal_cave
 		position = 7
 		required_missions = {
 			kooras_proclaim_the_federation

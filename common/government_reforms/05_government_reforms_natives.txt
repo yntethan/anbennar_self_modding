@@ -976,7 +976,7 @@ ardimyan_unified_agriculture = {
 }
 
 law_of_change = {
-	icon = "bloodgroves_law"
+	icon = "mng_seal_of_the_emperor"
 	potential = {
 		primary_culture = kooras
 	}
@@ -1002,7 +1002,7 @@ law_of_change = {
 }
 
 kooras_federation = {
-	icon = "native_settle_down_reform"
+	icon = "organising_our_religion_reform"
 	lock_level_when_selected = yes
 	fixed_rank = 0
 	potential = {
