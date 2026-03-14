@@ -219,7 +219,7 @@
  kooras_t4_reform_tt:0 "Unlocks Tier 4 Government Reform '§YLaw of Change§!'."
  kooras_free_palisade_tt:0 "This modifier will disappear once we §Ysettle§!."
  kooras_the_water_arts_tt:0 "The duration of these modifiers is extended by §Y1§! year every time we §Ysettle§! tribal development in the province, but will not grant §Yinstitution progress§! to any institution after the §YRenaissance§!."
- kooras_settle_across_the_waterworld_tt:0 "Unlocks '§YSettle Across the Waterworld§! decision, which grants the ability to add far-away §Yisland§! provinces to your §Ytribal land§!."
+ kooras_settle_across_the_waterworld_tt:0 "Unlocks '§YSettle Across the Waterworld§!'' decision, which grants the ability to add far-away §Yisland§! provinces to your §Ytribal land§!."
  kooras_settle_across_the_waterworld_trigger_tt:0 "You need to have §Y4§! units on any uncolonized §Yisland§! province in the §YTorn Lands§!, §YRuin Proper§!, §YEordand§! or §YEffelai§! subcontinents that is not already part of your §Ytribal land§!."
  kooras_settle_across_the_waterworld_effect_tt:0 "A random province that matches the requirements will be §Gadded§! to your §Ytribal land§!, and the units will be §Rdestroyed§!."
  kooras_unlock_racial_inventions_tt:0 "We will unlock three racial §YArtifice Inventions§! from our small friends: §YSoarwing Grafts§! from the kobolds, §YScrap Mechs§! from the goblins, and §YPrefabricated City Constructors§! from the gnomes."

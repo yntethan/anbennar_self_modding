@@ -121,7 +121,7 @@ kooras_1 = {
 	}
 
 	kooras_settling_the_interior = {
-		icon = pue_irrigation_canals
+		icon = mission_pue_irrigation_cannals
 		position = 6
 		required_missions = {
 			kooras_upon_the_ruins
@@ -224,7 +224,7 @@ kooras_2 = {
 	}
 
 	kooras_tag_specific_mission_1 = {
-		icon = per_sword_of_our_faith
+		icon = mission_gain_mana
 		position = 1
 
 		trigger = {
@@ -324,7 +324,7 @@ kooras_2 = {
 	}
 
 	kooras_tag_specific_mission_3 = {
-		icon = per_sword_of_our_faith
+		icon = mission_aztec_religious_classes
 		position = 2
 		required_missions = {
 			kooras_tag_specific_mission_1
@@ -427,7 +427,7 @@ kooras_2 = {
 	}
 
 	kooras_tag_specific_mission_4 = {
-		icon = per_sword_of_our_faith
+		icon = mission_empowerment
 		position = 3
 		required_missions = {
 			kooras_tag_specific_mission_2
@@ -520,7 +520,7 @@ kooras_2 = {
 	}
 
 	kooras_our_former_brothers = {
-		icon = nah_holy_people
+		icon = mission_nah_holy_people
 		position = 7
 		required_missions = {
 			kooras_settling_the_interior
@@ -560,7 +560,7 @@ kooras_2 = {
 	}
 
 	kooras_largest_in_haraf = {
-		icon = nah_dinetah
+		icon = mission_nah_dinetah
 		position = 8
 		required_missions = {
 			kooras_our_former_brothers
@@ -682,7 +682,7 @@ kooras_3 = {
 	}
 
 	kooras_unite_the_tribes = {
-		icon = mission_iroquois_the_five_people
+		icon = mission_iroquois_the_five_nations
 		position = 4
 		required_missions = {
 			kooras_tag_specific_mission_4
@@ -1055,7 +1055,7 @@ kooras_3 = {
 	}
 
 	kooras_the_arrival = {
-		icon = mission_carribean_cn
+		icon = mission_caribbean_cn
 		position = 9
 		required_missions = {
 			kooras_largest_in_haraf
@@ -1309,7 +1309,7 @@ kooras_4 = {
 	}
 
 	kooras_blood_wars = {
-		icon = mission_aztec_flower_wars
+		icon = mission_aztecs_flower_wars
 		position = 1
 
 		trigger = {
@@ -1523,7 +1523,7 @@ kooras_5 = {
 	}
 
 	kooras_across_the_waterworld = {
-		icon = mission_dhr_arabian_ports
+		icon = mission_arabian_ports
 		position = 5
 		required_missions = {
 			kooras_unite_the_tribes
@@ -1561,7 +1561,7 @@ kooras_5 = {
 	}
 
 	kooras_blood_to_afar = {
-		icon = sio_european_trade
+		icon = mission_sio_european_trade
 		position = 6
 		required_missions = {
 			kooras_across_the_waterworld
