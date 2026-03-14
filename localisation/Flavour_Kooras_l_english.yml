@@ -131,7 +131,7 @@
  kooras_events.20.d:0 "TODO"
  kooras_events.20.a:0 "TODO"
 
- kooras_events.21.t:0 "Braving the Deep Tide"
+ kooras_events.21.t:0 "Raptures of the Deep"
  kooras_events.21.d:0 "TODO"
  kooras_events.21.a:0 "TODO"
 
@@ -170,9 +170,9 @@
 
  #Decisions
 
- kooras_settle_across_the_waterworld_title:0 "Settle Across the Waterwold"
+ kooras_settle_across_the_waterworld_title:0 "Settle Across the Waterworld"
  kooras_settle_across_the_waterworld_desc:0 "TODO"
- kooras_recruit_explorer_title:0 "TODO Recruit Explorer"
+ kooras_recruit_explorer_title:0 "Recruit an Adventurous Ja'adkali"
  kooras_recruit_explorer_desc:0 "TODO"
  estate_artificers_kooras_build_magical_longhouse_title:0 "Artificers: Build Magical Longhouse"
  estate_artificers_kooras_build_magical_longhouse_desc:0 "TODO"
@@ -188,27 +188,27 @@
  kooras_free_palisade:0 "TODO Free Palisade"
  kooras_city_along_the_rivers:0 "City Along the Rivers"
  kooras_water_arts:0 "TODO Water-Arts"
- kooras_federation_member:0 "TODO Federation Member"
- kooras_favor_bonus:0 "TODO Favor Bonus"
- kooras_integration_bonus:0 "TODO Integration Bonus"
- kooras_capital:0 "Kooras Capital"
+ kooras_federation_member:0 "Burgeoning Civilization"
+ kooras_favor_bonus:0 "Healed Scars"
+ kooras_integration_bonus:0 "Unifying Yaahsepaal"
+ kooras_capital:0 "Great Kyin"
  kooras_recruit_explorer_cooldown:0 "TODO Recruit Explorer Cooldown"
  kooras_blood_trade:0 "Blood Trade"
- kooras_monument_of_kseldos:0 "Monument of Kseldos"
+ kooras_monument_of_kseldos:0 "The K'il'uil Siiken"
  kooras_kaiinpi_pastoralism_U29:0 "Kaiinpi Pastoralism"
  kooras_kaiinpi_pastoralism_other:0 "Kaiinpi Pastoralism"
  kooras_army_of_all_kooras_modifier:0 "Army of All Kooras"
  kooras_great_herd:0 "Great Herd"
- kooras_kaiinpi_buff:0 "TODO Kaiinpi Buff"
- kooras_blood_dive_cooldown:0 "TODO Blood Dive Cooldown"
- kooras_riftbridgers_seat:0 "TODO Riftbridgers Seat"
+ kooras_kaiinpi_buff:0 "Bardic Inspiration"
+ kooras_blood_dive_cooldown:0 "Flowering of a New Generation"
+ kooras_riftbridgers_seat:0 "Fissured Axis"
  kooras_tribal_dev_remove:0 "Diverted Resources"
 
  #Goverment Reforms
 
  law_of_change:0 "Law of Change"
  law_of_change_desc:0 "TODO"
- mechanic_kooras_native_building_conversion_yes:0 "Upon reforming out of §YNative§! government, certain §YNative§! buildings will be converted to a §YSettled§! equivalent:\n§YGreat Trails§! become §YBarracks§!\n§YThree Sister Fields§! and §YStorehouses§! become §YWorkshops§!\n\nThis will cost §R1§! government reform progress per building."
+ mechanic_kooras_native_building_conversion_yes:0 "Upon reforming out of §YNative§! government, certain §YNative§! buildings will be converted to a §YSettled§! equivalent:\n§YGreat Trails§! become §YBarracks§!\n§YThree Sister Fields§! and §YStorehouses§! become §YWorkshops§!\n\nThis will cost §R1§! reform progress per building."
  kooras_federation:0 "Kooras Federation"
  kooras_federation_desc:0 "TODO"
  
@@ -225,23 +225,25 @@
  kooras_unlock_racial_inventions_tt:0 "We will unlock three racial §YArtifice Inventions§! from our small friends: §YSoarwing Grafts§! from the kobolds, §YScrap Mechs§! from the goblins, and §YPrefabricated City Constructors§! from the gnomes."
  kooras_recruit_explorer_unlock_tt:0 "Unlocks '§YTODO Recruit Explorer§!' decision, which grants the ability to recruit an explorer every 10 years as long as we keep our §YNative§! government."
  kooras_recruit_explorer_cooldown_tt:0 "This decision has a cooldown of §Y10§! years."
- kooras_livestock_tt:0 "§Y8§! random grasslands provinces will have a §G50§!% chance of changing trade goods to §YLivestock§!."
+ kooras_livestock_tt:0 "§Y8§! random grasslands provinces will have a §G50%§! chance of changing trade goods to §YLivestock§!."
  kooras_kaiinpi_pastoralism_tt:0 "TODO Kaiinpi pastoralism"
- kooras_settling_in_provinces_tt:0 "TODO Settling."
+ kooras_settling_in_provinces_tt:0 "§YKooras§! will settle in the province of §YTli'yam Kyin§!, §YLeptone§! will settle in the province of §YTsewee Kyin§!, and §YKaiinpi§! will settle in the provinces of §YSoostar'napo§!, §YTihrik'al§!, §YTumbar Silepa§! and §YYaléembal§!."
  kooras_share_reformprogress_tt:0 "Whenever §YHaraf§! or §YKaiinpi§! takes a new government reform, the other country will gain §G25§! reform progress."
  kooras_court_mage_upgrade_1_tt:0 "Employed §YCourt Mages§! will now grant §G-1%§! Technology Cost per level."
  kooras_court_mage_upgrade_2_tt:0 "Employed §YCourt Mages§! will now grant §G-2%§! Technology Cost per level."
  kooras_kaiinpi_trade_good_change_tt:0 "Up to §Y4§! jungle provinces in our tribal land will switch their trade goods: §G40%§! chance of §YCacao§!, §G30%§! chance of §YSugar§! and §G30%§! chance of §YCoffe§!."
  kooras_triarchy_adventurers_spawned_tt:0 "The three §YSmallfolk§! artificer cities have spawned."
- kooras_spread_minority_by_pulse_tt:0 "TODO Spread Minority By Pulse"
- kooras_blood_dive_button_tt:0 "TODO Blood Dive Button"
- kooras_unlock_blood_dive_tt:0 "TODO Unlock Blood Dive"
- kooras_blood_dive_event_tt:0 "TODO Blood Dive Event"
- kooras_leptone_half_cost_blood_dive_tt:0 "TODO Leptone Half Cost Blood Dive"
+ kooras_spread_minority_by_pulse_tt:0 "§YGnomish§!, §YGoblin§! and §YKobold§! minorities will start to spread throughout your provinces every §Y4§! years, favoring provinces with §YPrecursor Relics§!, §YDamestear§! and §YWorkshops§!."
+ kooras_blood_dive_button_tt:0 "Perform a §YBlood Dive§!"
+ kooras_unlock_blood_dive_tt:0 "Unlock the §YPerform a Blood Dive§! province button"
+ kooras_blood_dive_event_tt:0 "Our expedition will return with one of three rewards:\n§Y60%§! chance of obtaining §G2§! crowns per development in the province.\n§Y30%§! chance of changing the province's trade good to §YDamestear§! for §Y7§! to §Y15§! years.\n§Y10%§! chance of changing the province's trade good to §YPrecursor Relics§! for §Y7§! to §Y15§! years.\n(You can only obtain a maximum of §Y5§! trade goods across your country through this province button.)"
+ kooras_leptone_half_cost_blood_dive_tt:0 "Reduce the cost of §YBlood Dives§! by §G-50%§!."
  kooras_spawns_court_mages_tt:0 "This will spawn a §Ghalf-cost§! §YCourt Mage§! advisor every few years as long as there are none in our court."
- kooras_build_magical_longhouse_trigger_tt:0 "TODO Magical Longhouse Trigger"
- kooras_build_magical_longhouse_effect_tt:0 "TODO Magical Longhouse Effect"
+ kooras_build_magical_longhouse_trigger_tt:0 "At least one province we own has a §Yfree building slot§! and §Yis not constructing anything§!.\nIf we have not yet built one §YMage Tower§! in each area required to form §YKooyaahse§! (§YGommiochand§!, §YTaldoud Kaysa§!, §!Mestikardu§!, §YKoonbepa§!, §YThe Tokal§!, §YZurzumexia§!, §YPontuzex§! and §YMik'idaxepi§!), the province needs to be part of one of these areas."
+ kooras_build_magical_longhouse_effect_tt:0 "§YMage Tower§! construction will be prioritized in the areas required to form §YKooyaahse§! (§YGommiochand§!, §YTaldoud Kaysa§!, §YMestikardu§!, §YKoonbepa§!, §YThe Tokal§!, §YZurzumexia§!, §YPontuzex§! and §YMik'idaxepi§!).\nWhen a §YMage Tower§! is constructed in one of these areas, we will gain §G-2%§! Artificer Research Speed, once per area."
  kooras_tribal_dev_remove_tt:0 "This modifier will remove §R6§! tribal development over the course of §Y10§! years."
+ kooras_leptone_get_reformprogress_on_blood_dive_tt:0 "You will gain §G10§! reform progress for the first time you perform a §YBlood Dive§! per province neighboring the §YWest Gulf of Haraf§! sea tile."
+ kooras_feudalism_on_settling_tt:0 "Gain §G+10%§! "
 
  #Estate Privileges
 
@@ -276,7 +278,7 @@
  customMissionDescFourG44:0 "TODO Leptone Desc"
 
  #Opinion Modifier
- kooras_happy_smallfolk:0 "TODO Happy Smallfolk"
+ kooras_happy_smallfolk:0 "Shared Land"
 
  #Variable
  koorasAmountOfBloodDives:0 "Number of Blood Dives Performed"

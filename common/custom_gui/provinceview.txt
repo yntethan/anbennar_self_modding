@@ -2213,6 +2213,30 @@ custom_button = {
 			}
 		}
 		custom_tooltip = kooras_blood_dive_event_tt
+		if = {
+			limit = {
+				owner = {
+					has_country_flag = kooras_leptone_get_reformprogress_on_blood_dive
+				}
+				OR = {
+					province_id = 2078
+					province_id = 2077
+					province_id = 2076
+					province_id = 2075
+					province_id = 2074
+					province_id = 2151
+					province_id = 2152
+					province_id = 2154
+				}
+				NOT = {
+					has_province_flag = kooras_leptone_get_reformprogress_on_blood_dive_check
+				}
+			}
+			set_province_flag = kooras_leptone_get_reformprogress_on_blood_dive_check
+			owner = {
+				change_government_reform_progress = 10
+			}
+		}
 	}
 }
 

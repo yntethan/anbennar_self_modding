@@ -682,6 +682,8 @@ country_event = {
 			}
 			add_mil_power = -50
 		}
+		set_country_flag = kooras_leptone_get_reformprogress_on_blood_dive
+		custom_tooltip = kooras_leptone_get_reformprogress_on_blood_dive_tt
 	}
 }
 
