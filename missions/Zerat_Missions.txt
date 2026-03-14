@@ -350,7 +350,7 @@ zerat_1 = {
 				any_known_country = {
 					OR = {
 						capital_scope = {
-							superregion = fangaulan_superregion
+							superregion = fangaula_superregion
 						}
 						capital_scope = {
 							region = kheterata_region
@@ -361,7 +361,7 @@ zerat_1 = {
 			}
 			any_known_country = {
 				capital_scope = {
-					superregion = fangaulan_superregion
+					superregion = fangaula_superregion
 				}
 				has_opinion_modifier = {
 					who = ROOT
@@ -962,8 +962,8 @@ zerat_2 = {
 
 		trigger = {
 			OR = {
-				theologian = 4
-				has_adm_advisor_3 = yes
+				theologian = 3
+				has_adm_advisor_4 = yes
 			}
 			5921 = { #Zerat
 				is_capital_of = ROOT

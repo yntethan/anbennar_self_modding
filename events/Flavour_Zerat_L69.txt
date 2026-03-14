@@ -17,7 +17,7 @@ country_event = {
 	immediate = {
 		if = {
 			limit = {
-				NOT = { 
+				NOT = {
 					estate_loyalty = {
 						estate = estate_nobles
 						loyalty = 30
@@ -674,8 +674,8 @@ country_event = { #5 Year Pulse Zerat
 		name = flavour_zerat.1019.a
 		if = {
 			limit = {
-				mission_completed = zerat_reclaim_our_home 
-				NOT = { has_country_flag = zerat_subservient_naga } 
+				mission_completed = zerat_reclaim_our_home
+				NOT = { has_country_flag = zerat_subservient_naga }
 			}
 			if = {
 				limit = {
@@ -919,6 +919,24 @@ country_event = {
 		override_country_name = ANZARA
 		set_country_flag = zerat_anzara_formed
 		country_event = { id = ideagroups.1 } #Swap Ideas
+		if = {
+			limit = {
+				anb_being_school_trigger_lizardfolk = yes
+			}
+			set_religious_school = {
+				group = lizardfolk_religion
+				school = being_sculptors_school_victorius
+			}
+		}
+		else_if = {
+			limit = {
+				anb_fate_school_trigger_lizardfolk = yes
+			}
+			set_religious_school = {
+				group = lizardfolk_religion
+				school = fate_sculptors_school_victorius
+			}
+		}
 		clr_country_flag = zerat_zerat_button
 		clr_country_flag = zerat_karassk_button
 		clr_country_flag = anzara_resurgence
@@ -929,7 +947,7 @@ country_event = {
 			}
 		}
 		set_country_flag = anzara_hegemony
-		
+
 		if = {
 			limit = {
 				any_known_country = {
@@ -1291,7 +1309,7 @@ country_event = {
 }
 
 country_event = { #To Govern All
-	id = flavour_zerat.8 
+	id = flavour_zerat.8
 	title = flavour_zerat.8.t
 	desc = flavour_zerat.8.d
 	picture = DIPLOMACY_eventPicture
@@ -1346,7 +1364,7 @@ country_event = { #To Govern All
 }
 
 country_event = { #A Worthy Capital
-	id = flavour_zerat.9 
+	id = flavour_zerat.9
 	title = flavour_zerat.9.t
 	desc = flavour_zerat.9.d
 	picture = DIPLOMACY_eventPicture
@@ -1405,7 +1423,7 @@ country_event = { #A Worthy Capital
 			anzara_triplet_capital_effect = yes
 		}
 	}
-	
+
 	after = {
 		add_country_modifier = {
 			name = zerat_triple_capital_cd
@@ -1416,7 +1434,7 @@ country_event = { #A Worthy Capital
 }
 
 country_event = { #The Second Northern Expedition
-	id = flavour_zerat.10 
+	id = flavour_zerat.10
 	title = flavour_zerat.10.t
 	desc = flavour_zerat.10.d
 	picture = DIPLOMACY_eventPicture
