@@ -409,9 +409,7 @@ country_event = {
 			factor = 20
 		}
 		owner = {
-			capital_scope = {
-				light_ship = PREV
-			}
+			light_ship = ROOT
 		}
 	}
 }

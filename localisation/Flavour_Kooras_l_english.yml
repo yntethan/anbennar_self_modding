@@ -219,7 +219,7 @@
  kooras_t4_reform_tt:0 "Unlocks Tier 4 Government Reform '§YLaw of Change§!'."
  kooras_free_palisade_tt:0 "This modifier will disappear once we §Ysettle§!."
  kooras_the_water_arts_tt:0 "The duration of these modifiers is extended by §Y1§! year every time we §Ysettle§! tribal development in the province, but will not grant §Yinstitution progress§! to any institution after the §YRenaissance§!."
- kooras_settle_across_the_waterworld_tt:0 "Unlocks '§YSettle Across the Waterworld§!'' decision, which grants the ability to add far-away §Yisland§! provinces to your §Ytribal land§!."
+ kooras_settle_across_the_waterworld_tt:0 "Unlocks '§YSettle Across the Waterworld§!' decision, which grants the ability to add far-away §Yisland§! provinces to your §Ytribal land§!."
  kooras_settle_across_the_waterworld_trigger_tt:0 "You need to have §Y4§! units on any uncolonized §Yisland§! province in the §YTorn Lands§!, §YRuin Proper§!, §YEordand§! or §YEffelai§! subcontinents that is not already part of your §Ytribal land§!."
  kooras_settle_across_the_waterworld_effect_tt:0 "A random province that matches the requirements will be §Gadded§! to your §Ytribal land§!, and the units will be §Rdestroyed§!."
  kooras_unlock_racial_inventions_tt:0 "We will unlock three racial §YArtifice Inventions§! from our small friends: §YSoarwing Grafts§! from the kobolds, §YScrap Mechs§! from the goblins, and §YPrefabricated City Constructors§! from the gnomes."
@@ -242,7 +242,7 @@
  kooras_build_magical_longhouse_effect_tt:0 "§YMage Tower§! construction will be prioritized in the areas required to form §YKooyaahse§! (§YGommiochand§!, §YTaldoud Kaysa§!, §YMestikardu§!, §YKoonbepa§!, §YThe Tokal§!, §YZurzumexia§!, §YPontuzex§! and §YMik'idaxepi§!).\nWhen a §YMage Tower§! is constructed in one of these areas, we will gain §G-2%§! Artificer Research Speed, once per area."
  kooras_tribal_dev_remove_tt:0 "This modifier will remove §R6§! tribal development over the course of §Y10§! years."
  kooras_leptone_get_reformprogress_on_blood_dive_tt:0 "You will gain §G10§! reform progress for the first time you perform a §YBlood Dive§! per province neighboring the §YWest Gulf of Haraf§! sea tile."
- kooras_light_ship_on_blood_dive_tt:0 "Performing a §YBlood Dive§! will now have §G20%§! chance to spawn a §YLight Ship§! in the capital."
+ kooras_light_ship_on_blood_dive_tt:0 "Performing a §YBlood Dive§! will now have §G20%§! chance to spawn a §YLight Ship§! in our capital."
  kooras_feudalism_on_settling_tt:0 "Gain §G+10%§! Feudalism institution progress on our capital every time we §Ysettle§!."
  kooras_light_ship_on_blood_dive_effect_tt:0 "We will have §G20%§! chance of spawning a §YLight Ship§! in our capital."
 

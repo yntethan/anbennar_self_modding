@@ -1548,11 +1548,9 @@ kooras_5 = {
 					who = owner
 					amount = 4
 				}
-				ROOT = {
-                    light_ship = PREV 
-                    light_ship = PREV 
-                    light_ship = PREV 
-				}
+                light_ship = ROOT
+                light_ship = ROOT
+                light_ship = ROOT
 				add_building = dock
 			}
 			set_country_flag = kooras_recruit_explorer_unlock
