@@ -1037,97 +1037,6 @@ gacha_setup_next_legend = {
 	}
 }
 
-L40_apply_subject_gacha_and_mission_effects = {
-	every_owned_province = {
-		limit = { has_province_modifier = L40_ananena_howls }
-		cede_province = L40
-	}
-	if = {
-		limit = {
-			overlord = { has_country_flag = LegendAguntat }
-		}
-		every_owned_province = {
-			limit = { has_fort_building_trigger = yes }
-			if = {
-				limit = { has_building = fort_15th }
-				add_province_modifier = {
-					name = gacha_aguntat_fort1
-					duration = -1
-				}
-			}
-			else_if = {
-				limit = { has_building = fort_16th }
-				add_province_modifier = {
-					name = gacha_aguntat_fort2
-					duration = -1
-				}
-			}
-			else_if = {
-				limit = { has_building = fort_17th }
-				add_province_modifier = {
-					name = gacha_aguntat_fort3
-					duration = -1
-				}
-			}
-			else = {
-				add_province_modifier = {
-					name = gacha_aguntat_fort4
-					duration = -1
-				}
-			}
-		}
-	}
-	if = {
-		limit = {
-			overlord = { has_country_flag = LegendZenidir }
-		}
-		every_owned_province = {
-			limit = { trade_goods = damestear }
-			add_province_modifier = {
-				name = gacha_zenidir_prov
-				duration = -1
-			}
-		}
-	}
-	if = {
-		limit = {
-			overlord = { mission_completed = L40_maranakavi_deep_pockets }
-		}
-		every_owned_province = {
-			limit = { island = yes }
-			cede_province = L40
-			add_province_modifier = {
-				name = L40_call_of_the_sea
-				duration = -1
-			}
-		}
-	}
-	if = {
-		limit = { has_global_flag = TheRiftGlobal }
-		every_owned_province = {
-			limit = { religion_group = bulwari }
-			add_province_modifier = {
-				name = L40_mended_rift
-				duration = -1
-			}
-		}
-	}
-}
-
-clear_subject_gacha_effects = {
-	every_owned_province = {
-		remove_province_modifier = gacha_zenidir_prov
-		remove_province_modifier = gacha_aguntat_fort1
-		remove_province_modifier = gacha_aguntat_fort2
-		remove_province_modifier = gacha_aguntat_fort3
-		remove_province_modifier = gacha_aguntat_fort4
-	}
-	clr_country_flag = trade_power_transfer_ld_flag
-	clr_country_flag = encourage_cash_crops_ld_flag
-	clr_country_flag = increase_naval_force_limit_ld_flag
-	clr_country_flag = increase_gold_tax_ld_flag
-}
-
 gacha_amilak_effect = {
 	if = {
 		limit = { has_country_flag = LegendAmilak }
@@ -1225,4 +1134,559 @@ grease_wheels = {
 	clr_country_flag = wheel_4_flag
 	clr_country_flag = wheel_5_flag
 	clr_country_flag = wheel_6_flag
+}
+
+#MT stuff starts here
+
+L40_apply_subject_gacha_and_mission_effects = {
+	every_owned_province = {
+		limit = { has_province_modifier = L40_ananena_howls }
+		cede_province = L40
+	}
+	if = {
+		limit = {
+			overlord = { has_country_flag = LegendAguntat }
+		}
+		every_owned_province = {
+			limit = { has_fort_building_trigger = yes }
+			if = {
+				limit = { has_building = fort_15th }
+				add_province_modifier = {
+					name = gacha_aguntat_fort1
+					duration = -1
+				}
+			}
+			else_if = {
+				limit = { has_building = fort_16th }
+				add_province_modifier = {
+					name = gacha_aguntat_fort2
+					duration = -1
+				}
+			}
+			else_if = {
+				limit = { has_building = fort_17th }
+				add_province_modifier = {
+					name = gacha_aguntat_fort3
+					duration = -1
+				}
+			}
+			else = {
+				add_province_modifier = {
+					name = gacha_aguntat_fort4
+					duration = -1
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			overlord = { has_country_flag = LegendZenidir }
+		}
+		every_owned_province = {
+			limit = { trade_goods = damestear }
+			add_province_modifier = {
+				name = gacha_zenidir_prov
+				duration = -1
+			}
+		}
+	}
+	if = {
+		limit = {
+			overlord = { mission_completed = L40_maranakavi_deep_pockets }
+		}
+		every_owned_province = {
+			limit = { island = yes }
+			cede_province = L40
+			add_province_modifier = {
+				name = L40_call_of_the_sea
+				duration = -1
+			}
+		}
+	}
+	if = {
+		limit = { has_global_flag = TheRiftGlobal }
+		every_owned_province = {
+			limit = { religion_group = bulwari }
+			add_province_modifier = {
+				name = L40_mended_rift
+				duration = -1
+			}
+		}
+	}
+}
+
+clear_subject_gacha_effects = {
+	every_owned_province = {
+		remove_province_modifier = gacha_zenidir_prov
+		remove_province_modifier = gacha_aguntat_fort1
+		remove_province_modifier = gacha_aguntat_fort2
+		remove_province_modifier = gacha_aguntat_fort3
+		remove_province_modifier = gacha_aguntat_fort4
+	}
+	clr_country_flag = trade_power_transfer_ld_flag
+	clr_country_flag = encourage_cash_crops_ld_flag
+	clr_country_flag = increase_naval_force_limit_ld_flag
+	clr_country_flag = increase_gold_tax_ld_flag
+}
+
+L40_on_war_won_effect = {
+	if = {
+		limit = {
+			has_country_flag = L40_trade_conflict_win_flag
+		}
+		if = {
+			limit = { FROM = { owns = 5529 } }
+			5529 = { cede_province = ROOT }
+		}
+		if = {
+			limit = { FROM = { owns = 5505 } }
+			5505 = { cede_province = ROOT }
+		}
+		if = {
+			limit = {
+				5529 = { country_or_subject_holds = ROOT }
+				5505 = { country_or_subject_holds = ROOT }
+			}
+			clr_country_flag = L40_trade_conflict_win_flag
+			denibari_region = {
+				limit = { trade_goods = slaves }
+				add_permanent_province_modifier = {
+					name = L40_mengi_hindered_slave_trade
+					duration = -1
+				}
+			}
+			yetefesefi_region = {
+				limit = { trade_goods = slaves }
+				add_permanent_province_modifier = {
+					name = L40_mengi_hindered_slave_trade
+					duration = -1
+				}
+			}
+			telekenid_region = {
+				limit = { trade_goods = slaves }
+				add_permanent_province_modifier = {
+					name = L40_mengi_hindered_slave_trade
+					duration = -1
+				}
+			}
+			dreksaret_region = {
+				limit = { trade_goods = slaves }
+				add_permanent_province_modifier = {
+					name = L40_mengi_hindered_slave_trade
+					duration = -1
+				}
+			}
+		}
+	}
+	if = {
+		limit = { has_country_flag = LegendBanniDiakarida }
+		add_republican_tradition = 3
+	}
+}
+
+L40_on_trade_good_changed_effect = {
+	if = {
+		limit = {
+			OR = {
+				owner = { has_country_flag = LegendZenidir }
+				overlord = { has_country_flag = LegendZenidir }
+			}
+			trade_goods = damestear
+		}
+		add_province_modifier = {
+			name = gacha_zenidir_prov
+			duration = -1
+		}
+	}
+	if = {
+		limit = {
+			has_province_modifier = gacha_zenidir_prov
+			NOT = { trade_goods = damestear }
+		}
+		remove_province_modifier = gacha_zenidir_prov
+	}
+	if = {
+		limit = {
+			OR = {
+				has_province_modifier = L40_sudden_boon
+				has_province_modifier = L40_mysterious_blight
+				has_province_modifier = L40_permanent_boon
+			}
+		}
+		remove_province_modifier = L40_sudden_boon
+		remove_province_modifier = L40_mysterious_blight
+		remove_province_modifier = L40_permanent_boon
+	}
+	if = {
+		limit = { has_province_modifier = L40_mengi_hindered_slave_trade }
+		remove_province_modifier = L40_mengi_hindered_slave_trade
+	}
+	if = {
+		limit = { has_province_modifier = L40_end_of_the_line }
+		remove_province_modifier = L40_end_of_the_line
+	}
+}
+
+create_kizynakavi_subject = {
+	create_subject = {
+		subject_type = kizynakavi_subject
+		subject = $country$
+	}
+	hidden_effect = {
+		$country$ = {
+			change_government_to_republic = yes
+			add_government_reform = kizynakavi_reform
+			set_estate_privilege = estate_burghers_wheel_subjects
+			largest_increase_of_halfling_tolerance_effect = yes
+			largest_increase_of_halfling_tolerance_effect = yes
+			L40_apply_subject_gacha_and_mission_effects = yes
+		}
+		if = {
+			limit = { $country$ = { NOT = { religion = nakavy_avo } } }
+			set_country_flag = force_converted
+			$country$ = { change_religion = nakavy_avo }
+			$country$ = { force_converted = yes }
+		}
+		$country$ = { set_country_flag = supernaturally_bound_faith }
+		if = {
+			limit = { 
+				has_country_flag = L40_triple_three_flag
+				$country$ = { culture_group = lizardfolk } 
+			}
+			$country$ = {
+				add_country_modifier = {
+					name = L40_in_final_service
+					duration = -1
+				}
+			}
+		}
+	}
+}
+
+nakavi_ruler_effect = {
+	define_ruler = {
+		min_age = 18
+		max_age = 60
+		culture = ROOT
+		religion = ROOT
+		random_gender = yes
+		hide_skills = yes
+	}
+	if = {
+		limit = { has_country_flag = L40_little_folk }
+		random = {
+			chance = 50
+			force_add_normal_ruler_personality = { personality = peasant_revolt_leader_personality }
+		}
+	}
+	random = { #I'm about 90% sure this does nothing for republics and will have no visible game impact, I just think it's funny
+		chance = 50
+		set_ruler_flag = is_gay
+	}
+}
+
+L40_on_province_owner_changed_effect = {
+	if = {
+		limit = { 
+			owner = { has_estate_privilege = estate_burghers_ananena_calling }
+			trade_node = { trade_node_sea_of_lel = no }
+			trade_node = { trade_node_clovesight = no }
+			NOT = { has_province_modifier = L40_ananena_howls }
+			is_owned_by_trade_company = no
+		}
+		add_province_modifier = {
+			name = L40_ananena_absent
+			duration = -1
+		}
+	}
+	if = {
+		limit = {
+			trade_goods = slaves
+			OR = {
+				owner = { in_nakavi = yes }
+				owner = { has_country_flag = L40_force_abolitionism }
+			}
+		}
+		change_trade_goods = unknown
+	}
+	if = {
+		limit = {
+			province_id = 6615
+			owner = { NOT = { tag = L40 } }
+		}
+		L37 = {
+			every_owned_or_subject_province = {
+				limit = { has_province_modifier = L40_ananenas_orbit }
+				remove_province_modifier = L40_ananenas_orbit
+			}
+		}
+	}
+	if = {
+		limit = {
+			L40 = { has_estate_privilege = estate_mages_great_agenda }
+			NOT = {
+				owner = {
+					L40 = { 
+						has_casus_belli = {
+							type = cb_adoption_war
+							target = PREV
+						}
+					}
+				}
+			}
+			owner = {
+				any_neighbor_country = {
+					OR = {
+						tag = L40
+						overlord = { tag = L40 }
+					}
+				}
+			}
+			OR = {
+				NOT = { owner = { total_development = 150 } }
+				AND = {
+					L40 = { has_country_flag = L40_better_adoption_flag }
+					NOT = { owner = { total_development = 300 } }
+				}
+				AND = {
+					L40 = { has_country_flag = L40_best_adoption_flag }
+					NOT = { owner = { total_development = 600 } }
+				}
+			}
+		}
+		owner = {
+			reverse_add_casus_belli = {
+				target = L40
+				type = cb_adoption_war
+				months = 4800
+			}
+		}
+	}
+	if = {
+		limit = {
+			owner = {
+				L40 = { 
+					has_casus_belli = {
+						type = cb_adoption_war
+						target = PREV
+					}
+				}
+			}
+			OR = {
+				AND = {
+					L40 = { NOT = { has_country_flag = L40_better_adoption_flag } }
+					owner = { total_development = 150 }
+				}
+				AND = {
+					L40 = { 
+						has_country_flag = L40_better_adoption_flag
+						NOT = { has_country_flag = L40_best_adoption_flag } 
+					}
+					owner = { total_development = 300 }
+				}
+				AND = {
+					L40 = { has_country_flag = L40_best_adoption_flag }
+					owner = { total_development = 600 }
+				}
+			}
+			owner = { NOT = { has_country_flag = L40_manual_adoption_flag } }
+		}
+		owner = {
+			reverse_remove_casus_belli = {
+				target = L40
+				type = cb_adoption_war
+			}
+		}
+	}
+	if = {
+		limit = {
+			owner = { has_country_flag = L40_amezatany_agreement_flag }
+			culture = amezatany
+			L33 = { is_subject_of = L40 }
+		}
+		cede_province = L33
+	}
+	if = {
+		limit = {
+			OR = {
+				owner = { has_country_flag = LegendAguntat }
+				AND = {
+					owner = { overlord = { has_country_flag = LegendAguntat } }
+					owner = { capital_scope = { superregion = taneyas_superregion } }
+				}
+			}
+			has_fort_building_trigger = yes 
+		}
+		if = {
+			limit = { has_building = fort_15th }
+			add_province_modifier = {
+				name = gacha_aguntat_fort1
+				duration = -1
+			}
+		}
+		else_if = {
+			limit = { has_building = fort_16th }
+			add_province_modifier = {
+				name = gacha_aguntat_fort2
+				duration = -1
+			}
+		}
+		else_if = {
+			limit = { has_building = fort_17th }
+			add_province_modifier = {
+				name = gacha_aguntat_fort3
+				duration = -1
+			}
+		}
+		else = {
+			add_province_modifier = {
+				name = gacha_aguntat_fort4
+				duration = -1
+			}
+		}
+	}
+	if = {
+		limit = {
+			OR = {
+				owner = { has_country_flag = LegendZenidir }
+				owner = { overlord = { has_country_flag = LegendZenidir } }
+			}
+			trade_goods = damestear
+		}
+		add_province_modifier = {
+			name = gacha_zenidir_prov
+			duration = -1
+		}
+	}
+	if = {
+		limit = {
+			has_saved_global_event_target = overlord_consolidate_L40
+			OR = {
+				region = gazraak_region
+				region = far_salahad_region
+				region = far_bulwar_region
+			}
+			OR = {
+				owner = { has_country_flag = overlord_consolidate_zokkajaddar_L40_flag }
+				owner = { overlord = { has_country_flag = overlord_consolidate_zokkajaddar_L40_flag } }
+			}
+		}
+		cede_province = event_target:overlord_consolidate_L40
+	}
+	if = {
+		limit = {
+			has_saved_global_event_target = overlord_consolidate_L40_2
+			region = west_castanor_region
+			OR = {
+				owner = { has_country_flag = overlord_consolidate_rogiertrystan_L40_flag }
+				owner = { overlord = { has_country_flag = overlord_consolidate_rogiertrystan_L40_flag } }
+			}
+		}
+		cede_province = event_target:overlord_consolidate_L40_2
+	}
+	if = {
+		limit = {
+			has_saved_global_event_target = mazava_consolidator
+			culture = mazava
+			OR = { owner = { tag = L40 } owner = { overlord = { tag = L40 } } }
+		}
+		cede_province = event_target:mazava_consolidator
+	}
+	if = {
+		limit = {
+			has_province_modifier = L40_fatherland_cometh_empty
+			NOT = { owner = { tag = L40 } }
+			NOT = { owner = { overlord = { tag = L40 } } }
+		}
+		change_native_hostileness = 10
+	}
+	if = {
+		limit = {
+			province_id = 5819
+			owner = { tag = L40 }
+		}
+		province_event = {
+			id = flavour_maranakavi.25
+			days = 90
+			random = 180
+		}
+	}
+	if = {
+		limit = {
+			owner = { is_subject_of = L40 }
+			L40 = { mission_completed = L40_maranakavi_deep_pockets }
+			island = yes
+		}
+		cede_province = L40
+		add_province_modifier = {
+			name = L40_call_of_the_sea
+			duration = -1
+		}
+	}
+	if = {
+		limit = {
+			has_province_modifier = L40_final_empire
+			NOT = { owner = { tag = L40 } }
+			NOT = { owner = { is_subject_of = L40 } }
+		}
+		remove_province_modifier = L40_final_empire
+	}
+	if = {
+		limit = {
+			OR = {
+				AND = {
+					owner = { is_subject_of = L40 }
+					has_province_modifier = L40_ananena_howls
+				}
+				AND = {
+					trade_node = { trade_node_sea_of_lel = yes }
+					has_port = yes
+					NOT = { region = fahvanosy_region }
+					owner = { overlord = { has_country_flag = L40_seize_lel_flag } }
+				}
+				AND = {
+					OR = {
+						trade_node = { trade_node_ironwood_coast = yes }
+						trade_node = { trade_node_sigilan = yes }
+					}
+					has_port = yes
+					owner = { overlord = { has_country_flag = L40_seize_ironwood_flag } }
+				}
+			}
+		}
+		cede_province = L40
+	}
+	if = {
+		limit = {
+			OR = {
+				trade_node = { trade_node_ironwood_coast = yes }
+				trade_node = { trade_node_sigilan = yes }
+			}
+			has_port = yes
+			L10 = { has_country_flag = L40_seize_ironwood_flag }
+			owner = { is_subject_of = L40 }
+		}
+		cede_province = L10
+	}
+	if = {
+		limit = {
+			area = castonath_area
+			castonath_area = {
+				type = all
+				owned_by = L40
+			}
+		}
+		owner = { country_event = { id = flavour_maranakavi.302 } }
+	}
+	if = {
+		limit = {
+			has_global_flag = TheRiftGlobal
+			religion_group = bulwari
+			owner = { religion = nakavy_avo }
+		}
+		add_province_modifier = {
+			name = L40_mended_rift
+			duration = -1
+		}
+	}
 }
