@@ -388,6 +388,35 @@ country_event = {
 }
 
 country_event = {
+	id = kooras_events.15 #Light ship randomization
+	title = kooras_events.15.t
+	desc = kooras_events.15.d
+	picture = SCOTTISH_MERCENARIES_eventPicture
+
+	is_triggered_only = yes
+	hidden = yes
+
+	option = {
+		name = kooras_events.15.a
+		ai_chance = {
+			factor = 80
+		}
+	}
+
+	option = {
+		name = kooras_events.15.b
+		ai_chance = {
+			factor = 20
+		}
+		owner = {
+			capital_scope = {
+				light_ship = PREV
+			}
+		}
+	}
+}
+
+country_event = {
 	id = kooras_events.16 #Riftwatching
 	title = kooras_events.16.t
 	desc = kooras_events.16.d

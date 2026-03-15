@@ -1,4 +1,4 @@
-#Designed by: Susurrus, coded and written by: Pivert08
+#Designed by: Texan and Susurrus, coded and written by: Pivert08
 
 kooras_1 = {
 	slot = 1
@@ -1557,6 +1557,8 @@ kooras_5 = {
 			}
 			set_country_flag = kooras_recruit_explorer_unlock
 			custom_tooltip = kooras_recruit_explorer_unlock_tt
+			set_country_flag = kooras_light_ship_on_blood_dive
+			custom_tooltip = kooras_light_ship_on_blood_dive_tt
 		}
 	}
 

@@ -6891,6 +6891,12 @@ on_native_change_government = {
 			}
 		}
 	}
+	if = {
+		limit = {
+			has_country_modifier = kooras_free_palisade
+		}
+		remove_country_modifier = kooras_free_palisade
+	}
 }
 
 # Nation is integrated after being in union

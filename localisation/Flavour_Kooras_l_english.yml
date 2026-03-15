@@ -29,7 +29,7 @@
  kooras_what_they_call_artifice_title:0 "What they Call Artifice"
  kooras_what_they_call_artifice_desc:0 "TODO"
 
- kooras_unite_the_tribes_title:0 "Unite the Tribes"
+ kooras_unite_the_tribes_title:0 "Unite the Tsahl"
  kooras_unite_the_tribes_desc:0 "TODO"
 
  kooras_making_amends_title:0 "Making Amends"
@@ -103,11 +103,11 @@
  kooras_events.6.d:0 "TODO"
  kooras_events.6.a:0 "TODO"
 
- kooras_events.7.t:0 "The Blood Trade"
+ kooras_events.7.t:0 "A Wavecrossed Meeting"
  kooras_events.7.d:0 "TODO"
  kooras_events.7.a:0 "TODO"
 
- kooras_events.10.t:0 "Building a Unified Society"
+ kooras_events.10.t:0 "Council of Threes"
  kooras_events.10.d:0 "TODO"
  kooras_events.10.a:0 "TODO"
 
@@ -119,7 +119,7 @@
  kooras_events.17.d:0 "TODO"
  kooras_events.17.a:0 "TODO"
 
- kooras_events.18.t:0 "Our Roots"
+ kooras_events.18.t:0 "TODO something with Sheperding"
  kooras_events.18.d:0 "TODO"
  kooras_events.18.a:0 "TODO"
 
@@ -131,11 +131,11 @@
  kooras_events.20.d:0 "TODO"
  kooras_events.20.a:0 "TODO"
 
- kooras_events.21.t:0 "Raptures of the Deep"
+ kooras_events.21.t:0 "Our Prismatic Guardian"
  kooras_events.21.d:0 "TODO"
  kooras_events.21.a:0 "TODO"
 
- kooras_events.23.t:0 "Limits of Our Power"
+ kooras_events.23.t:0 "Knowledge-Sickness"
  kooras_events.23.d:0 "TODO"
  kooras_events.23.a:0 "TODO"
 
@@ -143,7 +143,7 @@
  kooras_events.24.d:0 "TODO"
  kooras_events.24.a:0 "TODO"
 
- kooras_events.25.t:0 "TODO Leptone magic event"
+ kooras_events.25.t:0 "Raptures of the Deep"
  kooras_events.25.d:0 "TODO"
  kooras_events.25.a:0 "TODO"
 
@@ -174,8 +174,8 @@
  kooras_settle_across_the_waterworld_desc:0 "TODO"
  kooras_recruit_explorer_title:0 "Recruit an Adventurous Ja'adkali"
  kooras_recruit_explorer_desc:0 "TODO"
- estate_artificers_kooras_build_magical_longhouse_title:0 "Artificers: Build Magical Longhouse"
- estate_artificers_kooras_build_magical_longhouse_desc:0 "TODO"
+ BUILD_MAGICAL_LONGHOUSE_title:0 "Artificers: Build Magical Longhouse"
+ BUILD_MAGICAL_LONGHOUSE_desc:0 "TODO"
 
  #Modifiers
 
@@ -184,15 +184,15 @@
  kooras_populating_the_land:0 "Populating the Land"
  kooras_jungle_warfare:0 "Jungle Warfare"
  kooras_harafic_trade:0 "Harafic Trade"
- kooras_assembling_the_tribes:0 "Assembling the Tribes"
- kooras_free_palisade:0 "TODO Free Palisade"
+ kooras_assembling_the_tribes:0 "Assembling the Tsahl"
+ kooras_free_palisade:0 "Well-Protected Tribes"
  kooras_city_along_the_rivers:0 "City Along the Rivers"
- kooras_water_arts:0 "TODO Water-Arts"
+ kooras_water_arts:0 "Water-Arts"
  kooras_federation_member:0 "Burgeoning Civilization"
  kooras_favor_bonus:0 "Healed Scars"
  kooras_integration_bonus:0 "Unifying Yaahsepaal"
  kooras_capital:0 "Great Kyin"
- kooras_recruit_explorer_cooldown:0 "TODO Recruit Explorer Cooldown"
+ kooras_recruit_explorer_cooldown:0 "Gone Exploring"
  kooras_blood_trade:0 "Blood Trade"
  kooras_monument_of_kseldos:0 "The K'il'uil Siiken"
  kooras_kaiinpi_pastoralism_U29:0 "Kaiinpi Pastoralism"
@@ -223,8 +223,7 @@
  kooras_settle_across_the_waterworld_trigger_tt:0 "You need to have §Y4§! units on any uncolonized §Yisland§! province in the §YTorn Lands§!, §YRuin Proper§!, §YEordand§! or §YEffelai§! subcontinents that is not already part of your §Ytribal land§!."
  kooras_settle_across_the_waterworld_effect_tt:0 "A random province that matches the requirements will be §Gadded§! to your §Ytribal land§!, and the units will be §Rdestroyed§!."
  kooras_unlock_racial_inventions_tt:0 "We will unlock three racial §YArtifice Inventions§! from our small friends: §YSoarwing Grafts§! from the kobolds, §YScrap Mechs§! from the goblins, and §YPrefabricated City Constructors§! from the gnomes."
- kooras_recruit_explorer_unlock_tt:0 "Unlocks '§YTODO Recruit Explorer§!' decision, which grants the ability to recruit an explorer every 10 years as long as we keep our §YNative§! government."
- kooras_recruit_explorer_cooldown_tt:0 "This decision has a cooldown of §Y10§! years."
+ kooras_recruit_explorer_unlock_tt:0 "Unlocks '§YRecruit an Adventurous Ja'adkali§!' decision, which grants the ability to recruit an explorer every 10 years as long as we keep our §YNative§! government."
  kooras_livestock_tt:0 "§Y8§! random grasslands provinces will have a §G50%§! chance of changing trade goods to §YLivestock§!."
  kooras_kaiinpi_pastoralism_tt:0 "TODO Kaiinpi pastoralism"
  kooras_settling_in_provinces_tt:0 "§YKooras§! will settle in the province of §YTli'yam Kyin§!, §YLeptone§! will settle in the province of §YTsewee Kyin§!, and §YKaiinpi§! will settle in the provinces of §YSoostar'napo§!, §YTihrik'al§!, §YTumbar Silepa§! and §YYaléembal§!."
@@ -235,7 +234,7 @@
  kooras_triarchy_adventurers_spawned_tt:0 "The three §YSmallfolk§! artificer cities have spawned."
  kooras_spread_minority_by_pulse_tt:0 "§YGnomish§!, §YGoblin§! and §YKobold§! minorities will start to spread throughout your provinces every §Y4§! years, favoring provinces with §YPrecursor Relics§!, §YDamestear§! and §YWorkshops§!."
  kooras_blood_dive_button_tt:0 "Perform a §YBlood Dive§!"
- kooras_unlock_blood_dive_tt:0 "Unlock the §YPerform a Blood Dive§! province button"
+ kooras_unlock_blood_dive_tt:0 "Unlock the Perform a §YBlood Dive§! province button"
  kooras_blood_dive_event_tt:0 "Our expedition will return with one of three rewards:\n§Y60%§! chance of obtaining §G2§! crowns per development in the province.\n§Y30%§! chance of changing the province's trade good to §YDamestear§! for §Y7§! to §Y15§! years.\n§Y10%§! chance of changing the province's trade good to §YPrecursor Relics§! for §Y7§! to §Y15§! years.\n(You can only obtain a maximum of §Y5§! trade goods across your country through this province button.)"
  kooras_leptone_half_cost_blood_dive_tt:0 "Reduce the cost of §YBlood Dives§! by §G-50%§!."
  kooras_spawns_court_mages_tt:0 "This will spawn a §Ghalf-cost§! §YCourt Mage§! advisor every few years as long as there are none in our court."
@@ -243,12 +242,14 @@
  kooras_build_magical_longhouse_effect_tt:0 "§YMage Tower§! construction will be prioritized in the areas required to form §YKooyaahse§! (§YGommiochand§!, §YTaldoud Kaysa§!, §YMestikardu§!, §YKoonbepa§!, §YThe Tokal§!, §YZurzumexia§!, §YPontuzex§! and §YMik'idaxepi§!).\nWhen a §YMage Tower§! is constructed in one of these areas, we will gain §G-2%§! Artificer Research Speed, once per area."
  kooras_tribal_dev_remove_tt:0 "This modifier will remove §R6§! tribal development over the course of §Y10§! years."
  kooras_leptone_get_reformprogress_on_blood_dive_tt:0 "You will gain §G10§! reform progress for the first time you perform a §YBlood Dive§! per province neighboring the §YWest Gulf of Haraf§! sea tile."
- kooras_feudalism_on_settling_tt:0 "Gain §G+10%§! "
+ kooras_light_ship_on_blood_dive_tt:0 "Performing a §YBlood Dive§! will now have §G20%§! chance to spawn a §YLight Ship§! in the capital."
+ kooras_feudalism_on_settling_tt:0 "Gain §G+10%§! Feudalism institution progress on our capital every time we §Ysettle§!."
+ kooras_light_ship_on_blood_dive_effect_tt:0 "We will have §G20%§! chance of spawning a §YLight Ship§! in our capital."
 
  #Estate Privileges
 
  estate_artificers_kooras_riftbridgers:0 "Riftbridgers"
- estate_artificers_kooras_riftbridgers:0 "TODO"
+ estate_artificers_kooras_riftbridgers_desc:0 "TODO"
  enable_estate_action_BUILD_MAGICAL_LONGHOUSE_tt:0 "[Root.EnableEstateDecisionText] §YArtificers: Build Magical Longhouse§!"
 
  #Custom Loc
@@ -258,13 +259,13 @@
  customMissionDescOneG03:0 "TODO Kooras Desc"
  customMissionDescOneU29:0 "TODO Kaiinpi Desc"
  customMissionDescOneG44:0 "TODO Leptone Desc"
- customMissionTitleTwoG03:0 "See Into Our Past"
+ customMissionTitleTwoG03:0 "Unseen Power"
  customMissionTitleTwoU29:0 "War- and Worksongs"
  customMissionTitleTwoG44:0 "Power of the Wave"
  customMissionDescTwoG03:0 "TODO Kooras Desc"
  customMissionDescTwoU29:0 "TODO Kaiinpi Desc"
  customMissionDescTwoG44:0 "TODO Leptone Desc"
- customMissionTitleThreeG03:0 "Where Kseldos Bled"
+ customMissionTitleThreeG03:0 "The Nameless Wellspring"
  customMissionTitleThreeU29:0 "Harafic Connections"
  customMissionTitleThreeG44:0 "Blood of Our God"
  customMissionDescThreeG03:0 "TODO Kooras Desc"

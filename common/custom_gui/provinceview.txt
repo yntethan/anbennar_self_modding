@@ -2237,6 +2237,23 @@ custom_button = {
 				change_government_reform_progress = 10
 			}
 		}
+		if = {
+			limit = {
+				owner = {
+					has_country_flag = kooras_light_ship_on_blood_dive
+				}
+			}
+			hidden_effect = {
+				owner = {
+					capital_scope = {
+						province_event = {
+							id = kooras_events.15
+						}
+					}
+				}
+			}
+			custom_tooltip = kooras_light_ship_on_blood_dive_effect_tt
+		}
 	}
 }
 
