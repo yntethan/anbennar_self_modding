@@ -341,21 +341,18 @@ country_event = {
 				change_government = native
 			}
 		}
-		G03 = {
-			add_government_reform = kooras_federation
-		}
-		G44 = {
-			add_government_reform = kooras_federation
-			hidden_effect = {
-				add_government_reform = chiefdom
+		hidden_effect = {
+			G03 = {
+				add_government_reform = kooras_federation
+			}
+			G44 = {
+				add_government_reform = kooras_federation
+			}
+			U29 = {
+				add_government_reform = kooras_federation
 			}
 		}
-		U29 = {
-			add_government_reform = kooras_federation
-			hidden_effect = {
-				add_government_reform = chiefdom
-			}
-		}
+		custom_tooltip = kooras_federation_tt
 		hidden_effect = {
 			2144 = {
 				cede_province = U29 
@@ -370,18 +367,21 @@ country_event = {
 				add_core = U29 
 			}
 		}
-		2149 = {
-			add_province_modifier = {
-				name = kooras_capital
-				duration = -1
+		hidden_effect = {
+			2149 = {
+				add_province_modifier = {
+					name = kooras_capital
+					duration = -1
+				}
+			}
+			2079 = {
+				add_province_modifier = {
+					name = kooras_capital
+					duration = -1
+				}
 			}
 		}
-		2079 = {
-			add_province_modifier = {
-				name = kooras_capital
-				duration = -1
-			}
-		}
+		custom_tooltip = kooras_great_kyin_tt
 		set_country_flag = kooras_feudalism_on_settling
 		custom_tooltip = kooras_feudalism_on_settling_tt
 	}
@@ -409,7 +409,9 @@ country_event = {
 			factor = 20
 		}
 		owner = {
-			light_ship = ROOT
+			capita_scope = {
+				spawn_units_for = { type = barque who = PREV amount = 1 }
+			}
 		}
 	}
 }
@@ -932,7 +934,7 @@ province_event = {
 				OR = {
 					owner = {
 						calc_true_if = {
-								all_owned_province = {
+							all_owned_province = {
 								has_province_flag = kooras_blood_dive_trade_good_check
 							}
 							amount = 5
@@ -963,7 +965,7 @@ province_event = {
 				OR = {
 					owner = {
 						calc_true_if = {
-								all_owned_province = {
+							all_owned_province = {
 								has_province_flag = kooras_blood_dive_trade_good_check
 							}
 							amount = 5
@@ -1000,7 +1002,7 @@ province_event = {
 				}
 			}
 			owner = {
-				add_treasury = 2
+				add_treasury = 1
 			}
 			owner = {
 				subtract_variable = {

@@ -17,13 +17,13 @@
  kooras_upon_the_ruins_title:0 "Upon the Ruins"
  kooras_upon_the_ruins_desc:0 "TODO"
 
- kooras_settling_the_interior_title:0 "Settling the Interior"
+ kooras_settling_the_interior_title:0 "A Burgeoning Civilization"
  kooras_settling_the_interior_desc:0 "TODO"
 
- kooras_our_former_brothers_title:0 "Our Former Brothers"
+ kooras_our_former_brothers_title:0 "Our Ashen Cousins"
  kooras_our_former_brothers_desc:0 "TODO"
 
- kooras_largest_in_haraf_title:0 "Largest in Haraf"
+ kooras_largest_in_haraf_title:0 "The League and the Federation"
  kooras_largest_in_haraf_desc:0 "TODO"
 
  kooras_what_they_call_artifice_title:0 "What they Call Artifice"
@@ -35,13 +35,13 @@
  kooras_making_amends_title:0 "Making Amends"
  kooras_making_amends_desc:0 "TODO"
 
- kooras_proclaim_the_federation_title:0 "Proclaim the Federation"
+ kooras_proclaim_the_federation_title:0 "Proclaim the League"
  kooras_proclaim_the_federation_desc:0 "TODO"
 
  kooras_singers_of_the_grass_title:0 "Singers of the Grass"
  kooras_singers_of_the_grass_desc:0 "TODO"
 
- kooras_army_of_all_kooras_title:0 "Army of All Kooras"
+ kooras_army_of_all_kooras_title:0 "A Glimpse of Thunder"
  kooras_army_of_all_kooras_desc:0 "TODO"
 
  kooras_the_arrival_title:0 "The Arrival"
@@ -53,10 +53,10 @@
  kooras_age_of_jaakaiin_title:0 "Age of Ja'akaiin"
  kooras_age_of_jaakaiin_desc:0 "TODO"
 
- kooras_blood_wars_title:0 "Blood Wars"
+ kooras_blood_wars_title:0 "Spirit of Unity"
  kooras_blood_wars_desc:0 "TODO"
 
- kooras_gather_the_tribe_title:0 "Gather the Tribe"
+ kooras_gather_the_tribe_title:0 "Gather the Tribes"
  kooras_gather_the_tribe_desc:0 "TODO"
 
  kooras_city_of_brothers_title:0 "City of Brothers"
@@ -68,10 +68,10 @@
  kooras_the_torn_land_title:0 "The Torn Land"
  kooras_the_torn_land_desc:0 "TODO"
 
- kooras_across_the_waterworld_title:0 "Across the Waterworld"
+ kooras_across_the_waterworld_title:0 "Beyond the Horizon"
  kooras_across_the_waterworld_desc:0 "TODO"
 
- kooras_blood_to_afar_title:0 "Blood to Afar"
+ kooras_blood_to_afar_title:0 "Restore the Western Sea-Trail"
  kooras_blood_to_afar_desc:0 "TODO"
 
  kooras_in_honor_of_kseldos_title:0 "In Honor of Kseldos"
@@ -83,19 +83,19 @@
  kooras_events.1.d:0 "TODO"
  kooras_events.1.a:0 "TODO"
 
- kooras_events.2.t:0 "A Great Rival"
+ kooras_events.2.t:0 "TOCHANGE A Great Rival"
  kooras_events.2.d:0 "TODO"
  kooras_events.2.a:0 "TODO"
 
- kooras_events.3.t:0 "Our Brothers"
+ kooras_events.3.t:0 "A Seat Around the Bonfire"
  kooras_events.3.d:0 "TODO"
  kooras_events.3.a:0 "TODO"
 
- kooras_events.4.t:0 "Asserting Our Dominance"
+ kooras_events.4.t:0 "Expanding the League"
  kooras_events.4.d:0 "TODO"
  kooras_events.4.a:0 "TODO"
 
- kooras_events.5.t:0 "Working Together"
+ kooras_events.5.t:0 "Kinah or Tsahl?"
  kooras_events.5.d:0 "TODO"
  kooras_events.5.a:0 "TODO"
 
@@ -107,11 +107,11 @@
  kooras_events.7.d:0 "TODO"
  kooras_events.7.a:0 "TODO"
 
- kooras_events.10.t:0 "Council of Threes"
+ kooras_events.10.t:0 "The Council of Tli'yam Kyin"
  kooras_events.10.d:0 "TODO"
  kooras_events.10.a:0 "TODO"
 
- kooras_events.16.t:0 "Riftwatching"
+ kooras_events.16.t:0 "Their Gilded Prison"
  kooras_events.16.d:0 "TODO"
  kooras_events.16.a:0 "TODO"
 
@@ -119,15 +119,15 @@
  kooras_events.17.d:0 "TODO"
  kooras_events.17.a:0 "TODO"
 
- kooras_events.18.t:0 "TODO something with Sheperding"
+ kooras_events.18.t:0 "Sheperding Harmony"
  kooras_events.18.d:0 "TODO"
  kooras_events.18.a:0 "TODO"
 
- kooras_events.19.t:0 "Age of Wonders"
+ kooras_events.19.t:0 "Eyes Closed, All-Seeing"
  kooras_events.19.d:0 "TODO"
  kooras_events.19.a:0 "TODO"
 
- kooras_events.20.t:0 "TODO Kaiinpi final event"
+ kooras_events.20.t:0 "Deep Beneath the Soil"
  kooras_events.20.d:0 "TODO"
  kooras_events.20.a:0 "TODO"
 
@@ -135,11 +135,11 @@
  kooras_events.21.d:0 "TODO"
  kooras_events.21.a:0 "TODO"
 
- kooras_events.23.t:0 "Knowledge-Sickness"
+ kooras_events.23.t:0 "Curing the Knowledge-Sickness"
  kooras_events.23.d:0 "TODO"
  kooras_events.23.a:0 "TODO"
 
- kooras_events.24.t:0 "TODO Kaiinpi magic event"
+ kooras_events.24.t:0 "Voices of the Ancestors"
  kooras_events.24.d:0 "TODO"
  kooras_events.24.a:0 "TODO"
 
@@ -197,7 +197,7 @@
  kooras_monument_of_kseldos:0 "The K'il'uil Siiken"
  kooras_kaiinpi_pastoralism_U29:0 "Kaiinpi Pastoralism"
  kooras_kaiinpi_pastoralism_other:0 "Kaiinpi Pastoralism"
- kooras_army_of_all_kooras_modifier:0 "Army of All Kooras"
+ kooras_army_of_all_kooras_modifier:0 "Seeking New Tactics"
  kooras_great_herd:0 "Great Herd"
  kooras_kaiinpi_buff:0 "Bardic Inspiration"
  kooras_blood_dive_cooldown:0 "Flowering of a New Generation"
@@ -209,7 +209,7 @@
  law_of_change:0 "Law of Change"
  law_of_change_desc:0 "TODO"
  mechanic_kooras_native_building_conversion_yes:0 "Upon reforming out of §YNative§! government, certain §YNative§! buildings will be converted to a §YSettled§! equivalent:\n§YGreat Trails§! become §YBarracks§!\n§YThree Sister Fields§! and §YStorehouses§! become §YWorkshops§!\n\nThis will cost §R1§! reform progress per building."
- kooras_federation:0 "Kooras Federation"
+ kooras_federation:0 "League of All Kooras"
  kooras_federation_desc:0 "TODO"
  
  #Tooltips
@@ -225,8 +225,9 @@
  kooras_unlock_racial_inventions_tt:0 "We will unlock three racial §YArtifice Inventions§! from our small friends: §YSoarwing Grafts§! from the kobolds, §YScrap Mechs§! from the goblins, and §YPrefabricated City Constructors§! from the gnomes."
  kooras_recruit_explorer_unlock_tt:0 "Unlocks '§YRecruit an Adventurous Ja'adkali§!' decision, which grants the ability to recruit an explorer every 10 years as long as we keep our §YNative§! government."
  kooras_livestock_tt:0 "§Y8§! random grasslands provinces will have a §G50%§! chance of changing trade goods to §YLivestock§!."
- kooras_kaiinpi_pastoralism_tt:0 "TODO Kaiinpi pastoralism"
- kooras_settling_in_provinces_tt:0 "§YKooras§! will settle in the province of §YTli'yam Kyin§!, §YLeptone§! will settle in the province of §YTsewee Kyin§!, and §YKaiinpi§! will settle in the provinces of §YSoostar'napo§!, §YTihrik'al§!, §YTumbar Silepa§! and §YYaléembal§!."
+ kooras_kaiinpi_pastoralism_other_tt:0 "Every current and future owned §YGrasslands§! province with §YKooras§! culture get '§YKaiinpi Pastoralism§!' until the end of the game, giving the following effects:\nLocal Minimum Autonomy: §G+25%§!\nLocal Manpower: §G+500§!"
+ kooras_kaiinpi_pastoralism_U29_tt:0 "Every current and future owned §YGrasslands§! province with §YKooras§! culture get '§YKaiinpi Pastoralism§!' until the end of the game, giving the following effects:\nLocal Minimum Autonomy: §G+10%§!\nLocal Manpower: §G+750§!"
+ kooras_settling_in_provinces_tt:0 "§YKooras§! will settle in the province of §YTli'yam Kyin§!, §YLeptone§! will settle in the province of §YTsewee Kyin§!, and §YKaiinpi§! will settle in the provinces of §YSoostar'napo§!, §YTihrik'al§!, §YTumbar Silepa§! and §YYaléembal§!.\n"
  kooras_share_reformprogress_tt:0 "Whenever §YHaraf§! or §YKaiinpi§! takes a new government reform, the other country will gain §G25§! reform progress."
  kooras_court_mage_upgrade_1_tt:0 "Employed §YCourt Mages§! will now grant §G-1%§! Technology Cost per level."
  kooras_court_mage_upgrade_2_tt:0 "Employed §YCourt Mages§! will now grant §G-2%§! Technology Cost per level."
@@ -234,7 +235,7 @@
  kooras_triarchy_adventurers_spawned_tt:0 "The three §YSmallfolk§! artificer cities have spawned."
  kooras_spread_minority_by_pulse_tt:0 "§YGnomish§!, §YGoblin§! and §YKobold§! minorities will start to spread throughout your provinces every §Y4§! years, favoring provinces with §YPrecursor Relics§!, §YDamestear§! and §YWorkshops§!."
  kooras_blood_dive_button_tt:0 "Perform a §YBlood Dive§!"
- kooras_unlock_blood_dive_tt:0 "Unlock the Perform a §YBlood Dive§! province button"
+ kooras_unlock_blood_dive_tt:0 "Unlock the Perform a §YBlood Dive§! province button in coast provinces in §YHaraf§! that have §YKooras§! culture and are either your §Ycapital§! or have §Y10§! total development."
  kooras_blood_dive_event_tt:0 "Our expedition will return with one of three rewards:\n§Y60%§! chance of obtaining §G2§! crowns per development in the province.\n§Y30%§! chance of changing the province's trade good to §YDamestear§! for §Y7§! to §Y15§! years.\n§Y10%§! chance of changing the province's trade good to §YPrecursor Relics§! for §Y7§! to §Y15§! years.\n(You can only obtain a maximum of §Y5§! trade goods across your country through this province button.)"
  kooras_leptone_half_cost_blood_dive_tt:0 "Reduce the cost of §YBlood Dives§! by §G-50%§!."
  kooras_spawns_court_mages_tt:0 "This will spawn a §Ghalf-cost§! §YCourt Mage§! advisor every few years as long as there are none in our court."
@@ -245,6 +246,9 @@
  kooras_light_ship_on_blood_dive_tt:0 "Performing a §YBlood Dive§! will now have §G20%§! chance to spawn a §YLight Ship§! in our capital."
  kooras_feudalism_on_settling_tt:0 "Gain §G+10%§! Feudalism institution progress on our capital every time we §Ysettle§!."
  kooras_light_ship_on_blood_dive_effect_tt:0 "We will have §G20%§! chance of spawning a §YLight Ship§! in our capital."
+ kooras_great_kyin_tt:0 "§YTli'yam Kyin§! and §YTsewee Kyin§! get '§YGreat Kyin§!' until the end of the game, giving the following effects:\nLocal Development Cost: §G-10.0%§!\nLocal Goods Produced Modifier: §G+10.0%§!\nLocal Tax Modifier: §G+20.0%§!\nLocal Manpower Modifier: §G+20.0%§!\n"
+ kooras_federation_tt:0 "§YKooras§!, §YLeptone§! and §YKaiinpi§! will enact §YLeague of All Kooras§! Tier 3 Government Reform.\nGives the following effects:\n§YGovernment Mechanics:§!\nUnlocks the ability to change Government Rank.\nNo longer Migratory\nCan settle development into tribal land\nNo longer graze on land causing devastation\n\n§YReform Modifiers:§!\nReform Progress Growth: §G+20.0%§!\nTribal Development Growth: §G+0.20§!\n"
+ kooras_barque_spawn_tt:0 "Spawn 4 §YLight Ships§!"
 
  #Estate Privileges
 
@@ -253,25 +257,25 @@
  enable_estate_action_BUILD_MAGICAL_LONGHOUSE_tt:0 "[Root.EnableEstateDecisionText] §YArtificers: Build Magical Longhouse§!"
 
  #Custom Loc
- customMissionTitleOneG03:0 "Riftwatchers"
+ customMissionTitleOneG03:0 "The K'ajóo'in Societies"
  customMissionTitleOneU29:0 "Pastoral Life"
- customMissionTitleOneG44:0 "Blood Dives"
+ customMissionTitleOneG44:0 "The Blood Dives"
  customMissionDescOneG03:0 "TODO Kooras Desc"
  customMissionDescOneU29:0 "TODO Kaiinpi Desc"
  customMissionDescOneG44:0 "TODO Leptone Desc"
- customMissionTitleTwoG03:0 "Unseen Power"
+ customMissionTitleTwoG03:0 "Concealed Knowledge"
  customMissionTitleTwoU29:0 "War- and Worksongs"
  customMissionTitleTwoG44:0 "Power of the Wave"
  customMissionDescTwoG03:0 "TODO Kooras Desc"
  customMissionDescTwoU29:0 "TODO Kaiinpi Desc"
  customMissionDescTwoG44:0 "TODO Leptone Desc"
  customMissionTitleThreeG03:0 "The Nameless Wellspring"
- customMissionTitleThreeU29:0 "Harafic Connections"
- customMissionTitleThreeG44:0 "Blood of Our God"
+ customMissionTitleThreeU29:0 "Back to Our Roots"
+ customMissionTitleThreeG44:0 "Our Soul in a Pearl"
  customMissionDescThreeG03:0 "TODO Kooras Desc"
  customMissionDescThreeU29:0 "TODO Kaiinpi Desc"
  customMissionDescThreeG44:0 "TODO Leptone Desc"
- customMissionTitleFourG03:0 "Our Grandest Vision"
+ customMissionTitleFourG03:0 "Age of Wonders"
  customMissionTitleFourU29:0 "Bounty of Our Land"
  customMissionTitleFourG44:0 "Braving the Deep Tide"
  customMissionDescFourG03:0 "TODO Kooras Desc"

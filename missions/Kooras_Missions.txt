@@ -1003,6 +1003,7 @@ kooras_3 = {
 					}
 					set_country_flag = kooras_kaiinpi_pastoralism_flag_U29
 				}
+				custom_tooltip = kooras_kaiinpi_pastoralism_U29_tt
 			}
 			else = {
 				hidden_effect = {
@@ -1018,8 +1019,8 @@ kooras_3 = {
 					}
 					set_country_flag = kooras_kaiinpi_pastoralism_flag_other
 				}
+				custom_tooltip = kooras_kaiinpi_pastoralism_other_tt
 			}
-			custom_tooltip = kooras_kaiinpi_pastoralism_tt
 		}
 	}
 
@@ -1547,10 +1548,9 @@ kooras_5 = {
 				kill_units = {
 					who = owner
 					amount = 4
-				}
-                light_ship = ROOT
-                light_ship = ROOT
-                light_ship = ROOT
+				} 
+				spawn_units_for = { type = barque who = ROOT amount = 4 }
+				custom_tooltip = kooras_barque_spawn_tt
 				add_building = dock
 			}
 			set_country_flag = kooras_recruit_explorer_unlock
