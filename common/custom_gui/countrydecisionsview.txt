@@ -13643,7 +13643,7 @@ custom_button = {
 				has_country_flag = unlocked_artifice_invention_fireproof_plating
 			}
 			else = {
-				has_country_flag = unlocked_artifice_invention_construction_bots
+				has_country_flag = unlocked_artifice_invention_mechanim_regiments
 			}
 		}
 	}
@@ -13928,7 +13928,7 @@ custom_button = {
 		number = 2
 		trigger = {
 			NOT = {
-				has_estate_privilege = artifice_invention_pillar_scouts
+				has_estate_privilege = artifice_invention_crop_enlarge
 				has_estate_privilege = artifice_invention_assisted_growth
 			}
 			if = {
@@ -14515,7 +14515,7 @@ custom_button = {
 				always = no
 			}
 			else = {
-				has_country_flag = unlocked_artifice_invention_assisted_growth
+				has_country_flag = unlocked_artifice_invention_titano_cav
 			}
 		}
 	}
