@@ -13843,68 +13843,68 @@ custom_button = {
 		}
 	}
 }
-custom_button = {
-	name = insyaa_invention_mechanim_1_4
-	tooltip = insyaa_invention_mechanim_1_4_tt
+# custom_button = {
+# 	name = insyaa_invention_mechanim_1_4
+# 	tooltip = insyaa_invention_mechanim_1_4_tt
 	
-	frame = {
-		number = 1
-		trigger = {
-			always = yes
-		}
-	}
-	frame = {
-		number = 2
-		trigger = {
-			always = no
-		}
-	}
-	frame = {
-		number = 3
-		trigger = {
-			always = no
-		}
-	}
-	trigger = {
-		hidden_trigger = {
-			always = no
-		}
-	}
-	effect = {
+# 	frame = {
+# 		number = 1
+# 		trigger = {
+# 			always = yes
+# 		}
+# 	}
+# 	frame = {
+# 		number = 2
+# 		trigger = {
+# 			always = no
+# 		}
+# 	}
+# 	frame = {
+# 		number = 3
+# 		trigger = {
+# 			always = no
+# 		}
+# 	}
+# 	trigger = {
+# 		hidden_trigger = {
+# 			always = no
+# 		}
+# 	}
+# 	effect = {
 		
-	}
-}
-custom_button = {
-	name = insyaa_invention_mechanim_2_4
-	tooltip = insyaa_invention_mechanim_2_4_tt
+# 	}
+# }
+# custom_button = {
+# 	name = insyaa_invention_mechanim_2_4
+# 	tooltip = insyaa_invention_mechanim_2_4_tt
 	
-	frame = {
-		number = 1
-		trigger = {
-			always = yes
-		}
-	}
-	frame = {
-		number = 2
-		trigger = {
-			always = no
-		}
-	}
-	frame = {
-		number = 3
-		trigger = {
-			always = no
-		}
-	}
-	trigger = {
-		hidden_trigger = {
-			always = no
-		}
-	}
-	effect = {
+# 	frame = {
+# 		number = 1
+# 		trigger = {
+# 			always = yes
+# 		}
+# 	}
+# 	frame = {
+# 		number = 2
+# 		trigger = {
+# 			always = no
+# 		}
+# 	}
+# 	frame = {
+# 		number = 3
+# 		trigger = {
+# 			always = no
+# 		}
+# 	}
+# 	trigger = {
+# 		hidden_trigger = {
+# 			always = no
+# 		}
+# 	}
+# 	effect = {
 		
-	}
-}
+# 	}
+# }
 #Gene Magic
 custom_button = {
 	name = insyaa_invention_gene_1_1
@@ -14580,68 +14580,68 @@ custom_button = {
 		}
 	}
 }
-custom_button = {
-	name = insyaa_invention_gene_1_4
-	tooltip = insyaa_invention_gene_1_4_tt
+# custom_button = {
+# 	name = insyaa_invention_gene_1_4
+# 	tooltip = insyaa_invention_gene_1_4_tt
 	
-	frame = {
-		number = 1
-		trigger = {
-			always = yes
-		}
-	}
-	frame = {
-		number = 2
-		trigger = {
-			always = no
-		}
-	}
-	frame = {
-		number = 3
-		trigger = {
-			always = no
-		}
-	}
-	trigger = {
-		hidden_trigger = {
-			always = no
-		}
-	}
-	effect = {
+# 	frame = {
+# 		number = 1
+# 		trigger = {
+# 			always = yes
+# 		}
+# 	}
+# 	frame = {
+# 		number = 2
+# 		trigger = {
+# 			always = no
+# 		}
+# 	}
+# 	frame = {
+# 		number = 3
+# 		trigger = {
+# 			always = no
+# 		}
+# 	}
+# 	trigger = {
+# 		hidden_trigger = {
+# 			always = no
+# 		}
+# 	}
+# 	effect = {
 		
-	}
-}
-custom_button = {
-	name = insyaa_invention_gene_2_4
-	tooltip = insyaa_invention_gene_2_4_tt
+# 	}
+# }
+# custom_button = {
+# 	name = insyaa_invention_gene_2_4
+# 	tooltip = insyaa_invention_gene_2_4_tt
 	
-	frame = {
-		number = 1
-		trigger = {
-			always = yes
-		}
-	}
-	frame = {
-		number = 2
-		trigger = {
-			always = no
-		}
-	}
-	frame = {
-		number = 3
-		trigger = {
-			always = no
-		}
-	}
-	trigger = {
-		hidden_trigger = {
-			always = no
-		}
-	}
-	effect = {
+# 	frame = {
+# 		number = 1
+# 		trigger = {
+# 			always = yes
+# 		}
+# 	}
+# 	frame = {
+# 		number = 2
+# 		trigger = {
+# 			always = no
+# 		}
+# 	}
+# 	frame = {
+# 		number = 3
+# 		trigger = {
+# 			always = no
+# 		}
+# 	}
+# 	trigger = {
+# 		hidden_trigger = {
+# 			always = no
+# 		}
+# 	}
+# 	effect = {
 		
-	}
-}
+# 	}
+# }
 #Precursor Tech
 custom_button = {
 	name = insyaa_invention_precursor_1_1
@@ -14964,10 +14964,10 @@ custom_button = {
 						continent = oceania
 					}
 				}
-				NOT = { has_country_flag = unlocked_artifice_memory_storage }
+				NOT = { has_country_flag = unlocked_artifice_invention_memory_storage }
 			}
 			else = {
-				NOT = { has_country_flag = unlocked_artifice_mechanim_deconstructor }
+				NOT = { has_country_flag = unlocked_artifice_invention_mechanim_deconstructor }
 			}
 		}
 	}
@@ -15081,99 +15081,99 @@ custom_button = {
 		}
 	}
 }
-custom_button = {
-	name = insyaa_invention_precursor_2_3
-	tooltip = insyaa_invention_precursor_2_3_tt
+# custom_button = {
+# 	name = insyaa_invention_precursor_2_3
+# 	tooltip = insyaa_invention_precursor_2_3_tt
 	
-	frame = {
-		number = 1
-		trigger = {
-			always = yes
-		}
-	}
-	frame = {
-		number = 2
-		trigger = {
-			always = no
-		}
-	}
-	frame = {
-		number = 3
-		trigger = {
-			always = no
-		}
-	}
-	trigger = {
-		hidden_trigger = {
-			always = no
-		}
-	}
-	effect = {
+# 	frame = {
+# 		number = 1
+# 		trigger = {
+# 			always = yes
+# 		}
+# 	}
+# 	frame = {
+# 		number = 2
+# 		trigger = {
+# 			always = no
+# 		}
+# 	}
+# 	frame = {
+# 		number = 3
+# 		trigger = {
+# 			always = no
+# 		}
+# 	}
+# 	trigger = {
+# 		hidden_trigger = {
+# 			always = no
+# 		}
+# 	}
+# 	effect = {
 		
-	}
-}
-custom_button = {
-	name = insyaa_invention_precursor_1_4
-	tooltip = insyaa_invention_precursor_1_4_tt
+# 	}
+# }
+# custom_button = {
+# 	name = insyaa_invention_precursor_1_4
+# 	tooltip = insyaa_invention_precursor_1_4_tt
 	
-	frame = {
-		number = 1
-		trigger = {
-			always = yes
-		}
-	}
-	frame = {
-		number = 2
-		trigger = {
-			always = no
-		}
-	}
-	frame = {
-		number = 3
-		trigger = {
-			always = no
-		}
-	}
-	trigger = {
-		hidden_trigger = {
-			always = no
-		}
-	}
-	effect = {
+# 	frame = {
+# 		number = 1
+# 		trigger = {
+# 			always = yes
+# 		}
+# 	}
+# 	frame = {
+# 		number = 2
+# 		trigger = {
+# 			always = no
+# 		}
+# 	}
+# 	frame = {
+# 		number = 3
+# 		trigger = {
+# 			always = no
+# 		}
+# 	}
+# 	trigger = {
+# 		hidden_trigger = {
+# 			always = no
+# 		}
+# 	}
+# 	effect = {
 		
-	}
-}
-custom_button = {
-	name = insyaa_invention_precursor_2_4
-	tooltip = insyaa_invention_precursor_2_4_tt
+# 	}
+# }
+# custom_button = {
+# 	name = insyaa_invention_precursor_2_4
+# 	tooltip = insyaa_invention_precursor_2_4_tt
 	
-	frame = {
-		number = 1
-		trigger = {
-			always = yes
-		}
-	}
-	frame = {
-		number = 2
-		trigger = {
-			always = no
-		}
-	}
-	frame = {
-		number = 3
-		trigger = {
-			always = no
-		}
-	}
-	trigger = {
-		hidden_trigger = {
-			always = no
-		}
-	}
-	effect = {
+# 	frame = {
+# 		number = 1
+# 		trigger = {
+# 			always = yes
+# 		}
+# 	}
+# 	frame = {
+# 		number = 2
+# 		trigger = {
+# 			always = no
+# 		}
+# 	}
+# 	frame = {
+# 		number = 3
+# 		trigger = {
+# 			always = no
+# 		}
+# 	}
+# 	trigger = {
+# 		hidden_trigger = {
+# 			always = no
+# 		}
+# 	}
+# 	effect = {
 		
-	}
-}
+# 	}
+# }
 #Tier 4 Inventions
 custom_button = {
 	name = insyaa_invention_mechanim_tier4_bio
