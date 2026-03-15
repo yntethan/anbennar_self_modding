@@ -2731,7 +2731,7 @@ guiTypes = {
 				guiButtonType = {
 					name = "insyaa_invention_mechanim_tier4_bio"
 
-					position = { x = 416 y = 300 }
+					position = { x = 412 y = 294 }
 					quadTextureSprite ="GFX_artificery_innovation_economic"
 					Orientation = "UPPER_LEFT"
 					scripted = yes
@@ -2741,7 +2741,7 @@ guiTypes = {
 				guiButtonType = {
 					name = "insyaa_invention_mechanim_1_1"
 
-					position = { x = 48 y = 261 }
+					position = { x = 34 y = 261 }
 					quadTextureSprite ="GFX_artificery_innovation_mechanim"
 					Orientation = "UPPER_LEFT"
 					scripted = yes
@@ -2751,7 +2751,7 @@ guiTypes = {
 				guiButtonType = {
 					name = "insyaa_invention_mechanim_2_1"
 
-					position = { x = 48 y = 340 }
+					position = { x = 34 y = 340 }
 					quadTextureSprite ="GFX_artificery_innovation_mechanim"
 					Orientation = "UPPER_LEFT"
 					scripted = yes
@@ -2761,7 +2761,7 @@ guiTypes = {
 				guiButtonType = {
 					name = "insyaa_invention_mechanim_1_2"
 
-					position = { x = 124 y = 261 }
+					position = { x = 110 y = 261 }
 					quadTextureSprite ="GFX_artificery_innovation_mechanim"
 					Orientation = "UPPER_LEFT"
 					scripted = yes
@@ -2771,7 +2771,7 @@ guiTypes = {
 				guiButtonType = {
 					name = "insyaa_invention_mechanim_2_2"
 
-					position = { x = 124 y = 340 } 
+					position = { x = 110 y = 340 } 
 					quadTextureSprite ="GFX_artificery_innovation_mechanim"
 					Orientation = "UPPER_LEFT"
 					scripted = yes
@@ -2781,7 +2781,7 @@ guiTypes = {
 				guiButtonType = {
 					name = "insyaa_invention_mechanim_1_3"
 
-					position = { x = 200 y = 261 } 
+					position = { x = 186 y = 261 } 
 					quadTextureSprite ="GFX_artificery_innovation_mechanim"
 					Orientation = "UPPER_LEFT"
 					scripted = yes
@@ -2791,7 +2791,7 @@ guiTypes = {
 				guiButtonType = {
 					name = "insyaa_invention_mechanim_2_3"
 
-					position = { x = 200 y = 340 }
+					position = { x = 186 y = 340 }
 					quadTextureSprite ="GFX_artificery_innovation_mechanim"
 					Orientation = "UPPER_LEFT"
 					scripted = yes
@@ -2800,7 +2800,7 @@ guiTypes = {
 				guiButtonType = {
 					name = "insyaa_invention_mechanim_1_4"
 
-					position = { x = 276 y = 261 } 
+					position = { x = 262 y = 261 } 
 					quadTextureSprite ="GFX_artificery_innovation_mechanim"
 					Orientation = "UPPER_LEFT"
 					scripted = yes
@@ -2810,7 +2810,7 @@ guiTypes = {
 				guiButtonType = {
 					name = "insyaa_invention_mechanim_2_4"
 
-					position = { x = 276 y = 340 }
+					position = { x = 262 y = 340 }
 					quadTextureSprite ="GFX_artificery_innovation_mechanim"
 					Orientation = "UPPER_LEFT"
 					scripted = yes
@@ -2821,7 +2821,7 @@ guiTypes = {
 				guiButtonType = {
 					name = "insyaa_invention_gene_tier4_bio"
 
-					position = { x = 416 y = 507 }
+					position = { x = 412 y = 501 }
 					quadTextureSprite ="GFX_artificery_innovation_society"
 					Orientation = "UPPER_LEFT"
 					scripted = yes
@@ -2831,7 +2831,7 @@ guiTypes = {
 				guiButtonType = {
 					name = "insyaa_invention_gene_1_1"
 
-					position = { x = 48 y = 468 } 
+					position = { x = 34 y = 468 } 
 					quadTextureSprite ="GFX_artificery_innovation_gene_magic"
 					Orientation = "UPPER_LEFT"
 					scripted = yes
@@ -2840,7 +2840,7 @@ guiTypes = {
 				guiButtonType = {
 					name = "insyaa_invention_gene_2_1"
 
-					position = { x = 48 y = 547 } 
+					position = { x = 34 y = 547 } 
 					quadTextureSprite ="GFX_artificery_innovation_gene_magic"
 					Orientation = "UPPER_LEFT"
 					scripted = yes
@@ -2849,7 +2849,7 @@ guiTypes = {
 				guiButtonType = {
 					name = "insyaa_invention_gene_1_2"
 
-					position = { x = 124 y = 468 }
+					position = { x = 110 y = 468 }
 					quadTextureSprite ="GFX_artificery_innovation_gene_magic"
 					Orientation = "UPPER_LEFT"
 					scripted = yes
@@ -2858,7 +2858,7 @@ guiTypes = {
 				guiButtonType = {
 					name = "insyaa_invention_gene_2_2"
 
-					position = { x = 124 y = 547 } 
+					position = { x = 110 y = 547 } 
 					quadTextureSprite ="GFX_artificery_innovation_gene_magic"
 					Orientation = "UPPER_LEFT"
 					scripted = yes
@@ -2867,7 +2867,7 @@ guiTypes = {
 				guiButtonType = {
 					name = "insyaa_invention_gene_1_3"
 
-					position = { x = 200 y = 468 } 
+					position = { x = 186 y = 468 } 
 					quadTextureSprite ="GFX_artificery_innovation_gene_magic"
 					Orientation = "UPPER_LEFT"
 					scripted = yes
@@ -2876,7 +2876,7 @@ guiTypes = {
 				guiButtonType = {
 					name = "insyaa_invention_gene_2_3"
 
-					position = { x = 200 y = 547 }
+					position = { x = 186 y = 547 }
 					quadTextureSprite ="GFX_artificery_innovation_gene_magic"
 					Orientation = "UPPER_LEFT"
 					scripted = yes
@@ -2885,7 +2885,7 @@ guiTypes = {
 				guiButtonType = {
 					name = "insyaa_invention_gene_1_4"
 
-					position = { x = 276 y = 468 }
+					position = { x = 262 y = 468 }
 					quadTextureSprite ="GFX_artificery_innovation_gene_magic"
 					Orientation = "UPPER_LEFT"
 					scripted = yes
@@ -2894,7 +2894,7 @@ guiTypes = {
 				guiButtonType = {
 					name = "insyaa_invention_gene_2_4"
 
-					position = { x = 276 y = 547 }
+					position = { x = 262 y = 547 }
 					quadTextureSprite ="GFX_artificery_innovation_gene_magic"
 					Orientation = "UPPER_LEFT"
 					scripted = yes
@@ -2905,7 +2905,7 @@ guiTypes = {
 				guiButtonType = {
 					name = "insyaa_invention_precursor_tier4_bio"
 
-					position = { x = 416 y = 714 }
+					position = { x = 412 y = 708 }
 					quadTextureSprite ="GFX_artificery_innovation_military"
 					Orientation = "UPPER_LEFT"
 					scripted = yes
@@ -2915,7 +2915,7 @@ guiTypes = {
 				guiButtonType = {
 					name = "insyaa_invention_precursor_1_1"
 
-					position = { x = 48 y = 675 }
+					position = { x = 34 y = 675 }
 					quadTextureSprite ="GFX_artificery_innovation_precursor_tech"
 					Orientation = "UPPER_LEFT"
 					scripted = yes
@@ -2924,7 +2924,7 @@ guiTypes = {
 				guiButtonType = {
 					name = "insyaa_invention_precursor_2_1"
 
-					position = { x = 48 y = 754 }
+					position = { x = 34 y = 754 }
 					quadTextureSprite ="GFX_artificery_innovation_precursor_tech"
 					Orientation = "UPPER_LEFT"
 					scripted = yes
@@ -2933,7 +2933,7 @@ guiTypes = {
 				guiButtonType = {
 					name = "insyaa_invention_precursor_1_2"
 
-					position = { x = 124 y = 675 } 
+					position = { x = 110 y = 675 } 
 					quadTextureSprite ="GFX_artificery_innovation_precursor_tech"
 					Orientation = "UPPER_LEFT"
 					scripted = yes
@@ -2942,7 +2942,7 @@ guiTypes = {
 				guiButtonType = {
 					name = "insyaa_invention_precursor_2_2"
 
-					position = { x = 124 y = 754 }
+					position = { x = 110 y = 754 }
 					quadTextureSprite ="GFX_artificery_innovation_precursor_tech"
 					Orientation = "UPPER_LEFT"
 					scripted = yes
@@ -2951,7 +2951,7 @@ guiTypes = {
 				guiButtonType = {
 					name = "insyaa_invention_precursor_1_3"
 
-					position = { x = 200 y = 675 }
+					position = { x = 186 y = 675 }
 					quadTextureSprite ="GFX_artificery_innovation_precursor_tech"
 					Orientation = "UPPER_LEFT"
 					scripted = yes
@@ -2960,7 +2960,7 @@ guiTypes = {
 				guiButtonType = {
 					name = "insyaa_invention_precursor_2_3"
 
-					position = { x = 200 y = 754 }
+					position = { x = 186 y = 754 }
 					quadTextureSprite ="GFX_artificery_innovation_precursor_tech"
 					Orientation = "UPPER_LEFT"
 					scripted = yes
@@ -2969,7 +2969,7 @@ guiTypes = {
 				guiButtonType = {
 					name = "insyaa_invention_precursor_1_4"
 
-					position = { x = 276 y = 675 }
+					position = { x = 262 y = 675 }
 					quadTextureSprite ="GFX_artificery_innovation_precursor_tech"
 					Orientation = "UPPER_LEFT"
 					scripted = yes
@@ -2978,7 +2978,7 @@ guiTypes = {
 				guiButtonType = {
 					name = "insyaa_invention_precursor_2_4"
 
-					position = { x = 276 y = 754 }
+					position = { x = 262 y = 754 }
 					quadTextureSprite ="GFX_artificery_innovation_precursor_tech"
 					Orientation = "UPPER_LEFT"
 					scripted = yes
@@ -3015,7 +3015,6 @@ guiTypes = {
 				}
 				#Precursor Tech - Title(In Menu)
 				instantTextBoxType= {
-					max_height = 1047
 					position = { x=108 y =514}
 					name = "precursor_title_menu"
 					font = "vic_22"
@@ -3653,7 +3652,7 @@ guiTypes = {
 				guiButtonType = {
 					name = "insyaa_invention_legs_menu"
 
-					position = { x = 59 y = 564 }
+					position = { x = 52 y = 564 }
 					quadTextureSprite ="GFX_artificery_innovation_mechanim"
 					Orientation = "UPPER_LEFT"
 					scripted = yes
@@ -3729,7 +3728,7 @@ guiTypes = {
 				guiButtonType = {
 					name = "insyaa_invention_tier4_menu"
 
-					position = { x = 412 y = 347 }
+					position = { x = 400 y = 358 }
 					quadTextureSprite = "GFX_artificery_innovation_economic_small"
 					Orientation = "UPPER_LEFT"
 					scripted = yes
@@ -3788,7 +3787,7 @@ guiTypes = {
 				guiButtonType = {
 					name = "insyaa_invention_head_menu"
 
-					position = { x = 36 y = 226 }
+					position = { x = 32 y = 226 }
 					quadTextureSprite = "GFX_artificery_innovation_mechanim_small"
 					Orientation = "UPPER_LEFT"
 					scripted = yes
@@ -3862,7 +3861,7 @@ guiTypes = {
 				guiButtonType = {
 					name = "insyaa_invention_torso_menu"
 
-					position = { x = 302 y = 406 }
+					position = { x = 298 y = 412 }
 					quadTextureSprite = "GFX_artificery_innovation_mechanim_small"
 					Orientation = "UPPER_LEFT"
 					scripted = yes
@@ -3936,7 +3935,7 @@ guiTypes = {
 				guiButtonType = {
 					name = "insyaa_invention_chassis_menu"
 
-					position = { x = 50 y = 335 }
+					position = { x = 45 y = 337 }
 					quadTextureSprite = "GFX_artificery_innovation_mechanim_small"
 					Orientation = "UPPER_LEFT"
 					scripted = yes
@@ -4011,7 +4010,7 @@ guiTypes = {
 				guiButtonType = {
 					name = "insyaa_invention_arms_menu"
 
-					position = { x = 357 y = 233 }
+					position = { x = 362 y = 248 }
 					quadTextureSprite = "GFX_artificery_innovation_mechanim_small"
 					Orientation = "UPPER_LEFT"
 					scripted = yes
@@ -4085,7 +4084,7 @@ guiTypes = {
 				guiButtonType = {
 					name = "insyaa_invention_legs_menu"
 
-					position = { x = 51 y = 432 }
+					position = { x = 31 y = 432 }
 					quadTextureSprite = "GFX_artificery_innovation_mechanim_small"
 					Orientation = "UPPER_LEFT"
 					scripted = yes
