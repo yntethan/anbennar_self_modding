@@ -3777,7 +3777,7 @@ guiTypes = {
 						name = "insyaa_invention_precursor_tier4_mech"
 
 						position = { x = 332 y = 567 }
-						quadTextureSprite = "GFX_artificery_innovation_mechanim_small"
+						quadTextureSprite = "GFX_artificery_innovation_military_small"
 						Orientation = "UPPER_LEFT"
 						scripted = yes
 						clicksound = back_click
