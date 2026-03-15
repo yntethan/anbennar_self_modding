@@ -151,7 +151,7 @@ grant_gacha_reward_steptwo = {
 			case1 = " add_adm_power = 20 
 			change_variable = { which = WheelTotalAdmin value = 20 } "
 		}
-		play_sound = province_changed_culture
+		play_sound = debate_win
 	}
 	else = {
 		change_variable = {
@@ -467,15 +467,6 @@ unlock_gacha_region = {
 			add_country_modifier = {
 				name = unlocked_taneyas_gacha
 				duration = -1
-			}
-			hidden_effect = {
-				every_owned_province = {
-					limit = { has_building = mage_tower }
-					add_province_modifier = {
-						name = L40_radio_free
-						duration = -1
-					}
-				}
 			}
 		}
 	}

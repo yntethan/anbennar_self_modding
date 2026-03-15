@@ -41,10 +41,6 @@ country_event = {
 					value = 0
 				}
 				set_variable = {
-					which = FangaulaSpinTracker
-					value = 0
-				}
-				set_variable = {
 					which = WheelTotalAdmin
 					value = 0
 				}
@@ -98,6 +94,10 @@ country_event = {
 				}
 				set_variable = {
 					which = TotalSpins
+					value = 0
+				}
+				set_variable = {
+					which = FreeSpins
 					value = 0
 				}
 				set_variable = {
@@ -5343,10 +5343,6 @@ country_event = {
 			add_republican_tradition = -20
 		}
 		clr_country_flag = spent_money_flag
-		if = {
-			limit = { has_country_modifier = unlocked_horashesh_gacha }
-			change_mana = { amount = 5 }
-		}
 	}
 
 	option = {
