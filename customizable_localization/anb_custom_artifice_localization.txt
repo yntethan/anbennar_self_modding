@@ -2183,7 +2183,7 @@ defined_text = {
 }
 
 defined_text = {
-	name = insyaa_invention_mechanim_1_2_loc
+	name = insyaa_invention_mechanim_3_loc
 	random = no
 	text = {
 		localisation_key = artifice_invention_memory_module
@@ -2202,7 +2202,7 @@ defined_text = {
 }
 
 defined_text = {
-	name = insyaa_invention_mechanim_2_2_loc
+	name = insyaa_invention_mechanim_4_loc
 	random = no
 	text = {
 		localisation_key = artifice_invention_okalu_scanners
@@ -2221,7 +2221,7 @@ defined_text = {
 }
 
 defined_text = {
-	name = insyaa_invention_mechanim_1_3_loc
+	name = insyaa_invention_mechanim_6_loc
 	random = no
 	text = {
 		localisation_key = artifice_invention_fireproof_plating
@@ -2240,7 +2240,7 @@ defined_text = {
 }
 
 defined_text = {
-	name = insyaa_invention_mechanim_2_3_loc
+	name = insyaa_invention_mechanim_7_loc
 	random = no
 	text = {
 		localisation_key = artifice_invention_pillar_scouts
@@ -2259,7 +2259,7 @@ defined_text = {
 }
 
 defined_text = {
-	name = insyaa_invention_gene_1_1_loc
+	name = insyaa_invention_gene_1_loc
 	random = no
 	text = {
 		localisation_key = artifice_invention_crop_enlarge
@@ -2276,7 +2276,7 @@ defined_text = {
 }
 
 defined_text = {
-	name = insyaa_invention_gene_2_1_loc
+	name = insyaa_invention_gene_2_loc
 	random = no
 	text = {
 		localisation_key = artifice_invention_titano_weed
@@ -2296,7 +2296,7 @@ defined_text = {
 
 
 defined_text = {
-	name = insyaa_invention_gene_2_2_loc
+	name = insyaa_invention_gene_4_loc
 	random = no
 	text = {
 		localisation_key = artifice_invention_animal_gene
@@ -2315,7 +2315,7 @@ defined_text = {
 }
 
 defined_text = {
-	name = insyaa_invention_gene_1_3_loc
+	name = insyaa_invention_gene_6_loc
     random = no
 	
 	text = {
@@ -2335,7 +2335,7 @@ defined_text = {
 }
 
 defined_text = {
-	name = insyaa_invention_gene_2_3_loc
+	name = insyaa_invention_gene_7_loc
     random = no
 	
 	text = {
@@ -2354,7 +2354,7 @@ defined_text = {
     }
 }
 defined_text = {
-	name = insyaa_invention_precursor_2_2_loc
+	name = insyaa_invention_precursor_4_loc
 	random = no
 	
 	text = {
@@ -2371,7 +2371,7 @@ defined_text = {
 	}
 }
 defined_text = {
-	name = insyaa_invention_precursor_1_3_loc
+	name = insyaa_invention_precursor_6_loc
 	random = no
 	
 	text = {

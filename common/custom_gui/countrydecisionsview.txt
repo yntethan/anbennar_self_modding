@@ -309,6 +309,18 @@ custom_text_box = {
 	
 }
 custom_text_box = {
+	name = mechanim_title_tier4_bio
+	
+}
+custom_text_box = {
+	name = gene_title_tier4_bio
+	
+}
+custom_text_box = {
+	name = precursor_title_tier4_bio
+	
+}
+custom_text_box = {
 	name = tier4_title_menu
 }
 custom_text_box = {
@@ -13200,7 +13212,7 @@ custom_window = {
 	}
 }
 custom_button = {
-	name = insyaa_invention_mechanim_1_1
+	name = insyaa_invention_mechanim_1
 	tooltip = artifice_invention_reverse_mechanim
 	
 	frame = {
@@ -13262,7 +13274,7 @@ custom_button = {
 	}
 }
 custom_button = {
-	name = insyaa_invention_mechanim_2_1
+	name = insyaa_invention_mechanim_2
 	tooltip = artifice_invention_industrial_automatories
 	
 	frame = {
@@ -13324,8 +13336,8 @@ custom_button = {
 	}
 }
 custom_button = {
-	name = insyaa_invention_mechanim_1_2
-	tooltip = insyaa_invention_mechanim_1_2_tt
+	name = insyaa_invention_mechanim_3
+	tooltip = insyaa_invention_mechanim_3_tt
 	
 	frame = {
 		number = 1
@@ -13454,8 +13466,8 @@ custom_button = {
 	}
 }
 custom_button = {
-	name = insyaa_invention_mechanim_2_2
-	tooltip = insyaa_invention_mechanim_2_2_tt
+	name = insyaa_invention_mechanim_4
+	tooltip = insyaa_invention_mechanim_4_tt
 	
 	frame = {
 		number = 1
@@ -13584,8 +13596,8 @@ custom_button = {
 	}
 }
 custom_button = {
-	name = insyaa_invention_mechanim_1_3
-	tooltip = insyaa_invention_mechanim_1_3_tt
+	name = insyaa_invention_mechanim_6
+	tooltip = insyaa_invention_mechanim_6_tt
 	
 	frame = {
 		number = 1
@@ -13714,8 +13726,8 @@ custom_button = {
 	}
 }
 custom_button = {
-	name = insyaa_invention_mechanim_2_3
-	tooltip = insyaa_invention_mechanim_2_3_tt
+	name = insyaa_invention_mechanim_7
+	tooltip = insyaa_invention_mechanim_7_tt
 	
 	frame = {
 		number = 1
@@ -13844,8 +13856,8 @@ custom_button = {
 	}
 }
 # custom_button = {
-# 	name = insyaa_invention_mechanim_1_4
-# 	tooltip = insyaa_invention_mechanim_1_4_tt
+# 	name = insyaa_invention_mechanim_5
+# 	tooltip = insyaa_invention_mechanim_5_tt
 	
 # 	frame = {
 # 		number = 1
@@ -13875,8 +13887,8 @@ custom_button = {
 # 	}
 # }
 # custom_button = {
-# 	name = insyaa_invention_mechanim_2_4
-# 	tooltip = insyaa_invention_mechanim_2_4_tt
+# 	name = insyaa_invention_mechanim_8
+# 	tooltip = insyaa_invention_mechanim_8_tt
 	
 # 	frame = {
 # 		number = 1
@@ -13907,8 +13919,8 @@ custom_button = {
 # }
 #Gene Magic
 custom_button = {
-	name = insyaa_invention_gene_1_1
-	tooltip = insyaa_invention_gene_1_1_tt
+	name = insyaa_invention_gene_1
+	tooltip = insyaa_invention_gene_1_tt
 	
 	frame = {
 		number = 1
@@ -14029,8 +14041,8 @@ custom_button = {
 	}
 }
 custom_button = {
-	name = insyaa_invention_gene_2_1
-	tooltip = insyaa_invention_gene_2_1_tt
+	name = insyaa_invention_gene_2
+	tooltip = insyaa_invention_gene_2_tt
 	
 	frame = {
 		number = 1
@@ -14159,7 +14171,7 @@ custom_button = {
 	}
 }
 custom_button = {
-	name = insyaa_invention_gene_1_2
+	name = insyaa_invention_gene_3
 	tooltip = artifice_invention_titano_thorns
 	
 	frame = {
@@ -14221,8 +14233,8 @@ custom_button = {
 	}
 }
 custom_button = {
-	name = insyaa_invention_gene_2_2
-	tooltip = insyaa_invention_gene_2_2_tt
+	name = insyaa_invention_gene_4
+	tooltip = insyaa_invention_gene_4_tt
 	
 	frame = {
 		number = 1
@@ -14351,8 +14363,8 @@ custom_button = {
 	}
 }
 custom_button = {
-	name = insyaa_invention_gene_1_3
-	tooltip = insyaa_invention_gene_1_3_tt
+	name = insyaa_invention_gene_6
+	tooltip = insyaa_invention_gene_6_tt
 	
 	frame = {
 		number = 1
@@ -14481,8 +14493,8 @@ custom_button = {
 	}
 }
 custom_button = {
-	name = insyaa_invention_gene_2_3
-	tooltip = insyaa_invention_gene_2_3_tt
+	name = insyaa_invention_gene_7
+	tooltip = insyaa_invention_gene_7_tt
 	
 	frame = {
 		number = 1
@@ -14581,8 +14593,8 @@ custom_button = {
 	}
 }
 # custom_button = {
-# 	name = insyaa_invention_gene_1_4
-# 	tooltip = insyaa_invention_gene_1_4_tt
+# 	name = insyaa_invention_gene_5
+# 	tooltip = insyaa_invention_gene_5_tt
 	
 # 	frame = {
 # 		number = 1
@@ -14612,8 +14624,8 @@ custom_button = {
 # 	}
 # }
 # custom_button = {
-# 	name = insyaa_invention_gene_2_4
-# 	tooltip = insyaa_invention_gene_2_4_tt
+# 	name = insyaa_invention_gene_8
+# 	tooltip = insyaa_invention_gene_8_tt
 	
 # 	frame = {
 # 		number = 1
@@ -14644,7 +14656,7 @@ custom_button = {
 # }
 #Precursor Tech
 custom_button = {
-	name = insyaa_invention_precursor_1_1
+	name = insyaa_invention_precursor_1
 	tooltip = artifice_invention_flak_cannons
 	
 	frame = {
@@ -14706,7 +14718,7 @@ custom_button = {
 	}
 }
 custom_button = {
-	name = insyaa_invention_precursor_2_1
+	name = insyaa_invention_precursor_2
 	tooltip = artifice_invention_steel_tracking
 	
 	frame = {
@@ -14768,7 +14780,7 @@ custom_button = {
 	}
 }
 custom_button = {
-	name = insyaa_invention_precursor_1_2
+	name = insyaa_invention_precursor_3
 	tooltip = artifice_invention_terrain_shaper
 	
 	frame = {
@@ -14830,8 +14842,8 @@ custom_button = {
 	}
 }
 custom_button = {
-	name = insyaa_invention_precursor_2_2
-	tooltip = insyaa_invention_precursor_2_2_tt
+	name = insyaa_invention_precursor_4
+	tooltip = insyaa_invention_precursor_4_tt
 	
 	frame = {
 		number = 1
@@ -14952,8 +14964,8 @@ custom_button = {
 	}
 }
 custom_button = {
-	name = insyaa_invention_precursor_1_3
-	tooltip = insyaa_invention_precursor_1_3_tt
+	name = insyaa_invention_precursor_6
+	tooltip = insyaa_invention_precursor_6_tt
 	
 	frame = {
 		number = 1
@@ -15082,8 +15094,8 @@ custom_button = {
 	}
 }
 # custom_button = {
-# 	name = insyaa_invention_precursor_2_3
-# 	tooltip = insyaa_invention_precursor_2_3_tt
+# 	name = insyaa_invention_precursor_5
+# 	tooltip = insyaa_invention_precursor_5_tt
 	
 # 	frame = {
 # 		number = 1
@@ -15113,8 +15125,8 @@ custom_button = {
 # 	}
 # }
 # custom_button = {
-# 	name = insyaa_invention_precursor_1_4
-# 	tooltip = insyaa_invention_precursor_1_4_tt
+# 	name = insyaa_invention_precursor_7
+# 	tooltip = insyaa_invention_precursor_7_tt
 	
 # 	frame = {
 # 		number = 1
@@ -15144,8 +15156,8 @@ custom_button = {
 # 	}
 # }
 # custom_button = {
-# 	name = insyaa_invention_precursor_2_4
-# 	tooltip = insyaa_invention_precursor_2_4_tt
+# 	name = insyaa_invention_precursor_8
+# 	tooltip = insyaa_invention_precursor_8_tt
 	
 # 	frame = {
 # 		number = 1
