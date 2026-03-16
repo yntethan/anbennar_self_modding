@@ -17071,7 +17071,11 @@ artifice_invention_memory_module = {
 			factor = 0
 			OR = {
 				over_artifice_capacity = yes
-				NOT = {	automatory = 1 }
+				NOT = {
+					any_owned_province = {
+						has_building = automatory
+					}
+				}
 			}
 		}
 	}
@@ -17349,7 +17353,11 @@ artifice_invention_behavioral_chip = {
 			factor = 0
 			OR = {
 				over_artifice_capacity = yes
-				NOT = {	automatory = 1 }
+				NOT = {
+					any_owned_province = {
+						has_building = automatory
+					}
+				}
 			}
 		}
 	}
@@ -17560,7 +17568,11 @@ artifice_invention_auto_scribes = {
 			factor = 0
 			OR = {
 				over_artifice_capacity = yes
-				NOT = {	automatory = 1 }
+				NOT = {
+					any_owned_province = {
+						has_building = automatory
+					}
+				}
 			}
 		}
 	}
