@@ -1626,13 +1626,12 @@ illusion_1_fear_and_loathing_effect = { #Fear and Loathing
 						total_development = 300
 					}
 					capital_scope = {
-						anti_tax_rebels = 3
+						anti_tax_rebels = 2
 						anti_tax_rebels = 3
 						anti_tax_rebels = 3
 						anti_tax_rebels = 3
 					}
 				}
-				else = { capital_scope = { anti_tax_rebels = 1 } }
 				if = {
 					limit = { PREV = { has_estate_privilege = artifice_invention_sonic_amplifiers } }
 					capital_scope = { anti_tax_rebels = 6 }
