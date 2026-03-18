@@ -2743,7 +2743,7 @@ guiTypes = {
 				}
 				guiButtonType = { #Mangrove Biological Infrastructure
 					name = "mangrove_bio_infra_button"
-					position = { x= 22 y = 86 }
+					position = { x = 22 y = 86 }
 					quadTextureSprite = "mangrove_bio_infra_button"
 					scripted = yes
 				}
@@ -3292,7 +3292,7 @@ guiTypes = {
 				}
 				guiButtonType = { #Mangrove Biological Infrastructure
 					name = "mangrove_bio_infra_button"
-					position = { x= 79 y = 26 }
+					position = { x = 79 y = 26 }
 					quadTextureSprite = "mangrove_bio_infra_button"
 					scripted = yes
 				}
@@ -3537,7 +3537,7 @@ guiTypes = {
 					}
 					guiButtonType = { #Mangrove Biological Infrastructure
 						name = "mangrove_bio_infra_button"
-						position = { x= 79 y = 26 }
+						position = { x = 79 y = 26 }
 						quadTextureSprite = "mangrove_bio_infra_button"
 						scripted = yes
 					}
@@ -5243,7 +5243,7 @@ guiTypes = {
 
 					guiButtonType = {
 						name = aPUI_mangrove_bio_infra_button_1
-						quadTextureSprite = "mangrove_button"
+						quadTextureSprite = "mangrove_specialization_buttons"
 						position = {
 							x = 48
 							y = 33
@@ -5262,7 +5262,7 @@ guiTypes = {
 					}
 					guiButtonType = {
 						name = aPUI_mangrove_bio_infra_button_2
-						quadTextureSprite = "mangrove_button"
+						quadTextureSprite = "mangrove_specialization_buttons"
 						position = {
 							x = 133
 							y = 33
@@ -5281,7 +5281,7 @@ guiTypes = {
 					}
 					guiButtonType = {
 						name = aPUI_mangrove_bio_infra_button_3
-						quadTextureSprite = "mangrove_button"
+						quadTextureSprite = "mangrove_specialization_buttons"
 						position = {
 							x = 218
 							y = 33
@@ -5300,7 +5300,7 @@ guiTypes = {
 					}
 					guiButtonType = {
 						name = aPUI_mangrove_bio_infra_button_4
-						quadTextureSprite = "mangrove_button"
+						quadTextureSprite = "mangrove_specialization_buttons"
 						position = {
 							x = 48
 							y = 86
@@ -5319,7 +5319,7 @@ guiTypes = {
 					}
 					guiButtonType = {
 						name = aPUI_mangrove_bio_infra_button_5
-						quadTextureSprite = "mangrove_button"
+						quadTextureSprite = "mangrove_specialization_buttons"
 						position = {
 							x = 133
 							y = 86
@@ -5338,7 +5338,7 @@ guiTypes = {
 					}
 					guiButtonType = {
 						name = aPUI_mangrove_bio_infra_button_6
-						quadTextureSprite = "mangrove_button"
+						quadTextureSprite = "mangrove_specialization_buttons"
 						position = {
 							x = 218
 							y = 86
@@ -5357,7 +5357,7 @@ guiTypes = {
 					}
 					guiButtonType = {
 						name = aPUI_mangrove_bio_infra_button_7
-						quadTextureSprite = "mangrove_button"
+						quadTextureSprite = "mangrove_specialization_buttons"
 						position = {
 							x = 48
 							y = 139
@@ -5376,7 +5376,7 @@ guiTypes = {
 					}
 					guiButtonType = {
 						name = aPUI_mangrove_bio_infra_button_8
-						quadTextureSprite = "mangrove_button"
+						quadTextureSprite = "mangrove_specialization_buttons"
 						position = {
 							x = 133
 							y = 139
@@ -5395,7 +5395,7 @@ guiTypes = {
 					}
 					guiButtonType = {
 						name = aPUI_mangrove_bio_infra_button_9
-						quadTextureSprite = "mangrove_button"
+						quadTextureSprite = "mangrove_specialization_buttons"
 						position = {
 							x = 218
 							y = 139
