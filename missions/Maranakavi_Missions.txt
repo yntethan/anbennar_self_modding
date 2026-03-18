@@ -221,6 +221,7 @@ maranakavi_missions_2 = {
 					name = L40_echo_mil
 					duration = -1
 				}
+				custom_tooltip = L40_echo_tt
 			}
 		}
 	}
@@ -622,6 +623,7 @@ maranakavi_missions_3 = {
 					name = L40_echo_dip
 					duration = -1
 				}
+				custom_tooltip = L40_echo_tt
 			}
 		}
 	}
@@ -928,6 +930,7 @@ maranakavi_missions_4 = {
 					name = L40_echo_adm
 					duration = -1
 				}
+				custom_tooltip = L40_echo_tt
 			}
 		}
 	}
