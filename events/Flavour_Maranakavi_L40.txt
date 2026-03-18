@@ -1578,11 +1578,13 @@ country_event = {
 			name = L40_freedom_fortune
 			duration = -1
 		}
-		every_province = {
-			limit = { trade_goods = slaves }
-			add_permanent_province_modifier = {
-				name = L40_end_of_the_line
-				duration = -1
+		hidden_effect = {
+			every_province = {
+				limit = { trade_goods = slaves }
+				add_permanent_province_modifier = {
+					name = L40_end_of_the_line
+					duration = -1
+				}
 			}
 		}
 		756 = {
@@ -1713,34 +1715,46 @@ country_event = {
 
 	option = {
 		name = flavour_maranakavi.31.a
-		every_subject_country = {
-			every_owned_province = {
-				limit = { 
-					trade_node = { trade_node_sea_of_lel = yes }
-					NOT = { region = fahvanosy_region }
-				}
-				owner = {
-					add_opinion = {
-						who = L40
-						modifier = sea_of_lel_foothold
+		custom_tooltip = L40_winds_isle_ours_tt
+		hidden_effect = {
+			every_subject_country = {
+				every_owned_province = {
+					limit = { 
+						trade_node = { trade_node_sea_of_lel = yes }
+						NOT = { region = fahvanosy_region }
 					}
+					owner = {
+						add_opinion = {
+							who = L40
+							modifier = sea_of_lel_foothold
+						}
+					}
+					cede_province = ROOT
 				}
-				cede_province = ROOT
 			}
+			set_country_flag = L40_seize_lel_flag
 		}
-		set_country_flag = L40_seize_lel_flag
 	}
 
 	option = {
 		name = flavour_maranakavi.31.b
-		every_owned_or_subject_province = {
-			limit = {
-				trade_node = { trade_node_sea_of_lel = yes }
-				NOT = { region = fahvanosy_region }
-			}
+		custom_tooltip = L40_winds_isle_subjects_tt
+		tooltip = {
 			add_province_modifier = {
 				name = L40_subject_foothold
 				duration = -1
+			}
+		}
+		hidden_effect = {
+			every_owned_or_subject_province = {
+				limit = {
+					trade_node = { trade_node_sea_of_lel = yes }
+					NOT = { region = fahvanosy_region }
+				}
+				add_province_modifier = {
+					name = L40_subject_foothold
+					duration = -1
+				}
 			}
 		}
 	}
@@ -1758,17 +1772,27 @@ country_event = {
 	option = {
 		name = flavour_maranakavi.32.a
 		add_years_of_income = 2.5
-		halfling_ruins = {
-			remove_province_modifier = ananoma_dilapidated
-			remove_province_modifier = ananoma_standart
-			remove_province_modifier = ananoma_improved
-			remove_province_modifier = ananoma_improved_more
+		hidden_effect = {
+			halfling_ruins = {
+				remove_province_modifier = ananoma_dilapidated
+				remove_province_modifier = ananoma_standart
+				remove_province_modifier = ananoma_improved
+				remove_province_modifier = ananoma_improved_more
+				add_permanent_province_modifier = {
+					name = cleared_land
+					duration = -1
+				}
+				set_province_flag = ananoma_down
+			}
+		}
+		custom_tooltip = L40_ananoma_tt
+		tooltip = {
 			add_permanent_province_modifier = {
 				name = cleared_land
 				duration = -1
 			}
-			set_province_flag = ananoma_down
 		}
+		custom_tooltip = L40_slavers_bay_ours_tt
 		every_subject_country = {
 			every_owned_province = {
 				limit = {
@@ -1787,35 +1811,47 @@ country_event = {
 	option = {
 		name = flavour_maranakavi.32.b
 		add_years_of_income = 2.5
-		halfling_ruins = {
-			remove_province_modifier = ananoma_dilapidated
-			remove_province_modifier = ananoma_standart
-			remove_province_modifier = ananoma_improved
-			remove_province_modifier = ananoma_improved_more
+		hidden_effect = {
+			halfling_ruins = {
+				remove_province_modifier = ananoma_dilapidated
+				remove_province_modifier = ananoma_standart
+				remove_province_modifier = ananoma_improved
+				remove_province_modifier = ananoma_improved_more
+				add_permanent_province_modifier = {
+					name = cleared_land
+					duration = -1
+				}
+				set_province_flag = ananoma_down
+			}
+		}
+		custom_tooltip = L40_ananoma_tt
+		tooltip = {
 			add_permanent_province_modifier = {
 				name = cleared_land
 				duration = -1
 			}
-			set_province_flag = ananoma_down
-		}
-		every_owned_or_subject_province = {
-			limit = {
-				NOT = { owned_by = L10 }
-				OR = {
-					trade_node = { trade_node_ironwood_coast = yes }
-					trade_node = { trade_node_sigilan = yes }
-				}
-				has_port = yes
-			}
-			cede_province = L10
 		}
 		L10 = {
-			override_country_name = KUNOLOKAVI
 			add_country_modifier = {
 				name = L40_wardens_of_the_coast
 				duration = -1
 			}
-			set_country_flag = L40_seize_ironwood_flag
+			override_country_name = KUNOLOKAVI
+		}
+		custom_tooltip = L40_slavers_bay_L10_tt
+		hidden_effect = {
+			every_owned_or_subject_province = {
+				limit = {
+					NOT = { owned_by = L10 }
+					OR = {
+						trade_node = { trade_node_ironwood_coast = yes }
+						trade_node = { trade_node_sigilan = yes }
+					}
+					has_port = yes
+				}
+				cede_province = L10
+			}
+			L10 = { set_country_flag = L40_seize_ironwood_flag }
 		}
 	}
 }
@@ -5083,7 +5119,6 @@ country_event = {
 		trigger = { has_saved_event_target = tychomancy_target_0 }
 		highlight = yes
 		goto = tychomancy_target_0
-		custom_tooltip = gacha_not_unlocked_here_tt
 		tychomancy_preparation = { targetnum = tychomancy_target_0 }
 		set_country_flag = tychomancy_picked_0
 	}

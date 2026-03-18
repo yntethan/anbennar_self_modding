@@ -2285,3 +2285,34 @@ defined_text = {
 	}
 }
 
+defined_text = {
+	name = GetYouthMeme
+	random = yes
+	text = {
+		localisation_key = string_bop
+	}
+
+	text = {
+		localisation_key = scoot_up
+	}
+
+	text = {
+		localisation_key = frank_out
+	}
+
+	text = {
+		localisation_key = ping_plank
+	}
+
+	text = {
+		localisation_key = pajama_prank
+	}
+
+	text = {
+		localisation_key = wilde_sizzle
+	}
+
+	text = {
+		localisation_key = glizzy_gash
+	}
+}

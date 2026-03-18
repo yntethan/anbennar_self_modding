@@ -2660,17 +2660,20 @@ maranakavi_missions_4b = {
 				development = 20
 				has_production_building_trigger = yes
 			}
-			NOT = {
-				calc_true_if = {
-					amount = 4
-					all_province = {
-						OR = {
-							region = denibari_region
-							region = yetefesefi_region
-							region = telekenid_region
-							region = dreksaret_region
+			custom_trigger_tooltip = {
+				tooltip = L40_few_slaves_mengi_tt
+				NOT = {
+					calc_true_if = {
+						amount = 4
+						all_province = {
+							OR = {
+								region = denibari_region
+								region = yetefesefi_region
+								region = telekenid_region
+								region = dreksaret_region
+							}
+							trade_goods = slaves
 						}
-						trade_goods = slaves
 					}
 				}
 			}

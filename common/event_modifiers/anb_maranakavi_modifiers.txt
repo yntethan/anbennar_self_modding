@@ -499,6 +499,7 @@ L40_racism = {
 	development_cost_in_primary_culture = -0.1
 	culture_conversion_cost = -0.25
 	culture_conversion_time = -0.25
+	global_unrest = -1
 }
 L40_in_final_service = {
 	liberty_desire = -50
@@ -516,6 +517,7 @@ L40_ashstrider_support = {
 L40_egalitarianism = {
 	promote_culture_cost = -0.5
 	num_accepted_cultures = 3
+	global_unrest = 1
 }
 
 #Election Stuff
