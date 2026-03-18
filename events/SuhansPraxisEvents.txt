@@ -520,6 +520,9 @@ country_event = { #Final Paradigm Declared (Command Exists)
 		
 	}
 	option = { #change school
+		trigger = {
+			religion = suhans_praxis
+		}
 		name = suhans_praxis_events.12.a
 		add_adm_power = -50
 		set_religious_school = {
@@ -544,12 +547,27 @@ country_event = { #Final Paradigm Declared (Command Exists)
 	}
 
 	option = { #dont
+		trigger = {
+			religion = suhans_praxis
+		}
 		name = suhans_praxis_events.12.b
 		add_stability = 1
 		custom_tooltip = paradigm_conversion_tt
 
 		ai_chance = {
 			factor = 60
+		}
+	}
+	option = { #cant
+		trigger = {
+			NOT = { religion = suhans_praxis }
+		}
+		name = suhans_praxis_events.12.c
+
+		custom_tooltip = paradigm_conversion_tt
+
+		ai_chance = {
+			factor = 100
 		}
 	}
 
