@@ -2836,6 +2836,16 @@ country_event = {
 		}
 	}
 
+	option = { #Orb level 3 avoids bad generic events
+		name = orb_of_omniscience_ignore_comet
+		highlight = yes
+		trigger = {
+			at_least_magic_project_level = { project = orb_of_omniscience level = 3 }
+			hidden_trigger = { NOT = { has_country_flag = I69_likes_comets } }
+		}
+		add_splendor = 1
+	}
+
 	option = {
 		name = EVTOPTGACHA5060
 		highlight = yes
@@ -3108,13 +3118,6 @@ country_event = {
 			limit = { stability = -2 }
 			add_stability = -1
 		}
-	}		
-
-	option = { #Orb level 3 avoids bad generic events
-		name = orb_of_omniscience_ignore_comet
-		highlight = yes
-		trigger = { at_least_magic_project_level = { project = orb_of_omniscience level = 3 } }
-		add_splendor = 1
 	}
 }
 
