@@ -814,7 +814,7 @@ spriteTypes = {
 	}
 
 	spriteType = {
-		name = "LANDING_missions_wulin_HEADER_PICTURE"
+		name = "LANDING_missions_undergrowth_goblin_HEADER_PICTURE"
 	 	texturefile = "gfx/interface/bookmarks/dlc_button_empty.dds"
 	}
 
@@ -2040,10 +2040,6 @@ spriteTypes = {
         texturefile = "gfx/interface/bookmarks/dlc_button_empty.dds"
     }
     spriteType = {
-        name = "LANDING_missions_H88_HEADER_PICTURE"
-        texturefile = "gfx/interface/bookmarks/dlc_button_empty.dds"
-    }
-    spriteType = {
         name = "LANDING_missions_H89_HEADER_PICTURE"
         texturefile = "gfx/interface/bookmarks/dlc_button_empty.dds"
     }
@@ -2053,14 +2049,6 @@ spriteTypes = {
     }
     spriteType = {
         name = "LANDING_missions_H91_HEADER_PICTURE"
-        texturefile = "gfx/interface/bookmarks/dlc_button_empty.dds"
-    }
-    spriteType = {
-        name = "LANDING_missions_H92_HEADER_PICTURE"
-        texturefile = "gfx/interface/bookmarks/dlc_button_empty.dds"
-    }
-    spriteType = {
-        name = "LANDING_missions_H93_HEADER_PICTURE"
         texturefile = "gfx/interface/bookmarks/dlc_button_empty.dds"
     }
     spriteType = {
