@@ -59,6 +59,7 @@ country_decisions = {
 			NOT = { tag = Z97 } # just no apparently
 			NOT = { tag = L62 } #Vandipha fights pirates
 			NOT = { has_government_attribute = mangrove_republic }
+			in_nakavi = no
 		}
 		allow = {
 			hidden_trigger = {
