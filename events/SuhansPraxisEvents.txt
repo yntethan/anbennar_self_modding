@@ -458,15 +458,7 @@ country_event = {
 	}
 
 	option = {
-		name = suhans_praxis_events.10.b #Player Only: refuse to convert to get mercs.
-		trigger = { religion = high_philosophy }
-		ai_chance = {
-			factor = 0
-		}
-	}
-
-	option = {
-		name = suhans_praxis_events.10.c #High Philosophy: convert and get mercs
+		name = suhans_praxis_events.10.a #High Philosophy: convert and get mercs
 		trigger = { religion = high_philosophy }
 		change_religion = suhans_praxis
 		add_stability = -1
@@ -474,6 +466,14 @@ country_event = {
 		set_country_flag = bahra_employed
 		ai_chance = {
 			factor = 100
+		}
+	}
+
+	option = {
+		name = suhans_praxis_events.10.b #Player Only: refuse to convert to get mercs.
+		trigger = { religion = high_philosophy }
+		ai_chance = {
+			factor = 0
 		}
 	}
 }
@@ -515,26 +515,57 @@ country_event = { #Final Paradigm Declared (Command Exists)
 #			days = 3200
 #		}
 #	}
-	option = {
+	immediate = {
+		set_country_flag = suhans_praxis_founded_here
+		
+	}
+	option = { #change school
 		name = suhans_praxis_events.12.a
-		if = { 
-			limit = { religion = suhans_praxis }
-			country_event = {
-				id = suhans_praxis_events.15
+		add_adm_power = -50
+		set_religious_school = {
+			group = raheni
+			school = final_paradigm_school
+		}
+		custom_tooltip = paradigm_conversion_tt
+
+		ai_chance = {
+			factor = 40 #base 40% chance
+			modifier = {
+				factor = 0 #never for Bhuvauri
+				tag = R38
+			}
+			modifier = {
+				factor = 6 #80% chance if capital in dhujat
+				capital_scope = {
+					region = dhujat_region
+				}
 			}
 		}
+	}
+
+	option = { #dont
+		name = suhans_praxis_events.12.b
+		add_stability = 1
+		custom_tooltip = paradigm_conversion_tt
+
+		ai_chance = {
+			factor = 60
+		}
+	}
+
+	after = {
 		hidden_effect = {
+			set_global_flag = paradigm_happened
 			every_known_country = {
-				limit = { religion = suhans_praxis }
+				limit = { 
+					religion = suhans_praxis 
+					NOT = { has_country_flag = suhans_praxis_founded_here }
+				}
 				country_event = { id = suhans_praxis_events.15 }
 			}
 		}
-		custom_tooltip = paradigm_conversion_tt
-		hidden_effect = {
-			set_global_flag = paradigm_happened
-		}
+		clr_country_flag = suhans_praxis_founded_here
 	}
-	
 }
 
 country_event = { #Bahra Dies at War
@@ -2179,6 +2210,7 @@ country_event = {
 	picture = SHWEDAGON_PAGON_eventPicture
 
 	is_triggered_only = yes
+	hidden = yes
 
 	trigger = {
 		has_country_flag = bahra_employed
