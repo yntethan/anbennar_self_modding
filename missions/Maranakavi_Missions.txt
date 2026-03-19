@@ -355,16 +355,13 @@ maranakavi_missions_2 = {
 							limit = { culture = mazava }
 							add_permanent_claim = PREV
 						}
-						hidden_effect = { 
-							save_global_event_target_as = mazava_consolidator
-							set_country_flag = mazava_consolidator_flag 
-						}
+						hidden_effect = { save_global_event_target_as = mazava_consolidator }
 					}
 					hidden_effect = {
 						every_owned_or_subject_province = {
 							limit = { 
 								culture = mazava
-								NOT = { owner = { has_country_flag = mazava_consolidator_flag } }
+								NOT = { owner = { tag = event_target:mazava_consolidator } }
 							}
 							add_core = event_target:mazava_consolidator
 							cede_province = event_target:mazava_consolidator
@@ -374,10 +371,7 @@ maranakavi_missions_2 = {
 				else = {
 					random_ally = {
 						limit = { culture = mazava }
-						hidden_effect = { 
-							save_global_event_target_as = mazava_consolidator
-							set_country_flag = mazava_consolidator_flag 
-						}
+						hidden_effect = { save_global_event_target_as = mazava_consolidator }
 						country_event = {
 							id = flavour_maranakavi.11
 						}
@@ -392,12 +386,10 @@ maranakavi_missions_2 = {
 				}
 				create_kizynakavi_subject = { country = S77 }
 				hidden_effect = {
-					S77 = {
-						save_global_event_target_as = mazava_consolidator
-						set_country_flag = mazava_consolidator_flag 
-					}
+					S77 = { save_global_event_target_as = mazava_consolidator }
 				}
 			}
+			set_country_flag = L40_mazava_agreement_flag
 		}
 	}
 

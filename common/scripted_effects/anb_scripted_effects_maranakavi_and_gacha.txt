@@ -1500,7 +1500,13 @@ L40_on_province_owner_changed_effect = {
 	}
 	if = {
 		limit = {
-			owner = { has_country_flag = L40_amezatany_agreement_flag }
+			owner = {
+				OR = {
+					has_country_flag = L40_amezatany_agreement_flag
+					overlord = { has_country_flag = L40_amezatany_agreement_flag }
+				}
+			}
+			NOT = { tag = L33 }
 			culture = amezatany
 			L33 = { is_subject_of = L40 }
 		}
@@ -1688,5 +1694,19 @@ L40_on_province_owner_changed_effect = {
 			name = L40_mended_rift
 			duration = -1
 		}
+	}
+	if = {
+		limit = {
+			owner = {
+				OR = {
+					has_country_flag = L40_mazava_agreement_flag
+					overlord = { has_country_flag = L40_mazava_agreement_flag }
+				}
+			}
+			NOT = { tag = event_target:mazava_consolidator }
+			culture = mazava
+			event_target:mazava_consolidator = { is_subject_of = L40 }
+		}
+		cede_province = event_target:mazava_consolidator
 	}
 }
