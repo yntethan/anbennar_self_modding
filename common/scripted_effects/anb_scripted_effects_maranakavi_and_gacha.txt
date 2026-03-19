@@ -1592,14 +1592,6 @@ L40_on_province_owner_changed_effect = {
 	}
 	if = {
 		limit = {
-			has_saved_global_event_target = mazava_consolidator
-			culture = mazava
-			OR = { owner = { tag = L40 } owner = { overlord = { tag = L40 } } }
-		}
-		cede_province = event_target:mazava_consolidator
-	}
-	if = {
-		limit = {
 			has_province_modifier = L40_fatherland_cometh_empty
 			NOT = { owner = { tag = L40 } }
 			NOT = { owner = { overlord = { tag = L40 } } }
@@ -1703,6 +1695,7 @@ L40_on_province_owner_changed_effect = {
 					overlord = { has_country_flag = L40_mazava_agreement_flag }
 				}
 			}
+			has_saved_global_event_target = mazava_consolidator
 			NOT = { tag = event_target:mazava_consolidator }
 			culture = mazava
 			event_target:mazava_consolidator = { is_subject_of = L40 }

@@ -7784,4 +7784,8 @@ country_event = {
 		set_custom_spell_list = { group = vyzemby subgroup = maranakavi }
 		set_country_flag = gacha_project_unlock
 	}
+
+	option = {
+		set_country_flag = mazava_consolidation_flag
+	}
 }
