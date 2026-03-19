@@ -1,9 +1,4 @@
 animation = {
-	name = "birdeat_idle"
-	file = "birdeat_idle.anim"
-}
-
-animation = {
 	name = "frog_idle"
 	file = "frog_idle.anim"
 }
