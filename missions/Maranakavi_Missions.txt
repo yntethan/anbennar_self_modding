@@ -688,6 +688,7 @@ maranakavi_missions_3 = {
 							primary_culture = mboala
 							primary_culture = fomarati
 						}
+						NOT = { is_subject_of = ROOT }
 					}
 					owner = { has_been_insulted_by_root = no }
 				}
@@ -728,6 +729,7 @@ maranakavi_missions_3 = {
 							NOT = { primary_culture = fomarati }
 						}
 						has_been_insulted_by_root = yes
+						is_subject_of = ROOT
 					}
 				}
 			}
