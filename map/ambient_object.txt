@@ -4851,28 +4851,11 @@ type={
 			4838.00 3.000 1004.000  
 		}
 		rotation={
-			0.000 180.000 0.000 
+			0.000 0.000 0.000 
 		}
 	}
 	
 }
-
-type={
-	type="tail_entity"
-	use_animation=yes
-	scale= 1
-	time_duration=300.000000
-	object={
-		name="tail"
-		hidden_on_start=no
-		position={
-			4838.00 1.000 1004.000  
-		}
-		rotation={
-			0.000 180.000 0.000 
-		}
-	}
-}	
 
 type={
 	type="armadillo_entity"

@@ -133,16 +133,6 @@ pdxmesh = {
 	}
 	
 pdxmesh = {
-		name = "tail_mesh"
-		file = "gfx\models\anbennar\map_objects\turt_holohana\tail_mesh.mesh"						
-
-		animation = { id = "idle"			type = "tail_idle" }
-		
-		scale = 1.0
-
-	}
-	
-pdxmesh = {
 		name = "turt_mesh"
 		file = "gfx\models\anbennar\map_objects\turt_holohana\turt_mesh.mesh"						
 

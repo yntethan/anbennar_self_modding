@@ -97,13 +97,6 @@ entity = {
 }
 
 entity = {
-	name = "tail_entity"
-	pdxmesh = "tail_mesh"
-	
-	state = { name = "idle"		animation = "idle" }
-}
-
-entity = {
 	name = "turt_entity"
 	pdxmesh = "turt_mesh"
 		
