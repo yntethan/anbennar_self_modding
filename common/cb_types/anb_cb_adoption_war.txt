@@ -5,4 +5,8 @@ cb_adoption_war = {
 	months = 4800
 
 	war_goal = adoption_war
+
+	attacker_disabled_po = {
+		po_become_vassal
+	}
 }
