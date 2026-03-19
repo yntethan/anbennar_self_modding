@@ -1140,7 +1140,12 @@ grease_wheels = {
 
 L40_apply_subject_gacha_and_mission_effects = {
 	every_owned_province = {
-		limit = { has_province_modifier = L40_ananena_howls }
+		limit = {
+			OR = {
+				has_province_modifier = L40_ananena_howls
+				region = fahvanosy_region
+			}
+		}
 		cede_province = L40
 	}
 	if = {
@@ -1289,7 +1294,7 @@ L40_on_trade_good_changed_effect = {
 		limit = {
 			OR = {
 				owner = { has_country_flag = LegendZenidir }
-				overlord = { has_country_flag = LegendZenidir }
+				owner = { overlord = { has_country_flag = LegendZenidir } }
 			}
 			trade_goods = damestear
 		}
@@ -1506,7 +1511,7 @@ L40_on_province_owner_changed_effect = {
 					overlord = { has_country_flag = L40_amezatany_agreement_flag }
 				}
 			}
-			NOT = { tag = L33 }
+			owner = { NOT = { tag = L33 } }
 			culture = amezatany
 			L33 = { is_subject_of = L40 }
 		}
@@ -1696,7 +1701,7 @@ L40_on_province_owner_changed_effect = {
 				}
 			}
 			has_saved_global_event_target = mazava_consolidator
-			NOT = { tag = event_target:mazava_consolidator }
+			owner = { NOT = { tag = event_target:mazava_consolidator } }
 			culture = mazava
 			event_target:mazava_consolidator = { is_subject_of = L40 }
 		}

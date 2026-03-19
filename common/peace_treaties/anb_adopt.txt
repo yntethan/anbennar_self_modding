@@ -87,25 +87,6 @@ po_adopt = {
 				duration = -1
 			}
 		}
-		if = {
-			limit = {
-				FROM = {
-					any_owned_province = {
-						region = fahvanosy_region
-						NOT = { culture = mazava }
-					}
-				}
-			}
-			FROM = {
-				every_owned_province = {
-					limit = {
-						region = fahvanosy_region
-						NOT = { culture = mazava }
-					}
-					cede_province = ROOT
-				}
-			}
-		}
 	}
 	ai_weight = { # Defaults to always evaluate to 0
 		export_to_variable = {
