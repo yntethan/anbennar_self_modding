@@ -5338,51 +5338,6 @@ country_event = {
 	is_triggered_only = yes
 	hidden = yes
 
-	after = {
-		clr_country_flag = nakavi_flag_1
-		clr_country_flag = nakavi_flag_2
-		clr_country_flag = nakavi_flag_3
-		clr_country_flag = nakavi_flag_4
-		clr_country_flag = nakavi_flag_5
-		clr_country_flag = nakavi_flag_6
-		clr_country_flag = nakavi_flag_7
-		clr_country_flag = nakavi_flag_8
-		clr_country_flag = nakavi_flag_9
-		clr_country_flag = nakavi_flag_10
-		clr_country_flag = nakavi_flag_11
-		clr_country_flag = nakavi_flag_12
-		clr_country_flag = nakavi_flag_13
-		clr_country_flag = nakavi_flag_14
-		clr_country_flag = nakavi_flag_15
-		clr_country_flag = nakavi_flag_16
-		clr_country_flag = nakavi_flag_17
-		clr_country_flag = nakavi_flag_18
-		clr_country_flag = nakavi_flag_19
-		clr_country_flag = nakavi_flag_20
-		clr_country_flag = nakavi_flag_21
-		clr_country_flag = nakavi_flag_22
-		clr_country_flag = nakavi_flag_23
-		clr_country_flag = nakavi_flag_24
-		clr_country_flag = nakavi_flag_25
-		clr_country_flag = nakavi_flag_26
-		clr_country_flag = nakavi_flag_27
-		clr_country_flag = nakavi_flag_28
-		clr_country_flag = nakavi_flag_29
-		clr_country_flag = nakavi_flag_30
-		clr_country_flag = nakavi_flag_31
-		clr_country_flag = nakavi_flag_32
-		clr_country_flag = nakavi_flag_33
-		clr_country_flag = nakavi_flag_34
-		if = {
-			limit = {
-				has_country_flag = spent_money_flag
-				treasury = 1000
-			}
-			add_republican_tradition = -20
-		}
-		clr_country_flag = spent_money_flag
-	}
-
 	option = {
 		name = flavour_maranakavi.538.a
 		random_list = {
@@ -5494,6 +5449,7 @@ country_event = {
 			2 = {
 				trigger = {
 					NOT = { has_country_flag = nakavi_flag_12 }
+					NOT = { has_country_flag = nakavi_lost_stab_flag }
 				}
 				set_country_flag = nakavi_flag_12
 				country_event = {
@@ -5548,6 +5504,7 @@ country_event = {
 			2 = {
 				trigger = {
 					NOT = { has_country_flag = nakavi_flag_18 }
+					NOT = { has_country_flag = nakavi_lost_stab_flag }
 				}
 				modifier = {
 					factor = 2
@@ -5565,6 +5522,7 @@ country_event = {
 			2 = {
 				trigger = {
 					NOT = { has_country_flag = nakavi_flag_19 }
+					NOT = { has_country_flag = nakavi_lost_stab_flag }
 					OR = {
 						unrest = 2
 						overextension_percentage = 0.5
@@ -5797,6 +5755,7 @@ country_event = {
 			1 = {
 				trigger = {
 					NOT = { has_country_flag = nakavi_flag_37 }
+					NOT = { has_country_flag = nakavi_lost_stab_flag }
 				}
 				modifier = {
 					factor = 2
@@ -5936,6 +5895,7 @@ country_event = {
 			1 = {
 				trigger = {
 					NOT = { has_country_flag = nakavi_flag_45 }
+					NOT = { has_country_flag = nakavi_lost_stab_flag }
 					tag = L40
 					has_custom_spell_list_of_group_with_subgroup = { group = vyzemby subgroup = maranakavi }
 				}
@@ -5952,6 +5912,7 @@ country_event = {
 			1 = {
 				trigger = {
 					NOT = { has_country_flag = nakavi_flag_46 }
+					NOT = { has_country_flag = nakavi_lost_stab_flag }
 					tag = L40
 				}
 				set_country_flag = nakavi_flag_46
@@ -5962,6 +5923,7 @@ country_event = {
 			1 = {
 				trigger = {
 					NOT = { has_country_flag = nakavi_flag_47 }
+					NOT = { has_country_flag = nakavi_lost_stab_flag }
 					tag = L40
 				}
 				set_country_flag = nakavi_flag_47
@@ -6208,6 +6170,10 @@ country_event = {
 	
 	is_triggered_only = yes
 
+	immediate = {
+		L40_clear_election_tracker_flags = yes
+	}
+
 	option = {
 		name = flavour_maranakavi.5381.a
 		nakavi_ruler_effect = yes
@@ -6229,6 +6195,7 @@ country_event = {
 
 	immediate = {
 		hidden_effect = { save_random_present_race_as_flag_effect_country = { flag = propflag } }
+		L40_clear_election_tracker_flags = yes
 	}
 
 	after = {
@@ -6257,6 +6224,7 @@ country_event = {
 
 	immediate = {
 		hidden_effect = { save_random_present_race_as_flag_effect_country = { flag = propflag } }
+		L40_clear_election_tracker_flags = yes
 	}
 
 	after = {
@@ -6283,6 +6251,10 @@ country_event = {
 	
 	is_triggered_only = yes
 
+	immediate = {
+		L40_clear_election_tracker_flags = yes
+	}
+
 	option = {
 		name = flavour_maranakavi.5384.a
 		nakavi_ruler_effect = yes
@@ -6301,17 +6273,14 @@ country_event = {
 country_event = {
 	id = flavour_maranakavi.5386
 	title = flavour_maranakavi.5386.t
-	desc = {
-		trigger = { NOT = { has_country_flag = just_had_strike_flag } }
-		desc = flavour_maranakavi.5386.d.1
-	}
-	desc = {
-		trigger = { has_country_flag = just_had_strike_flag }
-		desc = flavour_maranakavi.5386.d.2
-	}
+	desc = flavour_maranakavi.5386.d
 	picture = CROSSROAD_eventPicture
 	
 	is_triggered_only = yes
+
+	immediate = {
+		L40_clear_election_tracker_flags = yes
+	}
 
 	option = {
 		name = flavour_maranakavi.5386.a
@@ -6354,17 +6323,14 @@ country_event = {
 country_event = {
 	id = flavour_maranakavi.5387
 	title = flavour_maranakavi.5387.t
-	desc = {
-		trigger = { NOT = { has_country_flag = just_had_strike_flag } }
-		desc = flavour_maranakavi.5387.d.1
-	}
-	desc = {
-		trigger = { has_country_flag = just_had_strike_flag }
-		desc = flavour_maranakavi.5387.d.2
-	}
+	desc = flavour_maranakavi.5387.d
 	picture = CROSSROAD_eventPicture
 	
 	is_triggered_only = yes
+
+	immediate = {
+		L40_clear_election_tracker_flags = yes
+	}
 
 	option = {
 		name = flavour_maranakavi.5387.a
@@ -6384,6 +6350,10 @@ country_event = {
 	picture = CROSSROAD_eventPicture
 	
 	is_triggered_only = yes
+
+	immediate = {
+		L40_clear_election_tracker_flags = yes
+	}
 
 	option = {
 		name = flavour_maranakavi.5388.a
@@ -6427,6 +6397,10 @@ country_event = {
 	
 	is_triggered_only = yes
 
+	immediate = {
+		L40_clear_election_tracker_flags = yes
+	}
+
 	option = {
 		name = flavour_maranakavi.5389.a
 		nakavi_ruler_effect = yes
@@ -6469,6 +6443,10 @@ country_event = {
 	
 	is_triggered_only = yes
 
+	immediate = {
+		L40_clear_election_tracker_flags = yes
+	}
+
 	option = {
 		name = flavour_maranakavi.53810.a
 		nakavi_ruler_effect = yes
@@ -6485,6 +6463,10 @@ country_event = {
 	picture = CROSSROAD_eventPicture
 	
 	is_triggered_only = yes
+
+	immediate = {
+		L40_clear_election_tracker_flags = yes
+	}
 
 	option = {
 		name = flavour_maranakavi.53811.a
@@ -6506,6 +6488,11 @@ country_event = {
 	picture = CROSSROAD_eventPicture
 	
 	is_triggered_only = yes
+
+	immediate = { 
+		L40_clear_election_tracker_flags = yes
+		set_country_flag = nakavi_lost_stab_flag
+	}
 
 	option = {
 		name = flavour_maranakavi.53812.a
@@ -6539,6 +6526,10 @@ country_event = {
 	picture = CROSSROAD_eventPicture
 	
 	is_triggered_only = yes
+
+	immediate = {
+		L40_clear_election_tracker_flags = yes
+	}
 
 	option = {
 		name = flavour_maranakavi.53813.a
@@ -6575,6 +6566,10 @@ country_event = {
 	picture = CROSSROAD_eventPicture
 	
 	is_triggered_only = yes
+	
+	immediate = {
+		L40_clear_election_tracker_flags = yes
+	}
 
 	option = {
 		name = flavour_maranakavi.53814.a
@@ -6611,6 +6606,10 @@ country_event = {
 	picture = CROSSROAD_eventPicture
 	
 	is_triggered_only = yes
+	
+	immediate = {
+		L40_clear_election_tracker_flags = yes
+	}
 
 	option = {
 		name = flavour_maranakavi.53815.a
@@ -6640,6 +6639,10 @@ country_event = {
 	picture = CROSSROAD_eventPicture
 	
 	is_triggered_only = yes
+	
+	immediate = {
+		L40_clear_election_tracker_flags = yes
+	}
 
 	option = {
 		name = flavour_maranakavi.53816.a
@@ -6659,6 +6662,10 @@ country_event = {
 	picture = CROSSROAD_eventPicture
 	
 	is_triggered_only = yes
+	
+	immediate = {
+		L40_clear_election_tracker_flags = yes
+	}
 
 	option = {
 		name = flavour_maranakavi.53817.a
@@ -6679,6 +6686,10 @@ country_event = {
 	picture = CROSSROAD_eventPicture
 	
 	is_triggered_only = yes
+
+	immediate = { 
+		set_country_flag = nakavi_lost_stab_flag
+	}
 
 	option = {
 		name = flavour_maranakavi.53818.a
@@ -6713,6 +6724,10 @@ country_event = {
 	
 	is_triggered_only = yes
 
+	immediate = { 
+		set_country_flag = nakavi_lost_stab_flag
+	}
+
 	option = {
 		name = flavour_maranakavi.53819.a
 		hidden_effect = { set_country_flag = just_had_strike_flag }
@@ -6743,6 +6758,10 @@ country_event = {
 	picture = CROSSROAD_eventPicture
 	
 	is_triggered_only = yes
+	
+	immediate = {
+		L40_clear_election_tracker_flags = yes
+	}
 
 	option = {
 		name = flavour_maranakavi.53820.a
@@ -6763,6 +6782,10 @@ country_event = {
 	picture = CROSSROAD_eventPicture
 	
 	is_triggered_only = yes
+	
+	immediate = {
+		L40_clear_election_tracker_flags = yes
+	}
 
 	option = {
 		name = flavour_maranakavi.53821.a
@@ -6779,6 +6802,10 @@ country_event = {
 	picture = CROSSROAD_eventPicture
 	
 	is_triggered_only = yes
+	
+	immediate = {
+		L40_clear_election_tracker_flags = yes
+	}
 
 	option = {
 		name = flavour_maranakavi.53822.a
@@ -6791,17 +6818,14 @@ country_event = {
 country_event = {
 	id = flavour_maranakavi.53823
 	title = flavour_maranakavi.53823.t
-	desc = {
-		trigger = { NOT = { has_country_flag = just_had_strike_flag } }
-		desc = flavour_maranakavi.53823.d.1
-	}
-	desc = {
-		trigger = { has_country_flag = just_had_strike_flag }
-		desc = flavour_maranakavi.53823.d.2
-	}
+	desc = flavour_maranakavi.53823.d
 	picture = CROSSROAD_eventPicture
 	
 	is_triggered_only = yes
+	
+	immediate = {
+		L40_clear_election_tracker_flags = yes
+	}
 
 	option = {
 		name = flavour_maranakavi.53823.a
@@ -6821,6 +6845,10 @@ country_event = {
 	picture = CROSSROAD_eventPicture
 	
 	is_triggered_only = yes
+	
+	immediate = {
+		L40_clear_election_tracker_flags = yes
+	}
 
 	option = {
 		name = flavour_maranakavi.53824.a
@@ -6842,6 +6870,10 @@ country_event = {
 	picture = CROSSROAD_eventPicture
 	
 	is_triggered_only = yes
+	
+	immediate = {
+		L40_clear_election_tracker_flags = yes
+	}
 
 	option = {
 		name = flavour_maranakavi.53825.a
@@ -6865,12 +6897,15 @@ country_event = {
 	picture = CROSSROAD_eventPicture
 	
 	is_triggered_only = yes
+	
+	immediate = {
+		L40_clear_election_tracker_flags = yes
+	}
 
 	option = {
 		name = flavour_maranakavi.53826.a
 		nakavi_ruler_effect = yes
 		add_republican_tradition = -3
-		add_stability = -1
 		add_ruler_modifier = {
 			name = nakavi_shadow_swamp_first
 			duration = -1
@@ -6891,6 +6926,10 @@ country_event = {
 	picture = CROSSROAD_eventPicture
 	
 	is_triggered_only = yes
+	
+	immediate = {
+		L40_clear_election_tracker_flags = yes
+	}
 
 	option = {
 		name = flavour_maranakavi.53827.a
@@ -6913,6 +6952,10 @@ country_event = {
 	picture = CROSSROAD_eventPicture
 	
 	is_triggered_only = yes
+	
+	immediate = {
+		L40_clear_election_tracker_flags = yes
+	}
 
 	option = {
 		name = flavour_maranakavi.53828.a
@@ -6932,6 +6975,10 @@ country_event = {
 	picture = CROSSROAD_eventPicture
 	
 	is_triggered_only = yes
+	
+	immediate = {
+		L40_clear_election_tracker_flags = yes
+	}
 
 	option = {
 		name = flavour_maranakavi.53829.a
@@ -6978,6 +7025,10 @@ country_event = {
 	picture = CROSSROAD_eventPicture
 	
 	is_triggered_only = yes
+	
+	immediate = {
+		L40_clear_election_tracker_flags = yes
+	}
 
 	option = {
 		name = flavour_maranakavi.53830.a
@@ -7015,6 +7066,10 @@ country_event = {
 	picture = CROSSROAD_eventPicture
 	
 	is_triggered_only = yes
+	
+	immediate = {
+		L40_clear_election_tracker_flags = yes
+	}
 
 	option = {
 		name = flavour_maranakavi.53831.a
@@ -7031,6 +7086,10 @@ country_event = {
 	picture = CROSSROAD_eventPicture
 	
 	is_triggered_only = yes
+	
+	immediate = {
+		L40_clear_election_tracker_flags = yes
+	}
 
 	option = {
 		name = flavour_maranakavi.53832.a
@@ -7068,6 +7127,10 @@ country_event = {
 	picture = CROSSROAD_eventPicture
 	
 	is_triggered_only = yes
+	
+	immediate = {
+		L40_clear_election_tracker_flags = yes
+	}
 
 	option = {
 		name = flavour_maranakavi.53833.a
@@ -7098,6 +7161,10 @@ country_event = {
 	picture = CROSSROAD_eventPicture
 	
 	is_triggered_only = yes
+	
+	immediate = {
+		L40_clear_election_tracker_flags = yes
+	}
 
 	option = {
 		name = flavour_maranakavi.53834.a
@@ -7127,6 +7194,10 @@ country_event = {
 	picture = CROSSROAD_eventPicture
 	
 	is_triggered_only = yes
+	
+	immediate = {
+		L40_clear_election_tracker_flags = yes
+	}
 
 	option = {
 		name = flavour_maranakavi.53835.a
@@ -7158,6 +7229,10 @@ country_event = {
 	picture = CROSSROAD_eventPicture
 	
 	is_triggered_only = yes
+	
+	immediate = {
+		L40_clear_election_tracker_flags = yes
+	}
 
 	option = {
 		name = flavour_maranakavi.53836.a
@@ -7203,6 +7278,10 @@ country_event = {
 	
 	is_triggered_only = yes
 
+	immediate = { 
+		set_country_flag = nakavi_lost_stab_flag
+	}
+
 	option = {
 		name = flavour_maranakavi.53837.a
 		nakavi_ruler_effect = yes
@@ -7222,6 +7301,10 @@ country_event = {
 	picture = CROSSROAD_eventPicture
 	
 	is_triggered_only = yes
+	
+	immediate = {
+		L40_clear_election_tracker_flags = yes
+	}
 
 	option = {
 		name = flavour_maranakavi.53838.a
@@ -7241,6 +7324,10 @@ country_event = {
 	picture = CROSSROAD_eventPicture
 	
 	is_triggered_only = yes
+	
+	immediate = {
+		L40_clear_election_tracker_flags = yes
+	}
 
 	option = {
 		name = flavour_maranakavi.53839.a
@@ -7263,6 +7350,10 @@ country_event = {
 	picture = CROSSROAD_eventPicture
 	
 	is_triggered_only = yes
+	
+	immediate = {
+		L40_clear_election_tracker_flags = yes
+	}
 
 	option = {
 		name = flavour_maranakavi.53840.a
@@ -7282,6 +7373,10 @@ country_event = {
 	picture = CROSSROAD_eventPicture
 	
 	is_triggered_only = yes
+	
+	immediate = {
+		L40_clear_election_tracker_flags = yes
+	}
 
 	option = {
 		name = flavour_maranakavi.53841.a
@@ -7301,6 +7396,10 @@ country_event = {
 	picture = CROSSROAD_eventPicture
 	
 	is_triggered_only = yes
+	
+	immediate = {
+		L40_clear_election_tracker_flags = yes
+	}
 
 	option = {
 		name = flavour_maranakavi.53842.a
@@ -7322,6 +7421,10 @@ country_event = {
 	picture = CROSSROAD_eventPicture
 	
 	is_triggered_only = yes
+	
+	immediate = {
+		L40_clear_election_tracker_flags = yes
+	}
 
 	option = {
 		name = flavour_maranakavi.53843.a
@@ -7340,6 +7443,10 @@ country_event = {
 	picture = CROSSROAD_eventPicture
 	
 	is_triggered_only = yes
+	
+	immediate = {
+		L40_clear_election_tracker_flags = yes
+	}
 
 	option = {
 		name = flavour_maranakavi.53844.a
@@ -7360,6 +7467,11 @@ country_event = {
 	picture = CROSSROAD_eventPicture
 	
 	is_triggered_only = yes
+
+	immediate = { 
+		L40_clear_election_tracker_flags = yes
+		set_country_flag = nakavi_lost_stab_flag
+	}
 
 	option = {
 		name = flavour_maranakavi.53845.a
@@ -7394,6 +7506,11 @@ country_event = {
 	
 	is_triggered_only = yes
 
+	immediate = { 
+		L40_clear_election_tracker_flags = yes
+		set_country_flag = nakavi_lost_stab_flag
+	}
+
 	option = {
 		name = flavour_maranakavi.53846.a
 		add_stability = -1
@@ -7419,6 +7536,11 @@ country_event = {
 	picture = CROSSROAD_eventPicture
 	
 	is_triggered_only = yes
+
+	immediate = { 
+		L40_clear_election_tracker_flags = yes
+		set_country_flag = nakavi_lost_stab_flag
+	}
 
 	option = {
 		name = flavour_maranakavi.53847.a
@@ -7450,6 +7572,10 @@ country_event = {
 	
 	is_triggered_only = yes
 
+	immediate = {
+		L40_clear_election_tracker_flags = yes
+	}
+
 	option = {
 		name = flavour_maranakavi.53848.a
 		define_ruler = {
@@ -7479,6 +7605,10 @@ country_event = {
 	picture = CROSSROAD_eventPicture
 	
 	is_triggered_only = yes
+
+	immediate = {
+		L40_clear_election_tracker_flags = yes
+	}
 
 	option = {
 		name = flavour_maranakavi.53849.a
@@ -7636,6 +7766,10 @@ country_event = {
 	
 	is_triggered_only = yes
 
+	immediate = {
+		L40_clear_election_tracker_flags = yes
+	}
+
 	option = {
 		name = flavour_maranakavi.53850.a
 		define_ruler = {
@@ -7666,6 +7800,10 @@ country_event = {
 	
 	is_triggered_only = yes
 
+	immediate = {
+		L40_clear_election_tracker_flags = yes
+	}
+
 	option = {
 		name = flavour_maranakavi.53851.a
 		nakavi_ruler_effect = yes
@@ -7685,6 +7823,7 @@ country_event = {
 	is_triggered_only = yes
 
 	immediate = {
+		L40_clear_election_tracker_flags = yes
 		hidden_effect = {
 			random_owned_province = {
 				limit = { any_neighbor_province = { owned_by = ROOT } }
@@ -7744,6 +7883,13 @@ country_event = {
 	option = {
 		name = flavour_maranakavi.3740.a
 		set_variable = { which = totalLoserDev value = 0 }
+		L37 = {
+			L40 = {
+				export_to_variable = { which = tempVassalDev value = total_development who = PREV }
+				change_variable = { which = totalLoserDev which = tempVassalDev }
+				set_variable = { which = tempVassalDev value = 0 }
+			}
+		}
 		multiply_variable = { which = totalLoserDev value = 5 }
 		while = { 
 			limit = { check_variable = { which = totalLoserDev value = 2 } }

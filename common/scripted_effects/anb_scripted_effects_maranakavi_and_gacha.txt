@@ -1708,3 +1708,51 @@ L40_on_province_owner_changed_effect = {
 		cede_province = event_target:mazava_consolidator
 	}
 }
+
+L40_clear_election_tracker_flags = {
+	hidden_effect = {
+		clr_country_flag = nakavi_flag_1
+		clr_country_flag = nakavi_flag_2
+		clr_country_flag = nakavi_flag_3
+		clr_country_flag = nakavi_flag_4
+		clr_country_flag = nakavi_flag_5
+		clr_country_flag = nakavi_flag_6
+		clr_country_flag = nakavi_flag_7
+		clr_country_flag = nakavi_flag_8
+		clr_country_flag = nakavi_flag_9
+		clr_country_flag = nakavi_flag_10
+		clr_country_flag = nakavi_flag_11
+		clr_country_flag = nakavi_flag_12
+		clr_country_flag = nakavi_flag_13
+		clr_country_flag = nakavi_flag_14
+		clr_country_flag = nakavi_flag_15
+		clr_country_flag = nakavi_flag_16
+		clr_country_flag = nakavi_flag_17
+		clr_country_flag = nakavi_flag_18
+		clr_country_flag = nakavi_flag_19
+		clr_country_flag = nakavi_flag_20
+		clr_country_flag = nakavi_flag_21
+		clr_country_flag = nakavi_flag_22
+		clr_country_flag = nakavi_flag_23
+		clr_country_flag = nakavi_flag_24
+		clr_country_flag = nakavi_flag_25
+		clr_country_flag = nakavi_flag_26
+		clr_country_flag = nakavi_flag_27
+		clr_country_flag = nakavi_flag_28
+		clr_country_flag = nakavi_flag_29
+		clr_country_flag = nakavi_flag_30
+		clr_country_flag = nakavi_flag_31
+		clr_country_flag = nakavi_flag_32
+		clr_country_flag = nakavi_flag_33
+		clr_country_flag = nakavi_flag_34
+		if = {
+			limit = {
+				has_country_flag = spent_money_flag
+				treasury = 1000
+			}
+			add_republican_tradition = -20
+		}
+		clr_country_flag = spent_money_flag
+		clr_country_flag = nakavi_lost_stab_flag
+	}
+}

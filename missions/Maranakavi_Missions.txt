@@ -909,7 +909,7 @@ maranakavi_missions_4 = {
 
 		effect = {
 			6615 = { 
-				change_province_name = "Anãnena"
+				change_province_name = "Anànena"
 				add_province_modifier = {
 					name = L40_it_takes_a_village
 					duration = -1
@@ -988,6 +988,7 @@ maranakavi_missions_1b = {
 		provinces_to_highlight = {
 			culture = mazava
 			NOT = { country_or_subject_holds = ROOT }
+			is_city = yes
 		}
 
 		trigger = {
@@ -995,7 +996,10 @@ maranakavi_missions_1b = {
 				tooltip = L40_tychomancy_event_chain_concluded
 				has_country_flag = tychomancy_event_chain_done
 			}
-			owns_all_provinces = { culture = mazava }
+			owns_all_provinces = {
+				culture = mazava
+				is_city = yes
+			}
 			check_variable = {
 				which = NumObtainedLegends
 				value = 1
