@@ -5100,9 +5100,8 @@ automatory = {
 		}
 	}
 	on_built = {
-		add_mechanim_minority_size_effect = yes
+		add_mechanim_minority_large_effect = yes
 		hidden_effect = {
-			add_mechanim_minority_size_effect = yes
 			set_province_flag = automatory_cooldown
 			owner = {
 				if = {

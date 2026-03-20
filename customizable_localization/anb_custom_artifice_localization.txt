@@ -2833,3 +2833,30 @@ defined_text = {
 		}
 	}
 }
+defined_text = {
+	name = insyaa_tab_menu_custom_loc
+	random = no
+	text = {
+		localisation_key = workshop_tab_menu
+		trigger = {
+			has_country_modifier = mechanim_administration
+		}
+	}
+	text = {
+		localisation_key = insyaa_tab_menu_base
+		trigger = {
+			OR = {
+				has_global_flag = endless_ocean_first_opening
+				capital_scope = {
+					continent = oceania
+				}
+			}
+		}
+	}
+	text = {
+		localisation_key = insyaa_tab_before_fall_menu
+		trigger = {
+			always = yes
+		}
+	}
+}

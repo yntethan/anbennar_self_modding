@@ -4350,38 +4350,10 @@ guiTypes = {
 			format = center
 			alwaystransparent = yes
 		}
-		#Insyya - Tab(In Menu) Before fall of stormwall
-		instantTextBoxType= {
-			position = { x=329 y =185}
-			name = "insyaa_tab_before_fall_menu"
-			font = "vic_22"
-			borderSize = {x = 0 y = 0}	
-			maxWidth = 340
-			maxHeight = 20
-			text = ""	
-			orientation = "UPPER_LEFT"
-			scripted = yes
-			format = center
-			alwaystransparent = yes
-		}
 		#Insyya - Tab(In Menu)
 		instantTextBoxType= {
 			position = { x=329 y =185}
 			name = "insyaa_tab_menu"
-			font = "vic_22"
-			borderSize = {x = 0 y = 0}	
-			maxWidth = 340
-			maxHeight = 20
-			text = ""	
-			orientation = "UPPER_LEFT"
-			scripted = yes
-			format = center
-			alwaystransparent = yes
-		}
-		#Mechanim building - Tab(In Menu)
-		instantTextBoxType= {
-			position = { x=329 y =185}
-			name = "workshop_tab_menu"
 			font = "vic_22"
 			borderSize = {x = 0 y = 0}	
 			maxWidth = 340
