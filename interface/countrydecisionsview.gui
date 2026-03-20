@@ -3471,17 +3471,8 @@ guiTypes = {
 						scripted = yes
 						clicksound = back_click
 					}
-					# guiButtonType = {
-					# 	name = "insyaa_invention_head_3"
-
-					# 	position = { x = 237 y = 712 }
-					# 	quadTextureSprite ="GFX_artificery_innovation_mechanim"
-					# 	Orientation = "UPPER_LEFT"
-					# 	scripted = yes
-					# 	clicksound = back_click
-					# }
 					guiButtonType = {
-						name = "insyaa_invention_head_4"
+						name = "insyaa_invention_head_3"
 
 						position = { x = 333 y = 712 }
 						quadTextureSprite ="GFX_artificery_innovation_mechanim"
@@ -3490,7 +3481,7 @@ guiTypes = {
 						clicksound = back_click
 					}
 					guiButtonType = {
-						name = "insyaa_invention_head_5"
+						name = "insyaa_invention_head_4"
 
 						position = { x = 429 y = 712 }
 						quadTextureSprite ="GFX_artificery_innovation_mechanim"
@@ -3545,17 +3536,8 @@ guiTypes = {
 						scripted = yes
 						clicksound = back_click
 					}
-					# guiButtonType = {
-					# 	name = "insyaa_invention_torso_3"
-
-					# 	position = { x = 237 y = 712 }
-					# 	quadTextureSprite ="GFX_artificery_innovation_mechanim"
-					# 	Orientation = "UPPER_LEFT"
-					# 	scripted = yes
-					# 	clicksound = back_click
-					# }
 					guiButtonType = {
-						name = "insyaa_inventiontorso_4"
+						name = "insyaa_invention_torso_3"
 
 						position = { x = 333 y = 712 }
 						quadTextureSprite ="GFX_artificery_innovation_mechanim"
@@ -3564,7 +3546,7 @@ guiTypes = {
 						clicksound = back_click
 					}
 					guiButtonType = {
-						name = "insyaa_invention_torso_5"
+						name = "insyaa_invention_torso_4"
 
 						position = { x = 429 y = 712 }
 						quadTextureSprite ="GFX_artificery_innovation_mechanim"
@@ -3619,17 +3601,8 @@ guiTypes = {
 						scripted = yes
 						clicksound = back_click
 					}
-					# guiButtonType = {
-					# 	name = "insyaa_invention_chassis_3"
-
-					# 	position = { x = 237 y = 712 }
-					# 	quadTextureSprite ="GFX_artificery_innovation_mechanim"
-					# 	Orientation = "UPPER_LEFT"
-					# 	scripted = yes
-					# 	clicksound = back_click
-					# }
 					guiButtonType = {
-						name = "insyaa_invention_chassis_4"
+						name = "insyaa_invention_chassis_3"
 
 						position = { x = 333 y = 712 }
 						quadTextureSprite ="GFX_artificery_innovation_mechanim"
@@ -3638,7 +3611,7 @@ guiTypes = {
 						clicksound = back_click
 					}
 					guiButtonType = {
-						name = "insyaa_invention_chassis_5"
+						name = "insyaa_invention_chassis_4"
 
 						position = { x = 429 y = 712 }
 						quadTextureSprite ="GFX_artificery_innovation_mechanim"
@@ -3694,17 +3667,8 @@ guiTypes = {
 						scripted = yes
 						clicksound = back_click
 					}
-					# guiButtonType = {
-					# 	name = "insyaa_invention_arms_3"
-
-					# 	position = { x = 237 y = 712 }
-					# 	quadTextureSprite ="GFX_artificery_innovation_mechanim"
-					# 	Orientation = "UPPER_LEFT"
-					# 	scripted = yes
-					# 	clicksound = back_click
-					# }
 					guiButtonType = {
-						name = "insyaa_invention_arms_4"
+						name = "insyaa_invention_arms_3"
 
 						position = { x = 333 y = 712 }
 						quadTextureSprite ="GFX_artificery_innovation_mechanim"
@@ -3713,7 +3677,7 @@ guiTypes = {
 						clicksound = back_click
 					}
 					guiButtonType = {
-						name = "insyaa_invention_arms_5"
+						name = "insyaa_invention_arms_4"
 
 						position = { x = 429 y = 712 }
 						quadTextureSprite ="GFX_artificery_innovation_mechanim"
@@ -3768,17 +3732,8 @@ guiTypes = {
 						scripted = yes
 						clicksound = back_click
 					}
-					# guiButtonType = {
-					# 	name = "insyaa_invention_legs_3"
-
-					# 	position = { x = 237 y = 712 }
-					# 	quadTextureSprite ="GFX_artificery_innovation_mechanim"
-					# 	Orientation = "UPPER_LEFT"
-					# 	scripted = yes
-					# 	clicksound = back_click
-					# }
 					guiButtonType = {
-						name = "insyaa_invention_legs_4"
+						name = "insyaa_invention_legs_3"
 
 						position = { x = 333 y = 712 }
 						quadTextureSprite ="GFX_artificery_innovation_mechanim"
@@ -3787,7 +3742,7 @@ guiTypes = {
 						clicksound = back_click
 					}
 					guiButtonType = {
-						name = "insyaa_invention_legs_5"
+						name = "insyaa_invention_legs_4"
 
 						position = { x = 429 y = 712 }
 						quadTextureSprite ="GFX_artificery_innovation_mechanim"
@@ -3903,17 +3858,8 @@ guiTypes = {
 						scripted = yes
 						clicksound = back_click
 					}
-					# guiButtonType = {
-					# 	name = "insyaa_invention_head_3"
-
-					# 	position = { x = 252 y = 567 }
-					# 	quadTextureSprite = "GFX_artificery_innovation_mechanim_small"
-					# 	Orientation = "UPPER_LEFT"
-					# 	scripted = yes
-					# 	clicksound = back_click
-					# }
 					guiButtonType = {
-						name = "insyaa_invention_head_4"
+						name = "insyaa_invention_head_3"
 
 						position = { x = 318 y = 567 }
 						quadTextureSprite = "GFX_artificery_innovation_mechanim_small"
@@ -3922,7 +3868,7 @@ guiTypes = {
 						clicksound = back_click
 					}
 					guiButtonType = {
-						name = "insyaa_invention_head_5"
+						name = "insyaa_invention_head_4"
 
 						position = { x = 384 y = 567 }
 						quadTextureSprite = "GFX_artificery_innovation_mechanim_small"
@@ -3977,17 +3923,8 @@ guiTypes = {
 						scripted = yes
 						clicksound = back_click
 					}
-					# guiButtonType = {
-					# 	name = "insyaa_invention_torso_3"
-
-					# 	position = { x = 252 y = 567 }
-					# 	quadTextureSprite = "GFX_artificery_innovation_mechanim_small"
-					# 	Orientation = "UPPER_LEFT"
-					# 	scripted = yes
-					# 	clicksound = back_click
-					# }
 					guiButtonType = {
-						name = "insyaa_inventiontorso_4"
+						name = "insyaa_invention_torso_3"
 
 						position = { x = 318 y = 567 }
 						quadTextureSprite = "GFX_artificery_innovation_mechanim_small"
@@ -3996,7 +3933,7 @@ guiTypes = {
 						clicksound = back_click
 					}
 					guiButtonType = {
-						name = "insyaa_invention_torso_5"
+						name = "insyaa_invention_torso_4"
 
 						position = { x = 384 y = 567 }
 						quadTextureSprite = "GFX_artificery_innovation_mechanim_small"
@@ -4051,17 +3988,8 @@ guiTypes = {
 						scripted = yes
 						clicksound = back_click
 					}
-					# guiButtonType = {
-					# 	name = "insyaa_invention_chassis_3"
-
-					# 	position = { x = 252 y = 567 }
-					# 	quadTextureSprite = "GFX_artificery_innovation_mechanim_small"
-					# 	Orientation = "UPPER_LEFT"
-					# 	scripted = yes
-					# 	clicksound = back_click
-					# }
 					guiButtonType = {
-						name = "insyaa_invention_chassis_4"
+						name = "insyaa_invention_chassis_3"
 
 						position = { x = 318 y = 567 }
 						quadTextureSprite = "GFX_artificery_innovation_mechanim_small"
@@ -4070,7 +3998,7 @@ guiTypes = {
 						clicksound = back_click
 					}
 					guiButtonType = {
-						name = "insyaa_invention_chassis_5"
+						name = "insyaa_invention_chassis_4"
 
 						position = { x = 384 y = 567 }
 						quadTextureSprite = "GFX_artificery_innovation_mechanim_small"
@@ -4126,17 +4054,8 @@ guiTypes = {
 						scripted = yes
 						clicksound = back_click
 					}
-					# guiButtonType = {
-					# 	name = "insyaa_invention_arms_3"
-
-					# 	position = { x = 252 y = 567 }
-					# 	quadTextureSprite = "GFX_artificery_innovation_mechanim_small"
-					# 	Orientation = "UPPER_LEFT"
-					# 	scripted = yes
-					# 	clicksound = back_click
-					# }
 					guiButtonType = {
-						name = "insyaa_invention_arms_4"
+						name = "insyaa_invention_arms_3"
 
 						position = { x = 318 y = 567 }
 						quadTextureSprite = "GFX_artificery_innovation_mechanim_small"
@@ -4145,7 +4064,7 @@ guiTypes = {
 						clicksound = back_click
 					}
 					guiButtonType = {
-						name = "insyaa_invention_arms_5"
+						name = "insyaa_invention_arms_4"
 
 						position = { x = 384 y = 567 }
 						quadTextureSprite = "GFX_artificery_innovation_mechanim_small"
@@ -4200,17 +4119,8 @@ guiTypes = {
 						scripted = yes
 						clicksound = back_click
 					}
-					# guiButtonType = {
-					# 	name = "insyaa_invention_legs_3"
-
-					# 	position = { x = 252 y = 567 }
-					# 	quadTextureSprite = "GFX_artificery_innovation_mechanim_small"
-					# 	Orientation = "UPPER_LEFT"
-					# 	scripted = yes
-					# 	clicksound = back_click
-					# }
 					guiButtonType = {
-						name = "insyaa_invention_legs_4"
+						name = "insyaa_invention_legs_3"
 
 						position = { x = 318 y = 567 }
 						quadTextureSprite = "GFX_artificery_innovation_mechanim_small"
@@ -4219,7 +4129,7 @@ guiTypes = {
 						clicksound = back_click
 					}
 					guiButtonType = {
-						name = "insyaa_invention_legs_5"
+						name = "insyaa_invention_legs_4"
 
 						position = { x = 384 y = 567 }
 						quadTextureSprite = "GFX_artificery_innovation_mechanim_small"
