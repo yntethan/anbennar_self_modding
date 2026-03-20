@@ -199,7 +199,7 @@ kooras_1 = {
 				}
 			}
 			custom_tooltip = kooras_irrigation_extends_modifier_tt
-			add_country_modifier = {
+			add_or_extend_country_modifier = {
 				name = kooras_tribal_dev_remove
 				duration = 3650
 			}
@@ -477,10 +477,7 @@ kooras_2 = {
 				}
 				num_of_admirals = 1
 				1560 = {
-					num_of_units_in_province = {
-    					who = ROOT
-						amount = 10
-					}
+					transports_in_province = 10
 				}
 			}
 		}
@@ -646,9 +643,9 @@ kooras_2 = {
 					development = 30
 					num_of_buildings_in_province = 5
 					OR = {
-						has_gnomish_minority_trigger = yes
-						has_goblin_minority_trigger = yes
-						has_kobold_minority_trigger = yes
+						has_any_gnomish_pop_trigger = yes
+						has_any_goblin_pop_trigger = yes
+						has_any_kobold_pop_trigger = yes
 					}
 				}
 				amount = 5
@@ -757,7 +754,7 @@ kooras_3 = {
 				NOT = {
 					liberty_desire = 50
 				}
-				has_100_opinion_improved_relation = yes
+				has_100_opinion_improved_relation = { target = ROOT }
 			}
 			diplomatic_reputation = 2
 		}
@@ -998,7 +995,7 @@ kooras_3 = {
 						}
 						add_province_modifier = {
 							name = kooras_kaiinpi_pastoralism_U29
-							duration = 1
+							duration = -1
 						}
 					}
 					set_country_flag = kooras_kaiinpi_pastoralism_flag_U29
@@ -1014,7 +1011,7 @@ kooras_3 = {
 						}
 						add_province_modifier = {
 							name = kooras_kaiinpi_pastoralism_other
-							duration = 1
+							duration = -1
 						}
 					}
 					set_country_flag = kooras_kaiinpi_pastoralism_flag_other
@@ -1154,9 +1151,18 @@ kooras_3 = {
 				}
 			}
 			diplomatic_reputation = 4
-			medium_tolerance_gnomish_race_trigger = yes
-			medium_tolerance_kobold_race_trigger = yes
-			medium_tolerance_goblin_race_trigger = yes
+			OR = {
+				medium_tolerance_gnomish_race_trigger = yes
+				high_tolerance_gnomish_race_trigger = yes
+			}
+			OR = {
+				medium_tolerance_kobold_race_trigger = yes
+				hihg_tolerance_kobold_race_trigger = yes
+			}
+			OR = {
+				medium_tolerance_goblin_race_trigger = yes
+				high_tolerance_goblin_race_trigger = yes
+			}
 		}
 
 		effect = { 
@@ -1224,8 +1230,18 @@ kooras_3 = {
 						accepted_culture = tinker_gnome
 					}
 				}
-				add_accepted_culture = cliff_gnome
-				add_accepted_culture = tinker_gnome
+				if = {
+					limit = {
+						haraf_region = {
+							type = any
+							culture = tinker_gnome
+						}
+					}
+					add_accepted_culture = tinker_gnome
+				}
+				else = {
+					add_accepted_culture = cliff_gnome
+				}
 			}
 			else = {
 				add_dip_power = 100
@@ -1237,8 +1253,18 @@ kooras_3 = {
 						accepted_culture = steelscale_kobold
 					}
 				}
-				add_accepted_culture = bluescale_kobold
-				add_accepted_culture = steelscale_kobold
+				if = {
+					limit = {
+						haraf_region = {
+							type = any
+							culture = steelscale_kobold
+						}
+					}
+					add_accepted_culture = steelscale_kobold
+				}
+				else = {
+					add_accepted_culture = bluescale_kobold
+				}
 			}
 			else = {
 				add_dip_power = 100
@@ -1250,8 +1276,18 @@ kooras_3 = {
 						accepted_culture = soot_goblin
 					}
 				}
-				add_accepted_culture = city_goblin
-				add_accepted_culture = soot_goblin
+				if = {
+					limit = {
+						haraf_region = {
+							type = any
+							culture = soot_goblin
+						}
+					}
+					add_accepted_culture = soot_goblin
+				}
+				else = {
+					add_accepted_culture = city_goblin
+				}
 			}
 			else = {
 				add_dip_power = 100
@@ -1418,12 +1454,15 @@ kooras_4 = {
 					num_free_building_slots = 1
 				}
 			}
-			native_irrigation = 6
+			OR = {
+				native_irrigation = 6
+				workshop = 6
+			}
 			adm_tech = 6
 			dip_tech = 6
 			mil_tech = 6
 			OR = {
-				adm = 100
+				adm_power = 100
 				advisor = artist
 			}
 		}
@@ -1440,6 +1479,14 @@ kooras_4 = {
 					name = kooras_water_arts
 					duration = 1825
 				}
+			}
+			if = {
+				limit = {
+					NOT = {
+						advisor = artist
+					}
+				}
+				add_adm_power = -100
 			}
 			custom_tooltip = kooras_the_water_arts_tt
 			set_country_flag = kooras_water_arts_institution_check

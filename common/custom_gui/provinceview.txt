@@ -2156,7 +2156,10 @@ custom_button = {
 		owner = {
 			has_country_flag = kooras_unlock_blood_dive
 		}
-		region = haraf_region
+		OR = {
+			region = haraf_region
+			area = guardian_islands_area
+		}
 		has_port = yes
 		culture = kooras
 		OR = {
@@ -2210,7 +2213,7 @@ custom_button = {
 				add_manpower = -0.5
 			}
 		}
-		add_province_modifier = { 
+		add_permanent_province_modifier = { 
 			name = kooras_blood_dive_cooldown
 			duration = 6205
 		}
@@ -2251,12 +2254,8 @@ custom_button = {
 				}
 			}
 			hidden_effect = {
-				owner = {
-					capital_scope = {
-						province_event = {
-							id = kooras_events.15
-						}
-					}
+				province_event = {
+					id = kooras_events.15
 				}
 			}
 			custom_tooltip = kooras_light_ship_on_blood_dive_effect_tt

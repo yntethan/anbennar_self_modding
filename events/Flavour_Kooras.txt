@@ -27,7 +27,7 @@ country_event = {
 		hidden_effect = {
 			set_country_flag = kooras_settling_buff
 		}
-		add_or_extend_country_modifier = {
+		add_country_modifier = {
 			name = kooras_tribal_dev_remove
 			duration = 3650
 		}
@@ -432,6 +432,15 @@ country_event = {
     		skill = 1
 			cost_multiplier = 0.5
 		}
+		define_ruler = {
+			name = "Tiilachi"
+			dynasty = "Tslakiirpaal"
+			adm = 3
+			dip = 5
+			mil = 4
+			age = 25
+		}
+		add_ruler_personality = scholar
 	}
 }
 
@@ -624,6 +633,8 @@ country_event = {
 			type = cb_vassalize_mission
 			months = 240
 		}
+		set_country_flag = kooras_leptone_get_reformprogress_on_blood_dive
+		custom_tooltip = kooras_leptone_get_reformprogress_on_blood_dive_tt
 	}
 }
 
@@ -683,15 +694,6 @@ country_event = {
 			}
 			add_adm_power = -50
 		}
-		define_ruler = {
-			name = "Tiilachi"
-			dynasty = "Tslakiirpaal"
-			adm = 3
-			dip = 5
-			mil = 4
-			age = 25
-		}
-		add_ruler_personality = scholar
 	}
 }
 
@@ -724,7 +726,7 @@ country_event = {
 }
 
 country_event = {
-	id = kooras_events.25 #Braving the Deep Tide
+	id = kooras_events.25 #Raptures of the Deep
 	title = kooras_events.25.t
 	desc = kooras_events.25.d
 	picture = SCOTTISH_MERCENARIES_eventPicture
@@ -745,8 +747,6 @@ country_event = {
 			}
 			add_dip_power = -50
 		}
-		set_country_flag = kooras_leptone_get_reformprogress_on_blood_dive
-		custom_tooltip = kooras_leptone_get_reformprogress_on_blood_dive_tt
 	}
 }
 
@@ -1030,6 +1030,7 @@ province_event = {
 	picture = SCOTTISH_MERCENARIES_eventPicture
 
 	is_triggered_only = yes
+	hidden = yes
 
 	option = {
 		name = kooras_events.32.a

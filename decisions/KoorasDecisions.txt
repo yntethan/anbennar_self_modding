@@ -3,6 +3,7 @@ country_decisions = {
     kooras_settle_across_the_waterworld = {
         potential = {
             has_country_flag = kooras_settle_across_the_waterworld_unlock
+            government = native
         }
 
         allow = {
