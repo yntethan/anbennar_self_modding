@@ -494,6 +494,7 @@
  CurrentPity:0 "Current Pity"
  FreeSpins:0 "Free Spins"
  gacha_none_yet:0 "§gSomething is missing...§!"
+ has_unobtained_legend_tt:0 "There are unlocked Legends we have yet to obtain."
  legend_ytrai_name_n:0 "\n Ytrai, Fortune's Favoured"
  legend_ytrai_effect:0 "\n§OYtrai:§! The Wheel grants an assortment of random rewards."
  legend_tvara_name_n:0 "\n Tvara, Venturer of All"

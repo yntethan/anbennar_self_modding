@@ -1781,6 +1781,103 @@ custom_button = {
 			tooltip = has_active_legend_tt
 			NOT = { has_country_flag = gacha_cooldown }
 		}
+		custom_trigger_tooltip = {
+			tooltip = has_unobtained_legend_tt
+			OR = {
+				NOT = { has_country_flag = LegendYtrai } 
+				NOT = { has_country_flag = LegendAzaly } 
+				NOT = { has_country_flag = LegendHaingo } 
+				NOT = { has_country_flag = LegendHeimir } 
+				AND = {
+					has_country_modifier = unlocked_horashesh_gacha
+					OR = {
+						NOT = { has_country_flag = LegendNyokyora } 
+						NOT = { has_country_flag = LegendKui } 
+						NOT = { has_country_flag = LegendIkhani } 
+					}
+				}
+				AND = {
+					has_country_modifier = unlocked_fangaula_gacha
+					OR = {
+						NOT = { has_country_flag = LegendBanniDiakarida } 
+						NOT = { has_country_flag = LegendDaxa } 
+					}
+				}
+				AND = {
+					has_country_modifier = unlocked_taneyas_gacha
+					OR = {
+						NOT = { has_country_flag = LegendAguntat } 
+						NOT = { has_country_flag = LegendSykar } 
+						NOT = { has_country_flag = LegendAethron } 
+					}
+				}
+				AND = {
+					has_country_modifier = unlocked_northsalahad_gacha
+					OR = {
+						NOT = { has_country_flag = LegendMenkaunswt } 
+						NOT = { has_country_flag = LegendZelaria }
+					}
+				}
+				AND = {
+					has_country_modifier = unlocked_uppersorrow_gacha
+					OR = {
+						NOT = { has_country_flag = LegendXhazobine } 
+						NOT = { has_country_flag = LegendElikhet }
+					}
+				}
+				AND = {
+					has_country_modifier = unlocked_djinnwarosa_gacha
+					OR = {
+						NOT = { has_country_flag = LegendKabil } 
+						NOT = { has_country_flag = LegendVileQueen } 
+						NOT = { has_country_flag = LegendAviwe } 
+					}
+				}
+				AND = {
+					has_country_modifier = unlocked_mengi_gacha
+					OR = {
+						NOT = { has_country_flag = LegendAmilak } 
+						NOT = { has_country_flag = LegendKamniel } 
+						NOT = { has_country_flag = LegendZenidir }
+					}
+				}
+				AND = {
+					has_country_modifier = unlocked_eastsalahad_gacha
+					OR = {
+						NOT = { has_country_flag = LegendZokkaJaddar } 
+						NOT = { has_country_flag = LegendMaxota }
+					}
+				}
+				AND = {
+					has_country_modifier = unlocked_bulwar_gacha
+					OR = {
+						NOT = { has_country_flag = LegendTaelarios } 
+						NOT = { has_country_flag = LegendIshtara } 
+						NOT = { has_country_flag = LegendZirru } 
+					}
+				}
+				AND = {
+					has_country_modifier = unlocked_anbennar_gacha
+					OR = {
+						NOT = { has_country_flag = LegendLothane } 
+						NOT = { has_country_flag = LegendAleces } 
+						NOT = { has_country_flag = LegendNathalyneAra }
+					}
+				}
+				AND = {
+					has_country_modifier = unlocked_escann_gacha
+					OR = {
+						NOT = { has_country_flag = LegendCorinKorgus } 
+						NOT = { has_country_flag = LegendRogierTrystan } 
+						NOT = { has_country_flag = LegendDustin }
+					}
+				}
+				AND = {
+					has_country_flag = unlocked_aakhet_gacha_flag
+					NOT = { has_country_flag = LegendAakhet } 
+				}
+			}
+		}
 	}
 	effect = {
 		if = {
