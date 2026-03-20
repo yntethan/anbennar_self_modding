@@ -2691,7 +2691,7 @@ defined_text = {
 		}
 	}
 	text = {
-		localisation_key = artifice_head_switching_empty_tt
+		localisation_key = artifice_switching_empty_tt
 		trigger = {
 			always = yes
 		}
@@ -2725,7 +2725,7 @@ defined_text = {
 		}
 	}
 	text = {
-		localisation_key = artifice_torso_switching_empty_tt
+		localisation_key = artifice_switching_empty_tt
 		trigger = {
 			always = yes
 		}
@@ -2759,7 +2759,7 @@ defined_text = {
 		}
 	}
 	text = {
-		localisation_key = artifice_chassis_switching_empty_tt
+		localisation_key = artifice_switching_empty_tt
 		trigger = {
 			always = yes
 		}
@@ -2793,7 +2793,7 @@ defined_text = {
 		}
 	}
 	text = {
-		localisation_key = artifice_arms_switching_empty_tt
+		localisation_key = artifice_switching_empty_tt
 		trigger = {
 			always = yes
 		}
@@ -2827,7 +2827,7 @@ defined_text = {
 		}
 	}
 	text = {
-		localisation_key = artifice_legs_switching_empty_tt
+		localisation_key = artifice_switching_empty_tt
 		trigger = {
 			always = yes
 		}
