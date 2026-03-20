@@ -78,6 +78,7 @@ marketplace = {
 
 		gronstunad_building_authority_effect = { value = 1 }
 		sponsored_adventurers_building_reform_effect = { value = 5 type = trade }
+		gacha_halfling_stormwatchers_effect = yes
 	}
 	on_destroyed = {
 		remove_development_from_building = {
@@ -99,6 +100,8 @@ marketplace = {
 				remove_province_modifier = U10_affluent_reclaimation
 			}
 		}
+		remove_province_modifier = L40_halfling_stormwatcher_trade
+		remove_province_modifier = L40_halfling_stormwatcher_unrest
 	}
 
 	on_construction_started = {  #Fires when you start the construction,  ROOT - Province FROM - Country that started 1.35
@@ -778,6 +781,26 @@ fort_15th = {
 				}
 			}
 		}
+		
+		#Maranakavi
+		if = {
+			limit = {
+				OR = {
+					FROM = { has_country_flag = LegendAguntat }
+					AND = {
+						FROM = { overlord = { has_country_flag = LegendAguntat } }
+						FROM = { capital_scope = { superregion = taneyas_superregion } }
+					}
+				}
+			}
+			add_province_modifier = {
+				name = gacha_aguntat_fort1
+				duration = -1
+			}
+			remove_province_modifier = gacha_aguntat_fort2
+			remove_province_modifier = gacha_aguntat_fort3
+			remove_province_modifier = gacha_aguntat_fort4
+		}
 	}
 
 	# THIS = Province, FROM = Destroyer, Will not be called on buildings made obsolete!
@@ -843,6 +866,12 @@ fort_15th = {
 		if = {
 			limit = { has_province_modifier = spiked_log_spiky_traps }
 			remove_province_modifier = spiked_log_spiky_traps
+		}
+		
+		#Maranakavi
+		if = {
+			limit = { has_province_modifier = gacha_aguntat_fort1 }
+			remove_province_modifier = gacha_aguntat_fort1
 		}
 	}
 
@@ -1432,6 +1461,26 @@ fort_16th = {
 				}
 			}
 		}
+
+		#Maranakavi
+		if = {
+			limit = {
+				OR = {
+					FROM = { has_country_flag = LegendAguntat }
+					AND = {
+						FROM = { overlord = { has_country_flag = LegendAguntat } }
+						FROM = { capital_scope = { superregion = taneyas_superregion } }
+					}
+				}
+			}
+			add_province_modifier = {
+				name = gacha_aguntat_fort2
+				duration = -1
+			}
+			remove_province_modifier = gacha_aguntat_fort1
+			remove_province_modifier = gacha_aguntat_fort3
+			remove_province_modifier = gacha_aguntat_fort4
+		}
 	}
 
 	# THIS = Province, FROM = Destroyer, Will not be called on buildings made obsolete!
@@ -1490,7 +1539,11 @@ fort_16th = {
 		if = {
 			limit = { has_province_modifier = spiked_log_spiky_traps }
 			remove_province_modifier = spiked_log_spiky_traps
-		}		
+		}	
+		if = {
+			limit = { has_province_modifier = gacha_aguntat_fort2 }
+			remove_province_modifier = gacha_aguntat_fort2
+		}	
 	}
 
 	# THIS = Province, FROM = Destroyer, Will not be called on buildings destroyed!
@@ -1956,6 +2009,7 @@ trade_depot = {
 				}
 			}
 		}
+		gacha_halfling_stormwatchers_effect = yes
 	}
 	on_destroyed = {
 		remove_development_from_building = {
@@ -1977,6 +2031,8 @@ trade_depot = {
 				remove_province_modifier = U10_affluent_reclaimation
 			}
 		}
+		remove_province_modifier = L40_halfling_stormwatcher_trade
+		remove_province_modifier = L40_halfling_stormwatcher_unrest
 	}
 	on_obsolete = {
 		gronstunad_building_authority_effect = { value = -3 }
@@ -2331,6 +2387,26 @@ fort_17th = {
 				}
 			}
 		}
+
+		#Maranakavi
+		if = {
+			limit = {
+				OR = {
+					FROM = { has_country_flag = LegendAguntat }
+					AND = {
+						FROM = { overlord = { has_country_flag = LegendAguntat } }
+						FROM = { capital_scope = { superregion = taneyas_superregion } }
+					}
+				}
+			}
+			add_province_modifier = {
+				name = gacha_aguntat_fort3
+				duration = -1
+			}
+			remove_province_modifier = gacha_aguntat_fort2
+			remove_province_modifier = gacha_aguntat_fort1
+			remove_province_modifier = gacha_aguntat_fort4
+		}
 	}
 
 	# THIS = Province, FROM = Destroyer, Will not be called on buildings made obsolete!
@@ -2396,6 +2472,10 @@ fort_17th = {
 		if = {
 			limit = { has_province_modifier = spiked_log_spiky_traps }
 			remove_province_modifier = spiked_log_spiky_traps
+		}
+		if = {
+			limit = { has_province_modifier = gacha_aguntat_fort3 }
+			remove_province_modifier = gacha_aguntat_fort3
 		}
 	}
 
@@ -2499,6 +2579,7 @@ stock_exchange = {
 				}
 			}
 		}
+		gacha_halfling_stormwatchers_effect = yes
 	}
 	on_destroyed = {
 		remove_development_from_building = {
@@ -2520,6 +2601,8 @@ stock_exchange = {
 				remove_province_modifier = U10_affluent_reclaimation
 			}
 		}
+		remove_province_modifier = L40_halfling_stormwatcher_trade
+		remove_province_modifier = L40_halfling_stormwatcher_unrest
 	}
 	on_obsolete = {
 	}
@@ -3001,6 +3084,26 @@ fort_18th = {
 				}
 			}
 		}
+
+		#Maranakavi
+		if = {
+			limit = {
+				OR = {
+					FROM = { has_country_flag = LegendAguntat }
+					AND = {
+						FROM = { overlord = { has_country_flag = LegendAguntat } }
+						FROM = { capital_scope = { superregion = taneyas_superregion } }
+					}
+				}
+			}
+			add_province_modifier = {
+				name = gacha_aguntat_fort4
+				duration = -1
+			}
+			remove_province_modifier = gacha_aguntat_fort2
+			remove_province_modifier = gacha_aguntat_fort3
+			remove_province_modifier = gacha_aguntat_fort1
+		}
 	}
 
 	# THIS = Province, FROM = Destroyer, Will not be called on buildings made obsolete!
@@ -3065,6 +3168,10 @@ fort_18th = {
 		if = {
 			limit = { has_province_modifier = spiked_log_spiky_traps }
 			remove_province_modifier = spiked_log_spiky_traps
+		}
+		if = {
+			limit = { has_province_modifier = gacha_aguntat_fort4 }
+			remove_province_modifier = gacha_aguntat_fort4
 		}
 	}
 

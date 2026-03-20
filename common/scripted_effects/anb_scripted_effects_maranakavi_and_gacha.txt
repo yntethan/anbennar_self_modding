@@ -1,0 +1,1758 @@
+gacha_setup_reward_table = {
+	clr_country_flag = gacha_limit_set
+	clear_all_prepped_gacha_flags = yes
+	set_variable = {
+		which = NaturalGachaPulls
+		value = 1
+	}
+	while = {
+		limit = { NOT = { has_country_flag = gacha_limit_set } }
+		if = {
+			limit = { 
+				check_variable = { 
+					which = NaturalGachaPulls 
+					value = 90 
+				} 
+			}
+			set_country_flag = gacha_limit_set
+		}
+		else = {
+			random_list = {
+				1 = {
+					set_country_flag = gacha_limit_set
+					modifier = {
+						factor = 2
+						check_variable = {
+							which = NaturalGachaPulls
+							value = 75
+						}
+					}
+					modifier = {
+						factor = 2
+						check_variable = {
+							which = NaturalGachaPulls
+							value = 78
+						}
+					}
+					modifier = {
+						factor = 2
+						check_variable = {
+							which = NaturalGachaPulls
+							value = 81
+						}
+					}
+					modifier = {
+						factor = 2
+						check_variable = {
+							which = NaturalGachaPulls
+							value = 84
+						}
+					}
+					modifier = {
+						factor = 2
+						check_variable = {
+							which = NaturalGachaPulls
+							value = 86
+						}
+					}
+					modifier = {
+						factor = 2
+						check_variable = {
+							which = NaturalGachaPulls
+							value = 88
+						}
+					}
+				}
+				100 = {
+					change_variable = {
+						which = NaturalGachaPulls
+						value = 1
+					}
+				}
+			}
+		}
+	}
+	gacha_setup_next_legend = yes
+}
+
+grant_gacha_reward = {
+	if = {
+		limit = {
+			is_variable_equal = {
+				which = SRPity
+				value = 10
+			}
+		}
+		set_country_flag = next_is_sr
+	}
+	else = {
+		randnum_effect = {
+			max = 10
+			case10 = " set_country_flag = next_is_sr "
+		}
+	}
+	grease_wheels = yes
+	grant_gacha_reward_steptwo = yes
+}
+
+grant_gacha_reward_steptwo = {
+	if = {
+		limit = { has_country_flag = next_is_sr }
+		clr_country_flag = next_is_sr
+		set_variable = {
+			which = SRPity
+			value = 0
+		}
+		randnum_effect = {
+			max = 2
+			case2 = " set_country_flag = wheel_2_flag "
+			case1 = " set_country_flag = wheel_6_flag "
+		}
+		randnum_effect = {
+			max = 10
+			case10 = " add_treasury = 80 
+			change_variable = { which = WheelTotalCash value = 80 } "
+			case9 = " if = {
+				limit = { NOT = { mercantilism = 100 } }
+				add_mercantilism = 2
+				change_variable = { which = WheelTotalMerc value = 2 }
+			}
+			else = { add_adm_power = 20 change_variable = { which = WheelTotalAdmin value = 20 } } "
+			case8 = " if = {
+				limit = { has_max_mana = no }
+				change_mana = { amount = 20 }
+				change_variable = { which = WheelTotalMana value = 20 }
+			}
+			else = { add_treasury = 80 change_variable = { which = WheelTotalCash value = 80 } } "
+			case7 = " if = {
+				limit = { NOT = { navy_tradition = 100 } }
+				add_navy_tradition = 2
+				change_variable = { which = WheelTotalNavy value = 2 }
+			}
+			else = { add_dip_power = 20 change_variable = { which = WheelTotalDiplo value = 20 } } "
+			case6 = " if = {
+				limit = { NOT = { army_tradition = 100 } }
+				add_army_tradition = 2
+				change_variable = { which = WheelTotalTrad value = 2 }
+			}
+			else = { add_mil_power = 20 change_variable = { which = WheelTotalMil value = 20 } } "
+			case5 = " define_random_advisor_effect = { skill = 2 cost_multiplier = 0.25 } 
+			change_variable = { which = WheelTotalAdv value = 1 } "
+			case4 = " add_mil_power = 10
+			add_dip_power = 10
+			add_adm_power = 10 
+			change_variable = { which = WheelTotalAdmin value = 10 }
+			change_variable = { which = WheelTotalDiplo value = 10 }
+			change_variable = { which = WheelTotalMil value = 10 } "
+			case3 = " add_mil_power = 20 
+			change_variable = { which = WheelTotalMil value = 20 } "
+			case2 = " add_dip_power = 20
+			change_variable = { which = WheelTotalDiplo value = 20 } "
+			case1 = " add_adm_power = 20 
+			change_variable = { which = WheelTotalAdmin value = 20 } "
+		}
+		play_sound = debate_win
+	}
+	else = {
+		change_variable = {
+			which = SRPity
+			value = 1
+		}
+		randnum_effect = {
+			max = 3
+			case3 = " set_country_flag = wheel_3_flag "
+			case2 = " set_country_flag = wheel_4_flag "
+			case1 = " set_country_flag = wheel_5_flag "
+		}
+		randnum_effect = {
+			max = 6
+			case6 = " add_treasury = 6 
+			change_variable = { which = WheelTotalCash value = 6 } "
+			case5 = " add_adm_power = 2 
+			change_variable = { which = WheelTotalAdmin value = 2 } "
+			case4 = " add_dip_power = 2 
+			change_variable = { which = WheelTotalDiplo value = 2 } "
+			case3 = " add_mil_power = 2
+			change_variable = { which = WheelTotalMil value = 2 } "
+			case2 = " add_manpower = 0.1 
+			change_variable = { which = WheelTotalMen value = 100 } "
+			case1 = " if = {
+				limit = { has_max_mana = no }
+				change_mana = { amount = 1.5 }
+				change_variable = { which = WheelTotalMana value = 1.5 }
+			}
+			else = { add_treasury = 6 change_variable = { which = WheelTotalCash value = 6 } } "
+		}
+		play_sound = moneyin
+	}
+}
+
+clear_all_prepped_gacha_flags = {
+	clr_country_flag = LegendYtraiActive
+	clr_country_flag = LegendAzalyActive
+	clr_country_flag = LegendHaingoActive
+	clr_country_flag = LegendHeimirActive
+	clr_country_flag = LegendNyokyoraActive
+	clr_country_flag = LegendKuiActive
+	clr_country_flag = LegendIkhaniActive
+	clr_country_flag = LegendBanniDiakaridaActive
+	clr_country_flag = LegendDaxaActive
+	clr_country_flag = LegendAguntatActive
+	clr_country_flag = LegendSykarActive
+	clr_country_flag = LegendAethronActive
+	clr_country_flag = LegendMenkaunswtActive
+	clr_country_flag = LegendZelariaActive
+	clr_country_flag = LegendXhazobineActive
+	clr_country_flag = LegendElikhetActive
+	clr_country_flag = LegendKabilActive
+	clr_country_flag = LegendVileQueenActive
+	clr_country_flag = LegendAviweActive
+	clr_country_flag = LegendAmilakActive
+	clr_country_flag = LegendKamnielActive
+	clr_country_flag = LegendZenidirActive
+	clr_country_flag = LegendZokkaJaddarActive
+	clr_country_flag = LegendMaxotaActive
+	clr_country_flag = LegendTaelariosActive
+	clr_country_flag = LegendIshtaraActive
+	clr_country_flag = LegendZirruActive
+	clr_country_flag = LegendLothaneActive
+	clr_country_flag = LegendAlecesActive
+	clr_country_flag = LegendNathalyneAraActive
+	clr_country_flag = LegendCorinKorgusActive
+	clr_country_flag = LegendRogierTrystanActive
+	clr_country_flag = LegendDustinActive
+	clr_country_flag = LegendAakhetActive
+}
+
+grant_legend = {
+	set_variable = {
+		which = CurrentPity
+		value = 0
+	}
+	grease_wheels = yes
+	set_country_flag = wheel_1_flag
+	play_sound = papal_controller
+	change_variable = {
+		which = NumObtainedLegends
+		value = 1
+	}
+	if = {
+		limit = { has_country_flag = LegendAzalyActive }
+		country_event = { id = flavour_maranakavi.67772 }
+	}
+	if = {
+		limit = { has_country_flag = LegendHaingoActive }
+		country_event = { id = flavour_maranakavi.67773 }
+	}
+	if = {
+		limit = { has_country_flag = LegendHeimirActive }
+		country_event = { id = flavour_maranakavi.67774 }
+	}
+	if = {
+		limit = { has_country_flag = LegendNyokyoraActive }
+		country_event = { id = flavour_maranakavi.67775 }
+	}
+	if = {
+		limit = { has_country_flag = LegendKuiActive }
+		country_event = { id = flavour_maranakavi.67776 }
+	}
+	if = {
+		limit = { has_country_flag = LegendIkhaniActive }
+		country_event = { id = flavour_maranakavi.67777 }
+	}
+	if = {
+		limit = { has_country_flag = LegendBanniDiakaridaActive }
+		country_event = { id = flavour_maranakavi.67778 }
+	}
+	if = {
+		limit = { has_country_flag = LegendDaxaActive }
+		country_event = { id = flavour_maranakavi.67779 }
+	}
+	if = {
+		limit = { has_country_flag = LegendAguntatActive }
+		country_event = { id = flavour_maranakavi.677710 }
+	}
+	if = {
+		limit = { has_country_flag = LegendSykarActive }
+		country_event = { id = flavour_maranakavi.677711 }
+	}
+	if = {
+		limit = { has_country_flag = LegendAethronActive }
+		country_event = { id = flavour_maranakavi.677712 }
+	}
+	if = {
+		limit = { has_country_flag = LegendMenkaunswtActive }
+		country_event = { id = flavour_maranakavi.677713 }
+	}
+	if = {
+		limit = { has_country_flag = LegendZelariaActive }
+		country_event = { id = flavour_maranakavi.677714 }
+	}
+	if = {
+		limit = { has_country_flag = LegendXhazobineActive }
+		country_event = { id = flavour_maranakavi.677715 }
+	}
+	if = {
+		limit = { has_country_flag = LegendElikhetActive }
+		country_event = { id = flavour_maranakavi.677716 }
+	}
+	if = {
+		limit = { has_country_flag = LegendKabilActive }
+		country_event = { id = flavour_maranakavi.677717 }
+	}
+	if = {
+		limit = { has_country_flag = LegendVileQueenActive }
+		country_event = { id = flavour_maranakavi.677718 }
+	}
+	if = {
+		limit = { has_country_flag = LegendAviweActive }
+		country_event = { id = flavour_maranakavi.677719 }
+	}
+	if = {
+		limit = { has_country_flag = LegendKamnielActive }
+		country_event = { id = flavour_maranakavi.677720 }
+	}
+	if = {
+		limit = { has_country_flag = LegendZenidirActive }
+		country_event = { id = flavour_maranakavi.677721 }
+	}
+	if = {
+		limit = { has_country_flag = LegendZokkaJaddarActive }
+		country_event = { id = flavour_maranakavi.677722 }
+	}
+	if = {
+		limit = { has_country_flag = LegendMaxotaActive }
+		country_event = { id = flavour_maranakavi.677724 }
+	}
+	if = {
+		limit = { has_country_flag = LegendTaelariosActive }
+		country_event = { id = flavour_maranakavi.677725 }
+	}
+	if = {
+		limit = { has_country_flag = LegendIshtaraActive }
+		country_event = { id = flavour_maranakavi.677726 }
+	}
+	if = {
+		limit = { has_country_flag = LegendZirruActive }
+		country_event = { id = flavour_maranakavi.677727 }
+	}
+	if = {
+		limit = { has_country_flag = LegendLothaneActive }
+		country_event = { id = flavour_maranakavi.677728 }
+	}
+	if = {
+		limit = { has_country_flag = LegendAlecesActive }
+		country_event = { id = flavour_maranakavi.677729 }
+	}
+	if = {
+		limit = { has_country_flag = LegendNathalyneAraActive }
+		country_event = { id = flavour_maranakavi.677730 }
+	}
+	if = {
+		limit = { has_country_flag = LegendCorinKorgusActive }
+		country_event = { id = flavour_maranakavi.677731 }
+	}
+	if = {
+		limit = { has_country_flag = LegendRogierTrystanActive }
+		country_event = { id = flavour_maranakavi.677732 }
+	}
+	if = {
+		limit = { has_country_flag = LegendDustinActive }
+		country_event = { id = flavour_maranakavi.677733 }
+	}
+	if = {
+		limit = { has_country_flag = LegendAakhetActive }
+		country_event = { id = flavour_maranakavi.677734 }
+	}
+	if = {
+		limit = { has_country_flag = LegendAmilakActive }
+		country_event = { id = flavour_maranakavi.677737 }
+	}
+	if = {
+		limit = {
+			is_variable_equal = {
+				which = NumObtainedLegends
+				value = 3
+			}
+		}
+		country_event = { id = flavour_maranakavi.677735 days = 2 }
+	}
+	if = {
+		limit = {
+			is_variable_equal = {
+				which = NumObtainedLegends
+				value = 5
+			}
+		}
+		country_event = { id = flavour_maranakavi.677736 days = 2 }
+	}
+	country_event = { id = flavour_maranakavi.70 }
+}
+
+check_aakhet_L40 = {
+	if = {
+		limit = {
+			has_country_flag = LegendNyokyora
+			has_country_flag = LegendKamniel
+			has_country_flag = LegendMenkaunswt
+			NOT = { has_country_flag = unlocked_aakhet_gacha_flag }
+		}
+		custom_tooltip = L40_aakhet_about_unlock_tt
+		hidden_effect = { country_event = { id = flavour_maranakavi.6777341 days = 2 } }
+	}
+}
+
+check_magical_expertise_L40 = {
+	if = {
+		limit = {
+			calc_true_if = {
+				amount = 4
+				has_country_flag = LegendHaingo
+				has_country_flag = LegendKomina
+				has_country_flag = LegendElikhet
+				has_country_flag = LegendVileQueen
+				has_country_flag = LegendAviwe
+				has_country_flag = LegendLothane
+				has_country_flag = LegendZenidir
+			}
+			NOT = { has_country_modifier = L40_magical_expertise }
+		}
+		custom_tooltip = L40_magical_expertise_tt
+		add_country_modifier = {
+			name = L40_magical_expertise
+			duration = -1
+		}
+	}
+}
+
+check_true_love_L40 = {
+	if = {
+		limit = {
+			has_country_flag = LegendBanniDiakarida
+			has_country_flag = LegendZokkaJaddar
+			has_country_flag = LegendRogierTrystan
+			has_country_flag = LegendNathalyneAra
+			NOT = { has_country_modifier = L40_true_love }
+		}
+		custom_tooltip = L40_true_love_tt
+		add_country_modifier = {
+			name = L40_true_love
+			duration = -1
+		}
+	}
+}
+
+unlock_gacha_region = {
+	if = {
+		limit = { superregion = fangaula_superregion }
+		owner = {
+			add_country_modifier = {
+				name = unlocked_fangaula_gacha
+				duration = -1
+			}
+		}
+	}
+	else_if = {
+		limit = { region = horashesh_region }
+		owner = {
+			add_country_modifier = {
+				name = unlocked_horashesh_gacha
+				duration = -1
+			}
+		}
+	}
+	else_if = {
+		limit = { superregion = taneyas_superregion }
+		owner = {
+			add_country_modifier = {
+				name = unlocked_taneyas_gacha
+				duration = -1
+			}
+		}
+	}
+	else_if = {
+		limit = { region = shadow_swamp_region }
+		owner = {
+			add_country_modifier = {
+				name = unlocked_shadowswamp_gacha
+				duration = -1
+			}
+			hidden_effect = {
+				country_event = {
+					id = flavour_maranakavi.677737
+				}
+			}
+		}
+	}
+	else_if = {
+		limit = { superregion = north_salahad_superregion }
+		owner = {
+			add_country_modifier = {
+				name = unlocked_northsalahad_gacha
+				duration = -1
+			}
+		}
+	}
+	else_if = {
+		limit = {
+			OR = {
+				region = denibari_region
+				region = yetefesefi_region
+				region = telekenid_region
+				region = dreksaret_region
+			}
+		}
+		owner = {
+			add_country_modifier = {
+				name = unlocked_mengi_gacha
+				duration = -1
+			}
+		}
+	}
+	else_if = {
+		limit = {
+			OR = {
+				region = gol_region
+				region = khetapera_region
+			}
+		}
+		owner = {
+			add_country_modifier = {
+				name = unlocked_uppersorrow_gacha
+				duration = -1
+			}
+		}
+	}
+	else_if = {
+		limit = {
+			OR = {
+				region = gazraak_region
+				region = far_salahad_region
+				region = far_bulwar_region
+			}
+		}
+		owner = {
+			add_country_modifier = {
+				name = unlocked_eastsalahad_gacha
+				duration = -1
+			}
+		}
+	}
+	else_if = {
+		limit = {
+			OR = {
+				region = bulwar_proper_region
+				region = harpy_hills_region
+				region = bahar_region
+				region = ourdia_region
+			}
+		}
+		owner = {
+			add_country_modifier = {
+				name = unlocked_bulwar_gacha
+				duration = -1
+			}
+		}
+	}
+	else_if = {
+		limit = {
+			OR = {
+				AND = {
+					superregion = escann_superregion
+					NOT = { region = ourdia_region }
+				}
+				region = forlorn_vale_region
+			}
+		}
+		owner = {
+			add_country_modifier = {
+				name = unlocked_escann_gacha
+				duration = -1
+			}
+		}
+	}
+	else_if = {
+		limit = {
+			OR = {
+				superregion = djinnakah_superregion 
+				region = ishyamtumu_region
+				region = bamaliwuni_region
+			}
+		}
+		owner = {
+			add_country_modifier = {
+				name = unlocked_djinnwarosa_gacha
+				duration = -1
+			}
+		}
+	}
+	else_if = {
+		limit = {
+			OR = {
+				AND = {
+					superregion = western_cannor_superregion
+					NOT = { region = dragon_coast_region }
+					NOT = { region = forlorn_vale_region }
+					NOT = { region = alenic_frontier_region }
+				}
+			}
+		}
+		owner = {
+			add_country_modifier = {
+				name = unlocked_anbennar_gacha
+				duration = -1
+			}
+		}
+	}
+}
+
+gacha_setup_next_legend = {
+	if = {
+		limit = { has_country_flag = LegendAzalyNext }
+		clr_country_flag = LegendAzalyNext
+		set_country_flag = LegendAzalyActive
+	}
+	else_if = {
+		limit = { has_country_flag = LegendHaingoNext }
+		clr_country_flag = LegendHaingoNext
+		set_country_flag = LegendHaingoActive
+	}
+	else_if = {
+		limit = { has_country_flag = LegendHeimirNext }
+		clr_country_flag = LegendHeimirNext
+		set_country_flag = LegendHeimirActive
+	}
+	else_if = {
+		limit = { has_country_flag = LegendNyokyoraNext }
+		clr_country_flag = LegendNyokyoraNext
+		set_country_flag = LegendNyokyoraActive
+	}
+	else_if = {
+		limit = { has_country_flag = LegendKuiNext }
+		clr_country_flag = LegendKuiNext
+		set_country_flag = LegendKuiActive
+	}
+	else_if = {
+		limit = { has_country_flag = LegendIkhaniNext }
+		clr_country_flag = LegendIkhaniNext
+		set_country_flag = LegendIkhaniActive
+	}
+	else_if = {
+		limit = { has_country_flag = LegendBanniDiakaridaNext }
+		clr_country_flag = LegendBanniDiakaridaNext
+		set_country_flag = LegendBanniDiakaridaActive
+	}
+	else_if = {
+		limit = { has_country_flag = LegendDaxaNext }
+		clr_country_flag = LegendDaxaNext
+		set_country_flag = LegendDaxaActive
+	}
+	else_if = {
+		limit = { has_country_flag = LegendAguntatNext }
+		clr_country_flag = LegendAguntatNext
+		set_country_flag = LegendAguntatActive
+	}
+	else_if = {
+		limit = { has_country_flag = LegendSykarNext }
+		clr_country_flag = LegendSykarNext
+		set_country_flag = LegendSykarActive
+	}
+	else_if = {
+		limit = { has_country_flag = LegendAethronNext }
+		clr_country_flag = LegendAethronNext
+		set_country_flag = LegendAethronActive
+	}
+	else_if = {
+		limit = { has_country_flag = LegendMenkaunswtNext }
+		clr_country_flag = LegendMenkaunswtNext
+		set_country_flag = LegendMenkaunswtActive
+	}
+	else_if = {
+		limit = { has_country_flag = LegendZelariaNext }
+		clr_country_flag = LegendZelariaNext
+		set_country_flag = LegendZelariaActive
+	}
+	else_if = {
+		limit = { has_country_flag = LegendXhazobineNext }
+		clr_country_flag = LegendXhazobineNext
+		set_country_flag = LegendXhazobineActive
+	}
+	else_if = {
+		limit = { has_country_flag = LegendElikhetNext }
+		clr_country_flag = LegendElikhetNext
+		set_country_flag = LegendElikhetActive
+	}
+	else_if = {
+		limit = { has_country_flag = LegendKabilNext }
+		clr_country_flag = LegendKabilNext
+		set_country_flag = LegendKabilActive
+	}
+	else_if = {
+		limit = { has_country_flag = LegendVileQueenNext }
+		clr_country_flag = LegendVileQueenNext
+		set_country_flag = LegendVileQueenActive
+	}
+	else_if = {
+		limit = { has_country_flag = LegendAviweNext }
+		clr_country_flag = LegendAviweNext
+		set_country_flag = LegendAviweActive
+	}
+	else_if = {
+		limit = { has_country_flag = LegendAmilakNext }
+		clr_country_flag = LegendAmilakNext
+		set_country_flag = LegendAmilakActive
+	}
+	else_if = {
+		limit = { has_country_flag = LegendKamnielNext }
+		clr_country_flag = LegendKamnielNext
+		set_country_flag = LegendKamnielActive
+	}
+	else_if = {
+		limit = { has_country_flag = LegendZenidirNext }
+		clr_country_flag = LegendZenidirNext
+		set_country_flag = LegendZenidirActive
+	}
+	else_if = {
+		limit = { has_country_flag = LegendZokkaJaddarNext }
+		clr_country_flag = LegendZokkaJaddarNext
+		set_country_flag = LegendZokkaJaddarActive
+	}
+	else_if = {
+		limit = { has_country_flag = LegendMaxotaNext }
+		clr_country_flag = LegendMaxotaNext
+		set_country_flag = LegendMaxotaActive
+	}
+	else_if = {
+		limit = { has_country_flag = LegendTaelariosNext }
+		clr_country_flag = LegendTaelariosNext
+		set_country_flag = LegendTaelariosActive
+	}
+	else_if = {
+		limit = { has_country_flag = LegendIshtaraNext }
+		clr_country_flag = LegendIshtaraNext
+		set_country_flag = LegendIshtaraActive
+	}
+	else_if = {
+		limit = { has_country_flag = LegendZirruNext }
+		clr_country_flag = LegendZirruNext
+		set_country_flag = LegendZirruActive
+	}
+	else_if = {
+		limit = { has_country_flag = LegendLothaneNext }
+		clr_country_flag = LegendLothaneNext
+		set_country_flag = LegendLothaneActive
+	}
+	else_if = {
+		limit = { has_country_flag = LegendAlecesNext }
+		clr_country_flag = LegendAlecesNext
+		set_country_flag = LegendAlecesActive
+	}
+	else_if = {
+		limit = { has_country_flag = LegendNathalyneAraNext }
+		clr_country_flag = LegendNathalyneAraNext
+		set_country_flag = LegendNathalyneAraActive
+	}
+	else_if = {
+		limit = { has_country_flag = LegendCorinKorgusNext }
+		clr_country_flag = LegendCorinKorgusNext
+		set_country_flag = LegendCorinKorgusActive
+	}
+	else_if = {
+		limit = { has_country_flag = LegendRogierTrystanNext }
+		clr_country_flag = LegendRogierTrystanNext
+		set_country_flag = LegendRogierTrystanActive
+	}
+	else_if = {
+		limit = { has_country_flag = LegendDustinNext }
+		clr_country_flag = LegendDustinNext
+		set_country_flag = LegendDustinActive
+	}
+	else_if = {
+		limit = { has_country_flag = LegendAakhetNext }
+		clr_country_flag = LegendAakhetNext
+		set_country_flag = LegendAakhetActive
+	}
+	random_list = {
+		1 = {
+			trigger = { 
+				NOT = { has_country_flag = LegendAzaly }
+				NOT = { has_country_flag = LegendAzalyActive } 
+			}
+			set_country_flag = LegendAzalyNext
+		}
+		1 = {
+			trigger = { 
+				NOT = { has_country_flag = LegendHaingo }
+				NOT = { has_country_flag = LegendHaingoActive } 
+			}
+			set_country_flag = LegendHaingoNext
+		}
+		1 = {
+			trigger = { 
+				NOT = { has_country_flag = LegendHeimir }
+				NOT = { has_country_flag = LegendHeimirActive } 
+			}
+			set_country_flag = LegendHeimirNext
+		}
+		1 = {
+			trigger = { 
+				NOT = { has_country_flag = LegendNyokyora }
+				NOT = { has_country_flag = LegendNyokyoraActive }
+				has_country_modifier = unlocked_horashesh_gacha
+			}
+			set_country_flag = LegendNyokyoraNext
+		}
+		1 = {
+			trigger = { 
+				NOT = { has_country_flag = LegendKui }
+				NOT = { has_country_flag = LegendKuiActive }
+				has_country_modifier = unlocked_horashesh_gacha
+			}
+			set_country_flag = LegendKuiNext
+		}
+		1 = {
+			trigger = { 
+				NOT = { has_country_flag = LegendIkhani }
+				NOT = { has_country_flag = LegendIkhaniActive }
+				has_country_modifier = unlocked_horashesh_gacha
+			}
+			set_country_flag = LegendIkhaniNext
+		}
+		1 = {
+			trigger = { 
+				NOT = { has_country_flag = LegendBanniDiakarida }
+				NOT = { has_country_flag = LegendBanniDiakaridaActive }
+				has_country_modifier = unlocked_fangaula_gacha
+			}
+			set_country_flag = LegendBanniDiakaridaNext
+		}
+		1 = {
+			trigger = { 
+				NOT = { has_country_flag = LegendDaxa }
+				NOT = { has_country_flag = LegendDaxaActive }
+				has_country_modifier = unlocked_fangaula_gacha
+			}
+			set_country_flag = LegendDaxaNext
+		}
+		1 = {
+			trigger = { 
+				NOT = { has_country_flag = LegendAguntat }
+				NOT = { has_country_flag = LegendAguntatActive }
+				has_country_modifier = unlocked_taneyas_gacha
+			}
+			set_country_flag = LegendAguntatNext
+		}
+		1 = {
+			trigger = { 
+				NOT = { has_country_flag = LegendSykar }
+				NOT = { has_country_flag = LegendSykarActive }
+				has_country_modifier = unlocked_taneyas_gacha
+			}
+			set_country_flag = LegendSykarNext
+		}
+		1 = {
+			trigger = { 
+				NOT = { has_country_flag = LegendAethron }
+				NOT = { has_country_flag = LegendAethronActive }
+				has_country_modifier = unlocked_taneyas_gacha
+			}
+			set_country_flag = LegendAethronNext
+		}
+		1 = {
+			trigger = { 
+				NOT = { has_country_flag = LegendMenkaunswt }
+				NOT = { has_country_flag = LegendMenkaunswtActive }
+				has_country_modifier = unlocked_northsalahad_gacha
+			}
+			set_country_flag = LegendMenkaunswtNext
+		}
+		1 = {
+			trigger = { 
+				NOT = { has_country_flag = LegendZelaria }
+				NOT = { has_country_flag = LegendZelariaActive }
+				has_country_modifier = unlocked_northsalahad_gacha
+			}
+			set_country_flag = LegendZelariaNext
+		}
+		1 = {
+			trigger = { 
+				NOT = { has_country_flag = LegendXhazobine }
+				NOT = { has_country_flag = LegendXhazobineActive }
+				has_country_modifier = unlocked_uppersorrow_gacha
+			}
+			set_country_flag = LegendXhazobineNext
+		}
+		1 = {
+			trigger = { 
+				NOT = { has_country_flag = LegendElikhet }
+				NOT = { has_country_flag = LegendElikhetActive }
+				has_country_modifier = unlocked_uppersorrow_gacha
+			}
+			set_country_flag = LegendElikhetNext
+		}
+		1 = {
+			trigger = { 
+				NOT = { has_country_flag = LegendKabil }
+				NOT = { has_country_flag = LegendKabilActive }
+				has_country_modifier = unlocked_djinnwarosa_gacha
+			}
+			set_country_flag = LegendKabilNext
+		}
+		1 = {
+			trigger = { 
+				NOT = { has_country_flag = LegendVileQueen }
+				NOT = { has_country_flag = LegendVileQueenActive }
+				has_country_modifier = unlocked_djinnwarosa_gacha
+			}
+			set_country_flag = LegendVileQueenNext
+		}
+		1 = {
+			trigger = { 
+				NOT = { has_country_flag = LegendAviwe }
+				NOT = { has_country_flag = LegendAviweActive }
+				has_country_modifier = unlocked_djinnwarosa_gacha
+			}
+			set_country_flag = LegendAviweNext
+		}
+		1 = {
+			trigger = { 
+				NOT = { has_country_flag = LegendAmilak }
+				NOT = { has_country_flag = LegendAmilakActive }
+				has_country_modifier = unlocked_mengi_gacha
+			}
+			set_country_flag = LegendAmilakNext
+		}
+		1 = {
+			trigger = { 
+				NOT = { has_country_flag = LegendKamniel }
+				NOT = { has_country_flag = LegendKamnielActive }
+				has_country_modifier = unlocked_mengi_gacha
+			}
+			set_country_flag = LegendKamnielNext
+		}
+		1 = {
+			trigger = { 
+				NOT = { has_country_flag = LegendZenidir }
+				NOT = { has_country_flag = LegendZenidirActive }
+				has_country_modifier = unlocked_mengi_gacha
+			}
+			set_country_flag = LegendZenidirNext
+		}
+		1 = {
+			trigger = { 
+				NOT = { has_country_flag = LegendZokkaJaddar }
+				NOT = { has_country_flag = LegendZokkaJaddarActive }
+				has_country_modifier = unlocked_eastsalahad_gacha
+			}
+			set_country_flag = LegendZokkaJaddarNext
+		}
+		1 = {
+			trigger = { 
+				NOT = { has_country_flag = LegendMaxota }
+				NOT = { has_country_flag = LegendMaxotaActive }
+				has_country_modifier = unlocked_eastsalahad_gacha
+			}
+			set_country_flag = LegendMaxotaNext
+		}
+		1 = {
+			trigger = { 
+				NOT = { has_country_flag = LegendTaelarios }
+				NOT = { has_country_flag = LegendTaelariosActive }
+				has_country_modifier = unlocked_bulwar_gacha
+			}
+			set_country_flag = LegendTaelariosNext
+		}
+		1 = {
+			trigger = { 
+				NOT = { has_country_flag = LegendIshtara }
+				NOT = { has_country_flag = LegendIshtaraActive }
+				has_country_modifier = unlocked_bulwar_gacha
+			}
+			set_country_flag = LegendIshtaraNext
+		}
+		1 = {
+			trigger = { 
+				NOT = { has_country_flag = LegendZirru }
+				NOT = { has_country_flag = LegendZirruActive }
+				has_country_modifier = unlocked_bulwar_gacha
+			}
+			set_country_flag = LegendZirruNext
+		}
+		1 = {
+			trigger = { 
+				NOT = { has_country_flag = LegendLothane }
+				NOT = { has_country_flag = LegendLothaneActive }
+				has_country_modifier = unlocked_anbennar_gacha
+			}
+			set_country_flag = LegendLothaneNext
+		}
+		1 = {
+			trigger = { 
+				NOT = { has_country_flag = LegendAleces }
+				NOT = { has_country_flag = LegendAlecesActive }
+				has_country_modifier = unlocked_anbennar_gacha
+			}
+			set_country_flag = LegendAlecesNext
+		}
+		1 = {
+			trigger = { 
+				NOT = { has_country_flag = LegendNathalyneAra }
+				NOT = { has_country_flag = LegendNathalyneAraActive }
+				has_country_modifier = unlocked_anbennar_gacha
+			}
+			set_country_flag = LegendNathalyneAraNext
+		}
+		1 = {
+			trigger = { 
+				NOT = { has_country_flag = LegendCorinKorgus }
+				NOT = { has_country_flag = LegendCorinKorgusActive }
+				has_country_modifier = unlocked_escann_gacha
+			}
+			set_country_flag = LegendCorinKorgusNext
+		}
+		1 = {
+			trigger = { 
+				NOT = { has_country_flag = LegendRogierTrystan }
+				NOT = { has_country_flag = LegendRogierTrystanActive }
+				has_country_modifier = unlocked_escann_gacha
+			}
+			set_country_flag = LegendRogierTrystanNext
+		}
+		1 = {
+			trigger = { 
+				NOT = { has_country_flag = LegendDustin }
+				NOT = { has_country_flag = LegendDustinActive }
+				has_country_modifier = unlocked_escann_gacha
+			}
+			set_country_flag = LegendDustinNext
+		}
+		1 = {
+			trigger = { 
+				NOT = { has_country_flag = LegendAakhet }
+				NOT = { has_country_flag = LegendAakhetActive }
+				has_country_flag = unlocked_aakhet_gacha_flag
+			}
+			set_country_flag = LegendAakhetNext
+		}
+	}
+}
+
+gacha_amilak_effect = {
+	if = {
+		limit = { has_country_flag = LegendAmilak }
+		add_adm_power = 25
+		add_dip_power = 25
+		add_mil_power = 25
+		change_mana = { amount = 10 }
+	}
+}
+
+gacha_halfling_stormwatchers_effect = {
+	if = {
+		limit = { has_global_flag = L40_halfling_stormwatchers_global }
+		if = {
+			limit = { NOT = { fast_has_pop_of_race = { race = halfling } } }
+			generic_add_race_minority_size_effect = { race = halfling }
+		}
+		if = {
+			limit = {
+				OR = {
+					owner = { has_country_flag = L40_halfling_stormwatchers_trade }
+					owner = { overlord = { has_country_flag = L40_halfling_stormwatchers_trade } }
+				}
+				fast_has_pop_of_race = { race = halfling }
+			}
+			add_province_modifier = {
+				name = L40_halfling_stormwatcher_trade
+				duration = -1
+			}
+		}
+		else_if = {
+			limit = {
+				OR = {
+					owner = { has_country_flag = L40_halfling_stormwatchers_unrest }
+					owner = { overlord = { has_country_flag = L40_halfling_stormwatchers_unrest } }
+				}
+				fast_has_pop_of_race = { race = halfling }
+			}
+			add_province_modifier = {
+				name = L40_halfling_stormwatcher_unrest
+				duration = -1
+			}
+		}
+	}
+}
+
+gacha_aviwe_penalty_effect = {
+	if = {
+		limit = { has_country_flag = LegendAviwe }
+		custom_tooltip = LegendAviwe_reward_tt
+		if = {
+			limit = { total_development = 1000 }
+			add_treasury = 250
+		}
+		else_if = {
+			limit = { total_development = 500 }
+			add_treasury = 125
+		}
+		else_if = {
+			limit = { total_development = 100 }
+			add_treasury = 75
+		}
+		else = {
+			add_treasury = 25
+		}
+	}
+}
+
+gacha_aviwe_effect = {
+	if = {
+		limit = { has_country_flag = LegendAviwe }
+		custom_tooltip = LegendAviwe_reward_tt
+		if = {
+			limit = { total_development = 1000 }
+			add_treasury = 125
+		}
+		else_if = {
+			limit = { total_development = 500 }
+			add_treasury = 50
+		}
+		else_if = {
+			limit = { total_development = 100 }
+			add_treasury = 25
+		}
+		else = {
+			add_treasury = 5
+		}
+	}
+}
+
+grease_wheels = {
+	clr_country_flag = wheel_1_flag
+	clr_country_flag = wheel_2_flag
+	clr_country_flag = wheel_3_flag
+	clr_country_flag = wheel_4_flag
+	clr_country_flag = wheel_5_flag
+	clr_country_flag = wheel_6_flag
+}
+
+#MT stuff starts here
+
+L40_apply_subject_gacha_and_mission_effects = {
+	every_owned_province = {
+		limit = {
+			OR = {
+				has_province_modifier = L40_ananena_howls
+				region = fahvanosy_region
+			}
+		}
+		cede_province = L40
+	}
+	if = {
+		limit = {
+			overlord = { has_country_flag = LegendAguntat }
+		}
+		every_owned_province = {
+			limit = { has_fort_building_trigger = yes }
+			if = {
+				limit = { has_building = fort_15th }
+				add_province_modifier = {
+					name = gacha_aguntat_fort1
+					duration = -1
+				}
+			}
+			else_if = {
+				limit = { has_building = fort_16th }
+				add_province_modifier = {
+					name = gacha_aguntat_fort2
+					duration = -1
+				}
+			}
+			else_if = {
+				limit = { has_building = fort_17th }
+				add_province_modifier = {
+					name = gacha_aguntat_fort3
+					duration = -1
+				}
+			}
+			else = {
+				add_province_modifier = {
+					name = gacha_aguntat_fort4
+					duration = -1
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			overlord = { has_country_flag = LegendZenidir }
+		}
+		every_owned_province = {
+			limit = { trade_goods = damestear }
+			add_province_modifier = {
+				name = gacha_zenidir_prov
+				duration = -1
+			}
+		}
+	}
+	if = {
+		limit = {
+			overlord = { mission_completed = L40_maranakavi_deep_pockets }
+		}
+		every_owned_province = {
+			limit = { island = yes }
+			cede_province = L40
+			add_province_modifier = {
+				name = L40_call_of_the_sea
+				duration = -1
+			}
+		}
+	}
+	if = {
+		limit = { has_global_flag = TheRiftGlobal }
+		every_owned_province = {
+			limit = { religion_group = bulwari }
+			add_province_modifier = {
+				name = L40_mended_rift
+				duration = -1
+			}
+		}
+	}
+}
+
+clear_subject_gacha_effects = {
+	every_owned_province = {
+		remove_province_modifier = gacha_zenidir_prov
+		remove_province_modifier = gacha_aguntat_fort1
+		remove_province_modifier = gacha_aguntat_fort2
+		remove_province_modifier = gacha_aguntat_fort3
+		remove_province_modifier = gacha_aguntat_fort4
+	}
+	clr_country_flag = trade_power_transfer_ld_flag
+	clr_country_flag = encourage_cash_crops_ld_flag
+	clr_country_flag = increase_naval_force_limit_ld_flag
+	clr_country_flag = increase_gold_tax_ld_flag
+}
+
+L40_on_war_won_effect = {
+	if = {
+		limit = {
+			has_country_flag = L40_trade_conflict_win_flag
+		}
+		if = {
+			limit = { FROM = { owns = 5529 } }
+			5529 = { cede_province = ROOT }
+		}
+		if = {
+			limit = { FROM = { owns = 5505 } }
+			5505 = { cede_province = ROOT }
+		}
+		if = {
+			limit = {
+				5529 = { country_or_subject_holds = ROOT }
+				5505 = { country_or_subject_holds = ROOT }
+			}
+			clr_country_flag = L40_trade_conflict_win_flag
+			denibari_region = {
+				limit = { trade_goods = slaves }
+				add_permanent_province_modifier = {
+					name = L40_mengi_hindered_slave_trade
+					duration = -1
+				}
+			}
+			yetefesefi_region = {
+				limit = { trade_goods = slaves }
+				add_permanent_province_modifier = {
+					name = L40_mengi_hindered_slave_trade
+					duration = -1
+				}
+			}
+			telekenid_region = {
+				limit = { trade_goods = slaves }
+				add_permanent_province_modifier = {
+					name = L40_mengi_hindered_slave_trade
+					duration = -1
+				}
+			}
+			dreksaret_region = {
+				limit = { trade_goods = slaves }
+				add_permanent_province_modifier = {
+					name = L40_mengi_hindered_slave_trade
+					duration = -1
+				}
+			}
+		}
+	}
+	if = {
+		limit = { has_country_flag = LegendBanniDiakarida }
+		add_republican_tradition = 3
+	}
+}
+
+L40_on_trade_good_changed_effect = {
+	if = {
+		limit = {
+			OR = {
+				owner = { has_country_flag = LegendZenidir }
+				owner = { overlord = { has_country_flag = LegendZenidir } }
+			}
+			trade_goods = damestear
+		}
+		add_province_modifier = {
+			name = gacha_zenidir_prov
+			duration = -1
+		}
+	}
+	if = {
+		limit = {
+			has_province_modifier = gacha_zenidir_prov
+			NOT = { trade_goods = damestear }
+		}
+		remove_province_modifier = gacha_zenidir_prov
+	}
+	if = {
+		limit = {
+			OR = {
+				has_province_modifier = L40_sudden_boon
+				has_province_modifier = L40_mysterious_blight
+				has_province_modifier = L40_permanent_boon
+			}
+		}
+		remove_province_modifier = L40_sudden_boon
+		remove_province_modifier = L40_mysterious_blight
+		remove_province_modifier = L40_permanent_boon
+	}
+	if = {
+		limit = { has_province_modifier = L40_mengi_hindered_slave_trade }
+		remove_province_modifier = L40_mengi_hindered_slave_trade
+	}
+	if = {
+		limit = { has_province_modifier = L40_end_of_the_line }
+		remove_province_modifier = L40_end_of_the_line
+	}
+}
+
+create_kizynakavi_subject = {
+	create_subject = {
+		subject_type = kizynakavi_subject
+		subject = $country$
+	}
+	hidden_effect = {
+		$country$ = {
+			change_government_to_republic = yes
+			add_government_reform = kizynakavi_reform
+			set_estate_privilege = estate_burghers_wheel_subjects
+			largest_increase_of_halfling_tolerance_effect = yes
+			largest_increase_of_halfling_tolerance_effect = yes
+			L40_apply_subject_gacha_and_mission_effects = yes
+		}
+		if = {
+			limit = { $country$ = { NOT = { religion = nakavy_avo } } }
+			set_country_flag = force_converted
+			$country$ = { change_religion = nakavy_avo }
+			$country$ = { force_converted = yes }
+		}
+		$country$ = { set_country_flag = supernaturally_bound_faith }
+		if = {
+			limit = { 
+				has_country_flag = L40_triple_three_flag
+				$country$ = { culture_group = lizardfolk } 
+			}
+			$country$ = {
+				add_country_modifier = {
+					name = L40_in_final_service
+					duration = -1
+				}
+			}
+		}
+	}
+}
+
+nakavi_ruler_effect = {
+	define_ruler = {
+		min_age = 18
+		max_age = 60
+		culture = ROOT
+		religion = ROOT
+		random_gender = yes
+		hide_skills = yes
+	}
+	if = {
+		limit = { has_country_flag = L40_little_folk }
+		random = {
+			chance = 50
+			force_add_normal_ruler_personality = { personality = peasant_revolt_leader_personality }
+		}
+	}
+	random = { #I'm about 90% sure this does nothing for republics and will have no visible game impact, I just think it's funny
+		chance = 50
+		set_ruler_flag = is_gay
+	}
+}
+
+L40_on_province_owner_changed_effect = {
+	if = {
+		limit = { 
+			owner = { has_estate_privilege = estate_burghers_ananena_calling }
+			trade_node = { trade_node_sea_of_lel = no }
+			trade_node = { trade_node_clovesight = no }
+			NOT = { has_province_modifier = L40_ananena_howls }
+			is_owned_by_trade_company = no
+		}
+		add_province_modifier = {
+			name = L40_ananena_absent
+			duration = -1
+		}
+	}
+	if = {
+		limit = {
+			trade_goods = slaves
+			OR = {
+				owner = { in_nakavi = yes }
+				owner = { has_country_flag = L40_force_abolitionism }
+			}
+		}
+		change_trade_goods = unknown
+	}
+	if = {
+		limit = {
+			province_id = 6615
+			owner = { NOT = { tag = L40 } }
+		}
+		L37 = {
+			every_owned_or_subject_province = {
+				limit = { has_province_modifier = L40_ananenas_orbit }
+				remove_province_modifier = L40_ananenas_orbit
+			}
+		}
+	}
+	if = {
+		limit = {
+			L40 = { has_estate_privilege = estate_mages_great_agenda }
+			NOT = {
+				owner = {
+					L40 = { 
+						has_casus_belli = {
+							type = cb_adoption_war
+							target = PREV
+						}
+					}
+				}
+			}
+			owner = {
+				any_neighbor_country = {
+					OR = {
+						tag = L40
+						overlord = { tag = L40 }
+					}
+				}
+			}
+			OR = {
+				NOT = { owner = { total_development = 150 } }
+				AND = {
+					L40 = { has_country_flag = L40_better_adoption_flag }
+					NOT = { owner = { total_development = 300 } }
+				}
+				AND = {
+					L40 = { has_country_flag = L40_best_adoption_flag }
+					NOT = { owner = { total_development = 600 } }
+				}
+			}
+		}
+		owner = {
+			reverse_add_casus_belli = {
+				target = L40
+				type = cb_adoption_war
+				months = 4800
+			}
+		}
+	}
+	if = {
+		limit = {
+			owner = {
+				L40 = { 
+					has_casus_belli = {
+						type = cb_adoption_war
+						target = PREV
+					}
+				}
+			}
+			OR = {
+				AND = {
+					L40 = { NOT = { has_country_flag = L40_better_adoption_flag } }
+					owner = { total_development = 150 }
+				}
+				AND = {
+					L40 = { 
+						has_country_flag = L40_better_adoption_flag
+						NOT = { has_country_flag = L40_best_adoption_flag } 
+					}
+					owner = { total_development = 300 }
+				}
+				AND = {
+					L40 = { has_country_flag = L40_best_adoption_flag }
+					owner = { total_development = 600 }
+				}
+			}
+			owner = { NOT = { has_country_flag = L40_manual_adoption_flag } }
+		}
+		owner = {
+			reverse_remove_casus_belli = {
+				target = L40
+				type = cb_adoption_war
+			}
+		}
+	}
+	if = {
+		limit = {
+			owner = {
+				OR = {
+					has_country_flag = L40_amezatany_agreement_flag
+					overlord = { has_country_flag = L40_amezatany_agreement_flag }
+				}
+			}
+			owner = { NOT = { tag = L33 } }
+			culture = amezatany
+			L33 = { is_subject_of = L40 }
+		}
+		cede_province = L33
+	}
+	if = {
+		limit = {
+			OR = {
+				owner = { has_country_flag = LegendAguntat }
+				AND = {
+					owner = { overlord = { has_country_flag = LegendAguntat } }
+					owner = { capital_scope = { superregion = taneyas_superregion } }
+				}
+			}
+			has_fort_building_trigger = yes 
+		}
+		if = {
+			limit = { has_building = fort_15th }
+			add_province_modifier = {
+				name = gacha_aguntat_fort1
+				duration = -1
+			}
+		}
+		else_if = {
+			limit = { has_building = fort_16th }
+			add_province_modifier = {
+				name = gacha_aguntat_fort2
+				duration = -1
+			}
+		}
+		else_if = {
+			limit = { has_building = fort_17th }
+			add_province_modifier = {
+				name = gacha_aguntat_fort3
+				duration = -1
+			}
+		}
+		else = {
+			add_province_modifier = {
+				name = gacha_aguntat_fort4
+				duration = -1
+			}
+		}
+	}
+	if = {
+		limit = {
+			OR = {
+				owner = { has_country_flag = LegendZenidir }
+				owner = { overlord = { has_country_flag = LegendZenidir } }
+			}
+			trade_goods = damestear
+		}
+		add_province_modifier = {
+			name = gacha_zenidir_prov
+			duration = -1
+		}
+	}
+	if = {
+		limit = {
+			has_saved_global_event_target = overlord_consolidate_L40
+			OR = {
+				region = gazraak_region
+				region = far_salahad_region
+				region = far_bulwar_region
+			}
+			OR = {
+				owner = { has_country_flag = overlord_consolidate_zokkajaddar_L40_flag }
+				owner = { overlord = { has_country_flag = overlord_consolidate_zokkajaddar_L40_flag } }
+			}
+		}
+		cede_province = event_target:overlord_consolidate_L40
+	}
+	if = {
+		limit = {
+			has_saved_global_event_target = overlord_consolidate_L40_2
+			region = west_castanor_region
+			OR = {
+				owner = { has_country_flag = overlord_consolidate_rogiertrystan_L40_flag }
+				owner = { overlord = { has_country_flag = overlord_consolidate_rogiertrystan_L40_flag } }
+			}
+		}
+		cede_province = event_target:overlord_consolidate_L40_2
+	}
+	if = {
+		limit = {
+			has_province_modifier = L40_fatherland_cometh_empty
+			NOT = { owner = { tag = L40 } }
+			NOT = { owner = { overlord = { tag = L40 } } }
+		}
+		change_native_hostileness = 10
+	}
+	if = {
+		limit = {
+			province_id = 5819
+			owner = { tag = L40 }
+		}
+		province_event = {
+			id = flavour_maranakavi.25
+			days = 90
+			random = 180
+		}
+	}
+	if = {
+		limit = {
+			owner = { is_subject_of = L40 }
+			L40 = { mission_completed = L40_maranakavi_deep_pockets }
+			island = yes
+		}
+		cede_province = L40
+		add_province_modifier = {
+			name = L40_call_of_the_sea
+			duration = -1
+		}
+	}
+	if = {
+		limit = {
+			has_province_modifier = L40_final_empire
+			NOT = { owner = { tag = L40 } }
+			NOT = { owner = { is_subject_of = L40 } }
+		}
+		remove_province_modifier = L40_final_empire
+	}
+	if = {
+		limit = {
+			OR = {
+				AND = {
+					owner = { is_subject_of = L40 }
+					has_province_modifier = L40_ananena_howls
+				}
+				AND = {
+					trade_node = { trade_node_sea_of_lel = yes }
+					has_port = yes
+					NOT = { region = fahvanosy_region }
+					owner = { overlord = { has_country_flag = L40_seize_lel_flag } }
+				}
+				AND = {
+					OR = {
+						trade_node = { trade_node_ironwood_coast = yes }
+						trade_node = { trade_node_sigilan = yes }
+					}
+					has_port = yes
+					owner = { overlord = { has_country_flag = L40_seize_ironwood_flag } }
+				}
+			}
+		}
+		cede_province = L40
+	}
+	if = {
+		limit = {
+			OR = {
+				trade_node = { trade_node_ironwood_coast = yes }
+				trade_node = { trade_node_sigilan = yes }
+			}
+			has_port = yes
+			L10 = { has_country_flag = L40_seize_ironwood_flag }
+			owner = { is_subject_of = L40 }
+		}
+		cede_province = L10
+	}
+	if = {
+		limit = {
+			area = castonath_area
+			castonath_area = {
+				type = all
+				owned_by = L40
+			}
+		}
+		owner = { country_event = { id = flavour_maranakavi.302 } }
+	}
+	if = {
+		limit = {
+			has_global_flag = TheRiftGlobal
+			religion_group = bulwari
+			owner = { religion = nakavy_avo }
+		}
+		add_province_modifier = {
+			name = L40_mended_rift
+			duration = -1
+		}
+	}
+	if = {
+		limit = {
+			owner = {
+				OR = {
+					has_country_flag = L40_mazava_agreement_flag
+					overlord = { has_country_flag = L40_mazava_agreement_flag }
+				}
+			}
+			has_saved_global_event_target = mazava_consolidator
+			owner = { NOT = { tag = event_target:mazava_consolidator } }
+			culture = mazava
+			event_target:mazava_consolidator = { is_subject_of = L40 }
+		}
+		cede_province = event_target:mazava_consolidator
+	}
+}
+
+L40_clear_election_tracker_flags = {
+	hidden_effect = {
+		clr_country_flag = nakavi_flag_1
+		clr_country_flag = nakavi_flag_2
+		clr_country_flag = nakavi_flag_3
+		clr_country_flag = nakavi_flag_4
+		clr_country_flag = nakavi_flag_5
+		clr_country_flag = nakavi_flag_6
+		clr_country_flag = nakavi_flag_7
+		clr_country_flag = nakavi_flag_8
+		clr_country_flag = nakavi_flag_9
+		clr_country_flag = nakavi_flag_10
+		clr_country_flag = nakavi_flag_11
+		clr_country_flag = nakavi_flag_12
+		clr_country_flag = nakavi_flag_13
+		clr_country_flag = nakavi_flag_14
+		clr_country_flag = nakavi_flag_15
+		clr_country_flag = nakavi_flag_16
+		clr_country_flag = nakavi_flag_17
+		clr_country_flag = nakavi_flag_18
+		clr_country_flag = nakavi_flag_19
+		clr_country_flag = nakavi_flag_20
+		clr_country_flag = nakavi_flag_21
+		clr_country_flag = nakavi_flag_22
+		clr_country_flag = nakavi_flag_23
+		clr_country_flag = nakavi_flag_24
+		clr_country_flag = nakavi_flag_25
+		clr_country_flag = nakavi_flag_26
+		clr_country_flag = nakavi_flag_27
+		clr_country_flag = nakavi_flag_28
+		clr_country_flag = nakavi_flag_29
+		clr_country_flag = nakavi_flag_30
+		clr_country_flag = nakavi_flag_31
+		clr_country_flag = nakavi_flag_32
+		clr_country_flag = nakavi_flag_33
+		clr_country_flag = nakavi_flag_34
+		if = {
+			limit = {
+				has_country_flag = spent_money_flag
+				treasury = 1000
+			}
+			add_republican_tradition = -20
+		}
+		clr_country_flag = spent_money_flag
+		clr_country_flag = nakavi_lost_stab_flag
+	}
+}

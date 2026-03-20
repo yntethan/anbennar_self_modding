@@ -622,6 +622,12 @@ estate_mages = {
 		estate_mages_vacyntassi_order
 		estate_mages_legacy_hakin
 
+		#Maranakavi
+		estate_mages_great_agenda
+		estate_mages_outsourced_necromancy
+		estate_mages_song_of_storms
+		estate_mages_wizards_without_borders
+
 		### MT privileges for countries with ONLY ONE non-organization privilege
 
 		estate_mages_maidens_of_mists #Yinquan

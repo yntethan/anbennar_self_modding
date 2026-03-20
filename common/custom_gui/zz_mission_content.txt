@@ -1708,3 +1708,311 @@ custom_icon = {
 custom_text_box = {
 	name = tsukqiao_of_might_and_right_tooltip
 }
+
+custom_icon = {
+	name = maranakavi_bg
+	potential = {
+		has_government_mechanic = the_wheel
+	}
+}
+
+custom_icon = {
+    name = maranakavi_button_tvara
+	tooltip = the_wheel_info_1_tt
+    potential = {
+    	has_government_mechanic = the_wheel
+    }
+}
+
+custom_icon = {
+    name = maranakavi_button_ytrai
+	tooltip = the_wheel_info_2_tt
+    potential = {
+    	has_government_mechanic = the_wheel
+    }
+}
+
+custom_icon = {
+    name = maranakavi_button_yuye
+	tooltip = the_wheel_info_3_tt
+    potential = {
+    	has_government_mechanic = the_wheel
+    }
+}
+
+custom_button = {
+    name = maranakavi_button_spin
+	tooltip = the_wheel_spin_wheel_tt
+    potential = {
+    	has_government_mechanic = the_wheel
+    }
+	trigger = {
+		if = {
+			limit = { has_country_flag = LegendYtraiActive }
+			treasury = 50
+			has_mana = { amount = 15 }
+		}
+		else_if = {
+			limit = { has_country_flag = L40_money_spinner_flag }
+			OR = {
+				AND = {
+					treasury = 5
+					has_mana = { amount = 1.5 }
+				}
+				check_variable = {
+					which = FreeSpins
+					value = 1
+				}
+			}
+		}
+		else = {
+			OR = {
+				AND = {
+					treasury = 10
+					has_mana = { amount = 3 }
+				}
+				check_variable = {
+					which = FreeSpins
+					value = 1
+				}
+			}
+		}
+		custom_trigger_tooltip = {
+			tooltip = has_active_legend_tt
+			NOT = { has_country_flag = gacha_cooldown }
+		}
+		custom_trigger_tooltip = {
+			tooltip = has_unobtained_legend_tt
+			OR = {
+				NOT = { has_country_flag = LegendYtrai } 
+				NOT = { has_country_flag = LegendAzaly } 
+				NOT = { has_country_flag = LegendHaingo } 
+				NOT = { has_country_flag = LegendHeimir } 
+				AND = {
+					has_country_modifier = unlocked_horashesh_gacha
+					OR = {
+						NOT = { has_country_flag = LegendNyokyora } 
+						NOT = { has_country_flag = LegendKui } 
+						NOT = { has_country_flag = LegendIkhani } 
+					}
+				}
+				AND = {
+					has_country_modifier = unlocked_fangaula_gacha
+					OR = {
+						NOT = { has_country_flag = LegendBanniDiakarida } 
+						NOT = { has_country_flag = LegendDaxa } 
+					}
+				}
+				AND = {
+					has_country_modifier = unlocked_taneyas_gacha
+					OR = {
+						NOT = { has_country_flag = LegendAguntat } 
+						NOT = { has_country_flag = LegendSykar } 
+						NOT = { has_country_flag = LegendAethron } 
+					}
+				}
+				AND = {
+					has_country_modifier = unlocked_northsalahad_gacha
+					OR = {
+						NOT = { has_country_flag = LegendMenkaunswt } 
+						NOT = { has_country_flag = LegendZelaria }
+					}
+				}
+				AND = {
+					has_country_modifier = unlocked_uppersorrow_gacha
+					OR = {
+						NOT = { has_country_flag = LegendXhazobine } 
+						NOT = { has_country_flag = LegendElikhet }
+					}
+				}
+				AND = {
+					has_country_modifier = unlocked_djinnwarosa_gacha
+					OR = {
+						NOT = { has_country_flag = LegendKabil } 
+						NOT = { has_country_flag = LegendVileQueen } 
+						NOT = { has_country_flag = LegendAviwe } 
+					}
+				}
+				AND = {
+					has_country_modifier = unlocked_mengi_gacha
+					OR = {
+						NOT = { has_country_flag = LegendAmilak } 
+						NOT = { has_country_flag = LegendKamniel } 
+						NOT = { has_country_flag = LegendZenidir }
+					}
+				}
+				AND = {
+					has_country_modifier = unlocked_eastsalahad_gacha
+					OR = {
+						NOT = { has_country_flag = LegendZokkaJaddar } 
+						NOT = { has_country_flag = LegendMaxota }
+					}
+				}
+				AND = {
+					has_country_modifier = unlocked_bulwar_gacha
+					OR = {
+						NOT = { has_country_flag = LegendTaelarios } 
+						NOT = { has_country_flag = LegendIshtara } 
+						NOT = { has_country_flag = LegendZirru } 
+					}
+				}
+				AND = {
+					has_country_modifier = unlocked_anbennar_gacha
+					OR = {
+						NOT = { has_country_flag = LegendLothane } 
+						NOT = { has_country_flag = LegendAleces } 
+						NOT = { has_country_flag = LegendNathalyneAra }
+					}
+				}
+				AND = {
+					has_country_modifier = unlocked_escann_gacha
+					OR = {
+						NOT = { has_country_flag = LegendCorinKorgus } 
+						NOT = { has_country_flag = LegendRogierTrystan } 
+						NOT = { has_country_flag = LegendDustin }
+					}
+				}
+				AND = {
+					has_country_flag = unlocked_aakhet_gacha_flag
+					NOT = { has_country_flag = LegendAakhet } 
+				}
+			}
+		}
+	}
+	effect = {
+		if = {
+			limit = { has_country_flag = LegendYtraiActive }
+			add_treasury = -50
+			change_mana = { amount = -15 }
+			country_event = { id = flavour_maranakavi.67771 }
+		}
+		else_if = {
+			limit = {
+				check_variable = {
+					which = FreeSpins
+					value = 1
+				}
+			}
+			subtract_variable = {
+				which = FreeSpins
+				value = 1
+			}
+		}
+		else_if = {
+			limit = { has_country_flag = L40_money_spinner_flag }
+			add_treasury = -5
+			change_mana = { amount = -1.5 }
+		}
+		else = {
+			add_treasury = -10
+			change_mana = { amount = -3 }
+		}
+		hidden_effect = {
+			change_variable = {
+				which = TotalSpins
+				value = 1
+			}
+			if = {
+				limit = { NOT = { has_country_flag = LegendYtraiActive } }
+				change_variable = {
+					which = CurrentGachaPulls
+					value = 1
+				}
+				change_variable = {
+					which = CurrentPity
+					value = 1
+				}
+				if = {
+					limit = {
+						NOT = {
+							check_variable = {
+								which = CurrentGachaPulls
+								which = NaturalGachaPulls
+							}
+						}
+						NOT = {
+							check_variable = {
+								which = CurrentPity
+								value = 90
+							}
+						}
+					}
+					grant_gacha_reward = yes
+				}
+				else = { grant_legend = yes }
+			}
+		}
+	}
+}
+
+custom_icon = {
+	name = maranakavi_tvara
+	potential = {
+		has_government_mechanic = the_wheel
+		has_country_flag = LegendTvara
+	}
+}
+
+custom_icon = {
+	name = maranakavi_yuye
+	potential = {
+		has_government_mechanic = the_wheel
+		has_country_flag = LegendYuye
+	}
+}
+
+custom_icon = {
+	name = maranakavi_ytrai
+	potential = {
+		has_government_mechanic = the_wheel
+		has_country_flag = LegendYtrai
+	}
+}
+
+custom_icon = {
+	name = maranakavi_wheel_1
+	potential = {
+		has_government_mechanic = the_wheel
+		has_country_flag = wheel_1_flag
+	}
+}
+
+custom_icon = {
+	name = maranakavi_wheel_2
+	potential = {
+		has_government_mechanic = the_wheel
+		has_country_flag = wheel_2_flag
+	}
+}
+
+custom_icon = {
+	name = maranakavi_wheel_3
+	potential = {
+		has_government_mechanic = the_wheel
+		has_country_flag = wheel_3_flag
+	}
+}
+
+custom_icon = {
+	name = maranakavi_wheel_4
+	potential = {
+		has_government_mechanic = the_wheel
+		has_country_flag = wheel_4_flag
+	}
+}
+
+custom_icon = {
+	name = maranakavi_wheel_5
+	potential = {
+		has_government_mechanic = the_wheel
+		has_country_flag = wheel_5_flag
+	}
+}
+
+custom_icon = {
+	name = maranakavi_wheel_6
+	potential = {
+		has_government_mechanic = the_wheel
+		has_country_flag = wheel_6_flag
+	}
+}

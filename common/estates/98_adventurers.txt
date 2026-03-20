@@ -425,6 +425,8 @@ estate_adventurers = {
 		estate_adventurers_help_expedition_2 #Aelantir-Cannor Interaction
 
 		estate_adventurers_RSP_swashbuckling_expertise #Ruined Sea Pirates
+
+		estate_adventurers_freedom_first
 	}
 
 	agendas = {

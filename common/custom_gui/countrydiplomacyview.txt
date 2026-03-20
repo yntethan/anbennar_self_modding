@@ -3137,3 +3137,52 @@ custom_button = { # U39_assassination_action
 		}
 	}
 }
+
+
+#Maranakavi
+custom_window = {
+	name = custom_diplomacy_L40
+	potential = {
+		FROM = {
+			custdip_unique_L40_potential = yes
+		}
+	}
+}
+custom_button = { # L40_claim_cb_action
+	name = L40_claim_cb_action
+	tooltip = L40_claim_cb_action_tt
+	potential = { }
+	trigger = {
+		FROM = {
+			custom_trigger_tooltip = {
+				tooltip = L40_not_have_cb_tt
+				NOT = {
+					has_casus_belli = {
+						type = cb_adoption_war
+						target = ROOT
+					}
+				}
+			}
+			OR = {
+				claim = ROOT
+				any_subject_country = { claim = ROOT }
+			}
+			adm_power = 25
+			dip_power = 25
+			mil_power = 25
+		}
+	}
+	effect = {
+		FROM = {
+			add_adm_power = -25
+			add_dip_power = -25
+			add_mil_power = -25
+		}
+		set_country_flag = L40_manual_adoption_flag
+		reverse_add_casus_belli = {
+			target = L40
+			type = cb_adoption_war
+			months = 4800
+		}
+	}
+}

@@ -2858,3 +2858,10 @@ deranne_ynnic_dam_upgrade_check = {
 		NOT = { has_province_flag = deranne_dam_construction_flag }
     }
 }
+
+influenced_by = {
+	has_opinion_modifier = {
+		who = $target$
+		modifier = great_power_influence
+	}
+}

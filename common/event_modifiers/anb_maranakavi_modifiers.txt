@@ -1,0 +1,671 @@
+#Maranakavi! Awoooooooooooo! - Jelly
+legend_duration_tracker = {
+}
+L40_four_weeks_to_live = {
+	divination_experience_mod = 2.25
+	mages_estate_experience_mod = -2
+}
+L40_ananena_absent = {
+	min_local_autonomy = 90
+	local_unrest = 5
+}
+L40_ananena_howls = {
+	trade_value = 1
+}
+L40_ananenas_orbit = {
+	local_unrest = 1
+}
+L40_ananena_grows = {
+	local_governing_cost = -0.1
+	local_governing_cost_increase = -15
+}
+L40_it_takes_a_village = {
+	local_development_cost = -0.35
+	local_build_cost = -0.1
+	local_build_time = -0.1
+}
+L40_echo_adm = {
+	adm_tech_cost_modifier = -0.25
+}
+L40_the_ceiling = {
+	trade_goods_size = -0.5
+}
+L40_echo_dip = {
+	dip_tech_cost_modifier = -0.25
+}
+L40_echo_mil = {
+	mil_tech_cost_modifier = -0.25
+}
+L40_yikes = {
+	reduced_liberty_desire = -20
+}
+L40_super_yikes = {
+	reduced_liberty_desire = -30
+}
+L40_go_for_the_throat = {
+	core_creation = -0.1
+	ae_impact = -0.25
+}
+L40_super_go_for_the_throat = {
+	core_creation = -0.2
+	ae_impact = -0.5
+}
+L40_trailblaze = {
+	institution_growth = 36
+}
+L40_three_greats = {
+	liberty_desire_from_subject_development = -0.25
+	global_missionary_strength = 0.01
+}
+L40_angry_men = {
+	reform_progress_growth = -0.5
+}
+L40_bribed = {
+	global_tax_modifier = -0.2
+	global_unrest = 5
+}
+L40_national_razor = {
+	church_loyalty_modifier = -0.15
+}
+L40_broken_ceiling = {
+	trade_goods_size = 1
+}
+L40_magical_expertise = {
+	mages_mana_regen = 0.5
+}
+L40_true_love = {
+	max_flagships = 1
+}
+unlocked_horashesh_gacha = {
+	max_estate_spell_levels = 1
+}
+unlocked_fangaula_gacha = {
+	max_estate_spell_levels = 1
+}
+unlocked_taneyas_gacha = {
+	max_estate_spell_levels = 1
+}
+unlocked_northsalahad_gacha = {
+	max_estate_spell_levels = 1
+}
+unlocked_shadowswamp_gacha = {
+	max_estate_spell_levels = 1
+}
+unlocked_uppersorrow_gacha = {
+	max_estate_spell_levels = 1
+}
+unlocked_djinnwarosa_gacha = {
+	max_estate_spell_levels = 1
+}
+unlocked_mengi_gacha = {
+	max_estate_spell_levels = 1
+}
+unlocked_eastsalahad_gacha = {
+	max_estate_spell_levels = 1
+}
+unlocked_bulwar_gacha = {
+	max_estate_spell_levels = 1
+}
+unlocked_anbennar_gacha = {
+	max_estate_spell_levels = 1
+}
+unlocked_escann_gacha = {
+	max_estate_spell_levels = 1
+}
+gacha_azaly = {
+	navy_tradition_decay = -0.01
+	global_ship_cost = -0.1
+	global_colonial_growth = 50
+}
+gacha_haingo = {
+	evocation_experience_mod = 0.1
+	mages_mana_capacity = 25
+}
+gacha_tvara = {
+	can_claim_states = yes
+}
+gacha_yuye = {
+	global_ship_trade_power = 0.1
+}
+gacha_heimir = {
+	hostile_attrition = 1
+	range = 0.5
+	trade_range_modifier = 0.5
+	colonists = 1
+}
+gacha_nyokyora = {
+	shock_damage_received = -0.1
+	yearly_army_professionalism = 0.005
+}
+gacha_kui = {
+	great_project_upgrade_cost = -0.25
+	great_project_upgrade_time = -0.25
+}
+gacha_ikhani = {
+	morale_damage_received = -0.1
+	drill_gain_modifier = 1
+	cavalry_cost = -0.25
+}
+gacha_daxa = {
+	manpower_recovery_speed = 0.1
+	global_unrest = -2
+}
+gacha_aguntat = {
+	defensiveness = 0.25
+}
+gacha_sykar = {
+	estate_interaction_cooldown_modifier = -0.2
+}
+gacha_aethron = {
+	improve_relation_modifier = 0.1
+	ae_impact = -0.1
+}
+gacha_menkaunswt = {
+	army_tradition_decay = -0.01
+}
+gacha_zelaria = {
+	hull_size_modifier = 0.1
+	number_of_cannons_modifier = 0.1
+	transport_power = 2
+}
+gacha_komina = {
+	mages_mana_capacity = 25
+}
+gacha_xhazobine = {
+	morale_damage = 0.1
+}
+gacha_elikhet = {
+	stability_cost_modifier = -0.15
+	build_cost = -0.15
+	no_claim_cost_increasement = yes
+	mages_mana_capacity = 25
+}
+gacha_kabil = {
+	tolerance_own = 3
+	global_missionary_strength = 0.03
+	missionaries = 1
+	diplomats = 1
+}
+gacha_amilak = {
+	global_naval_barrage_cost = -0.5
+	artillery_barrage_cost = -0.5
+}
+gacha_kamniel = {
+	prestige_decay = -0.005
+}
+gacha_zenidir = {
+	mages_mana_capacity = 25
+}
+gacha_zenidir_prov = {
+	local_development_cost = -0.25
+}
+gacha_zokkajaddar = {
+	infantry_power = 0.1
+	cavalry_power = 0.1
+}
+gacha_eledas = {
+	caravan_power = 0.25
+	global_foreign_trade_power = 0.15
+	trade_steering = 0.1
+}
+gacha_taelarios = {
+	monthly_favor_modifier = 0.2
+	candidate_random_bonus = 1
+}
+gacha_ishtara = {
+	vassal_forcelimit_bonus = 1
+	vassal_manpower_bonus = 0.2
+	vassal_sailors_bonus = 0.2
+}
+gacha_zirru = {
+	movement_speed = 0.1
+	siege_ability = 0.2
+}
+gacha_lothane = {
+	power_projection_from_insults = 2
+}
+gacha_aleces = {
+	republican_tradition = 0.1
+}
+gacha_nathalyneara = {
+	privateer_efficiency = 0.5
+	spy_action_cost_modifier = -0.5
+}
+gacha_rogiertrystan = {
+	free_policy = 1
+}
+gacha_dustin = {
+	merc_leader_army_tradition = 0.25
+	mercenary_discipline = 0.05
+}
+gacha_aakhet = {
+	military_tactics = 0.1
+}
+gacha_aguntat_fort1 = {
+	local_development_cost = -0.05
+	local_tax_modifier = 0.1
+	local_hostile_movement_speed = -0.1
+}
+gacha_aguntat_fort2 = {
+	local_development_cost = -0.1
+	local_tax_modifier = 0.2
+	local_hostile_movement_speed = -0.2
+}
+gacha_aguntat_fort3 = {
+	local_development_cost = -0.15
+	local_tax_modifier = 0.3
+	local_hostile_movement_speed = -0.3
+}
+gacha_aguntat_fort4 = {
+	local_development_cost = -0.2
+	local_tax_modifier = 0.4
+	local_hostile_movement_speed = -0.4
+}
+LegendXhazobinePenalty = {
+	global_missionary_strength = -0.05
+	tolerance_own = -5
+	religion = yes
+}
+maxota_benefit = {
+	local_production_efficiency = 0.1
+}
+maxota_perma_benefit = {
+	production_efficiency = 0.2
+}
+maxota_penalty = {
+	trade_goods_size_modifier = -0.5
+}
+wex_is_ruling_gacha = {
+	global_unrest = 3
+}
+gacha_aleces_penalty = {
+	legitimacy = -0.5
+	devotion = -0.5
+	horde_unity = -0.5
+	meritocracy = -0.5	
+}
+gacha_aleces_penalty_war = {
+	morale_damage_received = 0.05
+	war_exhaustion = 0.03
+}
+L40_tiny_overlords = {
+	local_unrest = 10
+}
+gacha_yuye_prov = {
+	block_slave_raid = yes
+	hostile_disembark_speed = -0.2
+}
+tvara_shrine = {
+	fire_damage = 0.05
+	religion = yes
+	picture = "shrine_icon"
+}
+tvara_shrine_province = {
+	province_trade_power_modifier = 0.01
+	picture = "shrine_icon_gray"
+}
+tvara_shrine_province_active = {
+	province_trade_power_modifier = 0.01
+	picture = "shrine_icon"
+}
+LegendDaxaCD = {
+}
+L40_damerian_blue = {
+	local_development_cost = -0.25
+}
+L40_mysterious_blight = {
+	trade_goods_size_modifier = -0.5
+}
+L40_sudden_boon = {
+	trade_goods_size_modifier = 0.1
+}
+subject_luckily_stole_from_us = {
+	liberty_desire = 10
+}
+L40_tychomancy_cd = {
+}
+L40_permanent_boon = {
+	trade_goods_size_modifier = 0.15
+}
+L40_the_great_project = {
+	mages_influence_modifier = 0.1
+	mages_loyalty_modifier = 0.1
+}
+L40_clearing_old_infrastructure = {
+	build_cost = -0.1
+	development_cost = 0.05
+}
+L40_chopping_down_trees = {
+	development_cost = -0.1
+	build_cost = 0.05
+}
+L40_body_horror = {
+	global_unrest = 1
+	manpower_recovery_speed = -0.05
+	transmutation_experience_mod = 0.1
+	harsh_treatment_cost = -0.1
+}
+L40_puppetry = {
+	global_unrest = -1
+	transmutation_experience_mod = -0.05
+	global_tax_modifier = -0.1
+}
+L40_gambler_culture = {
+	global_unrest = 1
+	liberty_desire = 5
+}
+L40_constant_storms = {
+	local_monthly_devastation = 0.3
+}
+L40_mages_hated = {
+	mages_influence_modifier = -0.1
+}
+L40_mages_despised = {
+	mages_influence_modifier = -0.3
+}
+L40_halfling_stormwatcher_trade = {
+	province_trade_power_value = 2
+}
+L40_halfling_stormwatcher_unrest = {
+	local_unrest = -1
+}
+L40_amateur_storm_harvesting = {
+	mages_mana_regen = 0.2
+	manpower_recovery_speed = -0.05
+}
+L40_lightning_workshops = {
+	production_efficiency = 0.1
+}
+L40_lightning_ships = {
+	global_trade_power = 0.1
+}
+L40_lightning_armies = {
+	land_morale = 0.05
+}
+L40_extra_lucky = {
+	candidate_random_bonus = 1
+}
+L40_first_expedition = {
+	colonists = 1
+}
+L40_fatherland_cometh_empty = {
+}
+L40_fatherland_cometh = {
+	local_colonist_placement_chance = 0.5
+}
+L40_no_song_unsung = {
+	divination_experience_mod = 0.1
+	mages_estate_experience_mod = 0.25
+}
+L40_except_that_one = {
+	necromancy_experience_mod = -2
+}
+L40_adventure_apace = {
+	regiment_disembark_speed = 0.25
+	land_morale = 0.1
+}
+L40_zena_riots = {
+	local_defensiveness = -0.5
+	local_unrest = 10
+	local_friendly_movement_speed = -0.5
+}
+L40_zena_minor_conflicts = {
+	global_unrest = 5
+	all_estate_loyalty_equilibrium = -0.1
+}
+L40_soldiers_stretched = {
+	discipline = -0.025
+}
+L40_great_clove_blight = {
+	trade_goods_size_modifier = -0.9
+}
+L40_duly_wed = {
+	trade_goods_size_modifier = 0.1
+	local_unrest = -2
+}
+L40_join_the_fatherland = {
+	min_local_autonomy = 5
+	local_development_cost = -0.05
+}
+L40_government_overreach = {
+	diplomatic_reputation = -2
+}
+L40_follow_the_cries = {
+	colonist_placement_chance = 0.25
+	colony_cost_modifier = -0.25
+}
+L40_all_around = {
+	mercantilism_cost = -0.5
+}
+L40_rout_the_kult = {
+	local_missionary_strength = 0.05
+}
+L40_call_of_the_sea = {
+	trade_goods_size_modifier = 0.2
+}
+L40_mengi_hindered_slave_trade = {
+	trade_goods_size_modifier = -0.25
+}
+L40_digging_deeper = {
+	trade_goods_size_modifier = 0.15
+}
+L40_final_empire = {
+	local_unrest = -3
+}
+L40_reclaim_the_name = {
+	global_unrest = -2
+}
+L40_the_greatest_giant = {
+	province_trade_power_modifier = 0.1
+	overlord_naval_forcelimit_modifier = 0.15
+}
+mother_akasik_nakavy_shrine = {
+	war_exhaustion = -0.03
+	religion = yes
+	picture = "shrine_icon"
+}
+mother_akasik_nakavy_shrine_province = {
+	province_trade_power_modifier = 0.01
+	picture = "shrine_icon_gray"
+}
+mother_akasik_nakavy_shrine_province_active = {
+	province_trade_power_modifier = 0.01
+	picture = "shrine_icon"
+}
+L40_freedom_fortune = {
+	diplomatic_reputation = 2
+	prestige_decay = -0.01
+}
+L40_end_of_the_line = {
+	trade_goods_size_modifier = -0.5
+}
+L40_subject_foothold = {
+	local_development_cost = -0.05
+	local_unrest = -1
+}
+L40_wardens_of_the_coast = {
+	liberty_desire = -50
+}
+L40_in_tomorrows_sky_1 = {
+	global_attacker_dice_roll_bonus = 1
+}
+L40_in_tomorrows_sky_2 = {
+	global_defender_dice_roll_bonus = 1
+}
+L40_in_tomorrows_sky_3 = {
+	own_territory_dice_roll_bonus = 1
+}
+L40_racism = {
+	development_cost_in_primary_culture = -0.1
+	culture_conversion_cost = -0.25
+	culture_conversion_time = -0.25
+	global_unrest = -1
+}
+L40_in_final_service = {
+	liberty_desire = -50
+	global_missionary_strength = 0.02
+	land_morale = 0.1
+}
+L40_mended_rift = {
+	local_missionary_strength = 0.02
+	religion = yes
+}
+L40_ashstrider_support = {
+	colonists = 1
+	colonist_placement_chance = 0.33
+}
+L40_egalitarianism = {
+	promote_culture_cost = -0.5
+	num_accepted_cultures = 3
+	global_unrest = 1
+}
+
+#Election Stuff
+nakavi_centrist = {
+	stability_cost_modifier = -0.1
+}
+nakavi_technocrat = {
+	technology_cost = -0.1
+}
+nakavi_revolutionary = {
+	all_estate_loyalty_equilibrium = -0.05
+	idea_cost = -0.1
+	land_morale = 0.1
+}
+nakavi_worker = {
+	production_efficiency = 0.1
+	global_tax_modifier = -0.1
+}
+nakavi_trump = {
+	global_unrest = -10
+}
+nakavi_youth = {
+	development_cost = -0.15
+	build_cost = -0.15
+	idea_cost = -0.15
+}
+nakavi_old = {
+	all_power_cost = -0.1
+}
+nakavi_nationalist = {
+	land_morale = 0.1
+	culture_conversion_cost = -0.25
+}
+nakavi_ecologist = {
+	all_power_cost = -0.2
+	development_cost = 0.25
+	technology_cost = 0.25
+	build_cost = 0.25
+}
+nakavi_fraud = {
+	global_unrest = 5
+}
+nakavi_fallen = {
+	production_efficiency = -0.5
+}
+nakavi_explorer = {
+	may_explore = yes
+	range = 0.5
+}
+nakavi_philosopher = {
+	idea_cost = -0.2
+}
+nakavi_scientist = {
+	technology_cost = 0.05
+}
+nakavi_scientist_reward_adm = {
+	adm_tech_cost_modifier = -0.2
+}
+nakavi_scientist_reward_dip = {
+	dip_tech_cost_modifier = -0.2
+}
+nakavi_scientist_reward_mil = {
+	mil_tech_cost_modifier = -0.2
+}
+nakavi_shadow_swamp_first = {
+	mages_estate_experience_mod = 0.25
+}
+nakavi_financer = {
+	inflation_reduction = 0.5
+	inflation_action_cost = -0.25
+	development_cost = 0.1
+	global_unrest = 2
+}
+nakavi_activist = {
+	yearly_corruption = -1.5
+}
+nakavi_aakhet = {
+	discipline = 0.05
+}
+nakavi_competent = {
+	all_estate_loyalty_equilibrium = 0.05
+}
+nakavi_cattishness = {
+	yearly_corruption = 0.2
+}
+khet_in_charge = {
+	local_unrest = -10
+}
+nakavi_magic = {
+	mages_estate_experience_mod = 0.1
+}
+nakavi_artificer_3 = {
+	artificers_research_time = -0.9
+}
+nakavi_artificer_2 = {
+	artificers_research_time = -0.8
+}
+nakavi_artificer_1 = {
+	artificers_research_time = -0.6
+}
+nakavi_reactionary = {
+	harsh_treatment_cost = -0.9
+}
+nakavi_prisoner = {
+	diplomatic_reputation = -2
+	global_unrest = 5
+}
+nakavi_war_hawk = {
+	stability_cost_to_declare_war = -1
+}
+nakavi_libertarian = {
+	global_tax_modifier = -0.5
+	global_unrest = -5
+	inflation_reduction = -1
+}
+nakavi_collectivist = {
+	global_tax_modifier = 0.5
+	global_unrest = 5
+}
+nakavi_public_serviceman = {
+	build_cost = -0.2
+	trade_company_investment_cost = -0.2
+}
+nakavi_ghost = {
+	global_spy_defence = 1
+}
+nakavi_extremist = {
+	global_unrest = 5
+}
+nakavi_tychomancers = {
+	mages_influence_modifier = -0.1
+}
+nakavi_tall_mouther = {
+	global_unrest = 10
+}
+nakavi_coughing_baby = {
+	diplomatic_reputation = -3
+	power_projection_from_insults = 1
+}
+nakavi_rufaro = {
+	country_diplomatic_power = 1
+	stability_cost_modifier = -0.2
+}
+nakavi_tax_cutter = {
+	global_tax_modifier = -1
+	global_unrest = -15
+}
+nakavi_bucket = {
+	global_unrest = -2
+	diplomatic_reputation = -2
+}

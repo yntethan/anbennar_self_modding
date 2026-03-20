@@ -1804,6 +1804,14 @@ on_new_monarch_effect = { #1.35
 			}
 		}
 	}
+	#Maranakavi
+	if = {
+		limit = { 
+			has_country_modifier = wex_is_ruling_gacha
+			NOT = { dynasty = "s�l Wex" }
+		}
+		remove_country_modifier = wex_is_ruling_gacha
+	}
 }
 
 anb_scripted_effects_for_ruler_death  = {
@@ -3288,6 +3296,21 @@ on_province_religion_changed_effect = { #Randomizer has fixed outcomes on this o
 	else_if = {
 		limit = { has_province_modifier = U39_protected_religion }
 		remove_province_modifier = U39_protected_religion
+	}
+
+	#Maranakavi
+	if = {
+		limit = {
+			L40 = { mission_completed = L40_maranakavi_sweetened_pot }
+			superregion = tanib_dajek_superregion
+			religion = nakavy_avo
+			has_province_modifier = L40_final_empire
+			NOT = { has_province_flag = L40_sweetened_pot_bonus_flag }
+		}
+		add_base_tax = 1
+		add_base_production = 1
+		add_base_manpower = 1
+		set_province_flag = L40_sweetened_pot_bonus_flag
 	}
 }
 
@@ -7377,6 +7400,42 @@ on_war_declaration_effect = {
 			}
 		}
 	}
+
+	#Maranakavi
+	if = {
+		limit = { 
+			FROM = { is_in_war = { casus_belli = cb_adoption_war } }
+			OR = {
+				FROM = { NOT = { total_development = 150 } }
+				AND = {
+					L40 = { has_country_flag = L40_better_adoption_flag }
+					FROM = { NOT = { total_development = 300 } }
+				}
+				AND = {
+					L40 = { has_country_flag = L40_best_adoption_flag }
+					FROM = { NOT = { total_development = 600 } }
+				}
+			}
+		}
+		FROM = { set_country_flag = adoption_war_primary_target }
+	}
+	if = {
+		limit = {
+			FROM = { is_in_war = { casus_belli = cb_adoption_war } }
+			FROM = { has_country_flag = L40_manual_adoption_flag }
+		}
+		clr_country_flag = L40_manual_adoption_flag
+	}
+	if = {
+		limit = {
+			FROM = { has_country_modifier = gacha_aleces_penalty }
+			has_country_flag = LegendAleces
+		}
+		add_or_extend_country_modifier = {
+			name = gacha_aleces_penalty_war
+			duration = 3650
+		}
+	}
 }
 
 remove_all_age_of_discovery_modifiers = {
@@ -9426,6 +9485,54 @@ on_development_effect = {
 			province_group = spirit_forts_province_group
 		}
 		spirit_fort_awakening_effect = yes
+	}
+
+	#Maranakavi
+	if = {
+		limit = {
+			owner = {
+				L40 = { 
+					has_casus_belli = {
+						type = cb_adoption_war
+						target = PREV
+					}
+				}
+			}
+			OR = {
+				AND = {
+					L40 = { NOT = { has_country_flag = L40_better_adoption_flag } }
+					owner = { total_development = 150 }
+				}
+				AND = {
+					L40 = { 
+						has_country_flag = L40_better_adoption_flag
+						NOT = { has_country_flag = L40_best_adoption_flag } 
+					}
+					owner = { total_development = 300 }
+				}
+				AND = {
+					L40 = { has_country_flag = L40_best_adoption_flag }
+					owner = { total_development = 600 }
+				}
+			}
+			owner = { NOT = { has_country_flag = L40_manual_adoption_flag } }
+		}
+		owner = {
+			reverse_remove_casus_belli = {
+				target = L40
+				type = cb_adoption_war
+			}
+		}
+	}
+	if = {
+		limit = {
+			owner = { tag = L40 }
+			owner = { has_country_flag = LegendVileQueen }
+		}
+		random_list = {
+			1 = { owner = { change_mana = { amount = 1 } } }
+			3 = {}
+		}
 	}
 }
 
@@ -13953,6 +14060,22 @@ on_province_owner_change_effect = {
 				owner = { add_ruler_modifier = { name = nakinta_shrine } }
 				nakavy_avo_shrines_activate_specific_deity_province_effect = { deity = nakinta }
 			}
+			else_if = {
+				limit = {
+					has_province_modifier = tvara_shrine_province
+					owner = { has_personal_deity = tvara }
+				}
+				owner = { add_ruler_modifier = { name = tvara_shrine } }
+				nakavy_avo_shrines_activate_specific_deity_province_effect = { deity = tvara }
+			}
+			else_if = {
+				limit = {
+					has_province_modifier = mother_akasik_nakavy_shrine_province
+					owner = { has_personal_deity = mother_akasik_nakavy }
+				}
+				owner = { add_ruler_modifier = { name = mother_akasik_nakavy_shrine } }
+				nakavy_avo_shrines_activate_specific_deity_province_effect = { deity = mother_akasik_nakavy }
+			}
 		}
 	}
 	
@@ -15590,10 +15713,13 @@ on_province_owner_change_effect = {
 			}
 		}
 	}
+
+	#Maranakavi
+	L40_on_province_owner_changed_effect = yes
 }
 
 on_primary_culture_changed_effect = {
-	
+
 	if = {
 		limit = {
 			OR = {
@@ -15745,6 +15871,14 @@ on_primary_culture_changed_effect = {
 			}
 		}
 		remove_country_modifier = z22_election_cycle_modifier
+	}
+	#Maranakavi
+	if = {
+		limit = {
+			has_country_modifier = wex_is_ruling_gacha
+			primary_culture = wexonard
+		}
+		remove_country_modifier = wex_is_ruling_gacha
 	}
 }
 

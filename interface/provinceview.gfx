@@ -1997,6 +1997,11 @@ spriteTypes = {
 		texturefile = "gfx//interface//custom_gui//province_UI//infuse_huge_sheet.dds"
 		noOfFrames = 3
 	}
+	spriteType = {
+		name = "random_button"
+		texturefile = "gfx//interface//custom_gui//province_UI//random_button.dds"
+	}
+
 	# Kimanis
 	spriteType = {
 		name = "kimanis_wine_cup"

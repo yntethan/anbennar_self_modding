@@ -798,6 +798,7 @@ estate_adventurers_heroes_in_the_army = {
 				is_or_was_tag = { tag = A33 }
 				mission_completed = gor_vazumbrog_serpentspine_reclamation_force
 				has_estate_privilege = estate_planetouched_empowered_heroism
+				mission_completed = L40_maranakavi_the_racket
 			}
 		}
 		modifier = {
@@ -867,6 +868,57 @@ estate_adventurers_heroes_in_the_army = {
 			max_absolutism = 10
 			general_cost = -0.25
 			leader_land_shock = 1
+		}
+	}
+	conditional_modifier = {
+		trigger = { mission_completed = L40_maranakavi_the_racket }
+		modifier = {
+			global_tariffs = -0.15
+		}
+	}
+	conditional_modifier = {
+		trigger = { 
+			mission_completed = L40_maranakavi_the_racket
+			any_subject_country = { is_subject_of_type = private_enterprise }
+			NOT = {
+				calc_true_if = {
+					amount = 2
+					all_subject_country = { is_subject_of_type = private_enterprise }
+				}
+			}
+		}
+		modifier = {
+			trade_efficiency = 0.05
+		}
+	}
+	conditional_modifier = {	
+		trigger = { 
+			mission_completed = L40_maranakavi_the_racket
+			calc_true_if = {
+				amount = 2
+				all_subject_country = { is_subject_of_type = private_enterprise }
+			}
+			NOT = {
+				calc_true_if = {
+					amount = 3
+					all_subject_country = { is_subject_of_type = private_enterprise }
+				}
+			}
+		}
+		modifier = {
+			trade_efficiency = 0.1
+		}
+	}
+	conditional_modifier = {
+		trigger = { 
+			mission_completed = L40_maranakavi_the_racket
+			calc_true_if = {
+				amount = 3
+				all_subject_country = { is_subject_of_type = private_enterprise }
+			}
+		}
+		modifier = {
+			trade_efficiency = 0.15
 		}
 	}
 	ai_will_do = {
@@ -19306,5 +19358,381 @@ estate_adventurers_U39_order_of_exemplars = { #Orenvalyam
 			factor = 0.8
 			is_absolutism_active = yes
 		}
+	}
+}
+#Maranakavi
+estate_burghers_ananena_calling = {
+	icon = privilege_wolf
+	loyalty = 0.1
+	is_valid = { has_estate_privilege = estate_burghers_ananena_calling }
+	can_revoke = { NOT = { tag = L40 } }
+	benefits = {
+		trade_company_investment_cost = -0.1
+	}
+	on_granted = { custom_tooltip = L40_ananena_calling_tt }
+
+	ai_will_do = { factor = 10 }
+}
+
+estate_adventurers_freedom_first = {
+	icon = privilege_artificers_gnommo_diplomacy
+	loyalty = 0.05
+	is_valid = { has_estate_privilege = estate_adventurers_freedom_first }
+	can_revoke = { always = no }
+	benefits = {
+		adventurers_privilege_slots = 1
+	}
+	conditional_modifier = {
+		trigger = {
+			NOT = { absolutism = 1 }
+		}
+		modifier = {
+			discipline = 0.05
+		}
+	}
+}
+
+estate_burghers_wheel_subjects = { #This privilege has every "conditional" effect granted to subjects of Maranakavi, whether through gacha or the MT
+	icon = privilege_wolf #A lot of these effects don't make sense on one privilege - that's fine! It doesn't need to work narratively, it just acts
+	is_valid = { overlord = { has_government_attribute = heads_the_nakavi } } #as a carrier for the modifiers from many different sources
+	can_revoke = { always = no }
+	benefits = {
+		burghers_privilege_slots = 1
+	}
+	conditional_modifier = {
+		trigger = { overlord = { has_country_flag = LegendAzaly } }
+		modifier = {
+			global_colonial_growth = 25
+		}
+	}
+	conditional_modifier = {
+		trigger = { 
+			overlord = { has_country_flag = LegendHeimir }
+			capital_scope = { superregion = tanib_dajek_superregion } 
+		}
+		modifier = {
+			hostile_attrition = 1
+			range = 0.5
+			trade_range_modifier = 0.5
+		}
+	}
+	conditional_modifier = {
+		trigger = { overlord = { has_country_flag = LegendKabil } }
+		modifier = {
+			tolerance_own = 3
+			global_missionary_strength = 0.03
+		}
+	}
+	conditional_modifier = {
+		trigger = { overlord = { has_country_flag = LegendTaelarios } }
+		modifier = {
+			candidate_random_bonus = 1
+		}
+	}
+	conditional_modifier = {
+		trigger = { 
+			overlord = { has_country_flag = LegendTvara } 
+			has_divert_trade = yes 
+		}
+		modifier = {
+			liberty_desire = -15
+		}
+	}
+	conditional_modifier = {
+		trigger = {
+			is_colonial_nation = yes
+			has_country_flag = trade_power_transfer_ld_flag
+		}
+		modifier = {
+			liberty_desire = -5
+		}
+	}
+	conditional_modifier = {
+		trigger = {
+			is_colonial_nation = yes
+			has_country_flag = encourage_cash_crops_ld_flag
+		}
+		modifier = {
+			liberty_desire = -5
+		}
+	}
+	conditional_modifier = {
+		trigger = {
+			is_colonial_nation = yes
+			has_country_flag = increase_naval_force_limit_ld_flag
+		}
+		modifier = {
+			liberty_desire = -5
+		}
+	}
+	conditional_modifier = {
+		trigger = {
+			is_colonial_nation = yes
+			has_country_flag = increase_gold_tax_ld_flag
+		}
+		modifier = {
+			liberty_desire = -5
+		}
+	}
+	conditional_modifier = {
+		trigger = {
+			is_subject_of_type = private_enterprise
+			overlord = { mission_completed = L40_maranakavi_the_racket }
+		}
+		modifier = {
+			colonists = 1
+		}
+	}
+	on_invalid = { clear_subject_gacha_effects = yes }
+}
+
+estate_church_L40_chosen_naga = {
+	icon = privilege_lizardfolk_mutation
+	is_valid = { has_estate_privilege = estate_church_L40_chosen_naga }
+	can_revoke = { always = no }
+	benefits = {
+		church_privilege_slots = 1
+	}
+	conditional_modifier = {
+		trigger = {
+			crown_land_share = 10
+			NOT = { crown_land_share = 20 }
+		}
+		modifier = {
+			min_autonomy_in_territories = -0.01
+			reduced_liberty_desire = -0.01
+		}
+	}
+	conditional_modifier = {
+		trigger = {
+			crown_land_share = 20
+			NOT = { crown_land_share = 30 }
+		}
+		modifier = {
+			min_autonomy_in_territories = -0.02
+			reduced_liberty_desire = -0.02
+		}
+	}
+	conditional_modifier = {
+		trigger = {
+			crown_land_share = 30
+			NOT = { crown_land_share = 40 }
+		}
+		modifier = {
+			min_autonomy_in_territories = -0.03
+			reduced_liberty_desire = -0.03
+		}
+	}
+	conditional_modifier = {
+		trigger = {
+			crown_land_share = 40
+			NOT = { crown_land_share = 50 }
+		}
+		modifier = {
+			min_autonomy_in_territories = -0.04
+			reduced_liberty_desire = -0.04
+		}
+	}
+	conditional_modifier = {
+		trigger = {
+			crown_land_share = 50
+			NOT = { crown_land_share = 60 }
+		}
+		modifier = {
+			min_autonomy_in_territories = -0.05
+			reduced_liberty_desire = -0.05
+		}
+	}
+	conditional_modifier = {
+		trigger = {
+			crown_land_share = 60
+			NOT = { crown_land_share = 70 }
+		}
+		modifier = {
+			min_autonomy_in_territories = -0.06
+			reduced_liberty_desire = -0.06
+		}
+	}
+	conditional_modifier = {
+		trigger = {
+			crown_land_share = 70
+			NOT = { crown_land_share = 80 }
+		}
+		modifier = {
+			min_autonomy_in_territories = -0.07
+			reduced_liberty_desire = -0.07
+		}
+	}
+	conditional_modifier = {
+		trigger = {
+			crown_land_share = 80
+			NOT = { crown_land_share = 90 }
+		}
+		modifier = {
+			min_autonomy_in_territories = -0.08
+			reduced_liberty_desire = -0.08
+		}
+	}
+	conditional_modifier = {
+		trigger = {
+			crown_land_share = 90
+			NOT = { crown_land_share = 99 }
+		}
+		modifier = {
+			min_autonomy_in_territories = -0.09
+			reduced_liberty_desire = -0.09
+		}
+	}
+	conditional_modifier = {
+		trigger = {
+			crown_land_share = 99
+		}
+		modifier = {
+			min_autonomy_in_territories = -0.1
+			reduced_liberty_desire = -0.1
+		}
+	}
+}
+
+estate_mages_outsourced_necromancy = {
+	icon = privilege_patrons_of_the_lodges
+	is_valid = { has_estate_privilege = estate_mages_outsourced_necromancy }
+	can_revoke = { always = no }
+	benefits = {
+		mages_privilege_slots = 1
+	}
+	conditional_modifier = {
+		trigger = {
+			reverse_has_opinion = {
+				who = S70
+				value = 50
+			}
+			NOT = {
+				reverse_has_opinion = {
+					who = S70
+					value = 100
+				}
+			}
+		}
+		modifier = {
+			mages_estate_experience_mod = 0.05
+		}
+	}
+	conditional_modifier = {
+		trigger = {
+			reverse_has_opinion = {
+				who = S70
+				value = 100
+			}
+			NOT = {
+				reverse_has_opinion = {
+					who = S70
+					value = 150
+				}
+			}
+		}
+		modifier = {
+			mages_estate_experience_mod = 0.1
+		}
+	}
+	conditional_modifier = {
+		trigger = {
+			reverse_has_opinion = {
+				who = S70
+				value = 150
+			}
+			NOT = {
+				reverse_has_opinion = {
+					who = S70
+					value = 200
+				}
+			}
+		}
+		modifier = {
+			mages_estate_experience_mod = 0.15
+		}
+	}
+	conditional_modifier = {
+		trigger = {
+			reverse_has_opinion = {
+				who = S70
+				value = 200
+			}
+		}
+		modifier = {
+			mages_estate_experience_mod = 0.2
+		}
+	}
+}
+
+estate_mages_song_of_storms = {
+	icon = privilege_morale_damage
+	is_valid = { at_least_magic_project_level = { project = gacha_project_1 level = 3 } }
+	can_revoke = { always = no }
+	on_granted = { 
+		custom_tooltip = L40_song_of_storms_tt
+		hidden_effect = {
+			country_event = {
+				id = flavour_maranakavi.71
+			}
+			country_event = {
+				id = flavour_maranakavi.77735
+			}
+			country_event = {
+				id = flavour_maranakavi.777351
+				days = 3650
+			}
+		} 
+	}
+}
+
+estate_mages_wizards_without_borders = {
+	icon = privilege_covenblad_broken_chain
+	is_valid = { has_estate_privilege = estate_mages_wizards_without_borders }
+	can_revoke = { always = no }
+	loyalty = 0.05
+	influence = 0.1
+	benefits = {
+		mages_privilege_slots = 1
+	}
+	conditional_modifier = {
+		trigger = { mercantilism = 10 NOT = { mercantilism = 20 } }
+		modifier = { min_autonomy_in_territories = -0.01 mages_estate_experience_mod = 0.01 }
+	}
+	conditional_modifier = {
+		trigger = { mercantilism = 20 NOT = { mercantilism = 30 } }
+		modifier = { min_autonomy_in_territories = -0.02 mages_estate_experience_mod = 0.02 }
+	}
+	conditional_modifier = {
+		trigger = { mercantilism = 30 NOT = { mercantilism = 40 } }
+		modifier = { min_autonomy_in_territories = -0.03 mages_estate_experience_mod = 0.03 }
+	}
+	conditional_modifier = {
+		trigger = { mercantilism = 40 NOT = { mercantilism = 50 } }
+		modifier = { min_autonomy_in_territories = -0.04 mages_estate_experience_mod = 0.04 }
+	}
+	conditional_modifier = {
+		trigger = { mercantilism = 50 NOT = { mercantilism = 60 } }
+		modifier = { min_autonomy_in_territories = -0.05 mages_estate_experience_mod = 0.05 }
+	}
+	conditional_modifier = {
+		trigger = { mercantilism = 60 NOT = { mercantilism = 70 } }
+		modifier = { min_autonomy_in_territories = -0.06 mages_estate_experience_mod = 0.06 }
+	}
+	conditional_modifier = {
+		trigger = { mercantilism = 70 NOT = { mercantilism = 80 } }
+		modifier = { min_autonomy_in_territories = -0.07 mages_estate_experience_mod = 0.07 }
+	}
+	conditional_modifier = {
+		trigger = { mercantilism = 80 NOT = { mercantilism = 90 } }
+		modifier = { min_autonomy_in_territories = -0.08 mages_estate_experience_mod = 0.08 }
+	}
+	conditional_modifier = {
+		trigger = { mercantilism = 90 NOT = { mercantilism = 100 } }
+		modifier = { min_autonomy_in_territories = -0.09 mages_estate_experience_mod = 0.09 }
+	}
+	conditional_modifier = {
+		trigger = { mercantilism = 100 }
+		modifier = { min_autonomy_in_territories = -0.1 mages_estate_experience_mod = 0.1 }
 	}
 }

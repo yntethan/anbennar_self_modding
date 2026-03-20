@@ -8,6 +8,8 @@ technology_group = tech_vyzemby
 
 capital = 6601
 
+historical_friend = L40 #Maranakavi
+
 1000.1.1 = { set_estate_privilege = estate_mages_organization_guilds }
 
 1438.6.17 = {

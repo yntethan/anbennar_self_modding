@@ -6914,3 +6914,53 @@ war_of_the_lost_clan = {
 	
 	war_name = ZUNK_KUULGO_WAR
 }
+
+#Adoption War
+adoption_war = {
+	type = take_capital
+	
+	attacker = {
+		badboy_factor = 1
+		prestige_factor = 1
+		peace_cost_factor = 0.5
+
+		allowed_provinces_are_eligible = yes
+		allowed_provinces = {
+			is_capital = no
+			OR = {
+				is_claim = ROOT
+				ROOT = { any_subject_country = { is_claim = PREV_PREV } }
+				is_core = ROOT
+				ROOT = { any_subject_country = { is_core = PREV_PREV } }
+			}
+		}
+
+		peace_options = {
+			po_adopt
+			po_release_annexed
+			po_return_cores
+			po_permit_safe_passage
+			po_gold
+			po_annul_treaties
+			po_concede_defeat
+			po_demand_provinces
+		}
+	}
+	
+	defender = {
+		badboy_factor = 1
+		prestige_factor = 1
+		peace_cost_factor = 1
+
+		peace_options = {
+			po_revoke_cores
+			po_release_vassals
+			po_gold
+			po_annul_treaties
+			po_concede_defeat
+			po_demand_provinces
+		}
+	}
+	
+	war_name = ADOPTION_WAR_NAME
+}

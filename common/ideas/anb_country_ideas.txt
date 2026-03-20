@@ -34395,9 +34395,11 @@ L40_ideas = {
 		devotion = 1
 		horde_unity = 1
 		yearly_corruption = -0.1
+		female_advisor_chance = 0.5
+		may_recruit_female_generals = yes
 	}
 	bonus = {
-		improve_relation_modifier = 0.15
+		improve_relation_modifier = 0.2
 	}
 	trigger = {
 		tag = L40
@@ -34422,11 +34424,10 @@ L40_ideas = {
 		global_foreign_trade_power = 0.15
 	}
 	L40_vilanys_teachings = {
-		tolerance_heretic = 1
-		tolerance_heathen = 1
+		trade_company_governing_cost = -0.1
 	}
 	L40_winds_waking = {
-		global_ship_trade_power = 0.15
+		global_ship_trade_power = 0.2
 	}
 }
 

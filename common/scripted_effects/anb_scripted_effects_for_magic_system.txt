@@ -546,6 +546,9 @@ magic_advancement_abort_all_effect = { #Indiscriminate. Assumes nothing about yo
 		#Black Herd
 		clr_country_flag = black_herd_project_1_project
 		clr_country_flag = black_herd_project_lichdom_project
+
+		#Maranakavi
+		clr_country_flag = gacha_project_1_project
 	}
 }
 magic_advancement_clr_type_flags = {
@@ -2621,7 +2624,10 @@ increase_heir_witch_king_points = {
 	increase_type_witch_king_points_$size$ = { type = heir }
 }
 increase_estate_witch_king_points = {
-	increase_type_witch_king_points_$size$ = { type = country }
+	if = {
+		limit = { NOT = { has_country_flag = cannot_change_estate_infamy_flag } }
+		increase_type_witch_king_points_$size$ = { type = country }
+	}
 }
 decrease_ruler_witch_king_points = {
 	decrease_type_witch_king_points_$size$ = { type = ruler }
@@ -2634,7 +2640,10 @@ decrease_heir_witch_king_points = {
 	decrease_type_witch_king_points_$size$ = { type = heir }
 }
 decrease_estate_witch_king_points = {
-	decrease_type_witch_king_points_$size$ = { type = country }
+	if = {
+		limit = { NOT = { has_country_flag = cannot_change_estate_infamy_flag } }
+		decrease_type_witch_king_points_$size$ = { type = country }
+	}
 }
 
 increase_witch_king_points_based_on_advancement = {

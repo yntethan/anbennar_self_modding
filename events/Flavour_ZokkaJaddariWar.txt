@@ -281,6 +281,8 @@ country_event = {
 		
 		add_prestige = 10
 		custom_tooltip = zokka_jaddari_war.4.tt
+
+		set_global_flag = zokka_defeated_jaddar
 		
 		#Give all Jaddari's land that's not the capital area to Zokka
 

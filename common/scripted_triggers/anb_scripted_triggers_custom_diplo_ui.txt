@@ -21,6 +21,8 @@
 @custom_diplomacy_I69_number = 6140
 @custom_diplomacy_Y15_number = 6150
 @custom_diplomacy_U39_number = 6160
+@custom_diplomacy_L40_number = 6170
+
 
 #Scripted triggers for custom UI diploactions go here
 #Example uses of these are for frame triggers + and button triggers for ai_acceptance
@@ -186,6 +188,7 @@ custdip_unique_button_trigger = {
 			custdip_unique_I69_trigger = yes
 			custdip_unique_Y15_trigger = yes
 			custdip_unique_U39_trigger = yes
+			custdip_unique_L40_trigger = yes
 			# has_global_flag = custdip_debug
 		}
 	}
@@ -382,6 +385,13 @@ custdip_unique_U39_potential = {
 custdip_unique_U39_trigger = {
 	tag = U39
 	has_country_flag = U39_enable_assassination_flag
+}
+custdip_unique_L40_potential = {
+	is_variable_equal = { which = show_diplo_container value = @custom_diplomacy_L40_number }
+}
+custdip_unique_L40_trigger = {
+	tag = L40
+	has_estate_privilege = estate_mages_great_agenda
 }
 
 

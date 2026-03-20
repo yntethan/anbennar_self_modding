@@ -1,0 +1,12 @@
+cb_adoption_war = { 
+	valid_for_subject = no 
+
+	is_triggered_only = yes
+	months = 4800
+
+	war_goal = adoption_war
+
+	attacker_disabled_po = {
+		po_become_vassal
+	}
+}

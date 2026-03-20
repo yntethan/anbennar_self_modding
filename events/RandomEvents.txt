@@ -2794,6 +2794,11 @@ country_event = {
 			factor = 0.1
 			has_country_flag = less_chance_of_bad_stab_events
 		}
+		modifier = {
+			factor = 1.1
+			tag = L40
+			at_least_magic_project_level = { project = gacha_project_1 level = 1 }
+		}
 	}
 
 	option = { #Anbennar - Star Rider option
@@ -2839,6 +2844,16 @@ country_event = {
 			hidden_trigger = { NOT = { has_country_flag = I69_likes_comets } }
 		}
 		add_splendor = 1
+	}
+
+	option = {
+		name = EVTOPTGACHA5060
+		highlight = yes
+		trigger = { at_least_magic_project_level = { project = gacha_project_1 level = 1 } }
+		change_variable = {
+			which = FreeSpins
+			value = 10
+		}
 	}
 
 	option = {
@@ -13097,7 +13112,17 @@ province_event = {
 	}
 
 	option = {
+		name = "random_event.EVTOPTGacha23" # Maranakavi unique option!
+		trigger = { has_country_flag = LegendDaza }
+		highlight = yes
+		add_province_modifier = {
+			name = "quarantined_influenza"
+			duration = 1825
+		}
+	}
+	option = {
 		name = "random_event.EVTOPTA23" # Quarantine the port and let them die!
+		trigger = { NOT = { has_country_flag = LegendDaza } }
 		ai_chance = {
 			factor = 50
 		}

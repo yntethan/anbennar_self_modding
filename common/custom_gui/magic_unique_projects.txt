@@ -1213,3 +1213,63 @@ custom_icon = {
 	potential = { has_country_flag = I55_lichdom_project_unlock }
 	frame = { number = 7 } #Necromany
 }
+
+#Maranakavi
+custom_window = {
+	name = gacha_projects_window
+	potential = {
+		has_country_flag = gacha_project_unlock
+	}
+}
+# Button 1
+custom_text_box = { name = gacha_project_1 potential = { always = no } tooltip = gacha_project_1.desc }
+custom_button = {
+	name = gacha_project_1
+	# potential = { } # Optional
+	trigger = { 
+		can_upgrade_project = { 
+			project = gacha_project_1
+			school = divination
+		}
+		if = {
+			limit = { at_least_magic_project_level = { project = gacha_project_1 level = 1 } }
+			custom_trigger_tooltip = {
+				tooltip = L40_true_potential_tt
+				has_country_flag = LegendYtrai
+			}
+		}
+		hidden_trigger = { tag = L40 }
+	}
+	effect = { 
+		start_magic_project = { 
+			project = gacha_project_1
+			school = divination
+			event_1 = flavour_maranakavi.77711
+			event_2 = flavour_maranakavi.77721
+			event_3 = flavour_maranakavi.77731
+		} 
+	}
+	tooltip = gacha_project_1.desc
+}
+# Progressbar 1
+custom_text_box = { name = gacha_project_1_progress potential = { always = no } }
+custom_button = { name = gacha_project_1_progress potential = { always = no } }
+custom_icon = {
+	name = gacha_project_1_progress
+	frame = {
+		number = 100
+		trigger = { exactly_magic_project_level = { project = gacha_project_1 level = 3 } }
+	}
+	frame = {
+		number = 66
+		trigger = { exactly_magic_project_level = { project = gacha_project_1 level = 2 } }
+	}
+	frame = {
+		number = 33
+		trigger = { exactly_magic_project_level = { project = gacha_project_1 level = 1 } }
+	}
+	frame = {
+		number = 0
+		trigger = { always = yes }
+	}
+}

@@ -65,6 +65,7 @@ province_event = { #Merfolk agendas [lowered potential works]
 				else = {
 					add_treasury = -50
 				}
+				gacha_aviwe_penalty_effect = yes
 			}
 			else = {
 				if = {
@@ -82,6 +83,11 @@ province_event = { #Merfolk agendas [lowered potential works]
 				else = {
 					add_treasury = -10
 				}
+				gacha_aviwe_effect = yes
+			}
+			if = {
+				limit = { has_country_flag = LegendAviwe }
+				add_dip_power = 25
 			}
 			merfolk_add_opinion_effect_large = yes
 		}
@@ -110,6 +116,7 @@ province_event = { #Merfolk agendas [lowered potential works]
 				else = {
 					add_treasury = -50
 				}
+				gacha_aviwe_penalty_effect = yes
 			}
 			else = {
 				if = {
@@ -127,6 +134,11 @@ province_event = { #Merfolk agendas [lowered potential works]
 				else = {
 					add_treasury = -10
 				}
+				gacha_aviwe_effect = yes
+			}
+			if = {
+				limit = { has_country_flag = LegendAviwe }
+				add_mil_power = 25
 			}
 			merfolk_add_opinion_effect_large = yes
 		}
@@ -140,21 +152,22 @@ province_event = { #Merfolk agendas [lowered potential works]
 			add_adm_power = -50
 			if = {
 				limit = { NOT = { check_variable = { which = MerfolkLoweredPenatly value = 1 } } }
-					if = {
-						limit = { total_development = 1000 }
-						add_treasury = -500
-					}
-					else_if = {
-						limit = { total_development = 500 }
-						add_treasury = -250
-					}
-					else_if = {
-						limit = { total_development = 100 }
-						add_treasury = -150
-					}
-					else = {
-						add_treasury = -50
-					}
+				if = {
+					limit = { total_development = 1000 }
+					add_treasury = -500
+				}
+				else_if = {
+					limit = { total_development = 500 }
+					add_treasury = -250
+				}
+				else_if = {
+					limit = { total_development = 100 }
+					add_treasury = -150
+				}
+				else = {
+					add_treasury = -50
+				}
+				gacha_aviwe_penalty_effect = yes
 			}
 			else = {
 				if = {
@@ -172,6 +185,11 @@ province_event = { #Merfolk agendas [lowered potential works]
 				else = {
 					add_treasury = -10
 				}
+				gacha_aviwe_effect = yes
+			}
+			if = {
+				limit = { has_country_flag = LegendAviwe }
+				add_adm_power = 25
 			}
 			merfolk_add_opinion_effect_large = yes
 		}
@@ -184,9 +202,19 @@ province_event = { #Merfolk agendas [lowered potential works]
 		if = {
 			limit = { owner = { NOT = { check_variable = { which = MerfolkLoweredPenatly value = 1 } } } }
 			add_local_autonomy = 50
+			if = {
+				limit = { owner = { has_country_flag = LegendAviwe } }
+				custom_tooltip = LegendAviwe_reward_tt
+				add_local_autonomy = -25
+			}
 		}
 		else = {
 			add_local_autonomy = 25
+			if = {
+				limit = { owner = { has_country_flag = LegendAviwe } }
+				custom_tooltip = LegendAviwe_reward_tt
+				add_local_autonomy = -12.5
+			}
 		}
 		owner = { merfolk_add_opinion_effect_large = yes }
 	}
@@ -202,11 +230,27 @@ province_event = { #Merfolk agendas [lowered potential works]
 					estate = all
 					share = 2
 				}
+				if = {
+					limit = { has_country_flag = LegendAviwe }
+					custom_tooltip = LegendAviwe_reward_tt
+					change_estate_land_share = {
+						estate = all
+						share = -1
+					}
+				}
 			}
 			else = {
 				change_estate_land_share = {
 					estate = all
 					share = 1
+				}
+				if = {
+					limit = { has_country_flag = LegendAviwe }
+					custom_tooltip = LegendAviwe_reward_tt
+					change_estate_land_share = {
+						estate = all
+						share = -0.5
+					}
 				}
 			}
 			merfolk_add_opinion_effect_large = yes
@@ -221,9 +265,19 @@ province_event = { #Merfolk agendas [lowered potential works]
 			if = {
 				limit = { NOT = { check_variable = { which = MerfolkLoweredPenatly value = 1 } } }
 				add_inflation = 1
+				if = {
+					limit = { has_country_flag = LegendAviwe }
+					custom_tooltip = LegendAviwe_reward_tt
+					add_inflation = -0.5
+				}
 			}
 			else = {
 				add_inflation = 0.5
+				if = {
+					limit = { has_country_flag = LegendAviwe }
+					custom_tooltip = LegendAviwe_reward_tt
+					add_inflation = -0.25
+				}
 			}
 			merfolk_add_opinion_effect_large = yes
 		}
@@ -253,9 +307,19 @@ province_event = { #Merfolk agendas [lowered potential works]
 			if = {
 				limit = { NOT = { check_variable = { which = MerfolkLoweredPenatly value = 1 } } }
 				add_prestige = -20
+				if = {
+					limit = { has_country_flag = LegendAviwe }
+					custom_tooltip = LegendAviwe_reward_tt
+					add_prestige = 10
+				}
 			}
 			else = {
 				add_prestige = -10
+				if = {
+					limit = { has_country_flag = LegendAviwe }
+					custom_tooltip = LegendAviwe_reward_tt
+					add_prestige = 5
+				}
 			}
 			merfolk_add_opinion_effect_large = yes
 		}
@@ -285,9 +349,19 @@ province_event = { #Merfolk agendas [lowered potential works]
 			if = {
 				limit = { NOT = { check_variable = { which = MerfolkLoweredPenatly value = 1 } } }
 				add_stability = -1
+				if = {
+					limit = { has_country_flag = LegendAviwe }
+					custom_tooltip = LegendAviwe_reward_tt
+					add_adm_power = 50
+				}
 			}
 			else = {
 				add_adm_power = -75
+				if = {
+					limit = { has_country_flag = LegendAviwe }
+					custom_tooltip = LegendAviwe_reward_tt
+					add_adm_power = 38
+				}
 			}
 			merfolk_add_opinion_effect_large = yes
 		}

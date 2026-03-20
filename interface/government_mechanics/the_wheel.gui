@@ -1,0 +1,17 @@
+guiTypes = {
+	#See Yezel Mora Misery for same concept
+	windowType = {
+		name = "maranakavi_button_spin_fake"
+		size = { x = 0 y = -300 }
+		moveable = 0
+
+		# Interaction button, graphics replaced from the interaction icon specification
+		guiButtonType = {
+			name = "government_interaction_button"
+			quadTextureSprite = "GFX_russian_ability_ADM"
+			position = { x = 0 y = -300 }
+			buttonFont = "vic_18"
+			clicksound = back_click
+		}
+	}
+}

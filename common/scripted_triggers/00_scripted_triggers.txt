@@ -2998,6 +2998,8 @@ is_not_free_merc_company = {
 		NOT = { mercenary_company = merc_wild_magic_casters }
 		NOT = { mercenary_company = merc_campurana_corintar }
 		NOT = { mercenary_company = merc_campurana_hotzaya }
+		NOT = { mercenary_company = merc_wardens_of_the_weak_mt }
+		NOT = { mercenary_company = merc_smallknights }
 	}
 }
 

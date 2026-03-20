@@ -31,6 +31,7 @@ tag_needs_north_aelantir = {
 		tag = Z19	#Broken Jaw
 		tag = Z88 	#vaengheim
 		tag = Z22	#Celmaldor
+		tag = L40	#Maranakavi
 		religion = the_jadd	#Jadd Empire
 		culture = sun_elf	#Pheonix Empire
 		
@@ -104,6 +105,7 @@ tag_needs_cannor = {
 		
 		#conquest
 		capital_scope = { superregion = forbidden_lands_superregion }
+		tag = L40	#Maranakavi
 		
 		#other
 		tag = Y86	#Azkare
@@ -152,6 +154,7 @@ tag_needs_bulwar = {
 		tag = A27	#Bluescales - Kobildzan
 		tag = A28	#Greenscales - Kobildzan
 		tag = A33	#Verne  
+		tag = L40	#Maranakavi
 		religion = shadow_pact #could form umbral covenant
 		
 		#other interactions
@@ -221,6 +224,7 @@ tag_needs_south_sarhal = {
 		tag = A05	#Reveria
 		tag = Z68   #Toarnaire
 		tag = Y15   #Beikdugang
+		tag = L40	#Maranakavi
 		religion = shadow_pact #could form umbral covenant
 	}
 }
@@ -254,6 +258,7 @@ tag_needs_east_sarhal = {
 		tag = A02	#Deranne
 		tag = Z68   #Toarnaire
 		tag = Y15   #Beikdugang
+		tag = L40	#Maranakavi
 		religion = shadow_pact #could form umbral covenant
 	}
 }

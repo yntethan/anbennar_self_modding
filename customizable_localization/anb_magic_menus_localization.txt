@@ -3281,6 +3281,12 @@ defined_text = {
 			has_country_flag = black_herd_project_lichdom_project
 		}
 	}
+	text = { #Maranakavi
+		localisation_key = gacha_project_1.name
+		trigger = {
+			has_country_flag = gacha_project_1_project
+		}
+	}
 	text = { localisation_key = unlocalised_project_error }
 }
 
@@ -3560,6 +3566,10 @@ defined_text = {
 		localisation_key = "[Root.getTraditionNameGroupBulwar]"
 		trigger = { has_custom_spell_list_of_group = { group = bulwar } }
 	}
+	text = {
+		localisation_key = "[Root.getTraditionNameGroupVyzemby]"
+		trigger = { has_custom_spell_list_of_group = { group = vyzemby } }
+	}
 }
 #New spell list names go in these ones
 #getTraditionNameGroup<Group>
@@ -3619,6 +3629,20 @@ defined_text = {
 	}
 }
 
+defined_text = {
+	name = getTraditionNameGroupVyzemby
+	random = no
+	text = {
+		localisation_key = magic_list_vyzemby_maranakavi
+		trigger = {
+			has_custom_spell_list_in_group = { group = vyzemby subgroup = maranakavi }
+		}
+	}
+	text = {
+		localisation_key = magic_list_vyzemby_default
+	}
+}
+
 #Spell names and descriptions
 #CustomSpellSlot1Name
 defined_text = {
@@ -3640,6 +3664,10 @@ defined_text = {
 		localisation_key = "[Root.getBulwarSlot1Name]"
 		trigger = { has_custom_spell_list_of_group = { group = bulwar } }
 	}
+    text = {
+        localisation_key = "[Root.getVyzembySlot1Name]"
+        trigger = { has_custom_spell_list_of_group = { group = vyzemby } }
+    }
 }
 #CustomSpellSlot2Name
 defined_text = {
@@ -3730,6 +3758,10 @@ defined_text = {
 		localisation_key = "[Root.getBulwarSlot1Subtitle]"
 		trigger = { has_custom_spell_list_of_group = { group = bulwar } }
 	}
+    text = {
+        localisation_key = "[Root.getVyzembySlot1Subtitle]"
+        trigger = { has_custom_spell_list_of_group = { group = vyzemby } }
+    }
 }
 #CustomSpellSlot2Subtitle
 defined_text = {
@@ -3820,6 +3852,10 @@ defined_text = {
 		localisation_key = "[Root.getBulwarSlot1Desc]"
 		trigger = { has_custom_spell_list_of_group = { group = bulwar } }
 	}
+    text = {
+        localisation_key = "[Root.getVyzembySlot1Desc]"
+        trigger = { has_custom_spell_list_of_group = { group = vyzemby } }
+    }
 }
 #CustomSpellSlot2Desc
 defined_text = {
@@ -4453,6 +4489,49 @@ defined_text = {
     text = { #Default option goes last
         localisation_key = magic_list_bulwar_spell_4_default_desc
         trigger = { has_any_custom_spell_list_in_group = { group = bulwar } }
+    }
+	text = { localisation_key = string_empty }
+}
+#Vyzemby
+defined_text = {
+    name = getVyzembySlot1Name
+    random = no
+	# text = { } #New entries go here
+    text = { #Maranakavi - Switch to slot 5 when Vyzemby spells happen
+        localisation_key = magic_list_vyzemby_spell_5_maranakavi
+        trigger = { has_custom_spell_list_in_group = { group = vyzemby subgroup = maranakavi } }
+    }
+    text = { #Default option goes last
+        localisation_key = magic_list_vyzemby_spell_1_default
+        trigger = { has_any_custom_spell_list_in_group = { group = vyzemby } }
+    }
+	text = { localisation_key = string_empty }
+}
+defined_text = {
+    name = getVyzembySlot1Subtitle
+    random = no
+	# text = { } #New entries go here
+    text = { #Maranakavi - Switch to slot 5 when Vyzemby spells happen
+        localisation_key = magic_list_vyzemby_spell_5_maranakavi_subtitle
+        trigger = { has_custom_spell_list_in_group = { group = vyzemby subgroup = maranakavi } }
+    }
+    text = { #Default option goes last
+        localisation_key = magic_list_vyzemby_spell_1_default_subtitle
+        trigger = { has_any_custom_spell_list_in_group = { group = vyzemby } }
+    }
+	text = { localisation_key = string_empty }
+}
+defined_text = {
+    name = getVyzembySlot1Desc
+    random = no
+	# text = { } #New entries go here
+    text = { #Maranakavi - Switch to slot 5 when Vyzemby spells happen
+        localisation_key = magic_list_vyzemby_spell_5_maranakavi_desc
+        trigger = { has_custom_spell_list_in_group = { group = vyzemby subgroup = maranakavi } }
+    }
+    text = { #Default option goes last
+        localisation_key = magic_list_vyzemby_spell_1_default_desc
+        trigger = { has_any_custom_spell_list_in_group = { group = vyzemby } }
     }
 	text = { localisation_key = string_empty }
 }

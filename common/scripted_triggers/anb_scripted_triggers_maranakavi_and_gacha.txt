@@ -1,0 +1,172 @@
+# Awoooooooo!
+trade_node_sea_of_lel = {
+	province_id = 3084 
+}
+
+trade_node_clovesight = {
+	province_id = 3082
+}
+
+trade_node_trollsbay = {
+	province_id = 1519
+}
+
+trade_node_ruined_sea = {
+	province_id = 1527
+}
+
+trade_node_banished_isles = {
+	province_id = 1504
+}
+
+trade_node_divenhal_gate = {
+	province_id = 1259
+}
+
+trade_node_ironwood_coast = {
+	province_id = 1467
+}
+
+trade_node_sigilan = {
+	province_id = 1465
+}
+
+trade_node_anbenncost = {
+	province_id = 1270
+}
+
+in_nakavi = {
+	OR = {
+		has_government_attribute = heads_the_nakavi
+		has_government_attribute = part_of_the_nakavi
+	}
+}
+
+has_unlocked_gacha_region = { #province
+	if = {
+		limit = { superregion = fangaula_superregion }
+		owner = { has_country_modifier = unlocked_fangaula_gacha }
+	}
+	else_if = {
+		limit = { region = horashesh_region }
+		owner = { has_country_modifier = unlocked_horashesh_gacha }
+	}
+	else_if = {
+		limit = { superregion = taneyas_superregion }
+		owner = { has_country_modifier = unlocked_taneyas_gacha }
+	}
+	else_if = {
+		limit = { region = shadow_swamp_region }
+		owner = { has_country_modifier = unlocked_shadowswamp_gacha }
+	}
+	else_if = {
+		limit = { superregion = north_salahad_superregion }
+		owner = { has_country_modifier = unlocked_northsalahad_gacha }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				region = denibari_region
+				region = yetefesefi_region
+				region = telekenid_region
+				region = dreksaret_region
+			}
+		}
+		owner = { has_country_modifier = unlocked_mengi_gacha }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				region = gol_region
+				region = khetapera_region
+			}
+		}
+		owner = { has_country_modifier = unlocked_uppersorrow_gacha }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				region = gazraak_region
+				region = far_salahad_region
+				region = far_bulwar_region
+			}
+		}
+		owner = { has_country_modifier = unlocked_eastsalahad_gacha }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				region = bulwar_proper_region
+				region = harpy_hills_region
+				region = bahar_region
+				region = ourdia_region
+			}
+		}
+		owner = { has_country_modifier = unlocked_bulwar_gacha }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				AND = {
+					superregion = escann_superregion
+					NOT = { region = ourdia_region }
+				}
+				region = forlorn_vale_region
+			}
+		}
+		owner = { has_country_modifier = unlocked_escann_gacha }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				superregion = djinnakah_superregion 
+				region = ishyamtumu_region
+				region = bamaliwuni_region
+			}
+		}
+		owner = { has_country_modifier = unlocked_djinnwarosa_gacha }
+	}
+	else_if = {
+		limit = {
+			AND = {
+				superregion = western_cannor_superregion
+				NOT = { region = dragon_coast_region }
+				NOT = { region = forlorn_vale_region }
+				NOT = { region = alenic_frontier_region }
+			}
+		}
+		owner = { has_country_modifier = unlocked_anbennar_gacha }
+	}
+}
+
+has_potential_gacha_region = { #just copy pasting from above
+	OR = {
+		superregion = fangaula_superregion
+		region = horashesh_region
+		superregion = taneyas_superregion
+		region = shadow_swamp_region
+		superregion = north_salahad_superregion
+		region = denibari_region
+		region = yetefesefi_region
+		region = telekenid_region
+		region = dreksaret_region
+		region = gol_region
+		region = khetapera_region
+		region = gazraak_region
+		region = far_salahad_region
+		region = far_bulwar_region
+		region = bulwar_proper_region
+		region = harpy_hills_region
+		region = bahar_region
+		region = ourdia_region
+		superregion = escann_superregion
+		superregion = djinnakah_superregion 
+		region = ishyamtumu_region
+		region = bamaliwuni_region
+		AND = {
+			superregion = western_cannor_superregion
+			NOT = { region = dragon_coast_region }
+			NOT = { region = alenic_frontier_region }
+		}
+	}
+}

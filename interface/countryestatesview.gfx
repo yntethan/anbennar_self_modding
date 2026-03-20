@@ -1725,4 +1725,5 @@ spriteTypes = {
 		name = "privilege_patrons_of_the_lodges"
 		texturefile = "gfx/interface/privileges/privilege_patrons_of_the_lodges.dds"
 	}
+
 }

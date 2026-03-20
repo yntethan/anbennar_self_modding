@@ -217,24 +217,36 @@ bal_ouord = {
 	}
 
 	can_use_modifiers_trigger = {
-		owner = {
-			OR = {
-				tag = U16 
-				accepted_culture = ourdi
-				accepted_culture = dostanorian
-				holds_castanor_legacy = yes
+		if = {
+			limit = { owner = { tag = L40 } }
+			has_province_modifier = L40_ananena_howls
+		}
+		else = {
+			owner = {
+				OR = {
+					tag = U16 
+					accepted_culture = ourdi
+					accepted_culture = dostanorian
+					holds_castanor_legacy = yes
+				}
 			}
 		}
 	}
 
 	can_upgrade_trigger = {
 		NOT = { has_province_modifier = ruined_castanorian_citadel }
-		owner = {
-			OR = {
-				tag = U16
-				accepted_culture = ourdi
-				accepted_culture = dostanorian
-				holds_castanor_legacy = yes
+		if = {
+			limit = { owner = { tag = L40 } }
+			has_province_modifier = L40_ananena_howls
+		}
+		else = {
+			owner = {
+				OR = {
+					tag = U16 
+					accepted_culture = ourdi
+					accepted_culture = dostanorian
+					holds_castanor_legacy = yes
+				}
 			}
 		}
 	}
@@ -4341,33 +4353,45 @@ derilde_s_gateway = {
 	}
 
 	can_upgrade_trigger = {
-		owner = {
-			OR = {
-				culture_group = lencori
-				culture_group = gerudian
-				tag = A19 #Portnamm
-				tag = A80 #Iochand
-				capital_scope = { region = lencenor_region }
-				capital_scope = { region = small_country_region }
-			}
+		if = {
+			limit = { owner = { tag = L40 } }
+			has_province_modifier = L40_ananena_howls
 		}
-		is_institution_enabled = new_world_i
-		province_has_center_of_trade_of_level = 2
+		else = {
+			owner = {
+				OR = {
+					culture_group = lencori
+					culture_group = gerudian
+					tag = A19 #Portnamm
+					tag = A80 #Iochand
+					capital_scope = { region = lencenor_region }
+					capital_scope = { region = small_country_region }
+				}
+			}
+			is_institution_enabled = new_world_i
+			province_has_center_of_trade_of_level = 2
+		}
 	}
 
 	can_use_modifiers_trigger = {
-		owner = {
-			OR = {
-				culture_group = lencori
-				culture_group = gerudian
-				tag = A19 #Portnamm
-				tag = A80 #Iochand
-				capital_scope = { region = lencenor_region }
-				capital_scope = { region = small_country_region }
-			}
+		if = {
+			limit = { owner = { tag = L40 } }
+			has_province_modifier = L40_ananena_howls
 		}
-		is_institution_enabled = new_world_i
-		province_has_center_of_trade_of_level = 2
+		else = {
+			owner = {
+				OR = {
+					culture_group = lencori
+					culture_group = gerudian
+					tag = A19 #Portnamm
+					tag = A80 #Iochand
+					capital_scope = { region = lencenor_region }
+					capital_scope = { region = small_country_region }
+				}
+			}
+			is_institution_enabled = new_world_i
+			province_has_center_of_trade_of_level = 2
+		}
 	}
 
 	keep_trigger = {

@@ -21508,7 +21508,6 @@ hyti_new_heir_effect = {
 	}
 }
 
-
 #Kimanis
 G61_add_wine_cults = {
 	add_permanent_province_modifier = { name = G61_wine_cult duration = 3650 } # 10y
@@ -21554,6 +21553,7 @@ S86_get_raided_lol = {
 		}
 	}
 }
+
 #Rijalsahil
 S88_move_buildings_effect = {
 	copy_building_to_target_province = { target = $target$ building = native_earthwork }

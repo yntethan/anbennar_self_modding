@@ -1,0 +1,65 @@
+the_wheel = {
+	alert_icon_gfx = GFX_alerticons
+	alert_icon_index = 82
+	available = {
+		has_reform = feeling_lucky
+	}
+
+	powers = {
+		
+	}
+	
+	interactions = {
+
+		maranakavi_button_spin = { #This is only here so you get the popup when it can be used. See Yezel Mora Misery for same concept
+			gui = maranakavi_button_spin_fake
+			icon = GFX_maranakavi_button_spin
+
+			trigger = {
+				if = {
+					limit = { has_country_flag = LegendYtraiActive }
+					treasury = 50
+					has_mana = { amount = 15 }
+				}
+				else_if = {
+					limit = { has_country_flag = L40_money_spinner_flag }
+					OR = {
+						AND = {
+							treasury = 5
+							has_mana = { amount = 1.5 }
+						}
+						check_variable = {
+							which = FreeSpins
+							value = 1
+						}
+					}
+				}
+				else = {
+					OR = {
+						AND = {
+							treasury = 10
+							has_mana = { amount = 3 }
+						}
+						check_variable = {
+							which = FreeSpins
+							value = 1
+						}
+					}
+				}
+				custom_trigger_tooltip = {
+					tooltip = has_active_legend_tt
+					NOT = { has_country_flag = gacha_cooldown }
+				}
+			}
+
+			effect = {
+				#zz_mission_content
+			}
+
+			ai_chance = {
+				factor = 0 #would be funny though
+			}
+		}
+
+	}
+}

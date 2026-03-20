@@ -131,6 +131,67 @@ the_nakazy = {
 	
 	potential = {
 		religion = nakavy_avo
+		NOT = { has_global_flag = LegendTvaraGlobal }
+	}
+	effect = {
+		if = {
+			limit = { any_owned_province = { has_nakavy_avo_shrine_trigger = { deity = the_nakazy } } }
+			add_ruler_modifier = { name = the_nakazy_shrine }
+			nakavy_avo_shrines_activate_owned_deity_shrine_effect = { deity = the_nakazy }
+		}
+
+		#Bibyobi
+		if = {
+			limit = { has_country_flag = S98_free_shrine }
+			hidden_effect = {
+				country_event = {
+					id = flavour_bibyobi.400
+					days = 1
+				}
+			}
+		}
+	}
+	removed_effect = {
+		if = {
+			limit = { has_country_flag = S98_free_shrine }
+			S98_remove_shrine_modifiers = yes
+		}
+		remove_country_modifier = the_nakazy_shrine
+		nakavy_avo_shrines_deactivate_owned_deity_shrine_effect = { deity = the_nakazy }
+	}
+	ai_will_do = {
+		factor = 1
+		modifier = {
+			factor = 2
+			personality = ai_capitalist
+		}
+		modifier = {
+			factor = 2
+			personality = ai_militarist
+		}
+		modifier = {
+			factor = 0.5
+			personality = ai_diplomat
+		}
+		modifier = {
+			factor = 1.5
+			owns = 5823
+		}
+		modifier = {
+			factor = 5
+			tag = L39 #Janannakazy
+		}
+	}
+	sprite = 83
+}
+
+the_nakazy_weakened = { #Tvara splits off
+	global_institution_spread = 0.15
+	diplomatic_reputation = 1.5
+	
+	potential = {
+		religion = nakavy_avo
+		has_global_flag = LegendTvaraGlobal
 	}
 	effect = {
 		if = {
@@ -734,4 +795,71 @@ nakinta = {
 		}
 	}
 	
+}
+
+#Maranakavi
+tvara = {
+	colonist_placement_chance = 0.15
+	mages_mana_regen_mult = 0.1
+	
+	potential = {
+		religion = nakavy_avo
+		has_global_flag = LegendTvaraGlobal
+	}
+	effect = {
+		if = {
+			limit = { any_owned_province = { has_nakavy_avo_shrine_trigger = { deity = tvara } } }
+			add_ruler_modifier = { name = tvara_shrine }
+			nakavy_avo_shrines_activate_owned_deity_shrine_effect = { deity = tvara }
+		}
+
+	}
+	removed_effect = {
+		remove_country_modifier = tvara_shrine
+		nakavy_avo_shrines_deactivate_owned_deity_shrine_effect = { deity = tvara }
+	}
+	ai_will_do = {
+		factor = 1
+	}
+	sprite = 228
+}
+
+mother_akasik_nakavy = {
+	unjustified_demands = -0.2
+	defensiveness = 0.1
+	
+	potential = {
+		religion = nakavy_avo
+		has_global_flag = MotherOfFortuneGlobal
+	}
+	effect = {
+		if = {
+			limit = { any_owned_province = { has_nakavy_avo_shrine_trigger = { deity = mother_akasik_nakavy } } }
+			add_ruler_modifier = { name = mother_akasik_nakavy_shrine }
+			nakavy_avo_shrines_activate_owned_deity_shrine_effect = { deity = mother_akasik_nakavy }
+		}
+
+	}
+	removed_effect = {
+		remove_country_modifier = mother_akasik_nakavy_shrine
+		nakavy_avo_shrines_deactivate_owned_deity_shrine_effect = { deity = mother_akasik_nakavy }
+	}
+	ai_will_do = {
+		factor = 1
+	}
+	sprite = 228
+}
+
+surael_nakavy = {
+	recover_army_morale_speed = 0.15
+	manpower_in_true_faith_provinces = 0.15
+
+	potential = {
+		religion = nakavy_avo
+		has_global_flag = TheRiftGlobal
+	}
+	ai_will_do = {
+		factor = 1
+	}
+	sprite = 228
 }

@@ -863,4 +863,102 @@ spriteTypes = {
 		loadType = "INGAME"
 		transparencecheck = yes
 	}
+
+	spriteType = {
+		name = "GFX_maranakavi_bg"
+		texturefile = "gfx/interface/government_mechanics/the_wheel/maranakavi_bg.dds"
+		loadType = "INGAME"
+		transparencecheck = yes
+	}
+
+	spriteType = {
+		name = "GFX_maranakavi_button_tvara"
+		texturefile = "gfx/interface/government_mechanics/the_wheel/maranakavi_button_tvara.dds"
+		loadType = "INGAME"
+		transparencecheck = yes
+	}
+
+	spriteType = {
+		name = "GFX_maranakavi_button_ytrai"
+		texturefile = "gfx/interface/government_mechanics/the_wheel/maranakavi_button_ytrai.dds"
+		loadType = "INGAME"
+		transparencecheck = yes
+	}
+
+	spriteType = {
+		name = "GFX_maranakavi_button_yuye"
+		texturefile = "gfx/interface/government_mechanics/the_wheel/maranakavi_button_yuye.dds"
+		loadType = "INGAME"
+		transparencecheck = yes
+	}
+
+	spriteType = {
+		name = "GFX_maranakavi_wheel_1"
+		texturefile = "gfx/interface/government_mechanics/the_wheel/maranakavi_wheel_1.dds"
+		loadType = "INGAME"
+		transparencecheck = yes
+	}
+
+	spriteType = {
+		name = "GFX_maranakavi_wheel_2"
+		texturefile = "gfx/interface/government_mechanics/the_wheel/maranakavi_wheel_2.dds"
+		loadType = "INGAME"
+		transparencecheck = yes
+	}
+
+	spriteType = {
+		name = "GFX_maranakavi_wheel_3"
+		texturefile = "gfx/interface/government_mechanics/the_wheel/maranakavi_wheel_3.dds"
+		loadType = "INGAME"
+		transparencecheck = yes
+	}
+
+	spriteType = {
+		name = "GFX_maranakavi_wheel_4"
+		texturefile = "gfx/interface/government_mechanics/the_wheel/maranakavi_wheel_4.dds"
+		loadType = "INGAME"
+		transparencecheck = yes
+	}
+
+	spriteType = {
+		name = "GFX_maranakavi_wheel_5"
+		texturefile = "gfx/interface/government_mechanics/the_wheel/maranakavi_wheel_5.dds"
+		loadType = "INGAME"
+		transparencecheck = yes
+	}
+
+	spriteType = {
+		name = "GFX_maranakavi_wheel_6"
+		texturefile = "gfx/interface/government_mechanics/the_wheel/maranakavi_wheel_6.dds"
+		loadType = "INGAME"
+		transparencecheck = yes
+	}
+
+	spriteType = {
+		name = "GFX_maranakavi_tvara"
+		texturefile = "gfx/interface/government_mechanics/the_wheel/maranakavi_tvara.dds"
+		loadType = "INGAME"
+		transparencecheck = yes
+	}
+
+	spriteType = {
+		name = "GFX_maranakavi_ytrai"
+		texturefile = "gfx/interface/government_mechanics/the_wheel/maranakavi_ytrai.dds"
+		loadType = "INGAME"
+		transparencecheck = yes
+	}
+
+	spriteType = {
+		name = "GFX_maranakavi_yuye"
+		texturefile = "gfx/interface/government_mechanics/the_wheel/maranakavi_yuye.dds"
+		loadType = "INGAME"
+		transparencecheck = yes
+	}
+
+	spriteType = {
+		name = "GFX_maranakavi_button_spin"
+		texturefile = "gfx/interface/government_mechanics/the_wheel/maranakavi_button_spin.dds"
+		loadType = "INGAME"
+		transparencecheck = yes
+	}
 }

@@ -879,6 +879,7 @@ country_decisions = {
 			NOT = { exists = S71 } #Fahvanosy doesn't exist
 			#NOT = { tag = L36 } #Lelanan
 			NOT = { tag = S72 } #Vyoronsi
+			NOT = { tag = L40 } #Maranakavi
 		}
 		provinces_to_highlight = {
 			region = fahvanosy_region
@@ -948,6 +949,7 @@ country_decisions = {
 			NOT = { exists = S72 } #Vyoronsi doesn't exist
 			NOT = { tag = L36 } #Lelanan
 			NOT = { tag = S71 } #Fahvanosy
+			NOT = { tag = L40 } #Maranakavi
 		}
 		provinces_to_highlight = {
 			province_group = halfling_ruins

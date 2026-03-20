@@ -166,6 +166,7 @@ has_unique_vyzemby_mt = {
 		tag = L37 #slowly will add more as time passes
 		tag = L53 #Tiboksamo
 		tag = S98 #Bibyobi
+		tag = L40 #Maranakavi
 	}
 }
 
@@ -243,6 +244,8 @@ has_any_inactive_nakavy_avo_shrine_in_province_trigger = {
 			has_province_modifier = elinao_shrine_province
 			has_province_modifier = begga2_shrine_province
 			has_province_modifier = nakinta_shrine_province
+			has_province_modifier = tvara_shrine_province
+			has_province_modifier = mother_akasik_nakavy_shrine_province
 		}
 	}
 }
@@ -264,6 +267,8 @@ has_any_active_nakavy_avo_shrine_in_province_trigger = {
 			has_province_modifier = elinao_shrine_province_active
 			has_province_modifier = begga2_shrine_province_active
 			has_province_modifier = nakinta_shrine_province_active
+			has_province_modifier = tvara_shrine_province_active
+			has_province_modifier = mother_akasik_nakavy_shrine_province_active
 		}
 	}
 }
@@ -384,11 +389,17 @@ fangaulan_pantehon_has_kunolo_active = {
 	}
 }
 sarhal_owner_can_use_eka_idulnazzar = {
-	owner = {
-		capital_scope = {
-			superregion = bulwar_superregion
+	if = {
+		limit = { owner = { tag = L40 } }
+		has_province_modifier = L40_ananena_howls
+	}
+	else = {
+		owner = {
+			capital_scope = {
+				superregion = bulwar_superregion
+			}
+			NOT = { has_country_modifier = monstrous_nation }
 		}
-		NOT = { has_country_modifier = monstrous_nation }
 	}
 }
 sarhal_owner_can_use_temple_ruby_bronze = {
