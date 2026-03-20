@@ -2423,18 +2423,24 @@ custom_button = {
 				has_country_flag = zerat_karassk_button 
 				NOT = { has_country_flag = zerat_karassks_control_unlocked } 
 			}
-			country_event = {
-				id = flavour_zerat.1001
+			add_years_of_income = -0.5
+			anzara_add_gov_power = { amount = 10 }
+			5898 = { #Karassk
+				light_ship = ROOT
+				light_ship = ROOT
+				light_ship = ROOT
+				light_ship = ROOT
+				light_ship = ROOT
 			}
 		}
 		else_if = {
 			limit = { has_country_flag = zerat_karassks_control_unlocked }
 			if = {
 				limit = { mission_completed = zerat_the_eternal_cities }
-				anzara_add_gov_power = { amount = -20 }
+				anzara_add_gov_power = { amount = -10 }
 			}
 			else = {
-				anzara_add_gov_power = { amount = -10 }
+				anzara_add_gov_power = { amount = -20 }
 			}
 			every_subject_country = { add_liberty_desire = 10 }
 			set_country_flag = zerat_karassk_anzara_tribute

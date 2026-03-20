@@ -530,6 +530,9 @@ zerat_2 = {
 			tooltip = {
 				set_estate_privilege = estate_nobles_court_of_zerat
 			}
+			karassk_tara_area = {
+				add_permanent_claim = ROOT
+			}
 		} 
 	}
 
@@ -665,9 +668,6 @@ zerat_2 = {
 					add_base_production = 1
 				}
 			}
-			karassk_tara_area = {
-				add_permanent_claim = ROOT
-			}
 		} 
 	}
 
@@ -676,7 +676,6 @@ zerat_2 = {
 		position = 7
 		required_missions = {
 			zerat_defending_taneyas
-			zerat_the_city_of_the_south
 		}
 		provinces_to_highlight = {  
 			OR = {
@@ -1345,10 +1344,10 @@ zerat_3 = {
 
 	zerat_the_city_of_the_south = {
 		icon = ned_dykes
-		position = 6
+		position = 5
 		required_missions = {
-			zerat_revive_our_lake
-			zerat_remove_the_riverclaws
+			zerat_assemble_the_court
+			zerat_end_the_pretender
 		}
 		provinces_to_highlight = {  
 			OR = {
@@ -1850,10 +1849,10 @@ zerat_4 = {
 
 	zerat_remove_the_riverclaws = {
 		icon = mission_sykar_riverclaw
-		position = 5
+		position = 6
 		required_missions = {
-			zerat_end_the_pretender
-			zerat_the_lands_reclaimed
+			zerat_the_city_of_the_south
+			zerat_prepare_our_vengeance
 		}
 		provinces_to_highlight = {  
 			OR = {
@@ -1927,7 +1926,7 @@ zerat_4 = {
 		icon = ned_dykes
 		position = 7
 		required_missions = {
-			zerat_the_city_of_the_south
+			zerat_remove_the_riverclaws
 			zerat_avenge_the_shadowfang_invasion
 		}
 		provinces_to_highlight = {  
@@ -2445,7 +2444,6 @@ zerat_5 = {
 		icon = ned_dykes
 		position = 6
 		required_missions = {
-			zerat_remove_the_riverclaws
 			zerat_prepare_our_vengeance
 		}
 		provinces_to_highlight = {

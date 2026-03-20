@@ -117,35 +117,35 @@ country_event = {
 	}
 }
 
-country_event = {
-	id = flavour_zerat.1001
-	title = flavour_zerat.1001.t
-	desc = flavour_zerat.1001.d
-	picture = DIPLOMACY_eventPicture
-
-	is_triggered_only = yes
-
-	trigger = {
-	}
-
-	option = {
-		name = flavour_zerat.1001.a
-		add_years_of_income = -0.5
-		anzara_add_gov_power = { amount = 10 }
-	}
-
-	option = {
-		name = flavour_zerat.1001.b
-		add_years_of_income = -0.5
-		5898 = { #Karassk
-			light_ship = ROOT
-			light_ship = ROOT
-			light_ship = ROOT
-			light_ship = ROOT
-			light_ship = ROOT
-		}
-	}
-}
+#country_event = {
+#	id = flavour_zerat.1001
+#	title = flavour_zerat.1001.t
+#	desc = flavour_zerat.1001.d
+#	picture = DIPLOMACY_eventPicture
+#
+#	is_triggered_only = yes
+#
+#	trigger = {
+#	}
+#
+#	option = {
+#		name = flavour_zerat.1001.a
+#		add_years_of_income = -0.5
+#		anzara_add_gov_power = { amount = 10 }
+#	}
+#
+#	option = {
+#		name = flavour_zerat.1001.b
+#		add_years_of_income = -0.5
+#		5898 = { #Karassk
+#			light_ship = ROOT
+#			light_ship = ROOT
+#			light_ship = ROOT
+#			light_ship = ROOT
+#			light_ship = ROOT
+#		}
+#	}
+#}
 
 country_event = { #The Inevitable Decline
 	id = flavour_zerat.1010
