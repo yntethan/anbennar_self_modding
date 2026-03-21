@@ -7633,6 +7633,20 @@ mechanim_automatory_additional_effects = {
 			add_base_tax = 1
 		}
 	}
+	if = {
+		limit = { owner = { has_estate_privilege = artifice_invention_memory_module } }
+		add_province_modifier = {
+			name = artifice_memory_module_modifier
+			duration = -1
+		}
+	}
+	if = {
+		limit = { owner = { has_estate_privilege = artifice_invention_behavioral_chip } }
+		add_province_modifier = {
+			name = artifice_behavioral_chip_modifier
+			duration = -1
+		}
+	}
 }
 artifice_unlock_random_part_head = {
 	hidden_effect = {

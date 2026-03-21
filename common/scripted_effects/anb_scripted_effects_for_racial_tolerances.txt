@@ -2659,20 +2659,6 @@ largest_decrease_of_mechanim_tolerance_effect = {
 
 add_mechanim_minority_size_effect = { #Please use this instead
 	generic_add_race_minority_size_effect = { race = mechanim } #Please dont use it solo
-	if = {
-		limit = { has_estate_privilege = artifice_invention_memory_module }
-		add_province_modifier = {
-			name = artifice_memory_module_modifier
-			duration = -1
-		}
-	}
-	if = {
-		limit = { has_estate_privilege = artifice_invention_behavioral_chip }
-		add_province_modifier = {
-			name = artifice_behavioral_chip_modifier
-			duration = -1
-		}
-	}
 }
 
 remove_mechanim_minority_size_effect = {

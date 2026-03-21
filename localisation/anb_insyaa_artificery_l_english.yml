@@ -41,7 +41,7 @@
 
  artifice_invention_memory_module: "Cultural Memory Module"
  artifice_invention_memory_module_desc: ""
- artifice_invention_memory_module.tt: "Every owned province with mechanim present gets '§YCultural Memory Module§!', giving the following effects:\nLocal Unrest: §Y-1§!\nLocal Autonomy: §G-0.05§!\n"
+ artifice_invention_memory_module.tt: "Every owned province with mechanim present gets '§YCultural Memory Module§!', giving the following effects:\nLocal Unrest: §Y-1§!\nLocal Autonomy: §G-0.05§!\nAdding §YCultural Memory Module§! to the old models can take up to §Y2§! years.\n"
  artifice_memory_module_modifier: "Cultural Memory Module"
 
  artifice_invention_fireproof_plating: "Fireproof Plating Artificer Auxiliaries"
@@ -57,7 +57,7 @@
 
  artifice_invention_behavioral_chip: "Mechanim Behavioral Chip"
  artifice_invention_behavioral_chip_desc: ""
- artifice_invention_behavioral_chip.tt: "§GDoes not use an Artificer invention slot.§!\n\nEvery owned province with mechanim present gets '§YMechanim Behavioral Chip§!', giving the following effects:\nLocal Goods Produced Modifier: §G+15.0%§!"
+ artifice_invention_behavioral_chip.tt: "§GDoes not use an Artificer invention slot.§!\n\nEvery owned province with mechanim present gets '§YMechanim Behavioral Chip§!', giving the following effects:\nLocal Goods Produced Modifier: §G+25.0%§!\nAdding §YMechanim Behavioral Chip§! to the old models can take up to §Y2§! years."
  artifice_invention_behavioral_chip2.tt: "\n§REvery Mechanim produced at Automatory will lower our tolerance of them.§!\n"
  artifice_behavioral_chip_modifier: "Mechanim Behavioral Chip"
 
@@ -147,7 +147,7 @@
  artifice_invention_mechanim_deconstructor_desc: ""
  artifice_invention_mechanim_deconstructor.tt: "§OMechanims will be slowly deconstructed.§!\n"
 
- artifice_switching_empty_tt: "§Ynone§!"
+ artifice_switching_empty_tt: "§YNone§!"
  #Mechanim Head
  artifice_head_switching_tt: "Has no ongoing §YHead§! population modification.\n   §g(Current ongoing modification: §Y[Root.head_switching_part]§!)§!"
 
