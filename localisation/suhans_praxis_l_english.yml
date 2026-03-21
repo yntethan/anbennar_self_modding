@@ -181,7 +181,7 @@
  bahra_brings_guns: "Bahra's Blackpowder"
  #war name
  VISVATMAYUDH:0 "Visvatmayudh"
- cb_bhara_crusade:0 "Great Holy War"
- cb_bhara_crusade_desc:0 "This world is blasphemous and corrupt; we must seek to cleanse this world of vice and sin!"
+ cb_bahra_crusade:0 "Great Holy War"
+ cb_bahra_crusade_desc:0 "This world is blasphemous and corrupt; we must seek to cleanse this world of vice and sin!"
  #tooltips
  paradigm_conversion_tt "All Suhan's Praxis countries will get the opportunity to adopt the Final Paradigm school"
