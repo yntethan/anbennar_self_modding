@@ -3940,3 +3940,9 @@ ameion_harbouring_the_traitor = {
 kharazartha_opinion = {
 	opinion = 50
 }
+
+
+bahra_connections = {
+	opinion = 100
+	yearly_decay = 3
+}

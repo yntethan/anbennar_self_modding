@@ -1205,13 +1205,17 @@ province_event = { #Final Paradigm Declaration
 	
 	trigger = {
 		NOT = {
-			has_country_flag = final_paradigm_heard
+			owner = {
+				has_country_flag = final_paradigm_heard
+			}
 		}
 	}
 	
 	immediate = {
 		hidden_effect = {
-			set_country_flag = final_paradigm_heard
+			owner = {
+				set_country_flag = final_paradigm_heard
+			}
 		}
 	}
 	
@@ -2259,6 +2263,7 @@ country_event = {
 	picture = SHWEDAGON_PAGON_eventPicture
 
 	is_triggered_only = yes
+	hidden = yes # TODO add loc and unhide
 
 	trigger = {
 		has_country_flag = bahra_employed
@@ -2293,7 +2298,7 @@ country_event = { #hidden setup event
 			set_global_flag = bahra_wandering
 			
 			4630 = {
-				country_event = {
+				province_event = {
 					id = suhans_praxis_events.38
 					days = 3200
 					random = 120
@@ -2381,7 +2386,7 @@ province_event = { #hidden setup event
 				}
 			}
 		}
-		else = {
+		else_if = {
 			limit = {
 				NOT = { exists = R62 }
 				NOT = { has_global_flag = paradigm_happened }
@@ -2399,3 +2404,113 @@ province_event = { #hidden setup event
 	}
 	
 }
+# country_event = { #Bahra Makes Cross-Regional Alliances in Yanshen # TODO commented out pending loc for .40
+# 	id = suhans_praxis_events.39
+# 	title = suhans_praxis_events.39.t
+# 	desc = suhans_praxis_events.39.d
+# 	picture = SHWEDAGON_PAGON_eventPicture # TODO pick a picture
+
+# 	is_triggered_only = yes
+
+# 	trigger = {
+# 		NOT = {
+# 			has_country_flag = bahra_employed
+# 		}
+# 		OR = {
+# 			religion = suhans_praxis
+# 			AND = {
+# 				religion = high_philosophy
+# 				karma = 75
+# 			}
+# 		}
+		
+# 		capital_scope = {
+# 			OR = {
+# 				region = lower_yanshen_region
+# 				region = north_yanshen_region
+# 				region = upper_yanshen_region
+# 			}
+# 		}
+# 	}
+
+# 	immediate = {
+# 		every_known_country = {
+# 			limit = {
+# 				OR = {
+# 					religion = suhans_praxis
+# 					religion = high_philosophy
+# 				}
+# 				NOT = { tag = ROOT }
+# 				total_development = event_target:suhan_connection
+# 			}
+# 			save_event_target_as = suhan_connection
+# 		}
+# 	}
+
+# 	option = {
+# 		name = suhans_praxis_events.39.a
+# 		trigger = {
+# 			has_saved_event_target = suhan_connection
+# 		}
+		
+# 		add_treasury = -25
+# 		event_target:suhan_connection = { # TODO tt/event insight
+# 			country_event = {
+# 				id = suhans_praxis_events.40
+# 				days = 1095
+# 			}
+# 		}
+# 	}
+
+# 	option = {
+# 		name = suhans_praxis_events.39.b
+
+# 		add_dip_power = 50
+# 		add_manpower = 5
+# 	}
+
+# 	option = {
+# 		name = suhans_praxis_events.39.b
+
+# 		add_country_modifier = {
+# 			name = bahra_brings_guns
+# 			duration = 3650
+# 		}
+# 	}
+# }
+
+# country_event = { # dimplomatic outreach
+# 	id = suhans_praxis_events.40
+# 	title = suhans_praxis_events.40.t
+# 	desc = suhans_praxis_events.40.d
+# 	picture = SHWEDAGON_PAGON_eventPicture
+	
+# 	is_triggered_only = yes
+	
+	
+# 	option = {
+# 		name = suhans_praxis_events.40.a
+
+# 		add_opinion = {
+# 			who = PREV
+# 			modifier = bahra_connections
+# 		}
+# 		set_ai_attitude = {
+# 			attitude = attitude_friendly
+# 			who = PREV
+# 		}
+
+# 		ai_chance = {
+# 			factor = 100
+# 		}
+# 	}
+# 	option = {
+# 		name = suhans_praxis_events.40.b
+
+# 		add_dip_power = -10
+
+# 		ai_chance = {
+# 			factor = 0
+# 		}
+# 	}
+# }
