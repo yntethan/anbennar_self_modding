@@ -123,7 +123,7 @@ cb_yuanszi_crusade = {
 }
 
 #Suhans Praxis Final Paradigm
-cb_bhara_crusade = {
+cb_bahra_crusade = {
 	valid_for_subject = no
 	holy_war = yes #Anbennar
 	is_triggered_only = yes
