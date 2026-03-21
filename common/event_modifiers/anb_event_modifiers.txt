@@ -3407,6 +3407,10 @@ bahra_military_aid = {
 	province_warscore_cost = -0.05
 }
 
+bahra_brings_guns = {
+	fire_damage = 0.1
+}
+
 bahra_tolerance = {
 	tolerance_own = 1
 }

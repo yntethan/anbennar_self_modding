@@ -53,10 +53,10 @@
  suhans_praxis_events.14.d:0 "Bitoku fell to his knees, jaw quivering as he looked upon the scene he had found. Nearly 40 arrows pierced Bahra’s body. More sank into the ground around him. Cracked upon the rocks, or sank into the silt and soil. Bahra had only been gone a moment, his blood leaked into the serene spring where he had sat to meditate. The Hobgoblins had been waiting for him.\n\nSoon Bahra’s body was being carried back to camp, to inform the faithful. But Bitoku, already informed, could not go with him. He felt lost… guideless. Without Suhan, and now without Bahra, he felt like there was nothing for him to do. All the years gone by, losing their meaning in just a moment.\n\nStaring at the water’s edge, unmoving, Bitoku finally let the tears wash over him as he mourned his friend, his teacher, his brother. As Bahra’s blood entered the flow of the river, and washed on, Bitoku caught a flash of white out of the corner of his eye. Snatching the small paper before it was lost to the current, Bitoku opened it hurriedly.\n\n“I believe they’ve found me, worry not, keep the faith, you will all survive.”\n\nBitoku shook his head and let the softest smile come over him. Even in death, Bahra was prepared. The fight hasn’t ended, the war against the primordial darkness remains. The banner may burn, the guru may die, but the Praxis shall never end."
  suhans_praxis_events.14.a:0 "In Bahra’s memory, we fight eternally."
 
- suhans_praxis_events.15.t:0 "Convert to the Final Paradigm?"
- suhans_praxis_events.15.d:0 ""
- suhans_praxis_events.15.a:0 "All must defend the Long Path from the darkness, it is our sworn duty."
- suhans_praxis_events.15.b:0 "We reject Bahra’s Doctrine!"
+ suhans_praxis_events.15.t:0 "A new Outlook on the Long Path"
+ suhans_praxis_events.15.d:0 "Though in retrospect a break in the faith's unity was probably inevitable, the theological dispute that has lately been the focus of debates within our faith has caught many of our fellow wanderers along the Long Path off guard.\n\nUntil now, the followers of Suhan’s Praxis have been united within a school of thought called Synthetic Truth, named after Suhan’s vision of molding the best of what the traditional schools of High Philosophy had to offer into a new, superior way of thinking. In this philosophical approach, insights and theological wisdom from the time before Suhan remain an entirely valid source of guidance, equal to Suhan’s proclamations, during one’s journey along the Long Path to Purtara, as long as they are interpreted through the lens of Suhan’s teachings. \n\n\nYet one of Suhan’s disciples, Bahra of the Clenched Paw, has recently founded a new school of thought called the Final Paradigm. At its core, it proclaims the primacy of Suhan’s work, which they conceptualize as the ultimate philosophical paradigm, over the musings of all others who came before him. In this more strict approach to the Praxis, it only becomes acceptable to rely on other sources of wisdom if Suhan’s writings and those of his disciples should fail to provide the answers one seeks.\n\nWe are now faced with the question which of these two schools of thought should guide our realm and its inhabitants."
+ suhans_praxis_events.15.a:0 "The Final Paradigm will protect the purity of the Praxis!"
+ suhans_praxis_events.15.b:0 "The Synthetic Truth will continue to guide us along the Long Path!"
 
  suhans_praxis_events.16.t:0 "Rise To the Call"
  suhans_praxis_events.16.desc:0 "Bahra of the Clenched Paw arrived in our court today, bearing with him both the words of his strain of the Praxis, the Final Paradigm, as well as a militant army of followers. Thankfully, Bahra is not here to make war with [Root.Monarch.GetName], but to make [Root.Monarch.GetHerHim] an offer.\n\nIn Bahra’s seemingly endless war against the Command, he has decided our realm is a prime candidate to assist him in his holy war, as we lie on the frontlines of the Command’s endless ambitions for conquest.\n\nFor such a renowned follower of the great teacher Suhan, there is truly no rejection, as Bahra’s mere presence gives us both a reason to wage war, and an army to do it with. Should we strike against the Chimera, Bahra will join us."
@@ -148,10 +148,20 @@
  suhans_praxis_events.34.d:0 "hidden event"
  suhans_praxis_events.34.a:0 "Ok"
  
- suhans_praxis_events.36.t: "Bahra Join the Fight!"
- suhans_praxis_events.36.desc: " "
+ suhans_praxis_events.36.t: "Bahra Join the Fight!" 
+ suhans_praxis_events.36.desc: " " # TODO add loc and unhide
  suhans_praxis_events.36.a: "Neat"
 
+#  suhans_praxis_events.39.t: "The Long Path to Yanshen" # TODO commented out while .40 has no loc
+#  suhans_praxis_events.39.desc: "A strange messenger arrived in our court yesterday bearing a letter, a representative of one of the followers of the Guru Suhan, the founder of the great Praxis that has torn through Rahen in recent decades.\n\nThe follower in question seems to be Bahra of the Clenched Paw, one of Suhan’s most devoted disciples and a roaming warrior of repute who has dedicated his life to war against the Great Command, and has delivered upon them numerous defeats in contests of steel and roaring black powder. \n\nWhile Bahra’s letter is full of religious dogma and veneration of the Praxis, there is a keen diplomatic wit within his writing, and the letter itself makes clear his desires. Above all else, the Chimera must die. Since his war against the Command began, Bahra’s network of guerillas and warrior-mystics has slowly grown, and while his power base lies in Rahen, Bahra has offered us assistance in our own efforts to resist hobgoblin aggression."
+#  suhans_praxis_events.39.a: "Let us send an emissary, we require allies for the coming onslaught."
+#  suhans_praxis_events.39.b: "Many in our lands are stirred by his words, many shall join his cause."
+#  suhans_praxis_events.39.c: "Did he mention black powder? That could be quite helpful…"
+
+#  suhans_praxis_events.40.t: "Bahra Makes Cross-Regional Alliances in Yanshen" 
+#  suhans_praxis_events.40.desc: " "
+#  suhans_praxis_events.40.a: "Gladly"
+#  suhans_praxis_events.40.a: "No"
  
  
  #modifiers
@@ -168,6 +178,7 @@
  debated_nature7:0 "Nature Debated"
  bahra_military_aid:0 "Military Aid"
  bahra_got_casus_vs_command:0 "Kobold clerk is looking at you"
+ bahra_brings_guns: "Bahra's Blackpowder"
  #war name
  VISVATMAYUDH:0 "Visvatmayudh"
  cb_bhara_crusade:0 "Great Holy War"
