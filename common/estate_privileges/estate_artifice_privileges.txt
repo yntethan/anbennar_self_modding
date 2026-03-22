@@ -17331,38 +17331,44 @@ artifice_invention_behavioral_chip = {
 		custom_tooltip = artifice_invention_behavioral_chip.tt
 		custom_tooltip = artifice_invention_behavioral_chip2.tt
 		artifice_granted_10 = yes
-	}
-
-	on_granted_province = {
-		if = {
-			limit = { fast_has_pop_of_race = { race = mechanim } }
-			add_province_modifier = {
-				name = artifice_behavioral_chip_modifier
-				duration = -1
+		hidden_effect = {
+			every_owned_province = {
+				limit = {
+					fast_has_pop_of_race = { race = mechanim }
+				}
+				add_province_modifier = {
+					name = artifice_behavioral_chip_modifier
+					duration = -1
+				}
 			}
 		}
 	}
 
+	on_granted_province = {
+	}
+
 	on_revoked = {
 		artifice_remove_10 = yes
+		hidden_effect = {
+			every_owned_province = {
+				remove_province_modifier = artifice_behavioral_chip_modifier
+			}
+		}
 	}
 
 	on_revoked_province = {
-		if = {
-			limit = { has_province_modifier = artifice_behavioral_chip_modifier }
-			remove_province_modifier = artifice_behavioral_chip_modifier
-		}
 	}
 
 	on_invalid = {
 		artifice_remove_10 = yes
+		hidden_effect = {
+			every_owned_province = {
+				remove_province_modifier = artifice_behavioral_chip_modifier
+			}
+		}
 	}
 
 	on_invalid_province = {
-		if = {
-			limit = { has_province_modifier = artifice_behavioral_chip_modifier }
-			remove_province_modifier = artifice_behavioral_chip_modifier
-		}
 	}
 
 	penalties = { }

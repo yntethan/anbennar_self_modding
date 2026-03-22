@@ -7879,3 +7879,35 @@ artifice_unlock_random_part_all_30 = { #30% to get something
 		}
 	}
 }
+artifice_mechanim_inventions_scripted_effect = {
+	if = {
+		limit = { has_estate_privilege = artifice_invention_memory_module }
+		every_owned_province = {
+			if = {
+				limit = { fast_has_pop_of_race = { race = mechanim } }
+				add_province_modifier = {
+					name = artifice_memory_module_modifier
+					duration = -1
+				}
+			}
+			else = {
+				remove_province_modifier = artifice_memory_module_modifier
+			}
+		}
+	}
+	else_if = {
+		limit = { has_estate_privilege = artifice_invention_behavioral_chip }
+		every_owned_province = {
+			if = {
+				limit = { fast_has_pop_of_race = { race = mechanim } }
+				add_province_modifier = {
+					name = artifice_behavioral_chip_modifier
+					duration = -1
+				}
+			}
+			else = {
+				remove_province_modifier = artifice_behavioral_chip_modifier
+			}
+		}
+	}
+}

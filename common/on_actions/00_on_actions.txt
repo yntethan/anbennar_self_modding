@@ -10317,6 +10317,7 @@ on_bi_yearly_pulse = {
 			}
 		}
 	}
+	artifice_mechanim_inventions_scripted_effect = yes
 }
 
 on_bi_yearly_pulse_2 = {
