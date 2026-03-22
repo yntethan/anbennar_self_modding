@@ -1839,13 +1839,6 @@ illusion_1_fear_and_loathing_effect = { #Fear and Loathing
 				}
 				
 				illusion_1_fear_and_loathing_sub_effect = { caster_scope = PREV }
-				if = {
-					limit = { PREV = { has_estate_privilege = artifice_invention_sonic_amplifiers } }
-					capital_scope = { anti_tax_rebels = 6 }
-				}
-				else = {
-					capital_scope = { anti_tax_rebels = 1 }
-				}
 			}
 		}
 
@@ -1873,6 +1866,11 @@ illusion_1_fear_and_loathing_sub_effect = { #Fear and Loathing sub-effect that s
 		capital_scope = { kimanis_wine_cultists = 1 }
 	}
 	else = { capital_scope = { anti_tax_rebels = 1 } }
+
+	if = {
+		limit = { PREV = { has_estate_privilege = artifice_invention_sonic_amplifiers } }
+		capital_scope = { anti_tax_rebels = 5 }
+	}
 }
 illusion_1_bread_and_circuses_effect = { # Bread and Circuses
 	decrease_estate_witch_king_points = { size = medium }

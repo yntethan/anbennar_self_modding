@@ -121,7 +121,7 @@
  #Precursor
  artifice_invention_sonic_amplifiers: "Sonic Amplifers"
  artifice_invention_sonic_amplifiers_desc: ""
- artifice_invention_sonic_amplifiers.tt: "Amplifies offensive spells:\n§OFireball:  §!Increase the siege progress by additional §Y+1§!.\n§OManipulated Fortune:  §!Reduce movement speed of enemy armies in your country by §R-10%§!.\n§OFear and Loathing:  §!Hextuple number of Rebels spawn.\n§OMass Charm:  §!Morale of Armies §G+5%§! and Aggresive Expansion Impact §G-5%§! for 5 years."
+ artifice_invention_sonic_amplifiers.tt: "Amplifies offensive spells:\n§OFireball:  §!Increase the siege progress by additional §Y+1§!.\n§OManipulated Fortune:  §!Reduce movement speed of enemy armies in your country by §R-10%§!.\n§OFear and Loathing:  §!Hextuple base number of Rebels spawn.\n§OMass Charm:  §!Morale of Armies §G+5%§! and Aggresive Expansion Impact §G-5%§! for 5 years."
  mechanim_sonic_amplifiers_modifier_province: "Sonic Amplifers"
  mechanim_sonic_amplifiers_modifier_country: "Sonic Amplifers"
 
