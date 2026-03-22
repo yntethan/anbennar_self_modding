@@ -1742,11 +1742,22 @@ country_event = {
 					who = ROOT
 					casus_belli = cb_war_of_the_black_tower
 				}
-				define_general = {
+				define_ruler = {
+					name = "Elrac I"
+					dynasty = "Dustandar"
+					adm = 3
+					dip = 5
+					mil = 6
+					age = 35
+				}
+				define_ruler_to_general = {
 					fire = 6
 					shock = 6
 					manuever = 4
 					siege = 4
+				}
+				while = { limit = { NOT = { mil_tech = ROOT } }
+					add_mil_tech = 1
 				}
 				add_treasury = 5000
 				add_manpower = 100
