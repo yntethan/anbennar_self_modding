@@ -22193,9 +22193,23 @@ on_dependency_gained = {
 		}
 		FROM = {
 			if = {
+				limit = { is_colonial_nation = yes }
+				every_owned_province = {
+					limit = {
+						OR = {
+							superregion = ruin_proper_superregion
+							region = soruin_region
+							superregion = torn_gates_superregion
+						}
+						is_city = yes
+					}
+					province_event = { id = iochand.101 days = 1 }
+				}
+			}
+			if = {
 				limit = {
 					has_country_flag = A80_lords_of_the_ooberbay_flag
-					NOT = { is_subject_of_type = hezoggdoum }
+					NOT = { is_subject_of_type = aelantir_hezoggdoum }
 				}
 				country_event = { id = iochand.100 }
 			}
@@ -22208,7 +22222,12 @@ on_dependency_gained = {
 				add_government_reform = iochand_gnomish_monarchy
 			}
 			if = {
-				limit = { is_subject_of_type = hezoggdoum }
+				limit = {
+					OR = {
+						is_subject_of_type = hezoggdoum
+						is_subject_of_type = aelantir_hezoggdoum
+					}
+				}
 				if = {
 					limit = { NOT = { government = monarchy } }
 					change_government = monarchy
@@ -22922,6 +22941,7 @@ on_dependency_lost = {
 			FROM = {
 				OR = {
 					is_subject_of_type = hezoggdoum
+					is_subject_of_type = aelantir_hezoggdoum
 					is_subject_of_type = daccasded
 				}
 			}
@@ -28080,7 +28100,7 @@ on_colony_finished = { #ROOT - Province
 						has_country_flag = daccasded_not_portnamm
 					}
 					is_subject_of_type = hezoggdoum
-					is_colonial_nation_of = A80
+					is_subject_of_type = aelantir_hezoggdoum
 				}
 			}
 		}
