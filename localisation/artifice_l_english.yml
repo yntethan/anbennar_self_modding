@@ -1,4 +1,4 @@
-﻿l_english:
+l_english:
  artificer_points_upkeep_tt:0 "§YCurrent Artifice Upkeep:§! §O[Root.ArtificeUpkeep.GetValue]§!/§G[Root.MaxArtificePoints.GetValue]§!"
  artifice_press_decision_to_update_tt:0 "Press the Decision to Update the Tooltip"
  artificer_points_hover_over_me_tt:0 "§THover over to see current§! §YArtifice Capacity Upkeep!§!\n"
@@ -432,10 +432,10 @@
  society_invention_2_6_tt:0 ""
  society_invention_2_7_tt:0 ""
  
- society_invention_3_1_tt:0 "Crieless Crier Device\n\n§RActivating the invention will cost 200 crowns and 20 of each power point.§!"
- society_invention_3_2_tt:0 "The Bureaucratizer\n\n§RActivating the invention will cost 200 crowns and 20 of each power point.§!"
- society_invention_3_3_tt:0 "The Runethought Network\n\n§RActivating the invention will cost 200 crowns and 20 of each power point.§!"
- society_invention_3_4_tt:0 "Negotiation Nexus\n\n§RActivating the invention will cost 200 crowns and 20 of each power point.§!"
+ society_invention_3_1_tt:0 "Crierless Crier Device"
+ society_invention_3_2_tt:0 "The Bureaucratizer"
+ society_invention_3_3_tt:0 "The Runethought Network"
+ society_invention_3_4_tt:0 "Negotiation Nexus"
  society_invention_3_5_tt:0 ""
  society_invention_3_6_tt:0 ""
  society_invention_3_7_tt:0 ""
@@ -693,7 +693,7 @@
  artifice_research.3.s29:0 "Game of Khet"
  artifice_research.3.s30:0 "Soarwing Grafts"
  #Society Tier 3
- artifice_research.3.s31:0 "Crieless Crier Device"
+ artifice_research.3.s31:0 "Crierless Crier Device"
  artifice_research.3.s32:0 "The Bureaucratizer"
  artifice_research.3.s33:0 "Divedancer Speedboat"
  artifice_research.3.s34:0 "The Runethought Network"
