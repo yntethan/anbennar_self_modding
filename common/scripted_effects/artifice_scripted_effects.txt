@@ -4800,6 +4800,7 @@ artifice_research_select_innovation_options_effect = {
 							has_country_flag = artifice_researching_society
 						}
 					}
+					has_country_flag = unlocked_artifice_invention_reverse_mechanim #You cant have industrial automatories without inventing them
 					OR = {
 						AND = {
 							capital_scope = {

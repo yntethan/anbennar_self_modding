@@ -15654,6 +15654,17 @@ on_province_owner_change_effect = {
 			}
 		}
 	}
+	if = {
+		limit = { has_building = automatory }
+		if = {
+			limit = { FROM = { has_country_modifier = mechanim_administration NOT = { automatory = 10 } } }
+			remove_automatory_mechanim_effect = yes
+		}
+		if = {
+			limit = { owner = { has_country_modifier = mechanim_administration NOT = { has_country_modifier = mechanim_automatory_modifier_10 } } }
+			automatory_mechanim_effect = yes
+		}		
+	}
 }
 
 on_primary_culture_changed_effect = {

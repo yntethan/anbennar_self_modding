@@ -5137,6 +5137,10 @@ automatory = {
 						id = insyaa_flavour.50
 					}
 				}
+				if = {
+					limit = { has_country_modifier = mechanim_administration NOT = { has_country_modifier = mechanim_automatory_modifier_10 } }
+					automatory_mechanim_effect = yes
+				}
 			}
 		}
 		if = {

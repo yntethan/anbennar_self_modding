@@ -716,7 +716,7 @@
  artifice_research.3.y1:0 "Drill Shells" #Allclan
  artifice_research.3.y2:0 "Super Boots" #Allclan
  #Insyaa
- artifice_research.3.insyaa.tt:0 "Was discovered in Insyaa more than 15 years ago."
+ artifice_research.3.insyaa.tt:0 "Was discovered in §YInsyaa!§ more than §Y15!§ years ago."
  #Nothing left to research
  artifice_research.3.x:0 "Nothing left to research!"
  artifice_research.final:0 "If you see this something went wrong let me know"
@@ -778,7 +778,7 @@
  cultural_tab_menu:0 "Cultural"
  unique_tab_menu:0 "Unique"
  insyaa_tab_before_fall_menu:0 "??????"
- artificery_insyaa_tab_secrets_tt:0 "What secrets can the world hold?"
+ artificery_insyaa_tab_secrets_tt:0 "What secrets does the world hold?"
  insyaa_tab_menu:0 "[Root.insyaa_tab_menu_custom_loc]"
  insyaa_tab_menu_base:0 "Insyaa"
  workshop_tab_menu:0 "Workshop"

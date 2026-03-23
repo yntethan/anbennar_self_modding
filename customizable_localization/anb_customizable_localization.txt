@@ -4023,9 +4023,6 @@ defined_text = {
 			has_country_modifier = mechanim_administration
 		}
 	}
-	text = {
-		localisation_key = artifice_automatory_mechanim.b
-	}
 }
 
 defined_text = {

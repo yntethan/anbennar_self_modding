@@ -5,9 +5,8 @@
  ###########################
  
  building_automatory: "Mechanim Automatory"
- building_automatory_desc: "§TThis building will spread §YMechanim§! from this province and other provinces with §YMechanim§! present§!.[artifice_automatory_mechanim]"
- artifice_automatory_mechanim.a: "\n§TOwning at least §Y1§! Mechanim Automatory will give us a §YColonist§!.\nEach successive Mechanim Automatory will grant you §G+15§! Global Settler Growth, up to a cap of §G+150§!.§!\n"
- artifice_automatory_mechanim.b: ""
+ building_automatory_desc: "§TIf the province with this building has at least §Y15§! development, new §YMechanim§! will be spread from this province or adjacent provinces with existing §YMechanim§!. Each new §YMechanim§! minority created will cost §R1§! development§!.[artifice_automatory_mechanim]"
+ artifice_automatory_mechanim.a: "\n§TOwning at least §Y1§! Mechanim Automatory will grant §Y1§! colonist and §G+15§! Global Settler Growth.\nEach additional Mechanim Automatory will grant §G+15§! Global Settler Growth, up to a maximum of §G+150§!.§!\n"
  automatory_trigger_tt: "One of the following must be true:\n   Has invention active: §YReverse-Engineered Mechanim§!.\n   Has invention active: §YIndustrialised Automatories§!.\n   Is settled Mechanim Tribe."
 
  #Organization
@@ -33,11 +32,11 @@
  #Mechanim
  artifice_invention_reverse_mechanim: "Reverse-Engineered Mechanim"
  artifice_invention_reverse_mechanim_desc: ""
- artifice_invention_reverse_mechanim.tt: "Gain the ability to build the Manufactory §YMechanim Automatory§!.\nAutomatories will spread §YMechanim Minorities§! in provinces you own every §Y10§! years, §Rdepleting the development§! of the province the building is based in. The amount of mechanim spread will increase every §Y15§! development, to a maximum of §Y15§! mechanim spreads per Mechanim Automatory.\n"
+ artifice_invention_reverse_mechanim.tt: "Gain the ability to build the Manufactory §YMechanim Automatory§!.\nAutomatories will spread §YMechanim Minorities§! in provinces you own every §Y10§! years, §Rdepleting the development§! of the province the building is based in.\n"
 
  artifice_invention_industrial_automatories: "Industrialised Automatories"
  artifice_invention_industrial_automatories_desc: ""
- artifice_invention_industrial_automatories.tt: "Gain the ability to build the Manufactory §YMechanim Automatory§!.\nAutomatories will spread §YMechanim Minorities§! in provinces you own every §Y5§! years, §Rdepleting the development§! of the province the building is based in. The amount of mechanim spread will increase every §Y15§! development, to a maximum of §Y15§! mechanim spreads per Mechanim Automatory.\n"
+ artifice_invention_industrial_automatories.tt: "Gain the ability to build the Manufactory §YMechanim Automatory§!.\nAutomatories will spread §YMechanim Minorities§! in provinces you own every §Y5§! years, §Rdepleting the development§! of the province the building is based in.\n"
 
  artifice_invention_memory_module: "Cultural Memory Module"
  artifice_invention_memory_module_desc: ""
@@ -102,7 +101,7 @@
 
  artifice_invention_tgs_farmland: "Titanoflora Gene Sequenced Farmland"
  artifice_invention_tgs_farmland_desc: ""
- artifice_invention_tgs_farmland.tt: "Every owned province producing §YGrain§!, §YWine§!, §YSpices§!, §YTea§!, §YCoffe§!, §YCocoa§!, §YCotton§!, §YSugar§!, §YTobacco§!, §YCloves§!, §YIncense§!, §YTropical Wood§!, §YFungi§! or §YSerpentbloom§! gets '§YTitanoflora Gene Sequenced Farmland§!', giving the following effects:\nLocal Goods Produced Modifier §G+15%§!\nBonus is doubled in provinces with §YManufactory§!."
+ artifice_invention_tgs_farmland.tt: "Every owned province producing §YGrain§!, §YWine§!, §YSpices§!, §YTea§!, §YCoffee§!, §YCocoa§!, §YCotton§!, §YSugar§!, §YTobacco§!, §YCloves§!, §YIncense§!, §YTropical Wood§!, §YFungi§! or §YSerpentbloom§! gets '§YTitanoflora Gene Sequenced Farmland§!', giving the following effects:\nLocal Goods Produced Modifier §G+15%§!\nBonus is doubled in provinces with §YManufactory§!."
  artifice_tgs_farmland_modifier: "Titanoflora Gene Sequenced Farmland"
  artifice_tgs_farmland2_modifier: "Titanoflora Gene Sequenced Farmland"
 
@@ -121,7 +120,7 @@
  #Precursor
  artifice_invention_sonic_amplifiers: "Sonic Amplifers"
  artifice_invention_sonic_amplifiers_desc: ""
- artifice_invention_sonic_amplifiers.tt: "Amplifies offensive spells:\n§OFireball:  §!Increase the siege progress by additional §Y+1§!.\n§OManipulated Fortune:  §!Reduce movement speed of enemy armies in your country by §R-10%§!.\n§OFear and Loathing:  §!Hextuple base number of Rebels spawn.\n§OMass Charm:  §!Morale of Armies §G+5%§! and Aggresive Expansion Impact §G-5%§! for 5 years."
+ artifice_invention_sonic_amplifiers.tt: "Amplifies offensive spells:\n§OFireball:  §!Increase the siege progress by additional §Y+1§!.\n§OManipulated Fortune:  §!Reduce §YMovement Speed§! of enemy armies in your country by §R-10%§!.\n§OFear and Loathing:  §!Double base number of §YRebels§! spawned.\n§OMass Charm:  §!Morale of Armies §G+5%§! and Aggressive Expansion Impact §G-5%§! for §Y5§! years."
  mechanim_sonic_amplifiers_modifier_province: "Sonic Amplifers"
  mechanim_sonic_amplifiers_modifier_country: "Sonic Amplifers"
 
@@ -236,7 +235,7 @@
 
  artifice_invention_mech_terrain_specialization: "Hinui Terrain Specialized Equipment"
  artifice_invention_mech_terrain_specialization_desc: ""
- artifice_invention_mech_terrain_specialization.tt: "We will have §G+1§! attack bonus in provinces that have the same terrain as our capital, on condition that our capital is located in Titanoflora."
+ artifice_invention_mech_terrain_specialization.tt: "Gain §G+1§! attack bonus in provinces with our capital terrain, while our capital terrain is in Titanoflora."
  artifice_terrain_specialization_modifier: "Hinui Terrain Specialized Equipment"
 
  artifice_invention_mech_lava_cell: "Lava Containment Cell"
@@ -250,12 +249,6 @@
  artifice_invention_mech_pillar_scouts.tt: "§RFor now it has no effect§!"
 
  #Tooltips
- artifice_has_any_other_mechanim_invention.tt: "Has any other Mechanim invention active"
- artifice_has_any_other_gene_magic_invention.tt: "Has any other Gene Magic invention active"
- artifice_has_any_other_precursor_tech_invention.tt: "Has any other Precursor Tech invention active"
- artifice_has_any_other_mech_cultural_invention.tt: "Has any other Cultural invention active"
- artifice_has_any_other_mech_religious_invention.tt: "Has any other Religious invention active"
- artifice_has_any_other_mech_military_invention.tt: "Has any other Military invention active"
  mechanim_advancement_scripted_effect_level1.tt: "Gain access to changing body parts in Mechanim Arms Menu"
  mechanim_advancement_scripted_effect_level2.tt: "Gain access to changing body parts in Mechanim Legs Menu"
  mechanim_advancement_scripted_effect_level3.tt: "Gain access to changing body parts in Mechanim Torso Menu"

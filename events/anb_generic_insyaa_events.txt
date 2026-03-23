@@ -2023,22 +2023,10 @@ country_event = { #Automatory event
 	}
 
 	immediate = {
-		random_owned_province = {
-			limit = {
-				development = 25
-				NOT = { fast_has_pop_of_race = { race = mechanim } }
-			}
-			save_event_target_as = event_province
-		}
-		if = {
-			limit = {
-				NOT = {
-					has_saved_event_target = event_province
-				}
-			}
+		hidden_effect = {
 			random_owned_province = {
 				limit = {
-					development = 15
+					development = 25
 					NOT = { fast_has_pop_of_race = { race = mechanim } }
 				}
 				save_event_target_as = event_province
@@ -2051,9 +2039,23 @@ country_event = { #Automatory event
 				}
 				random_owned_province = {
 					limit = {
+						development = 15
 						NOT = { fast_has_pop_of_race = { race = mechanim } }
 					}
 					save_event_target_as = event_province
+				}
+				if = {
+					limit = {
+						NOT = {
+							has_saved_event_target = event_province
+						}
+					}
+					random_owned_province = {
+						limit = {
+							NOT = { fast_has_pop_of_race = { race = mechanim } }
+						}
+						save_event_target_as = event_province
+					}
 				}
 			}
 		}
@@ -2123,6 +2125,12 @@ country_event = { #Enlarged Crops too much
 	
 	is_triggered_only = yes
 
+	trigger = {
+		OR = {
+			has_estate_privilege = artifice_invention_tgs_farmland
+			has_estate_privilege = artifice_invention_crop_enlarge
+		}
+	}
 	
 	option = {
 		name = insyaa_flavour.52.a
@@ -2154,16 +2162,7 @@ country_event = { #Enlarged Crops too much
 			hidden_effect = {
 				every_owned_province = {
 					limit = {
-						trade_goods = grain
-						trade_goods = wine
-						trade_goods = fungi
-						trade_goods = serpentbloom
-						trade_goods = coffee
-						trade_goods = cocoa
-						trade_goods = tobacco
-						trade_goods = cloves
-						trade_goods = spices
-						trade_goods = sugar
+						province_with_arable_goods = yes
 					}
 					add_devastation = 25
 					owner = {
@@ -2184,6 +2183,12 @@ country_event = { # Chikens everywhere!
 	
 	is_triggered_only = yes
 
+	trigger = {
+		OR = {
+			has_estate_privilege = artifice_invention_tgs_livestock
+			has_estate_privilege = artifice_invention_animal_gene
+		}
+	}
 	
 	option = {
 		name = insyaa_flavour.53.a
@@ -2269,6 +2274,13 @@ country_event = { #Precursor Relics Discovered
 	picture = KOBOLD_HOARD_eventPicture
 	
 	is_triggered_only = yes
+
+	trigger = {
+		OR = {
+			has_estate_privilege = artifice_invention_steel_tracking
+			has_estate_privilege = artifice_invention_mech_steel_detector
+		}
+	}
 
 	immediate = {
 		hidden_effect = {

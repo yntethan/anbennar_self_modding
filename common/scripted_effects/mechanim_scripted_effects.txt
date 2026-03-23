@@ -11,7 +11,6 @@ mechanim_advancement_scripted_effect = {
 			}
 		}
 		set_country_flag = mechanim_doubled_dormancy
-		artifice_unlock_random_part_all_30 = yes
 	}
 	if = {
 		limit = {
@@ -27,7 +26,6 @@ mechanim_advancement_scripted_effect = {
 			}
 		}
 		set_country_flag = mechanim_free_permanent_damestear
-		artifice_unlock_random_part_all_30 = yes
 	}
 	if = {
 		limit = {
@@ -43,7 +41,6 @@ mechanim_advancement_scripted_effect = {
 			}
 		}
 		mission_reward_artifice_points_10 = yes
-		artifice_unlock_random_part_all_30 = yes
 	}
 	if = {
 		limit = {
@@ -59,7 +56,6 @@ mechanim_advancement_scripted_effect = {
 			}
 		}
 		set_country_flag = mechanim_free_feudalism
-		artifice_unlock_random_part_all_30 = yes
 	}
 	if = {
 		limit = {
@@ -1221,5 +1217,162 @@ manago_poku_choose_lesson_to_learn = {
 			}
 			set_country_flag = option_manago_poku_lesson_past
 		}
+	}
+}
+automatory_mechanim_effect = {
+	if = {
+		limit = { has_country_modifier = mechanim_automatory_modifier_09  }
+		add_country_modifier = {
+			name = mechanim_automatory_modifier_10
+			duration = -1
+		}
+		remove_country_modifier = mechanim_automatory_modifier_09
+	}
+	else_if = {
+		limit = { has_country_modifier = mechanim_automatory_modifier_08  }
+		add_country_modifier = {
+			name = mechanim_automatory_modifier_09
+			duration = -1
+		}
+		remove_country_modifier = mechanim_automatory_modifier_08
+	}
+	else_if = {
+		limit = { has_country_modifier = mechanim_automatory_modifier_07  }
+		add_country_modifier = {
+			name = mechanim_automatory_modifier_08
+			duration = -1
+		}
+		remove_country_modifier = mechanim_automatory_modifier_07
+	}
+	else_if = {
+		limit = { has_country_modifier = mechanim_automatory_modifier_06  }
+		add_country_modifier = {
+			name = mechanim_automatory_modifier_07
+			duration = -1
+		}
+		remove_country_modifier = mechanim_automatory_modifier_06
+	}
+	else_if = {
+		limit = { has_country_modifier = mechanim_automatory_modifier_05  }
+		add_country_modifier = {
+			name = mechanim_automatory_modifier_06
+			duration = -1
+		}
+		remove_country_modifier = mechanim_automatory_modifier_05
+	}
+	else_if = {
+		limit = { has_country_modifier = mechanim_automatory_modifier_04  }
+		add_country_modifier = {
+			name = mechanim_automatory_modifier_05
+			duration = -1
+		}
+		remove_country_modifier = mechanim_automatory_modifier_04
+	}
+	else_if = {
+		limit = { has_country_modifier = mechanim_automatory_modifier_03  }
+		add_country_modifier = {
+			name = mechanim_automatory_modifier_04
+			duration = -1
+		}
+		remove_country_modifier = mechanim_automatory_modifier_03
+	}
+	else_if = {
+		limit = { has_country_modifier = mechanim_automatory_modifier_02  }
+		add_country_modifier = {
+			name = mechanim_automatory_modifier_03
+			duration = -1
+		}
+		remove_country_modifier = mechanim_automatory_modifier_02
+	}
+	else_if = {
+		limit = { has_country_modifier = mechanim_automatory_modifier_01  }
+		add_country_modifier = {
+			name = mechanim_automatory_modifier_02
+			duration = -1
+		}
+		remove_country_modifier = mechanim_automatory_modifier_01
+	}
+	else = {
+		add_country_modifier = {
+			name = mechanim_automatory_modifier_01
+			duration = -1
+		}
+	}
+}
+remove_automatory_mechanim_effect = {
+	if = {
+		limit = { has_country_modifier = mechanim_automatory_modifier_10  }
+		add_country_modifier = {
+			name = mechanim_automatory_modifier_09
+			duration = -1
+		}
+		remove_country_modifier = mechanim_automatory_modifier_10
+	}
+	else_if = {
+		limit = { has_country_modifier = mechanim_automatory_modifier_09  }
+		add_country_modifier = {
+			name = mechanim_automatory_modifier_08
+			duration = -1
+		}
+		remove_country_modifier = mechanim_automatory_modifier_09
+	}
+	else_if = {
+		limit = { has_country_modifier = mechanim_automatory_modifier_08  }
+		add_country_modifier = {
+			name = mechanim_automatory_modifier_07
+			duration = -1
+		}
+		remove_country_modifier = mechanim_automatory_modifier_08
+	}
+	else_if = {
+		limit = { has_country_modifier = mechanim_automatory_modifier_07  }
+		add_country_modifier = {
+			name = mechanim_automatory_modifier_06
+			duration = -1
+		}
+		remove_country_modifier = mechanim_automatory_modifier_07
+	}
+	else_if = {
+		limit = { has_country_modifier = mechanim_automatory_modifier_06  }
+		add_country_modifier = {
+			name = mechanim_automatory_modifier_05
+			duration = -1
+		}
+		remove_country_modifier = mechanim_automatory_modifier_06
+	}
+	else_if = {
+		limit = { has_country_modifier = mechanim_automatory_modifier_05  }
+		add_country_modifier = {
+			name = mechanim_automatory_modifier_04
+			duration = -1
+		}
+		remove_country_modifier = mechanim_automatory_modifier_05
+	}
+	else_if = {
+		limit = { has_country_modifier = mechanim_automatory_modifier_04  }
+		add_country_modifier = {
+			name = mechanim_automatory_modifier_03
+			duration = -1
+		}
+		remove_country_modifier = mechanim_automatory_modifier_04
+	}
+	else_if = {
+		limit = { has_country_modifier = mechanim_automatory_modifier_03  }
+		add_country_modifier = {
+			name = mechanim_automatory_modifier_02
+			duration = -1
+		}
+		remove_country_modifier = mechanim_automatory_modifier_03
+	}
+	else_if = {
+		limit = { has_country_modifier = mechanim_automatory_modifier_02  }
+		add_country_modifier = {
+			name = mechanim_automatory_modifier_01
+			duration = -1
+		}
+		remove_country_modifier = mechanim_automatory_modifier_02
+	}
+	else = {
+		remove_country_modifier = mechanim_automatory_modifier_01
 	}
 }
