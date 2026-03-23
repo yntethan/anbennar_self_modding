@@ -1,9 +1,0 @@
-2088 = {
-    change_culture = cliff_gnome
-}
-2083 = {
-    change_culture = city_goblin
-}
-2078 = {
-    change_culture = bluescale_kobold
-}

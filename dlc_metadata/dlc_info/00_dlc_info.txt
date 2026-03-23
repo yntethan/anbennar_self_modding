@@ -2945,7 +2945,7 @@ dlcs = {
         icon = "GFX_dlc_button_missions"
     }
 
-    missions_G03 = { #Kooras
+    missions_G03 = { #Yamchiil
         name = "Mission Trees"
         id = 1416420
         category = missions
