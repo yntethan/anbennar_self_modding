@@ -217,7 +217,6 @@
  kooras_settling_buff_tt:0 "From now on, settling provinces of §YKooras§! culture will grant them '§YReclaimed City§!' for §Y50§! years:\nLocal Development Cost: §G-10%§!\nLocal Tax Modifier: §G+10%§!\nLocal Development Modifier: §G+10%§!"
  kooras_irrigation_extends_modifier_tt:0 "The duration of this modifier is extended by §Y1§! year per §YIrrigation§! building in your or your subject's land, up to §Y5§! years with 7 §YIrrigation§! buildings."
  kooras_t4_reform_tt:0 "Unlocks Tier 4 Government Reform '§YLaw of Change§!'."
- kooras_free_palisade_tt:0 "This modifier will disappear once we §Ysettle§!."
  kooras_the_water_arts_tt:0 "The duration of these modifiers is extended by §Y1§! year every time we add §Ydevelopment§! in the corresponding province, but will not grant §Yinstitution progress§! to any institution after the §YRenaissance§!."
  kooras_settle_across_the_waterworld_tt:0 "Unlocks '§YSettle Across the Waterworld§!' decision, which grants the ability to add far-away §Yisland§! provinces to your §Ytribal land§!."
  kooras_settle_across_the_waterworld_trigger_tt:0 "You need to have §Y4§! units on any uncolonized §Yisland§! province in the §YTorn Lands§!, §YRuin Proper§!, §YEordand§! or §YEffelai§! subcontinents that is not already part of your §Ytribal land§!."
@@ -249,6 +248,7 @@
  kooras_great_kyin_tt:0 "§YTli'yam Kyin§! and §YTsewee Kyin§! get '§YGreat Kyin§!' until the end of the game, giving the following effects:\nLocal Development Cost: §G-10.0%§!\nLocal Goods Produced Modifier: §G+10.0%§!\nLocal Tax Modifier: §G+20.0%§!\nLocal Manpower Modifier: §G+20.0%§!\n"
  kooras_federation_tt:0 "§YKooras§!, §YLeptone§! and §YKaiinpi§! will enact §YLeague of All Kooras§! Tier 3 Government Reform.\nGives the following effects:\n§YGovernment Mechanics:§!\nUnlocks the ability to change Government Rank.\nNo longer Migratory\nCan settle development into tribal land\nNo longer graze on land causing devastation\n\n§YReform Modifiers:§!\nReform Progress Growth: §G+20.0%§!\nTribal Development Growth: §G+0.20§!\n"
  kooras_barque_spawn_tt:0 "Spawn 4 §YLight Ships§!"
+ kooras_sister_cities_trigger_tt:0 "Either §YGommoport§!, §YMestikardu§! and §YZurzumexia§! are our §Ysubjects§! with less than §Y50§! liberty desire, they are our §Yallies§! with §Y200§! opinion and §Y65§! trust of us as well as a smaller army size, or they do not exist."
 
  #Estate Privileges
 

@@ -1,4 +1,4 @@
-#Designed by: Texan and Susurrus, coded and written by: Pivert08
+#Designed by: Texan and Susurrus, coded by: Pivert08, written by: Eskadelade and Pivert08
 
 kooras_1 = {
 	slot = 1
@@ -302,6 +302,12 @@ kooras_2 = {
 					}
 				}
 				every_neighbor_province = {
+					limit = {
+						NOT = {
+							tribal_land_of = G44
+							tribal_land_of = G03
+						}
+					}
 					change_tribal_land = ROOT
 				}
 				define_advisor = {
@@ -602,7 +608,7 @@ kooras_2 = {
 					}
 					trust = {
 						who = G43
-						value = 80
+						value = 65
 					}
 					treasury = 500
 				}
@@ -698,10 +704,6 @@ kooras_3 = {
 							who = ROOT
 							value = 150
 						}
-						trust = {
-							who = ROOT
-							value = 65
-						}
 					}
 					is_subject_of = ROOT
 				}
@@ -716,10 +718,6 @@ kooras_3 = {
 					has_opinion = {
 						who = ROOT
 						value = 150
-					}
-					trust = {
-						who = ROOT
-						value = 65
 					}
 				}
 				ROOT = {
@@ -800,7 +798,7 @@ kooras_3 = {
 					}
 					trust = {
 						who = ROOT
-						value = 80
+						value = 65
 					}
 				}
 			}
@@ -817,38 +815,8 @@ kooras_3 = {
 		}
 
 		effect = { 
-			if = {
-				limit = {
-					is_or_was_tag = {
-						tag = U29
-					}
-				}
-				set_country_flag = kooras_formed_federation_as_U29
-				country_event = {
-					id = kooras_events.10
-				}
-			}
-			else_if = {
-				limit = {
-					is_or_was_tag = {
-						tag = G44
-					}
-				}
-				set_country_flag = kooras_formed_federation_as_G44
-				country_event = {
-					id = kooras_events.10
-				}
-			}
-			else_if = {
-				limit = {
-					is_or_was_tag = {
-						tag = G03
-					}
-				}
-				set_country_flag = kooras_formed_federation_as_G03
-				country_event = {
-					id = kooras_events.10
-				}
+			country_event = {
+				id = kooras_events.10
 			}
 			add_country_modifier_for_age = {
 				name = kooras_integration_bonus
@@ -1099,54 +1067,57 @@ kooras_3 = {
 		position = 10
 		required_missions = {
 			kooras_the_arrival
-			kooras_the_torn_land
+			kooras_blood_to_afar
 		}
 
 		trigger = {
-			OR = {
-				all_known_country = {
-					OR = {
+			custom_trigger_tooltip = {
+				tooltip = kooras_sister_cities_trigger_tt
+				OR = {
+					all_known_country = {
+						OR = {
+							NOT = {
+								tag = H30
+								tag = H31
+								tag = H32
+							}
+							AND = {
+								NOT = {
+									liberty_desire = 50
+								}
+								is_subject_of = ROOT
+							}
+						}
+					}
+					all_known_country = {
+						OR = {
+							NOT = {
+								tag = H30
+								tag = H31
+								tag = H32
+							}
+							AND = {
+								alliance_with = ROOT
+								has_opinion = {
+	           	    	 			who = ROOT
+	          		      			value = 200
+              		  			}
+								trust = {
+									who = ROOT
+									value = 65
+								}
+								NOT = {
+									army_size = ROOT
+								}
+							}
+						}
+					}
+					all_known_country = {
 						NOT = {
 							tag = H30
 							tag = H31
 							tag = H32
 						}
-						AND = {
-							NOT = {
-								liberty_desire = 50
-							}
-							is_subject_of = ROOT
-						}
-					}
-				}
-				all_known_country = {
-					OR = {
-						NOT = {
-							tag = H30
-							tag = H31
-							tag = H32
-						}
-						AND = {
-							alliance_with = ROOT
-							has_opinion = {
-	               	 			who = ROOT
-	                			value = 200
-                			}
-							trust = {
-								who = G43
-								value = 80
-							}
-							NOT = {
-								army_size = ROOT
-							}
-						}
-					}
-				}
-				all_known_country = {
-					NOT = {
-						tag = H30
-						tag = H31
-						tag = H32
 					}
 				}
 			}
@@ -1204,8 +1175,8 @@ kooras_3 = {
 	                				value = 200
                 				}
 								trust = {
-									who = G43
-									value = 80
+									who = ROOT
+									value = 65
 								}
 								NOT = {
 									army_size = ROOT
@@ -1394,11 +1365,6 @@ kooras_4 = {
 				name = kooras_assembling_the_tribes
 				duration = 7300
 			}
-			add_country_modifier = {
-				name = kooras_free_palisade
-				duration = -1
-			}
-			custom_tooltip = kooras_free_palisade_tt
 			capital_scope = {
 				kill_units = {
 					who = owner
@@ -1493,65 +1459,38 @@ kooras_4 = {
 		}
 	}
 
-	kooras_the_torn_land = {
-		icon = mission_invade_island
+	kooras_blood_to_afar = {
+		icon = mission_sio_european_trade
 		position = 9
 		required_missions = {
 			kooras_the_water_arts
 		}
 
 		trigger = {
-			guardian_islands_area = {
-				type = all
-				OR = {
-					tribal_land_of = ROOT
-					owned_by = ROOT
+			any_known_country = {
+				capital_scope = {
+					superregion = eordand_superregion
 				}
+				has_opinion = {
+	                who = ROOT
+	                value = 80
+                }
 			}
-			guardian_islands_area = {
-				type = any
-				is_city = yes
-				development = 10
-			}
-			navy_size = 20
-			2158 = {
-				num_of_units_in_province = {
-					who = ROOT
-					amount = 4
+			any_known_country = {
+				capital_scope = {
+					superregion = kheionai_superregion
 				}
+				has_opinion = {
+	                who = ROOT
+	                value = 80
+                }
 			}
-			2157 = {
-				num_of_units_in_province = {
-					who = ROOT
-					amount = 4
-				}
-			}
-			2156 = {
-				num_of_units_in_province = {
-					who = ROOT
-					amount = 4
-				}
-			}
-			treasury = 75
-			dip = 75
-			adm = 75
 		}
 
 		effect = { 
-			2158 = {
-				change_tribal_land = ROOT
+			country_event = {
+				id = kooras_events.7
 			}
-			2157 = {
-				change_tribal_land = ROOT
-			}
-			2156 = {
-				change_tribal_land = ROOT
-			}
-			add_treasury = -75
-			add_dip_power = -75
-			add_adm_power = -75
-			set_country_flag = kooras_settle_across_the_waterworld_unlock
-			custom_tooltip = kooras_settle_across_the_waterworld_tt
 		}
 	}
 }
@@ -1607,38 +1546,65 @@ kooras_5 = {
 		}
 	}
 
-	kooras_blood_to_afar = {
-		icon = mission_sio_european_trade
+	kooras_the_torn_land = {
+		icon = mission_invade_island
 		position = 6
 		required_missions = {
 			kooras_across_the_waterworld
 		}
 
 		trigger = {
-			any_known_country = {
-				capital_scope = {
-					superregion = eordand_superregion
+			guardian_islands_area = {
+				type = all
+				OR = {
+					tribal_land_of = ROOT
+					owned_by = ROOT
 				}
-				has_opinion = {
-	                who = ROOT
-	                value = 80
-                }
 			}
-			any_known_country = {
-				capital_scope = {
-					superregion = kheionai_superregion
+			guardian_islands_area = {
+				type = any
+				is_city = yes
+				development = 10
+			}
+			navy_size = 20
+			2158 = {
+				num_of_units_in_province = {
+					who = ROOT
+					amount = 4
 				}
-				has_opinion = {
-	                who = ROOT
-	                value = 80
-                }
 			}
+			2157 = {
+				num_of_units_in_province = {
+					who = ROOT
+					amount = 4
+				}
+			}
+			2156 = {
+				num_of_units_in_province = {
+					who = ROOT
+					amount = 4
+				}
+			}
+			treasury = 75
+			dip = 75
+			adm = 75
 		}
 
 		effect = { 
-			country_event = {
-				id = kooras_events.7
+			2158 = {
+				change_tribal_land = ROOT
 			}
+			2157 = {
+				change_tribal_land = ROOT
+			}
+			2156 = {
+				change_tribal_land = ROOT
+			}
+			add_treasury = -75
+			add_dip_power = -75
+			add_adm_power = -75
+			set_country_flag = kooras_settle_across_the_waterworld_unlock
+			custom_tooltip = kooras_settle_across_the_waterworld_tt
 			if = {
 				limit = {
 					NOT = {
@@ -1666,7 +1632,7 @@ kooras_5 = {
 		position = 7
 		required_missions = {
 			kooras_proclaim_the_federation
-			kooras_blood_to_afar
+			kooras_the_torn_land
 		}
 
 		trigger = {

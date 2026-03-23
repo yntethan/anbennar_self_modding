@@ -985,7 +985,7 @@ law_of_change = {
 	}
 
 	modifiers = {
-		embracement_cost = -0.1
+		embracement_cost = -0.2
 	}
 	custom_attributes = {
 		kooras_native_building_conversion = yes

@@ -42078,6 +42078,7 @@ kooras_water_arts = {
 kooras_federation_member = {
 	tribal_development_growth = 0.2
 	reform_progress_growth = 0.2
+	liberty_desire = -25
 }
 kooras_favor_bonus = {
 	monthly_favor_modifier = 0.25
@@ -42092,7 +42093,7 @@ kooras_capital = {
 	local_tax_modifier = 0.2
 }
 kooras_recruit_explorer_cooldown = {
-	range = 0.5
+
 }
 kooras_blood_trade = {
 	global_tax_income = 12

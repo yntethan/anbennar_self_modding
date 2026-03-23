@@ -208,23 +208,6 @@ province_event = {
 }
 
 country_event = {
-	id = kooras_events.9 #Learning From the Smallfolk
-	title = kooras_events.9.t
-	desc = kooras_events.9.d
-	picture = SCOTTISH_MERCENARIES_eventPicture
-
-	is_triggered_only = yes
-	fire_only_once = yes
-
-	option = {
-		name = kooras_events.9.a
-		set_country_flag = kooras_settle_across_the_waterworld_unlock
-		set_country_flag = kooras_recruit_explorer_unlock
-		#set_country_flag = kooras_formed_federation_as_G03
-	}
-}
-
-country_event = {
 	id = kooras_events.10 #The Council of Tli'yam Kyin
 	title = kooras_events.10.t
 	desc = kooras_events.10.d
@@ -825,14 +808,14 @@ country_event = {
 
 	option = {
 		name = kooras_events.27.a
-		2078 = {
-			add_kobold_minority_size_effect = yes
-		}
 		2088 = {
-			add_gnomish_minority_size_effect = yes
+    		change_culture = cliff_gnome
 		}
 		2083 = {
-			add_goblin_minority_size_effect = yes
+    		change_culture = city_goblin
+		}
+		2078 = {
+    		change_culture = bluescale_kobold
 		}
 		set_country_flag = kooras_spread_minorities_by_pulse
 		custom_tooltip = kooras_spread_minorities_by_pulse_tt
@@ -893,9 +876,30 @@ country_event = {
 
 	option = {
 		name = kooras_events.30.a
-		inherit = H30
-		inherit = H31
-		inherit = H32
+		if = {
+			limit = {
+				H30 = {
+					is_subject_of = ROOT
+				}
+			}
+			inherit = H30
+		}
+		if = {
+			limit = {
+				H31 = {
+					is_subject_of = ROOT
+				}
+			}
+			inherit = H31
+		}
+		if = {
+			limit = {
+				H32 = {
+					is_subject_of = ROOT
+				}
+			}
+			inherit = H32
+		}
 		clr_country_flag = kooras_court_mage_upgrade_1
 		set_country_flag = kooras_court_mage_upgrade_2
 		custom_tooltip = kooras_court_mage_upgrade_2_tt
