@@ -246,9 +246,13 @@
  kooras_feudalism_on_settling_tt:0 "Gain §G+10%§! Feudalism institution progress on our capital every time we §Ysettle§! provinces of §YKooras§! culture."
  kooras_light_ship_on_blood_dive_effect_tt:0 "We will have §G20%§! chance of spawning a §YLight Ship§! in the province."
  kooras_great_kyin_tt:0 "§YTli'yam Kyin§! and §YTsewee Kyin§! get '§YGreat Kyin§!' until the end of the game, giving the following effects:\nLocal Development Cost: §G-10.0%§!\nLocal Goods Produced Modifier: §G+10.0%§!\nLocal Tax Modifier: §G+20.0%§!\nLocal Manpower Modifier: §G+20.0%§!\n"
- kooras_federation_tt:0 "§YKooras§!, §YLeptone§! and §YKaiinpi§! will enact §YLeague of All Kooras§! Tier 3 Government Reform.\nGives the following effects:\n§YGovernment Mechanics:§!\nUnlocks the ability to change Government Rank.\nNo longer Migratory\nCan settle development into tribal land\nNo longer graze on land causing devastation\n\n§YReform Modifiers:§!\nReform Progress Growth: §G+20.0%§!\nTribal Development Growth: §G+0.20§!\n"
+ kooras_federation_tt:0 "§YKooras§!, §YLeptone§! and §YKaiinpi§! will enact §YLeague of All Kooras§! Tier 3 Government Reform.\nGives the following effects:\n§YGovernment Mechanics:§!\nUnlocks the ability to change Government Rank.\nNo longer Migratory\nCan settle development into tribal land\nNo longer graze on land causing devastation\n\n§YReform Modifiers:§!\nReform Progress Growth: §G+20.0%§!\nTribal Development Growth: §G+0.20§!\n\You will have the opportunity to choose the rest of your §Ygovernment reforms§! once more.\n"
  kooras_barque_spawn_tt:0 "Spawn 4 §YLight Ships§!"
- kooras_sister_cities_trigger_tt:0 "Either §YGommoport§!, §YMestikardu§! and §YZurzumexia§! are our §Ysubjects§! with less than §Y50§! liberty desire, they are our §Yallies§! with §Y200§! opinion and §Y65§! trust of us as well as a smaller army size, or they do not exist."
+ kooras_sister_cities_trigger_tt:0 "Either §YGommoport§!, §YMestikardu§! and §YZurzumexia§! are §Ysubjects§! with less than §Y50§! liberty desire, they are our §Yallies§! with §Y200§! opinion and §Y65§! trust of us as well as a smaller army size, or they do not exist."
+ kooras_2_deity_upgrade_tt:0 "Has taken at least §Y2§! decisions to §Gupgrade§! the Ja'akaiin §Ydeities§!."
+ kooras_largest_in_haraf_trigger_tt:0 "If Haraf was §Yrivaled§!, have §Ywon a war§! against them in the last §Y50§! years and own the §YManguchtec§!, §YTilsi'kabahn§! and §YE'e'kinahi§! areas directly or through your tribal land.\n\nIf Haraf was §Yallied§!, have need §Y500§! crowns as well as §Y150§! opinion and §Y65§! trust from them."
+ kooras_all_kooras_tags_trust_tt:0 "All other §YKooras§! tags must have at least §Y65§! trust."
+ kooras_all_kooras_tags_allies_or_subjects_tt:0 "All other §YKooras§! tags must be  §Yallied§! with §Y150§! opinion, or be a §Ysubjects§!."
 
  #Estate Privileges
 

@@ -42082,7 +42082,7 @@ kooras_federation_member = {
 	liberty_desire = -25
 }
 kooras_favor_bonus = {
-	monthly_favor_modifier = 0.25
+	monthly_favor_modifier = 0.5
 }
 kooras_integration_bonus = {
 	diplomatic_annexation_cost = -0.2

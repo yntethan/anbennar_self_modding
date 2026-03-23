@@ -110,7 +110,7 @@ kooras_1 = {
 		trigger = {
 			native_three_sisters_field = 1
 			tribal_development = 6
-			manpower = 2
+			manpower = 10
 		}
 
 		effect = { 
@@ -570,47 +570,50 @@ kooras_2 = {
 		}
 
 		trigger = {
-			OR = {
-				AND = {
-					manguchtec_area = {
-						type = all
-						OR = {
-							tribal_land_of = ROOT
-							owned_by = ROOT
+			custom_trigger_tooltip = {
+				tooltip = kooras_largest_in_haraf_trigger_tt
+				OR = {
+					AND = {
+						manguchtec_area = {
+							type = all
+							OR = {
+								tribal_land_of = ROOT
+								owned_by = ROOT
+							}
+						}
+						eekinahi_area = {
+							type = all
+							OR = {
+								tribal_land_of = ROOT
+								owned_by = ROOT
+							}
+						}
+						tilsikabahn_area = {
+							type = all
+							OR = {
+								tribal_land_of = ROOT
+								owned_by = ROOT
+							}
+						}
+						has_won_war_against = {
+							who = G43
+							max_years_since = 50
 						}
 					}
-					eekinahi_area = {
-						type = all
-						OR = {
-							tribal_land_of = ROOT
-							owned_by = ROOT
+					AND = {
+						G43 = {
+							alliance_with = ROOT
+							has_opinion = {
+	          	              who = ROOT
+	          	              value = 150
+              	          }
 						}
-					}
-					tilsikabahn_area = {
-						type = all
-						OR = {
-							tribal_land_of = ROOT
-							owned_by = ROOT
+						trust = {
+							who = G43
+							value = 65
 						}
+						treasury = 500
 					}
-					has_won_war_against = {
-						who = G43
-						max_years_since = 50
-					}
-				}
-				AND = {
-					G43 = {
-						alliance_with = ROOT
-						has_opinion = {
-	                        who = ROOT
-	                        value = 150
-                        }
-					}
-					trust = {
-						who = G43
-						value = 65
-					}
-					treasury = 500
 				}
 			}
 		}
@@ -693,19 +696,22 @@ kooras_3 = {
 		}
 
 		trigger = {
-			all_known_country = {
-				OR = {
-					NOT = {
-						primary_culture = kooras
-					}
-					AND = {
-						alliance_with = ROOT
-						has_opinion = {
-							who = ROOT
-							value = 150
+			custom_trigger_tooltip = {
+				tooltip = kooras_all_kooras_tag_allies_or_subjects_tt
+				all_known_country = {
+					OR = {
+						NOT = {
+							primary_culture = kooras
 						}
+						AND = {
+							alliance_with = ROOT
+							has_opinion = {
+								who = ROOT
+								value = 150
+							}
+						}
+						is_subject_of = ROOT
 					}
-					is_subject_of = ROOT
 				}
 			}
 		}
@@ -791,14 +797,17 @@ kooras_3 = {
 				reform_level = 4
 			}
 			adm_tech = 3
-			all_known_country = {
-				OR = {
-					NOT = {
-						primary_culture = kooras
-					}
-					trust = {
-						who = ROOT
-						value = 65
+			custom_trigger_tooltip = {
+				tooltip = kooras_all_kooras_tags_trust_tt
+				all_known_country = {
+					OR = {
+						NOT = {
+							primary_culture = kooras
+						}
+						trust = {
+							who = ROOT
+							value = 65
+						}
 					}
 				}
 			}
@@ -1275,12 +1284,15 @@ kooras_3 = {
 		}
 
 		trigger = {
-			calc_true_if = {
-				has_country_flag = jaakaiin_river_upgraded
-				has_country_flag = jaakaiin_rain_upgraded
-				has_country_flag = jaakaiin_blood_upgraded
-				has_country_flag = jaakaiin_sea_upgraded
-				amount = 2
+			custom_trigger_tooltip = {
+				tooltip = kooras_2_deity_upgrades_tt
+				calc_true_if = {
+					has_country_flag = jaakaiin_river_upgraded
+					has_country_flag = jaakaiin_rain_upgraded
+					has_country_flag = jaakaiin_blood_upgraded
+					has_country_flag = jaakaiin_sea_upgraded
+					amount = 2
+				}
 			}
 			high_tolerance_gnomish_race_trigger = yes
 			high_tolerance_kobold_race_trigger = yes
@@ -1561,12 +1573,7 @@ kooras_5 = {
 					owned_by = ROOT
 				}
 			}
-			guardian_islands_area = {
-				type = any
-				is_city = yes
-				development = 10
-			}
-			navy_size = 20
+			navy_size = 15
 			2158 = {
 				num_of_units_in_province = {
 					who = ROOT

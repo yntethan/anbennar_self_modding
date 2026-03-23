@@ -3,7 +3,7 @@
 namespace = kooras_events
 
 country_event = {
-	id = kooras_events.1 #Resettling the Interior
+	id = kooras_events.1 #Resettling Ancestral Homes
 	title = kooras_events.1.t
 	desc = kooras_events.1.d
 	picture = SCOTTISH_MERCENARIES_eventPicture
@@ -32,6 +32,7 @@ country_event = {
 			duration = 3650
 		}
 		custom_tooltip = kooras_tribal_dev_remove_tt
+		add_manpower = -10
 	}
 }
 
@@ -235,20 +236,6 @@ country_event = {
 					save_event_target_as = U29_old_capital 
 				}
 				set_country_flag = kooras_unlock_kooras_federation_reform
-			}
-		}
-	}
-
-	after = {
-		hidden_effect = {
-			G03 = {
-				add_government_reform = chiefdom
-			}
-			G44 = {
-				add_government_reform = chiefdom
-			}
-			U29 = {
-				add_government_reform = chiefdom
 			}
 		}
 	}
