@@ -19160,11 +19160,15 @@ artifice_invention_torso_self_repair = {
 	}
 
 	on_revoked = {
-		
+		hidden_effect = {
+			clr_country_flag = artifice_has_torso_selected
+		}
 	}
 
 	on_invalid = {
-		
+		hidden_effect = {
+			clr_country_flag = artifice_has_torso_selected
+		}
 	}
 
 	penalties = { }
@@ -19212,13 +19216,13 @@ artifice_invention_torso_war_craved = {
 
 	on_revoked = {
 		hidden_effect = {
-			clr_country_flag = artifice_has_head_selected
+			clr_country_flag = artifice_has_torso_selected
 		}
 	}
 
 	on_invalid = {
 		hidden_effect = {
-			clr_country_flag = artifice_has_head_selected
+			clr_country_flag = artifice_has_torso_selected
 		}
 	}
 
@@ -19267,13 +19271,13 @@ artifice_invention_torso_container_part = {
 
 	on_revoked = {
 		hidden_effect = {
-			clr_country_flag = artifice_has_head_selected
+			clr_country_flag = artifice_has_torso_selected
 		}
 	}
 
 	on_invalid = {
 		hidden_effect = {
-			clr_country_flag = artifice_has_head_selected
+			clr_country_flag = artifice_has_torso_selected
 		}
 	}
 
@@ -19322,13 +19326,13 @@ artifice_invention_torso_war_machine = {
 
 	on_revoked = {
 		hidden_effect = {
-			clr_country_flag = artifice_has_head_selected
+			clr_country_flag = artifice_has_torso_selected
 		}
 	}
 
 	on_invalid = {
 		hidden_effect = {
-			clr_country_flag = artifice_has_head_selected
+			clr_country_flag = artifice_has_torso_selected
 		}
 	}
 
@@ -19347,7 +19351,7 @@ artifice_invention_torso_war_machine = {
 		}
 	}
 }
-#Ctorso
+#Ctorso - Chassis
 artifice_invention_chassis_heavy = {
 	icon = Artf_Uniq2
 	max_absolutism = 0
@@ -19378,13 +19382,13 @@ artifice_invention_chassis_heavy = {
 
 	on_revoked = {
 		hidden_effect = {
-			clr_country_flag = artifice_has_head_selected
+			clr_country_flag = artifice_has_chassis_selected
 		}
 	}
 
 	on_invalid = {
 		hidden_effect = {
-			clr_country_flag = artifice_has_head_selected
+			clr_country_flag = artifice_has_chassis_selected
 		}
 	}
 
@@ -19433,13 +19437,13 @@ artifice_invention_chassis_light = {
 
 	on_revoked = {
 		hidden_effect = {
-			clr_country_flag = artifice_has_head_selected
+			clr_country_flag = artifice_has_chassis_selected
 		}
 	}
 
 	on_invalid = {
 		hidden_effect = {
-			clr_country_flag = artifice_has_head_selected
+			clr_country_flag = artifice_has_chassis_selected
 		}
 	}
 
@@ -19492,10 +19496,16 @@ artifice_invention_chassis_waterproof = {
 
 	on_revoked = {
 		remove_country_modifier = mechanim_chassis_waterproof_modifier
+		hidden_effect = {
+			clr_country_flag = artifice_has_chassis_selected
+		}
 	}
 
 	on_invalid = {
 		remove_country_modifier = mechanim_chassis_waterproof_modifier
+		hidden_effect = {
+			clr_country_flag = artifice_has_chassis_selected
+		}
 	}
 
 	penalties = { }
@@ -19543,13 +19553,13 @@ artifice_invention_chassis_soarer_struts = {
 
 	on_revoked = {
 		hidden_effect = {
-			clr_country_flag = artifice_has_head_selected
+			clr_country_flag = artifice_has_chassis_selected
 		}
 	}
 
 	on_invalid = {
 		hidden_effect = {
-			clr_country_flag = artifice_has_head_selected
+			clr_country_flag = artifice_has_chassis_selected
 		}
 	}
 
@@ -19600,13 +19610,13 @@ artifice_invention_arms_dual_pair = {
 
 	on_revoked = {
 		hidden_effect = {
-			clr_country_flag = artifice_has_head_selected
+			clr_country_flag = artifice_has_arms_selected
 		}
 	}
 
 	on_invalid = {
 		hidden_effect = {
-			clr_country_flag = artifice_has_head_selected
+			clr_country_flag = artifice_has_arms_selected
 		}
 	}
 
@@ -19655,13 +19665,13 @@ artifice_invention_arms_stabilizer = {
 
 	on_revoked = {
 		hidden_effect = {
-			clr_country_flag = artifice_has_head_selected
+			clr_country_flag = artifice_has_arms_selected
 		}
 	}
 
 	on_invalid = {
 		hidden_effect = {
-			clr_country_flag = artifice_has_head_selected
+			clr_country_flag = artifice_has_arms_selected
 		}
 	}
 
@@ -19710,13 +19720,13 @@ artifice_invention_arms_construction = {
 
 	on_revoked = {
 		hidden_effect = {
-			clr_country_flag = artifice_has_head_selected
+			clr_country_flag = artifice_has_arms_selected
 		}
 	}
 
 	on_invalid = {
 		hidden_effect = {
-			clr_country_flag = artifice_has_head_selected
+			clr_country_flag = artifice_has_arms_selected
 		}
 	}
 
@@ -19765,13 +19775,13 @@ artifice_invention_arms_sonic_firearm = {
 
 	on_revoked = {
 		hidden_effect = {
-			clr_country_flag = artifice_has_head_selected
+			clr_country_flag = artifice_has_arms_selected
 		}
 	}
 
 	on_invalid = {
 		hidden_effect = {
-			clr_country_flag = artifice_has_head_selected
+			clr_country_flag = artifice_has_arms_selected
 		}
 	}
 
@@ -19821,13 +19831,13 @@ artifice_invention_legs_quadripedal = {
 
 	on_revoked = {
 		hidden_effect = {
-			clr_country_flag = artifice_has_head_selected
+			clr_country_flag = artifice_has_legs_selected
 		}
 	}
 
 	on_invalid = {
 		hidden_effect = {
-			clr_country_flag = artifice_has_head_selected
+			clr_country_flag = artifice_has_legs_selected
 		}
 	}
 
@@ -19876,13 +19886,13 @@ artifice_invention_legs_bipedal = {
 
 	on_revoked = {
 		hidden_effect = {
-			clr_country_flag = artifice_has_head_selected
+			clr_country_flag = artifice_has_legs_selected
 		}
 	}
 
 	on_invalid = {
 		hidden_effect = {
-			clr_country_flag = artifice_has_head_selected
+			clr_country_flag = artifice_has_legs_selected
 		}
 	}
 
@@ -19931,13 +19941,13 @@ artifice_invention_legs_octipedal = {
 
 	on_revoked = {
 		hidden_effect = {
-			clr_country_flag = artifice_has_head_selected
+			clr_country_flag = artifice_has_legs_selected
 		}
 	}
 
 	on_invalid = {
 		hidden_effect = {
-			clr_country_flag = artifice_has_head_selected
+			clr_country_flag = artifice_has_legs_selected
 		}
 	}
 
@@ -19986,13 +19996,13 @@ artifice_invention_legs_trailblazer = {
 
 	on_revoked = {
 		hidden_effect = {
-			clr_country_flag = artifice_has_head_selected
+			clr_country_flag = artifice_has_legs_selected
 		}
 	}
 
 	on_invalid = {
 		hidden_effect = {
-			clr_country_flag = artifice_has_head_selected
+			clr_country_flag = artifice_has_legs_selected
 		}
 	}
 
