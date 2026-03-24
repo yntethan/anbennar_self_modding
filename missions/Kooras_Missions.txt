@@ -21,18 +21,6 @@ kooras_1 = {
 			kooras_tag_specific_mission_1
 		}
 
-		provinces_to_highlight = {
-			ROOT = {
-				tag = G03
-			}
-			NOT = {
-				G44 = {
-					has_90_opinion_improved_relation
-				}
-			}
-			is_capital_of = G44
-		}
-
 		trigger = {
 			if = {
 				limit = {
