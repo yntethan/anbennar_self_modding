@@ -21,6 +21,18 @@ kooras_1 = {
 			kooras_tag_specific_mission_1
 		}
 
+		provinces_to_highlight = {
+			ROOT = {
+				tag = G03
+			}
+			NOT = {
+				G44 = {
+					has_90_opinion_improved_relation
+				}
+			}
+			is_capital_of = G44
+		}
+
 		trigger = {
 			if = {
 				limit = {
@@ -869,7 +881,7 @@ kooras_3 = {
 					}
 					set_province_flag = kooras_livestock_trade_good_already_checked
 					province_event = {
-						id = kooras_events.9
+						id = kooras_events.8
 					}
 				}
 				random_owned_or_subject_province = {
@@ -881,7 +893,7 @@ kooras_3 = {
 					}
 					set_province_flag = kooras_livestock_trade_good_already_checked
 					province_event = {
-						id = kooras_events.9
+						id = kooras_events.8
 					}
 				}
 				random_owned_or_subject_province = {
@@ -893,7 +905,7 @@ kooras_3 = {
 					}
 					set_province_flag = kooras_livestock_trade_good_already_checked
 					province_event = {
-						id = kooras_events.9
+						id = kooras_events.8
 					}
 				}
 				random_owned_or_subject_province = {
@@ -905,7 +917,7 @@ kooras_3 = {
 					}
 					set_province_flag = kooras_livestock_trade_good_already_checked
 					province_event = {
-						id = kooras_events.9
+						id = kooras_events.8
 					}
 				}
 				random_owned_or_subject_province = {
@@ -917,7 +929,7 @@ kooras_3 = {
 					}
 					set_province_flag = kooras_livestock_trade_good_already_checked
 					province_event = {
-						id = kooras_events.9
+						id = kooras_events.8
 					}
 				}
 				random_owned_or_subject_province = {
@@ -929,7 +941,7 @@ kooras_3 = {
 					}
 					set_province_flag = kooras_livestock_trade_good_already_checked
 					province_event = {
-						id = kooras_events.9
+						id = kooras_events.8
 					}
 				}
 				random_owned_or_subject_province = {
@@ -941,7 +953,7 @@ kooras_3 = {
 					}
 					set_province_flag = kooras_livestock_trade_good_already_checked
 					province_event = {
-						id = kooras_events.9
+						id = kooras_events.8
 					}
 				}
 				random_owned_or_subject_province = {
@@ -953,7 +965,7 @@ kooras_3 = {
 					}
 					set_province_flag = kooras_livestock_trade_good_already_checked
 					province_event = {
-						id = kooras_events.9
+						id = kooras_events.8
 					}
 				}
 			}
@@ -1137,7 +1149,7 @@ kooras_3 = {
 			}
 			OR = {
 				medium_tolerance_kobold_race_trigger = yes
-				hihg_tolerance_kobold_race_trigger = yes
+				high_tolerance_kobold_race_trigger = yes
 			}
 			OR = {
 				medium_tolerance_goblin_race_trigger = yes

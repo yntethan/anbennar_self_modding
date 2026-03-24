@@ -379,7 +379,7 @@ country_event = {
 			factor = 20
 		}
 		owner = {
-			capita_scope = {
+			capital_scope = {
 				spawn_units_for = { type = barque who = PREV amount = 1 }
 			}
 		}
