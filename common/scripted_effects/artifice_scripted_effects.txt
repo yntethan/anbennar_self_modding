@@ -7334,15 +7334,7 @@ mechanim_automatory_cooldown_effect = {
 				has_country_modifier = racial_pop_mechanim_purge
 			}
 		}
-		if = {
-			limit = {
-				has_estate_privilege = artifice_invention_industrial_automatories
-			}
-			mechanim_automatory_cooldown_count = { cooldown = 1825 }
-		}
-		else = {
-			mechanim_automatory_cooldown_count = { cooldown = 3650 }
-		}
+		mechanim_automatory_cooldown_count = yes
 	}
 }
 mechanim_automatory_cooldown_count = {
