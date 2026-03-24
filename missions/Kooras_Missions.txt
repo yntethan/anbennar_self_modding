@@ -107,6 +107,13 @@ kooras_1 = {
 			kooras_unite_the_tribes
 		}
 
+		provinces_to_highlight = {
+			owned_by = ROOT
+			NOT = {
+				has_building = native_three_sisters_field
+			}
+		}
+
 		trigger = {
 			native_three_sisters_field = 1
 			tribal_development = 6
@@ -133,6 +140,13 @@ kooras_1 = {
 	            value = 3
 	            has_building = native_irrigation
             }
+		}
+
+		provinces_to_highlight = {
+			owned_by = ROOT
+			NOT = {
+				has_building = native_irrigation
+			}
 		}
 
 		effect = { 
@@ -226,6 +240,58 @@ kooras_2 = {
 	kooras_tag_specific_mission_1 = {
 		icon = mission_gain_mana
 		position = 1
+
+		provinces_to_highlight = {
+			OR = {
+				AND = {
+					ROOT = {
+						is_or_was_tag = {
+							tag = G03
+						}
+						NOT = {
+							haraf_region = {
+								type = any
+								OR = {
+									tribal_land_of = ROOT
+									owned_by = ROOT
+								}
+								culture = silent_watchers
+							}
+						}
+					}
+					region = haraf_region
+					culture = silent_watchers
+					NOT = {
+						tribal_land_of = ROOT
+						owned_by = ROOT
+					}
+				}
+				AND = {
+					ROOT = {
+						is_or_was_tag = {
+							tag = U29
+						}
+					}
+					is_capital_of = ROOT
+				}
+				AND = {
+					ROOT = {
+						is_or_was_tag = {
+							tag = G44
+						}
+						NOT = {
+							2079 = {
+								num_of_units_in_province = {
+									who = ROOT
+									amount = 5
+								}
+							}
+						}
+					}
+					province_id = 2079
+				}
+			}
+		}
 
 		trigger = {
 			if = {
@@ -336,6 +402,75 @@ kooras_2 = {
 			kooras_tag_specific_mission_1
 		}
 
+		provinces_to_highlight = {
+			OR = {
+				AND = {
+					ROOT = {
+						is_or_was_tag = {
+							tag = G03
+						}
+					}
+					OR = {
+						AND = {
+							ROOT = {
+								NOT = {
+									capital_scope = {
+										area = gommiochand_area
+									}
+								}
+							}
+							area = gommiochand_area
+						}
+						AND = {
+							ROOT = {
+								capital_scope = {
+									area = gommiochand_area
+								} 
+							}
+							province_id = 2088
+							NOT = {
+								num_of_units_in_province = {
+									who = ROOT
+									amount = 6
+								}
+							}
+						}
+					}
+				}
+				AND = {
+					ROOT = {
+						is_or_was_tag = {
+							tag = U29
+						}
+						NOT = {
+							G43 = {
+								has_opinion = {
+	                       	 		who = ROOT
+	                        		value = 100
+                        		}
+							}
+							G43 = {
+								has_90_opinion_improved_relation = yes
+							}
+						}
+					}
+					is_capital_of = G43
+				}
+				AND = {
+					ROOT = {
+						is_or_was_tag = {
+							tag = G44
+						}
+					}
+					area = pontuzex_area
+					NOT = {
+						tribal_land_of = ROOT
+						owned_by = ROOT
+					}
+				}
+			}
+		}
+
 		trigger = {
 			if = {
 				limit = {
@@ -438,6 +573,59 @@ kooras_2 = {
 		required_missions = {
 			kooras_tag_specific_mission_2
 			kooras_tag_specific_mission_3
+		}
+
+		provinces_to_highlight = {
+			OR = {
+				AND = {
+					ROOT = {
+						is_or_was_tag = {
+							tag = G03
+						}
+					}
+					province_id = 2149
+					NOT = {
+						has_building = native_ceremonial_fire_pit
+					}
+				}
+				AND = {
+					ROOT = {
+						is_or_was_tag = {
+							tag = U29
+						}
+						NOT = {
+							calc_true_if = {
+								haraf_region = {
+									type = all
+									OR = {
+										tribal_land_of = ROOT
+										owned_by = ROOT
+									}
+									has_terrain = jungle
+								}
+								amount = 6
+							}
+						}
+					}
+					region = haraf_region
+					has_terrain = jungle
+					NOT = {
+						tribal_land_of = ROOT
+						owned_by = ROOT
+					}
+				}
+				AND = {
+					ROOT = {
+						is_or_was_tag = {
+							tag = G44
+						}
+					}
+					province_id = 1560
+					NOT = {
+						transports_in_province = 10
+					}
+				}
+			}
 		}
 
 		trigger = {
@@ -569,6 +757,46 @@ kooras_2 = {
 			kooras_our_former_brothers
 		}
 
+		provinces_to_highlight = {
+			OR = {
+				AND = {
+					ROOT = {
+						alliance_with = G43
+						NOT = {
+							trust = {
+								who = G43
+								value = 65
+							}
+							G43 = {
+								has_opinion = {
+									who = ROOT
+									value = 150
+								}
+							}
+							treasury = 500
+						}
+					}
+					is_capital_of = G43
+				}
+				AND = {
+					ROOT = {
+						NOT = {
+							alliance_with = G43
+						}
+					}
+					OR = {
+						area = tilsikabahn_area
+						area = eekinahi_area
+						area = manguchtec_area
+					}
+					NOT = {
+						tribal_land_of = ROOT
+						owned_by = ROOT
+					}
+				}
+			}
+		}
+
 		trigger = {
 			custom_trigger_tooltip = {
 				tooltip = kooras_largest_in_haraf_trigger_tt
@@ -604,9 +832,9 @@ kooras_2 = {
 						G43 = {
 							alliance_with = ROOT
 							has_opinion = {
-	          	              who = ROOT
-	          	              value = 150
-              	          }
+	          	              	who = ROOT
+	          	             	value = 150
+              	            }
 						}
 						trust = {
 							who = G43
@@ -643,6 +871,19 @@ kooras_2 = {
 		position = 10
 		required_missions = {
 			kooras_the_arrival
+		}
+
+		provinces_to_highlight = {
+			OR = {
+				has_any_gnomish_pop_trigger = yes
+				has_any_goblin_pop_trigger = yes
+				has_any_kobold_pop_trigger = yes
+			}
+			owned_by = ROOT
+			NOT = {
+				development = 30
+				num_of_buildings_in_province = 5
+			}
 		}
 
 		trigger = {
@@ -839,6 +1080,18 @@ kooras_3 = {
 		position = 7
 		required_missions = {
 			kooras_proclaim_the_federation
+		}
+
+		provinces_to_highlight = {
+			has_terrain = grasslands
+			OR = {
+				owned_by = ROOT
+				owned_by_subject_of = ROOT
+			}
+			NOT {
+				has_building = native_great_trail
+				base_manpower = 3
+			}
 		}
 
 		trigger = {
@@ -1283,6 +1536,17 @@ kooras_3 = {
 			kooras_sister_cities
 		}
 
+		provinces_to_highlight = {
+			owner = {
+				ROOT = {
+					PREV = {
+						tech_difference = 2
+					}
+				}
+			}
+			is_capital_of = owner
+		}
+
 		trigger = {
 			custom_trigger_tooltip = {
 				tooltip = kooras_2_deity_upgrades_tt
@@ -1394,6 +1658,14 @@ kooras_4 = {
 			kooras_proclaim_the_federation
 		}
 
+		provinces_to_highlight = {
+			province_id = 2149
+			NOT = {
+				num_of_buildings_in_province = 3
+				development = 20
+			}
+		}
+
 		trigger = {
 			2149 = {
 				owned_by = ROOT
@@ -1419,6 +1691,14 @@ kooras_4 = {
 		required_missions = {
 			kooras_city_of_brothers
 			kooras_in_honor_of_kseldos
+		}
+
+		provinces_to_highlight = {
+			OR = {
+				province_id = 2149
+				province_id = 2079
+			}
+			num_free_building_slots
 		}
 
 		trigger = {
@@ -1478,6 +1758,26 @@ kooras_4 = {
 			kooras_the_water_arts
 		}
 
+		provinces_to_highlight = {
+			owner = {
+				OR = {
+					capital_scope = {
+						superregion = eordand_superregion
+					}
+					capital_scope = {
+						superregion = eordand_superregion
+					}
+				}
+				NOT = {
+					has_opinion = {
+	                	who = ROOT
+	                	value = 80
+                	}
+				}
+			}
+			is_capital_of = owner
+		}
+
 		trigger = {
 			any_known_country = {
 				capital_scope = {
@@ -1528,6 +1828,17 @@ kooras_5 = {
 			kooras_unite_the_tribes
 		}
 
+		provinces_to_highlight = {
+			has_port = yes
+			owned_by = ROOT
+			NOT = {
+				num_of_units_in_province = {
+					who = ROOT
+					amount = 4
+				}
+			}
+		}
+
 		trigger = {
 			any_owned_province = {
 				has_port = yes
@@ -1563,6 +1874,31 @@ kooras_5 = {
 		position = 6
 		required_missions = {
 			kooras_across_the_waterworld
+		}
+
+		provinces_to_highlight = {
+			OR = {
+				AND = {
+					area = guardian_islands_area
+					NOT = {
+						tribal_land_of = ROOT
+						owned_by = ROOT
+					}
+				}
+				AND = {
+					OR = {
+						province_id = 2158
+						province_id = 2157
+						province_id = 2156
+					}
+					NOT = {
+						num_of_units_in_province = {
+							who = ROOT
+							amount = 4
+						}
+					}
+				}
+			}
 		}
 
 		trigger = {
@@ -1640,6 +1976,13 @@ kooras_5 = {
 		required_missions = {
 			kooras_proclaim_the_federation
 			kooras_the_torn_land
+		}
+
+		provinces_to_highlight = {
+			province_id = 2079
+			NOT = {
+				num_of_buildings_in_province = 2
+			}
 		}
 
 		trigger = {
