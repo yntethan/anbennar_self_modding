@@ -6,6 +6,25 @@ country_decisions = {
             government = native
         }
 
+        provinces_to_highlight = {
+			OR = {
+				superregion = torn_gates_superregion
+                superregion = effelai_superregion
+                superregion = eordand_superregion
+                superregion = ruin_proper_superregion
+			}
+            province_is_on_an_island = yes
+			NOT = { 
+                is_tribal_land_of = ROOT 
+                owned_by = ROOT
+                is_city = yes
+                num_of_units_in_province = {
+                    who = ROOT
+                    amount = 4
+                }
+            }
+		}
+
         allow = {
             hidden_trigger = {
                 has_country_flag = kooras_settle_across_the_waterworld_unlock
@@ -139,6 +158,122 @@ country_decisions = {
 			}
 			has_estate = estate_artificers
 		}
+
+        provinces_to_highlight = {
+            OR = {
+                AND = {
+                    area = gommiochand_area
+                    gommiochand_area = {
+				        type = all
+				        NOT = {
+                            has_building = mage_tower
+                        }
+                    }
+                }
+                AND = {
+                    area = koonbepa_area
+                    koonbepa_area = {
+				        type = all
+				        NOT = {
+                            has_building = mage_tower
+                        }
+                    }
+                }
+                AND = {
+                    area = taldoud_kaysa_area
+                    taldoud_kaysa_area = {
+				        type = all
+				        NOT = {
+                            has_building = mage_tower
+                        }
+                    }
+                }
+                AND = {
+                    area = mestikardu_area
+                    mestikardu_area = {
+				        type = all
+				        NOT = {
+                            has_building = mage_tower
+                        }
+                    }
+                }
+                AND = {
+                    area = the_tokal_area
+                    the_tokal_area = {
+				        type = all
+				        NOT = {
+                            has_building = mage_tower
+                        }
+                    }
+                }
+                AND = {
+                    area = zurzumexia_area
+                    zurzumexia_area = {
+				        type = all
+				        NOT = {
+                            has_building = mage_tower
+                        }
+                    }
+                }
+                AND = {
+                    area = pontuzex_area
+                    pontuzex_area = {
+				        type = all
+				        NOT = {
+                            has_building = mage_tower
+                        }
+                    }
+                }
+                AND = {
+                    area = mikidaxepi_area
+                    mikidaxepi_area = {
+				        type = all
+				        NOT = {
+                            has_building = mage_tower
+                        }
+                    }
+                }
+                AND = {
+                    gommiochand_area = {
+				        type = any
+                        has_building = mage_tower
+                    }
+                    koonbepa_area = {
+				        type = any
+                        has_building = mage_tower
+                    }
+                    taldoud_kaysa_area = {
+				        type = any
+                        has_building = mage_tower
+                    }   
+                    mestikardu_area = {
+				        type = any
+                        has_building = mage_tower
+                    }
+                    the_tokal_area = {
+				        type = any
+                        has_building = mage_tower
+                    }
+                    zurzumexia_area = {
+				        type = any
+                        has_building = mage_tower
+                    }
+                    pontuzex_area = {
+				        type = any
+                        has_building = mage_tower
+                    }
+                    mikidaxepi_area = {
+				        type = any
+                        has_building = mage_tower
+                    }
+                    owned_by = ROOT
+                }
+            }
+            NOT = {
+                has_building = mage_tower
+            }
+        }
+
 		allow = {
 			has_not_any_estate_disaster_active = yes
 			estate_loyalty = {
@@ -165,7 +300,7 @@ country_decisions = {
 				            type = all
 				            NOT = {
                                 has_building = mage_tower
-                           }
+                            }
                         }
                         koonbepa_area = {
 				            type = all
@@ -223,6 +358,7 @@ country_decisions = {
                             possible_buildings = 1
                             NOT = {
                                 has_construction = building
+                                has_building = mage_tower
                             }
                         }
                     }
@@ -263,6 +399,7 @@ country_decisions = {
                             possible_buildings = 1
                             NOT = {
                                 has_construction = building
+                                has_building = mage_tower
                             }
                         }
                     }

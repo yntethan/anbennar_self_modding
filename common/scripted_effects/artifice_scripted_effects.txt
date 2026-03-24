@@ -1667,6 +1667,7 @@ estate_action_BUILD_MAGICAL_LONGHOUSE = {
 				possible_buildings = 1
 				NOT = {
                     has_construction = building
+					has_building = mage_tower
                 }
 			}
 			add_building = mage_tower
