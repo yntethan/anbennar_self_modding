@@ -1698,7 +1698,7 @@ kooras_4 = {
 				province_id = 2149
 				province_id = 2079
 			}
-			num_free_building_slots
+			num_free_building_slots = 1
 		}
 
 		trigger = {
@@ -1765,7 +1765,7 @@ kooras_4 = {
 						superregion = eordand_superregion
 					}
 					capital_scope = {
-						superregion = eordand_superregion
+						superregion = kheionai_superregion
 					}
 				}
 				NOT = {
