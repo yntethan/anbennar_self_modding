@@ -15,7 +15,7 @@ country_decisions = {
 			}
             province_is_on_an_island = yes
 			NOT = { 
-                is_tribal_land_of = ROOT 
+                tribal_land_of = ROOT 
                 owned_by = ROOT
                 is_city = yes
                 num_of_units_in_province = {
