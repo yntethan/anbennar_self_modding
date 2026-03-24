@@ -7324,9 +7324,10 @@ unlock_insyaa_invention = {
 		set_province_flag = unlocked_$invention$_local
 	}	
 }
-mechanim_automatory_start_effect = {
+mechanim_automatory_cooldown_effect = {
 	if = {
 		limit = {
+			has_country_flag = mechanim_automatory_building_allowed
 			automatory = 1
 			NOT = {
 				has_country_modifier = racial_pop_mechanim_expulsion
@@ -7339,32 +7340,8 @@ mechanim_automatory_start_effect = {
 			}
 			mechanim_automatory_cooldown_count = { cooldown = 1825 }
 		}
-		else_if = {
-			limit = {
-				has_country_flag = mechanim_automatory_building_allowed
-			}
-			mechanim_automatory_cooldown_count = { cooldown = 3650 }
-		}
-		if = {
-			limit = {
-				ai = yes
-			}
-			while = {
-				limit =  {
-					check_variable = {
-						which = mechanim_spread_count
-						value = 1
-					}
-				}
-				subtract_variable = {
-					which = mechanim_spread_count
-					value = 1
-				}
-				mechanim_automatory_spread_for_ai = yes
-			}
-		}
 		else = {
-			mechanim_automatory_spread = { who = player }
+			mechanim_automatory_cooldown_count = { cooldown = 3650 }
 		}
 	}
 }
@@ -7372,38 +7349,111 @@ mechanim_automatory_cooldown_count = {
 	every_owned_province = {
 		limit = {
 			has_building = automatory
-			had_province_flag = {
-				flag = automatory_cooldown
-				days = $cooldown$
+			had_province_flag = { #Was built at least 5 years ago
+				flag = automatory_built
+				days = 1825
 			}
-			development = 4
+			OR = {
+				development = 15
+				AND = {
+					development = 4
+					owner = {
+						ai = yes
+					}
+				}
+			}
 		}
-		clr_province_flag = automatory_cooldown
-		set_province_flag = automatory_cooldown
-		remove_random_development = yes
+		
 		if = {
 			limit = {
 				OR = {
-					culture_group = mechanim
-					has_large_mechanim_minority_trigger = yes
+					owner = { has_estate_privilege = artifice_invention_industrial_automatories }
+					NOT = { has_province_flag = automatory_cooldown }
 				}
 			}
+			set_province_flag = automatory_cooldown
+			if = {
+				limit = {
+					OR = { #Do I have mechanims?
+						culture_group = mechanim
+						has_large_mechanim_minority_trigger = yes
+					}
+				}
+				owner = {
+					change_variable = {
+						which = mechanim_spread_country
+						value = 1
+					}
+				}
+			}
+			else = { #Spread to itself
+				mechanim_automatory_main_effect = yes
+				mechanim_automatory_additional_effects = yes
+			}
+
+			#Cost
+			remove_random_development = yes
+			#Additional effect
 			owner = {
-				change_variable = {
-					which = mechanim_spread_count
-					value = 1
+				if = {
+					limit = { has_estate_privilege = artifice_invention_behavioral_chip }
+					medium_decrease_of_mechanim_tolerance_effect = yes
 				}
 			}
 		}
 		else = {
-			mechanim_automatory_main_effect = yes
-			mechanim_automatory_additional_effects = yes
+			clr_province_flag = automatory_cooldown
 		}
-		owner = {
-			if = {
-				limit = { has_estate_privilege = artifice_invention_behavioral_chip }
-				medium_decrease_of_mechanim_tolerance_effect = yes
+	}
+	if = { #If more than 25 set to 25
+		limit = {
+			check_variable = {
+				which = mechanim_spread_country
+				value = 25
 			}
+		}
+		set_variable = {
+			which = mechanim_spread_country
+			value = 25
+		}
+	}
+}
+mechanim_automatory_start_of_spread_effect = {
+	if = {
+		limit = {
+			has_country_flag = mechanim_automatory_building_allowed
+			automatory = 1
+			NOT = {
+				has_country_modifier = racial_pop_mechanim_expulsion
+				has_country_modifier = racial_pop_mechanim_purge
+			}
+			check_variable = {
+				which = mechanim_spread_country
+				value = 1
+			}
+		}
+		
+		if = {
+			limit = {
+				ai = yes
+			}
+			mechanim_automatory_spread_for_ai = yes
+			# while = {
+			# 	limit =  {
+			# 		check_variable = {
+			# 			which = mechanim_spread_country
+			# 			value = 1
+			# 		}
+			# 	}
+			# 	subtract_variable = {
+			# 		which = mechanim_spread_country
+			# 		value = 1
+			# 	}
+			# 	mechanim_automatory_spread_for_ai = yes
+			# }
+		}
+		else = {
+			mechanim_automatory_spread = yes
 		}
 	}
 }
@@ -7428,6 +7478,43 @@ mechanim_automatory_spread = {
 			which = mechanim_count
 		}
 	}
+	
+	set_variable = {
+		which = automatory_spread_current
+		which = mechanim_spread_country
+	}
+	if = { #If you have more than 5 keep for next year otherwise reset
+		limit = {
+			check_variable = {
+				which = mechanim_spread_country
+				value = 6
+			}
+		}
+		subtract_variable = {
+			which = mechanim_spread_country
+			value = 5
+		}
+	}
+	else = {
+		set_variable = {
+			which = mechanim_spread_country
+			value = 0
+		}
+	}
+	if = { #Allow only for 5 spreads a year
+		limit = {
+			check_variable = {
+				which = automatory_spread_current
+				value = 6
+			}
+		}
+		set_variable = {
+			which = automatory_spread_current
+			value = 5
+		}
+	}
+
+
 	if = { #Small amount of Mechanims in our country
 		limit = {
 			check_variable = {
@@ -7435,30 +7522,58 @@ mechanim_automatory_spread = {
 				which = mechanim_count
 			}
 		}
-		while = {
-			limit =  {
+		if = {
+			limit = {
 				check_variable = {
-					which = mechanim_spread_count
-					value = 1
+					which = mechanim_spread_country
+					value = 6
 				}
 			}
-			subtract_variable = {
-				which = mechanim_spread_count
-				value = 1
+			set_variable = {
+				which = automatory_spread_5
+				value = 5
 			}
-			mechanim_automatory_spread_for_player = yes
+			
+			while = {
+				limit =  {
+					check_variable = {
+						which = automatory_spread_5
+						value = 1
+					}
+				}
+				subtract_variable = {
+					which = automatory_spread_5
+					value = 1
+				}
+				mechanim_automatory_spread_for_player = yes
+			}
+		}
+		else = {
+			while = {
+				limit =  {
+					check_variable = {
+						which = mechanim_spread_country
+						value = 1
+					}
+				}
+				subtract_variable = {
+					which = mechanim_spread_country
+					value = 1
+				}
+				mechanim_automatory_spread_for_player = yes
+			}
 		}
 	}
 	else = { #There is a lot of mechanims in our country
 		while = {
 			limit =  {
 				check_variable = {
-					which = mechanim_spread_count
+					which = mechanim_spread_country
 					value = 1
 				}
 			}
 			subtract_variable = {
-				which = mechanim_spread_count
+				which = mechanim_spread_country
 				value = 1
 			}
 			reverse_mechanim_automatory_spread_for_player = yes

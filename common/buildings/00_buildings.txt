@@ -5285,7 +5285,7 @@ automatory = {
 	on_built = {
 		add_mechanim_minority_large_effect = yes
 		hidden_effect = {
-			set_province_flag = automatory_cooldown
+			set_province_flag = automatory_built
 			owner = {
 				if = {
 					limit = { NOT = { has_country_flag = third_automatory_build } }
