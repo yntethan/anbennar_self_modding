@@ -938,7 +938,7 @@ kooras_3 = {
 
 		trigger = {
 			custom_trigger_tooltip = {
-				tooltip = kooras_all_kooras_tag_allies_or_subjects_tt
+				tooltip = kooras_all_kooras_tags_allies_or_subjects_tt
 				all_known_country = {
 					OR = {
 						NOT = {
@@ -1929,8 +1929,8 @@ kooras_5 = {
 				}
 			}
 			treasury = 75
-			dip = 75
-			adm = 75
+			dip_power = 75
+			adm_power = 75
 		}
 
 		effect = { 
