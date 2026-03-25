@@ -4921,6 +4921,17 @@ defined_text = {
 	}
 }
 
+defined_text = {
+	name = GroundHawkOrcMissionTitle
+	text = {
+		localisation_key = B42_righteous_profit_title
+		trigger = { NOT = { has_country_flag = B42_rejected_slavery } }
+	}
+	text = {
+		localisation_key = B42_enemies_to_allies_title
+		trigger = { has_country_flag = B42_rejected_slavery }
+	}
+}
 
 
 #Lake Federation Variables
@@ -5043,4 +5054,15 @@ defined_text = {
 
 	text = { localisation_key = ellipses trigger = { ruler_attracted_to_women = yes } }
 	text = { localisation_key = exclamation_point }
+}
+defined_text = {
+	name = GroundHawkOrcMissionDesc
+	text = {
+		localisation_key = B42_righteous_profit_desc
+		trigger = { NOT = { has_country_flag = B42_rejected_slavery } }
+	}
+	text = {
+		localisation_key = B42_enemies_to_allies_desc
+		trigger = { has_country_flag = B42_rejected_slavery }
+	}
 }
