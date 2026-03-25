@@ -233,4 +233,8 @@ spriteTypes = {
 		texturefile = "gfx//interface//custom_gui//artificery//inventions_menu_background_frames_middle.dds"
 		noOfFrames = 6
 	}
+	spriteType = {
+		name = "inventions_view_header"
+		texturefile = "gfx//interface//custom_gui//artificery//inventions_view_header.dds"
+	}
 }

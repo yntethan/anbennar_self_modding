@@ -489,6 +489,7 @@ guiTypes = {
 			text = "RESEARCH_TITLE"	
 			orientation = "UPPER_LEFT"
 			format = center
+			alwaystransparent = yes
 		}
 		#Inventions Menu - Title
 		instantTextBoxType= {
@@ -501,6 +502,7 @@ guiTypes = {
 			text = "INVENTIONS_MENU_TITLE"	
 			orientation = "UPPER_LEFT"
 			format = center
+			alwaystransparent = yes
 		}
 		#Capacity - Title
 		instantTextBoxType= {
@@ -513,6 +515,7 @@ guiTypes = {
 			text = "CAPACITY_TITLE"	
 			orientation = "UPPER_LEFT"
 			format = center
+			alwaystransparent = yes
 		}
 		#Active - Title
 		instantTextBoxType= {
@@ -525,7 +528,15 @@ guiTypes = {
 			text = "ACTIVE_TITLE"	
 			orientation = "UPPER_LEFT"
 			format = center
+			alwaystransparent = yes
 		}
+		iconType = {
+			name = "inventions_view_header"
+			spriteType = "inventions_view_header"
+			position = { x = -7 y = 70 }
+			scripted = yes
+		}
+
 		iconType = {
 			name = "inventions_view_bg"
 			if_resolution = {
@@ -536,7 +547,7 @@ guiTypes = {
 				min_height = 1048
 				spriteType = "inventions_menu_background_strip"
 			}
-			position = { x = -7 y = 70 }
+			position = { x = -7 y = 214 }
 			Orientation = "UPPER_LEFT"
 			scripted = yes
 		}
@@ -822,6 +833,7 @@ guiTypes = {
 			orientation = "UPPER_LEFT"
 			scripted = yes
 			format = center
+			alwaystransparent = yes
 		}
 
 		#Generic Inventions Tab
@@ -2731,19 +2743,19 @@ guiTypes = {
 				guiButtonType = {
 					name = "insyaa_invention_mechanim_tier4_bio"
 
-					position = { x = 412 y = 294 }
+					position = { x = 413 y = 400 }
 					quadTextureSprite ="GFX_artificery_innovation_economic"
 					Orientation = "UPPER_LEFT"
 					scripted = yes
 					clicksound = back_click
 				}
 				instantTextBoxType= {
-					position = { x=282 y =233}
-					name = "mechanim_title_tier4_bio"
-					font = "Arial12"
+					position = { x = 395 y = 349 }
+					name = "tier4_title_menu"
+					font = "vic_22"
 					borderSize = {x = 0 y = 0}	
-					maxWidth = 340
-					maxHeight = 20
+					maxWidth = 120
+					maxHeight = 40
 					text = ""	
 					orientation = "UPPER_LEFT"
 					scripted = yes
@@ -2834,23 +2846,11 @@ guiTypes = {
 				guiButtonType = {
 					name = "insyaa_invention_gene_tier4_bio"
 
-					position = { x = 412 y = 501 }
+					position = { x = 413 y = 502 }
 					quadTextureSprite ="GFX_artificery_innovation_society"
 					Orientation = "UPPER_LEFT"
 					scripted = yes
 					clicksound = back_click
-				}
-				instantTextBoxType= {
-					position = { x=282 y =440}
-					name = "gene_title_tier4_bio"
-					font = "Arial12"
-					borderSize = {x = 0 y = 0}	
-					maxWidth = 340
-					maxHeight = 20
-					text = ""	
-					orientation = "UPPER_LEFT"
-					scripted = yes
-					format = center
 				}
 
 				guiButtonType = {
@@ -2930,23 +2930,11 @@ guiTypes = {
 				guiButtonType = {
 					name = "insyaa_invention_precursor_tier4_bio"
 
-					position = { x = 412 y = 708 }
+					position = { x = 413 y = 603 }
 					quadTextureSprite ="GFX_artificery_innovation_military"
 					Orientation = "UPPER_LEFT"
 					scripted = yes
 					clicksound = back_click
-				}
-				instantTextBoxType= {
-					position = { x=282 y =646}
-					name = "precursor_title_tier4_bio"
-					font = "Arial12"
-					borderSize = {x = 0 y = 0}	
-					maxWidth = 340
-					maxHeight = 20
-					text = ""	
-					orientation = "UPPER_LEFT"
-					scripted = yes
-					format = center
 				}
 
 				guiButtonType = {
@@ -3067,19 +3055,19 @@ guiTypes = {
 				guiButtonType = {
 					name = "insyaa_invention_mechanim_tier4_bio"
 
-					position = { x = 426 y = 278 }
+					position = { x = 426 y = 321 }
 					quadTextureSprite = "GFX_artificery_innovation_economic_small"
 					Orientation = "UPPER_LEFT"
 					scripted = yes
 					clicksound = back_click
 				}
 				instantTextBoxType= {
-					position = { x=282 y =229}
-					name = "mechanim_title_tier4_bio"
-					font = "Arial12"
+					position = { x = 395 y = 255 }
+					name = "tier4_title_menu"
+					font = "vic_22"
 					borderSize = {x = 0 y = 0}	
-					maxWidth = 340
-					maxHeight = 20
+					maxWidth = 120
+					maxHeight = 40
 					text = ""	
 					orientation = "UPPER_LEFT"
 					scripted = yes
@@ -3170,23 +3158,11 @@ guiTypes = {
 				guiButtonType = {
 					name = "insyaa_invention_gene_tier4_bio"
 
-					position = { x = 426 y = 422 }
+					position = { x = 426 y = 423 }
 					quadTextureSprite = "GFX_artificery_innovation_society_small"
 					Orientation = "UPPER_LEFT"
 					scripted = yes
 					clicksound = back_click
-				}
-				instantTextBoxType= {
-					position = { x=282 y =375}
-					name = "gene_title_tier4_bio"
-					font = "Arial12"
-					borderSize = {x = 0 y = 0}	
-					maxWidth = 340
-					maxHeight = 20
-					text = ""	
-					orientation = "UPPER_LEFT"
-					scripted = yes
-					format = center
 				}
 
 				guiButtonType = {
@@ -3266,23 +3242,11 @@ guiTypes = {
 				guiButtonType = {
 					name = "insyaa_invention_precursor_tier4_bio"
 
-					position = { x = 426 y = 566 }
+					position = { x = 426 y = 524 }
 					quadTextureSprite = "GFX_artificery_innovation_military_small"
 					Orientation = "UPPER_LEFT"
 					scripted = yes
 					clicksound = back_click
-				}
-				instantTextBoxType= {
-					position = { x=282 y =519}
-					name = "precursor_title_tier4_bio"
-					font = "Arial12"
-					borderSize = {x = 0 y = 0}	
-					maxWidth = 340
-					maxHeight = 20
-					text = ""	
-					orientation = "UPPER_LEFT"
-					scripted = yes
-					format = center
 				}
 
 				guiButtonType = {

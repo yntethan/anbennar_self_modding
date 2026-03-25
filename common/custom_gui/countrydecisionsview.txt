@@ -282,18 +282,6 @@ custom_text_box = {
 	
 }
 custom_text_box = {
-	name = mechanim_title_tier4_bio
-	
-}
-custom_text_box = {
-	name = gene_title_tier4_bio
-	
-}
-custom_text_box = {
-	name = precursor_title_tier4_bio
-	
-}
-custom_text_box = {
 	name = tier4_title_menu
 }
 custom_text_box = {
@@ -317,6 +305,10 @@ custom_text_box = {
 	potential = {
 		artifice_invention_has_any_menu_open = yes
 	}
+}
+custom_icon = {
+	name = inventions_view_header
+	potential = { artifice_invention_has_any_menu_open = yes }
 }
 #Generic Tier 1-3 BGs
 custom_icon = {
