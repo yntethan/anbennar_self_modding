@@ -7611,12 +7611,12 @@ mechanim_automatory_spread = {
 		while = {
 			limit =  {
 				check_variable = {
-					which = mechanim_spread_country
+					which = mechanim_spread_current
 					value = 1
 				}
 			}
 			subtract_variable = {
-				which = mechanim_spread_country
+				which = mechanim_spread_current
 				value = 1
 			}
 			mechanim_automatory_spread_for_player = yes
@@ -7626,12 +7626,12 @@ mechanim_automatory_spread = {
 		while = {
 			limit =  {
 				check_variable = {
-					which = mechanim_spread_country
+					which = mechanim_spread_current
 					value = 1
 				}
 			}
 			subtract_variable = {
-				which = mechanim_spread_country
+				which = mechanim_spread_current
 				value = 1
 			}
 			reverse_mechanim_automatory_spread_for_player = yes
