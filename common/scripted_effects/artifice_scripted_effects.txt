@@ -7351,7 +7351,7 @@ mechanim_automatory_cooldown_effect = {
 			}
 		}
 		else = {
-			owner = { clr_province_flag = automatory_cooldown }
+			clr_country_flag = automatory_cooldown
 		}
 	}
 }
@@ -7399,15 +7399,7 @@ mechanim_automatory_cooldown_count_player = {
 				flag = automatory_built
 				days = 1825
 			}
-			OR = {
-				development = 15
-				AND = {
-					development = 4
-					owner = {
-						ai = yes
-					}
-				}
-			}
+			development = 15
 		}
 		if = {
 			limit = {
@@ -7424,7 +7416,7 @@ mechanim_automatory_cooldown_count_player = {
 			}
 		}
 		else = { #Spread to itself
-			mechanim_automatory_main_effect = yes
+			add_mechanim_minority_size_effect = yes
 			mechanim_automatory_additional_effects = yes
 		}
 
@@ -7456,26 +7448,22 @@ mechanim_automatory_cap_spread_country = {
 	}
 }
 mechanim_automatory_count_spread_per_year = {
-	if = {
-		limit = { has_estate_privilege = artifice_invention_industrial_automatories }
-		set_variable = {
-			which = mechanim_years_to_spread
-			value = 4 #One less than cooldown for now
-		}
-	}
-	else = {
-		set_variable = {
-			which = mechanim_years_to_spread
-			value = 9 #One less than cooldown for now
-		}		
-	}
 	set_variable = {
 		which = mechanim_spread_per_year
 		which = mechanim_spread_country
 	}
-	divide_variable = {
-		which = mechanim_spread_per_year
-		which = mechanim_years_to_spread
+	if = {
+		limit = { has_estate_privilege = artifice_invention_industrial_automatories }
+		divide_variable = {
+			which = mechanim_spread_per_year
+			value = 4 #One less than cooldown for now
+		}
+	}
+	else = {
+		divide_variable = {
+			which = mechanim_spread_per_year
+			value = 9 #One less than cooldown for now
+		}		
 	}
 	round_variable = {
    		which = mechanim_spread_per_year
@@ -7669,33 +7657,24 @@ mechanim_automatory_spread_for_player = {
 				save_event_target_as = mechanim_spread_province
 			}
 		}
-		if = {
-			limit = { has_saved_event_target = mechanim_spread_province }
-			event_target:mechanim_spread_province = {
-				#Main effect
-				mechanim_automatory_main_effect = yes
-				#Additional effects
-				mechanim_automatory_additional_effects = yes
-			}
-		}
-		else = { #If failed to find province to do normal spread finish with else
+		if = { #If failed to find province to do normal spread finish with else
+			limit = { NOT = { has_saved_event_target = mechanim_spread_province } } 
 			set_country_flag = mechanim_automatory_spread_finish_while_with_else #Cleared once while ends
 			random_owned_province = {
-				#Main effect else
-				mechanim_automatory_main_effect = yes
-				#Additional effects
-				mechanim_automatory_additional_effects = yes
+				save_event_target_as = mechanim_spread_province
 			}
 		}
 	}
 	else = {
-		set_country_flag = mechanim_automatory_spread_finish_while_with_else #Cleared once while ends
 		random_owned_province = {
-			#Main effect else
-			mechanim_automatory_main_effect = yes
-			#Additional effects
-			mechanim_automatory_additional_effects = yes
+			save_event_target_as = mechanim_spread_province
 		}
+	}
+	event_target:mechanim_spread_province = {
+		#Main effect
+		mechanim_automatory_main_effect = yes
+		#Additional effects
+		mechanim_automatory_additional_effects = yes
 	}
 }
 reverse_mechanim_automatory_spread_for_player = {
@@ -7719,39 +7698,33 @@ reverse_mechanim_automatory_spread_for_player = {
 			}
 			save_event_target_as = mechanim_spread_province
 		}
-		if = {
-			limit = { has_saved_event_target = mechanim_spread_province }
-			event_target:mechanim_spread_province = {
-				#Main effect
-				mechanim_automatory_main_effect = yes
-				#Additional effects
-				mechanim_automatory_additional_effects = yes
-			}
-		}
-		else = { #If failed to find province to do normal spread finish with else
+		if = { #If failed to find province to do normal spread finish with else
+			limit = { NOT = { has_saved_event_target = mechanim_spread_province } } 
 			set_country_flag = mechanim_automatory_spread_finish_while_with_else #Cleared once while ends
 			random_owned_province = {
-				#Main effect else
-				mechanim_automatory_main_effect = yes
-				#Additional effects
-				mechanim_automatory_additional_effects = yes
+				save_event_target_as = mechanim_spread_province
 			}
 		}
 	}
 	else = {
-		set_country_flag = mechanim_automatory_spread_finish_while_with_else #Cleared once while ends
 		random_owned_province = {
-			#Main effect else
-			mechanim_automatory_main_effect = yes
-			#Additional effects
-			mechanim_automatory_additional_effects = yes
+			save_event_target_as = mechanim_spread_province
 		}
+	}
+	event_target:mechanim_spread_province = {
+		#Main effect
+		mechanim_automatory_main_effect = yes
+		#Additional effects
+		mechanim_automatory_additional_effects = yes
 	}
 }
 mechanim_automatory_main_effect = {
 	if = {
-		limit = { OR = { has_large_mechanim_minority_trigger = yes culture_group = mechanim } owner = { ai = no } }
-		add_random_development = 1
+		limit = { OR = { has_large_mechanim_minority_trigger = yes culture_group = mechanim } }
+		if = {
+			limit = { owner = { ai = no } }
+			add_random_development = 1
+		}
 	}
 	else_if = {
 		limit = { NOT = { development = 6 } }
