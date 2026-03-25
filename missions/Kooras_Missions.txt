@@ -765,7 +765,7 @@ kooras_2 = {
 						NOT = {
 							trust = {
 								who = G43
-								value = 65
+								value = 75
 							}
 							G43 = {
 								has_opinion = {
@@ -838,7 +838,7 @@ kooras_2 = {
 						}
 						trust = {
 							who = G43
-							value = 65
+							value = 75
 						}
 						treasury = 500
 					}

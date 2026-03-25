@@ -83,9 +83,11 @@ country_event = {
 			name = kooras_harafic_trade
 			duration = 7300
 		}
-		add_trust = {
-			who = G43
-			value = 20
+		G43 = {
+			add_trust = {
+				who = ROOT
+				value = 20
+			}
 		}
 	}
 }
@@ -477,7 +479,7 @@ country_event = {
 
 	option = {
 		name = kooras_events.19.a
-		add_government_reform = 50
+		change_government_reform_progress = 50
 		add_casus_belli = {
 			target = G44
 			type = cb_vassalize_mission
