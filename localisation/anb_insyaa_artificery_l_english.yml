@@ -32,11 +32,11 @@
  #Mechanim
  artifice_invention_reverse_mechanim: "Reverse-Engineered Mechanim"
  artifice_invention_reverse_mechanim_desc: ""
- artifice_invention_reverse_mechanim.tt: "Gain the ability to build the Manufactory §YMechanim Automatory§!.\nAutomatories will spread §YMechanim Minorities§! in provinces you own every §Y10§! years, §Rdepleting the development§! of the province the building is based in.\n"
+ artifice_invention_reverse_mechanim.tt: "Gain the ability to build the Manufactory §YMechanim Automatory§!.\nAutomatories will spread up to §Y20§! §YMechanim Minorities§! in provinces you own every §Y10§! years, §Rdepleting the development§! of the province the building is based in.\n"
 
  artifice_invention_industrial_automatories: "Industrialised Automatories"
  artifice_invention_industrial_automatories_desc: ""
- artifice_invention_industrial_automatories.tt: "Gain the ability to build the Manufactory §YMechanim Automatory§!.\nAutomatories will spread §YMechanim Minorities§! in provinces you own every §Y5§! years, §Rdepleting the development§! of the province the building is based in.\n"
+ artifice_invention_industrial_automatories.tt: "Gain the ability to build the Manufactory §YMechanim Automatory§!.\nAutomatories will spread up to §Y20§! §YMechanim Minorities§! in provinces you own every §Y5§! years, §Rdepleting the development§! of the province the building is based in.\n"
 
  artifice_invention_memory_module: "Cultural Memory Module"
  artifice_invention_memory_module_desc: ""

@@ -2657,8 +2657,8 @@ largest_decrease_of_mechanim_tolerance_effect = {
 	generic_decrease_of_racial_tolerance_effect = { race = mechanim largest = yes }
 }
 
-add_mechanim_minority_size_effect = { #Please use this instead
-	generic_add_race_minority_size_effect = { race = mechanim } #Please dont use it solo
+add_mechanim_minority_size_effect = {
+	generic_add_race_minority_size_effect = { race = mechanim }
 }
 
 remove_mechanim_minority_size_effect = {

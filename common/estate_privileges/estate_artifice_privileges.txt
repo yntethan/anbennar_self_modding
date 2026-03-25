@@ -17043,14 +17043,13 @@ artifice_invention_memory_module = {
 		}
 		artifice_granted_10 = yes
 		custom_tooltip = artifice_invention_memory_module.tt
-	}
-
-	on_granted_province = {
-		if = {
-			limit = { fast_has_pop_of_race = { race = mechanim } }
-			add_province_modifier = {
-				name = artifice_memory_module_modifier
-				duration = -1
+		hidden_effect = {
+			every_owned_province = {
+				limit = { fast_has_pop_of_race = { race = mechanim } }
+				add_province_modifier = {
+					name = artifice_memory_module_modifier
+					duration = -1
+				}
 			}
 		}
 	}
@@ -17060,12 +17059,10 @@ artifice_invention_memory_module = {
 			artifice_inventions_currently_used_decrease = yes
 		}
 		artifice_remove_10 = yes
-	}
-
-	on_revoked_province = {
-		if = {
-			limit = { has_province_modifier = artifice_memory_module_modifier }
-			remove_province_modifier = artifice_memory_module_modifier
+		hidden_effect = {
+			every_owned_province = {
+				remove_province_modifier = artifice_memory_module_modifier
+			}
 		}
 	}
 
@@ -17074,12 +17071,10 @@ artifice_invention_memory_module = {
 			artifice_inventions_currently_used_decrease = yes
 		}
 		artifice_remove_10 = yes
-	}
-
-	on_invalid_province = {
-		if = {
-			limit = { has_province_modifier = artifice_memory_module_modifier }
-			remove_province_modifier = artifice_memory_module_modifier
+		hidden_effect = {
+			every_owned_province = {
+				remove_province_modifier = artifice_memory_module_modifier
+			}
 		}
 	}
 
