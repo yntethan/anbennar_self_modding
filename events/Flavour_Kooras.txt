@@ -6,7 +6,7 @@ country_event = {
 	id = kooras_events.1 #Resettling Ancestral Homes
 	title = kooras_events.1.t
 	desc = kooras_events.1.d
-	picture = SCOTTISH_MERCENARIES_eventPicture
+	picture = AZTEC_PYRAMID_eventPicture
 
 	is_triggered_only = yes
 	fire_only_once = yes
@@ -37,10 +37,10 @@ country_event = {
 }
 
 country_event = {
-	id = kooras_events.2 #A Great Rival
+	id = kooras_events.2 #Forever Our Rival
 	title = kooras_events.2.t
 	desc = kooras_events.2.d
-	picture = SCOTTISH_MERCENARIES_eventPicture
+	picture = northamericagfx_LAND_MILITARY_eventPicture
 
 	is_triggered_only = yes
 	fire_only_once = yes
@@ -68,10 +68,10 @@ country_event = {
 }
 
 country_event = {
-	id = kooras_events.3 #Our Brothers
+	id = kooras_events.3 #A Seat Around the Bonfire
 	title = kooras_events.3.t
 	desc = kooras_events.3.d
-	picture = SCOTTISH_MERCENARIES_eventPicture
+	picture = northamericagfx_DEBATE_REPUBLICAN_eventPicture
 
 	is_triggered_only = yes
 	fire_only_once = yes
@@ -91,10 +91,10 @@ country_event = {
 }
 
 country_event = {
-	id = kooras_events.4 #Asserting Our Dominance
+	id = kooras_events.4 #Expanding the League
 	title = kooras_events.4.t
 	desc = kooras_events.4.d
-	picture = SCOTTISH_MERCENARIES_eventPicture
+	picture = southamericagfx_COURT_eventPicture
 
 	is_triggered_only = yes
 	fire_only_once = yes
@@ -116,10 +116,10 @@ country_event = {
 }
 
 country_event = {
-	id = kooras_events.5 #Working Together
+	id = kooras_events.5 #Kinah or Tsahl?
 	title = kooras_events.5.t
 	desc = kooras_events.5.d
-	picture = SCOTTISH_MERCENARIES_eventPicture
+	picture = northamericagfx_CONQUEST_eventPicture
 
 	is_triggered_only = yes
 	fire_only_once = yes
@@ -145,7 +145,7 @@ country_event = {
 	id = kooras_events.6 #Learning From the Smallfolk
 	title = kooras_events.6.t
 	desc = kooras_events.6.d
-	picture = SCOTTISH_MERCENARIES_eventPicture
+	picture = ARTIFICE_GEAR_eventPicture
 
 	is_triggered_only = yes
 	fire_only_once = yes
@@ -160,10 +160,10 @@ country_event = {
 }
 
 country_event = {
-	id = kooras_events.7 #The Blood Trade
+	id = kooras_events.7 #A Wavecrossed Meeting
 	title = kooras_events.7.t
 	desc = kooras_events.7.d
-	picture = SCOTTISH_MERCENARIES_eventPicture
+	picture = northamericagfx_MERCHANTS_TALKING_eventPicture
 
 	is_triggered_only = yes
 	fire_only_once = yes
@@ -387,10 +387,10 @@ country_event = {
 }
 
 country_event = {
-	id = kooras_events.16 #Riftwatching
+	id = kooras_events.16 #Our Gilded Prison
 	title = kooras_events.16.t
 	desc = kooras_events.16.d
-	picture = SCOTTISH_MERCENARIES_eventPicture
+	picture = northamericagfx_GREAT_BUILDING_eventPicture
 
 	is_triggered_only = yes
 	fire_only_once = yes
@@ -418,7 +418,7 @@ country_event = {
 	id = kooras_events.17 #Coming of Age
 	title = kooras_events.17.t
 	desc = kooras_events.17.d
-	picture = SCOTTISH_MERCENARIES_eventPicture
+	picture = indiangfx_RELIGIOUS_CONVERSION_eventPicture
 
 	is_triggered_only = yes
 	fire_only_once = yes
@@ -445,10 +445,10 @@ country_event = {
 }
 
 country_event = {
-	id = kooras_events.18 #Our Roots
+	id = kooras_events.18 #Sheperding Harmony
 	title = kooras_events.18.t
 	desc = kooras_events.18.d
-	picture = SCOTTISH_MERCENARIES_eventPicture
+	picture = northamericagfx_EXPLORERS_eventPicture
 
 	is_triggered_only = yes
 	fire_only_once = yes
@@ -467,10 +467,10 @@ country_event = {
 }
 
 country_event = {
-	id = kooras_events.19 #Age of Wonders
+	id = kooras_events.19 #Eyes Closed, All-Seeing
 	title = kooras_events.19.t
 	desc = kooras_events.19.d
-	picture = SCOTTISH_MERCENARIES_eventPicture
+	picture = END_OF_TIME_eventPicture
 
 	is_triggered_only = yes
 	fire_only_once = yes
@@ -492,10 +492,10 @@ country_event = {
 }
 
 country_event = {
-	id = kooras_events.20 #TODO Kaiinpi end event
+	id = kooras_events.20 #Deep Beneath the Soil
 	title = kooras_events.20.t
 	desc = kooras_events.20.d
-	picture = SCOTTISH_MERCENARIES_eventPicture
+	picture = northamericagfx_FARMING_eventPicture
 
 	is_triggered_only = yes
 	fire_only_once = yes
@@ -583,10 +583,10 @@ country_event = {
 }
 
 country_event = {
-	id = kooras_events.21 #Braving the Deep Tide
+	id = kooras_events.21 #Our Prismatic Guardian
 	title = kooras_events.21.t
 	desc = kooras_events.21.d
-	picture = SCOTTISH_MERCENARIES_eventPicture
+	picture = FOUNTAIN_OF_YOUTH_eventPicture
 
 	is_triggered_only = yes
 	fire_only_once = yes
@@ -643,10 +643,10 @@ province_event = {
 }
 
 country_event = {
-	id = kooras_events.23 #Limits of Our Power
+	id = kooras_events.23 #Curing the Knowledge-Sickness
 	title = kooras_events.23.t
 	desc = kooras_events.23.d
-	picture = SCOTTISH_MERCENARIES_eventPicture
+	picture = MYSTIC_IN_PRAYER_eventPicture
 
 	is_triggered_only = yes
 	fire_only_once = yes
@@ -671,7 +671,7 @@ country_event = {
 	id = kooras_events.24 #Voices of the Ancestors
 	title = kooras_events.24.t
 	desc = kooras_events.24.d
-	picture = SCOTTISH_MERCENARIES_eventPicture
+	picture = INCAN_GODS_eventPicture
 
 	is_triggered_only = yes
 	fire_only_once = yes
@@ -699,7 +699,7 @@ country_event = {
 	id = kooras_events.25 #Raptures of the Deep
 	title = kooras_events.25.t
 	desc = kooras_events.25.d
-	picture = SCOTTISH_MERCENARIES_eventPicture
+	picture = LAKE_TREASURE_eventPicture
 
 	is_triggered_only = yes
 	fire_only_once = yes
@@ -724,7 +724,7 @@ country_event = {
 	id = kooras_events.26 #The Foreign Cities
 	title = kooras_events.26.t
 	desc = kooras_events.26.d
-	picture = SCOTTISH_MERCENARIES_eventPicture
+	picture = EUROPEAN_REFUGEES_eventPicture
 
 	is_triggered_only = yes
 	fire_only_once = yes
@@ -788,7 +788,7 @@ country_event = {
 	id = kooras_events.27 #The Arrival of the Small
 	title = kooras_events.27.t
 	desc = kooras_events.27.d
-	picture = SCOTTISH_MERCENARIES_eventPicture
+	picture = EUROPEAN_REFUGEES_eventPicture
 
 	is_triggered_only = yes
 	fire_only_once = yes
@@ -813,7 +813,7 @@ country_event = {
 	id = kooras_events.28 #Our New Partners
 	title = kooras_events.28.t
 	desc = kooras_events.28.d
-	picture = SCOTTISH_MERCENARIES_eventPicture
+	picture = northamericagfx_REFORM_eventPicture
 
 	is_triggered_only = yes
 	fire_only_once = yes
@@ -836,7 +836,7 @@ country_event = {
 	id = kooras_events.29 #The New Federation
 	title = kooras_events.29.t
 	desc = kooras_events.29.d
-	picture = SCOTTISH_MERCENARIES_eventPicture
+	picture = northamericagfx_REFORM_eventPicture
 
 	is_triggered_only = yes
 	fire_only_once = yes
@@ -856,7 +856,7 @@ country_event = {
 	id = kooras_events.30 #Union of Magic and Artificery
 	title = kooras_events.30.t
 	desc = kooras_events.30.d
-	picture = SCOTTISH_MERCENARIES_eventPicture
+	picture = DAMESTEAR_CORE_eventPicture
 
 	is_triggered_only = yes
 	fire_only_once = yes
@@ -1216,7 +1216,7 @@ country_event = {
 }
 
 country_event = {
-	id = kooras_events.34 #Blood dive trade good end
+	id = kooras_events.34 #New court mage
 	title = kooras_events.34.t
 	desc = kooras_events.34.d
 	picture = SCOTTISH_MERCENARIES_eventPicture
