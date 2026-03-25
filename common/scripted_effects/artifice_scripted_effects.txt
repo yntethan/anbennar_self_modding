@@ -7509,28 +7509,17 @@ mechanim_automatory_start_of_spread_effect = {
 	}
 }
 mechanim_automatory_spread_for_ai = {
-	if = {
+	random_owned_province = {
 		limit = {
-			NOT = { has_country_flag = mechanim_automatory_spread_finish_while_with_else } 
-		}
-		random_owned_province = {
-			limit = {
-				NOT = {
-					culture_group = mechanim
-					has_large_mechanim_minority_trigger = yes
-				}
-			}
-			save_event_target_as = mechanim_spread_province
-		}
-		if = { #If failed to find province to do normal spread finish with else
-			limit = { NOT = { has_saved_event_target = mechanim_spread_province } }
-			set_country_flag = mechanim_automatory_spread_finish_while_with_else #Cleared once while ends
-			random_owned_province = {
-				save_event_target_as = mechanim_spread_province
+			NOT = {
+				culture_group = mechanim
+				has_large_mechanim_minority_trigger = yes
 			}
 		}
+		save_event_target_as = mechanim_spread_province
 	}
-	else = {
+	if = { #If failed to find province to do normal spread finish with else
+		limit = { NOT = { has_saved_event_target = mechanim_spread_province } }
 		random_owned_province = {
 			save_event_target_as = mechanim_spread_province
 		}

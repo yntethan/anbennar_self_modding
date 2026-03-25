@@ -5224,7 +5224,7 @@ automatory = {
 		modifier = {
 			factor = 5
 			owner = {
-				NOT = { automatory = 6 }
+				NOT = { automatory = 5 }
 			}
 		}
 		modifier = {
