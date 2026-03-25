@@ -7659,7 +7659,7 @@ mechanim_automatory_spread_for_player = {
 			}
 		}
 		if = { #If failed to find province to do normal spread finish with else
-			limit = { owner = { NOT = { has_country_flag = found_mechanim_spread_province } } } #Cant use has_saved_event_target because we could see province from previous while
+			limit = { NOT = { has_country_flag = found_mechanim_spread_province } } #Cant use has_saved_event_target because we could see province from previous while
 			set_country_flag = mechanim_automatory_spread_finish_while_with_else #Cleared once while ends
 			random_owned_province = {
 				save_event_target_as = mechanim_spread_province
@@ -7704,7 +7704,7 @@ reverse_mechanim_automatory_spread_for_player = {
 			owner = { set_country_flag = found_mechanim_spread_province }
 		}
 		if = { #If failed to find province to do normal spread finish with else
-			limit = { owner = { NOT = { has_country_flag = found_mechanim_spread_province } } } #Cant use has_saved_event_target because we could see province from previous while
+			limit = { NOT = { has_country_flag = found_mechanim_spread_province } } #Cant use has_saved_event_target because we could see province from previous while
 			set_country_flag = mechanim_automatory_spread_finish_while_with_else #Cleared once while ends
 			random_owned_province = {
 				save_event_target_as = mechanim_spread_province
