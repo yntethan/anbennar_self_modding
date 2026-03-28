@@ -381,6 +381,21 @@ province_event = { #Suhan is fucking dead - died in peace
 	fire_only_once = yes
 	is_triggered_only = yes
 	major = yes
+	
+	immediate = {
+		hidden_effect = {
+			every_country = {
+				limit = {
+					religion = suhans_praxis
+				}
+				country_event = {
+					id = suhans_praxis_events.8
+					days = 90
+					random = 90
+				}
+			}
+		}
+	}
 
 	option = { 
 		name = rahen.10.a
@@ -404,6 +419,21 @@ country_event = { #Suhan is fucking dead - got dabbed on
 		event_target:suhan_center = {
 			region = bomdan_region
 			is_reformation_center = no
+		}
+	}
+	
+	immediate = {
+		hidden_effect = {
+			every_country = {
+				limit = {
+					religion = suhans_praxis
+				}
+				country_event = {
+					id = suhans_praxis_events.8
+					days = 90
+					random = 90
+				}
+			}
 		}
 	}
 
