@@ -1373,6 +1373,14 @@ country_event = {
 						}
 						every_war_enemy_country = { white_peace = PREV }
 					}
+					# Apply a negative dip rep modifier to make it harder for neighbors to call in their allies.
+					# Should push the tag below 0 dip rep until they can no longer call in allies. 
+					if = { limit = { diplomatic_reputation = 5 }
+						add_country_modifier = { name = B54_cmod_dont_call_allies_2 duration = 32 } # 2.5 years + 2 months to be safe
+					}
+					else = {
+						add_country_modifier = { name = B54_cmod_dont_call_allies_1 duration = 32 }
+					}
 					declare_war_with_cb = {
 						who = ROOT
 						casus_belli = cb_war_of_the_black_tower

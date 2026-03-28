@@ -41550,6 +41550,9 @@ B54_cmod_magic_project_mod_11_1 = { necromancy_experience_mod = 0.25 }
 # Given to enemies.
 B54_cmod_anti_esthil = { land_forcelimit = 50 global_regiment_cost = -1 }
 B54_cmod_the_gleaming_blade = { land_morale = 0.2 }
+B54_cmod_dont_call_allies_1 = { diplomatic_reputation = -5 }
+B54_cmod_dont_call_allies_2 = { diplomatic_reputation = -10 }
+
 #Star Rider Shenanigans!
 I69_starstruck_observatory = {
 	monthly_splendor = 0.5
