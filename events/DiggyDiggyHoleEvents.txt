@@ -5499,7 +5499,6 @@ country_event = {
 			}
 		}
 		hidden_effect = { 
-			set_global_flag = marrhold_tunnel_opened
 			country_event = { id = diggy.403 days = 3650 } #10 years
 		}
 	}
