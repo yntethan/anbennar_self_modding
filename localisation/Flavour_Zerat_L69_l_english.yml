@@ -77,8 +77,8 @@
  zerat_the_final_arbiter_title:0 "The Final Arbiter"
  zerat_the_final_arbiter_desc:0 ""
 
- zerat_the_ashana_threat_title:0 "The Ashhana Threat"
- zerat_the_ashana_threat_desc:0 ""
+ zerat_the_ashhana_threat_title:0 "The Ashhana Threat"
+ zerat_the_ashhana_threat_desc:0 ""
 
  zerat_our_most_loyal_lords_title:0 "Our Most Loyal Lords"
  zerat_our_most_loyal_lords_desc:0 ""
@@ -178,10 +178,10 @@
  flavour_zerat.14.d:0 "Final Empire is here"
  flavour_zerat.14.a:0 "Anzaras purpose is complete"
 
- flavour_zerat.1001.t:0 "Power"
- flavour_zerat.1001.d:0 "Resurgence or ships"
- flavour_zerat.1001.a:0 "Resurgence"
- flavour_zerat.1001.b:0 "Ships"
+ #flavour_zerat.1001.t:0 "Power"
+ #flavour_zerat.1001.d:0 "Resurgence or ships"
+ #flavour_zerat.1001.a:0 "Resurgence"
+ #flavour_zerat.1001.b:0 "Ships"
  flavour_zerat.1010.t:0 "The Inevitable Decline"
  flavour_zerat.1010.d:0 "With no more aura, everyone is trying to mog us"
  flavour_zerat.1010.a:0 "Not again"
@@ -311,7 +311,7 @@
  zerat_you_suck:0 "A Wind Blown Over"
  zerat_emperor_return:0 "The Rightful Emperor's Return"
  zerat_the_last_gasp:0 "The Last Gasp"
- zerat_prototype_ashana_compounds:0 "Prototype Ashhana Compunds"
+ zerat_prototype_ashhana_compounds:0 "Prototype Ashhana Compunds"
  zerat_prototype_ashhana_compounds_upgraded:0 "Prototype Ashhana Compunds"
  zerat_one_lizard:0 "One Lizardfolk"
  zerat_one_lizard_2:0 "One Lizardfolk"
@@ -379,12 +379,12 @@
  zerat_anzaran_march:0 "Is an Anzara March"
  kuvunika_bypass_tt:0 "Unlock the §YKuvunika Citadel§! Great Project"
  zerat_triplet_capital_decision_title:0 "The Triplet Capitals"
- zerat_triplet_capital_decision_desc:0 "Choose your capital of to spread aura"
+ zerat_triplet_capital_decision_desc:0 ""
  zerat_until_moved_capital:0 "Until we move our Capital"
 
  #Anzara March
  anzara_march_title:0 "Anzara March"
- anzara_march_long_desc:0 "They farm aura for us"
+ anzara_march_long_desc:0 ""
 
  #Anzalkatsa Stuff
  anzalkatsa_the_sovereign_doubled:0 "A Sovereign Reborn"

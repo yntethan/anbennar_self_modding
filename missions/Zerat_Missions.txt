@@ -1659,7 +1659,7 @@ zerat_4 = {
 	has_country_shield = yes
 	potential = { tag = L69 } 
 
-	zerat_the_ashana_threat = {
+	zerat_the_ashhana_threat = {
 		icon = ned_dykes
 		position = 3
 		required_missions = { zerat_to_defy_fate } 
@@ -1672,8 +1672,14 @@ zerat_4 = {
 					}
 					NOT = {
 						owned_by = ROOT
-						has_tax_building_trigger = yes
 					}
+				}
+				AND = {
+					OR = {
+						province_id = 5970 #Adgur Province
+						province_id = 5976 #Karashan Province
+					}
+					NOT = { has_tax_building_trigger = yes }
 				}
 				AND = {
 					OR = {
@@ -1695,11 +1701,15 @@ zerat_4 = {
 			adgur_area = { #Adgur
 				type = all
 				owned_by = ROOT
+			}
+			5970 = { #Adgur Province
 				has_tax_building_trigger = yes
 			}
 			karashan_area = { #Karashan
 				type = all
 				owned_by = ROOT
+			}
+			5976 = { #Karashan Province
 				has_tax_building_trigger = yes
 			}
 			5977 = { #Kagyan
@@ -1723,7 +1733,7 @@ zerat_4 = {
 				set_base_tax = 1
 				set_base_production = 1
 				add_province_modifier = {
-					name = zerat_prototype_ashana_compounds
+					name = zerat_prototype_ashhana_compounds
 					duration = -1
 				}
 			}
@@ -1731,7 +1741,7 @@ zerat_4 = {
 				set_base_tax = 1
 				set_base_production = 1
 				add_province_modifier = {
-					name = zerat_prototype_ashana_compounds
+					name = zerat_prototype_ashhana_compounds
 					duration = -1
 				}
 			}
@@ -1864,7 +1874,7 @@ zerat_4 = {
 				NOT = { owned_by = ROOT }
 				AND = {
 					NOT = { culture = ichiadza_lizardfolk }
-					NOT = { has_province_modifier = zerat_prototype_ashana_compounds } 
+					NOT = { has_province_modifier = zerat_prototype_ashhana_compounds } 
 				}
 			}
 		} 
@@ -1884,7 +1894,7 @@ zerat_4 = {
 							owned_by = ROOT
 							OR = {
 								culture = ichiadza_lizardfolk
-								has_province_modifier = zerat_prototype_ashana_compounds
+								has_province_modifier = zerat_prototype_ashhana_compounds
 							}
 						}
 					}
@@ -2328,13 +2338,13 @@ zerat_5 = {
 	zerat_the_lands_reclaimed = {
 		icon = ned_dykes
 		position = 4
-		required_missions = { zerat_the_ashana_threat } 
+		required_missions = { zerat_the_ashhana_threat } 
 		provinces_to_highlight = {  
 			OR = {
 				area = adgur_area
 				area = karashan_area
 			}
-			NOT = { has_province_modifier = zerat_prototype_ashana_compounds }
+			NOT = { has_province_modifier = zerat_prototype_ashhana_compounds }
 			NOT = {
 				AND = {
 					religion = anzalkatsa
@@ -2352,7 +2362,7 @@ zerat_5 = {
 			karashan_area = {
 				type = all
 				OR = {
-					has_province_modifier = zerat_prototype_ashana_compounds
+					has_province_modifier = zerat_prototype_ashhana_compounds
 					AND = {
 						religion = anzalkatsa
 						culture = ichiadza_lizardfolk
@@ -2507,7 +2517,7 @@ zerat_5 = {
 
 		effect = {  
 			add_country_modifier = {
-				name = zerat_push_out_the_ashana
+				name = zerat_push_out_the_ashhana
 				duration = 18250 # 50 years
 			}
 			anzara_add_gov_power = { amount = 10 }
@@ -2518,32 +2528,32 @@ zerat_5 = {
 					limit = { culture = ashhana_lizardfolk }
 					add_nationalism = -10
 					add_province_modifier = {
-						name = zerat_the_last_stand_of_ashana
+						name = zerat_the_last_stand_of_ashhana
 						duration = -1
 					}
 				}
 			}
 			5997 = { #Yokitsa
 				add_province_modifier = {
-					name = zerat_prototype_ashana_compounds
+					name = zerat_prototype_ashhana_compounds
 					duration = -1
 				}
 			}
 			6002 = { #Adou Tsarat
 				add_province_modifier = {
-					name = zerat_prototype_ashana_compounds
+					name = zerat_prototype_ashhana_compounds
 					duration = -1
 				}
 			}
 			5982 = { #Aktilessis
 				add_province_modifier = {
-					name = zerat_prototype_ashana_compounds
+					name = zerat_prototype_ashhana_compounds
 					duration = -1
 				}
 			}
 			5992 = { #Khagatzir
 				add_province_modifier = {
-					name = zerat_prototype_ashana_compounds
+					name = zerat_prototype_ashhana_compounds
 					duration = -1
 				}
 			}
@@ -2557,7 +2567,7 @@ zerat_5 = {
 		provinces_to_highlight = {  
 			OR = {
 				AND = {
-					has_province_modifier = zerat_prototype_ashana_compounds
+					has_province_modifier = zerat_prototype_ashhana_compounds
 					OR = {
 						base_tax = 1
 						base_production = 1
@@ -2582,7 +2592,7 @@ zerat_5 = {
 				all_owned_province = {
 					OR = {
 						NOT = { 
-							has_province_modifier = zerat_prototype_ashana_compounds
+							has_province_modifier = zerat_prototype_ashhana_compounds
 						}
 						AND = {
 							base_tax = 1
@@ -2600,7 +2610,7 @@ zerat_5 = {
 			}
 			NOT = {
 				any_province = {
-					NOT = { has_province_modifier = zerat_prototype_ashana_compounds }
+					NOT = { has_province_modifier = zerat_prototype_ashhana_compounds }
 					culture = ashhana_lizardfolk
 				}
 			}
@@ -2611,7 +2621,7 @@ zerat_5 = {
 			hidden_effect = {  
 				every_owned_province = {
 					limit = {
-						has_province_modifier = zerat_prototype_ashana_compounds
+						has_province_modifier = zerat_prototype_ashhana_compounds
 					}
 					add_base_manpower = 3
 					kill_units = {
@@ -2619,7 +2629,7 @@ zerat_5 = {
 						type = infantry
 						amount = 5
 					}
-					remove_province_modifier = zerat_prototype_ashana_compounds
+					remove_province_modifier = zerat_prototype_ashhana_compounds
 					add_province_modifier = {
 						name = zerat_prototype_ashhana_compounds_upgraded
 						duration = -1
