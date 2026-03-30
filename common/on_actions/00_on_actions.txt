@@ -25282,14 +25282,14 @@ on_conquest = {
 			}
 			owner = {
 				country_event = {
-					id = ardimya.13
+					id = ardimya.14
 				}			
 			}
 		}
 		else = { 
 			owner = {
 				country_event = {
-					id = ardimya.14
+					id = ardimya.13
 				}		
 			}
 
