@@ -22800,6 +22800,33 @@ defined_text = {
 	}
 }
 
+defined_text = {
+	name = GetDaughterSonPref
+	random = no
+	text = {
+		localisation_key = EV_DAUGHTER
+		trigger = {
+			culture_group = harpy
+		}
+	}
+	text = {
+		localisation_key = EV_SON
+	}
+}
+defined_text = {
+	name = GetDaughterSonPrefHerHim
+	random = no
+	text = {
+		localisation_key = EV_HER
+		trigger = {
+			culture_group = harpy
+		}
+	}
+	text = {
+		localisation_key = EV_HIM
+	}
+}
+
 
 #Zerat
 defined_text = {
