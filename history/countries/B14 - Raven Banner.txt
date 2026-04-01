@@ -30,5 +30,4 @@ capital = 802
 	}
 	add_ruler_personality = obsessive_perfectionist_personality
 	add_ruler_personality = fierce_negotiator_personality
-	add_ruler_personality = renowned_adventurer_personality
 }
