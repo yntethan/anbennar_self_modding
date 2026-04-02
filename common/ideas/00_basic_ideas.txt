@@ -1199,6 +1199,15 @@ exploration_ideas = {
 		cb_on_primitives = yes
 	}
 
+	trigger = {
+		NOT = {
+			AND = {
+				capital_scope = { continent = oceania }
+				stormwall_is_open = no
+			}
+		}
+	}
+
 	quest_for_the_new_world	= {
 		may_explore = yes
 		naval_attrition = -0.1 #1.35
@@ -1735,6 +1744,15 @@ expansion_ideas = {
 
 	bonus = {
  		min_autonomy_in_territories = -0.1
+	}
+
+	trigger = {
+		NOT = {
+			AND = {
+				capital_scope = { continent = oceania }
+				stormwall_is_open = no
+			}
+		}
 	}
 
 	additional_colonists = {
