@@ -3937,6 +3937,11 @@ ameion_harbouring_the_traitor = {
 	yearly_deacy = 2
 }
 
+kharazartha_opinion = {
+	opinion = 50
+}
+
+
 kooras_happy_smallfolk = {
 	opinion = 100
 	yearly_decay = 2
