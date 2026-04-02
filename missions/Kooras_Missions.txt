@@ -1599,6 +1599,15 @@ kooras_3 = {
 			else = {
 				add_dip_power = 100
 			}
+			2088 = {
+				change_province_name = "Yomo Kyin"
+			}
+			2083 = {
+				change_province_name = "Mestli Kyin"
+			}
+			2078 = {
+				change_province_name = "Sutsumek Kyin"
+			}	
 		}
 	}
 
