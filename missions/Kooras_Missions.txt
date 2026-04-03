@@ -1727,6 +1727,7 @@ kooras_4 = {
 			capital_scope = {
 				kill_units = {
 					who = owner
+					type = infantry
 					amount = 4
 				}
 				add_building = native_palisade
@@ -1939,6 +1940,7 @@ kooras_5 = {
 				}
 				kill_units = {
 					who = owner
+					type = infantry
 					amount = 4
 				} 
 				spawn_units_for = { type = barque who = ROOT amount = 4 }
@@ -2114,6 +2116,7 @@ kooras_5 = {
 				2079 = {
 					kill_units = {
 						who = owner
+						type = infantry
 						amount = 10
 					}
 				}

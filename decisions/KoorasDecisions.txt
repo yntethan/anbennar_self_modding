@@ -118,6 +118,7 @@ country_decisions = {
                     change_tribal_land = ROOT
                     kill_units = {
                         who = ROOT
+                        type = infantry
 				    	amount = 4
                     }
 				}
