@@ -3331,7 +3331,7 @@ weapons = {
 		gronstunad_building_authority_effect = { value = 5 }
 		on_production_manufactory_built_effect = yes
 		on_built_manufactory_effect = yes
-		B54_se_add_manufactory_province_modifiers = { weapons = yes }
+		B54_se_add_manufactory_province_modifiers = yes
 	}
 
 	on_destroyed = {
@@ -3801,7 +3801,7 @@ farm_estate = {
 			}
 		}
 		
-		B54_se_add_manufactory_province_modifiers = { farm_estate = yes }
+		B54_se_add_manufactory_province_modifiers = yes
 		if = { #Flying Hound
 			limit = {
 				owner = { has_country_flag = B43_feed_the_homeland_1_flag }
@@ -4889,7 +4889,7 @@ mage_tower = {
 			}
 		}
 
-		B54_se_add_manufactory_province_modifiers = { mage_tower = yes}
+		B54_se_add_manufactory_province_modifiers = yes
 
 		if = { #Black Herd - Refund 50% of the cost
 			limit = { FROM = { has_government_attribute = magocratic_caehnate_mage_towers } }

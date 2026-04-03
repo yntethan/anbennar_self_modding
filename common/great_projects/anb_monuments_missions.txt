@@ -4073,10 +4073,10 @@ bladeskeep_shaded_monument = {
 	on_destroyed = { }
 	can_upgrade_trigger = { 
 		owner = { is_or_was_tag = { tag = B54 } }
-		if = { limit = { 817 = { has_great_project = { type = bladeskeep_shaded_monument tier = 2 } } }
+		if = { limit = { has_great_project = { type = bladeskeep_shaded_monument tier = 2 } }
 			owner = { is_ruler_num_school_level_3 = { amount = 6 } }
 		}
-		else_if = { limit = { 817 = { has_great_project = { type = bladeskeep_shaded_monument tier = 1 } } }
+		else_if = { limit = { has_great_project = { type = bladeskeep_shaded_monument tier = 1 } }
 			owner = { is_ruler_num_school_level_3 = { amount = 4 } }
 		}
 		else = {

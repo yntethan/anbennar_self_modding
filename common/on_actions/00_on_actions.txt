@@ -18366,12 +18366,7 @@ on_province_owner_change = {
 		}
 
 		# Apply manufactory-based modifiers.
-		trigger_switch = {
-			on_trigger = has_building
-			mage_tower = { B54_se_add_manufactory_province_modifiers = { mage_tower = yes } }
-			weapons = { B54_se_add_manufactory_province_modifiers = { weapons = yes } }
-			farm_estate = { B54_se_add_manufactory_province_modifiers = { farm_estate = yes } }
-		}
+		B54_se_add_manufactory_province_modifiers = yes
 
 		# Applying Morgurax modifiers
 		# Instead of calculating whether Morgurax is 3 provinces away from the province for every province, 

@@ -1710,7 +1710,7 @@ custom_icon = {
 
 	frame = {
 		number = 1
-		trigger = { check_variable = { which = var_B54_gov_power_monthly_change value = 1 } }
+		trigger = { check_variable = { which = var_B54_gov_power_monthly_change value = 0 } }
 	}
 	frame = {
 		number = 2
@@ -1749,7 +1749,7 @@ custom_button = {
 	}
 	frame = {
 		number = 2
-		trigger = { NOT = { has_country_modifier = B54_cmod_necronomics_aid_construction } }
+		trigger = { always = yes }
 	}
 }
 custom_button = {
@@ -1785,7 +1785,7 @@ custom_button = {
 	}
 	frame = {
 		number = 3
-		trigger = { mission_completed = B54_mission_the_deadmines has_country_flag = B54_cflag_deadmines_disabled }
+		trigger = { always = yes }
 	}
 }
 custom_button = {
@@ -1821,7 +1821,7 @@ custom_button = {
 	}
 	frame = {
 		number = 3
-		trigger = { mission_completed = B54_mission_reapfields has_country_flag = B54_cflag_reapfields_disabled }
+		trigger = { always = yes }
 	}
 }
 custom_button = {
@@ -1857,7 +1857,7 @@ custom_button = {
 	}
 	frame = {
 		number = 3
-		trigger = { at_least_magic_project_level = { project = esthil_necronomics level = 1 } NOT = { has_country_flag = B54_cflag_necronomics_aid_development_enabled } }
+		trigger = { always = yes }
 	}
 }
 
@@ -1923,7 +1923,7 @@ custom_icon = {
 	}
 	frame = {
 		number = 2
-		trigger = { NOT = { check_variable = { which = var_B54_raise_fraction_manpower value = 5 } } }
+		trigger = { always = yes }
 	}
 }
 custom_icon = {
@@ -1936,7 +1936,7 @@ custom_icon = {
 	}
 	frame = {
 		number = 2
-		trigger = { NOT = { check_variable = { which = var_B54_raise_fraction_manpower value = 10 } } }
+		trigger = { always = yes }
 	}
 }
 custom_icon = {
@@ -1949,7 +1949,7 @@ custom_icon = {
 	}
 	frame = {
 		number = 2
-		trigger = { NOT = { check_variable = { which = var_B54_raise_fraction_manpower value = 15 } } }
+		trigger = { always = yes }
 	}
 }
 custom_icon = {
@@ -1962,7 +1962,7 @@ custom_icon = {
 	}
 	frame = {
 		number = 2
-		trigger = { NOT = { check_variable = { which = var_B54_raise_fraction_manpower value = 20 } } }
+		trigger = { always = yes }
 	}
 }
 custom_icon = {
@@ -1975,7 +1975,7 @@ custom_icon = {
 	}
 	frame = {
 		number = 2
-		trigger = { NOT = { check_variable = { which = var_B54_raise_fraction_manpower value = 25 } } }
+		trigger = { always = yes }
 	}
 }
 custom_icon = {
@@ -1988,7 +1988,7 @@ custom_icon = {
 	}
 	frame = {
 		number = 2
-		trigger = { NOT = { check_variable = { which = var_B54_raise_fraction_manpower value = 30 } } }
+		trigger = { always = yes }
 	}
 }
 custom_icon = {
@@ -2001,7 +2001,7 @@ custom_icon = {
 	}
 	frame = {
 		number = 2
-		trigger = { NOT = { check_variable = { which = var_B54_raise_fraction_manpower value = 35 } } }
+		trigger = { always = yes }
 	}
 }
 custom_icon = {
@@ -2014,7 +2014,7 @@ custom_icon = {
 	}
 	frame = {
 		number = 2
-		trigger = { NOT = { check_variable = { which = var_B54_raise_fraction_manpower value = 40 } } }
+		trigger = { always = yes }
 	}
 }
 
@@ -2034,7 +2034,7 @@ custom_icon = {
 	}
 	frame = {
 		number = 2
-		trigger = { NOT = { check_variable = { which = var_B54_raise_fraction_manpower value = 5 } } }
+		trigger = { always = yes }
 	}
 }
 custom_icon = {
@@ -2047,7 +2047,7 @@ custom_icon = {
 	}
 	frame = {
 		number = 2
-		trigger = { NOT = { check_variable = { which = var_B54_raise_fraction_manpower value = 10 } } }
+		trigger = { always = yes }
 	}
 }
 custom_icon = {
@@ -2060,7 +2060,7 @@ custom_icon = {
 	}
 	frame = {
 		number = 2
-		trigger = { NOT = { check_variable = { which = var_B54_raise_fraction_manpower value = 15 } } }
+		trigger = { always = yes }
 	}
 }
 custom_icon = {
@@ -2073,7 +2073,7 @@ custom_icon = {
 	}
 	frame = {
 		number = 2
-		trigger = { NOT = { check_variable = { which = var_B54_raise_fraction_manpower value = 20 } } }
+		trigger = { always = yes }
 	}
 }
 custom_icon = {
@@ -2086,7 +2086,7 @@ custom_icon = {
 	}
 	frame = {
 		number = 2
-		trigger = { NOT = { check_variable = { which = var_B54_raise_fraction_manpower value = 25 } } }
+		trigger = { always = yes }
 	}
 }
 custom_icon = {
@@ -2099,7 +2099,7 @@ custom_icon = {
 	}
 	frame = {
 		number = 2
-		trigger = { NOT = { check_variable = { which = var_B54_raise_fraction_manpower value = 30 } } }
+		trigger = { always = yes }
 	}
 }
 custom_icon = {
@@ -2112,7 +2112,7 @@ custom_icon = {
 	}
 	frame = {
 		number = 2
-		trigger = { NOT = { check_variable = { which = var_B54_raise_fraction_manpower value = 35 } } }
+		trigger = { always = yes }
 	}
 }
 custom_icon = {
@@ -2125,7 +2125,7 @@ custom_icon = {
 	}
 	frame = {
 		number = 2
-		trigger = { NOT = { check_variable = { which = var_B54_raise_fraction_manpower value = 40 } } }
+		trigger = { always = yes }
 	}
 }
 custom_icon = {
@@ -2138,7 +2138,7 @@ custom_icon = {
 	}
 	frame = {
 		number = 2
-		trigger = { NOT = { check_variable = { which = var_B54_raise_fraction_manpower value = 45 } } }
+		trigger = { always = yes }
 	}
 }
 custom_icon = {
@@ -2151,7 +2151,7 @@ custom_icon = {
 	}
 	frame = {
 		number = 2
-		trigger = { NOT = { check_variable = { which = var_B54_raise_fraction_manpower value = 50 } } }
+		trigger = { always = yes }
 	}
 }
 

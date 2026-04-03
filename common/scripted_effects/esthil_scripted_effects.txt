@@ -377,7 +377,7 @@ B54_se_subtract_construction_cost = {
 B54_se_subtract_construction_cost_effect = {
 	if = { limit = { owner = { NOT = { check_variable = { which = var_B54_total_gov_power value = $gov_power_cost$ } } } }
 		custom_tooltip = B54_tt_cost_unaffordable
-		cancel_construction = yes # Does not actually work, hence the hidden event, but is here for tooltip purposes.
+		tooltip = { cancel_construction = yes } # Does not actually work, hence the hidden event, but is here for tooltip purposes.
 		hidden_effect = { province_event = { id = flavor_esthil.104 } }
 		FROM = { country_event = { id = flavor_esthil.102 } }
 	}
@@ -528,39 +528,26 @@ B54_se_purge_effect = {
 # Province scope
 B54_se_add_manufactory_province_modifiers = {
 	hidden_effect = {
-		if = { limit = { owner = { is_or_was_tag = { tag = B54 } has_government_attribute = B54_custom_attribute_esthil_necronomics }  }
-			[[weapons]
-				if = { limit = { owner = { mission_completed = B54_mission_from_souls_to_steel } }
+		if = { limit = { owner = { is_or_was_tag = { tag = B54 } } }
+			if = { limit = { owner = { has_government_attribute = B54_custom_attribute_esthil_necronomics } }
+				if = { limit = { has_building = weapons owner = { mission_completed = B54_mission_from_souls_to_steel } }
 					if = { limit = { has_building = mage_tower }
 						B54_se_apply_current_deadmines_reapfields = { type = deadmines }
 					}
 					add_province_modifier = { name = B54_pmod_esthil_manufactory_bonus duration = -1 }
 				}
-			]
-			[[farm_estate]
-				if = { limit = { owner = { mission_completed = B54_mission_reapfields } }
+				if = { limit = { has_building = farm_estate owner = { mission_completed = B54_mission_reapfields } }
 					if = { limit = { has_building = mage_tower }
 						B54_se_apply_current_deadmines_reapfields = { type = reapfields }
 					}
 					add_province_modifier = { name = B54_pmod_esthil_manufactory_bonus duration = -1 }
 				}
-			]
-			[[mage_tower]
-				if = { limit = { has_building = weapons owner = { mission_completed = B54_mission_from_souls_to_steel } }
-					B54_se_apply_current_deadmines_reapfields = { type = deadmines }
-				}
-				else_if = { limit = { has_building = farm_estate owner = { mission_completed = B54_mission_reapfields } }
-					B54_se_apply_current_deadmines_reapfields = { type = reapfields }
-				}
-
-			]
-		}
-		[[mage_tower] 
-			if = { limit = { owner = { has_estate_privilege = estate_mages_B54_necrocratic_administration } }
+			}
+			if = { limit = { has_building = mage_tower owner = { has_estate_privilege = estate_mages_B54_necrocratic_administration } }
 				add_province_modifier = { name = B54_pmod_necrocratic_administration duration = -1 }
 				add_province_modifier = { name = B54_pmod_esthil_manufactory_bonus duration = -1 }
 			}		
-		]
+		}
 	}
 }
 
@@ -627,7 +614,17 @@ B54_se_remove_manufactory_province_modifiers = {
 			]
 
 			# Simplest to just always remove the manufactory bonus and then reapply if valid.
-			if = { limit = { OR = { has_building = weapons has_building = farm_estate has_building = mage_tower } }
+			if = { 
+				limit = { 
+					OR = { 
+						has_building = weapons 
+						has_building = farm_estate 
+						AND = {
+							has_building = mage_tower 
+							owner = { has_estate_privilege = estate_mages_B54_necrocratic_administration }
+						}
+					} 
+				}
 				add_province_modifier = { name = B54_pmod_esthil_manufactory_bonus duration = -1 }
 			}
 		}
@@ -838,42 +835,14 @@ B54_se_on_battle_won = {
 
 # Country scope, brick the MT
 B54_se_brick_MT = {
-	custom_tooltip = B54_tt_brick_MT
 	hidden_effect = {
-		complete_mission = B54_mission_gather_canrecs_texts
-		complete_mission = B54_mission_lodge_of_necromancers
-		complete_mission = B54_mission_in_morgurax_footsteps
-		complete_mission = B54_mission_a_source_of_power
-		complete_mission = B54_mission_the_invaders
-		complete_mission = B54_mission_breaking_new_ground
-		complete_mission = B54_mission_necrocrats
-		complete_mission = B54_mission_reapfields
-		complete_mission = B54_mission_the_eastern_tower
-		complete_mission = B54_mission_the_esthil_academy_of_magic
-		complete_mission = B54_mission_the_castonath_academy
-		complete_mission = B54_mission_castonath_restored
-		complete_mission = B54_mission_necronomic_theory
-		complete_mission = B54_mission_from_souls_to_steel
-		complete_mission = B54_mission_the_practice_of_necronomics
-		complete_mission = B54_mission_the_deadmines
-		complete_mission = B54_mission_dealing_with_saboteurs
-		complete_mission = B54_mission_legitimize_our_rule
-		complete_mission = B54_mission_within_white_walls
-		complete_mission = B54_mission_order_of_the_sapphire_eye
-		complete_mission = B54_mission_inviting_claimants
-		complete_mission = B54_mission_needs_must
-		complete_mission = B54_mission_gleam_no_more
-		complete_mission = B54_mission_putting_down_zealots
-		complete_mission = B54_mission_zaamalot
-		complete_mission = B54_mission_rule_from_the_skies
-		complete_mission = B54_mission_the_traitors_due
-		complete_mission = B54_mission_morgurax
-		complete_mission = B54_mission_black_empire_rising
-		complete_mission = B54_mission_let_the_drowned_serve
-		complete_mission = B54_mission_inner_circle_everliving
-
 		# Let player go AotD if they want.
+		set_country_flag = B54_cflag_varina_died
+		swap_non_generic_missions = yes
 		clr_country_flag = B54_cflag_no_undead_army
+	}
+	country_event = {
+		id = flavor_esthil.51
 	}
 }
 

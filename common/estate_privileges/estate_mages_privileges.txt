@@ -1218,9 +1218,6 @@ estate_mages_magocratic_administration = {
 	max_absolutism = -5
 	conditional_modifier = { trigger = { has_absolutism_reduction_for_estate_privileges = yes } modifier = { max_absolutism = 1 } }
 	land_share = 5
-	# Checking religion and tag is presumably faster than iterating through country flags, so while there are two cases using that,
-	# it's probably faster to do it this way rather than using country flags. However, if much more gets added in the future, it
-	# might be better to use a flag-based approach. 
 	is_valid = {
 		NOT = { religion = gods_of_the_taychend religion = oren_nayiru }
 		NOT = { AND = { is_or_was_tag = { tag = B54 } mission_completed = B54_mission_necrocrats } }
@@ -1383,8 +1380,6 @@ estate_mages_development_of_mage_towers = {
 	influence = 0.05
 	max_absolutism = -5
 	conditional_modifier = { trigger = { has_absolutism_reduction_for_estate_privileges = yes } modifier = { max_absolutism = 1 } }
-	# When it's only disabled for 2 nations, it's probably faster to check for specific tags rather than a country flag. If more nations
-	# disable the privilege future, then it might be better to check for a country flag rather than tags. 
 	is_valid = { 
 		NOT = { tag = I02 } 
 		NOT = { AND = { is_or_was_tag = { tag = B54 } mission_completed = B54_mission_necrocrats } }

@@ -1816,6 +1816,24 @@ country_event = {
 	}
 }
 
+# Death of a Dream
+country_event = {
+	id = flavor_esthil.51
+	title = flavor_esthil.51.t
+	desc = flavor_esthil.51.d
+	picture = BIG_BOOK_eventPicture
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "flavor_esthil.51.a"
+		ai_chance = {
+			factor = 100
+		}
+		custom_tooltip = B54_tt_varina_has_died
+	}
+}
+
 ## Necronomics events
 
 # Ran out of gov power, turn off Deadmines and Reapfields.

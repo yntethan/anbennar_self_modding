@@ -216,6 +216,9 @@
  flavor_esthil.50.d: "Floodborn lore dump. TL;DR after the Crimson Deluge, mages in Escann would undergo something called 'The Drowning' that probably killed them, but if they survived they would become very powerful. Their power means that they can be quite useful to us."
  flavor_esthil.50.a: "Excellent."
 
+ flavor_esthil.51.t: "Death of a Dream"
+ flavor_esthil.51.d: "Varina has died, and though her achievements will remain, the rulers that come after her share neither the dream nor the drive to drive [B54.GetName] to the same heights as Varina would have done."
+ flavor_esthil.51.a: "A tragic end."
 
  # War of the Black Tower buildup
  flavor_esthil.30.t: "The Fruits of Undead Labor"
@@ -601,6 +604,8 @@
  B54_tt_no_castanor: "\nCompleting this mission will §Rprevent§! us from §YReviving Castan's Empire§!."
 
  esthil_tt_14: "Every non-monstrous nation in Cannor gains -150 relations with us."
+
+ B54_tt_varina_has_died: "We have lost access to the §Y[B54.GetName]§! mission tree."
 
  # Privileges
  estate_mages_B54_mistress_of_the_lodge: "Mistress of the Lodge"

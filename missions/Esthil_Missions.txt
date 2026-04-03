@@ -5,6 +5,7 @@ esthil_missions_a1 = {
 	has_country_shield = yes
 	potential = {
 		tag = B54
+		NOT = { has_country_flag = B54_cflag_varina_died }
 	}
 
 	B54_mission_gather_canrecs_texts = {
@@ -177,6 +178,7 @@ esthil_missions_b1 = {
 	has_country_shield = yes
 	potential = {
 		tag = B54
+		NOT = { has_country_flag = B54_cflag_varina_died }
 	}
 
 	B54_mission_breaking_new_ground = {
@@ -382,6 +384,7 @@ esthil_missions_c1 = {
 	has_country_shield = yes
 	potential = {
 		tag = B54
+		NOT = { has_country_flag = B54_cflag_varina_died }
 	}
 
 	B54_mission_the_eastern_tower = {
@@ -786,6 +789,7 @@ esthil_missions_d1 = {
 	has_country_shield = yes
 	potential = {
 		tag = B54
+		NOT = { has_country_flag = B54_cflag_varina_died }
 	}
 
 	B54_mission_legitimize_our_rule = {
@@ -959,6 +963,7 @@ esthil_missions_d1_hidden = {
 	potential = {
 		tag = B54
 		has_country_flag = B54_cflag_unlock_mission_dealing_with_saboteurs
+		NOT = { has_country_flag = B54_cflag_varina_died }
 	}
 
 	B54_mission_dealing_with_saboteurs = {
@@ -993,6 +998,7 @@ esthil_missions_e1 = {
 	has_country_shield = yes
 	potential = {
 		tag = B54
+		NOT = { has_country_flag = B54_cflag_varina_died }
 	}
 
 	B54_mission_within_white_walls = {
@@ -1332,6 +1338,7 @@ esthil_missions_b2 = {
 	potential = {
 		tag = B54
 		has_country_flag = B54_cflag_unlock_mission_putting_down_zealots
+		NOT = { has_country_flag = B54_cflag_varina_died }
 	}
 
 	B54_mission_putting_down_zealots = {
@@ -1380,6 +1387,7 @@ esthil_missions_b3 = {
 	potential = {
 		tag = B54
 		has_country_flag = B54_cflag_unlock_mission_zaamalot
+		NOT = { has_country_flag = B54_cflag_varina_died }
 	}
 
 	B54_mission_zaamalot = {
@@ -1411,6 +1419,7 @@ esthil_missions_b4 = {
 	potential = {
 		tag = B54
 		has_country_flag = B54_cflag_unlock_mission_part_two
+		NOT = { has_country_flag = B54_cflag_varina_died }
 	}
 
 	B54_mission_rule_from_the_skies = {
@@ -1447,6 +1456,7 @@ esthil_missions_c2 = {
 	potential = {
 		tag = B54
 		has_country_flag = B54_cflag_unlock_mission_part_two
+		NOT = { has_country_flag = B54_cflag_varina_died }
 	}
 
 	B54_mission_the_traitors_due = {
@@ -1537,6 +1547,7 @@ esthil_missions_d2 = {
 	potential = {
 		tag = B54
 		has_country_flag = B54_cflag_unlock_mission_gleam_no_more
+		NOT = { has_country_flag = B54_cflag_varina_died }
 	}
 
 	B54_mission_gleam_no_more = {
@@ -1605,6 +1616,7 @@ esthil_missions_d3 = {
 	potential = {
 		tag = B54
 		has_country_flag = B54_cflag_unlock_mission_part_two
+		NOT = { has_country_flag = B54_cflag_varina_died }
 	}
 
 	B54_mission_let_the_drowned_serve = {
