@@ -412,7 +412,7 @@ country_event = {
 			mil = 4
 			age = 25
 		}
-		add_ruler_personality = scholar
+		add_ruler_personality = scholar_personality
 	}
 }
 

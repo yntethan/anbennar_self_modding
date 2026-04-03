@@ -1611,40 +1611,23 @@ estate_action_GRANT_DRAFT_ARTIFICERS_ARTIFICE = {
 estate_action_BUILD_MAGICAL_LONGHOUSE = {
 	if = {
 		limit = {
-			NOT = {
-				gommiochand_area = {
-					type = any
-					has_building = mage_tower
-				}
-				koonbepa_area = {
-					type = any
-					has_building = mage_tower
-				}
-				taldoud_kaysa_area = {
-					type = any
-					has_building = mage_tower
-				}
-				mestikardu_area = {
-					type = any
-					has_building = mage_tower
-				}
-				the_tokal_area = {
-					type = any
-					has_building = mage_tower
-				}
-				zurzumexia_area = {
-					type = any
-					has_building = mage_tower
-				}
-				pontuzex_area = {
-					type = any
-					has_building = mage_tower
-				}
-				mikidaxepi_area = {
-					type = any
-					has_building = mage_tower
-				}
-			} 
+			all_owned_province = {
+    			OR = {
+        			area = gommiochand_area
+        			area = koonbepa_area
+        			area = taldoud_kaysa_area
+        			area = mestikardu_area
+        			area = the_tokal_area
+        			area = zurzumexia_area
+        			area = pontuzex_area
+        			area = mikidaxepi_area
+    			}
+    			NOT = {
+        			area_for_scope_province = {
+            			has_building = mage_tower
+        			}
+   				}
+			}
 		}
 		random_owned_province = {
 			limit = {

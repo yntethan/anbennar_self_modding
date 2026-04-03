@@ -34,7 +34,7 @@ kooras_1 = {
 				}
 				treasury = 50
 				G44 = {
-					has_90_opinion_improved_relation = yes
+					has_90_opinion_improved_relation = { target = ROOT }
 				}
 			}
 			else_if = {
@@ -450,7 +450,7 @@ kooras_2 = {
                         		}
 							}
 							G43 = {
-								has_90_opinion_improved_relation = yes
+								has_90_opinion_improved_relation =  { target = ROOT }
 							}
 						}
 					}
@@ -505,7 +505,7 @@ kooras_2 = {
                         }
 					}
 					G43 = {
-						has_90_opinion_improved_relation = yes
+						has_90_opinion_improved_relation =  { target = ROOT }
 					}
 				}
 			}
@@ -635,7 +635,7 @@ kooras_2 = {
 						tag = G03
 					}
 				}
-				2079 = {
+				2149 = {
 					has_building = native_ceremonial_fire_pit
 				}
 			}
