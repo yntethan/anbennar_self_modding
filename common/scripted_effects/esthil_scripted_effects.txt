@@ -375,15 +375,15 @@ B54_se_subtract_construction_cost = {
 # Province scope
 # Yes, it needs to be if if-NOT rather than if else, otherwise the building is not cancelled, even after doing it via an event. Idk man.
 B54_se_subtract_construction_cost_effect = {
-	if = { limit = { owner = { NOT = { check_variable = { which = var_B54_total_gov_power value = $gov_power_cost$ } } } }
+	if = { limit = { FROM = { NOT = { check_variable = { which = var_B54_total_gov_power value = $gov_power_cost$ } } } }
 		custom_tooltip = B54_tt_cost_unaffordable
 		tooltip = { cancel_construction = yes } # Does not actually work, hence the hidden event, but is here for tooltip purposes.
 		hidden_effect = { province_event = { id = flavor_esthil.104 } }
 		FROM = { country_event = { id = flavor_esthil.102 } }
 	}
-	if = { limit = { owner = { check_variable = { which = var_B54_total_gov_power value = $gov_power_cost$ } } }
+	if = { limit = { FROM = { check_variable = { which = var_B54_total_gov_power value = $gov_power_cost$ } } }
 		custom_tooltip = B54_tt_aid_construction_cost_$gov_power_cost$
-		hidden_effect = { owner = { change_variable = { which = var_B54_total_gov_power value = -$gov_power_cost$ } } }
+		hidden_effect = { FROM = { change_variable = { which = var_B54_total_gov_power value = -$gov_power_cost$ } } }
 	}
 }
 
@@ -566,8 +566,6 @@ B54_se_remove_manufactory_province_modifiers = {
 					clr_province_flag = B54_pflag_deadmines_province
 					owner = { B54_se_decrement_deadmines_reapfields = { type = deadmines } }
 				}
-
-				remove_province_modifier = B54_pmod_esthil_manufactory_bonus
 			]
 			[[farm_estate]
 				remove_province_modifier = B54_pmod_reapfields_active_1
@@ -581,8 +579,6 @@ B54_se_remove_manufactory_province_modifiers = {
 					clr_province_flag = B54_pflag_reapfields_province
 					owner = { B54_se_decrement_deadmines_reapfields = { type = reapfields } }
 				}
-
-				remove_province_modifier = B54_pmod_esthil_manufactory_bonus
 			]
 			[[mage_tower]
 				remove_province_modifier = B54_pmod_deadmines_active_1
@@ -609,11 +605,11 @@ B54_se_remove_manufactory_province_modifiers = {
 					owner = { B54_se_decrement_deadmines_reapfields = { type = reapfields } }
 				}
 
-				remove_province_modifier = B54_pmod_esthil_manufactory_bonus
 				remove_province_modifier = B54_pmod_necrocratic_administration
 			]
-
+				
 			# Simplest to just always remove the manufactory bonus and then reapply if valid.
+			remove_province_modifier = B54_pmod_esthil_manufactory_bonus
 			if = { 
 				limit = { 
 					OR = { 

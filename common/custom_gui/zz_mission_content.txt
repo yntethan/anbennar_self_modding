@@ -1891,11 +1891,16 @@ custom_button = {
 	trigger = { 
 		hidden_trigger = { 
 			check_variable = { which = var_B54_raise_fraction_gov_power value = 5 }
-			OR = {
-				exactly_magic_project_level = { project = army_of_the_dead level = 3 }
+		}
+		if = { limit = { NOT = { exactly_magic_project_level = { project = army_of_the_dead level = 3 } } }
+			custom_trigger_tooltip = {
+				tooltip = B54_tt_necronomics_btn_more_soldiers_gated_till_aotd_3
 				NOT = { check_variable = { which = var_B54_raise_fraction_manpower value = 25 } }
 			}
-		} 
+		}
+		else = {
+			hidden_trigger = { always = yes }
+		}
 	}
 
 	effect = {

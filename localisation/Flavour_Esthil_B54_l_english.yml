@@ -708,6 +708,7 @@
 
  B54_tt_necronomics_btn_more_workers: "Direct our Necromancers to raise more slain enemies as workers, increasing the proportion of casualties in won battles going to §PToiling Souls§! by §Y5%§!. (Currently: §Y[Root.var_B54_raise_fraction_gov_power.GetValue]%§!/[dyn_loc_B54_casualty_proportion])"
  B54_tt_necronomics_btn_more_soldiers: "Direct our Necromancers to raise more slain enemies as soldiers, increasing the proportion of casualties in won battles being raised as undead warriors by §Y5%§!. (Currently: §Y[Root.var_B54_raise_fraction_manpower.GetValue]%§!/[dyn_loc_B54_casualty_proportion])[dyn_loc_B54_necronomics_cap]"
+ B54_tt_necronomics_btn_more_soldiers_gated_till_aotd_3: "We have assigned less than §Y25%§! of recovered casualties to manpower."
 
  dyn_loc_B54_necronomics_cap_active: "\n\nUntil the final stage of the §YArmy of the Dead§! project has been completed, §Rat most§! §Y25%§! of casualties can be turned into §YManpower§!."
 
