@@ -1879,29 +1879,6 @@ country_event = {
 
 # Aid Construction
 country_event = {
-	id = flavor_esthil.102
-	title = flavor_esthil.102.t
-	desc = flavor_esthil.102.d
-	picture = BIG_BOOK_eventPicture
-	
-	is_triggered_only = yes
-	hidden = yes
-
-	immediate = {
-		hidden_effect = {
-			B54_se_disable_aid_construction = yes
-		}
-	}
-
-	option = {
-		name = "flavor_esthil.102.a"
-		ai_chance = {
-			factor = 100
-		}
-		country_event = { id = flavor_esthil.103 }
-	}
-}
-country_event = {
 	id = flavor_esthil.103
 	title = flavor_esthil.103.t
 	desc = flavor_esthil.103.d

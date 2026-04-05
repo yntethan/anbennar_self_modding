@@ -18457,18 +18457,9 @@ on_province_owner_change = {
 		B54_se_add_manufactory_province_modifiers = yes
 
 		# Applying Morgurax modifiers
-		# Instead of calculating whether Morgurax is 3 provinces away from the province for every province, 
-		# that changes owner, simply apply Morgurax modifiers to all valid provinces once, using a dummy
-		# modifier to prevent it from firing repeatedly.
-		if = { 
-			limit = { 
-				has_saved_global_event_target = B54_global_et_morgurax_location 
-				NOT = { owner = { has_country_modifier = B54_cdummymod_morgurax_once_a_day } } 
-			}
-			owner = { add_country_modifier = { name = B54_cdummymod_morgurax_once_a_day duration = 1 hidden = yes } }
-			event_target:B54_global_et_morgurax_location = {
-				B54_se_apply_morgurax_modifiers = yes
-			}
+		if = { limit = { has_province_flag = B54_pflag_in_morgurax_range }
+			clr_province_flag = B54_pflag_in_morgurax_range
+			add_province_modifier = { name = B54_pmod_morgurax_dread duration = -1 }
 		}
 	}
 	if = { limit = { FROM = { is_or_was_tag = { tag = B54 } } }

@@ -379,7 +379,7 @@ B54_se_subtract_construction_cost_effect = {
 		custom_tooltip = B54_tt_cost_unaffordable
 		tooltip = { cancel_construction = yes } # Does not actually work, hence the hidden event, but is here for tooltip purposes.
 		hidden_effect = { province_event = { id = flavor_esthil.104 } }
-		FROM = { country_event = { id = flavor_esthil.102 } }
+		FROM = { B54_se_disable_aid_construction = yes country_event = { id = flavor_esthil.103 } }
 	}
 	if = { limit = { FROM = { check_variable = { which = var_B54_total_gov_power value = $gov_power_cost$ } } }
 		custom_tooltip = B54_tt_aid_construction_cost_$gov_power_cost$
@@ -705,10 +705,13 @@ B54_se_move_morgurax_to_province = {
 			# Clean up existing Morgurax modifiers
 			every_neighbor_province = {
 				remove_province_modifier = B54_pmod_morgurax_dread
+				clr_province_flag = B54_pflag_in_morgurax_range
 				every_neighbor_province = {
 					remove_province_modifier = B54_pmod_morgurax_dread
+					clr_province_flag = B54_pflag_in_morgurax_range
 					every_neighbor_province = {
 						remove_province_modifier = B54_pmod_morgurax_dread
+						clr_province_flag = B54_pflag_in_morgurax_range
 					}
 				}
 			}
@@ -742,17 +745,26 @@ B54_se_apply_morgurax_modifiers = {
 	hidden_effect = {
 		every_neighbor_province = { limit = { is_wasteland = no }
 			if = { limit = { owner = { is_or_was_tag = { tag = B54 } } }
-				add_province_modifier = { name = B54_pmod_morgurax_dread duration = -1 } 
+				add_province_modifier = { name = B54_pmod_morgurax_dread duration = -1 }
+			}
+			else = {
+				set_province_flag = B54_pflag_in_morgurax_range
 			}
 			if = { limit = { event_target:B54_global_et_morgurax_location = { has_great_project = { type = the_north_citadel_morgurax_monument tier = 2 } } }
 				every_neighbor_province = { limit = { is_wasteland = no }
 					if = { limit = { owner = { is_or_was_tag = { tag = B54 } } }
-						add_province_modifier = { name = B54_pmod_morgurax_dread duration = -1 } 
+						add_province_modifier = { name = B54_pmod_morgurax_dread duration = -1 }
+					}
+					else = {
+						set_province_flag = B54_pflag_in_morgurax_range
 					}
 					if = { limit = { event_target:B54_global_et_morgurax_location = { has_great_project = { type = the_north_citadel_morgurax_monument tier = 3 } } }
 						every_neighbor_province = { limit = { is_wasteland = no }
 							if = { limit = { owner = { is_or_was_tag = { tag = B54 } } }
-								add_province_modifier = { name = B54_pmod_morgurax_dread duration = -1 } 
+								add_province_modifier = { name = B54_pmod_morgurax_dread duration = -1 }
+							}
+							else = {
+								set_province_flag = B54_pflag_in_morgurax_range
 							}
 						}
 					}
