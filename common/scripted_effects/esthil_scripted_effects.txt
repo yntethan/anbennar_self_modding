@@ -786,7 +786,7 @@ B54_se_on_battle_won = {
 
 		set_variable = { which = var_B54_raise_gov_power which = raise_undead }
 
-		# Check whether Undead Army is cast.
+		# Check whether player has Undead Mil.
 		if = { limit = { has_country_modifier = undead_military }
 			# Multiply by fraction assigned to raising undead.
 			multiply_variable = { which = var_B54_raise_gov_power which = var_B54_raise_fraction_gov_power }
@@ -794,12 +794,12 @@ B54_se_on_battle_won = {
 
 			multiply_variable = { which = raise_undead which = var_B54_raise_fraction_manpower }
 			
-			if = { limit = { has_country_flag = hide_necromancy_on_battle }
-				divide_variable = { raise_undead = 1000 }
-				var_effect_granular = { effect = add_manpower var = raise_undead sign = + }
-			}
 			if = { limit = { NOT = { has_country_flag = hide_necromancy_on_battle } }
 				country_event = { id = magic_project_army_of_the_dead.21 }
+			}
+			else = {
+				divide_variable = { raise_undead = 1000 }
+				var_effect_granular = { effect = add_manpower var = raise_undead sign = + }				
 			}
 		}
 		else_if = { 
