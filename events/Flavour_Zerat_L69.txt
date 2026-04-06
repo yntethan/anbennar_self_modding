@@ -476,7 +476,7 @@ country_event = { #The Rogue Naga
 	trigger = {
 		is_year = 1475
 		num_of_owned_provinces_with = {
-			value = 15
+			value = 10
 			NOT = { culture = ichiadza_lizardfolk }
 		}
 	}
@@ -484,7 +484,7 @@ country_event = { #The Rogue Naga
 	immediate = {
 		hidden_effect = {
 			for = {
-				amount = 15
+				amount = 10
 				effect = "
 					random_owned_province = {
 						limit = {
@@ -709,6 +709,7 @@ country_event = { #Zerat Claim Hidden EVent
 	picture = DIPLOMACY_eventPicture
 
 	is_triggered_only = yes
+	hidden = yes
 
 	trigger = {
 		had_country_flag = {
