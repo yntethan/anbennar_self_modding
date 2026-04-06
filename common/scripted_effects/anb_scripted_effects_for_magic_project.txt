@@ -268,8 +268,10 @@ kill_a_lich_effect = {
 		change_dip = -6
 		change_mil = -6
 
-		if = { limit = { tag = B54 has_country_flag = esthil_varina_lich }
-			B54_se_brick_MT = yes
+		if = { limit = { has_country_flag = esthil_varina_lich }
+			if = { limit = { tag = B54 }
+				B54_se_brick_MT = yes
+			}
 
 			# Clear Varina flags
 			clr_ruler_flag = esthil_varina
