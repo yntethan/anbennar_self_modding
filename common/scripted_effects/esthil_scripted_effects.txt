@@ -54,8 +54,10 @@ B54_on_estate_study_effect = {
 			hidden_effect = { clr_country_flag = B54_cflag_reapfields_upgrade_pending }
 			B54_se_upgrade_deadmines_reapfields = { type = reapfields }
 		}
-		if = { limit = { has_country_flag = necromancy_advancement is_estate_necromancy_level_2 = yes }
-			change_variable = { which = var_B54_raise_fraction_gov_power 	value = 10 }
+		hidden_effect = {
+			if = { limit = { has_country_flag = necromancy_advancement is_estate_necromancy_level_2 = yes }
+				change_variable = { which = var_B54_raise_fraction_gov_power 	value = 10 }
+			}
 		}
 	}
 }
@@ -72,7 +74,7 @@ B54_se_disable_aid_construction = {
 
 # Country scope
 B54_se_enable_aid_development = {
-	if = { limit = { check_variable = { which = var_B54_total_gov_power value = 1000 } }
+	if = { limit = { check_variable = { which = var_B54_total_gov_power value = 2500 } }
 		if = { limit = { exactly_magic_project_level = { project = esthil_necronomics level = 3 } }
 			custom_tooltip = B54_tt_enable_aid_development_all_provinces_tt
 			tooltip = { add_province_modifier = { name = B54_pmod_necronomics_aid_development_3 duration = -1 } }
@@ -158,38 +160,36 @@ B54_se_calc_monthly_change = {
 }
 
 # Country scope
-B54_se_recalculate_necronomics_vars = {
-	# Total gov power should not be recalculated.
-	set_variable = { which = var_B54_deadmines_upkeep 			value = 0 }
-	set_variable = { which = var_B54_deadmines_num 				value = 0 }
-	set_variable = { which = var_B54_reapfields_upkeep 			value = 0 }
-	set_variable = { which = var_B54_reapfields_num 			value = 0 }
-	set_variable = { which = var_B54_dev 						value = 0 }	
-
-	every_owned_province = {
-		if = { limit = { has_province_flag = B54_pflag_deadmines_province }
-			owner = { B54_se_increment_deadmines_reapfields = { type = deadmines } }
-		}
-		if = { limit = { has_province_flag = B54_pflag_reapfields_province }
-			owner = { B54_se_increment_deadmines_reapfields = { type = reapfields } }
-		}
-	}
-
-	set_variable = { which = var_B54_deadmines_upkeep which = var_B54_deadmines_num }
-	multiply_variable = { which = var_B54_deadmines_upkeep which = var_B54_deadmines_cost }
-	set_variable = { which = var_B54_reapfields_upkeep which = var_B54_reapfields_num }
-	multiply_variable = { which = var_B54_reapfields_upkeep which = var_B54_reapfields_cost }
-
-	B54_se_calc_monthly_change = yes
-}
+# Not used in the MT, but was useful for diagnostics.
+# B54_se_recalculate_necronomics_vars = {
+# 	# Total gov power should not be recalculated.
+# 	set_variable = { which = var_B54_deadmines_upkeep 			value = 0 }
+# 	set_variable = { which = var_B54_deadmines_num 				value = 0 }
+# 	set_variable = { which = var_B54_reapfields_upkeep 			value = 0 }
+# 	set_variable = { which = var_B54_reapfields_num 			value = 0 }
+# 	set_variable = { which = var_B54_dev 						value = 0 }	
+# 
+# 	every_owned_province = {
+# 		if = { limit = { has_province_flag = B54_pflag_deadmines_province }
+# 			owner = { B54_se_increment_deadmines_reapfields = { type = deadmines } }
+# 		}
+# 		if = { limit = { has_province_flag = B54_pflag_reapfields_province }
+# 			owner = { B54_se_increment_deadmines_reapfields = { type = reapfields } }
+# 		}
+# 	}
+# 
+# 	set_variable = { which = var_B54_deadmines_upkeep which = var_B54_deadmines_num }
+# 	multiply_variable = { which = var_B54_deadmines_upkeep which = var_B54_deadmines_cost }
+# 	set_variable = { which = var_B54_reapfields_upkeep which = var_B54_reapfields_num }
+# 	multiply_variable = { which = var_B54_reapfields_upkeep which = var_B54_reapfields_cost }
+# 
+# 	B54_se_calc_monthly_change = yes
+# }
 
 # Country scope
 B54_se_upgrade_deadmines_reapfields = {
 	custom_tooltip = B54_tt_necronomics_upgrade_$type$
 	hidden_effect = {
-		set_variable = { which = var_B54_temp which = var_B54_$type$_cost }
-		set_variable = { which = var_B54_$type$_total_cost which = var_B54_$type$_num }
-
 		if = { limit = { has_country_flag = B54_cflag_$type$_level_2 }
 			set_country_flag = B54_cflag_$type$_level_3
 			clr_country_flag = B54_cflag_$type$_level_2
