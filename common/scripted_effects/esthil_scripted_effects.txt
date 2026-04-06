@@ -459,7 +459,7 @@ B54_se_subtract_development_cost_effect = {
 
 			# Special case: capital gets up to -50% dev cost discount based on total development, which is not counted as local dev cost for some reason.
 			if = { limit = { PREV = { is_capital = yes } }
-				# Yes, it needs to be done like this, because total_development does not work with export_to_variable, since it 
+				# It did not work until I did it like this.
 				if = { limit = { total_development = 1000 } # Max discount.
 					set_variable = { which = var_B54_capital_total_dev_discount value = 0.5 }
 				}
