@@ -551,13 +551,6 @@ magic_advancement_abort_all_effect = { #Indiscriminate. Assumes nothing about yo
 		if = { limit = { is_or_was_tag = { tag = B54 } }
 			clr_country_flag = esthil_necronomics_project
 
-			clr_country_flag = B54_cflag_project_stage_1_event_1_happened
-			clr_country_flag = B54_cflag_project_stage_1_event_2_happened
-			clr_country_flag = B54_cflag_project_stage_2_event_1_happened
-			clr_country_flag = B54_cflag_project_stage_2_event_2_happened
-			clr_country_flag = B54_cflag_project_stage_3_event_1_happened
-			clr_country_flag = B54_cflag_project_stage_3_event_2_happened
-
 			remove_country_modifier = B54_cmod_magic_project_mod_1_1
 			remove_country_modifier = B54_cmod_magic_project_mod_1_2
 			remove_country_modifier = B54_cmod_magic_project_mod_2_1

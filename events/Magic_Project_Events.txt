@@ -9561,9 +9561,9 @@ country_event = {
 
 	is_triggered_only = yes
 
-	trigger = { NOT = { has_country_flag = B54_cflag_project_stage_1_event_1_happened } }
+	trigger = { NOT = { has_country_flag = magic_project_second_event_happened } }
 
-	immediate = { set_country_flag = in_magic_progress_event set_country_flag = B54_cflag_project_stage_1_event_1_happened }
+	immediate = { set_country_flag = in_magic_progress_event set_country_flag = magic_project_second_event_happened }
 	after = { clr_country_flag = in_magic_progress_event }
 	
 	option = {
@@ -9588,10 +9588,10 @@ country_event = {
 
 	is_triggered_only = yes
 
-	trigger = { NOT = { has_country_flag = B54_cflag_project_stage_1_event_2_happened } }
+	trigger = { NOT = { has_country_flag = magic_project_third_event_happened } }
 
 	immediate = { 
-		set_country_flag = in_magic_progress_event set_country_flag = B54_cflag_project_stage_1_event_2_happened 
+		set_country_flag = in_magic_progress_event set_country_flag = magic_project_third_event_happened 
 		hidden_effect = {
 			random_owned_province = { limit = { OR = { has_terrain = farmlands has_terrain = grasslands } } 
 				save_event_target_as = prov1
@@ -9693,9 +9693,9 @@ country_event = {
 
 	is_triggered_only = yes
 
-	trigger = { NOT = { has_country_flag = B54_cflag_project_stage_2_event_1_happened } }
+	trigger = { NOT = { has_country_flag = magic_project_second_event_happened } }
 
-	immediate = { set_country_flag = in_magic_progress_event set_country_flag = B54_cflag_project_stage_2_event_1_happened }
+	immediate = { set_country_flag = in_magic_progress_event set_country_flag = magic_project_second_event_happened }
 	after = { clr_country_flag = in_magic_progress_event }
 	
 	option = {
@@ -9721,9 +9721,9 @@ country_event = {
 
 	is_triggered_only = yes
 
-	trigger = { NOT = { has_country_flag = B54_cflag_project_stage_2_event_2_happened } }
+	trigger = { NOT = { has_country_flag = magic_project_third_event_happened } }
 
-	immediate = { set_country_flag = in_magic_progress_event set_country_flag = B54_cflag_project_stage_2_event_2_happened }
+	immediate = { set_country_flag = in_magic_progress_event set_country_flag = magic_project_third_event_happened }
 	after = { clr_country_flag = in_magic_progress_event }
 	
 	option = {
@@ -9805,9 +9805,9 @@ country_event = {
 
 	is_triggered_only = yes
 
-	trigger = { NOT = { has_country_flag = B54_cflag_project_stage_3_event_1_happened } }
+	trigger = { NOT = { has_country_flag = magic_project_second_event_happened } }
 
-	immediate = { set_country_flag = in_magic_progress_event set_country_flag = B54_cflag_project_stage_3_event_1_happened }
+	immediate = { set_country_flag = in_magic_progress_event set_country_flag = magic_project_second_event_happened }
 	after = { clr_country_flag = in_magic_progress_event }
 	
 	option = {
@@ -9832,9 +9832,9 @@ country_event = {
 
 	is_triggered_only = yes
 
-	trigger = { NOT = { has_country_flag = B54_cflag_project_stage_3_event_2_happened } }
+	trigger = { NOT = { has_country_flag = magic_project_third_event_happened } }
 
-	immediate = { set_country_flag = in_magic_progress_event set_country_flag = B54_cflag_project_stage_3_event_2_happened }
+	immediate = { set_country_flag = in_magic_progress_event set_country_flag = magic_project_third_event_happened }
 	after = { clr_country_flag = in_magic_progress_event }
 	
 	option = {
