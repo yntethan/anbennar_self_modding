@@ -18461,6 +18461,19 @@ on_province_owner_change = {
 			clr_province_flag = B54_pflag_in_morgurax_range
 			add_province_modifier = { name = B54_pmod_morgurax_dread duration = -1 }
 		}
+
+		# Apply dev cost discount from gov mechanic, if active.
+		if = { limit = { owner = { has_country_flag = B54_cflag_necronomics_aid_development_enabled } } }
+			if = { limit = { owner = { exactly_magic_project_level = { project = esthil_necronomics level = 3 } } }
+				add_province_modifier = { name = B54_pmod_necronomics_aid_development_3 duration = -1 }
+			}
+			else_if = { limit = { owner = { exactly_magic_project_level = { project = esthil_necronomics level = 2 } } }
+				add_province_modifier = { name = B54_pmod_necronomics_aid_development_2 duration = -1 }
+			}
+			else = {
+				add_province_modifier = { name = B54_pmod_necronomics_aid_development_1 duration = -1 }
+			}
+		}
 	}
 	if = { limit = { FROM = { is_or_was_tag = { tag = B54 } } }
 		if = { limit = { has_province_flag = B54_pflag_deadmines_province }
