@@ -1964,7 +1964,7 @@ estate_artificers_porcelain_shields = { #Blocks siege magic on ramparts
 	loyalty = -0.05
 	influence = 0.1
 	is_valid = {
-
+		NOT = { has_country_flag = artifice_no_base_privileges }
 	}
 	can_select = {
 		OR = {
