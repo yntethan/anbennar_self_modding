@@ -14,6 +14,8 @@ country_event = {
 	hidden = yes
 	
 	immediate = {
+		# Uncommented because this mission "reward" turned out to be a negative. If BD ever gets reworked,
+		# and this becomes a net positive, this should be reenabled.
 		# hidden_effect = {
 		# 	if = { limit = { Z99 = { was_tag = B54 mission_completed = B54_mission_inner_circle_everliving } }
 		# 		set_ruler_flag = immortal_ruler

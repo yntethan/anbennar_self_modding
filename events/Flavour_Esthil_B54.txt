@@ -1688,7 +1688,16 @@ country_event = {
 				spawn_rebels = { type = castonath_patrician_rebel size = 3 }
 				if = { limit = { NOT = { has_fort_building_trigger = yes } }
 					add_building = fort_16th
+					set_province_flag = B54_pflag_fort_built
 				}
+			}
+		}
+	}
+
+	after = {
+		hidden_effect = {
+			castonath_area = {
+				clr_province_flag = B54_pflag_fort_built
 			}
 		}
 	}
@@ -1704,7 +1713,7 @@ country_event = {
 			castonath_area = {
 				spawn_rebels = { type = castonath_patrician_rebel size = 3 win = yes }
 				spawn_rebels = { type = castonath_patrician_rebel size = 3 }
-				if = { limit = { NOT = { has_fort_building_trigger = yes } }
+				if = { limit = { has_province_flag = B54_pflag_fort_built }
 					add_building = fort_16th
 				}
 			}
