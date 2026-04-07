@@ -552,8 +552,8 @@
 
  B54_tt_the_practice_of_necronomics_claims: "Own all provinces in the areas of §YBurnoll§!, §YEscerfork§!, §YHumacvord§!, §YMedirleigh§!, and §YThemin§!."
  B54_tt_num_of_reapfields: " owned provinces have §YReapfields§!."
- B54_tt_month_8_or_9: "The month is Yshdament (8) or Bloomsend (9)."
- B54_tt_new_mission_eventually: "This will eventually lead to new missions."
+ B54_tt_month_8_or_9: "The month is §YYshdament (8)§! or §YBloomsend (9)§!."
+ B54_tt_new_mission_eventually: "This will §Yeventually§! lead to §Ynew missions§!."
 
  B54_tt_castanor_heartland_claims: "\nWe will gain claims on the entirety of the §YWhite Walls§! and the lands they enclose."
 
@@ -589,7 +589,7 @@
  B54_tt_toiling_souls_unrestricted: "§PToiling Souls§! are now gained from §Yall§! won battles against non-rebels.\n"
  B54_tt_magisterial_expedition_spawned: "§RThe Magisterial Expedition has arrived in [820.GetName]!§!"
  B54_tt_gleaming_blade_effect: "§RAll of our enemies will also gain this modifier!§!"
- B54_tt_aotd: "Rounding up the rebel Floodborn and Patricians will instantly allow us to field an Army of the Dead!"
+ B54_tt_aotd: "Rounding up the rebel Floodborn and Patricians will instantly allow us to field an §YArmy of the Dead§!!"
 
  B54_tt_floodborn_source_of_power_easier: "The level of §YMagical Infrastructure§! required for §YA Source of Power§! has been reduced to §Y2§!."
 
