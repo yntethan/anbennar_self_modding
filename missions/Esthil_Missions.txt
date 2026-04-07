@@ -52,17 +52,19 @@ esthil_missions_a1 = {
 		}
 		
 		effect = {
-			# Yes, this is ugly, but it is easier to read than a single massive limit statement.
-			if = { limit = { controls = 423 }
-				# Nothing
-			}
-			else_if = { limit = { has_spy_network_in = { who = A77 value = 50 } }
-				# Nothing
-			}
-			else_if = { limit = { has_spy_network_in = { who = A77 value = 30 } OR = { spymaster = 2 has_dip_advisor_3 = yes } }
-				# Nothing
-			}
-			else = {
+			if = { 
+				limit = { 
+					NOT = {
+						OR = {
+							controls = 423
+							has_spy_network_in = { who = A77 value = 50 }
+							AND = {
+								has_spy_network_in = { who = A77 value = 30 }
+								OR = { spymaster = 2 has_dip_advisor_3 = yes }
+							}
+						}
+					}
+				}
 				add_dip_power = -100
 			}
 			country_event = { id = flavor_esthil.2 }
@@ -252,15 +254,13 @@ esthil_missions_b1 = {
 				area = nortmere_area
 				area = lower_nath_area
 			}
-			OR = {
-				NOT = { owned_by = ROOT }
-				NOT = { development = 15 }
+			NOT = {
 				AND = {
 					owned_by = ROOT
-					NOT = { B54_st_has_or_is_adjacent_to_mage_tower = yes }
+					development = 15
+					B54_st_has_or_is_adjacent_to_mage_tower = yes
 				}
 			}
-
 		}
 		
 		trigger = {
@@ -319,7 +319,6 @@ esthil_missions_b1 = {
 						}
 					}
 				}
-
 			}
 			else = {
 				num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
@@ -731,18 +730,14 @@ esthil_missions_c1 = {
 		}
 		
 		provinces_to_highlight = {
+			region = south_castanor_region
+			NOT = { owned_by = ROOT }
 			OR = {
-				AND = {
-					region = south_castanor_region
-					NOT = { owned_by = ROOT }
-					OR = {
-						area = burnoll_area
-						area = escerfork_area
-						area = humacvord_area
-						area = medirleigh_area
-						area = themin_area
-					}
-				}
+				area = burnoll_area
+				area = escerfork_area
+				area = humacvord_area
+				area = medirleigh_area
+				area = themin_area
 			}
 		}
 		
@@ -971,7 +966,16 @@ esthil_missions_d1_hidden = {
 		position = 6
 		required_missions = { }
 		
-		provinces_to_highlight = { }
+		provinces_to_highlight = {
+			owned_by = ROOT
+			OR = {
+				controlled_by = REB
+				num_of_units_in_province = {
+					who = REB
+					amount = 1
+				}
+			}
+		}
 		
 		trigger = {
 			NOT = { num_of_rebel_armies = 1 }
@@ -1351,13 +1355,13 @@ esthil_missions_b2 = {
 		
 		provinces_to_highlight = {
 			owned_by = B02
-			NOT = { OR = { controlled_by = ROOT controlled_by = REB } }
+			controlled_by = B02
 		}
 		
 		trigger = {
 			OR = {
 				NOT = { exists = B02 }
-				B02 = { all_owned_province = { OR = { controlled_by = ROOT controlled_by = REB } } }
+				NOT = { B02 = { any_owned_province = { controlled_by = B02 } } } }
 			}
 		}
 		
