@@ -881,25 +881,51 @@ B54_se_remove_necronomics_mods = {
 
 # Yes, it needs to be done this way, otherwise the trait won't be assigned.
 define_varina_to_war_wizard_esthil_effect = {
-	if = { limit = { ruler_has_stat = { mil = 6 } }
-		define_ruler_to_general = { fire = 4 shock = 9 manuever = 7 siege = 5 trait = B54_rider_of_zaamalot female = yes }
+	if = { limit = { at_least_magic_project_level = { project = battlemage_academy level = 3 } }
+		if = { limit = { ruler_has_stat = { mil = 6 } }
+			define_ruler_to_general = { fire = 4 shock = 10 manuever = 7 siege = 5 trait = B54_rider_of_zaamalot female = yes }
+		}
+		if = { limit = { ruler_has_stat = { mil = 5 } NOT = { ruler_has_stat = { mil = 6 } } }
+			define_ruler_to_general = { fire = 3 shock = 10 manuever = 6 siege = 5 trait = B54_rider_of_zaamalot female = yes }
+		}
+		if = { limit = { ruler_has_stat = { mil = 4 } NOT = { ruler_has_stat = { mil = 5 } } }
+			define_ruler_to_general = { fire = 3 shock = 10 manuever = 5 siege = 4 trait = B54_rider_of_zaamalot female = yes }
+		}
+		if = { limit = { ruler_has_stat = { mil = 3 } NOT = { ruler_has_stat = { mil = 4 } } }
+			define_ruler_to_general = { fire = 3 shock = 10 manuever = 4 siege = 3 trait = B54_rider_of_zaamalot female = yes }
+		}
+		if = { limit = { ruler_has_stat = { mil = 2 } NOT = { ruler_has_stat = { mil = 3 } } }
+			define_ruler_to_general = { fire = 2 shock = 9 manuever = 3 siege = 3 trait = B54_rider_of_zaamalot female = yes }
+		}
+		if = { limit = { ruler_has_stat = { mil = 1 } NOT = { ruler_has_stat = { mil = 2 } } }
+			define_ruler_to_general = { fire = 1 shock = 9 manuever = 3 siege = 2 trait = B54_rider_of_zaamalot female = yes }
+		}
+		if = { limit = { NOT = { ruler_has_stat = { mil = 1 } } }
+			define_ruler_to_general = { fire = 0 shock = 9 manuever = 2 siege = 1 trait = B54_rider_of_zaamalot female = yes }
+		}
+		custom_tooltip = war_wizard_max_academy_tt
 	}
-	if = { limit = { ruler_has_stat = { mil = 5 } NOT = { ruler_has_stat = { mil = 6 } } }
-		define_ruler_to_general = { fire = 3 shock = 9 manuever = 6 siege = 5 trait = B54_rider_of_zaamalot female = yes }
-	}
-	if = { limit = { ruler_has_stat = { mil = 4 } NOT = { ruler_has_stat = { mil = 5 } } }
-		define_ruler_to_general = { fire = 3 shock = 9 manuever = 5 siege = 4 trait = B54_rider_of_zaamalot female = yes }
-	}
-	if = { limit = { ruler_has_stat = { mil = 3 } NOT = { ruler_has_stat = { mil = 4 } } }
-		define_ruler_to_general = { fire = 3 shock = 9 manuever = 4 siege = 3 trait = B54_rider_of_zaamalot female = yes }
-	}
-	if = { limit = { ruler_has_stat = { mil = 2 } NOT = { ruler_has_stat = { mil = 3 } } }
-		define_ruler_to_general = { fire = 2 shock = 8 manuever = 3 siege = 3 trait = B54_rider_of_zaamalot female = yes }
-	}
-	if = { limit = { ruler_has_stat = { mil = 1 } NOT = { ruler_has_stat = { mil = 2 } } }
-		define_ruler_to_general = { fire = 1 shock = 8 manuever = 3 siege = 2 trait = B54_rider_of_zaamalot female = yes }
-	}
-	if = { limit = { NOT = { ruler_has_stat = { mil = 1 } } }
-		define_ruler_to_general = { fire = 0 shock = 8 manuever = 2 siege = 1 trait = B54_rider_of_zaamalot female = yes }
+	else = {
+		if = { limit = { ruler_has_stat = { mil = 6 } }
+			define_ruler_to_general = { fire = 4 shock = 9 manuever = 7 siege = 5 trait = B54_rider_of_zaamalot female = yes }
+		}
+		if = { limit = { ruler_has_stat = { mil = 5 } NOT = { ruler_has_stat = { mil = 6 } } }
+			define_ruler_to_general = { fire = 3 shock = 9 manuever = 6 siege = 5 trait = B54_rider_of_zaamalot female = yes }
+		}
+		if = { limit = { ruler_has_stat = { mil = 4 } NOT = { ruler_has_stat = { mil = 5 } } }
+			define_ruler_to_general = { fire = 3 shock = 9 manuever = 5 siege = 4 trait = B54_rider_of_zaamalot female = yes }
+		}
+		if = { limit = { ruler_has_stat = { mil = 3 } NOT = { ruler_has_stat = { mil = 4 } } }
+			define_ruler_to_general = { fire = 3 shock = 9 manuever = 4 siege = 3 trait = B54_rider_of_zaamalot female = yes }
+		}
+		if = { limit = { ruler_has_stat = { mil = 2 } NOT = { ruler_has_stat = { mil = 3 } } }
+			define_ruler_to_general = { fire = 2 shock = 8 manuever = 3 siege = 3 trait = B54_rider_of_zaamalot female = yes }
+		}
+		if = { limit = { ruler_has_stat = { mil = 1 } NOT = { ruler_has_stat = { mil = 2 } } }
+			define_ruler_to_general = { fire = 1 shock = 8 manuever = 3 siege = 2 trait = B54_rider_of_zaamalot female = yes }
+		}
+		if = { limit = { NOT = { ruler_has_stat = { mil = 1 } } }
+			define_ruler_to_general = { fire = 0 shock = 8 manuever = 2 siege = 1 trait = B54_rider_of_zaamalot female = yes }
+		}
 	}
 }
