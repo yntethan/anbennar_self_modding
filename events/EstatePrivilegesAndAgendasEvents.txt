@@ -180,8 +180,10 @@ country_event = {
 			has_estate_privilege = estate_shinukhorchi_statutory_rights #Anbennar
         }
 		NOT = {
-			is_or_was_tag = { tag = B54 }
-			has_estate_privilege = estate_mages_B54_mistress_of_the_lodge
+			AND = {
+				is_or_was_tag = { tag = B54 }
+				has_estate_privilege = estate_mages_B54_mistress_of_the_lodge
+			}
 		}
 	}
 

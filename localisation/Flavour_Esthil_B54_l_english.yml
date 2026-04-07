@@ -607,6 +607,8 @@
 
  B54_tt_varina_has_died: "We have lost access to the §Y[B54.GetName]§! mission tree."
 
+ B54_tt_death_tax_revolts: "Rebels have risen up!"
+
  # Privileges
  estate_mages_B54_mistress_of_the_lodge: "Mistress of the Lodge"
  estate_mages_B54_mistress_of_the_lodge_desc: "" # ESTHIL TODO
