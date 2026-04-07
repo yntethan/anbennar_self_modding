@@ -1226,8 +1226,7 @@ country_event = {
 				if = { limit = { NOT = { has_fort_building_trigger = yes } }
 					add_latest_building = { builder = B54 fort = yes }
 				}
-				change_controller = REB
-				spawn_rebels = { type = noble_rebels size = 3 }
+				spawn_rebels = { type = noble_rebels size = 3 win = yes }
 				remove_province_modifier = B54_pmod_sapphire_eye_hq
 			}
 
@@ -1304,8 +1303,7 @@ country_event = {
 			}
 		
 			865 = { 
-				change_controller = REB 
-				spawn_rebels = { type = noble_rebels size = 2 }
+				spawn_rebels = { type = noble_rebels size = 2 win = yes }
 			}
 		}
 	}
@@ -1325,8 +1323,7 @@ country_event = {
 
 		tooltip = {
 			865 = { 
-				change_controller = REB 
-				spawn_rebels = { type = noble_rebels size = 2 }
+				spawn_rebels = { type = noble_rebels size = 2 win = yes }
 			}
 		}
 	}
@@ -1595,20 +1592,18 @@ country_event = {
 	immediate = {
 		hidden_effect = {
 			831 = {
-				change_controller = REB
+				spawn_rebels = { type = castonath_patrician_rebel size = 2 win = yes }
+				spawn_rebels = { type = castonath_patrician_rebel size = 2 }
 				if = { limit = { NOT = { has_fort_building_trigger = yes } }
 					add_building = fort_16th
 				}
-				spawn_rebels = { type = castonath_patrician_rebel size = 2 }
-				spawn_rebels = { type = castonath_patrician_rebel size = 2 }
 			}
 			833 = {
-				change_controller = REB
+				spawn_rebels = { type = castonath_patrician_rebel size = 2 win = yes }
+				spawn_rebels = { type = castonath_patrician_rebel size = 2 }			
 				if = { limit = { NOT = { has_fort_building_trigger = yes } }
 					add_building = fort_16th
 				}
-				spawn_rebels = { type = castonath_patrician_rebel size = 2 }
-				spawn_rebels = { type = castonath_patrician_rebel size = 2 }			
 			}
 		}
 	}
@@ -1621,20 +1616,18 @@ country_event = {
 		custom_tooltip = B54_tt_has_happened
 		tooltip = {
 			831 = {
-				change_controller = REB
+				spawn_rebels = { type = castonath_patrician_rebel size = 2 win = yes }
+				spawn_rebels = { type = castonath_patrician_rebel size = 2 }
 				if = { limit = { NOT = { has_fort_building_trigger = yes } }
 					add_building = fort_16th
 				}
-				spawn_rebels = { type = castonath_patrician_rebel size = 2 }
-				spawn_rebels = { type = castonath_patrician_rebel size = 2 }
 			}
 			833 = {
-				change_controller = REB
+				spawn_rebels = { type = castonath_patrician_rebel size = 2 win = yes}
+				spawn_rebels = { type = castonath_patrician_rebel size = 2 }			
 				if = { limit = { NOT = { has_fort_building_trigger = yes } }
 					add_building = fort_16th
 				}
-				spawn_rebels = { type = castonath_patrician_rebel size = 2 }
-				spawn_rebels = { type = castonath_patrician_rebel size = 2 }			
 			}
 		}
 		hidden_effect = { set_country_flag = B54_cflag_unlock_mission_part_two }
@@ -1677,12 +1670,11 @@ country_event = {
 		hidden_effect = {
 			set_capital = 840
 			castonath_area = {
-				change_controller = REB
+				spawn_rebels = { type = castonath_patrician_rebel size = 3 win = yes }
+				spawn_rebels = { type = castonath_patrician_rebel size = 3 }
 				if = { limit = { NOT = { has_fort_building_trigger = yes } }
 					add_building = fort_16th
 				}
-				spawn_rebels = { type = castonath_patrician_rebel size = 3 }
-				spawn_rebels = { type = castonath_patrician_rebel size = 3 }
 			}
 		}
 	}
@@ -1696,12 +1688,11 @@ country_event = {
 		tooltip = {
 			set_capital = 840
 			castonath_area = {
-				change_controller = REB
+				spawn_rebels = { type = castonath_patrician_rebel size = 3 win = yes }
+				spawn_rebels = { type = castonath_patrician_rebel size = 3 }
 				if = { limit = { NOT = { has_fort_building_trigger = yes } }
 					add_building = fort_16th
 				}
-				spawn_rebels = { type = castonath_patrician_rebel size = 3 }
-				spawn_rebels = { type = castonath_patrician_rebel size = 3 }
 			}
 		}
 		hidden_effect = { set_country_flag = B54_cflag_unlock_mission_part_two }
