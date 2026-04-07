@@ -655,7 +655,7 @@ country_event = {
 
 		custom_tooltip = B54_tt_varina_slow_study_exemption
 		hidden_effect = {
-			set_ruler_flag = B54_rflag_varina_slow_study_exemption
+			set_ruler_flag = B54_cflag_varina_slow_study_exemption
 		}
 		remove_ruler_personality = reformist_personality
 		add_ruler_personality = cruel_personality

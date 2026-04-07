@@ -1857,7 +1857,7 @@ slow_study_ruler = {
 	# Varina exemption from a MT reward
 	NOT = {
 		AND = {
-			has_ruler_flag = B54_rflag_varina_slow_study_exemption
+			has_country_flag = B54_cflag_varina_slow_study_exemption
 			OR = {
 				has_ruler_flag = esthil_varina
 				has_country_flag = esthil_varina_lich
