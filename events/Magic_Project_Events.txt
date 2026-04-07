@@ -5849,6 +5849,7 @@ country_event = { #Lich Revival Interregnum
 			has_ruler_modifier = entef_ruler
 			has_ruler_modifier = lich_ruler
 		}
+		NOT = { has_country_flag = dont_do_lich_revival_event }
 	}
 	
 	immediate = {

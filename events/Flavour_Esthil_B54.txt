@@ -845,9 +845,11 @@ country_event = {
 			add_devastation = 50
 		}
 		custom_tooltip = B54_tt_rider_of_zaamalot
+		hidden_effect = { set_country_flag = dont_do_lich_revival_event }
 		exile_ruler_as = { name = varina_exiled }
 		set_ruler = varina_exiled
 		define_varina_to_war_wizard_esthil_effect = yes
+		hidden_effect = { clr_country_flag = dont_do_lich_revival_event }
 	}
 	option = {
 		trigger = { NOT = { is_monarch_leader = yes } }
