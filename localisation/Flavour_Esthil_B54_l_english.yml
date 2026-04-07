@@ -503,21 +503,21 @@
  # Custom tooltips
  B54_tt_varina_1: "\n§YVarina§! becomes the ruler of §Y[Root.GetName]§!, and will live to at least the age of §Y100§! unless turned into a general. However, should she die permanently, §Revery mission will be completed without granting any rewards§!.\n"
  B54_tt_varina_2: "§YWe cannot advance the Army of the Dead Project.§!\n"
- B54_tt_varina_3: "§Y20%§! of casualties in won battles against non-rebels while solely at war with §YOrcs§! or §YGoblins§! will be turned into §PToiling Souls§!, which can be leveraged after completing the mission §YThe Invaders§!. Start purging Orcs and Goblins at no cost. Purged Orc or Goblin majorities will give §G15000§! §PToiling Souls§!, while minorities give §Y5000§!."
+ B54_tt_varina_3: "§Y20%§! of casualties in battles won against non-rebels while solely at war with §Yorcs§! or §Ygoblins§! will be turned into §PToiling Souls§!. Amass these to complete the mission §YThe Invaders§!.\n\nStart purging orcs and goblins at no cost. Purged orc or goblin majorities will give §G15000§! §PToiling Souls§!, while minorities give §Y5000§!."
 
  B54_tt_lodge_of_necromancers_rename: "\nThe §YMages§! will now be known as the §YNecromancers§!."
  B54_tt_lodge_of_necromancers_casualties_boost: "Each level of §YEstate Necromancy§! will increase the proportion of casualties turned into §PToiling Souls§! by §Y10%§!. (Currently: [dyn_loc_B54_casualty_proportion].)"
 
  B54_tt_reduced_research_regulations_augmentation: "§YReduced Research Regulations§! will provide §G+10%§! Estate Experience Modifier."
 
- B54_tt_the_invaders_1: "Amass §Y30000§! §PToiling Souls§! (currently: §Y[Root.var_B54_total_gov_power.GetValue]§!), by purging Orcs and Goblins or by winning battles against non-rebels while solely at war with §YOrcs§! or §YGoblins§!."
- B54_tt_the_invaders_2: "The Orcs and Goblins have been driven beyond the §YWhite Walls§!."
+ B54_tt_the_invaders_1: "Amass §Y30000§! §PToiling Souls§! (currently: §Y[Root.var_B54_total_gov_power.GetValue]§!), by purging orcs and goblins or by winning battles against non-rebels while solely at war with §Yorcs§! or §Ygoblins§!."
+ B54_tt_the_invaders_2: "The orcs and goblins have been driven beyond the §YWhite Walls§!."
  B54_tt_min_30000_toiling_souls: "\nIf we have less than §Y30000§! (Currently: §Y[Root.var_B54_total_gov_power.GetValue]§!) §PToiling Souls§!:"
 
  unlock_privilege_estate_mages_B54_mistress_of_the_lodge_tt: "§YUnlock§! the §YMistress of the Lodge§! privilege for the §Y[Root.GetMagesName]§!.\n"
  unlock_privilege_estate_mages_B54_necrocratic_administration_tt: "§YUnlock§! the §YNecrocratic Administration§! privilege for the §Y[Root.GetMagesName]§!.\n"
 
- B54_tt_faster_purging: "§YOrcs§! and §YGoblins§! will be purged twice as fast.\n"
+ B54_tt_faster_purging: "§YOrcs§! and §Ygoblins§! will be purged twice as fast.\n"
  B54_tt_aid_construction_unlock: "\n§GUnlock§! the Necronomics Government Ability §YSupport Construction§!."
 
  B54_tt_necronomics_unlock: "Unlocks the §YNecronomics§! Magical Project.\n"
@@ -670,9 +670,9 @@
  dyn_loc_B54_total_gov_power_thousands: "[Root.var_B54_total_gov_power_thousands.GetValue]k"
 
  dyn_loc_B54_purges_arbitrary: "§Yany§! race"
- dyn_loc_B54_purges_orcs_goblins: "§YOrcs§! or §YGoblins§!"
+ dyn_loc_B54_purges_orcs_goblins: "§Yorcs§! or §Ygoblins§!"
 
- dyn_loc_B54_permitted_enemies_orcs_goblins: " while solely at war with §YOrcs§! or §YGoblins§!"
+ dyn_loc_B54_permitted_enemies_orcs_goblins: " while solely at war with §Yorcs§! or §Ygoblins§!"
 
  dyn_loc_B54_up_to_active: "up to "
 
