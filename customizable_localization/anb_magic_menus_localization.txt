@@ -3264,7 +3264,7 @@ defined_text = {
 			has_country_flag = umbral_project_loveme_project
 		}
 	}
-	text = { #Great Storm
+	text = { #Esthil
 		localisation_key = esthil_necronomics.name
 		trigger = {
 			has_country_flag = esthil_necronomics_project
