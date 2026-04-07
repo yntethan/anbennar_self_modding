@@ -118,13 +118,8 @@ defined_text = {
 	random = no
 
 	text = {
-		localisation_key = dyn_loc_B54_deadmines_souls_to_steel_status_complete
-		trigger = { mission_completed = B54_mission_from_souls_to_steel }
-	}
-
-	text = {
 		localisation_key = dyn_loc_B54_deadmines_souls_to_steel_status_incomplete
-		trigger = { always = yes }
+		trigger = { NOT = { mission_completed = B54_mission_from_souls_to_steel } }
 	}
 }
 
@@ -133,13 +128,15 @@ defined_text = {
 	random = no
 
 	text = {
-		localisation_key = dyn_loc_B54_deadmines_a_source_of_power_status_complete
-		trigger = { mission_completed = B54_mission_a_source_of_power is_estate_divination_level_1_minimum = yes }
-	}
-
-	text = {
 		localisation_key = dyn_loc_B54_deadmines_a_source_of_power_status_incomplete
-		trigger = { always = yes }
+		trigger = { 
+			NOT = {
+				AND = {
+					mission_completed = B54_mission_a_source_of_power 
+					is_estate_divination_level_1_minimum = yes 
+				}
+			}
+		}
 	}
 }
 
@@ -168,13 +165,8 @@ defined_text = {
 	random = no
 
 	text = {
-		localisation_key = dyn_loc_B54_reapfields_magic_project_status_complete
-		trigger = { exactly_magic_project_level = { project = esthil_necronomics level = 3 } }
-	}
-
-	text = {
 		localisation_key = dyn_loc_B54_reapfields_magic_project_status_incomplete
-		trigger = { always = yes }
+		trigger = { NOT = { exactly_magic_project_level = { project = esthil_necronomics level = 3 } } }
 	}
 }
 
@@ -183,13 +175,15 @@ defined_text = {
 	random = no
 
 	text = {
-		localisation_key = dyn_loc_B54_reapfields_a_source_of_power_status_complete
-		trigger = { mission_completed = B54_mission_a_source_of_power is_estate_transmutation_level_1_minimum = yes }
-	}
-
-	text = {
 		localisation_key = dyn_loc_B54_reapfields_a_source_of_power_status_incomplete
-		trigger = { always = yes }
+		trigger = { 
+			NOT = {
+				AND = {
+					mission_completed = B54_mission_a_source_of_power 
+					is_estate_transmutation_level_1_minimum = yes
+				}
+			}
+		}
 	}
 }
 
@@ -198,13 +192,8 @@ defined_text = {
 	random = no
 
 	text = {
-		localisation_key = dyn_loc_B54_deadmines_general_available
-		trigger = { mission_completed = B54_mission_from_souls_to_steel }
-	}
-
-	text = {
 		localisation_key = dyn_loc_B54_deadmines_general_unavailable
-		trigger = { always = yes }
+		trigger = { NOT = { mission_completed = B54_mission_from_souls_to_steel } }
 	}
 }
 
@@ -271,12 +260,7 @@ defined_text = {
 
 	text = {
 		localisation_key = dyn_loc_B54_permitted_enemies_orcs_goblins
-		trigger = { has_country_flag = B54_cflag_unrestricted_toiling_souls }
-	}
-
-	text = {
-		localisation_key = dyn_loc_B54_permitted_enemies_free
-		trigger = { always = yes }
+		trigger = { NOT = { has_country_flag = B54_cflag_unrestricted_toiling_souls } }
 	}
 }
 
@@ -287,11 +271,6 @@ defined_text = {
 	text = {
 		localisation_key = dyn_loc_B54_up_to_active
 		trigger = { has_country_modifier = undead_military }
-	}
-
-	text = {
-		localisation_key = dyn_loc_B54_up_to_inactive
-		trigger = { always = yes }
 	}
 }
 
@@ -343,11 +322,6 @@ defined_text = {
 		localisation_key = dyn_loc_B54_dev_yes
 		trigger = { has_country_flag = B54_cflag_esthil_necronomics_death_tax_upgrade }
 	}
-
-	text = {
-		localisation_key = dyn_loc_B54_dev_no
-		trigger = { always = yes }
-	}
 }
 
 defined_text = {
@@ -360,11 +334,6 @@ defined_text = {
 			NOT = { has_country_flag = B54_cflag_deadmines_disabled } 
 			mission_completed = B54_mission_the_deadmines
 		}
-	}
-
-	text = {
-		localisation_key = dyn_loc_B54_deadmines_disabled
-		trigger = { always = yes }
 	}
 }
 
@@ -379,11 +348,6 @@ defined_text = {
 			mission_completed = B54_mission_reapfields
 		}
 	}
-
-	text = {
-		localisation_key = dyn_loc_B54_reapfields_disabled
-		trigger = { always = yes }
-	}
 }
 
 defined_text = {
@@ -393,10 +357,5 @@ defined_text = {
 	text = {
 		localisation_key = dyn_loc_B54_necronomics_cap_active
 		trigger = { NOT = { exactly_magic_project_level = { project = army_of_the_dead level = 3 } } }
-	}
-
-	text = {
-		localisation_key = ""
-		trigger = { always = yes }
 	}
 }

@@ -649,20 +649,15 @@
  dyn_loc_B54_deadmines_benefits_and_costs_3: "§g+0.1§!/§g+0.3§!/§G+0.5§! Local Goods Produced and §g+10%§!/§g+30%§!/§G+50%§! Local Goods Produced Modifier at the cost of §g-10§!/§g-30§!/§R-50§! §PToiling Souls§! per month."
  dyn_loc_B54_deadmines_benefits_and_costs_2: "§g+0.1§!/§G+0.3§!/§g+0.5§! Local Goods Produced and §g+10%§!/§G+30%§!/§g+50%§! Local Goods Produced Modifier at the cost of §g-10§!/§R-30§!/§g-50§! §PToiling Souls§! per month.\n\nTo upgrade Deadmines:"
  dyn_loc_B54_deadmines_benefits_and_costs_1: "§G+0.1§!/§g+0.3§!/§g+0.5§! Local Goods Produced and §G+10%§!/§g+30%§!/§g+50%§! Local Goods Produced Modifier at the cost of §R-10§!/§g-30§!/§g-50§! §PToiling Souls§! per month.\n\nTo upgrade Deadmines:"
- dyn_loc_B54_deadmines_souls_to_steel_status_complete: ""
  dyn_loc_B54_deadmines_souls_to_steel_status_incomplete: "\n- Complete the mission §YFrom Souls to Steel§!."
- dyn_loc_B54_deadmines_a_source_of_power_status_complete: ""
  dyn_loc_B54_deadmines_a_source_of_power_status_incomplete: "\n- Complete the mission §YA Source of Power§! and have the §Y[Root.GetMagesName]§! be §ZProficient§! in Divination."
- dyn_loc_B54_deadmines_general_available: ""
  dyn_loc_B54_deadmines_general_unavailable: "Once the mission §YFrom Souls to Steel§! has been completed, "
 
- B54_tt_reapfields_upgrades: "Reapfields provide [dyn_loc_B54_reapfields_benefits_and_costs][dyn_loc_B54_reapfields_a_source_of_power_status]\n\nReapfields can be established by building both a §YFarm Estate§! and a §YMage Tower§! in the same province.\n"
+ B54_tt_reapfields_upgrades: "Reapfields provide [dyn_loc_B54_reapfields_benefits_and_costs][dyn_loc_B54_reapfields_magic_project_status][dyn_loc_B54_reapfields_a_source_of_power_status]\n\nReapfields can be established by building both a §YFarm Estate§! and a §YMage Tower§! in the same province.\n"
  dyn_loc_B54_reapfields_benefits_and_costs_3: "§g+0.1§!/§g+0.3§!/§G+0.5§! Local Goods Produced and §g+15%§!/§g+45%§!/§G+75%§! Local Goods Produced Modifier at the cost of §g-10§!/§g-30§!/§R-50§! §PToiling Souls§! per month."
  dyn_loc_B54_reapfields_benefits_and_costs_2: "§g+0.1§!/§G+0.3§!/§g+0.5§! Local Goods Produced and §g+15%§!/§G+45%§!/§g+75%§! Local Goods Produced Modifier at the cost of §g-10§!/§R-30§!/§g-50§! §PToiling Souls§! per month.\n\nTo upgrade Reapfields:"
  dyn_loc_B54_reapfields_benefits_and_costs_1: "§G+0.1§!/§g+0.3§!/§g+0.5§! Local Goods Produced and §G+15%§!/§g+45%§!/§g+75%§! Local Goods Produced Modifier at the cost of §R-10§!/§g-30§!/§g-50§! §PToiling Souls§! per month.\n\nTo upgrade Reapfields:"
- dyn_loc_B54_reapfields_magic_project_status_complete: ""
  dyn_loc_B54_reapfields_magic_project_status_incomplete: "\n- Complete the §YNecronomics§! Unique Magic Project."
- dyn_loc_B54_reapfields_a_source_of_power_status_complete: ""
  dyn_loc_B54_reapfields_a_source_of_power_status_incomplete: "\n- Complete the mission §YA Source of Power§! and have the §Y[Root.GetMagesName]§! be §ZProficient§! in Transmutation."
 
  B54_gui_necronomics_gov_power: "[dyn_loc_B54_total_gov_power]"
@@ -676,10 +671,8 @@
  dyn_loc_B54_purges_orcs_goblins: "§YOrcs§! or §YGoblins§!"
 
  dyn_loc_B54_permitted_enemies_orcs_goblins: " while solely at war with §YOrcs§! or §YGoblins§!"
- dyn_loc_B54_permitted_enemies_free: ""
 
  dyn_loc_B54_up_to_active: "up to "
- dyn_loc_B54_up_to_inactive: ""
 
  dyn_loc_B54_casualty_proportion_50: "§Y50%§!"
  dyn_loc_B54_casualty_proportion_40: "§Y40%§!"
@@ -692,10 +685,7 @@
  dyn_loc_B54_gov_power_monthly_change_positive: "§G+[Root.var_B54_gov_power_monthly_change.GetValue]§!"
  dyn_loc_B54_gov_power_monthly_change_negative: "§R[Root.var_B54_gov_power_monthly_change.GetValue]§!"
  dyn_loc_B54_dev_yes: "\n§G+[Root.var_B54_dev.GetValue]§! §PToiling Souls§! from §Y[Root.var_B54_dev.GetValue]§! development."
- dyn_loc_B54_dev_no: ""
- dyn_loc_B54_deadmines_disabled: ""
  dyn_loc_B54_deadmines_enabled: "\n§R-[Root.var_B54_deadmines_upkeep.GetValue]§! §PToiling Souls§! from §Y[Root.var_B54_deadmines_num.GetValue]§! Deadmines."
- dyn_loc_B54_reapfields_disabled: ""
  dyn_loc_B54_reapfields_enabled: "\n§R-[Root.var_B54_reapfields_upkeep.GetValue]§! §PToiling Souls§! from §Y[Root.var_B54_reapfields_num.GetValue]§! Reapfields."
 
  B54_tt_enable_deadmines: "Enable §Y[Root.var_B54_deadmines_num.GetValue]§! Deadmines, costing §R-[Root.var_B54_deadmines_upkeep.GetValue]§! §PToiling Souls§! per month."
