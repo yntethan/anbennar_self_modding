@@ -17583,6 +17583,67 @@ on_province_owner_change_monuments = {
 		}
 		triplets_add_development_effect = yes
 	}
+	if = {
+		limit = {
+			owner = { tag = F29 }
+		}
+		if = { #The Grand Archives
+			limit = {
+				province_id = 5256
+				5256 = {
+					NOT = {
+						has_great_project = {
+							type = grand_archives
+							tier = 1
+						}
+					}
+				}
+			}
+			clr_global_flag = grand_archives_reached_tier_2
+		}
+		if = { #Black Embassy
+			limit = {
+				province_id = 5271
+				5271 = {
+					NOT = {
+						has_great_project = {
+							type = black_embassy
+							tier = 2
+						}
+					}
+				}
+			}
+			clr_global_flag = black_embassy_reached_tier_2
+		}
+		if = { #Kodave
+			limit = {
+				province_id = 5290
+				5290 = {
+					NOT = {
+						has_great_project = {
+							type = temple_kodave
+							tier = 2
+						}
+					}
+				}
+			}
+			clr_global_flag = temple_kodave_reached_tier_2
+		}
+		if = { #Kodave
+			limit = {
+				province_id = 5229
+				5229 = {
+					NOT = {
+						has_great_project = {
+							type = amber_palace
+							tier = 2
+						}
+					}
+				}
+			}
+			clr_global_flag = amber_palace_reached_tier_2
+		}
+	}
 }
 
 on_production_manufactory_built_effect = { #Farm Estate, Wharf, Plantation but not Ramparts

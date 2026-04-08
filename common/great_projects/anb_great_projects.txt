@@ -29,7 +29,7 @@ marrhold_dwarovar_tunnel = {
 			adm_tech = 16
 			NOT = { capital_scope = { continent = serpentspine } }
 		}
-		NOT = { 4065 = { has_great_project = { type = dwarovar_marrhold_tunnel } has_construction = dwarovar_marrhold_tunnel } }
+		NOT = { has_global_flag = marrhold_tunnel_opened 4065 = { has_construction = any } }
 	}
 
 	#what to do when it's built
@@ -50,7 +50,6 @@ marrhold_dwarovar_tunnel = {
 
 	#can our country upgrade it?
 	can_upgrade_trigger = {
-		NOT = { 4065 = { has_great_project = { type = dwarovar_marrhold_tunnel } has_construction = dwarovar_marrhold_tunnel  } }
 	}
 
 	#can our country keep it or is it destroyed when we get hold of it?
@@ -178,7 +177,7 @@ dwarovar_marrhold_tunnel = {
 			adm_tech = 12
 			capital_scope = { continent = serpentspine }
 		}
-		NOT = { 4097 = { has_great_project = { type = marrhold_dwarovar_tunnel } has_construction = marrhold_dwarovar_tunnel } }
+		NOT = { has_global_flag = marrhold_tunnel_opened 4097 = { has_construction = any } }
 	}
 
 	#what to do when it's built
@@ -200,7 +199,6 @@ dwarovar_marrhold_tunnel = {
 
 	#can our country upgrade it?
 	can_upgrade_trigger = {
-		NOT = { 4097 = { has_great_project = { type = marrhold_dwarovar_tunnel } has_construction = marrhold_dwarovar_tunnel  } }
 	}
 
 	#can our country keep it or is it destroyed when we get hold of it?
@@ -3632,9 +3630,9 @@ grand_archives = {
 				}
 			}
 			NOT = {
-				has_great_project = {
-					type = grand_archives
-					tier = 2
+				custom_trigger_tooltip = {
+					tooltip = zokka_grand_archives_no_tier_2
+					NOT = { has_global_flag = grand_archives_reached_tier_2 }
 				}
 			}
 		}
@@ -3733,7 +3731,9 @@ grand_archives = {
 		}
 
 		on_upgraded = {
-			
+			hidden_effect = {
+				set_global_flag = grand_archives_reached_tier_2
+			}
 		}
 	}
 
@@ -3830,10 +3830,10 @@ amber_palace = {
 					has_country_flag = zokka_lake_fed_flag
 				}
 			}
-			NOT = {
-				has_great_project = {
-					type = amber_palace
-					tier = 2
+			custom_trigger_tooltip = {
+				tooltip = zokka_amber_palace_no_tier_2
+				NOT = {
+					has_global_flag = amber_palace_reached_tier_2
 				}
 			}
 		}
@@ -3931,7 +3931,9 @@ amber_palace = {
 		}
 
 		on_upgraded = {
-			
+			hidden_effect = {
+				set_global_flag = amber_palace_reached_tier_2
+			}
 		}
 	}
 
@@ -4027,10 +4029,10 @@ black_embassy = {
 					has_country_flag = zokka_lake_fed_flag
 				}
 			}
-			NOT = {
-				has_great_project = {
-					type = black_embassy
-					tier = 2
+			custom_trigger_tooltip = {
+				tooltip = zokka_black_embassy_no_tier_2
+				NOT = {
+					has_global_flag = black_embassy_reached_tier_2
 				}
 			}
 		}
@@ -4128,7 +4130,9 @@ black_embassy = {
 		}
 
 		on_upgraded = {
-			
+			hidden_effect = {
+				set_global_flag = black_embassy_reached_tier_2
+			}
 		}
 	}
 
@@ -4225,10 +4229,10 @@ temple_kodave = {
 					has_country_flag = zokka_lake_fed_flag
 				}
 			}
-			NOT = {
-				has_great_project = {
-					type = temple_kodave
-					tier = 2
+			custom_trigger_tooltip = {
+				tooltip = zokka_temple_kodave_no_tier_2
+				NOT = {
+					has_global_flag = temple_kodave_reached_tier_2
 				}
 			}
 		}
@@ -4326,7 +4330,9 @@ temple_kodave = {
 		}
 
 		on_upgraded = {
-			
+			hidden_effect = {
+				set_global_flag = temple_kodave_reached_tier_2
+			}
 		}
 	}
 
