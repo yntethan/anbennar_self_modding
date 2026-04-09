@@ -1,4 +1,4 @@
-﻿l_english:
+l_english:
  # Designed and implemented by Magnive.
  # Region review by Crist, TheForsaken, and AvaterOfKhaine.
  # UI review by Jothell
@@ -597,6 +597,7 @@
  B54_tt_gleam_no_more_effect: "Annex all provinces owned by [B33.GetName] and break §OCalindal, The Gleaming Blade§!, removing the morale boost enjoyed by our enemies.\n"
 
  B54_tt_rider_of_zaamalot: "Turning §YVarina§! into a War Wizard will give her a trait giving §G+20%§! Morale Damage, as well as providing 1 additional point of Shock and Siege."
+ B54_tt_zaamalot_not_retroactive: "This effect is not retroactive, but should Varina die on the battlefield and be revived, she will gain these benefits if turned into a War Wizard again."
 
  B54_tt_arbitrary_purges_unlocked: "Purging §Yany§! race will now provide §PToiling Souls§!."
 

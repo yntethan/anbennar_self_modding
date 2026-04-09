@@ -849,9 +849,7 @@ country_event = {
 			add_devastation = 50
 		}
 		custom_tooltip = B54_tt_rider_of_zaamalot
-		exile_ruler_as = { name = varina_exiled }
-		set_ruler = varina_exiled
-		define_varina_to_war_wizard_esthil_effect = yes
+		custom_tooltip = B54_tt_zaamalot_not_retroactive
 	}
 	option = {
 		trigger = { NOT = { is_monarch_leader = yes } }
@@ -866,6 +864,7 @@ country_event = {
 		define_varina_to_war_wizard_esthil_effect = yes
 	}
 	option = {
+		trigger = { NOT = { is_monarch_leader = yes } }
 		name = "flavor_esthil.21.c"
 		ai_chance = {
 			factor = 100
