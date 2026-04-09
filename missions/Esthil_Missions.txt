@@ -118,7 +118,6 @@ esthil_missions_a1 = {
 		
 		effect = {
 			country_event = { id = flavor_esthil.13 }
-			# Esthil TODO just display reward here, and make the flavor event fire after completing Lichdom.
 		}
 	}
 
@@ -283,40 +282,28 @@ esthil_missions_b1 = {
 			if = {
 				limit = {
 					NOT = {
-						num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
-							value = 2
-							OR = {
-								area = nortmere_area
-								area = lower_nath_area
+						calc_true_if = {
+							inner_castanor_region = {
+								OR = {
+									area = nortmere_area
+									area = lower_nath_area
+								}
+								OR = {
+									trade_goods = grain
+									trade_goods = livestock
+									trade_goods = wine
+								}
 							}
-							OR = {
-								trade_goods = grain
-								trade_goods = livestock
-								trade_goods = wine
-							}
+							amount = 2
 						}
 					}
 				}
-				NOT = {
-					OR = {
-						nortmere_area = {
-							type = any
-							OR = {
-								trade_goods = grain
-								trade_goods = livestock
-								trade_goods = wine
-							}
-							NOT = { has_building = farm_estate }
-						}
-						lower_nath_area = {
-							type = any
-							OR = {
-								trade_goods = grain
-								trade_goods = livestock
-								trade_goods = wine
-							}
-							NOT = { has_building = farm_estate }
-						}
+				OR = {
+					nortmere_area = {
+						has_building = farm_estate
+					}
+					lower_nath_area = {
+						has_building = farm_estate
 					}
 				}
 			}
@@ -1536,13 +1523,13 @@ esthil_missions_d2 = {
 				owned_by = B33
 				province_id = 817
 			}
-			NOT = { OR = { controlled_by = ROOT controlled_by = REB } }
+			controlled_by = B33
 		}
 		
 		trigger = {
 			OR = {
 				NOT = { exists = B33 }
-				B33 = { all_owned_province = { OR = { controlled_by = ROOT controlled_by = REB } } }
+				NOT = { B33 = { any_owned_province = { controlled_by = B33 } } }
 			}
 			OR = {
 				owns = 817

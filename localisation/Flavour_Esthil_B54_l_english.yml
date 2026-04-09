@@ -1,4 +1,4 @@
-l_english:
+﻿l_english:
  # Designed and implemented by Magnive.
  # Region review by Crist, TheForsaken, and AvaterOfKhaine.
  # UI review by Jothell
@@ -564,7 +564,7 @@ l_english:
  B54_tt_claimants_claims_conditions_improve_both: "To entirely mitigate this modifier, cast the spell '§YEnchanting Embassy§!' and have §Y6§! Diplomatic Ruler Skill. Doing so will ensure that pressing these claims only results in a temporary §R+25%§! Local Autonomy when conquered."
  B54_tt_claimants_claims_conditions_improve_either: "To partially mitigate this modifier, cast the spell '§YEnchanting Embassy§!' or have §Y6§! Diplomatic Ruler Skill. To entirely mitigate it, ensure that both are true."
 
- B54_tt_necrocratic_administration_augmentation: "§YNecrocratic Administration§! will provide §G+3§! Maximum Estate Spell Levels."
+ B54_tt_necrocratic_administration_augmentation: "§YNecrocratic Administration§! will provide §G+3§! §MMaximum Estate Spell Levels§!."
  B54_tt_immortal_BD_acolytes: "If we form §YBlack Desmesne§!, our Acolytes will be §YImmortal§!, unless slain in battle."
 
  B54_tt_varina_slow_study_exemption: "Varina is exempt from the effects of §YLong-Lived Race Studying§! while she is less than §Y100§! years old."

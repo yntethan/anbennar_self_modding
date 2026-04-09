@@ -494,8 +494,6 @@ country_event = {
 			set_country_flag = B54_cflag_no_undead_army
 			set_country_flag = B54_cflag_varina_was_made_ruler
 		}
-		add_ruler_personality = scholar_personality
-		add_ruler_personality = reformist_personality
 
 		add_stability_or_adm_power = yes
 
@@ -504,6 +502,9 @@ country_event = {
 		custom_tooltip = B54_tt_varina_3
 		
 		hidden_effect = {
+			add_ruler_personality = scholar_personality
+			add_ruler_personality = reformist_personality
+
 			generic_start_purge = { race = goblin free = yes }
 			generic_start_purge = { race = orcish free = yes }
 			country_event = { id = flavor_esthil.10 days = 30 }
@@ -655,7 +656,7 @@ country_event = {
 
 		custom_tooltip = B54_tt_varina_slow_study_exemption
 		hidden_effect = {
-			set_ruler_flag = B54_cflag_varina_slow_study_exemption
+			set_country_flag = B54_cflag_varina_slow_study_exemption
 		}
 		remove_ruler_personality = reformist_personality
 		add_ruler_personality = cruel_personality
@@ -750,29 +751,31 @@ country_event = {
 	is_triggered_only = yes
 
 	immediate = {
-		random_owned_province = { limit = { OR = { trade_goods = grain trade_goods = livestock has_terrain = farmlands has_terrain = grasslands } }
-			spawn_rebels = { type = leadered_peasant_rebels size = 1 }
-		}
-		random_owned_province = { limit = { OR = { trade_goods = grain trade_goods = livestock has_terrain = farmlands has_terrain = grasslands } }
-			spawn_rebels = { type = leadered_peasant_rebels size = 1 }
-		}
-		random_owned_province = { limit = { OR = { trade_goods = grain trade_goods = livestock has_terrain = farmlands has_terrain = grasslands } }
-			spawn_rebels = { type = leadered_peasant_rebels size = 1 }
-		}
-		random_owned_province = { limit = { OR = { trade_goods = grain trade_goods = livestock has_terrain = farmlands has_terrain = grasslands } }
-			spawn_rebels = { type = leadered_peasant_rebels size = 1 }
-		}
-		random_owned_province = { limit = { OR = { trade_goods = grain trade_goods = livestock has_terrain = farmlands has_terrain = grasslands } }
-			spawn_rebels = { type = leadered_peasant_rebels size = 1 }
-		}
-		random_owned_province = { limit = { OR = { trade_goods = grain trade_goods = livestock has_terrain = farmlands has_terrain = grasslands } }
-			spawn_rebels = { type = leadered_peasant_rebels size = 1 }
-		}
-		random_owned_province = { limit = { B54_st_has_any_deadmines = yes }
-			spawn_rebels = { type = particularist_rebels size = 2 }
-		}
-		random_owned_province = { limit = { B54_st_has_any_deadmines = yes }
-			spawn_rebels = { type = particularist_rebels size = 2 }
+		hidden_effect = {
+			random_owned_province = { limit = { OR = { trade_goods = grain trade_goods = livestock has_terrain = farmlands has_terrain = grasslands } }
+				spawn_rebels = { type = leadered_peasant_rebels size = 1 }
+			}
+			random_owned_province = { limit = { OR = { trade_goods = grain trade_goods = livestock has_terrain = farmlands has_terrain = grasslands } }
+				spawn_rebels = { type = leadered_peasant_rebels size = 1 }
+			}
+			random_owned_province = { limit = { OR = { trade_goods = grain trade_goods = livestock has_terrain = farmlands has_terrain = grasslands } }
+				spawn_rebels = { type = leadered_peasant_rebels size = 1 }
+			}
+			random_owned_province = { limit = { OR = { trade_goods = grain trade_goods = livestock has_terrain = farmlands has_terrain = grasslands } }
+				spawn_rebels = { type = leadered_peasant_rebels size = 1 }
+			}
+			random_owned_province = { limit = { OR = { trade_goods = grain trade_goods = livestock has_terrain = farmlands has_terrain = grasslands } }
+				spawn_rebels = { type = leadered_peasant_rebels size = 1 }
+			}
+			random_owned_province = { limit = { OR = { trade_goods = grain trade_goods = livestock has_terrain = farmlands has_terrain = grasslands } }
+				spawn_rebels = { type = leadered_peasant_rebels size = 1 }
+			}
+			random_owned_province = { limit = { B54_st_has_any_deadmines = yes }
+				spawn_rebels = { type = particularist_rebels size = 2 }
+			}
+			random_owned_province = { limit = { B54_st_has_any_deadmines = yes }
+				spawn_rebels = { type = particularist_rebels size = 2 }
+			}			
 		}
 	}
 	
