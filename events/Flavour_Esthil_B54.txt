@@ -909,37 +909,17 @@ country_event = {
 
 	immediate = {
 		hidden_effect = {
-			set_variable = { which = army_of_the_dead_level value = 2 }
 			country_event = { id = flavor_esthil.24 days = 30 }
 		}
 	}
 	
-	option = { # Zombies
+	option = {
 		name = "flavor_esthil.23.a"
 		ai_chance = {
 			factor = 100
 		}
-		aotd_get_stage_1_effects = yes
-		clr_country_flag = B54_cflag_no_undead_army
-		set_country_flag = disable_default_undead_manpower_gain
-		aotd_get_stage_2_zombies_effects = yes
-
-		create_unit_forcelimit_percentage = { type = infantry force_limit_percentage = 0.8 }
-		create_unit_forcelimit_percentage = { type = cavalry force_limit_percentage = 0.2 }
-
-		custom_tooltip = B54_tt_skip_aotd_stages
-
-		custom_tooltip = B54_tt_necronomics_distribution
-	}
-	option = { # Skeletons
-		name = "flavor_esthil.23.b"
-		ai_chance = {
-			factor = 100
-		}
-		aotd_get_stage_1_effects = yes
-		clr_country_flag = B54_cflag_no_undead_army
-		set_country_flag = disable_default_undead_manpower_gain
-		aotd_get_stage_2_skeletons_effects = yes
+		magic_project_level_up = { project = army_of_the_dead }
+		magic_project_level_up = { project = army_of_the_dead }
 
 		create_unit_forcelimit_percentage = { type = infantry force_limit_percentage = 0.8 }
 		create_unit_forcelimit_percentage = { type = cavalry force_limit_percentage = 0.2 }
