@@ -283,28 +283,32 @@ esthil_missions_b1 = {
 				limit = {
 					NOT = {
 						calc_true_if = {
-							inner_castanor_region = {
-								OR = {
-									area = nortmere_area
-									area = lower_nath_area
-								}
+							nortmere_area = {
+								type = all
 								OR = {
 									trade_goods = grain
 									trade_goods = livestock
 									trade_goods = wine
 								}
 							}
+							lower_nath_area = {
+								type = all
+								OR = {
+									trade_goods = grain
+									trade_goods = livestock
+									trade_goods = wine
+								}								
+							}
 							amount = 2
 						}
 					}
 				}
-				OR = {
-					nortmere_area = {
-						has_building = farm_estate
+				any_owned_province = {
+					OR = {
+						area = nortmere_area
+						area = lower_nath_area
 					}
-					lower_nath_area = {
-						has_building = farm_estate
-					}
+					has_building = farm_estate
 				}
 			}
 			else = {
