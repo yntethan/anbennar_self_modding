@@ -1223,7 +1223,7 @@ country_event = {
 		}
 		event_target:buycev_raid_prov = {
 			add_devastation = 25
-			add_random_development = -1
+			remove_random_development = yes
 		}
 	}
 
@@ -1987,7 +1987,7 @@ country_event = {
 		}
 		event_target:buycev_raid_prov = {
 			add_devastation = 25
-			add_random_development = -1
+			remove_random_development = yes
 		}
 	}
 
@@ -2421,7 +2421,7 @@ country_event = {
 		}
 		event_target:buycev_raid_prov = {
 			add_devastation = 25
-			add_random_development = -1
+			remove_random_development = yes
 		}
 	}
 
@@ -2772,7 +2772,7 @@ country_event = {
 		}
 		event_target:buycev_raid_prov = {
 			add_devastation = 25
-			add_random_development = -1
+			remove_random_development = yes
 		}
 	}
 

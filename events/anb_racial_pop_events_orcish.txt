@@ -2435,7 +2435,7 @@ country_event = {
 			change_religion = ROOT
 			add_devastation = 15
 			
-			add_random_development = -1
+			remove_random_development = yes
 			
 			add_permanent_province_modifier = { name = expulsion_unrest_modifier duration = 18250 }
 		}
@@ -3572,7 +3572,7 @@ country_event = {
 			add_devastation = 15
 			change_culture = ROOT
 			change_religion = ROOT
-			add_random_development = -1
+			remove_random_development = yes
 			
 		}
 		
@@ -3592,7 +3592,7 @@ country_event = {
 			add_devastation = 30
 			change_culture = ROOT
 			change_religion = ROOT
-			add_random_development = -1
+			remove_random_development = yes
 			
 		}
 		large_decrease_of_orcish_tolerance_effect = yes
