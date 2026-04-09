@@ -809,38 +809,7 @@ esthil_missions_d1 = {
 		effect = {
 			if = { limit = { NOT = { has_estate = estate_castonath_patricians } }
 				add_dip_power = -200
-				# Just copy-pasted this part from castonath_patricians_events.200.
-				set_country_flag = castonath_patricians_reinstated
-				custom_tooltip = reinstated_patricians_tt
-				custom_tooltip = remove_burghers_for_patricians_tt
-				833 = {
-					if = {
-						limit = { owned_by = ROOT }
-						remove_province_modifier = castonath_patrician_influence_full
-						remove_province_modifier = castonath_patrician_influence_significant
-						remove_province_modifier = castonath_patrician_influence_considerable
-						remove_province_modifier = castonath_patrician_influence_some
-					}
-				}
-				832 = {
-					if = {
-						limit = { owned_by = ROOT }
-						remove_province_modifier = castonath_patrician_influence_full
-						remove_province_modifier = castonath_patrician_influence_significant
-						remove_province_modifier = castonath_patrician_influence_considerable
-						remove_province_modifier = castonath_patrician_influence_some
-						add_center_of_trade_level = 2
-					}
-				}
-				831 = {
-					if = {
-						limit = { owned_by = ROOT }
-						remove_province_modifier = castonath_patrician_influence_full
-						remove_province_modifier = castonath_patrician_influence_significant
-						remove_province_modifier = castonath_patrician_influence_considerable
-						remove_province_modifier = castonath_patrician_influence_some
-					}
-				}
+				enable_patricians = yes
 			}
 			set_capital = 832
 			custom_tooltip = B54_tt_castanor_heartland_claims
