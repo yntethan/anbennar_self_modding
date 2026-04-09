@@ -1345,8 +1345,11 @@ country_event = {
 	immediate = {
 		hidden_effect = {
 			every_known_country = { limit = { capital_scope = { province_group = escann_proper } }
-				if = { limit = { ai = yes NOT = { war_with = ROOT } is_subject = no }
-					if = { 
+				if = { limit = { ai = yes NOT = { war_with = ROOT } }
+					if = { limit = { is_subject_of = ROOT }
+						grant_independence = yes
+					}
+					if = {
 						limit = { 
 							NOT = { any_war_enemy_country = { ai = no } } 
 							NOT = { any_ally = { ai = no } } 
@@ -1358,18 +1361,14 @@ country_event = {
 						casus_belli = cb_war_of_the_black_tower
 					}
 				}
-				if = { limit = { ai = yes is_subject_of = ROOT }
-					grant_independence = yes
-					declare_war_with_cb = {
-						who = ROOT
-						casus_belli = cb_war_of_the_black_tower
-					}
-				}
 				add_casus_belli = { target = B54 type = cb_war_of_the_black_tower months = 240 }
 			}
 			every_neighbor_country = { limit = { capital_scope = { continent = europe NOT = { superregion = deepwoods_superregion } } }
-				if = { limit = { ai = yes NOT = { war_with = ROOT } is_subject = no }
-					if = { 
+				if = { limit = { ai = yes NOT = { war_with = ROOT } }
+					if = { limit = { is_subject_of = ROOT }
+						grant_independence = yes
+					}
+					if = {
 						limit = { 
 							NOT = { any_war_enemy_country = { ai = no } } 
 							NOT = { any_ally = { ai = no } } 
