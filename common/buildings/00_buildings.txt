@@ -117,6 +117,7 @@ marketplace = {
 
 	on_construction_started = {  #Fires when you start the construction,  ROOT - Province FROM - Country that started 1.35
 		anb_instantly_finish_next_construction = yes
+		B54_se_subtract_construction_cost = { cost_100 = yes }
 	}
 	on_construction_canceled = { } #Fires when you cancel the construction, ROOT - Province FROM - Country that canceled 1.25
 
@@ -202,6 +203,7 @@ workshop = {
 
 	on_construction_started = {  #Fires when you start the construction,  ROOT - Province FROM - Country that started 1.35
 		anb_instantly_finish_next_construction = yes
+		B54_se_subtract_construction_cost = { cost_100 = yes }
 	}
 
 	allow_in_gold_provinces = no
@@ -453,6 +455,7 @@ temple = {
 			limit = { FROM = { has_country_flag = L80_building_upgrade } }
 			remove_province_modifier = L80_temple_buff
 		}
+		remove_province_modifier = A80_expand_the_theatre_temples
 	}
 	on_obsolete = {
 		gronstunad_building_authority_effect = { value = -1 }
@@ -472,6 +475,7 @@ temple = {
 
 	on_construction_started = {  #Fires when you start the construction,  ROOT - Province FROM - Country that started 1.35
 		anb_instantly_finish_next_construction = yes
+		B54_se_subtract_construction_cost = { cost_100 = yes }
 	}
 
 	ai_will_do = {
@@ -579,6 +583,7 @@ barracks = {
 
 	on_construction_started = {  #Fires when you start the construction,  ROOT - Province FROM - Country that started 1.35
 		anb_instantly_finish_next_construction = yes
+		B54_se_subtract_construction_cost = { cost_100 = yes }
 	}
 
 	ai_will_do = {
@@ -623,6 +628,7 @@ shipyard = {
 
 	on_construction_started = {  #Fires when you start the construction,  ROOT - Province FROM - Country that started 1.35
 		anb_instantly_finish_next_construction = yes
+		B54_se_subtract_construction_cost = { cost_100 = yes }
 	}
 
 	ai_will_do = {
@@ -719,9 +725,18 @@ fort_15th = {
 				}
 				NOT = { has_province_modifier = estate_nobles_development_of_castles_mod }
 			}
-			add_province_modifier = {
-				name = estate_nobles_development_of_castles_mod
-				duration = -1
+			if = {
+				limit = { owner = { has_country_flag = karach_improved_fortifications } }
+				add_province_modifier = {
+					name = karach_improved_fortifications_mod
+					duration = -1
+				}
+			}
+			else = {
+				add_province_modifier = {
+					name = estate_nobles_development_of_castles_mod
+					duration = -1
+				}
 			}
 		}
 		#ANBENNAR - windward stuff
@@ -861,6 +876,12 @@ fort_15th = {
 			}
 			remove_province_modifier = estate_nobles_development_of_castles_mod
 		}
+		if = {
+			limit = {
+				has_province_modifier = karach_improved_fortifications_mod
+			}
+			remove_province_modifier = karach_improved_fortifications_mod
+		}
 		if = { # Anbennar Kobold Traps
 			limit = { has_province_flag = has_kobold_traps }
 			province_event = { id = kobold_traps.8 }
@@ -912,6 +933,7 @@ fort_15th = {
 
 	on_construction_started = {  #Fires when you start the construction,  ROOT - Province FROM - Country that started 1.35
 		anb_instantly_finish_next_construction = yes
+		B54_se_subtract_construction_cost = { cost_200 = yes }
 	}
 
 	onmap = yes
@@ -1007,6 +1029,7 @@ coastal_defence = {
 
 	on_construction_started = {  #Fires when you start the construction,  ROOT - Province FROM - Country that started 1.35
 		anb_instantly_finish_next_construction = yes
+		B54_se_subtract_construction_cost = { cost_100 = yes }
 	}
 
 	ai_will_do = {
@@ -1071,6 +1094,7 @@ courthouse = {
 
 	on_construction_started = {  #Fires when you start the construction,  ROOT - Province FROM - Country that started 1.35
 		anb_instantly_finish_next_construction = yes
+		B54_se_subtract_construction_cost = { cost_100 = yes }
 	}
 
 	ai_will_do = {
@@ -1206,6 +1230,7 @@ dock = {
 
 	on_construction_started = {  #Fires when you start the construction,  ROOT - Province FROM - Country that started 1.35
 		anb_instantly_finish_next_construction = yes
+		B54_se_subtract_construction_cost = { cost_100 = yes }
 	}
 
 	ai_will_do = {
@@ -1329,6 +1354,7 @@ regimental_camp = {
 
 	on_construction_started = {  #Fires when you start the construction,  ROOT - Province FROM - Country that started 1.35
 		anb_instantly_finish_next_construction = yes
+		B54_se_subtract_construction_cost = { cost_200 = yes }
 	}
 
 	ai_will_do = {
@@ -1399,9 +1425,18 @@ fort_16th = {
 				}
 				NOT = { has_province_modifier = estate_nobles_development_of_castles_mod }
 			}
-			add_province_modifier = {
-				name = estate_nobles_development_of_castles_mod
-				duration = -1
+			if = {
+				limit = { owner = { has_country_flag = karach_improved_fortifications } }
+				add_province_modifier = {
+					name = karach_improved_fortifications_mod
+					duration = -1
+				}
+			}
+			else = {
+				add_province_modifier = {
+					name = estate_nobles_development_of_castles_mod
+					duration = -1
+				}
 			}
 		}
 
@@ -1584,12 +1619,19 @@ fort_16th = {
 			}
 			remove_province_modifier = estate_nobles_development_of_castles_mod
 		}
+		if = {
+			limit = {
+				has_province_modifier = karach_improved_fortifications_mod
+			}
+			remove_province_modifier = karach_improved_fortifications_mod
+		}
 
 		gronstunad_building_authority_effect = { value = -4 }
 	}
 
 	on_construction_started = {  #Fires when you start the construction,  ROOT - Province FROM - Country that started 1.35
 		anb_instantly_finish_next_construction = yes
+		B54_se_subtract_construction_cost = { cost_400 = yes }
 	}
 
 	onmap = yes
@@ -1686,6 +1728,7 @@ naval_battery = {
 
 	on_construction_started = {  #Fires when you start the construction,  ROOT - Province FROM - Country that started 1.35
 		anb_instantly_finish_next_construction = yes
+		B54_se_subtract_construction_cost = { cost_200 = yes }
 	}
 
 	modifier = {
@@ -1857,12 +1900,14 @@ cathedral = {
 			limit = { FROM = { has_country_flag = L80_building_upgrade } }
 			remove_province_modifier = L80_temple_buff
 		}
+		remove_province_modifier = A80_expand_the_theatre_temples
 	}
 	on_obsolete = {
 	}
 
 	on_construction_started = {  #Fires when you start the construction,  ROOT - Province FROM - Country that started 1.35
 		anb_instantly_finish_next_construction = yes
+		B54_se_subtract_construction_cost = { cost_300 = yes }
 	}
 
 	ai_will_do = {
@@ -1944,6 +1989,7 @@ university = {
 
 	on_construction_started = {  #Fires when you start the construction,  ROOT - Province FROM - Country that started 1.35
 		anb_instantly_finish_next_construction = yes
+		B54_se_subtract_construction_cost = { cost_300 = yes }
 	}
 
 	ai_will_do = {
@@ -2093,6 +2139,7 @@ trade_depot = {
 
 	on_construction_started = {  #Fires when you start the construction,  ROOT - Province FROM - Country that started 1.35
 		anb_instantly_finish_next_construction = yes
+		B54_se_subtract_construction_cost = { cost_300 = yes }
 	}
 
 	ai_will_do = {
@@ -2154,6 +2201,7 @@ grand_shipyard = {
 
 	on_construction_started = {  #Fires when you start the construction,  ROOT - Province FROM - Country that started 1.35
 		anb_instantly_finish_next_construction = yes
+		B54_se_subtract_construction_cost = { cost_300 = yes }
 	}
 
 	ai_will_do = {
@@ -2278,6 +2326,7 @@ training_fields = {
 
 	on_construction_started = {  #Fires when you start the construction,  ROOT - Province FROM - Country that started 1.35
 		anb_instantly_finish_next_construction = yes
+		B54_se_subtract_construction_cost = { cost_300 = yes }
 	}
 
 	ai_will_do = {
@@ -2342,9 +2391,18 @@ fort_17th = {
 				}
 				NOT = { has_province_modifier = estate_nobles_development_of_castles_mod }
 			}
-			add_province_modifier = {
-				name = estate_nobles_development_of_castles_mod
-				duration = -1
+			if = {
+				limit = { owner = { has_country_flag = karach_improved_fortifications } }
+				add_province_modifier = {
+					name = karach_improved_fortifications_mod
+					duration = -1
+				}
+			}
+			else = {
+				add_province_modifier = {
+					name = estate_nobles_development_of_castles_mod
+					duration = -1
+				}
 			}
 		}
 
@@ -2480,6 +2538,12 @@ fort_17th = {
 			}
 			remove_province_modifier = estate_nobles_development_of_castles_mod
 		}
+		if = {
+			limit = {
+				has_province_modifier = karach_improved_fortifications_mod
+			}
+			remove_province_modifier = karach_improved_fortifications_mod
+		}
 		if = { # Anbennar Kobold Traps
 			limit = { has_province_flag = has_kobold_traps }
 			province_event = { id = kobold_traps.8 }
@@ -2530,6 +2594,7 @@ fort_17th = {
 
 	on_construction_started = {  #Fires when you start the construction,  ROOT - Province FROM - Country that started 1.35
 		anb_instantly_finish_next_construction = yes
+		B54_se_subtract_construction_cost = { cost_600 = yes }
 	}
 
 	onmap = yes
@@ -2663,6 +2728,7 @@ stock_exchange = {
 
 	on_construction_started = {  #Fires when you start the construction,  ROOT - Province FROM - Country that started 1.35
 		anb_instantly_finish_next_construction = yes
+		B54_se_subtract_construction_cost = { cost_400 = yes }
 	}
 
 	ai_will_do = {
@@ -2724,6 +2790,7 @@ counting_house = {
 
 	on_construction_started = {  #Fires when you start the construction,  ROOT - Province FROM - Country that started 1.35
 		anb_instantly_finish_next_construction = yes
+		B54_se_subtract_construction_cost = { cost_400 = yes }
 	}
 
 	allow_in_gold_provinces = no
@@ -2780,6 +2847,7 @@ town_hall = {
 
 	on_construction_started = {  #Fires when you start the construction,  ROOT - Province FROM - Country that started 1.35
 		anb_instantly_finish_next_construction = yes
+		B54_se_subtract_construction_cost = { cost_200 = yes }
 	}
 
 	ai_will_do = {
@@ -2911,6 +2979,7 @@ drydock = {
 
 	on_construction_started = {  #Fires when you start the construction,  ROOT - Province FROM - Country that started 1.35
 		anb_instantly_finish_next_construction = yes
+		B54_se_subtract_construction_cost = { cost_300 = yes }
 	}
 
 
@@ -2995,6 +3064,7 @@ conscription_center = {
 
 	on_construction_started = {  #Fires when you start the construction,  ROOT - Province FROM - Country that started 1.35
 		anb_instantly_finish_next_construction = yes
+		B54_se_subtract_construction_cost = { cost_400 = yes }
 	}
 
 	ai_will_do = {
@@ -3068,9 +3138,18 @@ fort_18th = {
 				}
 				NOT = { has_province_modifier = estate_nobles_development_of_castles_mod }
 			}
-			add_province_modifier = {
-				name = estate_nobles_development_of_castles_mod
-				duration = -1
+			if = {
+				limit = { owner = { has_country_flag = karach_improved_fortifications } }
+				add_province_modifier = {
+					name = karach_improved_fortifications_mod
+					duration = -1
+				}
+			}
+			else = {
+				add_province_modifier = {
+					name = estate_nobles_development_of_castles_mod
+					duration = -1
+				}
 			}
 		}
 
@@ -3185,6 +3264,12 @@ fort_18th = {
 			}
 			remove_province_modifier = estate_nobles_development_of_castles_mod
 		}
+		if = {
+			limit = {
+				has_province_modifier = karach_improved_fortifications_mod
+			}
+			remove_province_modifier = karach_improved_fortifications_mod
+		}
 		#ANBENNAR - windward stuff
 		if = {
 			limit = {
@@ -3244,6 +3329,7 @@ fort_18th = {
 
 	on_construction_started = {  #Fires when you start the construction,  ROOT - Province FROM - Country that started 1.35
 		anb_instantly_finish_next_construction = yes
+		B54_se_subtract_construction_cost = { cost_800 = yes }
 	}
 
 	onmap = yes
@@ -3369,6 +3455,7 @@ wharf = {
 
 	on_construction_started = {  #Fires when you start the construction,  ROOT - Province FROM - Country that started 1.35
 		anb_instantly_finish_next_construction = yes
+		B54_se_subtract_construction_cost = { cost_500 = yes }
 	}
 
 	ai_will_do = {
@@ -3476,6 +3563,7 @@ weapons = {
 		gronstunad_building_authority_effect = { value = 5 }
 		on_production_manufactory_built_effect = yes
 		on_built_manufactory_effect = yes
+		B54_se_add_manufactory_province_modifiers = yes
 	}
 
 	on_destroyed = {
@@ -3500,12 +3588,14 @@ weapons = {
 			limit = { has_province_modifier = beikling_better_forging }
 			remove_province_modifier = beikling_better_forging
 		}
+		B54_se_remove_manufactory_province_modifiers = { weapons = yes }
 	}
 	on_obsolete = {
 	}
 
 	on_construction_started = {  #Fires when you start the construction,  ROOT - Province FROM - Country that started 1.35
 		anb_instantly_finish_next_construction = yes
+		B54_se_subtract_construction_cost = { cost_500 = yes }
 	}
 
 	ai_will_do = {
@@ -3609,6 +3699,7 @@ textile = {
 
 	on_construction_started = {  #Fires when you start the construction,  ROOT - Province FROM - Country that started 1.35
 		anb_instantly_finish_next_construction = yes
+		B54_se_subtract_construction_cost = { cost_500 = yes }
 	}
 
 	ai_will_do = {
@@ -3695,6 +3786,7 @@ plantations = {
 
 	on_construction_started = {  #Fires when you start the construction,  ROOT - Province FROM - Country that started 1.35
 		anb_instantly_finish_next_construction = yes
+		B54_se_subtract_construction_cost = { cost_500 = yes }
 	}
 
 	ai_will_do = {
@@ -3818,6 +3910,7 @@ tradecompany = {
 
 	on_construction_started = {  #Fires when you start the construction,  ROOT - Province FROM - Country that started 1.35
 		anb_instantly_finish_next_construction = yes
+		B54_se_subtract_construction_cost = { cost_500 = yes }
 	}
 
 	ai_will_do = {
@@ -3939,6 +4032,8 @@ farm_estate = {
 				duration = -1
 			}
 		}
+		
+		B54_se_add_manufactory_province_modifiers = yes
 		if = { #Flying Hound
 			limit = {
 				owner = { has_country_flag = B43_feed_the_homeland_1_flag }
@@ -4008,6 +4103,8 @@ farm_estate = {
 		#shelokmengi
 		remove_province_modifier = S57_empire_of_grain
 
+		B54_se_remove_manufactory_province_modifiers = { farm_estate = yes }
+
 		#Flying Hound
 		remove_province_modifier = B43_feed_the_homeland_2
 	}
@@ -4016,6 +4113,7 @@ farm_estate = {
 
 	on_construction_started = {  #Fires when you start the construction,  ROOT - Province FROM - Country that started 1.35
 		anb_instantly_finish_next_construction = yes
+		B54_se_subtract_construction_cost = { cost_500 = yes }
 	}
 
 	ai_will_do = {
@@ -4121,6 +4219,7 @@ mills = {
 
 	on_construction_started = {  #Fires when you start the construction,  ROOT - Province FROM - Country that started 1.35
 		anb_instantly_finish_next_construction = yes
+		B54_se_subtract_construction_cost = { cost_500 = yes }
 	}
 
 	ai_will_do = {
@@ -4199,6 +4298,7 @@ furnace = {
 
 	on_construction_started = {  #Fires when you start the construction,  ROOT - Province FROM - Country that started 1.35
 		anb_instantly_finish_next_construction = yes
+		B54_se_subtract_construction_cost = { cost_500 = yes }
 	}
 
 	ai_will_do = {
@@ -4232,9 +4332,18 @@ ramparts = {
 				}
 				NOT = { has_province_modifier = estate_nobles_development_of_castles_ramparts_mod }
 			}
-			add_province_modifier = {
-				name = estate_nobles_development_of_castles_ramparts_mod
-				duration = -1
+			if = {
+				limit = { owner = { has_country_flag = karach_improved_fortifications } }
+				add_province_modifier = {
+					name = karach_improved_fortifications_mod
+					duration = -1
+				}
+			}
+			else = {
+				add_province_modifier = {
+					name = estate_nobles_development_of_castles_ramparts_mod
+					duration = -1
+				}
 			}
 		}
 		# ANBENNAR
@@ -4284,6 +4393,12 @@ ramparts = {
 			remove_province_modifier = estate_nobles_development_of_castles_ramparts_mod
 		}
 		if = {
+			limit = {
+				has_province_modifier = karach_improved_fortifications_mod
+			}
+			remove_province_modifier = karach_improved_fortifications_mod
+		}
+		if = {
 			limit = { FROM = { has_reform = kai_diligent_bureucracy } }
 			anb_manufactory_discount_remove = yes
 		}
@@ -4291,6 +4406,7 @@ ramparts = {
 
 	on_construction_started = {  #Fires when you start the construction,  ROOT - Province FROM - Country that started 1.35
 		anb_instantly_finish_next_construction = yes
+		B54_se_subtract_construction_cost = { cost_500 = yes }
 	}
 
 
@@ -4513,6 +4629,7 @@ soldier_households = {
 
 	on_construction_started = {  #Fires when you start the construction,  ROOT - Province FROM - Country that started 1.35
 		anb_instantly_finish_next_construction = yes
+		B54_se_subtract_construction_cost = { cost_500 = yes }
 	}
 
 	ai_will_do = {
@@ -4624,6 +4741,7 @@ impressment_offices = {
 
 	on_construction_started = {  #Fires when you start the construction,  ROOT - Province FROM - Country that started 1.35
 		anb_instantly_finish_next_construction = yes
+		B54_se_subtract_construction_cost = { cost_500 = yes }
 	}
 
 	ai_will_do = {
@@ -4768,6 +4886,7 @@ state_house = {
 
 	on_construction_started = {  #Fires when you start the construction,  ROOT - Province FROM - Country that started 1.35
 		anb_instantly_finish_next_construction = yes
+		B54_se_subtract_construction_cost = { cost_500 = yes }
 	}
 
 	ai_will_do = {
@@ -5036,6 +5155,8 @@ mage_tower = {
 				}
 			}
 		}
+
+		B54_se_add_manufactory_province_modifiers = yes
 
 		if = { #Black Herd - Refund 50% of the cost
 			limit = { FROM = { has_government_attribute = magocratic_caehnate_mage_towers } }
@@ -5371,10 +5492,13 @@ mage_tower = {
 				}
 			}	
 		}
+
+		B54_se_remove_manufactory_province_modifiers = { mage_tower = yes }
 	}
 
 	on_construction_started = {  #Fires when you start the construction,  ROOT - Province FROM - Country that started 1.35
 		anb_instantly_finish_next_construction = yes
+		B54_se_subtract_construction_cost = { cost_500 = yes }
 	}
 }
 
