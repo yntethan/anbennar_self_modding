@@ -298,6 +298,14 @@ country_event = {
 				}
 			}
 		}
+		deepwoods_superregion = {
+			limit = {
+				owner = {
+					culture = wood_elf
+				}
+			}
+			discover_country = ROOT
+		}
 		I33 = { every_owned_province = { discover_country = ROOT } }
 		hidden_effect = { every_owned_province = { discover_country = I33 } }
 		ai_chance = { factor = 5 }
@@ -816,6 +824,100 @@ country_event = {
 		custom_tooltip = flavor_lodhum.18.tooltip
 		hidden_effect = { add_power_projection = { type = zim_african_great_power amount = 25 } } #relocalized permanent bonus
 		ai_chance = { factor = 5 }
+	}
+}
+#Eloped
+country_event = {
+	id = flavor_lodhum.19
+	title = flavor_lodhum.19.t
+	desc = flavor_lodhum.19.d
+	picture = WOOD_ELF_HUNT_eventPicture
+	
+	is_triggered_only = yes
+
+	immediate = {
+		hidden_effect = {
+			random_country = {
+				limit = {
+					OR = {
+						tag = I26
+						tag = I27
+						tag = I28
+						tag = I29
+						tag = I30
+						tag = I31
+						tag = I32
+						tag = I33
+						tag = I34
+						tag = I45
+					}
+					OR = {
+						has_opinion_modifier = { who = ROOT modifier = improved_relation value = 100 }
+						alliance_with = ROOT
+					}
+				}
+				save_event_target_as = event_country
+			}
+		}
+	}
+
+	option = {
+		name = flavor_lodhum.19.a
+		add_dip_power = -100
+		add_country_modifier = { name = lodhum_greentide_modifier duration = 7300 }
+		if = {
+			limit = { exists = I45 }
+			add_historical_friend = I45
+			I45 = {
+				add_historical_friend = ROOT
+				if = {
+					limit = { NOT = { alliance_with = ROOT } }
+					create_alliance = ROOT
+				}
+				add_favors = { who = H77 amount = 20 }
+				add_country_modifier = { name = lodhum_greentide_modifier duration = 7300 }
+			}
+		}
+		else = {
+			event_target:event_country = {
+				ROOT = { add_historical_friend = PREV }
+				add_historical_friend = ROOT 
+				add_favors = { who = ROOT amount = 20 }
+				add_country_modifier = { name = lodhum_greentide_modifier duration = 7300 }
+				}
+			}
+			custom_tooltip = lodhum_united_greentide_tooltip2
+	}
+}
+#Til Death Do We Part
+country_event = {
+	id = flavor_lodhum.20
+	title = flavor_lodhum.20.t
+	desc = flavor_lodhum.20.d
+	picture = AFRICAN_MARRIAGE_eventPicture
+	
+	is_triggered_only = yes
+
+	option = {
+		name = flavor_lodhum.20.a
+		I45 = {
+			if = {
+				limit = { NOT = { historical_friend_with = ROOT } }
+				add_historical_friend = ROOT
+			}
+			custom_tooltip = lodhum_united_realm_tooltip2
+			hidden_effect = { set_country_flag = lodhum_cyranavar_open_borders }
+			add_power_projection = { type = mission_rewards_power_projection amount = 10 }
+		}
+		if = {
+			limit = { NOT = { historical_friend_with = I45 } }
+			add_historical_friend = I45
+		}
+		add_power_projection = { type = mission_rewards_power_projection amount = 10 }
+		add_country_modifier = {
+			name = lodhum_wood_elf_rangers
+			duration = -1
+		}
 	}
 }
 

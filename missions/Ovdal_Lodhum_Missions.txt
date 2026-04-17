@@ -998,8 +998,30 @@ lodhum_feywoods_branch_1 = {
 				owned_by = I45
 			}
 			else_if = {
-				limit = { exists = I33 }
-				owned_by = I33
+				limit = {
+					OR = {
+						exists = I26
+						exists = I27
+						exists = I28
+						exists = I29
+						exists = I30
+						exists = I31
+						exists = I32
+						exists = I33
+						exists = I34
+					}
+				}
+				OR = {
+					owned_by = I26
+					owned_by = I27
+					owned_by = I28
+					owned_by = I29
+					owned_by = I30
+					owned_by = I31
+					owned_by = I32
+					owned_by = I33
+					owned_by = I34
+				}
 			}
 			else = {
 				is_core = ROOT
@@ -1021,13 +1043,60 @@ lodhum_feywoods_branch_1 = {
 				treasury = 100
 				manpower = 2
 			}
-			#they alive
+			#they alive, and don't all hate us
 			else_if = {
-				limit = { exists = I33 }
-				I33 = { 
+				limit = {
 					OR = {
-						has_opinion = { who = ROOT value = 100 }
-						is_rival = ROOT
+						AND = {
+							exists = I26
+							NOT = { I26 = { is_rival = ROOT } }
+						}
+						AND = {
+							exists = I27
+							NOT = { I27 = { is_rival = ROOT } }
+						}
+						AND = {
+							exists = I28
+							NOT = { I28 = { is_rival = ROOT } }
+						}
+						AND = {
+							exists = I29
+							NOT = { I29 = { is_rival = ROOT } }
+						}
+						AND = {
+							exists = I30
+							NOT = { I30 = { is_rival = ROOT } }
+						}
+						AND = {
+							exists = I31
+							NOT = { I31 = { is_rival = ROOT } }
+						}
+						AND = {
+							exists = I32
+							NOT = { I32 = { is_rival = ROOT } }
+						}
+						AND = {
+							exists = I33
+							NOT = { I33 = { is_rival = ROOT } }
+						}
+						AND = {
+							exists = I34
+							NOT = { I34 = { is_rival = ROOT } }
+						}
+					}
+				}
+				custom_trigger_tooltip = {
+					tooltip = H77_any_salla_has_100_tt
+					OR = {
+						I26 = { has_opinion = { who = ROOT value = 100 } }
+						I27 = { has_opinion = { who = ROOT value = 100 } }
+						I28 = { has_opinion = { who = ROOT value = 100 } }
+						I29 = { has_opinion = { who = ROOT value = 100 } }
+						I30 = { has_opinion = { who = ROOT value = 100 } }
+						I31 = { has_opinion = { who = ROOT value = 100 } }
+						I32 = { has_opinion = { who = ROOT value = 100 } }
+						I33 = { has_opinion = { who = ROOT value = 100 } }
+						I34 = { has_opinion = { who = ROOT value = 100 } }
 					}
 				}
 				treasury = 100
@@ -1062,15 +1131,218 @@ lodhum_feywoods_branch_1 = {
 					add_manpower = 2
 				}
 			}
-			#they're a vassal
+			#anyone is alive
 			else_if = {
 				limit = {
-					exists = I33
-					I33 = { is_subject = yes }
+					OR = {
+						I26 = {
+							exists = yes
+							NOT = { is_subject = yes }
+						}
+						I27 = {
+							exists = yes
+							NOT = { is_subject = yes }
+						}
+						I28 = {
+							exists = yes
+							NOT = { is_subject = yes }
+						}
+						I29 = {
+							exists = yes
+							NOT = { is_subject = yes }
+						}
+						I30 = {
+							exists = yes
+							NOT = { is_subject = yes }
+						}
+						I31 = {
+							exists = yes
+							NOT = { is_subject = yes }
+						}
+						I32 = {
+							exists = yes
+							NOT = { is_subject = yes }
+						}
+						I33 = {
+							exists = yes
+							NOT = { is_subject = yes }
+						}
+						I34 = {
+							exists = yes
+							NOT = { is_subject = yes }
+						}
+					}
+					OR = {
+						has_opinion = { who = ROOT value = 100 }
+						is_rival = ROOT
+					}
+				}
+				add_treasury = -100
+				add_manpower = -2
+				random_country = {
+					limit = {
+						OR = {
+							tag = I26
+							tag = I27
+							tag = I28
+							tag = I29
+							tag = I30
+							tag = I31
+							tag = I32
+							tag = I33
+							tag = I34
+						}
+						OR = {
+							has_opinion = { who = ROOT value = 100 }
+							is_rival = ROOT
+						}
+					}
+					add_treasury = 100
+					add_manpower = 2
+				}
+			}
+			#anyone is a vassal
+			else_if = {
+				limit = {
+					OR = {
+						AND = {
+							exists = I26
+							I26 = {
+								is_subject = yes
+								has_opinion = { who = ROOT value = 100 }
+							}
+						}
+						AND = {
+							exists = I27
+							I27 = {
+								is_subject = yes
+								has_opinion = { who = ROOT value = 100 }
+							}
+						}
+						AND = {
+							exists = I28
+							I28 = {
+								is_subject = yes
+								has_opinion = { who = ROOT value = 100 }
+							}
+						}
+						AND = {
+							exists = I29
+							I29 = {
+								is_subject = yes
+								has_opinion = { who = ROOT value = 100 }
+							}
+						}
+						AND = {
+							exists = I30
+							I30 = {
+								is_subject = yes
+								has_opinion = { who = ROOT value = 100 }
+							}
+						}
+						AND = {
+							exists = I31
+							I31 = {
+								is_subject = yes
+								has_opinion = { who = ROOT value = 100 }
+							}
+						}
+						AND = {
+							exists = I32
+							I32 = {
+								is_subject = yes
+								has_opinion = { who = ROOT value = 100 }
+							}
+						}
+						AND = {
+							exists = I33
+							I33 = {
+								is_subject = yes
+								has_opinion = { who = ROOT value = 100 }
+							}
+						}
+						AND = {
+							exists = I34
+							I34 = {
+								is_subject = yes
+								has_opinion = { who = ROOT value = 100 }
+							}
+						}
+					}
+				}
+				random_known_country = {
+					limit = {
+						OR = {
+							AND = {
+								exists = I26
+								I26 = {
+									is_subject = yes
+									has_opinion = { who = ROOT value = 100 }
+								}
+							}
+							AND = {
+								exists = I27
+								I27 = {
+									is_subject = yes
+									has_opinion = { who = ROOT value = 100 }
+								}
+							}
+							AND = {
+								exists = I28
+								I28 = {
+									is_subject = yes
+									has_opinion = { who = ROOT value = 100 }
+								}
+							}
+							AND = {
+								exists = I29
+								I29 = {
+									is_subject = yes
+									has_opinion = { who = ROOT value = 100 }
+								}
+							}
+							AND = {
+								exists = I30
+								I30 = {
+									is_subject = yes
+									has_opinion = { who = ROOT value = 100 }
+								}
+							}
+							AND = {
+								exists = I31
+								I31 = {
+									is_subject = yes
+									has_opinion = { who = ROOT value = 100 }
+								}
+							}
+							AND = {
+								exists = I32
+								I32 = {
+									is_subject = yes
+									has_opinion = { who = ROOT value = 100 }
+								}
+							}
+							AND = {
+								exists = I33
+								I33 = {
+									is_subject = yes
+									has_opinion = { who = ROOT value = 100 }
+								}
+							}
+							AND = {
+								exists = I34
+								I34 = {
+									is_subject = yes
+									has_opinion = { who = ROOT value = 100 }
+								}
+							}
+						}
+					}
+					save_event_target_as = temp_target_1
 				}
 				if = {
 					limit = { 
-						I33 = {
+						event_target:temp_target_1 = {
 							overlord = {
 								culture_is_elven = yes 
 								ai = yes
@@ -1078,18 +1350,18 @@ lodhum_feywoods_branch_1 = {
 							}
 						}
 					}
-					I33 = {
-						hidden_effect = { overlord = { save_event_target_as = temp_target } }
+					event_target:temp_target_1 = {
+						hidden_effect = { overlord = { save_event_target_as = temp_target_2 } }
 						grant_independence = yes
-						vassalize = event_target:temp_target
+						vassalize = event_target:temp_target_2
 					}
 				}
 				else = {
-					I33 = {
+					event_target:temp_target_1 = {
 						custom_tooltip = lodhum_feywoods_tooltip2
 						hidden_effect = {
 							overlord = {
-								I33 = {
+								event_target:temp_target_1 = {
 									declare_war_with_cb = {
 										who = PREV
 										casus_belli = cb_independence_war
@@ -1102,16 +1374,6 @@ lodhum_feywoods_branch_1 = {
 						create_alliance = I33
 						join_all_offensive_wars_of = I33
 					}
-				}
-			}
-			#they're alive
-			else_if = {
-				limit = { exists = I33 }
-				add_treasury = -100
-				add_manpower = -2
-				I33 = {
-					add_treasury = 100
-					add_manpower = 2
 				}
 			}
 			#they're dead
@@ -1162,7 +1424,19 @@ lodhum_feywoods_branch_1 = {
 				limit = { exists = I45 }
 				owned_by = I45
 			}
-			else = { owned_by = I33 }
+			else = {
+				OR = {
+					owned_by = I26
+					owned_by = I27
+					owned_by = I28
+					owned_by = I29
+					owned_by = I30
+					owned_by = I31
+					owned_by = I32
+					owned_by = I33
+					owned_by = I34
+				}
+			}
 		}
 
 		trigger = {
@@ -1184,45 +1458,81 @@ lodhum_feywoods_branch_1 = {
 			}
 			else_if = {
 				limit = {
-					exists = I33
-					I33 = { is_rival = ROOT }
+					OR = {
+						AND = {
+							exists = I26
+							I26 = { is_rival = ROOT }
+						}
+						AND = {
+							exists = I27
+							I27 = { is_rival = ROOT }
+						}
+						AND = {
+							exists = I28
+							I28 = { is_rival = ROOT }
+						}
+						AND = {
+							exists = I29
+							I29 = { is_rival = ROOT }
+						}
+						AND = {
+							exists = I30
+							I30 = { is_rival = ROOT }
+						}
+						AND = {
+							exists = I31
+							I31 = { is_rival = ROOT }
+						}
+						AND = {
+							exists = I32
+							I32 = { is_rival = ROOT }
+						}
+						AND = {
+							exists = I33
+							I33 = { is_rival = ROOT }
+						}
+						AND = {
+							exists = I34
+							I34 = { is_rival = ROOT }
+						}
+					}
 				}
-				I33 = {
-					custom_trigger_tooltip = {
-						tooltip = lodhum_united_greentide_tooltip
-						has_opinion_modifier = { who = ROOT modifier = improved_relation value = 100 }
+				custom_trigger_tooltip = {
+					tooltip = lodhum_united_greentide_tooltip
+					OR = {
+						I26 = { has_opinion_modifier = { who = ROOT modifier = improved_relation value = 100 } }
+						I27 = { has_opinion_modifier = { who = ROOT modifier = improved_relation value = 100 } }
+						I28 = { has_opinion_modifier = { who = ROOT modifier = improved_relation value = 100 } }
+						I29 = { has_opinion_modifier = { who = ROOT modifier = improved_relation value = 100 } }
+						I30 = { has_opinion_modifier = { who = ROOT modifier = improved_relation value = 100 } }
+						I31 = { has_opinion_modifier = { who = ROOT modifier = improved_relation value = 100 } }
+						I32 = { has_opinion_modifier = { who = ROOT modifier = improved_relation value = 100 } }
+						I33 = { has_opinion_modifier = { who = ROOT modifier = improved_relation value = 100 } }
+						I34 = { has_opinion_modifier = { who = ROOT modifier = improved_relation value = 100 } }
 					}
 				}
 			}
-			else = { alliance_with = I33 }
+			else = {
+				custom_trigger_tooltip = {
+					tooltip = H77_any_salla_is_allied_tt
+					OR = {
+						alliance_with = I26
+						alliance_with = I27
+						alliance_with = I28
+						alliance_with = I29
+						alliance_with = I30
+						alliance_with = I31
+						alliance_with = I32
+						alliance_with = I33
+						alliance_with = I34
+					}
+				}
+			}
 			dip_power = 100
 		}
 		
 		effect = {
-			add_dip_power = -100
-			add_country_modifier = { name = lodhum_greentide_modifier duration = 7300 }
-			if = {
-				limit = { exists = I45 }
-				add_historical_friend = I45
-				I45 = {
-					add_historical_friend = ROOT
-					if = {
-						limit = { NOT = { alliance_with = ROOT } }
-						create_alliance = ROOT
-					}
-					add_favors = { who = H77 amount = 20 }
-					add_country_modifier = { name = lodhum_greentide_modifier duration = 7300 }
-				}
-			}
-			else = {
-				add_historical_friend = I33
-				I33 = {
-					add_historical_friend = ROOT 
-					add_favors = { who = H77 amount = 20 }
-					add_country_modifier = { name = lodhum_greentide_modifier duration = 7300 }
-				}
-			}
-			custom_tooltip = lodhum_united_greentide_tooltip2
+			country_event = { id = flavor_lodhum.19 }
 		}
 	}
 
@@ -1239,9 +1549,77 @@ lodhum_feywoods_branch_1 = {
 		}
 
 		trigger = {
-			deepwoods_arrow_grove = {
-				type = all
-				owner = { culture_is_elven = yes }
+			custom_trigger_tooltip = {
+				tooltip = H77_salla_friend_owns_history_tt
+				OR = {
+					deepwoods_lake_grove = {
+						type = all
+						owner = {
+							tag = I26
+							historical_friend_with = ROOT
+						}
+					}
+					deepwoods_mountain_grove = {
+						type = all
+						owner = {
+							tag = I27
+							historical_friend_with = ROOT
+						}
+					}
+					deepwoods_thorn_grove = {
+						type = all
+						owner = {
+							tag = I28
+							historical_friend_with = ROOT
+						}
+					}
+					deepwoods_bone_grove = {
+						type = all
+						owner = {
+							tag = I29
+							historical_friend_with = ROOT
+						}
+					}
+					deepwoods_hunter_grove = {
+						type = all
+						owner = {
+							tag = I30
+							historical_friend_with = ROOT
+						}
+					}
+					deepwoods_flower_grove = {
+						type = all
+						owner = {
+							tag = I31
+							historical_friend_with = ROOT
+						}
+					}
+					deepwoods_river_grove = {
+						type = all
+						owner = {
+							tag = I32
+							historical_friend_with = ROOT
+						}
+					}
+					deepwoods_arrow_grove = {
+						type = all
+						owner = {
+							tag = I33
+							historical_friend_with = ROOT
+						}
+					}
+					deepwoods_shadow_grove = {
+						type = all
+						owner = {
+							tag = I34
+							historical_friend_with = ROOT
+						}
+					}
+					deepwoods_arrow_grove = {
+						type = all
+						owner = { tag = I45 }
+					}
+				}
 			}
 		}
 		
@@ -1268,17 +1646,33 @@ lodhum_feywoods_branch_1 = {
 				}
 			}
 			else = {
-				add_trust = { who = I33 value = 10 mutual = yes }
-				I33 = { add_power_projection = { type = mission_rewards_power_projection amount = 5 } }
-				hidden_effect = {
-					deepwoods_superregion = {
-						limit = {
-							is_city = yes
-							owner = { NOT = { culture_group = elven } }
+				random_country = {
+					limit = {
+						OR = {
+							tag = I26
+							tag = I27
+							tag = I28
+							tag = I29
+							tag = I30
+							tag = I31
+							tag = I32
+							tag = I33
+							tag = I34
 						}
-						add_permanent_claim = I33
+						historical_friend_with = ROOT
 					}
-					I33 = { set_ai_personality = { personality = ai_militarist locked = yes } }
+					add_trust = { who = ROOT value = 10 mutual = yes }
+					add_power_projection = { type = mission_rewards_power_projection amount = 5 }
+					hidden_effect = {
+						deepwoods_superregion = {
+							limit = {
+								is_city = yes
+								owner = { NOT = { culture_group = elven } }
+							}
+							add_permanent_claim = PREV
+						}
+						set_ai_personality = { personality = ai_militarist locked = yes }
+					}
 				}
 			}
 			custom_tooltip = lodhum_safe_grove_tooltip
@@ -1336,7 +1730,21 @@ lodhum_feywoods_branch_1 = {
 				}
 			}
 			else = {
-				I33 = {
+				random_country = {
+					limit = {
+						OR = {
+							tag = I26
+							tag = I27
+							tag = I28
+							tag = I29
+							tag = I30
+							tag = I31
+							tag = I32
+							tag = I33
+							tag = I34
+						}
+						historical_friend_with = ROOT
+					}
 					if = {
 						limit = { NOT = { has_institution = feudalism } }
 						capital_scope = { add_institution_embracement = { which = feudalism value = 100 } }
@@ -1413,7 +1821,21 @@ lodhum_feywoods_branch_1 = {
 				I45 = { capital_scope = { add_dwarven_minority_size_effect = yes } } 
 			}
 			else = {
-				I33 = {
+				random_country = {
+					limit = {
+						OR = {
+							tag = I26
+							tag = I27
+							tag = I28
+							tag = I29
+							tag = I30
+							tag = I31
+							tag = I32
+							tag = I33
+							tag = I34
+						}
+						historical_friend_with = ROOT
+					}
 					add_country_modifier = { name = lodhum_woodland_trade_modifier duration = 7300 }
 					capital_scope = { add_dwarven_minority_size_effect = yes } 
 				}
@@ -1501,20 +1923,7 @@ lodhum_feywoods_branch_2 = {
 		}
 		
 		effect = {
-			I45 = {
-				if = {
-					limit = { NOT = { historical_friend_with = ROOT } }
-					add_historical_friend = ROOT
-				}
-				custom_tooltip = lodhum_united_realm_tooltip2
-				hidden_effect = { set_country_flag = lodhum_cyranavar_open_borders }
-				add_power_projection = { type = mission_rewards_power_projection amount = 10 }
-			}
-			if = {
-				limit = { NOT = { historical_friend_with = I45 } }
-				add_historical_friend = I45
-			}
-			add_power_projection = { type = mission_rewards_power_projection amount = 10 }
+			country_event = { id = flavor_lodhum.20 }
 		}
 	}
 }

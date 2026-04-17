@@ -13,6 +13,9 @@
  lodhum_boost_dwarves_tooltip:0 "§TSurface Dwarf events will be more common§!"
  lodhum_unlock_halfling_gnome_tooltip:0 "§THalfling and §TGnome§! events will be enabled§!"
  lodhum_unlock_moon_elf_tooltip:0 "§TMoon Elf events will be enabled§!"
+ H77_any_salla_has_100_tt:0 "Any §YWood Elf Salla§! has §Y100§! opinion of us."
+ H77_any_salla_is_allied_tt:0 "Any §YWood Elf Salla§! is allied with us."
+ H77_salla_friend_owns_history_tt:0 "Our §YWood Elf Historical Friend§! owns their historical grove."
 
  #######decisions#######
  decision_orcrend_natives_title:0 "Slaughter the Orcs"
@@ -134,6 +137,14 @@
  flavor_lodhum.18.d:0 "Around a table, four women sit with cups of tea, the leaves brought from Moonhaven, with a book in front of each of them. In the next room, their partners chat about the long work day yesterday, about how they are glad to be here. It's a special day, after all. Today is the day the King renews his vows with his royal consort, and the entire realm is in celebration.\n\nOloris looks to his friends, and pours a glass of Lodhum Red, grown in the very caves nearby the hold. He raises a toast, having to keep his glass low so the gnome and the halfling at the table can clink their glasses. "To the health of the King, and his beloved!" they cry, as they all take a drink. The carousing and merriment carries on into the night, until eventually it is time to go home. The couples eventually come together and begin to say their goodbyes. The Gnomish artificer and his wife say goodbye in their familiar, if foreign, Giberdi accent. Next comes the Imperial Halfling and his fiance, a Redfoot, as he had learned. They came to say their vows, but stayed - much like himself, when he met his beloved. The last to leave is his human friend and their dwarven wife. Many had commented he had 'pulled a Gerin', always in jest of course. The two were happy together, and in love. Who was he to judge?\n\nEventually, it was simply himself, and his wife. She still, of course, looked as beautiful as the day they had met, half a decade ago now. Her eyes shone the same colour as the garnet gemstone that hung around her neck, the love stone he had given her. If his father had learned he had married a harpy, he would have likely died in an apopleptic fit. But that is why he came here, to find a spouse that he would truly love, not some arranged political farce made by two families.\n\n"They'll be lighting the celebration lanterns now," she said, as she curled herself into his embrace, and pulled him onto the sofa. "The whole hold will be glowing pink soon. Maybe we ought to take an evening walk." she kicked off her shoes, and nestled in on top of him, making no effort to act on her proposal. "Let's just stay in," said Oloris, knowing perfectly well what she actually wanted. His wife smiled, and closed her eyes. "Good answer," she said. "Good answer." "
  flavor_lodhum.18.a:0 "Just another day in the Hold where Love Lives..."
  flavor_lodhum.18.tooltip:0 "§YOvdal Lodhum§! will gain §G25§! power projection permanently"
+
+ flavor_lodhum.19.t:0 "Eloped"
+ flavor_lodhum.19.d:0 "It was an unlikely union; a marriage of not two persons, but two peoples - elf and dwarf. A couple that seemingly shared little in common. The Wood Elves of [event_country.GetName] were lanky folk (compared at least to the dwarves present). They moved in measured steps, ever cautious of the forest they called home. And, they struggled to hold down even single mugs worth of drink!\n\nYet, the drink still flowed. Reserved conversation turned into boisterous laughter. And, by nightfall, dwarf and elf danced beneath the moonlight, for, in truth, the two people shared so much in common.\n\nBoth had spent millenia in isolation, forgotten by the world. Both had mourned the loss of kin, butchered at the hands of invading orcs. Both sought to defend and reclaim a home lost to the invaders."
+ flavor_lodhum.19.a:0 "And together, they vowed, all that was lost would be theirs again."
+
+ flavor_lodhum.20.t:0 "Til Death Do We Part"
+ flavor_lodhum.20.d:0 "Every bond is tested by tribulation. In the years since we first encountered that lone wounded Wood Elf, we and our elven allies have faced plenty of tests. We have been challenged by countless battles, struggles, and trials. Together, we fought relentlessly to drive vile orc and dastard goblin out of each grove. By axe and bow, we freed the Deepwoods from the greenskin.\n\nThus our bond with the Wood Elves was proved unbreakable. Now united under [I45.Monarch.Title], our dear comrades seek to honor what we share. Our soldiers shall return back to the mountains with a number of comrades, Wood Elven rangers eager to help us take back our own home cavern by cavern."
+ flavor_lodhum.20.a:0 "Nothing can stand against us!"
 
  ########tourism events 99-150#######
  #woodelf
@@ -370,7 +381,7 @@
 
  lodhum_united_greentide_title:0 "United against the Greentide"
  lodhum_united_greentide_desc:0 "Elf and dwarf must stand side by side against the tide of orcish and goblin hordes. We should forge a permanent bond of friendship and loyalty, and support one another in securing our homelands."
- lodhum_united_greentide_tooltip:0 "Has opinion modifier §YImproved Relations§! with a value of §G+100§!"
+ lodhum_united_greentide_tooltip:0 "Has opinion modifier §YImproved Relations§! with a value of §G+100§! with any §YWood Elf Salla§!."
  lodhum_united_greentide_tooltip2:0 "Unlock the §YEnforce Unity§! decision"
  lodhum_safe_grove_title:0 "A Safe Grove"
  lodhum_safe_grove_desc:0 "If we can unite the whole home glade of our Wood Elven ally, we will have a safe base of operations from which to strike at the rest of the orcs in the Deepwood."
@@ -643,6 +654,8 @@
  lodhum_missing_metals:0 "Missing Shipments"
  lodhum_elf_perfume:0 "Pleasant Perfume"
  lodhum_ai_war_buff:0 "Heartbreakers"
+ lodhum_wood_elf_rangers:0 "Wood Elven Rangers"
+ lodhum_wood_elf_rangers_desc:0 "A small contingent of Wood Elven rangers gifted by the Ceannacai of Cyranvar. Their presence within our forces as pathfinders and foragers has saved plenty of a dwarf from hostile lands."
 
  #######other modifiers#######
  LODHUM_DEEPWOODS_TRADE:0 "Kindest Neighbor"
