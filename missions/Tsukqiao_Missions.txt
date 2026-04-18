@@ -635,6 +635,7 @@ Z60_branch_1_3_independent = {
 							}
 						}
 					}
+					add_permanent_claim = ROOT
 					set_country_flag = tsukqiao_excellent_might_target
 					reverse_add_casus_belli = {
 						type = cb_excellent_might
@@ -1268,6 +1269,7 @@ Z60_branch_2_1 = {
 							}
 						}
 					}
+					add_permanent_claim = ROOT
 					set_country_flag = tsukqiao_excellent_might_target
 				}
 			}
@@ -1932,6 +1934,7 @@ Z60_branch_2_2 = {
 							target = ROOT
 						}
 					}
+					add_permanent_claim = ROOT
 				}
 			}
 		} 
