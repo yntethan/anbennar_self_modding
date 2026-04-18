@@ -4594,8 +4594,10 @@ ogre = {
 	}
 
 	skyfall_ogre = {
+		second_graphical_culture = northamericagfx
 	}
 	seacrest_ogre = {
+		second_graphical_culture = northamericagfx
 	}
 	dunesole_ogre = { 
 		graphical_culture = ogregfx
@@ -7285,6 +7287,7 @@ khudi = {
 
 yenbenmirra = {
 	graphical_culture = aboriginalgfx
+	second_graphical_culture = africangfx
 	bangowla = {
 	}
 	walgakan = {
@@ -7307,6 +7310,7 @@ yenbenmirra = {
 
 tagaala = {
 	graphical_culture = polynesiangfx
+	second_graphical_culture = northamericagfx
 	aliiula = {
 	}
 	togavaopaolo = {
@@ -7323,6 +7327,7 @@ tagaala = {
 
 yanacotle = {
 	graphical_culture = polynesiangfx
+	second_graphical_culture = northamericagfx
 	tluinuhi = {
 	}
 	mautpokla = {
@@ -7357,6 +7362,7 @@ yanacotle = {
 
 anakue = {
 	graphical_culture = polynesiangfx
+	second_graphical_culture = northamericagfx
 	huinui = {
 	}
 	maukepa = {
@@ -7391,6 +7397,7 @@ anakue = {
 
 utubodi = {
 	graphical_culture = southeastasiangfx
+	second_graphical_culture = northamericagfx
 	kamgoro = {
 	}
 	momoki = {
