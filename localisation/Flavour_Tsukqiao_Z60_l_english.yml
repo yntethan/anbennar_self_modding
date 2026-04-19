@@ -566,7 +566,7 @@
  tsukqiao_unlock_doctrine_of_might.tt: "Unlock the §PDoctrine of Might§! §YLefthand Oath§!"
  tsukqiao_kuuldaar_convertion.tt: "Every owned §YKuuldaar§! culture province starts converting to §YBeikling§! for free at half the speed\nEvery province in §YSouth Shuvüüshudi§! gains the province modifier '§YCultural Unity§!' for 25 years, giving the following effect:\nLocal Unrest: §G-2.00§!\nYearly Legitimacy: §G+0.10§!\nLocal Prosperity Growth: §G+1.00§!"
  tsukqiao_lupulan_war.tt: "We will §Rdeclare war§! against §Tall countries that own land in Lupulan§!\n\n§YWe must reach 80% Warscore to end the war§!"
- tsukqiao_the_jungle_throne_peace.tt: "The §YLupulan Rainforest§! will be partitioned amongst the §GYanglam tribes§!\nThese §YJungle Marches§! will not join our wars unless we have the §vSri Baginda§! as our primary title"
+ tsukqiao_the_jungle_throne_peace.tt: "The §YLupulan Rainforest§! will be partitioned amongst the §GYanglam tribes§!\nThese §YJungle Marches§! will not join our wars unless we have the §vSri Baginda§! as our primary title\nThe §YHigh Temple§! of §YBrenulan§! will be §PCorrupted§!"
  TSUKQIAO_JUNGLE_WAR.TT: "Action cannot be taken until we have §GReclaimed the Sri Baginda§!"
  tsukqiao_mountain_architecture.tt: "§YBeikling§! culture provinces with §YHills§! or §YHighlands§! terrain gain §G-15%§! local development cost\n§YBeikling§! culture provinces with §YMountain§! terrain gain §G-20%§! local development cost"
  tsukqiao_rebuild_yan_toll.tt: "Has rebuilt §YThe Yan Toll§!"
@@ -607,15 +607,15 @@
 
 
  #The Arena Fight Tooltips
- tsukqiao_arena_fight_1_1.tt: "£yes£§G(Strenght: 87/60)§! This brutal move incapacitates the opponent\n\n§Y[Root.GetRulerTitleAndNameOrRegencyCap]§! gains §G+5§! §YStrenght Points§!\n\n§YChallenge 'Break the Weak' Progression: £no£ §R107§!/§G120§! Enemies Defeated with Hand-to-Hand Combat§!"
- tsukqiao_arena_fight_1_2.tt: "£yes£§G(Agility: 103/80)§! We quickly move behind the enemy and hit him in the back of the neck\n\n§Y[Root.GetRulerTitleAndNameOrRegencyCap]§! gains §G+7§! §YAgility Points§!\n\n§YChallenge 'Like the Wind' Progression: £yes£ §G15§!/§G15§! Enemies Defeated with One Single Hit§!\n§GReward: Unlock '§OGrace of the Winds§!' move, allowing you to perform glorykills on unsuspecting enemies§!"
- tsukqiao_arena_fight_1_3.tt: "£yes£§G(Has Perk: Trained by the Old Masters)§! §RYour enemy never saw it coming§!\n\n§YThe Audience Will Remember this§!"
- tsukqiao_arena_fight_2_1.tt: "£yes£§G(Perception: 89/70)§! We bait in an attack and all 4 fall for it\n\n§Y[Root.GetRulerTitleAndNameOrRegencyCap]§! gains §G+5§! §YPerception Points§!\n\n§GThanks to the Perk 'Divine Eye' we gain an extra §G+5§! §YPerception Points§!§!"
- tsukqiao_arena_fight_2_2.tt: "£yes£§G(Agility: 110/105)§! We move in and out of the fight, picking them off one by one\n\n§Y[Root.GetRulerTitleAndNameOrRegencyCap]§! gains §G+7§! §YAgility Points§!"
- tsukqiao_arena_fight_2_3.tt: "£yes£§G(Has Perk: Eyes of the Beyonder)§! §RThey crawl away in pure fear§!\n\n§YEnemy combatants have a 1/4 chance to gain the modifier 'Unfortunate Accident' for 10 minutes§!"
- tsukqiao_arena_fight_3_1.tt: "£yes£§G(Strenght: 92/90)§! We overpower the beast\n\n§Y[Root.GetRulerTitleAndNameOrRegencyCap]§! gains §G+10§! §YStrength Points§!\n\n§YChallenge 'Break the Weak' Progression: £no£ §R108§!/§G120§! Enemies Defeated with Hand-to-Hand Combat§!"
- tsukqiao_arena_fight_3_2.tt: "£yes£§G(Endurance: 70/60)§! We move around the beast until it gets tired \n\n§Y[Root.GetRulerTitleAndNameOrRegencyCap]§! gains §G+3§! Endurance Points§!"
- tsukqiao_arena_fight_3_3.tt: "£yes£§G(Has Perk: God of the Beasts)§! §RWe take of our robes and turn them into a playball for the tiger§!\n\n§YCuteness: +50 XP Points§!"
+ tsukqiao_arena_fight_1_1.tt: "£yes£§G(Strenght: 87/60)§! This brutal move incapacitates the opponent.\n\n§Y[Root.GetRulerTitleAndNameOrRegencyCap]§! gains §G+5§! §YStrenght Points.§!\n\n§YChallenge 'Break the Weak' Progression: £no£ §R107§!/§G120§! Enemies Defeated with Hand-to-Hand Combat.§!"
+ tsukqiao_arena_fight_1_2.tt: "£yes£§G(Agility: 103/80)§! We quickly move behind the enemy and hit him in the back of the neck.\n\n§Y[Root.GetRulerTitleAndNameOrRegencyCap]§! gains §G+7§! §YAgility Points.§!\n\n§YChallenge 'Like the Wind' Progression: £yes£ §G15§!/§G15§! Enemies Defeated with One Single Hit.§!\n§GReward: Unlock '§OGrace of the Winds§!' move, allowing you to perform glorykills on unsuspecting enemies.§!"
+ tsukqiao_arena_fight_1_3.tt: "£yes£§G(Has Perk: Trained by the Old Masters)§! §RYour enemy never saw it coming.§!\n\n§YThe audience will remember this.§!"
+ tsukqiao_arena_fight_2_1.tt: "£yes£§G(Perception: 89/70)§! We bait in an attack and all 4 fall for it.\n\n§Y[Root.GetRulerTitleAndNameOrRegencyCap]§! gains §G+5§! §YPerception Points.§!\n\n§GThanks to the Perk 'Divine Eye' we gain an extra §G+5§! §YPerception Points§!.§!"
+ tsukqiao_arena_fight_2_2.tt: "£yes£§G(Agility: 110/105)§! We move in and out of the fight, picking them off one by one.\n\n§Y[Root.GetRulerTitleAndNameOrRegencyCap]§! gains §G+7§! §YAgility Points.§!"
+ tsukqiao_arena_fight_2_3.tt: "£yes£§G(Has Perk: Eyes of the Beyonder)§! §RThey crawl away in pure fear.§!\n\n§YEnemy combatants have a 1/4 chance to gain the modifier 'Unfortunate Accident' for 10 minutes.§!"
+ tsukqiao_arena_fight_3_1.tt: "£yes£§G(Strenght: 92/90)§! We overpower the beast.\n\n§Y[Root.GetRulerTitleAndNameOrRegencyCap]§! gains §G+10§! §YStrength Points.§!\n\n§YChallenge 'Break the Weak' Progression: £no£ §R108§!/§G120§! Enemies Defeated with Hand-to-Hand Combat.§!"
+ tsukqiao_arena_fight_3_2.tt: "£yes£§G(Endurance: 70/60)§! We move around the beast until it gets tired.\n\n§Y[Root.GetRulerTitleAndNameOrRegencyCap]§! gains §G+3§! Endurance Points!"
+ tsukqiao_arena_fight_3_3.tt: "£yes£§G(Has Perk: God of the Beasts)§! §RWe take of our robes and turn them into a playball for the tiger.§!\n\n§YCuteness: +50 XP Points.§!"
 
 
 
