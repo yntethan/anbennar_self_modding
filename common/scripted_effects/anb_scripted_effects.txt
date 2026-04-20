@@ -6230,13 +6230,21 @@ golden_highway_complete_construction = {
 	#Ash Palace tier 3
 	if = {
 		limit = {
-			owner = {
-				owns = 625
-			}
-			625 = {
-				has_great_project = {
-					type = ash_palace
-					tier = 3
+			OR = {
+				AND = {
+					owner = { owns = 625 }
+					625 = { has_great_project = { type = ash_palace tier = 3 } }
+				}
+				AND = {
+					# Nansalen also getting Ash Palace tier 3 buff if Akalses has it.
+					owner = { is_or_was_tag = { tag = F80 } mission_completed = F80_mission_not_so_far_anymore }
+					625 = { 
+						owner = { is_or_was_tag = { tag = F33 } }
+						has_great_project = {
+							type = ash_palace
+							tier = 3
+						}
+					}
 				}
 			}
 		}
@@ -12948,6 +12956,18 @@ disable_estate_nobles = {
 	custom_tooltip = disables_estate_nobles_tooltip
 	set_country_flag = disables_estate_nobles_flag
 }
+
+innovativeness_per_type_advisor_level_effect = {
+	custom_tooltip = innovativeness_per_$type$_advisor_level_effect_tt
+	hidden_effect = {
+		if = { limit = { has_$type$_advisor_5 = yes } change_innovativeness = 5 }
+		else_if = { limit = { has_$type$_advisor_4 = yes } change_innovativeness = 4 }
+		else_if = { limit = { has_$type$_advisor_3 = yes } change_innovativeness = 3 }
+		else_if = { limit = { has_$type$_advisor_2 = yes } change_innovativeness = 2 }
+		else_if = { limit = { has_$type$_advisor = yes } change_innovativeness = 1 }
+	}
+}
+
 export_estate_influence_to_var = {
 	if = { limit = { estate_influence = { estate = $estate$ influence = 50 } }
 		if = { limit = { estate_influence = { estate = $estate$ influence = 75 } }
