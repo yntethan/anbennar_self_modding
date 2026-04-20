@@ -43926,11 +43926,11 @@ zerat_shield_of_taneyas = {
 	local_defensiveness = 0.25
 }
 
-zerat_push_out_the_ashana = {
+zerat_push_out_the_ashhana = {
 	global_missionary_strength = 0.02
 }
 
-zerat_the_last_stand_of_ashana = {
+zerat_the_last_stand_of_ashhana = {
 	local_unrest = 20
 }
 

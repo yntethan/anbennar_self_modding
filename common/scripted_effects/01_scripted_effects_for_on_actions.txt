@@ -8539,8 +8539,8 @@ on_province_culture_converted_effect = {
 		add_random_development = 1
 	}
 	if = {
-		limit = { has_province_modifier = zerat_the_last_stand_of_ashana }
-		remove_province_modifier = zerat_the_last_stand_of_ashana
+		limit = { has_province_modifier = zerat_the_last_stand_of_ashhana }
+		remove_province_modifier = zerat_the_last_stand_of_ashhana
 	}
 }
 
