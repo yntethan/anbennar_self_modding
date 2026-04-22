@@ -4829,7 +4829,6 @@ estate_nobles_fogharkarn_palace_privilege = {
 estate_nobles_court_of_zerat = {
 	icon = privilege_empty_throne
 	max_absolutism = 0
-	conditional_modifier = { trigger = { has_absolutism_reduction_for_estate_privileges = yes } modifier = { max_absolutism = 2 } }
 	loyalty = 0.1
 	influence = 0.1
 	is_valid = {
@@ -4855,10 +4854,9 @@ estate_nobles_court_of_zerat = {
 	}
 }
 
-estate_nobles_noble_adventurers = {
+zerat_estate_nobles_noble_adventurers = {
 	icon = privilege_empty_throne
 	max_absolutism = 0
-	conditional_modifier = { trigger = { has_absolutism_reduction_for_estate_privileges = yes } modifier = { max_absolutism = 2 } }
 	loyalty = 0.05
 	influence = 0.05
 	is_valid = {
@@ -4875,7 +4873,7 @@ estate_nobles_noble_adventurers = {
 	penalties = {
 	}
 	benefits = {
-		yearly_army_professionalism = 0.05
+		yearly_army_professionalism = 0.005
 		army_tradition = 0.5
 	}
 	on_revoked = {
@@ -4884,10 +4882,9 @@ estate_nobles_noble_adventurers = {
 	}
 }
 
-estate_nobles_mastery_of_the_jungles = {
+zerat_estate_nobles_mastery_of_the_jungles = {
 	icon = privilege_empty_throne
 	max_absolutism = 0
-	conditional_modifier = { trigger = { has_absolutism_reduction_for_estate_privileges = yes } modifier = { max_absolutism = 2 } }
 	loyalty = 0.05
 	influence = 0.05
 	is_valid = {
@@ -4901,15 +4898,6 @@ estate_nobles_mastery_of_the_jungles = {
 	}
 	on_granted = {
 		custom_tooltip = zerat_mastery_of_jungle_granted_tt
-		hidden_effect = {
-			every_owned_province = {
-				limit = { has_terrain = jungle }
-				add_province_modifier = {
-					name = zerat_mastery_of_jungle
-					duration = -1
-				}
-			}
-		}
 	}
 	on_granted_province = {
 		hidden_effect = {

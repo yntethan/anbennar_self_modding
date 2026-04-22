@@ -4610,25 +4610,27 @@ anbennar_building_effect = {
 	}
 
 	#Zerat/Anzara
-	if = {
-		limit = {
-			owner = { has_country_modifier = zerat_shalazar_prestige_build }
-		}
-		change_variable = {
-			which = zerat_shalazr_prestige_counter
-			value = 1
-		}
+	owner = {
 		if = {
 			limit = {
-				check_variable = {
-					which = zerat_shalazr_prestige_counter
-					value = 10
-				}
+				has_country_modifier = zerat_shalazar_prestige_build
 			}
-			anzara_add_gov_power = { amount = 1 }
-			set_variable = {
+			change_variable = {
 				which = zerat_shalazr_prestige_counter
-				value = 0
+				value = 1
+			}
+			if = {
+				limit = {
+					check_variable = {
+						which = zerat_shalazr_prestige_counter
+						value = 10
+					}
+				}
+				anzara_add_gov_power = { amount = 1 }
+				set_variable = {
+					which = zerat_shalazr_prestige_counter
+					value = 0
+				}
 			}
 		}
 	}

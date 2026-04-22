@@ -4566,11 +4566,11 @@ on_sarhal_monument_upgraded = {
 		owner = { add_absolutism = 5 }
 	}
 	#Zerat/Anzara
-	FROM = {
-		if = {
-			limit = { has_country_modifier = zerat_shalazar_prestige_build }
-			anzara_add_gov_power = { amount = 10 }
+	if = {
+		limit = { 
+			FROM = { has_country_modifier = zerat_shalazar_prestige_build } 
 		}
+		anzara_add_gov_power = { amount = 10 }
 	}
 }
 

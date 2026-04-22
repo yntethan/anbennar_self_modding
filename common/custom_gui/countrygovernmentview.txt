@@ -2294,7 +2294,11 @@ custom_button = {
 					area_for_scope_province = {
 						type = all
 						is_city = yes
-						NOT = { owned_by = ROOT }
+						owner = {
+							NOT = { is_subject_of = ROOT }
+							NOT = { alliance_with = ROOT }
+							NOT = { truce_with = ROOT }
+						}
 					}
 				}
 			}
@@ -2333,7 +2337,11 @@ custom_button = {
 							area_for_scope_province = {
 								type = all
 								is_city = yes
-								NOT = { owned_by = ROOT }
+								owner = {
+									NOT = { is_subject_of = ROOT }
+									NOT = { alliance_with = ROOT }
+									NOT = { truce_with = ROOT }
+								}
 								NOT = { has_province_modifier = zerat_province_claim_modifier }
 							}
 						}
@@ -2349,7 +2357,11 @@ custom_button = {
 							area_for_scope_province = {
 								type = all
 								is_city = yes
-								NOT = { owned_by = ROOT }
+								owner = {
+									NOT = { is_subject_of = ROOT }
+									NOT = { alliance_with = ROOT }
+									NOT = { truce_with = ROOT }
+								}
 								NOT = { has_province_modifier = zerat_province_claim_modifier }
 							}
 						}
@@ -2371,11 +2383,16 @@ custom_button = {
 							owner = {
 								NOT = { is_subject_of = ROOT }
 								NOT = { alliance_with = ROOT }
+								NOT = { truce_with = ROOT }
 							}
 							area_for_scope_province = {
 								type = all
 								is_city = yes
-								NOT = { owned_by = ROOT }
+								owner = {
+									NOT = { is_subject_of = ROOT }
+									NOT = { alliance_with = ROOT }
+									NOT = { truce_with = ROOT }
+								}
 								NOT = { has_province_modifier = zerat_province_claim_modifier }
 							}
 						}
@@ -2386,11 +2403,16 @@ custom_button = {
 							owner = {
 								NOT = { is_subject_of = ROOT }
 								NOT = { alliance_with = ROOT }
+								NOT = { truce_with = ROOT }
 							}
 							area_for_scope_province = {
 								type = all
 								is_city = yes
-								NOT = { owned_by = ROOT }
+								owner = {
+									NOT = { is_subject_of = ROOT }
+									NOT = { alliance_with = ROOT }
+									NOT = { truce_with = ROOT }
+								}
 								NOT = { has_province_modifier = zerat_province_claim_modifier }
 							}
 						}
@@ -2505,8 +2527,10 @@ custom_button = {
 			}
 			any_owned_province = {
 				NOT = {
-					culture = ROOT
-					religion = ROOT
+					AND = {
+						culture = ROOT
+						religion = ROOT
+					}
 				}
 			}
 		}
@@ -2526,36 +2550,9 @@ custom_button = {
 				has_country_flag = zerat_shalazar_button 
 				NOT = { has_country_flag = zerat_shalazar_prestige_unlocked } 
 			}
-			random_owned_province = {
-				limit = {
-					NOT = {
-						culture = ROOT
-						religion = ROOT
-					}
-				}
-				change_culture = ROOT
-				change_religion = ROOT
-			}
-			random_owned_province = {
-				limit = {
-					NOT = {
-						culture = ROOT
-						religion = ROOT
-					}
-				}
-				change_culture = ROOT
-				change_religion = ROOT
-			}
-			random_owned_province = {
-				limit = {
-					NOT = {
-						culture = ROOT
-						religion = ROOT
-					}
-				}
-				change_culture = ROOT
-				change_religion = ROOT
-			}
+			anzara_shalazar_convert_effect = yes
+			anzara_shalazar_convert_effect = yes
+			anzara_shalazar_convert_effect = yes
 			add_country_modifier = {
 				name = zerat_anzara_shalazar_button_cd
 				duration = 3650 #10 Years

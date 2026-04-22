@@ -43941,7 +43941,7 @@ zerat_the_gamyi_reclamation = {
 }
 
 zerat_the_staple_port = {
-	development_cost = -0.2
+	local_development_cost = -0.2
 	province_trade_power_modifier = 0.2
 }
 

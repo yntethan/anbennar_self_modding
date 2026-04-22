@@ -832,8 +832,8 @@ estate_nobles = {
 
 		#Zerat
 		estate_nobles_court_of_zerat
-		estate_nobles_noble_adventurers
-		estate_nobles_mastery_of_the_jungles
+		zerat_estate_nobles_noble_adventurers
+		zerat_estate_nobles_mastery_of_the_jungles
 		
 		#Eordandi Monument
 		estate_nobles_fogharkarn_palace_privilege

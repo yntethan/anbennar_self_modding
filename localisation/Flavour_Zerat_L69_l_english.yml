@@ -150,7 +150,7 @@
  flavour_zerat.7.a:0 "Let Us Reap The Wealth Of Our Empire"
  flavour_zerat.7.b:0 "Let Us Claim The Finest Cavalry"
  flavour_zerat.7.c:0 "Let Us Seize The Mineral Of Our Empire"
- flavour_zerat.7.d:0 "Let Us Take The Experties Of Our Subjects"
+ flavour_zerat.7.d.1:0 "Let Us Take The Experties Of Our Subjects"
  flavour_zerat.7.e:0 "Let Us Claim The Prosperity Outside Of Taneyas"
  flavour_zerat.7.f:0 "Let Us Take The Mastery Of The Seas"
  flavour_zerat.7.g:0 "Let Us Seize The Wealth Of Our Vassals"
@@ -216,10 +216,10 @@
  #Privileges
  estate_nobles_court_of_zerat:0 "The Court Of Zerat"
  estate_nobles_court_of_zerat_desc:0 "Placeholder"
- estate_nobles_noble_adventurers:0 "Noble Adventurers"
- estate_nobles_noble_adventurers_desc:0 "Placeholder"
- estate_nobles_mastery_of_the_jungles:0 "Mastery of the Jungles"
- estate_nobles_mastery_of_the_jungles_desc:0 "Placeholder"
+ zerat_estate_nobles_noble_adventurers:0 "Noble Adventurers"
+ zerat_estate_nobles_noble_adventurers_desc:0 "Placeholder"
+ zerat_estate_nobles_mastery_of_the_jungles:0 "Mastery of the Jungles"
+ zerat_estate_nobles_mastery_of_the_jungles_desc:0 "Placeholder"
 
 
  #Tooltip
@@ -298,12 +298,22 @@
  anzara_hegemony_desc:0 "§YHegemony§! represents how well we are at projecting our power across our vassals"
  anzara_resurgence_gain_desc:0 "§G+0.5§! upon coring provinces in the §YTaneyas Subcontinent§!\n§G+2§! upon coring the §YImperial Cities§!\n\nAt Minimum Power, §YResurgence§! gives:\n§R-10.0%§! Land Morale\n\n"
  anzara_hegemony_gain_desc:0 "§G+0.05§!/§R-0.1§! for every §GLoyal§!/§RDisloyal§! §AAnzara March§! §g(Last month we [anzara_hegemony_power_gain_loss])§!"
+ anzara_hegemony_power_gain_loc_key:0 "gained §G+[Root.anzara_march_loyalty_gained.GetValue]§!"
+ anzara_hegemony_power_loss_loc_key:0 "lost §R-[Root.anzara_march_loyalty_gained.GetValue]§!"
  monthly_anzara_power:0 "Monthly [anzara_power_name]"
  anzara_zerat_button:0 "§YZerat's [anzara_zerat_button]§!"
  anzara_karassk_button:0 "§YKarassk's [anzara_karassk_button]§!"
  anzara_shalazar_button:0 "§YShalazar's [anzara_shalazar_button]§!"
  zerat_button_10_cd_tt:0 "Has not used this Interaction in the last §Y10§! years"
  zerat_button_25_cd_tt:0 "Has not used this Interaction in the last §Y25§! years"
+ zerat_resurgence_loc_key:0 "Resurgence"
+ zerat_hegemony_loc_key:0 "Hegemony"
+ zerat_reconquest_loc_key:0 "Reconquest"
+ zerat_glory_loc_key:0 "Glory"
+ zerat_splendor_loc_key:0 "Splendor"
+ zerat_control_loc_key:0 "Control"
+ zerat_revenge_loc_key:0 "Revenge"
+ zerat_prestige_loc_key:0 "Prestige"
  
 
  #Modifiers
@@ -384,7 +394,9 @@
 
  #Anzara March
  anzara_march_title:0 "Anzara March"
+ anzara_march_title_plural:0 "Anzara Marches"
  anzara_march_long_desc:0 ""
+ anzara_march_is_our:0 "$NAME|Y$ is our Anzaran March "
 
  #Anzalkatsa Stuff
  anzalkatsa_the_sovereign_doubled:0 "A Sovereign Reborn"

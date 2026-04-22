@@ -16604,12 +16604,7 @@ on_province_owner_change_effect = {
 	#Zerat/Anzara
 	if = {
 		limit = {
-			owner = {
-				OR = {
-					tag = L69 #Zerat
-					is_subject_of = L69 #Zerat
-				}
-			}
+			country_or_non_sovereign_subject_holds = L69
 			area_for_scope_province = {
 				type = all
 				has_province_modifier = zerat_province_claim_modifier

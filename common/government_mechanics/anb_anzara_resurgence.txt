@@ -148,7 +148,11 @@ anzara_resurgence_mechanic = {
 							area_for_scope_province = {
 								type = all
 								is_city = yes
-								NOT = { owned_by = ROOT }
+								owner = {
+									NOT = { is_subject_of = ROOT }
+									NOT = { alliance_with = ROOT }
+									NOT = { truce_with = ROOT }
+								}
 							}
 						}
 					}
@@ -205,8 +209,10 @@ anzara_resurgence_mechanic = {
 					}
 					any_owned_province = {
 						NOT = {
-							culture = ROOT
-							religion = ROOT
+							AND = {
+								culture = ROOT
+								religion = ROOT
+							}
 						}
 					}
 				}

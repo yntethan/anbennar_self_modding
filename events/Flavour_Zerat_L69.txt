@@ -326,7 +326,7 @@ country_event = { #Once Again
 			}
 		}
 		anzara_add_gov_power = { amount = 25 }
-		custom_tooltip = anzara_no_disaster_tt
+		custom_tooltip = zerat_no_decline_tt
 		add_country_modifier = {
 			name = zerat_decline_cd
 			duration = 9125 #25 years
@@ -339,7 +339,7 @@ country_event = { #Once Again
 	}
 }
 
-country_event = { #Once Again
+country_event = { #From Outside Taneyas
 	id = flavour_zerat.1013
 	title = flavour_zerat.1013.t
 	desc = flavour_zerat.1013.d
@@ -1136,7 +1136,7 @@ country_event = {
 	}
 
 	option = { #Fangaulan
-		name = flavour_zerat.7.d
+		name = flavour_zerat.7.d.1
 		trigger = {
 			has_saved_global_event_target = anzara_march_fangaula
 		}

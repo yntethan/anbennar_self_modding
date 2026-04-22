@@ -22926,14 +22926,14 @@ defined_text = {
 	random = no
 
 	text = {
-		localisation_key = "Resurgence"
+		localisation_key = zerat_resurgence_loc_key
 		trigger = {
 			has_country_flag = anzara_resurgence
 		}
 	}
 
 	text = {
-		localisation_key = "Hegemony"
+		localisation_key = zerat_hegemony_loc_key
 		trigger = {
 			has_country_flag = anzara_hegemony
 		}
@@ -22945,14 +22945,14 @@ defined_text = {
 	random = no
 
 	text = {
-		localisation_key = "Reconquest"
+		localisation_key = zerat_reconquest_loc_key
 		trigger = {
 			has_country_flag = anzara_resurgence
 		}
 	}
 
 	text = {
-		localisation_key = "Glory"
+		localisation_key = zerat_glory_loc_key
 		trigger = {
 			has_country_flag = anzara_hegemony
 		}
@@ -22964,14 +22964,14 @@ defined_text = {
 	random = no
 
 	text = {
-		localisation_key = "Splendor"
+		localisation_key = zerat_splendor_loc_key
 		trigger = {
 			has_country_flag = anzara_resurgence
 		}
 	}
 
 	text = {
-		localisation_key = "Control"
+		localisation_key = zerat_control_loc_key
 		trigger = {
 			has_country_flag = anzara_hegemony
 		}
@@ -22983,14 +22983,14 @@ defined_text = {
 	random = no
 
 	text = {
-		localisation_key = "Revenge"
+		localisation_key = zerat_revenge_loc_key
 		trigger = {
 			has_country_flag = anzara_resurgence
 		}
 	}
 
 	text = {
-		localisation_key = "Prestige"
+		localisation_key = zerat_prestige_loc_key
 		trigger = {
 			has_country_flag = anzara_hegemony
 		}
@@ -23119,7 +23119,7 @@ defined_text = {
 	random = no
 
 	text = {
-		localisation_key = "gained §G+[Root.anzara_march_loyalty_gained.GetValue]§!"
+		localisation_key = anzara_hegemony_power_gain_loc_key
 		trigger = {
 			check_variable = {
 				which = anzara_march_loyalty_gained
@@ -23129,7 +23129,7 @@ defined_text = {
 	}
 
 	text = {
-		localisation_key = "lost §R-[Root.anzara_march_loyalty_gained.GetValue]§!"
+		localisation_key = anzara_hegemony_power_loss_loc_key
 		trigger = {
 			NOT = {
 				check_variable = {

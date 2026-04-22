@@ -1121,7 +1121,7 @@ zerat_2 = {
 			custom_tooltip = " " #Linebreak
 			custom_tooltip = zerat_unlock_mastery_of_jungles_tt
 			tooltip = {
-				set_estate_privilege = estate_nobles_mastery_of_the_jungles
+				set_estate_privilege = zerat_estate_nobles_mastery_of_the_jungles
 			}
 		} 
 	}
@@ -1568,7 +1568,7 @@ zerat_3 = {
 			custom_tooltip = banned_adventurers_tt
 			custom_tooltip = zerat_the_noble_adventurers_tt
 			tooltip = {
-				set_estate_privilege = estate_nobles_noble_adventurers
+				set_estate_privilege = zerat_estate_nobles_noble_adventurers
 			}
 		} 
 	}

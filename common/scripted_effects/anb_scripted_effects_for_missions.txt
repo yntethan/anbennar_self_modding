@@ -22901,6 +22901,43 @@ anzara_add_gov_power = {
 	}
 }
 
+anzara_shalazar_convert_effect = { #This is done so it targets provinces not your culture AND religion first, before the half ones
+	if = {
+		limit = {
+			any_owned_province = {
+				NOT = {
+					culture = ROOT
+					religion = ROOT
+				}
+			}
+		}
+		random_owned_province = {
+			limit = {
+				NOT = {
+					culture = ROOT
+					religion = ROOT
+				}
+			}
+			change_culture = ROOT
+			change_religion = ROOT
+		}
+	}
+	else = {
+		random_owned_province = {
+			limit = {
+				NOT = {
+					AND = {
+						culture = ROOT
+						religion = ROOT
+					}
+				}
+			}
+			change_culture = ROOT
+			change_religion = ROOT
+		}
+	}
+}
+
 anzara_make_subject = {
 	ROOT = {
 		create_subject = {
