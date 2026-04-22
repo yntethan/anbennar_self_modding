@@ -22906,11 +22906,6 @@ anzara_zerat_claim_effect = {
 		limit = {
 			any_neighbor_province = {
 				superregion = taneyas_superregion
-				owner = {
-					NOT = { is_subject_of = ROOT }
-					NOT = { alliance_with = ROOT }
-					NOT = { truce_with = ROOT }
-				}
 				area_for_scope_province = {
 					type = all
 					is_city = yes
@@ -22927,11 +22922,6 @@ anzara_zerat_claim_effect = {
 		random_neighbor_province = {
 			limit = {
 				superregion = taneyas_superregion
-				owner = {
-					NOT = { is_subject_of = ROOT }
-					NOT = { alliance_with = ROOT }
-					NOT = { truce_with = ROOT }
-				}
 				area_for_scope_province = {
 					type = all
 					is_city = yes
