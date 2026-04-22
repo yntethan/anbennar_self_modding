@@ -3062,11 +3062,6 @@ anzara_zerat_claim_button_trigger = {
 		tooltip = zerat_conquest_trigger_tt
 		any_neighbor_province = {
 			superregion = taneyas_superregion
-			owner = {
-				NOT = { is_subject_of = ROOT }
-				NOT = { alliance_with = ROOT }
-				NOT = { truce_with = ROOT }
-			}
 			area_for_scope_province = {
 				type = all
 				is_city = yes
