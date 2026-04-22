@@ -22901,6 +22901,62 @@ anzara_add_gov_power = {
 	}
 }
 
+anzara_zerat_claim_effect = {
+	random_owned_province = {
+		limit = {
+			any_neighbor_province = {
+				superregion = taneyas_superregion
+				owner = {
+					NOT = { is_subject_of = ROOT }
+					NOT = { alliance_with = ROOT }
+					NOT = { truce_with = ROOT }
+				}
+				area_for_scope_province = {
+					type = all
+					is_city = yes
+					NOT = { owned_by = ROOT }
+					owner = {
+						NOT = { is_subject_of = ROOT }
+						NOT = { alliance_with = ROOT }
+						NOT = { truce_with = ROOT }
+					}
+					NOT = { has_province_modifier = zerat_province_claim_modifier }
+				}
+			}
+		}
+		random_neighbor_province = {
+			limit = {
+				superregion = taneyas_superregion
+				owner = {
+					NOT = { is_subject_of = ROOT }
+					NOT = { alliance_with = ROOT }
+					NOT = { truce_with = ROOT }
+				}
+				area_for_scope_province = {
+					type = all
+					is_city = yes
+					NOT = { owned_by = ROOT }
+					owner = {
+						NOT = { is_subject_of = ROOT }
+						NOT = { alliance_with = ROOT }
+						NOT = { truce_with = ROOT }
+					}
+					NOT = { has_province_modifier = zerat_province_claim_modifier }
+				}
+			}
+			area = {
+				add_claim = ROOT
+				hidden_effect = {
+					add_permanent_province_modifier = {
+						name = zerat_province_claim_modifier
+						duration = 9125 #25 years
+					}
+				}
+			}
+		}
+	}
+}
+
 anzara_shalazar_convert_effect = { #This is done so it targets provinces not your culture AND religion first, before the half ones
 	if = {
 		limit = {

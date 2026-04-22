@@ -4570,7 +4570,7 @@ on_sarhal_monument_upgraded = {
 		limit = { 
 			FROM = { has_country_modifier = zerat_shalazar_prestige_build } 
 		}
-		anzara_add_gov_power = { amount = 10 }
+		FROM = { anzara_add_gov_power = { amount = 10 } }
 	}
 }
 

@@ -926,7 +926,7 @@ country_event = {
 			}
 			set_religious_school = {
 				group = lizardfolk_religion
-				school = being_sculptors_school_victorius
+				school = being_sculptors_school_victorious
 			}
 		}
 		else_if = {
@@ -935,7 +935,7 @@ country_event = {
 			}
 			set_religious_school = {
 				group = lizardfolk_religion
-				school = fate_sculptors_school_victorius
+				school = fate_sculptors_school_victorious
 			}
 		}
 		clr_country_flag = zerat_zerat_button
