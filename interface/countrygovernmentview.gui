@@ -2506,6 +2506,63 @@ guiTypes = {
 			}
 		}
 
+		#Zerat/Anzara Buttons and Elements
+		guiButtonType = {
+			name = "anzara_zerat_button"
+			position = { x = 76 y = 240 }
+			quadTextureSprite = "GFX_anzara_zerat_button" 
+			scripted = yes
+			clicksound = back_click
+		}
+
+		guiButtonType = {
+			name = "anzara_karassk_button"
+			position = { x = 151 y = 253 }
+			quadTextureSprite = "GFX_anzara_karassk_button" 
+			scripted = yes
+			clicksound = back_click
+		}
+
+		guiButtonType = {
+			name = "anzara_shalazar_button"
+			position = { x = 253 y = 240 }
+			quadTextureSprite = "GFX_anzara_shalazar_button" 
+			scripted = yes
+			clicksound = back_click
+		}
+
+		iconType = {
+			name = "anzara_rusty_border"
+			position = { x = 56 y = 215 }
+			quadTextureSprite = "GFX_anzara_rusty_frame" 
+			scripted = yes
+			alwaystransparent = yes
+		}
+
+		iconType = {
+			name = "anzara_gold_border"
+			position = { x = 56 y = 215 }
+			quadTextureSprite = "GFX_anzara_gold_frame" 
+			scripted = yes
+			alwaystransparent = yes
+		}
+
+		iconType = {
+			name = "anzara_gem_gray"
+			position = { x = 192 y = 229 }
+			quadTextureSprite = "GFX_anzara_gem_gray" 
+			scripted = yes
+		}
+
+		iconType = {
+			name = "anzara_gem_green"
+			position = { x = 192 y = 229 }
+			quadTextureSprite = "GFX_anzara_gem_green" 
+			scripted = yes
+			alwaystransparent = yes
+		}
+
+
 		### MODIFIER VIEW (for when you click on the modifier list button in the top right)
 		windowType = {
 			name = "modifier_view"
