@@ -229,7 +229,7 @@
  zerat_last_wind_tt:0 "We need to secure our city of §YZerat§! within the next §Y3§! Years, otherwise our §RWind Will Die§!"
  zerat_rayaz_claims_tt:0 "Gain §YPermnanet Claims§! on all of §YRayaz's§! starting provinces"
  zerat_state_loyal_naga_tt:0 "The §YState-Loyal Nagas§! privilege will now be §YUnrevokeable§! and gain the following modifiers:\n§R+20.0%§! Core Creation Cost\n§G-5§! Years of Separatism"
- anzara_mechanic_unlocked_tt:0 "Unlock the §YAnzara Resurgence§! Government Mechanic"
+ anzara_mechanic_unlocked_tt:0 "Unlock the §YAnzara Resurgence§! Government Mechanic\n\nGain !G+0.15§! Monthly §YResurgence§! for the next §Y10§! years"
  zerat_unlock_court_of_zerat_privilege_tt:0 "Unlock The §YCourt of Zerat§! privilege which gives:"
  zerat_inherit_vassal_if_exist_tt:0 "If §YKatsanada§! and §YAskha§! are still our vassals, we will §YInherit§! them. Otherwise gain §G150§!£adm£ for each of them."
  zerat_owns_core_tt:0 "All of our cores are owned by us or our non tributary subjects"

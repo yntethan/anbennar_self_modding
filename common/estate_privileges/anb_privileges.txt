@@ -9637,7 +9637,7 @@ estate_church_state_loyal_nagas = {
 
 	conditional_modifier = {
 		trigger = {
-			has_country_flag = zerat_zerats_glory
+			has_country_flag = zerat_zerat_glory_unlocked
 		}
 		modifier = {
 			years_of_nationalism = -5

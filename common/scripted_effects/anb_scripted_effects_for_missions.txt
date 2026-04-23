@@ -22901,6 +22901,16 @@ anzara_add_gov_power = {
 	}
 }
 
+anzara_reset_naga_privilege = {
+	hidden_effect = {
+		if = { #because the conditional mod doesn't get set apparently
+			limit = { has_estate_privilege = estate_church_state_loyal_nagas }
+			remove_estate_privilege = estate_church_state_loyal_nagas
+			set_estate_privilege = estate_church_state_loyal_nagas
+		}
+	}
+}
+
 anzara_zerat_claim_effect = {
 	random_owned_province = {
 		limit = {
@@ -22999,13 +23009,8 @@ anzara_make_subject = {
 		}
 	}
 	hidden_effect = {
-	set_country_flag = zerat_anzaran_march
-		[[horashesh] save_global_event_target_as = anzara_march_horashesh ]
-		[[highland_khet] save_global_event_target_as = anzara_march_highland_khet ]
-		[[fangaula] save_global_event_target_as = anzara_march_fangaula ]
-		[[gol_khet] save_global_event_target_as = anzara_march_gol_khet ]
-		[[baashidi] save_global_event_target_as = anzara_march_baashidi ]
-		[[mengi] save_global_event_target_as = anzara_march_mengi ]
+		set_country_flag = zerat_anzaran_march
+		save_global_event_target_as = anzara_march_$region$
 	}
 }
 

@@ -643,6 +643,7 @@ country_event = { #The Subservient Naga
 		clr_country_flag = zerat_naga_protest_done
 		clr_country_flag = zerat_rogue_naga_done
 		clr_country_flag = zerat_rogue_naga_done
+		anzara_reset_naga_privilege = yes
 	}
 }
 
@@ -833,9 +834,11 @@ country_event = {
 		set_country_flag = anzara_mechanic_unlocked
 		regenerate_government_mechanics = yes
 		custom_tooltip = anzara_mechanic_unlocked_tt
-		add_country_modifier = {
-			name = zerat_resurgence_first_buff
-			duration = 3650 #10 Years
+		hidden_effect = {
+			add_country_modifier = {
+				name = zerat_resurgence_first_buff
+				duration = 3650 #10 Years
+			}
 		}
 	}
 }

@@ -215,7 +215,7 @@ zerat_1 = {
 		provinces_to_highlight = {  
 			region = horashesh_region
 			OR = {
-				country_or_non_sovereign_subject_holds = ROOT
+				NOT = { country_or_non_sovereign_subject_holds = ROOT }
 				AND = {
 					trade_goods = livestock
 					NOT = {
@@ -283,12 +283,12 @@ zerat_1 = {
 					}
 				}
 				anzara_make_subject = {
-					horashesh = yes
+					region = horashesh
 				}
 				horashesh_region = {
 					limit = { country_or_non_sovereign_subject_holds = ROOT }
-					cede_province = PREV
 					add_core = PREV
+					cede_province = PREV
 				}
 				samishesha_area = {
 					add_claim = PREV
@@ -464,7 +464,7 @@ zerat_1 = {
 					}
 				}
 				anzara_make_subject = { 
-					fangaula = yes 
+					region = fangaula
 				}
 				add_manpower = -25
 				hidden_effect = {
@@ -863,7 +863,7 @@ zerat_2 = {
 						NOT = { has_country_flag = zerat_anzaran_march }
 					}
 					anzara_make_subject = {
-						highland_khet = yes
+						region = highland_khet
 					}
 					khetapera_region = {
 						limit = { 
@@ -898,9 +898,9 @@ zerat_2 = {
 						limit = {
 							NOT = { tag = ROOT }
 						}
-						release = THIS
+						ROOT = { release = PREV }
 						anzara_make_subject = {
-							highland_khet = yes
+							region = highland_khet
 						}
 						khetapera_region = {
 							limit = {
@@ -910,8 +910,8 @@ zerat_2 = {
 									province_id = 5483 #Muhaqaar
 								}
 							}
-							cede_province = PREV
 							add_core = PREV
+							cede_province = PREV
 						}
 					}
 				}
@@ -979,6 +979,7 @@ zerat_2 = {
 			custom_tooltip = zerat_zerat_glory_tt
 			set_country_flag = zerat_zerat_button  
 			set_country_flag = zerat_zerat_glory_unlocked
+			anzara_reset_naga_privilege = yes
 		} 
 	}
 
@@ -1020,7 +1021,9 @@ zerat_2 = {
 					}
 					owns = 479 #Golkora
 				}
-				anzara_make_subject = { gol_khet = yes }
+				anzara_make_subject = { 
+					region = gol_khet
+				}
 				set_capital = 479 #Golkora
 				capital_scope = {
 					spawn_units_for = { 
@@ -1302,6 +1305,7 @@ zerat_3 = {
 			country_event = {
 				id = flavour_zerat.3 #The Race Against Ourselves
 			}
+			anzara_reset_naga_privilege = yes
 		} 
 	}
 
@@ -1312,11 +1316,13 @@ zerat_3 = {
 		provinces_to_highlight = {  
 			province_id = 5908 #Rayaz City
 			NOT = {
-				owned_by = ROOT
-				num_of_units_in_province = {
-					who = ROOT
-					type = infantry
-					amount = 10
+				AND = {
+					owned_by = ROOT
+					num_of_units_in_province = {
+						who = ROOT
+						type = infantry
+						amount = 10
+					}
 				}
 			}
 		} 
@@ -1928,6 +1934,7 @@ zerat_4 = {
 					duration = -1
 				}
 				set_country_flag = random_dev_on_culture_conversion
+				anzara_reset_naga_privilege = yes
 			}
 		} 
 	}
@@ -1948,14 +1955,10 @@ zerat_4 = {
 				province_id = 5834 #Karyshyr
 				province_id = 5941 #Nazhni
 				province_id = 6033 #Razynkan
-				is_sea = yes
-				is_wasteland = yes
 			}
-			AND = {
-				province_has_center_of_trade_of_level = 1
-				NOT = { province_has_center_of_trade_of_level = 2 }
-			}
+			province_has_center_of_trade_of_level = 1
 			OR = {
+				NOT = { province_has_center_of_trade_of_level = 2 }
 				NOT = { owned_by = ROOT }
 				NOT = { has_trade_building_trigger = yes }
 				NOT = { culture = ichiadza_lizardfolk }
@@ -1972,8 +1975,6 @@ zerat_4 = {
 							province_id = 5834 #Karyshyr
 							province_id = 5941 #Nazhni
 							province_id = 6033 #Razynkan
-							is_sea = yes
-							is_wasteland = yes
 							AND = {
 								owned_by = ROOT
 								province_has_center_of_trade_of_level = 2
@@ -1987,8 +1988,6 @@ zerat_4 = {
 					all_trade_node_member_province = {
 						OR = {
 							NOT = { province_has_center_of_trade_of_level = 1 }
-							is_sea = yes
-							is_wasteland = yes
 							AND = {
 								owned_by = ROOT
 								province_has_center_of_trade_of_level = 2
@@ -2138,9 +2137,11 @@ zerat_4 = {
 
 		trigger = {
 			ishyamtumu_region = {
+				type = all
 				country_or_non_sovereign_subject_holds = ROOT
 			}
 			iburengampakad_area = {
+				type = all
 				country_or_non_sovereign_subject_holds = ROOT
 			}
 			5585 = { #Kuvunika
@@ -2315,7 +2316,9 @@ zerat_4 = {
 						}
 					}
 				}
-				anzara_make_subject = { mengi = yes }
+				anzara_make_subject = { 
+					region = mengi
+				}
 			}
 			custom_tooltip = zerat_anzara_march_mengi_wealth_tt
 			6118 = { #Senidmot
@@ -2399,10 +2402,8 @@ zerat_5 = {
 				AND = {
 					province_id = 5971 #Metat Tagokang
 					NOT = {
-						AND = {
-							has_building = ramparts
-							num_of_times_expanded_infrastructure = 1
-						}
+						has_building = ramparts
+						num_of_times_expanded_infrastructure = 1
 					}
 				}
 				AND = {
@@ -2463,8 +2464,10 @@ zerat_5 = {
 					owner = {
 						culture = ashhana_lizardfolk
 						NOT = {
-							truce_with = ROOT
-							num_of_cities = 5
+							AND = {
+								truce_with = ROOT
+								num_of_cities = 5
+							}
 						}
 					}
 				}
@@ -2486,12 +2489,9 @@ zerat_5 = {
 			all_known_country = {
 				OR = {
 					NOT = { culture = ashhana_lizardfolk }
-					OR = {
-						exists = no
-						AND = {
-							truce_with = ROOT
-							NOT = { num_of_cities = 5 }
-						}
+					AND = {
+						truce_with = ROOT
+						NOT = { num_of_cities = 5 }
 					}
 				}
 			}
@@ -2569,8 +2569,8 @@ zerat_5 = {
 				AND = {
 					has_province_modifier = zerat_prototype_ashhana_compounds
 					OR = {
-						base_tax = 1
-						base_production = 1
+						NOT = { base_tax = 1 }
+						NOT = { base_production = 1 }
 						NOT = { base_manpower = 3 }
 						NOT = { has_manpower_building_trigger = yes }
 						NOT = {
@@ -2595,8 +2595,8 @@ zerat_5 = {
 							has_province_modifier = zerat_prototype_ashhana_compounds
 						}
 						AND = {
-							base_tax = 1
-							base_production = 1
+							NOT = { base_tax = 2 }
+							NOT = { base_production = 2 }
 							base_manpower = 3
 							has_manpower_building_trigger = yes
 							num_of_units_in_province = {
@@ -2647,39 +2647,12 @@ zerat_5 = {
 			zerat_improve_the_compounds
 		}
 		provinces_to_highlight = {  
-			OR = {
-				AND = {
-					superregion = taneyas_superregion
-					OR = {
-						AND = {
-							culture = ashhana_lizardfolk
-							NOT = { has_province_modifier = zerat_prototype_ashhana_compounds_upgraded }
-						}
-						AND = {
-							has_province_modifier = zerat_prototype_ashhana_compounds_upgraded
-							NOT = { has_manpower_building_trigger = yes }
-						}
-					}
-				}
-				AND = {
-					owned_by = ROOT
-					is_neighbor_of = S70 #Yezel Mora
-					NOT = { has_fort_building_trigger = yes }
-				}
-			}
+			owned_by = ROOT
+			is_neighbor_of = S70 #Yezel Mora
+			NOT = { has_fort_building_trigger = yes }
 		} 
 
 		trigger = {  
-			taneyas_superregion = {
-				type = all
-				OR = {
-					NOT = { culture = ashhana_lizardfolk }
-					AND = {
-						has_province_modifier = zerat_prototype_ashhana_compounds_upgraded
-						has_manpower_building_trigger = yes
-					}
-				}
-			}
 			OR = {
 				is_rival = S70 #Yezel Mora
 				army_size = S70
@@ -2804,7 +2777,9 @@ zerat_5 = {
 						region = jasiir_jadid_region
 					}
 				}
-				anzara_make_subject = { baashidi = yes }
+				anzara_make_subject = { 
+					region = baashidi
+				}
 			}
 			add_country_modifier = {
 				name = zerat_the_wealth_of_seas
