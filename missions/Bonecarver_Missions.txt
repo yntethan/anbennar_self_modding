@@ -1510,6 +1510,7 @@ bonecarver_missions_column_5 = {
 						}
 						has_been_insulted_by_root = yes
 					}
+					exists = no
 				}
 			} 
 		}
@@ -1684,6 +1685,7 @@ bonecarver_missions_column_5 = {
 				id = flavour_bonecarver.14
 				days = 366
 			}
+			custom_tooltip = flavour_bonecarver.14_insight
 		} 
 	}
 
