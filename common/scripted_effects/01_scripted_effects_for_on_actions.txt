@@ -7387,6 +7387,12 @@ on_war_declaration_effect = {
 			days = 1
 		}
 	}
+	country_event = {
+		id = suhans_praxis_events.11
+	}
+	country_event = {
+		id = suhans_praxis_events.36
+	}
 	
 	if = {
 		limit = {
