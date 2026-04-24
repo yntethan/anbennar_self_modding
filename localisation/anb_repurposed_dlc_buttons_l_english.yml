@@ -1,4 +1,4 @@
-﻿l_english:
+l_english:
  
  #base races buttons
  DLC_race_centaur_TOOLTIP_INSTANT:0 "§YCentaur Primary Race§!"
@@ -519,6 +519,11 @@
  missions_iochand_desc:0 "This country has a custom mission tree"
  LANDING_missions_iochand_TEXT:0 "Once, the Kingdom of Iochand stood as the only Gnomish monarchy in the whole of Halann. Its tragic fall made a wonderful play, but perhaps a new ending can be written. Bring together its two successor states, unite Lencenor and the Dragon Coast under a single banner, establish a great realm in Aelantir, claim the legacy of Lorenan the Great and force the whole of Cannor to use Gnomish names. Maybe it would make a good comedy?\n\n§YDesigner§!: Trin\n§YCoders§!: Trin, Fahes\n§YWriters§!: Astrofeesh, Cappadocia"
  LANDING_missions_iochand_FLAVOR_TEXT:0 "" #THIS SHOULD BE EMPTY, EDIT THE ONE ABOVE
+ DLC_missions_kooras_TOOLTIP_INSTANT:0 "§YGeneric Custom Mission Tree§!"
+ missions_kooras_desc:0 "This country has a custom mission tree"
+ LANDING_missions_kooras_TEXT:0 "As civilization in Yaahsepaal starts to flourish once more, guide the Kooras towards prosperity and progress under a truly united League of All Kooras, all while claiming both the horizons and the depths of the ocean in the name of your dead god Kseldos.\n\n§YDesigners§!: Texan and Susurrus\n§YCoder§!: Pivert\n§YWriters§!: Eskadelade and Pivert"
+ LANDING_missions_kooras_FLAVOR_TEXT:0 "" #THIS SHOULD BE EMPTY, EDIT THE ONE ABOVE
+
 
   ##############
   # Unique MTs #

@@ -2934,6 +2934,12 @@ guiTypes = {
 					position = { x = 22 y = 221 }
 					scripted = yes
 				}
+				guiButtonType = {
+					name = "kooras_blood_dive_button"
+					quadTextureSprite = "port_of_adventure_button"
+					position = { x = 22 y = 221 }
+					scripted = yes
+				}
 			}
 			
 
@@ -3503,6 +3509,12 @@ guiTypes = {
 					position = { x = 214 y = 26 }
 					scripted = yes
 				}
+				guiButtonType = {
+					name = "kooras_blood_dive_button"
+					quadTextureSprite = "port_of_adventure_button"
+					position = { x = 214 y = 26 }
+					scripted = yes
+				}
 			}
 
 			#### GREAT PROJECTS WINDOW
@@ -3763,6 +3775,12 @@ guiTypes = {
 					guiButtonType = {
 						name = "call_flames_button"
 						quadTextureSprite = "cangji_fire_icon"
+						position = { x = 214 y = 26 }
+						scripted = yes
+					}
+					guiButtonType = {
+						name = "kooras_blood_dive_button"
+						quadTextureSprite = "port_of_adventure_button"
 						position = { x = 214 y = 26 }
 						scripted = yes
 					}

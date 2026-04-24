@@ -5011,15 +5011,15 @@ harafic_ruinborn_elf = {
 			Alas'gasidi
 		}
 	}
-	kooras = {	#kooras and leptone
-		primary = G03 #Kooras
+	kooras = {	#Yamchiil, Leptone and Kaiinpi
+		primary = G44 #Leptone
 
 		dynasty_names = {
 			#Will finish this later 
 			Tslakiirpaal Chuliik Tsiimin
 		}
 	}
-	mayte = {	#mayte and benter
+	mayte = {	#Mayte, Benter and Quitl
 		primary = G02 #Mayte
 
 		dynasty_names = {

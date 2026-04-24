@@ -1731,6 +1731,7 @@ artifice_has_cultural_invention = {
 		is_bulwari_elf = yes
 		#All of Mechanims
 		has_country_modifier = mechanim_administration
+		has_country_flag = kooras_unlock_racial_inventions
 	}
 }
 
@@ -1745,6 +1746,7 @@ artifice_has_racial_military_invention = {
 		has_country_modifier = troll_military
 		has_country_modifier = ogre_military
 		has_country_modifier = mechanim_military
+		has_country_flag = kooras_unlock_racial_inventions
 	}
 }
 

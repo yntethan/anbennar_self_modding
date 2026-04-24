@@ -247,9 +247,9 @@ ship_names = {
 }	
 
 army_names = {
-	"Kooras Army" "Army of $PROVINCE$"
+	"Yamchiil Army" "Army of $PROVINCE$"
 }
 
 fleet_names = {
-	"Kooras Fleet" "Sun Squadron" "Moon Squadron" "Sky Squadron" "Wind Squadron" "Earth Squadron" "Sea Squadron"
+	"Yamchiil Fleet" "Sun Squadron" "Moon Squadron" "Sky Squadron" "Wind Squadron" "Earth Squadron" "Sea Squadron"
 }

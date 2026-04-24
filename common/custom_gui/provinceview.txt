@@ -2166,6 +2166,110 @@ custom_button = {
 	}
 }
 
+custom_button = {
+	name = kooras_blood_dive_button
+	tooltip = kooras_blood_dive_button_tt
+	potential = {
+		owned_by = FROM
+    	FROM = {
+        	has_country_flag = kooras_unlock_blood_dive
+    	}
+    	culture = kooras
+    	OR = {
+    	    region = haraf_region
+    	    area = guardian_islands_area
+    	}
+    	has_port = yes
+    	OR = {
+    	    is_capital_of = FROM
+    	    development = 10
+    	}
+	}
+	trigger = {
+		custom_trigger_tooltip = {
+			tooltip = kooras_blood_dive_cooldown_tt 
+			NOT = { has_province_modifier = kooras_blood_dive_cooldown }
+		}
+		owner = {
+    		if = {
+    		    limit = {
+    		        NOT = { has_country_flag = kooras_leptone_half_cost_blood_dive }
+    		    }
+    		    dip_power = 40
+    		    manpower = 1
+    		}
+    		else = {
+    		    dip_power = 20
+    		    manpower = 0.5
+    		}
+		}
+	}
+	effect = {
+		owner = {
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = kooras_leptone_half_cost_blood_dive
+					}
+				}
+				add_dip_power = -40
+				add_manpower = -1
+			}
+			else = {
+				add_dip_power = -20
+				add_manpower = -0.5
+			}
+		}
+		add_permanent_province_modifier = { 
+			name = kooras_blood_dive_cooldown
+			duration = 6205
+		}
+		hidden_effect = {
+			province_event = {
+				id = kooras_events.31
+			}
+		}
+		custom_tooltip = kooras_blood_dive_event_tt
+		if = {
+			limit = {
+				owner = {
+					has_country_flag = kooras_leptone_get_reformprogress_on_blood_dive
+				}
+				OR = {
+					province_id = 2078
+					province_id = 2077
+					province_id = 2076
+					province_id = 2075
+					province_id = 2074
+					province_id = 2151
+					province_id = 2152
+					province_id = 2154
+				}
+				NOT = {
+					has_province_flag = kooras_leptone_get_reformprogress_on_blood_dive_check
+				}
+			}
+			set_province_flag = kooras_leptone_get_reformprogress_on_blood_dive_check
+			owner = {
+				change_government_reform_progress = 10
+			}
+		}
+		if = {
+			limit = {
+				owner = {
+					has_country_flag = kooras_light_ship_on_blood_dive
+				}
+			}
+			hidden_effect = {
+				province_event = {
+					id = kooras_events.15
+				}
+			}
+			custom_tooltip = kooras_light_ship_on_blood_dive_effect_tt
+		}
+	}
+}
+
 # Gor Vazumbrog province actions
 custom_button = {
 	name = gor_vazumbrog_province_action_road

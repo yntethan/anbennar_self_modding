@@ -1640,6 +1640,72 @@ estate_action_GRANT_DRAFT_ARTIFICERS_ARTIFICE = {
 	}
 }
 
+estate_action_BUILD_MAGICAL_LONGHOUSE = {
+	if = {
+		limit = {
+			all_owned_province = {
+    			OR = {
+        			area = gommiochand_area
+        			area = koonbepa_area
+        			area = taldoud_kaysa_area
+        			area = mestikardu_area
+        			area = the_tokal_area
+        			area = zurzumexia_area
+        			area = pontuzex_area
+        			area = mikidaxepi_area
+    			}
+    			NOT = {
+        			area_for_scope_province = {
+            			has_building = mage_tower
+        			}
+   				}
+			}
+		}
+		random_owned_province = {
+			limit = {
+				NOT = {
+					area_for_scope_province = {
+						has_building = mage_tower
+					}
+				}
+				possible_buildings = 1
+				NOT = {
+                    has_construction = building
+                }
+				OR = {
+					area = gommiochand_area
+					area = koonbepa_area
+					area = taldoud_kaysa_area
+					area = mestikardu_area
+					area = the_tokal_area
+					area = zurzumexia_area
+					area = pontuzex_area
+					area = mikidaxepi_area
+				}
+			}
+			add_building = mage_tower
+			add_province_modifier = {
+				name = kooras_riftbridgers_seat
+				duration = -1
+			}
+		}
+	}
+	else = {
+		random_owned_province = {
+			limit = {
+				possible_buildings = 1
+				NOT = {
+                    has_construction = building
+					has_building = mage_tower
+                }
+			}
+			add_building = mage_tower
+		}
+	}
+	add_treasury = -500
+	custom_tooltip = kooras_build_magical_longhouse_effect_tt
+}
+
 #Research Scripted Effect - Randomization Of Inventions
 artifice_research_select_innovation_options_effect = {
 

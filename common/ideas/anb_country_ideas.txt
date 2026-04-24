@@ -32381,7 +32381,7 @@ L58_ideas = {
 	}
 }
 
-#Kooras 
+#Yamchiil 
 G03_ideas = {
 	start = {
 		stability_cost_modifier = -0.2
@@ -32392,7 +32392,7 @@ G03_ideas = {
 	}
 
 	trigger = {
-		tag = G03 #Kooras
+		tag = G03 #Yamchiil
 	}
 
 	free = yes
@@ -32411,13 +32411,13 @@ G03_ideas = {
 		horde_unity = 1 #Large Paleptaiinky descent. However, it is now more nobles and chiefs that claim that they're half-Paleptaiinky rather than them actually being one, similarly to the Anbennarian 'half-elves' that actually only have 1/100 of elf blood.
 	}
 	G03_the_riftwatchers = {
-		institution_spread_from_true_faith = 0.2 #Due to their large Paleptaiinky descent, Kooras is the home of most Riftwatchers as well. Some of them manage to control their ability and to get visions in a consistent manner.
+		institution_spread_from_true_faith = 0.2 #Due to their large Paleptaiinky descent, Yamchiil is the home of most Riftwatchers as well. Some of them manage to control their ability and to get visions in a consistent manner.
 	}
 	G03_wonders_of_the_paleptaiinky = {
 		advisor_cost = -0.1 #Paleptaiinky proto-artificery. Yunun was a Paleptaiinky who had a vision about the advent of artificery and managed to see how the Precursor Relics would be used by it. Riftwatchers use their visions to reverse-engineer artificer inventions.
 	}
 	G03_friends_throughout_the_stream = { 
-		trade_steering = 0.2 #Haraf'ne upstream and gnomes downstream are good allies and trade partners of Kooras. Trade between the two also passes through Kooras and Tli'yam Kyin. Bustling goblin and kobold communities form from the trade route. However, the artificer states end up taking over the tribe due to them.
+		trade_steering = 0.2 #Haraf'ne upstream and gnomes downstream are good allies and trade partners of Kooras. Trade between the two also passes through Yamchiil and Tli'yam Kyin. Bustling goblin and kobold communities form from the trade route. However, the artificer states end up taking over the tribe due to them.
 	}
 	G03_eternally_misunderstood = { 
 		tolerance_heathen = 2 #They like the Silent Watchers and think that while they may have been heathens, Dikaal's punishment was way too harsh.

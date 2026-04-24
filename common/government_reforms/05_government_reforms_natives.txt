@@ -975,3 +975,50 @@ ardimyan_unified_agriculture = {
 		}
 	}
 }
+
+law_of_change = {
+	icon = "mng_seal_of_the_emperor_reform"
+	potential = {
+		primary_culture = kooras
+	}
+	trigger = {
+		mission_completed = kooras_settling_the_interior
+	}
+
+	modifiers = {
+		embracement_cost = -0.2
+	}
+	custom_attributes = {
+		kooras_native_building_conversion = yes
+	}
+	effect = {
+		hidden_effect = {
+			set_country_flag = kooras_native_building_conversion_flag
+		}
+	}
+
+	ai = {
+		factor = 100
+	}
+}
+
+kooras_federation = {
+	icon = "organising_our_religion_reform"
+	lock_level_when_selected = yes
+	fixed_rank = 0
+	potential = {
+		has_country_flag = kooras_unlock_kooras_federation_reform
+	}
+	modifiers = {
+		reform_progress_growth = 0.2
+		tribal_development_growth = 0.2
+	}
+	conditional = {
+		allow = { has_dlc = "Conquest of Paradise" }
+		allow_migration = no
+		custom_attributes = {
+			enable_settled_mechanics = yes
+			enable_tribal_grazing = no
+		}
+	}
+}

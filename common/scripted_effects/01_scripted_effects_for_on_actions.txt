@@ -7682,6 +7682,15 @@ remove_all_age_of_discovery_modifiers = {
 			limit = { has_country_modifier = I55_vanishing_migration }
 			remove_country_modifier = I55_vanishing_migration
 		}
+		#kooras
+		if = {
+			limit = { has_country_modifier = kooras_federation_member }
+			remove_country_modifier = kooras_federation_member
+		}
+		if = {
+			limit = { has_country_modifier = kooras_integration_bonus }
+			remove_country_modifier = kooras_integration_bonus
+		}
 	}
 	if = {
 		limit = {

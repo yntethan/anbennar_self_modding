@@ -3982,3 +3982,8 @@ S37_bongo_band_opinion = {
 	opinion = 100
 	yearly_decay = -10
 }
+
+kooras_happy_smallfolk = {
+	opinion = 100
+	yearly_decay = 2
+}

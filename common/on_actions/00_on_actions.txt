@@ -7068,6 +7068,47 @@ on_government_change = {
 
 # When a native changes government after filling all their advancement groups.
 on_native_change_government = {
+	if = {
+		limit = {
+			has_country_flag = kooras_native_building_conversion_flag
+		}
+		every_owned_province = {
+			limit = {
+				has_building = native_great_trail
+			}
+			add_building = barracks
+			owner = {
+				change_government_reform_progress = -1
+			}
+		}
+		every_owned_province = {
+			limit = {
+				has_building = native_storehouse
+			}
+			add_building = workshop
+			owner = {
+				change_government_reform_progress = -1
+			}
+		}
+		every_owned_province = {
+			limit = {
+				has_building = native_three_sisters_field
+				NOT = {
+					has_building = workshop
+				}
+			}
+			add_building = workshop
+			owner = {
+				change_government_reform_progress = -1
+			}
+		}
+	}
+	if = {
+		limit = {
+			has_country_modifier = kooras_free_palisade
+		}
+		remove_country_modifier = kooras_free_palisade
+	}
 }
 
 # Nation is integrated after being in union
@@ -7637,6 +7678,17 @@ on_adm_development = {
 			}
 		}
 	}
+
+	#Kooras water arts extend modifier
+	if = {
+		limit = {
+			has_province_modifier = kooras_water_arts
+		}
+		extend_province_modifier = { 
+    		name = kooras_water_arts
+    		duration = 365
+		}
+	}
 }
 
 # province
@@ -7688,6 +7740,17 @@ on_dip_development = {
 				who = Z88
 				modifier = developed_subject_z88
 			}
+		}
+	}
+
+	#Kooras water arts extend modifier
+	if = {
+		limit = {
+			has_province_modifier = kooras_water_arts
+		}
+		extend_province_modifier = { 
+    		name = kooras_water_arts
+    		duration = 365
 		}
 	}
 }
@@ -7790,6 +7853,17 @@ on_mil_development = {
 			}
 		}
 		else = { set_province_flag = planetouched_improved_mil_dev_flag }
+	}
+
+	#Kooras water arts extend modifier
+	if = {
+		limit = {
+			has_province_modifier = kooras_water_arts
+		}
+		extend_province_modifier = { 
+    		name = kooras_water_arts
+    		duration = 365
+		}
 	}
 }
 
@@ -9642,6 +9716,35 @@ on_yearly_pulse = {
 			}
 		}
 		yezel_mora_misery_yearly_check = yes
+	}
+
+	#Kooras institution check for province mod
+	if = {
+		limit = {
+			has_country_flag = kooras_water_arts_institution_check
+		}
+		if = {
+			limit = {
+				2149 = {
+					has_province_modifier = kooras_water_arts
+					renaissance = 100
+				}
+			}
+			2149 = {
+				remove_province_modifier = kooras_water_arts
+			}
+		}
+		if = {
+			limit = {
+				2079 = {
+					has_province_modifier = kooras_water_arts
+					renaissance = 100
+				}
+			}
+			2079 = {
+				remove_province_modifier = kooras_water_arts
+			}
+		}
 	}
 
 	################################### Artificery ###################################
@@ -12609,6 +12712,7 @@ on_four_year_pulse = {
 		flavour_brelar.61
 		flavour_RSP.10
 		flavour_lelanan.80 #Aelentiri Ixora
+		kooras_events.33
 	}
 	random_events = {
 		# randomevents.txt 1.35: moved here from biyearly
@@ -16663,6 +16767,34 @@ on_province_culture_changed = {
 			remove_province_modifier = shifters_generic_province_allow
 		}
 	}
+
+	#Kooras Kaiinpi Pastoralism
+	if = {
+		limit = {
+			owner = {
+				has_country_flag = kooras_kaiinpi_pastoralism_flag_U29
+			}
+			has_terrain = grasslands
+			culture = kooras
+		}
+		add_province_modifier = {
+			name = kooras_kaiinpi_pastoralism_U29
+			duration = -1
+		}
+	}
+	if = {
+		limit = {
+			owner = {
+				has_country_flag = kooras_kaiinpi_pastoralism_flag_other
+			}
+			has_terrain = grasslands
+			culture = kooras
+		}
+		add_province_modifier = {
+			name = kooras_kaiinpi_pastoralism_other
+			duration = -1
+		}
+	}
 }
 
 
@@ -17299,6 +17431,46 @@ on_province_owner_change = {
 		# check here instead of in the event trigger because the other place this event is fired
 		# doesnt have the province modifier yet (and giving it at the same time doesn't seem to work)
 		province_event = { id = insyaa_flavour.11 } # Golodh, A Meeting
+	}
+
+	#Kooras
+	if = {
+		limit = {
+			owner = {
+				government = native
+			}
+			culture = kooras
+		}
+		if = {
+			limit = {
+				owner = {
+					has_country_flag = kooras_feudalism_on_settling
+				}
+			}
+			owner = {
+				capital_scope = {
+					add_institution_embracement = {
+    					which = feudalism
+    					value = 10
+					}
+				}
+			}
+		}
+		if = {
+			limit = {
+				owner = {
+					has_country_flag = kooras_settling_buff
+				}
+				NOT = {
+					has_province_flag = kooras_already_got_reclaimed_city
+				}
+			}
+			add_province_modifier = {
+				name = kooras_reclaimed_city
+				duration = 18250
+			}
+			set_province_flag = kooras_already_got_reclaimed_city
+		}
 	}
 
 	umbral_fog_update = yes
@@ -20495,6 +20667,24 @@ on_reform_enacted = {
 			}
 		}
 		clr_country_flag = B27_reform_centre
+	}
+
+	#Kooras share reform progress
+	if = {
+		limit = {
+			has_country_flag = kooras_share_reformprogress_G43
+		}
+		U29 = {
+			change_government_reform_progress = 25
+		}
+	}
+	if = {
+		limit = {
+			has_country_flag = kooras_share_reformprogress_U29
+		}
+		G43 = {
+			change_government_reform_progress = 25
+		}
 	}
 }
 
@@ -25804,6 +25994,17 @@ on_post_adm_advisor_fired = {
 	if = {
 		limit = { has_country_flag = hyti_dreamer_employed } 
 		country_event = { id = hyti.2 }
+	}
+	if = {
+		limit = { 
+			has_estate_privilege = estate_artificers_kooras_riftbridgers
+			NOT = {
+				advisor = court_mage
+			} 
+			country_event = {
+				id = kooras_events.34
+			}
+		}
 	}
 
 	if = {

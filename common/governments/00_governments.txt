@@ -2076,6 +2076,7 @@ native = {
 				settlers_of_effelai
 				yenbenmirra_cultivate_the_lowland
 				ardimyan_unified_agriculture
+				kooras_federation
 			}
 		}
 
@@ -2086,6 +2087,7 @@ native = {
 				native_trading_with_foreigners_reform
 				house_hoila_kosu
 				bloodgroves_law
+				law_of_change
 			}
 		}
 
