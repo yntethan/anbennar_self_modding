@@ -277,7 +277,12 @@ country_decisions = {
         }
 
 		allow = {
-			has_not_any_estate_disaster_active = yes
+			hidden_trigger = {
+                has_enabled_estate_action = {
+                    estate_action = RECRUIT_COURT_MAGE
+                }
+            }
+            has_not_any_estate_disaster_active = yes
 			estate_loyalty = {
 				estate = estate_artificers
 				loyalty = 30

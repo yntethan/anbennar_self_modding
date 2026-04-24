@@ -12714,7 +12714,6 @@ on_four_year_pulse = {
 		flavour_RSP.10
 		flavour_lelanan.80 #Aelentiri Ixora
 		kooras_events.33
-		kooras_events.34
 	}
 	random_events = {
 		# randomevents.txt 1.35: moved here from biyearly
@@ -17439,35 +17438,39 @@ on_province_owner_change = {
 	if = {
 		limit = {
 			owner = {
-				has_country_flag = kooras_settling_buff
-				government = native
-			}
-			culture = kooras
-			NOT = {
-				has_province_flag = kooras_already_got_reclaimed_city
-			}
-		}
-		add_province_modifier = {
-			name = kooras_reclaimed_city
-			duration = 18250
-		}
-		set_province_flag = kooras_already_got_reclaimed_city
-	}
-	if = {
-		limit = {
-			owner = {
-				has_country_flag = kooras_feudalism_on_settling
 				government = native
 			}
 			culture = kooras
 		}
-		owner = {
-			capital_scope = {
-				add_institution_embracement = {
-    				which = feudalism
-    				value = 10
+		if = {
+			limit = {
+				owner = {
+					has_country_flag = kooras_feudalism_on_settling
 				}
 			}
+			owner = {
+				capital_scope = {
+					add_institution_embracement = {
+    					which = feudalism
+    					value = 10
+					}
+				}
+			}
+		}
+		if = {
+			limit = {
+				owner = {
+					has_country_flag = kooras_settling_buff
+				}
+				NOT = {
+					has_province_flag = kooras_already_got_reclaimed_city
+				}
+			}
+			add_province_modifier = {
+				name = kooras_reclaimed_city
+				duration = 18250
+			}
+			set_province_flag = kooras_already_got_reclaimed_city
 		}
 	}
 
@@ -25992,6 +25995,17 @@ on_post_adm_advisor_fired = {
 	if = {
 		limit = { has_country_flag = hyti_dreamer_employed } 
 		country_event = { id = hyti.2 }
+	}
+	if = {
+		limit = { 
+			has_estate_privilege = estate_artificers_kooras_riftbridgers
+			NOT = {
+				advisor = court_mage
+			} 
+			country_event = {
+				id = kooras_events.34
+			}
+		}
 	}
 
 	if = {

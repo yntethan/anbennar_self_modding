@@ -6466,6 +6466,7 @@ custom_button = {
 				has_estate_privilege = artifice_invention_controlled_rage_serum
 				has_estate_privilege = artifice_invention_giantshape_warframe
 				has_estate_privilege = artifice_invention_mech_lava_cell
+				has_country_flag = kooras_unlock_racial_inventions
 			}
 		}
 	}
@@ -6508,6 +6509,10 @@ custom_button = {
 					has_country_modifier = mechanim_military
 					has_country_flag = unlocked_artifice_invention_mech_lava_cell
 				}
+				AND = {
+					has_country_flag = unlocked_artifice_invention_scrap_mechs
+    				has_country_flag = kooras_unlock_racial_inventions
+				}
 			}
 		}
 	}
@@ -6549,6 +6554,10 @@ custom_button = {
 				AND = {
 					has_country_modifier = mechanim_military
 					has_country_flag = unlocked_artifice_invention_mech_lava_cell
+				}
+				AND = {
+					has_country_flag = unlocked_artifice_invention_scrap_mechs
+    				has_country_flag = kooras_unlock_racial_inventions
 				}
 			}
 		}
@@ -6812,6 +6821,36 @@ custom_button = {
 				}
 				remove_estate_privilege = artifice_invention_mech_lava_cell
 			}
+		}
+		else_if = {
+    		limit = { has_country_flag = kooras_unlock_racial_inventions }
+    		if = {
+    		    limit = {
+    		        artifice_can_select_invention_10 = yes
+    		        NOT = {
+        		        has_estate_privilege = artifice_invention_scrap_mechs
+           			}
+        		}
+        		set_estate_privilege = artifice_invention_scrap_mechs
+    		}
+    		else_if = {
+        		limit = {
+        			artifice_can_select_invention_10 = no
+            		NOT = {
+            		    has_estate_privilege = artifice_invention_scrap_mechs
+            		}
+        		}
+        		custom_tooltip = artifice_cannot_afford_invention
+        		tooltip = {
+        		    set_estate_privilege = artifice_invention_scrap_mechs
+        		}
+    		}
+    		else_if = {
+    		    limit = {
+    		        has_estate_privilege = artifice_invention_scrap_mechs
+    		    }
+    		    remove_estate_privilege = artifice_invention_scrap_mechs
+    		}
 		}
 	}
 }
@@ -7139,10 +7178,7 @@ custom_button = {
 	tooltip = racial_military_invention_4_tt
 	potential = {
 		has_country_flag = artifice_invention_menu_open_cultural
-		OR = {
-			has_country_modifier = goblin_military
-			has_country_flag = kooras_unlock_racial_inventions
-		}
+		has_country_modifier = goblin_military
 	}
 	frame = {
 		number = 3

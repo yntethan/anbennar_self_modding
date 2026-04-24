@@ -2170,62 +2170,52 @@ custom_button = {
 	name = kooras_blood_dive_button
 	tooltip = kooras_blood_dive_button_tt
 	potential = {
-		owner = {
-			has_country_flag = kooras_unlock_blood_dive
-		}
-		OR = {
-			region = haraf_region
-			area = guardian_islands_area
-		}
-		has_port = yes
-		culture = kooras
-		OR = {
-			owner = {
-				PREV = {
-					is_capital = yes
-				}
-			}
-			development = 10
-		}
+		owned_by = FROM
+    	FROM = {
+        	has_country_flag = kooras_unlock_blood_dive
+    	}
+    	culture = kooras
+    	OR = {
+    	    region = haraf_region
+    	    area = guardian_islands_area
+    	}
+    	has_port = yes
+    	OR = {
+    	    is_capital_of = FROM
+    	    development = 10
+    	}
 	}
 	trigger = {
-		NOT = { has_province_modifier = kooras_blood_dive_cooldown }
-		if = {
-			limit = {
-				NOT = {
-					owner = {
-						has_country_flag = kooras_leptone_half_cost_blood_dive
-					}
-				}
-			}
-			owner = {
-				dip_power = 40
-				manpower = 1
-			}
+		custom_trigger_tooltip = {
+			tooltip = kooras_blood_dive_cooldown_tt 
+			NOT = { has_province_modifier = kooras_blood_dive_cooldown }
 		}
-		else = {
-			owner = {
-				dip_power = 20
-				manpower = 0.5
-			}
+		owner = {
+    		if = {
+    		    limit = {
+    		        NOT = { has_country_flag = kooras_leptone_half_cost_blood_dive }
+    		    }
+    		    dip_power = 40
+    		    manpower = 1
+    		}
+    		else = {
+    		    dip_power = 20
+    		    manpower = 0.5
+    		}
 		}
 	}
 	effect = {
-		if = {
-			limit = {
-				NOT = {
-					owner = {
+		owner = {
+			if = {
+				limit = {
+					NOT = {
 						has_country_flag = kooras_leptone_half_cost_blood_dive
 					}
 				}
-			}
-			owner = {
 				add_dip_power = -40
 				add_manpower = -1
 			}
-		}
-		else = {
-			owner = {
+			else = {
 				add_dip_power = -20
 				add_manpower = -0.5
 			}

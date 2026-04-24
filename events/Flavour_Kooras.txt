@@ -157,6 +157,7 @@ country_event = {
 		set_country_flag = unlocked_artifice_invention_prefabricated_city_constructors
 		set_country_flag = unlocked_artifice_invention_soarwing_grafts
 		set_country_flag = unlocked_artifice_invention_scrap_mechs
+		set_country_flag = kooras_unlock_racial_inventions
 		custom_tooltip = kooras_unlock_racial_inventions_tt
 	}
 }
@@ -248,18 +249,18 @@ country_event = {
 		hidden_effect = {
 			G03 = {
 				change_government_to_monarchy = yes
-				2149 = { 
-					cede_province = G03 
-					add_core = G03 
-					prev_move_capital_effect = yes 
-				}
 				if = {
 					limit = {
-						event_target:G03_old_capital = {
-							NOT = {
+						NOT = {
+							capital_scope = {
 								province_id = 2149
 							}
 						}
+					}
+					2149 = { 
+						cede_province = G03 
+						add_core = G03 
+						prev_move_capital_effect = yes 
 					}
 					event_target:G03_old_capital = { 
 						decolonize = yes 
@@ -270,18 +271,18 @@ country_event = {
 			}
 			G44 = {
 				change_government_to_monarchy = yes
-				2079 = { 
-					cede_province = G44 
-					add_core = G44 
-					prev_move_capital_effect = yes 
-				}
 				if = {
 					limit = {
-						event_target:G44_old_capital = {
-							NOT = {
+						NOT = {
+							capital_scope = {
 								province_id = 2079
 							}
 						}
+					}
+					2079 = { 
+						cede_province = G44 
+						add_core = G44 
+						prev_move_capital_effect = yes 
 					}
 					event_target:G44_old_capital = { 
 						decolonize = yes 
@@ -292,18 +293,18 @@ country_event = {
 			}
 			U29 = {
 				change_government_to_monarchy = yes
-				2082 = { 
-					cede_province = U29 
-					add_core = U29 
-					prev_move_capital_effect = yes 
-				}
 				if = {
 					limit = {
-						event_target:U29_old_capital = {
-							NOT = {
+						NOT = {
+							capital_scope = {
 								province_id = 2082
 							}
 						}
+					}
+					2082 = { 
+						cede_province = U29 
+						add_core = U29 
+						prev_move_capital_effect = yes 
 					}
 					event_target:U29_old_capital = { 
 						decolonize = yes 
@@ -359,7 +360,7 @@ country_event = {
 	}
 }
 
-country_event = {
+province_event = {
 	id = kooras_events.15 #Light ship randomization
 	title = kooras_events.15.t
 	desc = kooras_events.15.d
@@ -381,7 +382,10 @@ country_event = {
 			factor = 20
 		}
 		owner = {
-			capital_scope = {
+			random_owned_province = {
+				limit = {
+					has_port = yes
+				}
 				spawn_units_for = { type = barque who = PREV amount = 1 }
 			}
 		}
@@ -802,6 +806,11 @@ country_event = {
 		set_country_flag = kooras_court_mage_upgrade_2
 		custom_tooltip = kooras_court_mage_upgrade_2_tt
 		set_estate_privilege = estate_artificers_kooras_riftbridgers
+		hidden_effect = {
+			country_event = {
+				id = kooras_events.34
+			}
+		}
 	}
 }
 
@@ -816,10 +825,6 @@ province_event = {
 
 	immediate = {
 		owner = {
-			set_variable = {
-				which = koorasDevelopmentCheck
-				value = 0
-			}
 			export_to_variable = {
 				which = koorasDevelopmentCheck
 				value = trigger_value:development
@@ -838,28 +843,26 @@ province_event = {
 
 	option = {
 		name = kooras_events.31.a
-		ai_chance = {
-			factor = 10
-			modifier = {
-				factor = 0
-				OR = {
-					owner = {
-						calc_true_if = {
-							all_owned_province = {
-								has_province_flag = kooras_blood_dive_trade_good_check
-							}
-							amount = 5
+		trigger = {
+			NOT = {
+				owner = {
+					calc_true_if = {
+						all_owned_province = {
+							has_province_flag = kooras_blood_dive_trade_good_check
 						}
-					}
-					NOT = {
-						trade_goods = damestear
-						trade_goods = precursor_relics
+						amount = 5
 					}
 				}
+				trade_goods = damestear
+				trade_goods = precursor_relics
 			}
+		}			
+		ai_chance = {
+			factor = 10
 		}
 		change_trade_goods = precursor_relics
 		set_province_flag = kooras_blood_dive_trade_good_check
+		save_trade_goods = yes
 		province_event = {
 			id = kooras_events.32
 			days = 2555
@@ -869,28 +872,26 @@ province_event = {
 
 	option = {
 		name = kooras_events.31.b
-		ai_chance = {
-			factor = 30
-			modifier = {
-				factor = 0
-				OR = {
-					owner = {
-						calc_true_if = {
-							all_owned_province = {
-								has_province_flag = kooras_blood_dive_trade_good_check
-							}
-							amount = 5
+		trigger = {
+			NOT = {
+				owner = {
+					calc_true_if = {
+						all_owned_province = {
+							has_province_flag = kooras_blood_dive_trade_good_check
 						}
-					}
-					NOT = {
-						trade_goods = damestear
-						trade_goods = precursor_relics
+						amount = 5
 					}
 				}
+				trade_goods = damestear
+				trade_goods = precursor_relics
 			}
+		}
+		ai_chance = {
+			factor = 30
 		}
 		change_trade_goods = damestear
 		set_province_flag = kooras_blood_dive_trade_good_check
+		save_trade_goods = yes
 		province_event = {
 			id = kooras_events.32
 			days = 2555
@@ -937,7 +938,7 @@ province_event = {
 	option = {
 		name = kooras_events.32.a
 		clr_province_flag = kooras_blood_dive_trade_good_check
-		change_trade_goods = unknown
+		set_from_saved_trade_goods = yes
 	}
 }
 
@@ -1134,13 +1135,6 @@ country_event = {
 
 	is_triggered_only = yes
 	hidden = yes
-
-	trigger = {
-		has_estate_privilege = estate_artificers_kooras_riftbridgers
-		NOT = {
-			advisor = court_mage
-		}
-	}
 
 	option = {
 		name = kooras_events.34.a
