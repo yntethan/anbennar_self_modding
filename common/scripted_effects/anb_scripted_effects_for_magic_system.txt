@@ -584,6 +584,18 @@ magic_advancement_abort_all_effect = { #Indiscriminate. Assumes nothing about yo
 
 		#Swift Legged Bongo
 		clr_country_flag = bongo_project_1_project
+
+		#Volcanic Armoury
+		if = {
+			limit = { has_country_flag = kanolowele_volcanic_armoury_project }
+			clr_country_flag = kanolowele_volcanic_armoury_project
+			remove_country_modifier = yanacotle_burdened
+			remove_country_modifier = yanacotle_forge_construction
+			remove_country_modifier = yanacotle_learn_from_beyond_the_kiamoa
+			event_target:volcanic_armoury_province = { 
+				remove_province_modifier = yanacotle_great_forge_construction
+			}
+		}
 	}
 }
 magic_advancement_clr_type_flags = {
