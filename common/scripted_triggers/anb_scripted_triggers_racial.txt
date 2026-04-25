@@ -1233,6 +1233,7 @@ ruler_is_mechanim = {
 			ruler_culture = soullistener_mechanim
 			ruler_culture = seasong_mechanim
 			ruler_culture = pure_mechanim
+			ruler_culture = wildcolor_mechanim
 		}
 	}
 }
@@ -2196,6 +2197,7 @@ consort_is_mechanim = {
 			consort_culture = soullistener_mechanim
 			consort_culture = seasong_mechanim
 			consort_culture = pure_mechanim
+			consort_culture = wildcolor_mechanim
 		}
 	}
 }
@@ -3142,6 +3144,7 @@ heir_is_mechanim = {
 			heir_culture = soullistener_mechanim
 			heir_culture = seasong_mechanim
 			heir_culture = pure_mechanim
+			heir_culture = wildcolor_mechanim
 		}
 	}
 }
@@ -4969,6 +4972,7 @@ has_mechanim_advisor = {
 			employed_advisor = { culture = soullistener_mechanim }
 			employed_advisor = { culture = seasong_mechanim }
 			employed_advisor = { culture = pure_mechanim }
+			employed_advisor = { culture = wildcolor_mechanim }
 		}
 	}
 }
@@ -5012,6 +5016,7 @@ has_mechanim_advisor_of_category = {
 			employed_advisor = { category = $category$ culture = soullistener_mechanim }
 			employed_advisor = { category = $category$ culture = seasong_mechanim }
 			employed_advisor = { category = $category$ culture = pure_mechanim }
+			employed_advisor = { category = $category$ culture = wildcolor_mechanim }
 		}
 	}
 }
@@ -6076,6 +6081,7 @@ has_mechanim_accepted_culture = {
 		accepted_culture = soullistener_mechanim
 		accepted_culture = seasong_mechanim
 		accepted_culture = pure_mechanim
+		accepted_culture = wildcolor_mechanim
 	}
 }
 

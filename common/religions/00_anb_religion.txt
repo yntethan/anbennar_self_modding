@@ -10712,13 +10712,13 @@ mechanim_religion = {
 	}
 	foundationism = {
 		color = { 235 52 189 }
-		icon = 13
+		icon = 150
 
 		country = {
 			missionaries = 1
 			years_of_nationalism = 100
 			native_assimilation = -2
-			diplomatic_upkeep = -4
+			diplomatic_upkeep = -3
 		}
 		country_as_secondary = {
 			manpower_in_own_culture_provinces = 0.1
@@ -10747,6 +10747,23 @@ mechanim_religion = {
 			}
 		}
 		heretic = {  }
+	}
+	kuriatema = {
+		color = { 220 160 40 }
+		icon = 149
+		country = {
+			advisor_cost = -0.1
+			tolerance_heathen = 2
+		}
+		on_convert = {
+			change_religion = kuriatema
+			add_prestige = -100
+
+			add_country_modifier = {
+				name = "conversion_zeal"
+				duration = 3650
+			}
+		}
 	}
 
 	harmonized_modifier = harmonized_mechanim

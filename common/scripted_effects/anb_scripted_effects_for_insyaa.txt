@@ -87,15 +87,19 @@ golodh_wanders = {
 			limit = { 3517 = { has_province_modifier = golodh_wandering } }
 			3517 = { remove_province_modifier = golodh_wandering }
 			golodh_wanders_to_province = { province = 3518 }
+			set_global_flag = golodh_just_wandered # Make sure next IFs don't fire
 		}
-		else_if = {
-			limit = { 3518 = { has_province_modifier = golodh_wandering } }
+		if = {  # Later province event doesn't work in else_if, so we use the global flag
+			limit = { 
+				NOT = { has_global_flag = golodh_just_wandered }
+				3518 = { has_province_modifier = golodh_wandering } 
+			}
 			3518 = { remove_province_modifier = golodh_wandering }
 			random = {
 				chance = 50
 				set_global_flag = golodh_wanders_to_3517
 			}
-			if = {
+			if = { 
 				limit = {
 					has_global_flag = golodh_wanders_to_3517
 					3517 = {
@@ -107,8 +111,9 @@ golodh_wanders = {
 				}
 				golodh_wanders_to_province = { province = 3517 }
 			}
-			else_if = {
+			if = {
 				limit = {
+					NOT = { has_global_flag = golodh_wanders_to_3517 }
 					3519 = {
 						OR = {
 							is_empty = yes
@@ -118,17 +123,23 @@ golodh_wanders = {
 				}
 				golodh_wanders_to_province = { province = 3519 }
 			}
+			set_global_flag = golodh_just_wandered # Make sure next IF doesn't fire
 		}
-		else_if = {
-			limit = { 3519 = { has_province_modifier = golodh_wandering } }
+		if = {
+			limit = { 
+				NOT = { has_global_flag = golodh_just_wandered }
+				3519 = { has_province_modifier = golodh_wandering } 
+			}
 			3519 = { remove_province_modifier = golodh_wandering }
 			golodh_wanders_to_province = { province = 3518 }
 		}
+		clr_global_flag = golodh_just_wandered # Let him wander again
+		clr_global_flag = golodh_wanders_to_3517
 	}
 }
 
 golodh_wanders_to_province = {
-	# separate scripted effect to circumvent the else_if bug
+	# separate scripted effect to circumvent the else_if bug... didn't actually work tho
 	$province$ = {
 		if = {
 			limit = {
@@ -472,38 +483,6 @@ change_utubodi_unification_leaning = {
 	change_variable = {
 		which = utubodiKakunorKarma
 		value = $value$
-	}
-	utubodi_unification_limit_leaning = yes
-}
-
-utubodi_unification_limit_leaning = {
-	hidden_effect = {
-		if = {
-			limit = {
-				check_variable = {
-					which = utubodiKakunorKarma
-					value = 100
-				}
-			}
-			set_variable = {
-				which = utubodiKakunorKarma
-				value = 100
-			}
-		}
-		else_if = {
-			limit = {
-				NOT = {
-					check_variable = {
-						which = utubodiKakunorKarma
-						value = -100
-					}
-				}
-			}
-			set_variable = {
-				which = utubodiKakunorKarma
-				value = -100
-			}
-		}
 	}
 }
 
@@ -1902,5 +1881,452 @@ speaking_memory_remove_memory = { #Remember to add localization if your using a 
 			}
 		}
 		speaking_memory_modifier_update = yes
+	}
+}
+spawn_secret_of_the_hinuilands = {
+	add_province_modifier = { name = hinuilands_secret duration = -1 }
+	save_global_event_target_as = $great_project$
+	set_province_flag = hinuilands_secret
+	set_province_flag = $great_project$_flag
+	add_base_tax = 1
+	add_base_production = 1
+	add_base_manpower = 1
+}
+observe_secret_of_the_hinuilands = {
+	if = {
+		limit = {
+			NOT = { has_country_flag = visited_$great_project$_flag }
+		}
+		set_country_flag = visiting_$great_project$_flag
+		country_event = { id = insyaa_flavour.2003 }
+	}
+}
+
+settle_secret_of_the_hinuilands = {
+	if = { 
+		limit = { 
+			OR = { 
+				has_great_project = { type = $great_project$ tier = 0 }
+				AND = { has_province_flag = $great_project$_flag is_city = no }
+			}
+		}
+		owner = { observe_secret_of_the_hinuilands = { great_project = $great_project$ } }
+	}
+	if = {
+		limit = {
+			has_province_flag = $great_project$_flag
+			NOT = { has_great_project =  { type = $great_project$ tier = 0 } }
+			is_city = yes # Need this because cant spawn great project on colony
+		}
+		owner = {
+			set_country_flag = visiting_$great_project$_flag
+		}
+		save_event_target_as = hinuilands_secret_prov
+		owner = { country_event = { id = insyaa_flavour.2004 days = 1} }
+	}
+}
+mechanim_visit_hinuilands_secret_effect = {
+	# First time, get another Lesson unlock
+	if = { 
+		limit = {
+			NOT = { has_country_flag = manago_poku_lesson_from_secret }
+		}
+		country_event = { id = manago_poku.55 }
+		set_country_flag = manago_poku_lesson_from_secret
+	}
+	# Get Secrets Buffs
+	if = { 
+		limit = { 
+			has_country_flag = visiting_grasswhirlpool_flag 
+			NOT = { has_country_flag = visited_grasswhirlpool_flag } # Added to account for getting this effect on settling too
+		} 
+		add_country_modifier = { name = mechanim_visit_grasswhirlpool duration = 36500 }
+	}
+	if = { 
+		limit = { 
+			has_country_flag = visiting_fires_beneath_flag 
+			NOT = { has_country_flag = visited_fires_beneath_flag } # Added to account for getting this effect on settling too
+		} 
+		add_country_modifier = { name = mechanim_visit_fires_beneath duration = 36500 }
+	}
+	if = { 
+		limit = { 
+			has_country_flag = visiting_treegrave_flag 
+			NOT = { has_country_flag = visited_treegrave_flag } # Added to account for getting this effect on settling too
+		} 
+		add_country_modifier = { name = mechanim_visit_treegrave duration = 36500 }
+	}
+	if = { 
+		limit = { 
+			has_country_flag = visiting_hinuibee_hive_flag 
+			NOT = { has_country_flag = visited_hinuibee_hive_flag } # Added to account for getting this effect on settling too
+		} 
+		add_country_modifier = { name = mechanim_visit_hinuibee_hive duration = 36500 }
+	}
+	if = { 
+		limit = { 
+			has_country_flag = visiting_bonelake_flag 
+			NOT = { has_country_flag = visited_bonelake_flag } # Added to account for getting this effect on settling too
+		} 
+		add_country_modifier = { name = mechanim_visit_bonelake duration = 36500 }
+	}
+	if = { 
+		limit = { 
+			has_country_flag = visiting_damestear_island_flag 
+			NOT = { has_country_flag = visited_damestear_island_flag } # Added to account for getting this effect on settling too
+		} 
+		add_country_modifier = { name = mechanim_visit_damestear_island duration = 36500 }
+	}
+	if = { 
+		limit = { 
+			has_country_flag = visiting_deepest_flag 
+			NOT = { has_country_flag = visited_deepest_flag } # Added to account for getting this effect on settling too
+		} 
+		add_country_modifier = { name = mechanim_visit_deepest duration = 36500 }
+	}
+	if = { 
+		limit = { 
+			has_country_flag = visiting_fluvial_waterworks_flag 
+			NOT = { has_country_flag = visited_fluvial_waterworks_flag } # Added to account for getting this effect on settling too
+		} 
+		add_country_modifier = { name = mechanim_visit_fluvial_waterworks duration = 36500 }
+	}
+}
+hinuibee_hive_spawn_hive = {
+	random_owned_province = {
+		limit = {
+			[[limit_to_region]region = titanoflora_forests_region]
+			OR = {
+				has_terrain = titanoflora_forest_terrain
+				has_terrain = titanoflora_jungle_terrain
+				has_terrain = titanoflora_wetland_terrain
+				has_terrain = titanoflora_grassland_terrain
+			}
+			NOT = { has_province_modifier = hinuibee_hive_mod }
+		}
+		change_trade_goods = livestock
+		add_permanent_province_modifier = {
+			name = hinuibee_hive_mod
+			duration = -1
+		}
+	}
+}
+hinuibee_hive_province_owner_change = {
+	if = { # remove all modifiers if losing monument
+		limit = {
+			has_great_project = {
+				type = hinuibee_hive
+				tier = 3
+			}
+		}
+		FROM = {
+			every_owned_province = {
+				limit = { has_province_modifier = hinuibee_hive_pollination }
+				remove_province_modifier = hinuibee_hive_pollination
+			}
+		}
+	}
+	if = { # add modifiers to new titanoflora provinces
+		limit = {
+			has_saved_global_event_target = hinuibee_hive
+		}
+		if = {
+			limit = {
+				owner = {
+					event_target:hinuibee_hive = {
+						owned_by = PREV
+						has_great_project = {
+							type = hinuibee_hive
+							tier = 3
+						}
+					}
+				}
+				OR = {
+					has_terrain = titanoflora_forest_terrain
+					has_terrain = titanoflora_jungle_terrain
+					has_terrain = titanoflora_wetland_terrain
+					has_terrain = titanoflora_grassland_terrain
+				}
+			}
+			add_province_modifier = {
+				name = hinuibee_hive_pollination
+				duration = -1
+			}
+		}
+	}
+}
+grasswhirlpool_define_grassrider_admiral = {
+	custom_tooltip = grasswhirlpool_define_grassrider_admiral_tt
+	hidden_effect = {
+		random_list = {
+			1 = {
+				define_admiral = {
+					fire = 5
+					shock = 3
+					manuever = 4
+					siege = 4
+					trait = grassrider_personality
+				}
+			}
+			1 = {
+				define_admiral = {
+					fire = 3
+					shock = 5
+					manuever = 4
+					siege = 4
+					trait = grassrider_personality
+				}
+			}
+			1 = {
+				define_admiral = {
+					fire = 4
+					shock = 4
+					manuever = 4
+					siege = 4
+					trait = grassrider_personality
+				}
+			}
+			1 = {
+				define_admiral = {
+					fire = 4
+					shock = 3
+					manuever = 4
+					siege = 5
+					trait = grassrider_personality
+				}
+			}
+		}
+	}
+}
+fires_beneath_exploit_dev = {
+	if = {
+		limit = { has_saved_global_event_target = fires_beneath }
+		if = {
+			limit = {
+				owner = {
+					event_target:fires_beneath = {
+						owned_by = PREV
+						has_great_project = {
+							type = fires_beneath
+							tier = 1
+						}
+					}
+				}
+			}
+			if = {
+				limit = {
+					event_target:fires_beneath = {
+						has_great_project = {
+							type = fires_beneath
+							tier = 3
+						}
+					}
+				}
+				add_province_modifier = {
+					name = fires_beneath_mod_2
+					duration = 3650
+				}
+			}
+			else_if = {
+				limit = {
+					region = titanoflora_savanna_region
+					event_target:fires_beneath = {
+						has_great_project = {
+							type = fires_beneath
+							tier = 2
+						}
+					}
+				}
+				add_province_modifier = {
+					name = fires_beneath_mod_2
+					duration = 3650
+				}
+			}
+			else_if = {
+				limit = {
+					area_for_scope_province = {
+						province_id = event_target:fires_beneath
+					}
+				}
+				add_province_modifier = {
+					name = fires_beneath_mod_1
+					duration = 3650
+				}
+			}
+		}
+	}
+}
+fluvial_waterworks_province_owner_change = {
+	if = { # remove all modifiers if losing monument
+		limit = {
+			has_great_project = {
+				type = fluvial_waterworks
+				tier = 0 # Worried that it might get downgraded from L1 -> L0 before this on action fires.
+			}
+		}
+		FROM = {
+			every_owned_province = {
+				limit = {
+					OR = {
+						province_group = titanoflora_riverside_west
+						province_group = titanoflora_riverside_east
+						province_group = insyaan_lakeside
+					}
+				}
+				remove_province_modifier = fluvial_waterworks_mod_1
+				remove_province_modifier = fluvial_waterworks_mod_2
+				remove_province_modifier = fluvial_waterworks_mod_3
+			}
+		}
+	# Handle applying modifiers in new provinces.
+		if = {
+			limit = {
+				has_great_project = {
+					type = fluvial_waterworks
+					tier = 3
+				}
+			}
+			owner = {
+				every_owned_province = {
+					limit = {
+						OR = {
+							province_group = titanoflora_riverside_west
+							province_group = titanoflora_riverside_east
+							province_group = insyaan_lakeside
+						}
+					}
+					add_province_modifier = {
+						name = fluvial_waterworks_mod_3
+						duration = -1
+					}
+				}
+			}
+		}
+		else_if = {
+			limit = {
+				has_great_project = {
+					type = fluvial_waterworks
+					tier = 2
+				}
+			}
+			owner = {
+				every_owned_province = {
+					limit = {
+						OR = {
+							province_group = titanoflora_riverside_west
+							province_group = titanoflora_riverside_east
+						}
+					}
+					add_province_modifier = {
+						name = fluvial_waterworks_mod_2
+						duration = -1
+					}
+				}
+			}
+		}
+		else_if = {
+			limit = {
+				has_great_project = {
+					type = fluvial_waterworks
+					tier = 1
+				}
+			}
+			owner = {
+				every_owned_province = {
+					limit = { province_group = titanoflora_riverside_west }
+					add_province_modifier = {
+						name = fluvial_waterworks_mod_1
+						duration = -1
+					}
+				}
+			}
+		}
+
+	}
+	if = { # add modifiers to new fluvial provinces
+		limit = {
+			has_saved_global_event_target = fluvial_waterworks
+		}
+		if = {
+			limit = {
+				owner = {
+					event_target:fluvial_waterworks = {
+						owned_by = PREV
+						has_great_project = {
+							type = fluvial_waterworks
+							tier = 1
+						}
+					}
+				}
+			}
+			if = {
+				limit = {
+					event_target:fluvial_waterworks = {
+						has_great_project = {
+							type = fluvial_waterworks
+							tier = 3
+						}
+					}
+					OR = {
+						province_group = titanoflora_riverside_west
+						province_group = titanoflora_riverside_east
+						province_group = insyaan_lakeside
+					}
+				}
+				add_province_modifier = {
+					name = fluvial_waterworks_mod_3
+					duration = -1
+				}
+			}
+			else_if = {
+				limit = {
+					event_target:fluvial_waterworks = {
+						has_great_project = {
+							type = fluvial_waterworks
+							tier = 2
+						}
+					}
+					OR = {
+						province_group = titanoflora_riverside_west
+						province_group = titanoflora_riverside_east
+					}
+				}
+				add_province_modifier = {
+					name = fluvial_waterworks_mod_2
+					duration = -1
+				}
+			}
+			else_if = {
+				limit = { province_group = titanoflora_riverside_west }
+				add_province_modifier = {
+					name = fluvial_waterworks_mod_1
+					duration = -1
+				}
+			}
+		}
+	}
+}
+bonelake_remove_modifiers = {
+	if = {
+		limit = {
+			has_great_project = {
+				type = bonelake
+				tier = 1
+			}
+		}
+		FROM = {
+			every_owned_province = {
+				limit = {
+					OR = {
+						has_province_modifier = bonelakes_demand
+						has_province_modifier = bonelakes_due
+						has_province_modifier = bonelakes_whisper
+					}
+				}
+				remove_province_modifier = bonelakes_demand
+				remove_province_modifier = bonelakes_due
+				remove_province_modifier = bonelakes_whisper
+			}
+		}
 	}
 }
