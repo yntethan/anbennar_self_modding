@@ -44206,7 +44206,6 @@ A80_daccasded_20_hezoggdoum = {
 	range = 0.8
 }
 
-
 #Swift Legged Bongo
 S37_bongo_band_mod = {}
 
