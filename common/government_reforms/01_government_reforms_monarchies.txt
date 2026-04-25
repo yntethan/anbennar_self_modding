@@ -16229,3 +16229,29 @@ frost_lotus_court_reform_2 = {
 		has_yanshenraj_heir_examination = yes
 	}
 }
+yenbenmirra_federation = {
+	icon = "fist_in_air"
+	lock_level_when_selected = yes
+	conditional = {
+		allow = {
+			has_dlc = "Origins"
+		}
+		allow_cawa = yes
+	}
+	potential = {
+		OR = {
+			has_reform = yenbenmirra_federation
+			have_had_reform = yenbenmirra_federation
+			culture_group = yenbenmirra
+		}
+	}
+	modifiers = {
+		cawa_cost_modifier = 0.25
+	}
+	custom_attributes = {
+		disabled_expelling = yes
+		disabled_purging = yes
+		locked_government_type = yes
+		locked_T1_reform = yes
+	}
+}
