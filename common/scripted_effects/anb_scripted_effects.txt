@@ -4608,6 +4608,37 @@ anbennar_building_effect = {
 		limit = { owner = { has_estate_privilege = artifice_invention_construction_bots } }
 		add_mechanim_minority_size_effect = yes
 	}
+
+	#Dragon Turtle
+	owner = {
+		if = {
+			limit = { tag_allowed_dragon_turtle_system = yes }
+			if = {
+				limit = { 6232 = { owned_by = PREV } }
+				change_variable = {
+					which = dragon_turtle_friendship_maxele_iron_hearted
+					value = 1
+				}
+				update_dragon_turtle_status = { dragon_turtle = maxele_iron_hearted }
+			}
+			if = {
+				limit = { 6870 = { owned_by = PREV } }
+				change_variable = {
+					which = dragon_turtle_friendship_monzaketzya
+					value = 1
+				}
+				update_dragon_turtle_status = { dragon_turtle = monzaketzya }
+			}
+			if = {
+				limit = { 6156 = { owned_by = PREV } }
+				change_variable = {
+					which = dragon_turtle_friendship_maruvarax
+					value = 1
+				}
+				update_dragon_turtle_status = { dragon_turtle = maruvarax }
+			}
+		}
+	}
 }
 
 anb_manufactory_discount = {

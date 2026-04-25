@@ -2824,6 +2824,38 @@ on_war_won = {
 		}
 	}
 
+	#Dragon Turtle
+	if = {
+		limit = { tag_allowed_dragon_turtle_system = yes }
+		#Moi�okalakupua, King of Mages
+		if = {
+			limit = { 6212 = { owned_by = ROOT } }
+			change_variable = {
+				which = dragon_turtle_friendship_moiokalakupua
+				value = 5
+			}
+			update_dragon_turtle_status = { dragon_turtle = moiokalakupua }
+		}
+		#Hoki�eal, the Storm�s Eye
+		if = {
+			limit = { 6230 = { owned_by = ROOT } }
+			change_variable = {
+				which = dragon_turtle_friendship_hokieal
+				value = 20
+			}
+			update_dragon_turtle_status = { dragon_turtle = hokieal }
+		}
+		#Iehu, the Burned Shell
+		if = {
+			limit = { 6169 = { owned_by = ROOT } }
+			change_variable = {
+				which = dragon_turtle_friendship_iehu
+				value = 20
+			}
+			update_dragon_turtle_status = { dragon_turtle = iehu }
+		}
+	}
+
 	#Artificery
 	update_artifice_points = yes #needs to be last
 }
@@ -3228,6 +3260,393 @@ on_battle_lost_country = {
 			which = land_units_lost
 		}
 	}
+
+	#Dragon Turtle
+	if = {
+		limit = { tag_allowed_dragon_turtle_system = yes }
+		#Kealakys, the Ever-Hungry
+		if = {
+			limit = { 6218 = { owned_by = ROOT } }
+			if = {
+				limit = {
+					check_variable = {
+						which = land_units_killed
+						value = 100000
+					}
+				}
+				subtract_variable = {
+					which = dragon_turtle_friendship_kealakys_ever_hungry
+					value = 8
+				}
+			}
+			else_if = {
+				limit = {
+					check_variable = {
+						which = land_units_killed
+						value = 50000
+					}
+				}
+				subtract_variable = {
+					which = dragon_turtle_friendship_kealakys_ever_hungry
+					value = 4
+				}
+			}
+			else_if = {
+				limit = {
+					check_variable = {
+						which = land_units_killed
+						value = 25000
+					}
+				}
+				subtract_variable = {
+					which = dragon_turtle_friendship_kealakys_ever_hungry
+					value = 2
+				}
+			}
+			else_if = {
+				limit = {
+					check_variable = {
+						which = land_units_killed
+						value = 10000
+					}
+				}
+				subtract_variable = {
+					which = dragon_turtle_friendship_kealakys_ever_hungry
+					value = 1
+				}
+			}
+			update_dragon_turtle_status = { dragon_turtle = kealakys_ever_hungry }
+		}
+		#Kalei, the Child
+		if = {
+			limit = { 6877 = { owned_by = ROOT } }
+			if = {
+				limit = {
+					check_variable = {
+						which = land_units_killed
+						value = 100000
+					}
+				}
+				subtract_variable = {
+					which = dragon_turtle_friendship_kalei
+					value = 8
+				}
+			}
+			else_if = {
+				limit = {
+					check_variable = {
+						which = land_units_killed
+						value = 50000
+					}
+				}
+				subtract_variable = {
+					which = dragon_turtle_friendship_kalei
+					value = 4
+				}
+			}
+			else_if = {
+				limit = {
+					check_variable = {
+						which = land_units_killed
+						value = 25000
+					}
+				}
+				subtract_variable = {
+					which = dragon_turtle_friendship_kalei
+					value = 2
+				}
+			}
+			else_if = {
+				limit = {
+					check_variable = {
+						which = land_units_killed
+						value = 10000
+					}
+				}
+				subtract_variable = {
+					which = dragon_turtle_friendship_kalei
+					value = 1
+				}
+			}
+			update_dragon_turtle_status = { dragon_turtle = kalei }
+		}
+		#T?t? P?limu, Grandfather Moss
+		if = {
+			limit = { 6872 = { owned_by = ROOT } }
+			if = {
+				limit = {
+					check_variable = {
+						which = land_units_killed
+						value = 100000
+					}
+				}
+				subtract_variable = {
+					which = dragon_turtle_friendship_grandfather_moss
+					value = 8
+				}
+			}
+			else_if = {
+				limit = {
+					check_variable = {
+						which = land_units_killed
+						value = 50000
+					}
+				}
+				subtract_variable = {
+					which = dragon_turtle_friendship_grandfather_moss
+					value = 4
+				}
+			}
+			else_if = {
+				limit = {
+					check_variable = {
+						which = land_units_killed
+						value = 25000
+					}
+				}
+				subtract_variable = {
+					which = dragon_turtle_friendship_grandfather_moss
+					value = 2
+				}
+			}
+			else_if = {
+				limit = {
+					check_variable = {
+						which = land_units_killed
+						value = 10000
+					}
+				}
+				subtract_variable = {
+					which = dragon_turtle_friendship_grandfather_moss
+					value = 1
+				}
+			}
+			update_dragon_turtle_status = { dragon_turtle = grandfather_moss }
+		}
+		#Iehu, the Burned Shell
+		if = {
+			limit = { 6169 = { owned_by = ROOT } }
+			if = {
+				limit = {
+					check_variable = {
+						which = land_units_killed
+						value = 100000
+					}
+				}
+				subtract_variable = {
+					which = dragon_turtle_friendship_iehu
+					value = 8
+				}
+			}
+			else_if = {
+				limit = {
+					check_variable = {
+						which = land_units_killed
+						value = 50000
+					}
+				}
+				subtract_variable = {
+					which = dragon_turtle_friendship_iehu
+					value = 4
+				}
+			}
+			else_if = {
+				limit = {
+					check_variable = {
+						which = land_units_killed
+						value = 25000
+					}
+				}
+				subtract_variable = {
+					which = dragon_turtle_friendship_iehu
+					value = 2
+				}
+			}
+			else_if = {
+				limit = {
+					check_variable = {
+						which = land_units_killed
+						value = 10000
+					}
+				}
+				subtract_variable = {
+					which = dragon_turtle_friendship_iehu
+					value = 1
+				}
+			}
+			update_dragon_turtle_status = { dragon_turtle = iehu }
+		}
+	}
+
+	if = {
+		limit = { FROM = { tag_allowed_dragon_turtle_system = yes } }
+		FROM = {
+			#Kealakys, the Ever-Hungry
+			if = {
+				limit = { 6218 = { owned_by = ROOT } }
+				if = {
+					limit = {
+						check_variable = {
+							which = land_units_lost
+							value = 100000
+						}
+					}
+					subtract_variable = {
+						which = dragon_turtle_friendship_kealakys_ever_hungry
+						value = 8
+					}
+				}
+				else_if = {
+					limit = {
+						check_variable = {
+							which = land_units_lost
+							value = 50000
+						}
+					}
+					subtract_variable = {
+						which = dragon_turtle_friendship_kealakys_ever_hungry
+						value = 4
+					}
+				}
+				else_if = {
+					limit = {
+						check_variable = {
+							which = land_units_lost
+							value = 25000
+						}
+					}
+					subtract_variable = {
+						which = dragon_turtle_friendship_kealakys_ever_hungry
+						value = 2
+					}
+				}
+				else_if = {
+					limit = {
+						check_variable = {
+							which = land_units_lost
+							value = 10000
+						}
+					}
+					subtract_variable = {
+						which = dragon_turtle_friendship_kealakys_ever_hungry
+						value = 1
+					}
+				}
+				update_dragon_turtle_status = { dragon_turtle = kealakys_ever_hungry }
+			}
+			#T?t? P?limu, Grandfather Moss
+			if = {
+				limit = { 6872 = { owned_by = ROOT } }
+				if = {
+					limit = {
+						check_variable = {
+							which = land_units_lost
+							value = 100000
+						}
+					}
+					subtract_variable = {
+						which = dragon_turtle_friendship_grandfather_moss
+						value = 8
+					}
+				}
+				else_if = {
+					limit = {
+						check_variable = {
+							which = land_units_lost
+							value = 50000
+						}
+					}
+					subtract_variable = {
+						which = dragon_turtle_friendship_grandfather_moss
+						value = 4
+					}
+				}
+				else_if = {
+					limit = {
+						check_variable = {
+							which = land_units_lost
+							value = 25000
+						}
+					}
+					subtract_variable = {
+						which = dragon_turtle_friendship_grandfather_moss
+						value = 2
+					}
+				}
+				else_if = {
+					limit = {
+						check_variable = {
+							which = land_units_lost
+							value = 10000
+						}
+					}
+					subtract_variable = {
+						which = dragon_turtle_friendship_grandfather_moss
+						value = 1
+					}
+				}
+				update_dragon_turtle_status = { dragon_turtle = grandfather_moss }
+			}
+			#Iehu, the Burned Shell
+			if = {
+				limit = { 6169 = { owned_by = ROOT } }
+				if = {
+					limit = {
+						check_variable = {
+							which = land_units_lost
+							value = 100000
+						}
+					}
+					subtract_variable = {
+						which = dragon_turtle_friendship_iehu
+						value = 8
+					}
+				}
+				else_if = {
+					limit = {
+						check_variable = {
+							which = land_units_lost
+							value = 50000
+						}
+					}
+					subtract_variable = {
+						which = dragon_turtle_friendship_iehu
+						value = 4
+					}
+				}
+				else_if = {
+					limit = {
+						check_variable = {
+							which = land_units_lost
+							value = 25000
+						}
+					}
+					subtract_variable = {
+						which = dragon_turtle_friendship_iehu
+						value = 2
+					}
+				}
+				else_if = {
+					limit = {
+						check_variable = {
+							which = land_units_lost
+							value = 10000
+						}
+					}
+					subtract_variable = {
+						which = dragon_turtle_friendship_iehu
+						value = 1
+					}
+				}
+				subtract_variable = {
+					which = dragon_turtle_friendship_iehu
+					value = 5
+				}
+				update_dragon_turtle_status = { dragon_turtle = iehu }
+			}
+		}
+	}
+	
 }
 
 # province
@@ -4537,6 +4956,59 @@ on_siege_lost_country = {
 			}
 		}
 	}
+
+	#Dragon Turtle
+	if = {
+		limit = { tag_allowed_dragon_turtle_system = yes }
+		#Monzaketzya, the Mountain Builder
+		if = {
+			limit = { 6870 = { owned_by = ROOT } }
+			if = {
+				limit = { FROM = { has_fort_building_trigger = yes owned_by = ROOT } }
+				subtract_variable = {
+					which = dragon_turtle_friendship_monzaketzya
+					value = 7
+				}
+			}
+			update_dragon_turtle_status = { dragon_turtle = monzaketzya }
+		}
+		#Moi�okalakupua, King of Mages
+		if = {
+			limit = { 6212 = { owned_by = ROOT } }
+			if = {
+				limit = { FROM = { has_fort_building_trigger = yes owned_by = ROOT } }
+				subtract_variable = {
+					which = dragon_turtle_friendship_moiokalakupua
+					value = 7
+				}
+			}
+			update_dragon_turtle_status = { dragon_turtle = moiokalakupua }
+		}
+		#Hoki�eal, the Storm�s Eye
+		if = {
+			limit = { 6230 = { owned_by = ROOT } }
+			if = {
+				limit = { FROM = { has_fort_building_trigger = yes owned_by = ROOT } }
+				subtract_variable = {
+					which = dragon_turtle_friendship_hokieal
+					value = 7
+				}
+			}
+			update_dragon_turtle_status = { dragon_turtle = hokieal }
+		}
+		#Iehu, the Burned Shell
+		if = {
+			limit = { 6169 = { owned_by = ROOT } }
+			if = {
+				limit = { FROM = { has_fort_building_trigger = yes owned_by = ROOT } }
+				subtract_variable = {
+					which = dragon_turtle_friendship_iehu
+					value = 7
+				}
+			}
+			update_dragon_turtle_status = { dragon_turtle = iehu }
+		}
+	}
 }
 
 # province
@@ -5036,6 +5508,36 @@ on_great_project_constructed = {
 	remove_province_modifier = bastion_in_the_mists
 	remove_province_modifier = bastion_in_the_mists_2
 	remove_province_modifier = they_watch_in_the_dark
+	#Dragon Turtle
+	FROM = {
+		if = {
+			limit = { tag_allowed_dragon_turtle_system = yes }
+			if = {
+				limit = { 6232 = { owned_by = FROM } }
+				change_variable = {
+					which = dragon_turtle_friendship_maxele_iron_hearted
+					value = 20
+				}
+				update_dragon_turtle_status = { dragon_turtle = maxele_iron_hearted }
+			}
+			if = {
+				limit = { 6870 = { owned_by = FROM } }
+				change_variable = {
+					which = dragon_turtle_friendship_monzaketzya
+					value = 20
+				}
+				update_dragon_turtle_status = { dragon_turtle = monzaketzya }
+			}
+			if = {
+				limit = { 6156 = { owned_by = FROM } }
+				change_variable = {
+					which = dragon_turtle_friendship_maruvarax
+					value = 20
+				}
+				update_dragon_turtle_status = { dragon_turtle = maruvarax }
+			}
+		}
+	}
 }
 
 # OBS: Consider that the following on_actions can be called for Personal Union juniors as well.
@@ -5414,6 +5916,37 @@ on_new_monarch = {
 	# Brick Esthil MT if Varina dies (without being a Lich)
 	if = { limit = { tag = B54 NOT = { ruler_is_lich = yes } has_country_flag = B54_cflag_varina_was_made_ruler } 
 		B54_se_brick_MT = yes
+	}
+
+	#Dragon Turtle
+	if = {
+		limit = { tag_allowed_dragon_turtle_system = yes }
+		#Haomake the Immovable
+		if = {
+			limit = { 6188 = { owned_by = ROOT } }
+			change_variable = {
+				which = dragon_turtle_friendship_haomake
+				value = 6
+			}
+			update_dragon_turtle_status = { dragon_turtle = haomake }
+		}
+	}
+
+	if = {
+		limit = { has_country_modifier = makaoioi_little_hedgemon_economic }
+		remove_country_modifier = makaoioi_little_hedgemon_economic
+	}
+	else_if = {
+		limit = { has_country_modifier = makaoioi_little_hedgemon_naval }
+		remove_country_modifier = makaoioi_little_hedgemon_naval
+	}
+	else_if = {
+		limit = { has_country_modifier = makaoioi_little_hedgemon_military }
+		remove_country_modifier = makaoioi_little_hedgemon_military
+	}
+	if = {
+		limit = { has_country_flag = beloved_makaoioi }
+		country_event = { id = dragon_turtles.18 }
 	}
 }
 
@@ -6588,6 +7121,11 @@ on_new_heir = {
 		}
 		add_heir_claim = -20
 		clr_country_flag = harpy_tolerance_harpy_wife_happy_life
+	}
+
+	if = {
+		limit = { has_country_flag = beloved_naauao }
+		country_event = { id = dragon_turtles.17 }
 	}
 }
 # country
@@ -9932,6 +10470,666 @@ on_yearly_pulse = {
 		limit = { religion = speaking_memory }
 		check_speaking_memory_yearly = yes
 		speaking_memory_modifier_update = yes
+	}
+
+	#Dragon Turtle
+	if = {
+		limit = { tag_allowed_dragon_turtle_system = yes }
+		#Kealakys, the Ever-Hungry
+		if = {
+			limit = { 6218 = { owned_by = ROOT } }
+			if = {
+				limit = { NOT = { unrest = 0 } }
+				change_variable = {
+					which = dragon_turtle_friendship_kealakys_ever_hungry
+					value = 2
+				}
+			}
+			else = {
+				subtract_variable = {
+					which = dragon_turtle_friendship_kealakys_ever_hungry
+					value = 7
+				}
+			}
+			update_dragon_turtle_status = { dragon_turtle = kealakys_ever_hungry }
+		}
+		#Maxele, the Iron-Hearted 
+		if = {
+			limit = { 6232 = { owned_by = ROOT } }
+			every_owned_province = {
+				limit = { devastation = 1 }
+				owner = {
+					subtract_variable = {
+						which = dragon_turtle_friendship_maxele_iron_hearted
+						value = 1
+					}
+				}
+			}
+			if = {
+				limit = { employed_advisor = { category = ADM } }
+				change_variable = {
+					which = dragon_turtle_friendship_maxele_iron_hearted
+					value = 1
+				}
+			}
+			if = {
+				limit = { employed_advisor = { category = DIP } }
+				change_variable = {
+					which = dragon_turtle_friendship_maxele_iron_hearted
+					value = 1
+				}
+			}
+			if = {
+				limit = { employed_advisor = { category = MIL } }
+				change_variable = {
+					which = dragon_turtle_friendship_maxele_iron_hearted
+					value = 1
+				}
+			}
+			if = {
+				limit = {
+					calc_true_if = {
+						all_states = {
+							OR = {
+								has_state_edict = edict_advancement_effort
+								has_state_edict = edict_centralization_effort
+								has_state_edict = edict_defensive_edict
+								has_state_edict = edict_encourage_development
+								has_state_edict = edict_feudal_de_jure_law
+								has_state_edict = edict_religion_enforced
+								has_state_edict = edict_of_absolutism
+								has_state_edict = edict_promote_military_recruitment
+								has_state_edict = edict_protect_trade
+								has_state_edict = edict_religious_unity
+							}
+						}
+						amount = 3
+					}
+				}
+				change_variable = {
+					which = dragon_turtle_friendship_maxele_iron_hearted
+					value = 4
+				}
+			}
+			if = {
+				limit = { corruption = 0.1 }
+				subtract_variable = {
+					which = dragon_turtle_friendship_maxele_iron_hearted
+					value = 10
+				}
+			}
+			if = {
+				limit = { NOT = { religious_unity = 0.75 } }
+				subtract_variable = {
+					which = dragon_turtle_friendship_maxele_iron_hearted
+					value = 1
+				}
+			}
+			update_dragon_turtle_status = { dragon_turtle = maxele_iron_hearted }
+		}
+		#Kalei, the Child
+		if = {
+			limit = { 6877 = { owned_by = ROOT } }
+			if = {
+				limit = { diplomatic_reputation = 4 }
+				change_variable = {
+					which = dragon_turtle_friendship_kalei
+					value = 4
+				}
+			}
+			else_if = {
+				limit = { NOT = { diplomatic_reputation = 1 } }
+				subtract_variable = {
+					which = dragon_turtle_friendship_kalei
+					value = 4
+				}
+			}
+			if = {
+				limit = { NOT = { navy_tradition = 20 } }
+				subtract_variable = {
+					which = dragon_turtle_friendship_kalei
+					value = 2
+				}
+			}
+			if = {
+				limit = { innovativeness = 60 }
+				change_variable = {
+					which = dragon_turtle_friendship_kalei
+					value = 2
+				}
+			}
+			update_dragon_turtle_status = { dragon_turtle = kalei }
+		}
+		#Vea, Prognosticator of Empires
+		if = {
+			limit = { 6181 = { owned_by = ROOT } }
+			if = {
+				limit = { stability = 2 }
+				change_variable = {
+					which = dragon_turtle_friendship_vea
+					value = 2
+				}
+			}
+			if = {
+				limit = { average_autonomy = 25 }
+				subtract_variable = {
+					which = dragon_turtle_friendship_vea
+					value = 6
+				}
+			}
+			if = {
+				limit = { innovativeness = 60 }
+				change_variable = {
+					which = dragon_turtle_friendship_vea
+					value = 2
+				}
+			}
+			if = {
+				limit = {
+					any_neighbor_country = {
+						NOT = { tech_difference = 0 }
+					}
+				}
+				subtract_variable = {
+					which = dragon_turtle_friendship_vea
+					value = 10
+				}
+			}
+			if = {
+				limit = { government_rank = 3 }
+				change_variable = {
+					which = dragon_turtle_friendship_vea
+					value = 3
+				}
+			}
+			else_if = {
+				limit = { NOT = { government_rank = 2 } }
+				subtract_variable = {
+					which = dragon_turtle_friendship_vea
+					value = 1
+				}
+			}
+			update_dragon_turtle_status = { dragon_turtle = vea }
+		}
+		#Monzaketzya, the Mountain Builder
+		if = {
+			limit = { 6870 = { owned_by = ROOT } }
+			every_owned_province = {
+				limit = { devastation = 1 }
+				owner = {
+					subtract_variable = {
+						which = dragon_turtle_friendship_monzaketzya
+						value = 1
+					}
+				}
+			}
+			if = {
+				limit = { stability = 2 }
+				change_variable = {
+					which = dragon_turtle_friendship_monzaketzya
+					value = 2
+				}
+			}
+			if = {
+				limit = { average_autonomy = 25 }
+				subtract_variable = {
+					which = dragon_turtle_friendship_monzaketzya
+					value = 6
+				}
+			}
+			update_dragon_turtle_status = { dragon_turtle = monzaketzya }
+		}
+		#Nalo Pu�ukani, the Veiled Singer
+		if = {
+			limit = { 6874 = { owned_by = ROOT } }
+			if = {
+				limit = { NOT = { unrest = 0 } }
+				change_variable = {
+					which = dragon_turtle_friendship_nalopuukani
+					value = 2
+				}
+			}
+			else = {
+				subtract_variable = {
+					which = dragon_turtle_friendship_nalopuukani
+					value = 7
+				}
+			}
+			if = {
+				limit = { diplomatic_reputation = 4 }
+				change_variable = {
+					which = dragon_turtle_friendship_nalopuukani
+					value = 4
+				}
+			}
+			else_if = {
+				limit = { NOT = { diplomatic_reputation = 1 } }
+				subtract_variable = {
+					which = dragon_turtle_friendship_nalopuukani
+					value = 4
+				}
+			}
+			if = { 
+				limit = { estate_influence = { estate = estate_nobles influence = 50 } } 
+				subtract_variable = {
+					which = dragon_turtle_friendship_nalopuukani
+					value = 3
+				}
+			}
+			else_if = { 
+				limit = { NOT = { estate_influence = { estate = estate_nobles influence = 41 } } } 
+				change_variable = {
+					which = dragon_turtle_friendship_nalopuukani
+					value = 2
+				}
+			}
+			if = { 
+				limit = { estate_influence = { estate = estate_adventurers influence = 50 } } 
+				subtract_variable = {
+					which = dragon_turtle_friendship_nalopuukani
+					value = 3
+				}
+			}
+			else_if = { 
+				limit = { NOT = { estate_influence = { estate = estate_adventurers influence = 41 } } } 
+				change_variable = {
+					which = dragon_turtle_friendship_nalopuukani
+					value = 2
+				}
+			}
+			update_dragon_turtle_status = { dragon_turtle = nalopuukani }
+		}
+		#T?t? P?limu, Grandfather Moss
+		if = {
+			limit = { 6872 = { owned_by = ROOT } }
+			if = {
+				limit = { innovativeness = 60 }
+				change_variable = {
+					which = dragon_turtle_friendship_grandfather_moss
+					value = 2
+				}
+			}
+			if = {
+				limit = {
+					any_neighbor_country = {
+						NOT = { tech_difference = 0 }
+					}
+				}
+				subtract_variable = {
+					which = dragon_turtle_friendship_grandfather_moss
+					value = 10
+				}
+			}
+			every_owned_province = {
+				limit = { devastation = 1 }
+				owner = {
+					subtract_variable = {
+						which = dragon_turtle_friendship_grandfather_moss
+						value = 1
+					}
+				}
+			}
+			update_dragon_turtle_status = { dragon_turtle = grandfather_moss }
+		}
+		#Maruvarax, the Gentle-Stepped
+		if = {
+			limit = { 6156 = { owned_by = ROOT } }
+			every_owned_province = {
+				limit = { devastation = 1 }
+				owner = {
+					subtract_variable = {
+						which = dragon_turtle_friendship_maruvarax
+						value = 1
+					}
+				}
+			}
+			if = {
+				limit = { NOT = { navy_tradition = 20 } }
+				subtract_variable = {
+					which = dragon_turtle_friendship_maruvarax
+					value = 2
+				}
+			}
+			if = {
+				limit = { NOT = { had_recent_war = 3 } }
+				change_variable = {
+					which = dragon_turtle_friendship_maruvarax
+					value = 10
+				}
+			}
+			if = {
+				limit = { NOT = { manpower_percentage = 0.2 } }
+				subtract_variable = {
+						which = dragon_turtle_friendship_maruvarax
+						value = 6
+					}
+			}
+			update_dragon_turtle_status = { dragon_turtle = maruvarax }
+		}
+		#Naauao, the Listener
+		if = {
+			limit = { 6183 = { owned_by = ROOT } }
+			if = {
+				limit = { stability = 2 }
+				change_variable = {
+					which = dragon_turtle_friendship_naauao
+					value = 2
+				}
+			}
+			if = {
+				limit = { average_autonomy = 25 }
+				subtract_variable = {
+					which = dragon_turtle_friendship_naauao
+					value = 6
+				}
+			}
+			if = {
+				limit = { num_of_allies = 4 }
+				change_variable = {
+					which = dragon_turtle_friendship_naauao
+					value = 2
+				}
+			}
+			every_known_country = {
+				limit = {
+					has_opinion_modifier = {
+						who = ROOT
+						modifier = discovery_of_evil
+					}
+				}
+				ROOT = {
+					subtract_variable = {
+						which = dragon_turtle_friendship_naauao
+						value = 6
+					}
+				}
+			}
+			if = {
+				limit = { unrest = 0 }
+				subtract_variable = {
+					which = dragon_turtle_friendship_naauao
+					value = 7
+				}
+			}
+			update_dragon_turtle_status = { dragon_turtle = naauao }
+		}
+		#Moi�okalakupua, King of Mages
+		if = {
+			limit = { 6212 = { owned_by = ROOT } }
+			if = {
+				limit = { NOT = { unrest = 0 } }
+				change_variable = {
+					which = dragon_turtle_friendship_moiokalakupua
+					value = 2
+				}
+			}
+			else = {
+				subtract_variable = {
+					which = dragon_turtle_friendship_moiokalakupua
+					value = 7
+				}
+			}
+			if = {
+				limit = { num_of_regiments_at_full_drill = 10 }
+				change_variable = {
+					which = dragon_turtle_friendship_moiokalakupua
+					value = 4
+				}
+			}
+			if = {
+				limit = { NOT = { employed_advisor = { category = MIL } } }
+				subtract_variable = {
+					which = dragon_turtle_friendship_moiokalakupua
+					value = 2
+				}
+			}
+			update_dragon_turtle_status = { dragon_turtle = moiokalakupua }
+		}
+		#Haomake the Immovable
+		if = {
+			limit = { 6188 = { owned_by = ROOT } }
+			if = {
+				limit = { employed_advisor = { category = ADM } }
+				change_variable = {
+					which = dragon_turtle_friendship_haomake
+					value = 1
+				}
+			}
+			if = {
+				limit = { employed_advisor = { category = DIP } }
+				change_variable = {
+					which = dragon_turtle_friendship_haomake
+					value = 1
+				}
+			}
+			if = {
+				limit = { employed_advisor = { category = MIL } }
+				change_variable = {
+					which = dragon_turtle_friendship_haomake
+					value = 1
+				}
+			}
+			if = {
+				limit = {
+					calc_true_if = {
+						all_states = {
+							OR = {
+								has_state_edict = edict_advancement_effort
+								has_state_edict = edict_centralization_effort
+								has_state_edict = edict_defensive_edict
+								has_state_edict = edict_encourage_development
+								has_state_edict = edict_feudal_de_jure_law
+								has_state_edict = edict_religion_enforced
+								has_state_edict = edict_of_absolutism
+								has_state_edict = edict_promote_military_recruitment
+								has_state_edict = edict_protect_trade
+								has_state_edict = edict_religious_unity
+							}
+						}
+						amount = 3
+					}
+				}
+				change_variable = {
+					which = dragon_turtle_friendship_haomake
+					value = 4
+				}
+			}
+			if = {
+				limit = { corruption = 0.1 }
+				subtract_variable = {
+					which = dragon_turtle_friendship_haomake
+					value = 10
+				}
+			}
+			if = {
+				limit = { num_of_allies = 4 }
+				change_variable = {
+					which = dragon_turtle_friendship_haomake
+					value = 2
+				}
+			}
+			every_known_country = {
+				limit = {
+					has_opinion_modifier = {
+						who = ROOT
+						modifier = discovery_of_evil
+					}
+				}
+				ROOT = {
+					subtract_variable = {
+						which = dragon_turtle_friendship_haomake
+						value = 6
+					}
+				}
+			}
+			update_dragon_turtle_status = { dragon_turtle = haomake }
+		}
+		#Makaoioi, the Erudite
+		if = {
+			limit = { 6894 = { owned_by = ROOT } }
+			if = {
+				limit = { num_of_allies = 4 }
+				change_variable = {
+					which = dragon_turtle_friendship_makaoioi
+					value = 2
+				}
+			}
+			every_known_country = {
+				limit = {
+					has_opinion_modifier = {
+						who = ROOT
+						modifier = discovery_of_evil
+					}
+				}
+				ROOT = {
+					subtract_variable = {
+						which = dragon_turtle_friendship_makaoioi
+						value = 6
+					}
+				}
+			}
+			if = {
+				limit = { diplomatic_reputation = 4 }
+				change_variable = {
+					which = dragon_turtle_friendship_makaoioi
+					value = 4
+				}
+			}
+			else_if = {
+				limit = { NOT = { diplomatic_reputation = 1 } }
+				subtract_variable = {
+					which = dragon_turtle_friendship_makaoioi
+					value = 4
+				}
+			}
+			if = {
+				limit = {
+					any_known_country = { 
+						has_opinion_modifier = { who = ROOT modifier = break_marriage }
+						NOT = { has_opinion_modifier = { who = ROOT modifier = break_marriage value = -50 } }
+					}
+				}
+				subtract_variable = {
+					which = dragon_turtle_friendship_makaoioi
+					value = 2
+				}
+			}
+			update_dragon_turtle_status = { dragon_turtle = makaoioi }
+		}
+		#Kahuzai�?, Keeper of Debts
+		if = {
+			limit = { 6225 = { owned_by = ROOT } }
+			if = {
+				limit = { employed_advisor = { category = ADM } }
+				change_variable = {
+					which = dragon_turtle_friendship_kahuzaie
+					value = 1
+				}
+			}
+			if = {
+				limit = { employed_advisor = { category = DIP } }
+				change_variable = {
+					which = dragon_turtle_friendship_kahuzaie
+					value = 1
+				}
+			}
+			if = {
+				limit = { employed_advisor = { category = MIL } }
+				change_variable = {
+					which = dragon_turtle_friendship_kahuzaie
+					value = 1
+				}
+			}
+			if = {
+				limit = {
+					calc_true_if = {
+						all_states = {
+							OR = {
+								has_state_edict = edict_advancement_effort
+								has_state_edict = edict_centralization_effort
+								has_state_edict = edict_defensive_edict
+								has_state_edict = edict_encourage_development
+								has_state_edict = edict_feudal_de_jure_law
+								has_state_edict = edict_religion_enforced
+								has_state_edict = edict_of_absolutism
+								has_state_edict = edict_promote_military_recruitment
+								has_state_edict = edict_protect_trade
+								has_state_edict = edict_religious_unity
+							}
+						}
+						amount = 3
+					}
+				}
+				change_variable = {
+					which = dragon_turtle_friendship_kahuzaie
+					value = 4
+				}
+			}
+			if = {
+				limit = { corruption = 0.1 }
+				subtract_variable = {
+					which = dragon_turtle_friendship_kahuzaie
+					value = 10
+				}
+			}
+			if = {
+				limit = { innovativeness = 60 }
+				change_variable = {
+					which = dragon_turtle_friendship_kahuzaie
+					value = 2
+				}
+			}
+			if = {
+				limit = {
+					any_neighbor_country = {
+						NOT = { tech_difference = 0 }
+					}
+				}
+				subtract_variable = {
+					which = dragon_turtle_friendship_kahuzaie
+					value = 10
+				}
+			}
+			if = {
+				limit = { inflation = 1 }
+				subtract_variable = {
+					which = dragon_turtle_friendship_kahuzaie
+					value = 3
+				}
+			}
+			update_dragon_turtle_status = { dragon_turtle = kahuzaie }
+		}
+		#Hoki�eal, the Storm�s Eye
+		if = {
+			limit = { 6230 = { owned_by = ROOT } }
+			if = {
+				limit = { NOT = { navy_tradition = 20 } }
+				subtract_variable = {
+					which = dragon_turtle_friendship_hokieal
+					value = 10
+				}
+			}
+			if = {
+				limit = { navy_size_percentage = 0.9 }
+				change_variable = {
+					which = dragon_turtle_friendship_hokieal
+					value = 2
+				}
+			}
+			update_dragon_turtle_status = { dragon_turtle = hokieal }
+		}
+		#Iehu, the Burned Shell
+		if = {
+			limit = { 6169 = { owned_by = ROOT } }
+			if = {
+				limit = { inflation = 5 }
+				subtract_variable = {
+					which = dragon_turtle_friendship_iehu
+					value = 3
+				}
+			}
+			update_dragon_turtle_status = { dragon_turtle = iehu }
+		}
 	}
 }
 
@@ -13638,6 +14836,9 @@ on_four_year_pulse_4 = {
 		50 = insyaa_flavour.24
 		100 = insyaa_flavour.25
 
+		#Endless Ocean
+		400 = endless_ocean_events.108
+
 		#Mechanim
 		30 = insyaa_flavour.40
 		100 = insyaa_flavour.41
@@ -15379,6 +16580,36 @@ on_five_year_pulse_3 = {
 	if = {
 		limit = { has_country_flag = S45_mercenary_enterprise }
 		country_event = { id = huugeta.100 }
+	}
+	#Dragon Turtle
+	random_events = {
+		100 = dragon_turtles.100
+		200 = dragon_turtles.101
+		200 = dragon_turtles.102
+		200 = dragon_turtles.103
+		200 = dragon_turtles.104
+		200 = dragon_turtles.105
+		200 = dragon_turtles.106
+		200 = dragon_turtles.107
+		200 = dragon_turtles.108
+		200 = dragon_turtles.110
+		200 = dragon_turtles.111
+		200 = dragon_turtles.112
+		300 = dragon_turtles.113
+		300 = dragon_turtles.114
+		100 = dragon_turtles.115
+		200 = dragon_turtles.116
+		50 = dragon_turtles.117
+		300 = dragon_turtles.118
+		300 = dragon_turtles.119
+		100 = dragon_turtles.120
+		200 = dragon_turtles.123
+		200 = dragon_turtles.124
+		200 = dragon_turtles.125
+		200 = dragon_turtles.126
+		400 = dragon_turtles.127
+		200 = dragon_turtles.128
+		200 = dragon_turtles.129
 	}
 }
 
@@ -20051,6 +21282,19 @@ on_admiral_recruited = {
 		change_variable = {
 			which = moltenEternityObligationVar
 			value = 50
+		}
+	}
+	#Dragon Turtle
+	if = {
+		limit = { tag_allowed_dragon_turtle_system = yes }
+		#Iehu, the Burned Shell
+		if = {
+			limit = { 6169 = { owned_by = ROOT } }
+			change_variable = {
+				which = dragon_turtle_friendship_iehu
+				value = 1
+			}
+			update_dragon_turtle_status = { dragon_turtle = iehu }
 		}
 	}
 }
@@ -25635,6 +26879,19 @@ on_loan_repaid = {
 			value = 3
 		}
 	}
+	#Dragon Turtle
+	if = {
+		limit = { tag_allowed_dragon_turtle_system = yes }
+		#Kahuzai�?, Keeper of Debts
+		if = {
+			limit = { 6225 = { owned_by = ROOT } }
+			change_variable = {
+				which = dragon_turtle_friendship_kahuzaie
+				value = 1
+			}
+			update_dragon_turtle_status = { dragon_turtle = kahuzaie }
+		}
+	}
 }
 
 # this = country 
@@ -28194,6 +29451,19 @@ on_centralized_state = {
 			set_country_flag = S61_centralized_werikafan_flag
 		}	
 	}
+	#Dragon Turtle
+	if = {
+		limit = { tag_allowed_dragon_turtle_system = yes }
+		#Naauao, the Listener
+		if = {
+			limit = { 6183 = { owned_by = ROOT } }
+			change_variable = {
+				which = dragon_turtle_friendship_naauao
+				value = 15
+			}
+			update_dragon_turtle_status = { dragon_turtle = naauao }
+		}
+	}
 }
 #ROOT = country
 monarch_on_shipwreck = {
@@ -29250,6 +30520,20 @@ on_advisor_hired = { #ROOT - Country
 		}
 		country_event = { id = yemotaferi.13 days = 1 } # Hidden event to update advisor modifiers
 	}
+	if = {
+		limit = {
+			OR = {
+				has_country_flag = hated_makaoioi
+				has_country_flag = reviled_makaoioi
+			}
+			NOT = { has_country_flag = makaoioi_double_up }
+		}
+		random = {
+			chance = 25
+			set_country_flag = makaoioi_double_up
+			country_event = { id = dragon_turtles.122 days = 1 }
+		}
+	}
 }
 
 on_adm_advisor_hired = { #ROOT - Country, executed after on_advisor_hired!
@@ -29577,23 +30861,6 @@ on_tech_taken = { #ROOT - Country
 		limit = { has_country_modifier = orb_of_omniscience_tech_tracker }
 		change_variable = { orb_of_omniscience_progress_tracker = 1 }
 	}
-	if = {
-		limit = { has_country_flag = V05_stewards_of_past_flag }
-		set_variable = {
-			which = count_conjuration_spell_mana 
-			value = 0
-		}
-		remove_country_modifier = V05_stewards_of_past_1
-		remove_country_modifier = V05_stewards_of_past_2
-		remove_country_modifier = V05_stewards_of_past_3
-		remove_country_modifier = V05_stewards_of_past_4
-		remove_country_modifier = V05_stewards_of_past_5
-		add_country_modifier = {
-			name = V05_stewards_of_past_0
-			duration = -1
-		}
-
-	}
 }
 
 on_adm_tech_taken = { #ROOT - Country, executed after on_tech_taken!
@@ -29645,13 +30912,6 @@ on_adm_tech_taken = { #ROOT - Country, executed after on_tech_taken!
 		}
 		insyaa_charkuchin_kobold_citadel_supplies_tech = yes
 	}
-	if = {
-		limit = {
-			tag = F80
-			adm_tech = 7
-		}
-		clr_country_flag = no_demonsterization_events_till_tech_7
-	}
 }
 
 on_dip_tech_taken = { #ROOT - Country, executed after on_tech_taken!
@@ -29668,6 +30928,19 @@ on_dip_tech_taken = { #ROOT - Country, executed after on_tech_taken!
 			}
 			change_culture = raghamidesh
 			change_religion = ROOT
+		}
+	}
+	#Dragon Turtle
+	if = {
+		limit = { tag_allowed_dragon_turtle_system = yes }
+		#Kalei, the Child
+		if = {
+			limit = { 6877 = { owned_by = ROOT } }
+			change_variable = {
+				which = dragon_turtle_friendship_vea
+				value = 6
+			}
+			update_dragon_turtle_status = { dragon_turtle = kalei }
 		}
 	}
 }

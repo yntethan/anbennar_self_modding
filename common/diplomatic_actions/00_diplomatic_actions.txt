@@ -4410,6 +4410,28 @@ insultaction = {
 			}
 			add_country_modifier = { name = U09_art_of_the_gremrabo duration = 1825 }
 		}
+		#Dragon Turtle
+		if = {
+			limit = { tag_allowed_dragon_turtle_system = yes }
+			#Kealakys, the Ever-Hungry
+			if = {
+				limit = { 6218 = { owned_by = ROOT } }
+				if = {
+					limit = { FROM = { has_opinion_modifier = { who = ROOT modifier = scornfully_insulted } } }
+					subtract_variable = {
+						which = dragon_turtle_friendship_kealakys_ever_hungry
+						value = 5
+					}
+				}
+				else = {
+					subtract_variable = {
+						which = dragon_turtle_friendship_kealakys_ever_hungry
+						value = 3
+					}
+				}
+				update_dragon_turtle_status = { dragon_turtle = kealakys_ever_hungry }
+			}
+		}
 	}
 }
 
@@ -4935,6 +4957,29 @@ giftaction = {
 			}
 			ashhana_blood_curse_add_control_by_source = {
 				canvas_strength = 0.75
+			}
+		}
+		#Dragon Turtle
+		if = {
+			limit = { tag_allowed_dragon_turtle_system = yes }
+			#Haomake the Immovable
+			if = {
+				limit = { 6188 = { owned_by = ROOT } }
+				if = {
+					limit = { 
+						FROM = { 
+							AND = {
+								marriage_with = ROOT 
+								has_25_opinion_sent_gift = { target = ROOT }
+							}
+						} 
+					}
+					change_variable = {
+						which = dragon_turtle_friendship_haomake
+						value = 5
+					}
+				}
+				update_dragon_turtle_status = { dragon_turtle = haomake }
 			}
 		}
 	}

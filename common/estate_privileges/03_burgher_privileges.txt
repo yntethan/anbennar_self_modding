@@ -1631,7 +1631,10 @@ estate_burghers_control_over_monetary_policy = {
 	# }
 	conditional_modifier = {
 		trigger = {
-			NOT = { has_country_flag = J81_improved_monetary_policy_flag }
+			OR = {
+				NOT = { has_country_flag = J81_improved_monetary_policy_flag }
+				NOT = { has_country_flag = beloved_kahuzaie }
+			}
 		}
 		modifier = {
 			all_power_cost = 0.05
@@ -1649,6 +1652,14 @@ estate_burghers_control_over_monetary_policy = {
 		inflation_reduction = 0.15
 		interest = -0.5
 		production_efficiency = 0.05
+	}
+	on_revoked = {
+		hidden_effect = {
+			if = {
+				limit = { has_country_flag = kahuzaie_kept_policy }
+				clr_country_flag = kahuzaie_kept_policy
+			}
+		}
 	}
 	#conditional_modifier = {
 	#	trigger = {
